@@ -60,7 +60,9 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "afternoon",
+    "local_time_label": "정오 12:00 · 오후 거리"
   },
   {
     "id": "world-woodstock-festival-1969",
@@ -135,6 +137,8 @@
       "license": "CC BY 3.0",
       "captionKo": "1969년 8월 (확정) 미국 뉴욕주 베델 — 우드스톡 페스티벌 개막 — 초원을 진흙탕으로 바꾼 비의 서막 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "dusk",
+    "local_time_label": "오후 17:07 (EDT)"
   }
 ]

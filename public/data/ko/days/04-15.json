@@ -71,6 +71,8 @@
       "license": "Public Domain",
       "captionKo": "1912-04-15 (확정) 북대서양 해상 (뉴펀들랜드 남동쪽) — 타이타닉호 침몰 — 달빛 없고 바람 멎은 북대서양의 밤 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "night",
+    "local_time_label": "새벽 02:20 침몰 (북대서양)"
   }
 ]

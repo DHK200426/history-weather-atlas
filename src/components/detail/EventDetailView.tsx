@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages, buildDayPath, buildEventPath } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
-import { SkyBackdrop, resolveSkyPlate } from '@/components/sky/SkyBackdrop';
+import { SkyBackdrop, getTimeOfDayBadge, resolveSkyPlate } from '@/components/sky/SkyBackdrop';
 import { TrustDrawer } from '@/components/detail/TrustDrawer';
 import { EventStoryPanel } from '@/components/detail/EventStoryPanel';
 import {
@@ -58,7 +58,8 @@ export function EventDetailView({
   const [comparison, setComparison] = useState<ComparisonWeatherResult | null>(null);
   const [comparisonLoading, setComparisonLoading] = useState(true);
 
-  const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era);
+  const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era, event.time_of_day);
+  const timeBadge = getTimeOfDayBadge(event.time_of_day);
   const gradeToken = getGradeToken(event.weather.grade);
   const gradeCopy = t.weather.grades[event.weather.grade];
   const isDocumentary = event.weather.measurement === 'documentary';
@@ -217,11 +218,12 @@ export function EventDetailView({
       aria-modal={onClose ? 'true' : undefined}
       aria-label={event.title}
     >
-      {/* Real photographic sky plate backdrop (docs/DESIGN.md §3 — blur 22px, brightness 0.40, cool tint) */}
+      {/* Time-of-day aware GLSL volumetric cloud & celestial sky backdrop */}
       <SkyBackdrop
         tone={event.card_tone}
         conditionCode={event.weather.condition_code}
         era={event.era}
+        timeOfDay={event.time_of_day}
         blurProgress={blurProgress}
       />
 
@@ -293,6 +295,14 @@ export function EventDetailView({
               <span class="rounded-full border border-white/25 bg-slate-950/50 px-3 py-1 font-semibold tabular-nums backdrop-blur-md">
                 {event.display_date}
               </span>
+              {(event.local_time_label || timeBadge) && (
+                <span
+                  class="inline-flex items-center gap-1 rounded-full border border-amber-200/30 bg-slate-950/52 px-3 py-1 font-medium tabular-nums text-amber-100 backdrop-blur-md"
+                >
+                  {timeBadge && <span aria-hidden="true">{timeBadge.icon}</span>}
+                  <span>{event.local_time_label ?? timeBadge?.label}</span>
+                </span>
+              )}
               <span class="rounded-full border border-white/18 bg-slate-950/42 px-3 py-1 backdrop-blur-md">
                 {event.location.name}
               </span>

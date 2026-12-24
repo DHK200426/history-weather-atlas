@@ -71,7 +71,9 @@
       "license": "CC BY-SA 3.0",
       "captionKo": "1953-05-29 (확정) 히말라야 에베레스트산 — 에드먼드 힐러리·텐징 노르가이, 에베레스트 인류 초등 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "morning",
+    "local_time_label": "오전 11:30 정상 도달"
   },
   {
     "id": "world-eddington-eclipse-1919",
@@ -134,6 +136,8 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 14:15 개기일식"
   }
 ]

@@ -70,6 +70,8 @@
 | `verified_date` | date `YYYY-MM-DD` | 출처를 마지막으로 확인한 날짜 |
 | `archivalPhoto` | object \| null (선택) | Wikimedia Commons 실제 기록 사진 (`{ url, thumbUrl, pageUrl, title, dateLabel, credit, license, captionKo, verified }`). PD/CC0/CC BY/CC BY-SA만 허용, 1839년 이전 불가, `verified: false`는 프로덕션 숨김 |
 | `whyThisDaySky` | string \| null (선택) | `docs/CURATION.md §5` 큐레이션 핵심 1~2줄 — 이날 그곳의 하늘·날씨가 기억할 만한 이유 |
+| `time_of_day` | `dawn` \| `morning` \| `afternoon` \| `dusk` \| `night` \| null (선택) | 역사적 발생 시간대 (확인된 경우 하늘 조명·태양/달 고도 반영) |
+| `local_time_label` | string \| null (선택) | 출처로 확인된 현지 시각 (예: `새벽 04:00`, `밤 23:30`) |
 
 **`weather` 객체 (16개 필드)**
 

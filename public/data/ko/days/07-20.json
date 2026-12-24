@@ -72,6 +72,8 @@
       "license": "Public Domain",
       "captionKo": "1969-07-20 (확정) 미국 텍사스 휴스턴 (유인우주선센터) — 아폴로 11호 달 착륙 — 휴스턴 관제실의 한여름 소나기 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 15:17 (CDT)"
   }
 ]

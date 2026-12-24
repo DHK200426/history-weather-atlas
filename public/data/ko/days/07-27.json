@@ -60,6 +60,8 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10:00 조인"
   }
 ]

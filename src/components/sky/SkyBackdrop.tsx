@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'preact/hooks';
-import type { CardTone, ConditionCode, EraCode } from '@/types/event';
-import { buildSkyGradientCss } from '@/lib/theme';
+import { useEffect, useRef } from 'preact/hooks';
+import type { CardTone, ConditionCode, EraCode, TimeOfDay } from '@/types/event';
+import { buildSkyGradientCss, getCardToneToken } from '@/lib/theme';
 
 export type SkyPlateId =
   | 'clear_cold'
@@ -11,7 +11,6 @@ export type SkyPlateId =
 
 export interface SkyPlateTheme {
   id: SkyPlateId;
-  imagePath: string;
   text: string;
   accent: string;
   panelTintRgb: string;
@@ -22,12 +21,11 @@ export interface SkyPlateTheme {
 }
 
 /**
- * Exact visual design tokens locked in docs/DESIGN.md (§3, §4, §12.2).
+ * Frosted glass & palette tokens from docs/DESIGN.md (§4, §12.2) shared across Detail & Story panels.
  */
 export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   clear_cold: {
     id: 'clear_cold',
-    imagePath: '/sky/clear_cold.png',
     text: '#FFFFFF',
     accent: '#FFD9A0',
     panelTintRgb: '204, 229, 255',
@@ -38,7 +36,6 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   },
   partly_cloudy_freezing: {
     id: 'partly_cloudy_freezing',
-    imagePath: '/sky/partly_cloudy_freezing.png',
     text: '#FFFFFF',
     accent: '#FFC28A',
     panelTintRgb: '206, 228, 242',
@@ -49,7 +46,6 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   },
   drizzle_night: {
     id: 'drizzle_night',
-    imagePath: '/sky/drizzle_night.png',
     text: '#FFFFFF',
     accent: '#CDBFFF',
     panelTintRgb: '222, 218, 255',
@@ -60,7 +56,6 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   },
   heavy_rain_joseon: {
     id: 'heavy_rain_joseon',
-    imagePath: '/sky/heavy_rain_joseon.png',
     text: '#F7EFE2',
     accent: '#F0B58D',
     panelTintRgb: '246, 235, 214',
@@ -71,7 +66,6 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   },
   snow_heavy: {
     id: 'snow_heavy',
-    imagePath: '/sky/snow_heavy.png',
     text: '#FFFFFF',
     accent: '#DCEBFF',
     panelTintRgb: '214, 230, 250',
@@ -82,16 +76,12 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   },
 };
 
-/**
- * Resolve event weather condition + card tone to one of the 5 real photographic plates
- * in `public/sky/*.png` following docs/DESIGN.md §12.4.
- */
 export function resolveSkyPlate(
   tone: CardTone,
   conditionCode: ConditionCode,
   era?: EraCode,
+  timeOfDay?: TimeOfDay | null,
 ): SkyPlateTheme {
-  // Joseon documentary sky plate is reserved exclusively for Joseon ink/rain records
   if (tone === 'joseon-ink' || (era === 'joseon' && (conditionCode === 'heavy-rain' || conditionCode === 'rain'))) {
     return SKY_PLATE_THEMES.heavy_rain_joseon;
   }
@@ -99,6 +89,7 @@ export function resolveSkyPlate(
     return SKY_PLATE_THEMES.snow_heavy;
   }
   if (
+    timeOfDay === 'night' ||
     conditionCode === 'drizzle' ||
     conditionCode === 'rain' ||
     conditionCode === 'heavy-rain' ||
@@ -122,85 +113,948 @@ export function resolveSkyPlate(
   return SKY_PLATE_THEMES.partly_cloudy_freezing;
 }
 
+export function getTimeOfDayBadge(timeOfDay?: TimeOfDay | null): { icon: string; label: string } | null {
+  switch (timeOfDay) {
+    case 'dawn':
+      return { icon: '🌅', label: '새벽' };
+    case 'morning':
+      return { icon: '🌤️', label: '오전' };
+    case 'afternoon':
+      return { icon: '☀️', label: '낮 · 오후' };
+    case 'dusk':
+      return { icon: '🌇', label: '해 질 녘' };
+    case 'night':
+      return { icon: '🌙', label: '밤' };
+    default:
+      return null;
+  }
+}
+
 export interface SkyBackdropProps {
   tone: CardTone;
   conditionCode: ConditionCode;
   era?: EraCode;
-  /** 0 = crisp weather cover plate, 1 = blurred (22px) + darkened (x0.40) + cool-toned story backdrop */
+  timeOfDay?: TimeOfDay | null;
+  /** 0 = crisp Slide 1 sky, 1 = blurred (22px) & darkened Slide 2/3 editorial backdrop */
   blurProgress?: number;
   className?: string;
 }
 
+interface Drop {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  len: number;
+  width: number;
+  alpha: number;
+}
+
+interface Flake {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  radius: number;
+  alpha: number;
+  phase: number;
+  freq: number;
+  blur: boolean;
+}
+
+interface Star {
+  x: number;
+  y: number;
+  radius: number;
+  alpha: number;
+  phase: number;
+  speed: number;
+}
+
+interface WindStreak {
+  x: number;
+  y: number;
+  vx: number;
+  len: number;
+  alpha: number;
+  curve: number;
+}
+
+interface BoltSegment {
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  width: number;
+  alpha: number;
+}
+
+interface LightningState {
+  nextAt: number;
+  flash: number;
+  boltAlpha: number;
+  segments: BoltSegment[];
+  originX: number;
+  originY: number;
+}
+
+type RGB = [number, number, number];
+
+function hexToRgb01(hex: string): RGB {
+  const clean = hex.replace('#', '');
+  if (clean.length !== 6) return [0.08, 0.16, 0.28];
+  return [
+    parseInt(clean.slice(0, 2), 16) / 255,
+    parseInt(clean.slice(2, 4), 16) / 255,
+    parseInt(clean.slice(4, 6), 16) / 255,
+  ];
+}
+
+function mixRgb(a: RGB, b: RGB, t: number): RGB {
+  return [
+    a[0] + (b[0] - a[0]) * t,
+    a[1] + (b[1] - a[1]) * t,
+    a[2] + (b[2] - a[2]) * t,
+  ];
+}
+
+const VERTEX_SHADER_SRC = `
+attribute vec2 aPos;
+varying vec2 vUv;
+void main() {
+  vUv = aPos * 0.5 + 0.5;
+  gl_Position = vec4(aPos, 0.0, 1.0);
+}
+`;
+
+// Real-time Apple Weather-inspired WebGL Sky + Time-of-Day Sun/Moon + 5-octave Perspective Volumetric FBM Clouds
+const FRAGMENT_SHADER_SRC = `
+precision highp float;
+varying vec2 vUv;
+
+uniform vec2 uRes;
+uniform float uTime;
+uniform vec3 uZenith;
+uniform vec3 uMidSky;
+uniform vec3 uHorizon;
+uniform vec3 uHorizonGlow;
+uniform float uHorizonGlowAmt;
+uniform vec3 uCloudLit;
+uniform vec3 uCloudShadow;
+uniform vec3 uSunColor;
+uniform vec3 uRimColor;
+uniform vec2 uSunPos;
+uniform float uSunIntensity;
+uniform float uIsNight;
+uniform float uMoonIntensity;
+uniform float uCloudCover;
+uniform float uCloudOpacity;
+uniform float uCloudSpeed;
+uniform float uFogAmount;
+uniform float uFlash;
+uniform vec2 uFlashPos;
+
+float hash21(vec2 p) {
+  p = fract(p * vec2(127.1, 311.7));
+  p += dot(p, p + 34.23);
+  return fract(p.x * p.y);
+}
+
+float noise(vec2 p) {
+  vec2 i = floor(p);
+  vec2 f = fract(p);
+  vec2 u = f * f * (3.0 - 2.0 * f);
+  float a = hash21(i);
+  float b = hash21(i + vec2(1.0, 0.0));
+  float c = hash21(i + vec2(0.0, 1.0));
+  float d = hash21(i + vec2(1.0, 1.0));
+  return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+}
+
+const mat2 ROT = mat2(0.80, -0.60, 0.60, 0.80);
+
+float fbm(vec2 p) {
+  float v = 0.0;
+  float a = 0.52;
+  for (int i = 0; i < 5; i++) {
+    v += a * noise(p);
+    p = ROT * p * 2.04 + vec2(13.7, 7.3);
+    a *= 0.5;
+  }
+  return v;
+}
+
+float cloudDensity(vec2 p, float t, float cover) {
+  vec2 drift = vec2(t * 0.028, t * 0.005);
+  vec2 q = vec2(
+    fbm(p * 0.65 + drift),
+    fbm(p * 0.65 + vec2(5.2, 1.3) - drift * 0.5)
+  );
+  float base = fbm(p + q * 0.68 + drift);
+  float detail = noise(p * 3.4 - drift * 1.4) * 0.14;
+  float n = base + detail - 0.06;
+  float threshold = mix(0.66, 0.24, cover);
+  return smoothstep(threshold, threshold + 0.34, n);
+}
+
+void main() {
+  vec2 uv = vUv;
+  float aspect = uRes.x / max(1.0, uRes.y);
+  vec2 pAspect = vec2((uv.x - 0.5) * aspect, uv.y);
+  vec2 sunAspect = vec2((uSunPos.x - 0.5) * aspect, uSunPos.y);
+
+  // 1. Physical Sky Dome Gradient (Zenith -> Mid -> Horizon)
+  float h = clamp(uv.y, 0.0, 1.0);
+  vec3 sky = mix(uHorizon, uMidSky, smoothstep(0.0, 0.50, h));
+  sky = mix(sky, uZenith, smoothstep(0.36, 1.0, h));
+
+  // Dawn / Dusk warm horizon atmospheric glow band
+  if (uHorizonGlowAmt > 0.01) {
+    float band = exp(-abs(h - 0.17) * 4.8) * uHorizonGlowAmt;
+    float towardSun = exp(-abs(pAspect.x - sunAspect.x) * 1.15);
+    sky += uHorizonGlow * band * (0.45 + 0.65 * towardSun);
+  }
+
+  // 2. Solar Corona OR Nocturnal Lunar Disc + Halo
+  float bodyDist = length(pAspect - sunAspect);
+  if (uIsNight < 0.5 && uSunIntensity > 0.01) {
+    float mieWide = exp(-bodyDist * 2.2) * 0.36 * uSunIntensity;
+    float mieInner = exp(-bodyDist * 10.5) * 0.62 * uSunIntensity;
+    float sunCore = smoothstep(0.036, 0.011, bodyDist) * 0.90 * uSunIntensity;
+    sky += uRimColor * mieWide + uSunColor * mieInner + vec3(1.0, 0.99, 0.95) * sunCore;
+
+    // Subtle optical lens flare along sun -> center axis (daytime only)
+    vec2 axis = -sunAspect;
+    float f1 = smoothstep(0.055, 0.01, length(pAspect - (sunAspect + axis * 0.55))) * 0.05;
+    float f2 = smoothstep(0.085, 0.02, length(pAspect - (sunAspect + axis * 1.15))) * 0.038;
+    float f3 = smoothstep(0.032, 0.008, length(pAspect - (sunAspect + axis * 1.48))) * 0.052;
+    sky += uSunColor * (f1 + f3) * uSunIntensity;
+    sky += vec3(0.62, 0.82, 1.0) * f2 * uSunIntensity;
+  } else if (uIsNight >= 0.5 && uMoonIntensity > 0.01) {
+    // Soft luminous Moon + silver-blue atmospheric night halo
+    float moonHalo = exp(-bodyDist * 4.2) * 0.24 * uMoonIntensity;
+    float moonInner = exp(-bodyDist * 16.0) * 0.45 * uMoonIntensity;
+    float moonDisc = smoothstep(0.026, 0.019, bodyDist) * 0.88 * uMoonIntensity;
+    // Gentle lunar maria shading on the moon surface
+    float maria = 0.86 + 0.14 * noise(pAspect * 75.0);
+    sky += vec3(0.56, 0.68, 0.88) * moonHalo + vec3(0.84, 0.90, 0.98) * moonInner;
+    sky = mix(sky, vec3(0.95, 0.97, 1.0) * maria, clamp(moonDisc, 0.0, 0.92));
+  }
+
+  // 3. Perspective-Projected Volumetric FBM Cloud Deck
+  if (uCloudOpacity > 0.01) {
+    // High wispy cirrus veil
+    float cirrusH = max(0.24, uv.y * 0.9 + 0.14);
+    vec2 cirrusP = vec2((uv.x - 0.5) * aspect / cirrusH * 0.85, 0.75 / cirrusH);
+    float cirrusN = fbm(cirrusP * vec2(0.75, 1.85) + vec2(uTime * 0.014 * uCloudSpeed, 0.0));
+    float cirrus = smoothstep(0.56, 0.86, cirrusN) * smoothstep(0.10, 0.45, uv.y) * 0.22 * uCloudOpacity;
+    sky = mix(sky, mix(uCloudLit, uRimColor, 0.35), cirrus);
+
+    // Main volumetric cloud layer
+    float planeH = max(0.22, uv.y * 1.05 + 0.12);
+    vec2 cloudP = vec2((uv.x - 0.5) * aspect / planeH * 1.05, 1.05 / planeH);
+    float tScaled = uTime * uCloudSpeed;
+
+    float d = cloudDensity(cloudP, tScaled, uCloudCover);
+
+    // Directional light marching toward Sun or Moon -> 3D sunlit/moonlit crowns + shaded bases
+    vec2 lightDir2d = normalize(sunAspect - pAspect + vec2(0.001));
+    float dLight = cloudDensity(cloudP + lightDir2d * 0.18 + vec2(0.0, 0.11), tScaled, uCloudCover);
+    float shadow = clamp(exp(-(dLight - d) * 3.1), 0.20, 1.24);
+
+    float crown = clamp(0.42 + 0.58 * shadow, 0.0, 1.0);
+    vec3 cloudCol = mix(uCloudShadow, uCloudLit, crown);
+
+    // Warm sunset/dawn or cool silver-lining backlit rim around Sun/Moon
+    float rimPower = uIsNight >= 0.5 ? uMoonIntensity * 0.45 : uSunIntensity * 0.75;
+    if (rimPower > 0.04) {
+      float silver = exp(-bodyDist * 2.5) * smoothstep(0.08, 0.55, d) * (1.0 - smoothstep(0.55, 0.95, d));
+      cloudCol += uRimColor * silver * rimPower;
+    }
+
+    // Internal storm lightning illumination
+    if (uFlash > 0.01) {
+      vec2 flashAspect = vec2((uFlashPos.x - 0.5) * aspect, uFlashPos.y);
+      float fDist = length(pAspect - flashAspect);
+      float internalGlow = exp(-fDist * 2.4) * uFlash * (0.35 + 0.65 * d);
+      cloudCol += vec3(0.76, 0.88, 1.0) * internalGlow * 1.15;
+    }
+
+    float horizonFade = smoothstep(0.04, 0.34, uv.y);
+    float alpha = clamp(d * uCloudOpacity * horizonFade, 0.0, 0.96);
+    sky = mix(sky, cloudCol, alpha);
+  }
+
+  // 4. Volumetric Low-Altitude Fog / Mist Strata
+  if (uFogAmount > 0.01) {
+    vec2 fogP = vec2(uv.x * aspect * 1.6 + uTime * 0.035, uv.y * 3.2);
+    float fogN = fbm(fogP);
+    float fogBand = smoothstep(0.82, 0.05, uv.y) * smoothstep(0.28, 0.80, fogN);
+    vec3 fogCol = mix(uHorizon, uCloudLit, 0.52);
+    sky = mix(sky, fogCol, clamp(fogBand * uFogAmount * 0.68, 0.0, 0.72));
+  }
+
+  // Filmic dithering grain (prevents dark sky gradient banding)
+  float grain = (hash21(gl_FragCoord.xy + fract(uTime)) - 0.5) * (1.0 / 160.0);
+  sky = clamp(sky + grain, 0.0, 1.0);
+
+  gl_FragColor = vec4(sky, 1.0);
+}
+`;
+
+function compileShader(gl: WebGLRenderingContext, type: number, src: string): WebGLShader | null {
+  const sh = gl.createShader(type);
+  if (!sh) return null;
+  gl.shaderSource(sh, src);
+  gl.compileShader(sh);
+  if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+    gl.deleteShader(sh);
+    return null;
+  }
+  return sh;
+}
+
+function generateLightningBolt(startX: number, startY: number, endY: number): BoltSegment[] {
+  const segments: BoltSegment[] = [];
+  const subdivide = (
+    x1: number,
+    y1: number,
+    x2: number,
+    y2: number,
+    jitter: number,
+    depth: number,
+    width: number,
+    alpha: number,
+  ) => {
+    if (depth === 0) {
+      segments.push({ x1, y1, x2, y2, width, alpha });
+      return;
+    }
+    const mx = (x1 + x2) / 2 + (Math.random() - 0.5) * jitter;
+    const my = (y1 + y2) / 2 + (Math.random() - 0.5) * (jitter * 0.24);
+    subdivide(x1, y1, mx, my, jitter * 0.55, depth - 1, width, alpha);
+    subdivide(mx, my, x2, y2, jitter * 0.55, depth - 1, width, alpha);
+
+    if (depth >= 2 && Math.random() < 0.42) {
+      const dir = Math.random() < 0.5 ? -1 : 1;
+      const bx = mx + dir * (40 + Math.random() * 90);
+      const by = my + (endY - my) * (0.3 + Math.random() * 0.36);
+      subdivide(mx, my, bx, by, jitter * 0.45, Math.max(1, depth - 2), width * 0.52, alpha * 0.62);
+    }
+  };
+  subdivide(startX, startY, startX + (Math.random() - 0.5) * 140, endY, 94, 4, 2.5, 0.96);
+  return segments;
+}
+
 /**
- * Photographic sky-plate backdrop (docs/DESIGN.md §1-1, §3, §12.2).
- * Zero procedural Canvas/WebGL/SVG sky or cloud drawing.
- * Falls back to dark gradient ONLY if the image asset fails to load.
+ * Time-of-Day Aware Photorealistic Apple Weather-inspired Sky Renderer:
+ * - WebGL GLSL 5-octave perspective volumetric FBM clouds with Sun/Moon elevation,
+ *   dawn/dusk twilight horizon glow, backlit silver/golden cloud linings, and storm flash.
+ * - 2D Canvas overlay for multi-depth rain, bokeh snow, forked fractal lightning, stars, and wind.
  */
 export function SkyBackdrop({
   tone,
   conditionCode,
   era,
+  timeOfDay = null,
   blurProgress = 0,
   className = '',
 }: SkyBackdropProps) {
-  const plate = resolveSkyPlate(tone, conditionCode, era);
-  const [imgFailed, setImgFailed] = useState(false);
+  const glCanvasRef = useRef<HTMLCanvasElement | null>(null);
+  const fxCanvasRef = useRef<HTMLCanvasElement | null>(null);
+  const toneToken = getCardToneToken(tone);
+  const clampedBlur = Math.max(0, Math.min(1, blurProgress));
+
+  const isJoseon = tone === 'joseon-ink' || (era === 'joseon' && (conditionCode === 'heavy-rain' || conditionCode === 'rain'));
+  const resolvedTime: TimeOfDay =
+    timeOfDay ?? (tone === 'drizzle-night' ? 'night' : 'afternoon');
+
+  const isNight = resolvedTime === 'night';
+  const isDawn = resolvedTime === 'dawn';
+  const isMorning = resolvedTime === 'morning';
+  const isDusk = resolvedTime === 'dusk';
+
+  const isSunny = !isJoseon && (conditionCode === 'clear' || conditionCode === 'hot');
+  const isPartlyCloudy = !isJoseon && conditionCode === 'partly-cloudy';
+  const isOvercast = !isJoseon && (conditionCode === 'overcast' || conditionCode === 'unknown');
+  const isFog = conditionCode === 'fog';
+  const isThunder = conditionCode === 'thunderstorm';
+  const isHeavyRain = conditionCode === 'heavy-rain' || isThunder;
+  const isRain = conditionCode === 'rain' || conditionCode === 'shower' || isHeavyRain;
+  const isDrizzle = conditionCode === 'drizzle';
+  const isSnow = conditionCode === 'snow' || conditionCode === 'sleet';
+  const isWindy = conditionCode === 'wind';
 
   useEffect(() => {
-    setImgFailed(false);
-  }, [plate.imagePath]);
+    const glCanvas = glCanvasRef.current;
+    const fxCanvas = fxCanvasRef.current;
+    if (!glCanvas || !fxCanvas) return;
+    const fxCtx = fxCanvas.getContext('2d');
+    if (!fxCtx) return;
 
-  const p = Math.max(0, Math.min(1, blurProgress));
-  // docs/DESIGN.md §3.3 & §12.2: story backdrop = blur(22px) + brightness(0.40) + cool-tone lift + vignette(0.42)
-  const blurPx = (p * 22).toFixed(1);
-  const brightness = (1 - p * 0.6).toFixed(3); // 1.000 -> 0.400
-  const scale = (1 + p * 0.07).toFixed(3); // hides blur edges cleanly
-  const vignetteStrength = (plate.vignette + p * (0.42 - plate.vignette)).toFixed(3);
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+    let fxDpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    const gl = glCanvas.getContext('webgl', {
+      alpha: false,
+      antialias: false,
+      depth: false,
+      stencil: false,
+      powerPreference: 'default',
+    });
+
+    let prog: WebGLProgram | null = null;
+    const uniforms: Record<string, WebGLUniformLocation | null> = {};
+
+    if (gl) {
+      const vs = compileShader(gl, gl.VERTEX_SHADER, VERTEX_SHADER_SRC);
+      const fs = compileShader(gl, gl.FRAGMENT_SHADER, FRAGMENT_SHADER_SRC);
+      if (vs && fs) {
+        prog = gl.createProgram();
+        if (prog) {
+          gl.attachShader(prog, vs);
+          gl.attachShader(prog, fs);
+          gl.linkProgram(prog);
+          if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+            gl.deleteProgram(prog);
+            prog = null;
+          }
+        }
+      }
+      if (prog) {
+        gl.useProgram(prog);
+        const buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(
+          gl.ARRAY_BUFFER,
+          new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]),
+          gl.STATIC_DRAW,
+        );
+        const loc = gl.getAttribLocation(prog, 'aPos');
+        gl.enableVertexAttribArray(loc);
+        gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+        const names = [
+          'uRes', 'uTime', 'uZenith', 'uMidSky', 'uHorizon',
+          'uHorizonGlow', 'uHorizonGlowAmt',
+          'uCloudLit', 'uCloudShadow', 'uSunColor', 'uRimColor',
+          'uSunPos', 'uSunIntensity', 'uIsNight', 'uMoonIntensity',
+          'uCloudCover', 'uCloudOpacity', 'uCloudSpeed', 'uFogAmount',
+          'uFlash', 'uFlashPos',
+        ];
+        for (const n of names) {
+          uniforms[n] = gl.getUniformLocation(prog, n);
+        }
+      }
+    }
+
+    const resize = () => {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      fxDpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      const glScale = Math.min(window.devicePixelRatio || 1, 1.25) * 0.85;
+      glCanvas.width = Math.max(1, Math.round(width * glScale));
+      glCanvas.height = Math.max(1, Math.round(height * glScale));
+      glCanvas.style.width = `${width}px`;
+      glCanvas.style.height = `${height}px`;
+      if (gl) gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+
+      fxCanvas.width = Math.round(width * fxDpr);
+      fxCanvas.height = Math.round(height * fxDpr);
+      fxCanvas.style.width = `${width}px`;
+      fxCanvas.style.height = `${height}px`;
+      fxCtx.setTransform(fxDpr, 0, 0, fxDpr, 0, 0);
+    };
+    resize();
+    window.addEventListener('resize', resize);
+
+    // Base palette from theme-tokens.json, modulated realistically by Time-of-Day!
+    const baseZ = hexToRgb01(toneToken.gradient[0]);
+    const baseM = hexToRgb01(toneToken.gradient[1]);
+    const baseH = hexToRgb01(toneToken.gradient[2]);
+
+    const stormDamp = isHeavyRain || isThunder ? 0.35 : isRain || isOvercast ? 0.58 : 1.0;
+
+    let zenith: RGB = baseZ;
+    let midSky: RGB = baseM;
+    let horizon: RGB = baseH;
+    let horizonGlow: RGB = [0.85, 0.90, 0.98];
+    let horizonGlowAmt = 0.14;
+    let sunColor: RGB = [1.0, 0.95, 0.84];
+    let rimColor: RGB = [1.0, 0.90, 0.72];
+    let sunPos: [number, number] = [width < 640 ? 0.78 : 0.76, width < 640 ? 0.82 : 0.80];
+
+    if (isJoseon) {
+      zenith = [0.07, 0.06, 0.05];
+      midSky = [0.14, 0.12, 0.10];
+      horizon = [0.22, 0.19, 0.15];
+      horizonGlow = [0.68, 0.56, 0.40];
+      horizonGlowAmt = isDawn ? 0.28 : 0.12;
+      sunPos = [0.25, 0.32];
+    } else if (isNight) {
+      zenith = mixRgb(baseZ, [0.015, 0.032, 0.078], 0.82);
+      midSky = mixRgb(baseM, [0.038, 0.075, 0.155], 0.80);
+      horizon = mixRgb(baseH, [0.085, 0.145, 0.245], 0.76);
+      horizonGlow = [0.24, 0.36, 0.58];
+      horizonGlowAmt = 0.16;
+      rimColor = [0.74, 0.85, 1.0];
+      sunPos = [width < 640 ? 0.78 : 0.76, 0.80];
+    } else if (isDawn) {
+      zenith = mixRgb(baseZ, [0.045, 0.085, 0.21], 0.72);
+      midSky = mixRgb(baseM, [0.15, 0.20, 0.36], 0.68);
+      horizon = mixRgb(baseH, [0.62, 0.42, 0.38], 0.62 * stormDamp);
+      horizonGlow = [0.95, 0.64, 0.48];
+      horizonGlowAmt = 0.48 * stormDamp;
+      sunColor = [1.0, 0.84, 0.68];
+      rimColor = [0.98, 0.68, 0.52];
+      sunPos = [width < 640 ? 0.24 : 0.26, 0.34];
+    } else if (isDusk) {
+      zenith = mixRgb(baseZ, [0.055, 0.095, 0.23], 0.74);
+      midSky = mixRgb(baseM, [0.22, 0.19, 0.34], 0.66);
+      horizon = mixRgb(baseH, [0.74, 0.40, 0.28], 0.68 * stormDamp);
+      horizonGlow = [0.98, 0.58, 0.34];
+      horizonGlowAmt = 0.56 * stormDamp;
+      sunColor = [1.0, 0.80, 0.52];
+      rimColor = [1.0, 0.64, 0.36];
+      sunPos = [width < 640 ? 0.76 : 0.78, 0.32];
+    } else if (isMorning) {
+      zenith = mixRgb(baseZ, [0.06, 0.20, 0.42], 0.48 * stormDamp);
+      midSky = mixRgb(baseM, [0.16, 0.39, 0.64], 0.48 * stormDamp);
+      horizon = mixRgb(baseH, [0.46, 0.68, 0.84], 0.45 * stormDamp);
+      horizonGlow = [0.88, 0.94, 1.0];
+      horizonGlowAmt = 0.22 * stormDamp;
+      sunColor = [1.0, 0.97, 0.88];
+      rimColor = [1.0, 0.94, 0.82];
+      sunPos = [width < 640 ? 0.26 : 0.28, 0.78];
+    }
+
+    const sunIntensity = isJoseon || isNight
+      ? 0.0
+      : isSunny
+        ? 1.0
+        : isPartlyCloudy
+          ? isDawn || isDusk ? 0.72 : 0.56
+          : isDawn || isDusk
+            ? 0.38 * stormDamp
+            : 0.0;
+
+    // Moon shines clearly on clear/partly-cloudy nights, dimmed behind overcast/snow/rain
+    const moonIntensity = !isNight || isJoseon
+      ? 0.0
+      : isSunny
+        ? 0.95
+        : isPartlyCloudy
+          ? 0.78
+          : isSnow || isDrizzle
+            ? 0.42
+            : 0.22;
+
+    const cloudCover = isHeavyRain || isThunder
+      ? 0.88
+      : isOvercast || isRain
+        ? 0.74
+        : isDrizzle || isSnow
+          ? 0.66
+          : isPartlyCloudy
+            ? 0.44
+            : isJoseon
+              ? 0.64
+              : isFog
+                ? 0.58
+                : isSunny
+                  ? 0.14
+                  : 0.26;
+
+    const cloudOpacity = isSunny
+      ? isNight ? 0.22 : 0.34
+      : isJoseon
+        ? 0.56
+        : isHeavyRain || isThunder
+          ? 0.92
+          : 0.84;
+
+    const cloudSpeed = isWindy ? 2.6 : isHeavyRain || isThunder ? 1.8 : isSnow ? 0.9 : 1.0;
+    const fogAmount = isFog ? 1.0 : isDrizzle ? 0.30 : isSnow ? 0.22 : 0.0;
+
+    // Cloud sunlit/moonlit crowns & shaded bases adapted to Time-of-Day + Condition
+    let cloudLit: RGB = [0.95, 0.97, 1.0];
+    let cloudShadow: RGB = [0.32, 0.42, 0.56];
+    if (isJoseon) {
+      cloudLit = [0.54, 0.47, 0.39];
+      cloudShadow = [0.10, 0.08, 0.07];
+    } else if (isNight) {
+      cloudLit = isHeavyRain || isThunder ? [0.24, 0.30, 0.40] : [0.42, 0.52, 0.68];
+      cloudShadow = [0.04, 0.07, 0.13];
+    } else if (isDusk) {
+      cloudLit = isHeavyRain ? [0.58, 0.44, 0.42] : [0.98, 0.76, 0.58];
+      cloudShadow = [0.16, 0.16, 0.28];
+    } else if (isDawn) {
+      cloudLit = isHeavyRain ? [0.56, 0.48, 0.50] : [0.96, 0.80, 0.74];
+      cloudShadow = [0.18, 0.21, 0.33];
+    } else if (isHeavyRain || isThunder) {
+      cloudLit = [0.46, 0.54, 0.64];
+      cloudShadow = [0.08, 0.12, 0.19];
+    } else if (isOvercast || isRain || isDrizzle) {
+      cloudLit = [0.70, 0.76, 0.84];
+      cloudShadow = [0.20, 0.26, 0.35];
+    } else if (isSnow) {
+      cloudLit = [0.88, 0.93, 0.98];
+      cloudShadow = [0.32, 0.42, 0.55];
+    } else if (isFog) {
+      cloudLit = [0.76, 0.82, 0.88];
+      cloudShadow = [0.28, 0.35, 0.44];
+    } else {
+      cloudLit = [0.99, 0.98, 0.95];
+      cloudShadow = [0.36, 0.49, 0.65];
+    }
+
+    // 2D Overlay Particles
+    const rainCount = isHeavyRain ? 150 : isRain ? 90 : isDrizzle ? 52 : 0;
+    const drops: Drop[] = Array.from({ length: rainCount }, () => {
+      const depth = 0.35 + Math.random() * 0.85;
+      const speedMult = isHeavyRain ? 21 : isRain ? 14 : 7.5;
+      const slant = isHeavyRain ? -3.4 : isRain ? -1.8 : -0.7;
+      return {
+        x: Math.random() * (width + 120) - 60,
+        y: Math.random() * height,
+        vx: slant * depth,
+        vy: (speedMult + Math.random() * 6) * depth,
+        len: (isHeavyRain ? 26 : isRain ? 18 : 9) * depth,
+        width: (isHeavyRain ? 1.5 : 1.05) * depth,
+        alpha: (isHeavyRain ? 0.16 : 0.12) + depth * (isHeavyRain ? 0.30 : 0.22),
+      };
+    });
+
+    const snowCount = isSnow ? 92 : 0;
+    const flakes: Flake[] = Array.from({ length: snowCount }, (_, idx) => {
+      const foreground = idx % 7 === 0;
+      const depth = foreground ? 1.25 : 0.35 + Math.random() * 0.75;
+      return {
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (-0.35 + Math.random() * 0.7) * depth,
+        vy: (0.75 + Math.random() * 1.45) * depth,
+        radius: foreground ? 4.0 + Math.random() * 3.5 : 1.1 + Math.random() * 2.2,
+        alpha: foreground ? 0.18 + Math.random() * 0.2 : 0.34 + Math.random() * 0.52,
+        phase: Math.random() * Math.PI * 2,
+        freq: 0.6 + Math.random() * 1.1,
+        blur: foreground,
+      };
+    });
+
+    // Time-aware stars: rich starfield at night, subtle upper-zenith stars at dawn/dusk
+    const starCount = isJoseon
+      ? 0
+      : isNight
+        ? isSunny || isPartlyCloudy ? 110 : 38
+        : isDawn || isDusk
+          ? isSunny || isPartlyCloudy ? 32 : 0
+          : 0;
+
+    const starMaxY = isNight ? height * 0.72 : height * 0.42;
+    const stars: Star[] = Array.from({ length: starCount }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * starMaxY,
+      radius: 0.55 + Math.random() * (isNight ? 1.55 : 1.15),
+      alpha: (isNight ? 0.28 : 0.18) + Math.random() * (isNight ? 0.62 : 0.36),
+      phase: Math.random() * Math.PI * 2,
+      speed: 1.1 + Math.random() * 2.4,
+    }));
+
+    const windCount = isWindy ? 26 : 0;
+    const windStreaks: WindStreak[] = Array.from({ length: windCount }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      vx: 7 + Math.random() * 9,
+      len: 70 + Math.random() * 140,
+      alpha: 0.07 + Math.random() * 0.13,
+      curve: (Math.random() - 0.5) * 24,
+    }));
+
+    const lightning: LightningState = {
+      nextAt: 1.2 + Math.random() * 2.4,
+      flash: 0,
+      boltAlpha: 0,
+      segments: [],
+      originX: width * 0.55,
+      originY: height * 0.16,
+    };
+
+    let rafId = 0;
+    let tick = 12.4;
+    let lastTime = performance.now();
+    let paused = false;
+
+    const handleVisibility = () => {
+      paused = document.hidden;
+      if (!paused) lastTime = performance.now();
+    };
+    document.addEventListener('visibilitychange', handleVisibility);
+
+    const drawFrame = (now: number) => {
+      const dtSec = Math.min(0.05, Math.max(0.008, (now - lastTime) / 1000));
+      lastTime = now;
+      if (!prefersReducedMotion) {
+        tick += dtSec;
+      }
+
+      if (isThunder) {
+        if (!prefersReducedMotion) {
+          if (tick >= lightning.nextAt) {
+            lightning.originX = width * (0.22 + Math.random() * 0.56);
+            lightning.originY = height * (0.08 + Math.random() * 0.14);
+            lightning.segments = generateLightningBolt(
+              lightning.originX,
+              lightning.originY,
+              height * (0.58 + Math.random() * 0.28),
+            );
+            lightning.flash = 0.92;
+            lightning.boltAlpha = 1.0;
+            lightning.nextAt = tick + 3.0 + Math.random() * 3.6;
+          } else {
+            lightning.flash = Math.max(0, lightning.flash - dtSec * 2.6);
+            lightning.boltAlpha = Math.max(0, lightning.boltAlpha - dtSec * 3.6);
+          }
+        } else if (lightning.segments.length === 0) {
+          lightning.originX = width * 0.68;
+          lightning.originY = height * 0.12;
+          lightning.segments = generateLightningBolt(lightning.originX, lightning.originY, height * 0.6);
+          lightning.flash = 0.28;
+          lightning.boltAlpha = 0.5;
+        }
+      }
+
+      // 1. Render WebGL GLSL sky + perspective volumetric clouds + celestial lighting
+      if (gl && prog) {
+        gl.useProgram(prog);
+        gl.uniform2f(uniforms.uRes, glCanvas.width, glCanvas.height);
+        gl.uniform1f(uniforms.uTime, tick);
+        gl.uniform3f(uniforms.uZenith, zenith[0], zenith[1], zenith[2]);
+        gl.uniform3f(uniforms.uMidSky, midSky[0], midSky[1], midSky[2]);
+        gl.uniform3f(uniforms.uHorizon, horizon[0], horizon[1], horizon[2]);
+        gl.uniform3f(uniforms.uHorizonGlow, horizonGlow[0], horizonGlow[1], horizonGlow[2]);
+        gl.uniform1f(uniforms.uHorizonGlowAmt, horizonGlowAmt);
+        gl.uniform3f(uniforms.uCloudLit, cloudLit[0], cloudLit[1], cloudLit[2]);
+        gl.uniform3f(uniforms.uCloudShadow, cloudShadow[0], cloudShadow[1], cloudShadow[2]);
+        gl.uniform3f(uniforms.uSunColor, sunColor[0], sunColor[1], sunColor[2]);
+        gl.uniform3f(uniforms.uRimColor, rimColor[0], rimColor[1], rimColor[2]);
+        gl.uniform2f(uniforms.uSunPos, sunPos[0], sunPos[1]);
+        gl.uniform1f(uniforms.uSunIntensity, sunIntensity);
+        gl.uniform1f(uniforms.uIsNight, isNight ? 1.0 : 0.0);
+        gl.uniform1f(uniforms.uMoonIntensity, moonIntensity);
+        gl.uniform1f(uniforms.uCloudCover, cloudCover);
+        gl.uniform1f(uniforms.uCloudOpacity, cloudOpacity);
+        gl.uniform1f(uniforms.uCloudSpeed, cloudSpeed);
+        gl.uniform1f(uniforms.uFogAmount, fogAmount);
+        gl.uniform1f(uniforms.uFlash, lightning.flash);
+        gl.uniform2f(
+          uniforms.uFlashPos,
+          lightning.originX / Math.max(1, width),
+          1.0 - lightning.originY / Math.max(1, height),
+        );
+        gl.drawArrays(gl.TRIANGLES, 0, 6);
+      }
+
+      // 2. Render 2D Canvas Stars, Rain, Bokeh Snow, Wind & Forked Lightning
+      fxCtx.clearRect(0, 0, width, height);
+
+      if (stars.length > 0) {
+        for (const st of stars) {
+          const twinkle = 0.45 + 0.55 * Math.sin(tick * st.speed + st.phase);
+          fxCtx.fillStyle = `rgba(236, 246, 255, ${(st.alpha * twinkle).toFixed(3)})`;
+          fxCtx.beginPath();
+          fxCtx.arc(st.x, st.y, st.radius, 0, Math.PI * 2);
+          fxCtx.fill();
+        }
+      }
+
+      if (isThunder && lightning.boltAlpha > 0.02 && lightning.segments.length > 0) {
+        fxCtx.save();
+        fxCtx.lineCap = 'round';
+        fxCtx.lineJoin = 'round';
+        fxCtx.shadowColor = 'rgba(147, 197, 253, 0.95)';
+        fxCtx.shadowBlur = 18;
+        for (const seg of lightning.segments) {
+          fxCtx.strokeStyle = `rgba(186, 230, 253, ${(seg.alpha * lightning.boltAlpha * 0.55).toFixed(3)})`;
+          fxCtx.lineWidth = seg.width * 2.5;
+          fxCtx.beginPath();
+          fxCtx.moveTo(seg.x1, seg.y1);
+          fxCtx.lineTo(seg.x2, seg.y2);
+          fxCtx.stroke();
+        }
+        fxCtx.shadowBlur = 6;
+        for (const seg of lightning.segments) {
+          fxCtx.strokeStyle = `rgba(255, 255, 255, ${(seg.alpha * lightning.boltAlpha).toFixed(3)})`;
+          fxCtx.lineWidth = seg.width;
+          fxCtx.beginPath();
+          fxCtx.moveTo(seg.x1, seg.y1);
+          fxCtx.lineTo(seg.x2, seg.y2);
+          fxCtx.stroke();
+        }
+        fxCtx.restore();
+      }
+
+      if (drops.length > 0) {
+        fxCtx.lineCap = 'round';
+        const colorRgb = isJoseon ? '224, 210, 186' : isDusk ? '245, 210, 190' : '212, 236, 255';
+        for (const d of drops) {
+          if (!prefersReducedMotion) {
+            d.x += d.vx * (dtSec * 60);
+            d.y += d.vy * (dtSec * 60);
+            if (d.y > height + 30) {
+              d.y = -d.len - Math.random() * 40;
+              d.x = Math.random() * (width + 160) - 40;
+            }
+            if (d.x < -80) d.x = width + 40;
+          }
+          const x2 = d.x + d.vx * 1.15;
+          const y2 = d.y + d.len;
+          const rg = fxCtx.createLinearGradient(d.x, d.y, x2, y2);
+          rg.addColorStop(0, `rgba(${colorRgb}, 0)`);
+          rg.addColorStop(0.65, `rgba(${colorRgb}, ${(d.alpha * 0.72).toFixed(3)})`);
+          rg.addColorStop(1, `rgba(${colorRgb}, ${d.alpha.toFixed(3)})`);
+          fxCtx.strokeStyle = rg;
+          fxCtx.lineWidth = d.width;
+          fxCtx.beginPath();
+          fxCtx.moveTo(d.x, d.y);
+          fxCtx.lineTo(x2, y2);
+          fxCtx.stroke();
+        }
+      }
+
+      if (flakes.length > 0) {
+        for (const fl of flakes) {
+          if (!prefersReducedMotion) {
+            fl.x += (fl.vx + Math.sin(tick * fl.freq + fl.phase) * 0.55) * (dtSec * 60);
+            fl.y += fl.vy * (dtSec * 60);
+            if (fl.y > height + 16) {
+              fl.y = -12;
+              fl.x = Math.random() * width;
+            }
+            if (fl.x > width + 16) fl.x = -12;
+            if (fl.x < -16) fl.x = width + 12;
+          }
+          if (fl.blur) {
+            const sg = fxCtx.createRadialGradient(fl.x, fl.y, 0.2, fl.x, fl.y, fl.radius * 1.8);
+            sg.addColorStop(0, `rgba(244, 250, 255, ${fl.alpha.toFixed(3)})`);
+            sg.addColorStop(0.6, `rgba(224, 242, 254, ${(fl.alpha * 0.4).toFixed(3)})`);
+            sg.addColorStop(1, 'rgba(224, 242, 254, 0)');
+            fxCtx.fillStyle = sg;
+            fxCtx.beginPath();
+            fxCtx.arc(fl.x, fl.y, fl.radius * 1.8, 0, Math.PI * 2);
+            fxCtx.fill();
+          } else {
+            fxCtx.fillStyle = `rgba(244, 250, 255, ${fl.alpha.toFixed(3)})`;
+            fxCtx.beginPath();
+            fxCtx.arc(fl.x, fl.y, fl.radius, 0, Math.PI * 2);
+            fxCtx.fill();
+          }
+        }
+      }
+
+      if (windStreaks.length > 0) {
+        fxCtx.lineCap = 'round';
+        for (const ws of windStreaks) {
+          if (!prefersReducedMotion) {
+            ws.x += ws.vx * (dtSec * 60);
+            if (ws.x > width + 80) {
+              ws.x = -ws.len - 40;
+              ws.y = Math.random() * height;
+            }
+          }
+          const wg = fxCtx.createLinearGradient(ws.x, ws.y, ws.x + ws.len, ws.y);
+          wg.addColorStop(0, 'rgba(207, 250, 254, 0)');
+          wg.addColorStop(0.5, `rgba(207, 250, 254, ${ws.alpha.toFixed(3)})`);
+          wg.addColorStop(1, 'rgba(207, 250, 254, 0)');
+          fxCtx.strokeStyle = wg;
+          fxCtx.lineWidth = 1.25;
+          fxCtx.beginPath();
+          fxCtx.moveTo(ws.x, ws.y);
+          fxCtx.quadraticCurveTo(ws.x + ws.len * 0.5, ws.y + ws.curve, ws.x + ws.len, ws.y);
+          fxCtx.stroke();
+        }
+      }
+
+      if (!prefersReducedMotion) {
+        rafId = window.requestAnimationFrame((t) => {
+          if (paused) {
+            rafId = window.requestAnimationFrame(drawFrame);
+            return;
+          }
+          drawFrame(t);
+        });
+      }
+    };
+
+    drawFrame(performance.now());
+
+    return () => {
+      window.removeEventListener('resize', resize);
+      document.removeEventListener('visibilitychange', handleVisibility);
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
+  }, [
+    tone,
+    conditionCode,
+    era,
+    resolvedTime,
+    toneToken.gradient,
+    isJoseon,
+    isNight,
+    isDawn,
+    isMorning,
+    isDusk,
+    isSunny,
+    isPartlyCloudy,
+    isOvercast,
+    isFog,
+    isThunder,
+    isHeavyRain,
+    isRain,
+    isDrizzle,
+    isSnow,
+    isWindy,
+  ]);
+
+  const blurPx = (clampedBlur * 22).toFixed(1);
+  const brightness = (1 - clampedBlur * 0.58).toFixed(3); // 1.0 -> 0.42 for crisp >=4.5:1 story contrast
+  const isBrightSky = !isNight && (isMorning || tone === 'clear-mild' || tone === 'snow');
+  const baseScrim = isBrightSky ? 0.24 : 0.14;
+  const scrimOpacity = Math.min(0.88, baseScrim + clampedBlur * 0.62).toFixed(3);
+
+  const layerStyle = {
+    filter: clampedBlur > 0.01 ? `blur(${blurPx}px) brightness(${brightness})` : undefined,
+    transform: clampedBlur > 0.01 ? `scale(${(1 + clampedBlur * 0.06).toFixed(3)})` : undefined,
+  };
 
   return (
     <div
       class={`pointer-events-none fixed inset-0 overflow-hidden bg-[#060b14] ${className}`}
-      style={imgFailed ? { background: buildSkyGradientCss(tone) } : undefined}
+      style={{ background: buildSkyGradientCss(tone) }}
       aria-hidden="true"
     >
-      {/* Fixed photographic sky plate (background-size: cover; background-position: center) */}
-      {!imgFailed && (
-        <img
-          src={plate.imagePath}
-          alt=""
-          decoding="async"
-          onError={() => setImgFailed(true)}
-          class="absolute inset-0 h-full w-full object-cover object-center will-change-transform"
-          style={{
-            filter: `blur(${blurPx}px) brightness(${brightness})`,
-            transform: `scale(${scale})`,
-          }}
-        />
-      )}
-
-      {/* docs/DESIGN.md §3.3 cool-tone atmospheric tint & lift as story blurs in */}
+      <canvas
+        ref={glCanvasRef}
+        class="absolute inset-0 h-full w-full will-change-transform"
+        style={layerStyle}
+      />
+      <canvas
+        ref={fxCanvasRef}
+        class="absolute inset-0 h-full w-full will-change-transform"
+        style={layerStyle}
+      />
       <div
         class="absolute inset-0 transition-opacity duration-150"
         style={{
           background:
-            'linear-gradient(180deg, rgba(14, 24, 46, 0.36) 0%, rgba(10, 18, 36, 0.24) 55%, rgba(8, 14, 28, 0.48) 100%)',
-          opacity: (0.12 + p * 0.56).toFixed(3),
-        }}
-      />
-
-      {/* docs/DESIGN.md §3.2 non-uniform scrim: keeps sky photo alive while securing >=4.5:1 text contrast */}
-      <div
-        class="absolute inset-0"
-        style={{
-          background: `linear-gradient(180deg, rgba(${plate.scrimRgb}, 0.44) 0%, rgba(${plate.scrimRgb}, 0.16) 28%, rgba(${plate.scrimRgb}, 0.42) 58%, rgba(${plate.scrimRgb}, 0.84) 100%)`,
-        }}
-      />
-
-      {/* docs/DESIGN.md §3.2 & §3.3 radial vignette */}
-      <div
-        class="absolute inset-0"
-        style={{
-          background: `radial-gradient(ellipse at 50% 42%, rgba(0, 0, 0, 0) 42%, rgba(2, 6, 14, ${vignetteStrength}) 100%)`,
+            'linear-gradient(180deg, rgba(6,11,20,0.28) 0%, rgba(6,11,20,0.14) 34%, rgba(6,11,20,0.84) 100%)',
+          opacity: scrimOpacity,
         }}
       />
     </div>

@@ -72,7 +72,9 @@
       "license": "Public Domain",
       "captionKo": "1950년 12월 흥남 철수 작전 당시 흥남 앞바다에서 엄호 작전을 수행 중인 미 해군 세인트폴호(CA-73) 야간 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "dusk",
+    "local_time_label": "오후 14:36 마지막 출항 · 해 질 녘 폭파"
   },
   {
     "id": "world-apollo8-earthrise-1968",
@@ -135,7 +137,9 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10:39 (CST)"
   },
   {
     "id": "world-bastogne-siege-1944",
@@ -210,7 +214,9 @@
       "license": "Public Domain",
       "captionKo": "1944년 12월 바스토뉴 포위전 당시 아르덴 겨울 전선 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "morning",
+    "local_time_label": "오전 · 구름 걷힌 크리스마스이브"
   },
   {
     "id": "world-christmas-truce-1914",
@@ -284,6 +290,8 @@
       "license": "Public Domain",
       "captionKo": "1914년 (추정) 벨기에 이프르 전선 — 제1차 세계대전 서부전선 크리스마스 휴전 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "night",
+    "local_time_label": "크리스마스이브 밤"
   }
 ]

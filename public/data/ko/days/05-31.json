@@ -61,6 +61,8 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 19:30 (KST)"
   }
 ]

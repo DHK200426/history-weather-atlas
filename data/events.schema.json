@@ -177,6 +177,16 @@
           "type": ["string", "null"],
           "maxLength": 280,
           "description": "docs/CURATION.md §5 큐레이션 게이트 — 왜 이날 그곳의 하늘과 날씨가 기억할 만한지 1~2줄 핵심 문장."
+        },
+        "time_of_day": {
+          "type": ["string", "null"],
+          "enum": ["dawn", "morning", "afternoon", "dusk", "night", null],
+          "description": "사건의 역사적 발생 시간대 (확인된 경우에만 지정: 새벽/아침/오후/황혼/밤)."
+        },
+        "local_time_label": {
+          "type": ["string", "null"],
+          "maxLength": 40,
+          "description": "확인된 현지 시각 표기 (예: '새벽 04:00', '밤 23:30', '오전 11:38'). 미확인 시 생략 또는 null."
         }
       }
     },

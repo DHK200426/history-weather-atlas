@@ -60,7 +60,9 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 14:00"
   },
   {
     "id": "world-yellowstone-act-1872",
@@ -197,6 +199,8 @@
       "license": "Public Domain",
       "captionKo": "1954-03-01 (확정) 마셜 제도 비키니 환초 — 비키니 환초 '캐슬 브라보' 수소폭탄 실험 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 06:45 (현지시각)"
   }
 ]

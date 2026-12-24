@@ -15,6 +15,8 @@ export type RegionCode = 'kr' | 'world';
 
 export type CurationScope = 'global' | 'kr_only';
 
+export type TimeOfDay = 'dawn' | 'morning' | 'afternoon' | 'dusk' | 'night';
+
 export type WeatherGrade = 'S' | 'A' | 'B' | 'C';
 
 export type WeatherMeasurement = 'instrumental' | 'reanalysis' | 'documentary';
@@ -127,6 +129,8 @@ export interface HistoricalEvent {
   verified_date: string;
   archivalPhoto?: ArchivalPhoto | null;
   whyThisDaySky?: string | null;
+  time_of_day?: TimeOfDay | null;
+  local_time_label?: string | null;
 }
 
 export interface DayIndexSummary {

@@ -60,7 +60,9 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-24",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 17:16 (EST · 해 질 녘)"
   },
   {
     "id": "world-german-revolution-1918",
@@ -134,7 +136,9 @@
       "license": "CC BY 3.0",
       "captionKo": "1918년 (추정) 독일 베를린 (제국의회 의사당) — 독일 11월 혁명 — 베를린 공화국 선포 당시 기록 사진",
       "verified": true
-    }
+    },
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 14:00 (CET)"
   },
   {
     "id": "world-berlin-wall-fall-1989",
@@ -209,6 +213,8 @@
       "license": "CC BY 3.0",
       "captionKo": "1989년 11월 베를린 장벽 붕괴 당시 현장에 모인 시민들",
       "verified": true
-    }
+    },
+    "time_of_day": "night",
+    "local_time_label": "밤 23:30 (CET)"
   }
 ]
