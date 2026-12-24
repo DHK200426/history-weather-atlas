@@ -1,0 +1,203 @@
+[
+  {
+    "id": "world-afghanistan-avalanches-2015",
+    "slug": "afghanistan-avalanches-2015",
+    "mmdd": "02-25",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 2월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2015년 아프가니스탄 눈사태 — 판지시르의 마을들이 묻히다",
+    "one_liner": "2015년 2월 25일, 아프가니스탄 북동부에 연이어 쏟아진 눈사태로 300명 가까이 숨졌습니다.",
+    "location": {
+      "name": "아프가니스탄 판지시르주",
+      "country": "아프가니스탄",
+      "lat": 35.3,
+      "lng": 69.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -11.7,
+      "temp_min_c": -15.1,
+      "temp_max_c": -10.2,
+      "precip_mm": 6.8,
+      "wind_kmh_max": 7.3,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3000&longitude=69.6000&start_date=2015-02-25&end_date=2015-02-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 2월 말, 아프가니스탄 북동부의 판지시르를 비롯한 4개 주에 연이어 눈사태가 쏟아졌다. 가장 큰 피해를 본 판지시르에서는 마을들이 눈에 통째로 묻혔고, 사망자는 300명에 가까워 아프가니스탄 역사상 최악의 눈사태 중 하나로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 아프가니스탄 판지시르주 격자는 눈(WMO 75)에 최저 -15.1°C·최고 -10.2°C(일평균 -11.7°C)였고, 강수량 6.8mm, 최대 풍속 7.3km/h였습니다. 2월의 힌두쿠시 산맥에 며칠간 무거운 눈이 쏟아졌다. 좁은 계곡 위로 눈사태가 거듭 내려와 마을들을 하얀 벽처럼 덮었다.",
+      "significance": "한 번의 겨울 폭설로 여러 마을이 동시에 매몰된 대형 재난으로, 산악 지역의 눈사태 대비가 얼마나 어려운지를 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2015 Afghanistan avalanches (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2015_Afghanistan_avalanches"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "avalanche",
+      "afghanistan",
+      "2015",
+      "snow",
+      "hindukush"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2015년 2월 25일, 아프가니스탄 북동부의 눈사태로 판지시르의 마을들이 눈에 묻혀 300명 가까이 숨졌다."
+  },
+  {
+    "id": "kr-kdj-inauguration-1998",
+    "slug": "kim-daejung-inauguration-1998",
+    "mmdd": "02-25",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 2월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김대중 대통령 취임식 — 포근한 겨울 하늘에 날아오른 비둘기",
+    "one_liner": "1998년 2월 25일, 여의도 국회의사당 앞 광장에서 김대중 대통령의 취임식이 포근한 날씨 속에 열렸습니다.",
+    "location": {
+      "name": "서울 여의도 국회의사당 앞 광장",
+      "country": "대한민국",
+      "lat": 37.532,
+      "lng": 126.914
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 4.4,
+      "temp_min_c": -1.9,
+      "temp_max_c": 11.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=1998-02-25&end_date=1998-02-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 2월 25일 오전 10시, 서울 여의도 국회의사당 앞 광장에서 제15대 김대중 대통령의 취임식이 열렸다. 이날 서울은 구름이 조금 끼고 기온이 영상 8도까지 오르는 포근한 날씨였고, 취임 선서 뒤 21발의 예포와 함께 1,500마리의 비둘기가 하늘로 날아올랐다. 김 대통령은 취임사에서 '햇볕정책'과 IMF 위기 극복을 강조했다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 여의도 국회의사당 앞 광장 격자는 맑음(WMO 0)에 최저 -1.9°C·최고 11.3°C(일평균 4.4°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1998년 2월 25일 서울의 겨울 하늘은 구름 몇 점만 띤 채 포근했다. 국회의사당 앞 광장에서 예포가 울리고, 1,500마리의 비둘기가 하늘을 향해 일제히 날아올랐다.",
+      "significance": "수평적 정권 교체와 IMF 외환위기 극복의 출발점이 된 취임식으로, 남북 화해를 향한 '햇볕정책'이 공식화됐다.",
+      "sources": [
+        {
+          "title": "한국일보 — 김대중 시대 취임식 표정 (1998-02-26)",
+          "url": "https://www.hankookilbo.com/news/article/199802260026143283"
+        },
+        {
+          "title": "위키백과 — 김대중 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%8C%80%EC%A4%91"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "inauguration",
+      "kim-daejung",
+      "1998",
+      "seoul",
+      "outdoor"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1998년 2월 25일, 서울의 포근한 겨울 하늘 아래에서 김대중 대통령이 취임하고 1,500마리의 비둘기가 광장 위로 날아올랐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시 (KST)"
+  },
+  {
+    "id": "world-people-power-1986",
+    "slug": "people-power-1986",
+    "mmdd": "02-25",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 2월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "필리핀 피플 파워 — 마르코스가 마닐라를 떠나다",
+    "one_liner": "1986년 2월 25일, 필리핀 사람들의 거리 시위 끝에 페르디난드 마르코스 대통령이 마닐라를 떠나고 아키노가 취임했습니다.",
+    "location": {
+      "name": "필리핀 마닐라 에드사 거리",
+      "country": "필리핀",
+      "lat": 14.6,
+      "lng": 120.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.4,
+      "temp_min_c": 21.3,
+      "temp_max_c": 26.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.2,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6000&longitude=120.9800&start_date=1986-02-25&end_date=1986-02-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 2월 22일부터 25일까지 필리핀 마닐라의 에드사 거리에는 수십만 명이 모여 무장 군대 앞에서도 평화 시위를 이어갔다. 2월 25일 코라손 아키노가 대통령 취임식을 열었고, 같은 날 페르디난드 마르코스는 대통령궁을 떠나 하와이로 망명했다. 20년 독재가 끝나는 순간이었다.",
+      "weather_context": "ERA5 재분석에서 이날 필리핀 마닐라 에드사 거리 격자는 흐림(WMO 3)에 최저 21.3°C·최고 26.6°C(일평균 23.4°C)였고, 강수량 0.0mm, 최대 풍속 23.2km/h였습니다. 1986년 2월 25일, 마닐라의 푸른 하늘 아래 에드사 거리에 사람들이 가득 찼다. 탱크 앞에서도 노래를 부르며 꽃을 건네는 사람들의 목소리가 대통령궁너머로 퍼졌다.",
+      "significance": "군사 독재가 거리 시위와 비폭력 저항으로 무너진 대표적 사례로, '피플 파워'라는 이름으로 세계에 알려졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — People Power Revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/People_Power_Revolution"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "people-power",
+      "philippines",
+      "1986",
+      "manila",
+      "nonviolent"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1986년 2월 25일, 마닐라 에드사 거리의 하늘 아래 수십만 명이 모인 가운데 20년 독재가 끝났다."
+  }
+]

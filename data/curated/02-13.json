@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-chipyong-ni-1951",
+    "slug": "chipyong-ni-1951",
+    "mmdd": "02-13",
+    "year": 1951,
+    "solar_year": 1951,
+    "display_date": "1951년 2월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "지평리 전투 — 눈 덮인 언덕에서 사흘을 버티다",
+    "one_liner": "1951년 2월 13일, 지평리에서 미군과 프랑스군이 눈과 혹한 속에 중국군의 포위를 막아냈습니다.",
+    "location": {
+      "name": "경기도 양평 지평리",
+      "country": "대한민국",
+      "lat": 37.475,
+      "lng": 127.637
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -3.0,
+      "temp_min_c": -11.0,
+      "temp_max_c": 3.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.9,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4750&longitude=127.6370&start_date=1951-02-13&end_date=1951-02-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1951년 2월 13일부터 15일까지, 경기도 양평 지평리의 미군 23연대전투단과 프랑스 대대가 수만 명의 중국군에게 포위된 채 사흘간 마을을 지켰다. 눈이 덮인 논과 언덕 위에서 밤마다 공격이 이어졌고, 사흘째 되던 날 구원부대가 뚫고 들어와 포위를 풀었다. 이 전투는 중국군의 남하를 막은 결전으로 평가된다.",
+      "weather_context": "ERA5 재분석에서 이날 경기도 양평 지평리 격자는 흐림(WMO 3)에 최저 -11.0°C·최고 3.3°C(일평균 -3.0°C)였고, 강수량 0.0mm, 최대 풍속 6.9km/h였습니다. 영하의 겨울 밤, 눈이 덮인 지평리의 언덕은 발소리조차 또렷하게 울렸다. 강풍이 헬기 구조와 항공 지원을 막아선 가운데 병사들이 눈밭에서 포위를 버텨냈다.",
+      "significance": "중국군의 남진을 막아낸 결전으로, 한국전쟁에서 유엔군이 다시 반격으로 돌아서는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Chipyong-ni (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Chipyong-ni"
+        },
+        {
+          "title": "U.S. Army — Korean War veterans remember Battle of Chipyong-ni",
+          "url": "https://www.army.mil/article/82510/korean_war_veterans_remember_battle_of_chipyong_ni"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korean-war",
+      "chipyong-ni",
+      "1951",
+      "winter",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Vickers_RAR_Chipyong-ni.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Vickers_RAR_Chipyong-ni.jpg/1280px-Vickers_RAR_Chipyong-ni.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vickers_RAR_Chipyong-ni.jpg",
+      "title": "File:Vickers RAR Chipyong-ni.jpg",
+      "dateLabel": "1950년대 (추정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "한국전쟁 당시 비커스 기관총을 다루는 병사",
+      "verified": true
+    },
+    "whyThisDaySky": "1951년 2월 13일, 눈 덮인 지평리의 겨울 밤하늘 아래에서 미군과 프랑스군이 중국군의 포위를 맞아 사흘간 버텼다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-bosporus-battle-1352",
+    "slug": "battle-bosporus-1352",
+    "mmdd": "02-13",
+    "year": 1352,
+    "solar_year": 1352,
+    "display_date": "1352년 2월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "보스포루스 해전 — 폭풍 속 밤바다의 함대",
+    "one_liner": "1352년 2월 13일, 제노바와 베네치아 함대가 보스포루스 해협의 폭풍 속에서 밤새 충돌했습니다.",
+    "location": {
+      "name": "보스포루스 해협 (콘스탄티노폴리스 앞바다)",
+      "country": "비잔티움 제국",
+      "lat": 41.05,
+      "lng": 29.038
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "14세기 연대기 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The battle was begun late during the day and was fought largely during the night in the narrows of the Bosporus amidst a storm, resulting in a confused fight with high casualties on both sides.",
+      "hanja_seal": "風",
+      "source_name": "역사 기록 (Wikipedia — Battle of the Bosporus)",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_the_Bosporus"
+    },
+    "editorial": {
+      "summary": "1352년 2월 13일, 제노바 공화국 함대와 베네치아·아라곤·비잔티움 연합 함대가 보스포루스 해협에서 충돌했다. 해전은 해가 진 뒤 시작돼 폭풍이 몰아치는 밤바다에서 벌어졌고, 좁은 해협 안에서는 서로를 분간하기 어려운 혼전이 이어졌다. 제노바가 피해를 덜 입고 자리를 지켰으며, 이 후 비잔티움 황제는 제노바와 화친하게 됐다.",
+      "weather_context": "1352년 2월 13일, 보스포루스의 밤하늘에 폭풍이 몰아쳤다. 어둠과 비바람 속에서 함선들은 서로를 알아보지 못한 채 부딪치고 불탔고, 이튿날 제노바 함대가 해협을 지켰다.",
+      "significance": "지중해 패권을 다툰 제노바와 베네치아의 해전으로, 비잔티움이 제노바의 식민지 갈라타를 사실상 인정하게 된 전환점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Bosporus (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bosporus"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "naval-battle",
+      "bosporus",
+      "1352",
+      "genoa",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1352년 2월 13일, 폭풍이 몰아치는 보스포루스의 밤바다에서 두 함대가 부딪쳤다. 파도와 어둠이 승패를 갈랐다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-texas-winter-storm-2021",
+    "slug": "texas-winter-storm-2021",
+    "mmdd": "02-13",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 2월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2021년 텍사스 한파 — 전력망이 얼어붙다",
+    "one_liner": "2021년 2월 13일부터 텍사스를 덮친 겨울 폭풍 '우리'로 450만 가구 넘게 정전되고 80명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 텍사스주 댈러스",
+      "country": "미국",
+      "lat": 32.78,
+      "lng": -96.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": -3.7,
+      "temp_min_c": -6.7,
+      "temp_max_c": 0.7,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 22.3,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7800&longitude=-96.8000&start_date=2021-02-13&end_date=2021-02-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 2월 13일부터 17일까지 텍사스를 덮친 겨울 폭풍 '우리(Uri)'가 기록적 한파와 눈을 몰고 왔다. 발전 설비가 얼어붙으며 450만 가구 이상이 전기를 잃었고, 난방과 물 공급이 끊겨 며칠을 고립됐다. 이 재난으로 텍사스와 북부 멕시코에서 80명 넘게 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 댈러스 격자는 이슬비(WMO 51)에 최저 -6.7°C·최고 0.7°C(일평균 -3.7°C)였고, 강수량 0.2mm, 최대 풍속 22.3km/h였습니다. 북극의 찬 공기가 미국 남부 깊숙이 내려와 텍사스의 하늘에 얼어붙는 빗방울이 흩날리기 시작했다. 이튿날부터 눈과 혹한이 이어지며 평소 눈과 인연이 없던 도시의 전력망과 수도관이 얼어붙었다.",
+      "significance": "기상이 국가 기반 시설을 마비와 대규모 정전으로 이어질 수 있음을 보여준 사례로, 텍사스 전력망 개편 논의의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2021 Texas power crisis (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2021_Texas_power_crisis"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "cold-wave",
+      "texas",
+      "2021",
+      "winter-storm",
+      "power-outage"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Winter_Storm_Uri%2C_on_2021-02-14.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Winter_Storm_Uri%2C_on_2021-02-14.jpg/1280px-Winter_Storm_Uri%2C_on_2021-02-14.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_Storm_Uri,_on_2021-02-14.jpg",
+      "title": "File:Winter Storm Uri, on 2021-02-14.jpg",
+      "dateLabel": "2021-02-14 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2021년 2월 14일, 텍사스 상공의 겨울 폭풍 '우리' (위성 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "2021년 2월 13일, 겨울 폭풍 '우리'가 텍사스를 덮쳐 450만 가구가 정전됐다. 남부의 겨울 하늘이 얼어붙었다."
+  }
+]

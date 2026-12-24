@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-byeokje-gwan-1593",
+    "slug": "byeokje-gwan-1593",
+    "mmdd": "02-27",
+    "year": 1593,
+    "solar_year": 1593,
+    "display_date": "1593년 2월 27일 (음력 1월 27일)",
+    "calendar_type": "lunar",
+    "calendar_note": "선조수정실록의 기록은 선조 26년 음력 1월 27일이며, 이를 양력 1593년 2월 27일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "벽제관 전투 — 진흙에 빠진 명군 기병",
+    "one_liner": "1593년 2월 27일, 눈 녹은 진흙탕에서 명군 기병이 일본군의 매복에 걸려 패하고 한양 수복의 기회를 놓쳤습니다.",
+    "location": {
+      "name": "경기도 고양 벽제관 (여석령)",
+      "country": "조선",
+      "lat": 37.66,
+      "lng": 126.83
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "녹은 얼음·진흙",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "선조수정실록 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "臨津氷解, 乃從上流薄氷上, 聯葛索布籬, 作梁以渡軍 … 天兵短劍、騎馬, 無火器, 路險泥深, 不能馳騁。(선조수정실록 26년 1월) / 提督曰, 天兵不利, 特以雨後泥濘, 駐兵不便。",
+      "hanja_seal": "泥",
+      "source_name": "국사편찬위원회 조선왕조실록 (선조수정실록 26년 1월)",
+      "source_url": "https://sillok.history.go.kr/id/knb_12601001_003"
+    },
+    "editorial": {
+      "summary": "1593년 2월 27일(음력 1월 27일), 명나라 제독 이여송이 이끄는 기병대가 한양 서쪽 벽제관 부근에서 일본군의 매복을 받았다. 선조수정실록은 임진강 얼음이 녹아 병사들이 밧줄로 다리를 놓아 강을 건넜고, 전장의 길이 험하고 진흙이 깊어 말을 달릴 수 없었다고 적었다. 명군은 큰 피해를 입고 퇴각했고, 한양 수복의 기회는 멀어졌다.",
+      "weather_context": "1593년 2월 27일, 한양 서쪽 벽제관의 땅은 눈 녹은 물과 봄비로 질척거렸다. 선조수정실록은 '길이 험하고 진흙이 깊어 말을 달리지 못했다'고 적었고, 임진강의 얼음도 이미 녹아 군대는 갈대 밧줄로 다리를 놓아 강을 건넜다.",
+      "significance": "임진왜란 중 명군의 패배로 전세가 교착에 빠진 전투로, 이후 전쟁이 강화와 화전양면책으로 흘러가게 된 계기가 됐다.",
+      "sources": [
+        {
+          "title": "조선왕조실록 — 선조수정실록 26년 1월 (이여송이 벽제에서 패하다)",
+          "url": "https://sillok.history.go.kr/id/knb_12601001_003"
+        },
+        {
+          "title": "위키백과 — 벽제관 전투 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B2%BD%EC%A0%9C%EA%B4%80_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "imjin-war",
+      "1593",
+      "byeokje",
+      "mud",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1593년 2월 27일, 눈 녹은 진흙탕이 된 벽제관에서 명군 기병이 발이 묶였다. 일본군의 매복 앞에서 말을 달리지 못한 채 무너졌다."
+  },
+  {
+    "id": "world-wounded-knee-1973",
+    "slug": "wounded-knee-1973",
+    "mmdd": "02-27",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 2월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "운디드 니 점거 — 71일간의 저항",
+    "one_liner": "1973년 2월 27일, 미국 원주민 운동가들과 오글랄라 수족 약 200명이 사우스다코타 운디드 니를 점거했습니다.",
+    "location": {
+      "name": "미국 사우스다코타주 운디드 니",
+      "country": "미국",
+      "lat": 43.15,
+      "lng": -102.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.8,
+      "temp_min_c": -2.2,
+      "temp_max_c": 14.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 29.3,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.1500&longitude=-102.5500&start_date=1973-02-27&end_date=1973-02-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 2월 27일, 미국 인디언 운동(AIM)과 오글랄라 라코타 수족 약 200명이 사우스다코타주 운디드 니 마을을 점거했다. 1890년 운디드 니 학살을 기리고 원주민의 권리를 되찾겠다는 요구였다. 점거는 연방 수사국과의 대치 끝에 5월 8일까지 71일간 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 사우스다코타주 운디드 니 격자는 흐림(WMO 3)에 최저 -2.2°C·최고 14.2°C(일평균 5.8°C)였고, 강수량 0.0mm, 최대 풍속 29.3km/h였습니다. 1973년 2월 27일, 사우스다코타 대평원의 겨울 하늘 아래 오글랄라 라코타의 사람들이 운디드 니로 모여들었다. 71일간의 겨울 점거가 시작됐다.",
+      "significance": "미국 원주민 권리 운동의 대표적 사건으로, 이후 원주민 부족들의 자치와 법적 권리 회복 움직임에 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wounded Knee Occupation (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Occupation"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wounded-knee",
+      "1973",
+      "native-america",
+      "south-dakota",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/AIM_trooper_at_Wounded_Knee_1973.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/AIM_trooper_at_Wounded_Knee_1973.jpg/1280px-AIM_trooper_at_Wounded_Knee_1973.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:AIM_trooper_at_Wounded_Knee_1973.jpg",
+      "title": "File:AIM trooper at Wounded Knee 1973.jpg",
+      "dateLabel": "1973년",
+      "credit": "The Alliance Times-Herald / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1973년 운디드 니 점거 당시 미국 인디언 운동 대원",
+      "verified": true
+    },
+    "whyThisDaySky": "1973년 2월 27일, 대평원의 겨울 하늘 아래에서 오글랄라 라코타 사람들이 운디드 니를 점거했다."
+  },
+  {
+    "id": "world-palm-springs-heat-1986",
+    "slug": "palm-springs-heat-1986",
+    "mmdd": "02-27",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 2월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "팜스프링스 37.2°C — 2월의 여름날",
+    "one_liner": "1986년 2월 27일, 캘리포니아 팜스프링스가 99°F(37.2°C)까지 올라 미국 2월 최고 기온 기록을 세웠습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 팜스프링스",
+      "country": "미국",
+      "lat": 33.83,
+      "lng": -116.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.6,
+      "temp_min_c": 15.4,
+      "temp_max_c": 32.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.4,
+      "station_distance_km": 9.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.8300&longitude=-116.5500&start_date=1986-02-27&end_date=1986-02-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 2월 27일, 캘리포니아주 팜스프링스의 기온이 99°F(약 37.2°C)까지 올라 미 기상 기록상 2월 최고 기온으로 남았다. 팜스프링스는 전날인 26일에도 99°F를 기록했다. 겨울철 사막 도시가 한여름 같은 기온을 보인 이례적인 날이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 팜스프링스 격자는 맑음(WMO 0)에 최저 15.4°C·최고 32.0°C(일평균 24.6°C)였고, 강수량 0.0mm, 최대 풍속 8.4km/h였습니다. 2월의 캘리포니아 사막 하늘은 구름 한 점 없이 맑았고, 한낮의 햇살이 모래와 아스팔트를 달궜다. ERA5 재분석은 낮 최고를 32.0°C로 계산했지만, 당시 관측소 기록은 99°F(37.2°C)였다.",
+      "significance": "겨울의 사막 도시가 37°C를 넘긴 이례적인 기록으로, 2월에도 극단적 더위가 가능함을 보여준다.",
+      "sources": [
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: Feb 27",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Feb_27"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "heat",
+      "palm-springs",
+      "1986",
+      "record",
+      "california"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1986년 2월 27일, 캘리포니아 팜스프링스가 37.2°C까지 치솟았다. 2월의 기록적인 더위였다."
+  }
+]

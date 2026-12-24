@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-sheffield-gale-1962",
+    "slug": "sheffield-gale-1962",
+    "mmdd": "02-16",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 2월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1962년 셰필드 돌풍 — 도시의 지붕을 날린 밤",
+    "one_liner": "1962년 2월 16일 새벽, 잉글랜드 셰필드에 시속 156km의 돌풍이 몰아쳐 4명이 숨지고 400명 넘게 다쳤습니다.",
+    "location": {
+      "name": "영국 잉글랜드 셰필드",
+      "country": "영국",
+      "lat": 53.38,
+      "lng": -1.47
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 7.1,
+      "temp_min_c": 4.2,
+      "temp_max_c": 9.7,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 57.4,
+      "station_distance_km": 6.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.3800&longitude=-1.4700&start_date=1962-02-16&end_date=1962-02-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 2월 15일 밤부터 16일 새벽까지 잉글랜드 셰필드에 강력한 유럽풍 폭풍이 몰아쳤다. 고지의 강풍이 도시 계곡으로 몰려 내려와 순간 풍속 시속 156km를 기록했고, 조립식 주택들이 무너지고 축구장 조명탑이 넘어졌다. 이 돌풍으로 전국에서 9명이 숨지고 셰필드에서만 4명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 잉글랜드 셰필드 격자는 이슬비(WMO 51)에 최저 4.2°C·최고 9.7°C(일평균 7.1°C)였고, 강수량 0.4mm, 최대 풍속 57.4km/h였습니다. 2월 16일 새벽, 셰필드의 하늘에서 바람이 산등성마루를 넘어 도시로 쏟아졌다. 기온 역전층이 강풍을 가둬 두며 지붕과 벽을 뜯어내는 돌풍이 됐다.",
+      "significance": "영국 도시가 유럽풍 폭풍으로 입은 최악의 피해 사례로, 도시 설계와 재난 대응에 큰 영향을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Sheffield Gale (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Sheffield_Gale"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "windstorm",
+      "sheffield",
+      "1962",
+      "uk",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1962년 2월 16일 새벽, 시속 156km의 돌풍이 셰필드를 덮쳐 지붕과 조명탑을 쓰러뜨렸다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 (GMT)"
+  },
+  {
+    "id": "world-ash-wednesday-bushfires-1983",
+    "slug": "ash-wednesday-bushfires-1983",
+    "mmdd": "02-16",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 2월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "성재일 산불 — 110km 바람이 호주를 태우다",
+    "one_liner": "1983년 2월 16일, 호주 빅토리아와 사우스오스트레일리아를 덮친 산불로 75명이 숨지고 180건 넘는 불이 번졌습니다.",
+    "location": {
+      "name": "호주 빅토리아주 멜버른 일대",
+      "country": "호주",
+      "lat": -37.81,
+      "lng": 144.96
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 30.0,
+      "temp_min_c": 19.4,
+      "temp_max_c": 40.8,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 30.5,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-37.8100&longitude=144.9600&start_date=1983-02-16&end_date=1983-02-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 2월 16일, 호주 빅토리아주와 사우스오스트레일리아주에서 하루 만에 180건이 넘는 산불이 번졌다. 수년간 이어진 가뭄 속에 시속 110km의 뜨거운 바람이 불을 몰았고, 75명이 숨지고 수천 채의 집과 건물이 불탔다. 이날은 1983년 성재일(Ash Wednesday)로 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 빅토리아주 멜버른 일대 격자는 이슬비(WMO 51)에 최저 19.4°C·최고 40.8°C(일평균 30.0°C)였고, 강수량 0.1mm, 최대 풍속 30.5km/h였습니다. 호주의 한여름 하늘은 연기로 뿌옇게 덮였고, 대륙을 가로지르는 뜨거운 북서풍이 불길을 순식간에 넓혔다. 12시간 만에 180건이 넘는 화재가 이어졌다.",
+      "significance": "호주 역사상 가장 큰 산불 참사 중 하나로, 극심한 가뭄과 강풍이 만든 화재 위험을 보여준 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ash Wednesday bushfires (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ash_Wednesday_bushfires"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "bushfire",
+      "australia",
+      "1983",
+      "ash-wednesday",
+      "heat"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Burnt_pine_forest_at_Mount_Macedon_after_the_1983_Ash_Wednesday_bushfires.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Burnt_pine_forest_at_Mount_Macedon_after_the_1983_Ash_Wednesday_bushfires.jpg/1280px-Burnt_pine_forest_at_Mount_Macedon_after_the_1983_Ash_Wednesday_bushfires.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Burnt_pine_forest_at_Mount_Macedon_after_the_1983_Ash_Wednesday_bushfires.jpg",
+      "title": "File:Burnt pine forest at Mount Macedon after the 1983 Ash Wednesday bushfires.jpg",
+      "dateLabel": "1983년 이후",
+      "credit": "Sydney Oats / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1983년 성재일 산불 이후 마운트 마세던의 탄 숲",
+      "verified": true
+    },
+    "whyThisDaySky": "1983년 2월 16일, 호주 남동부에 시속 110km의 뜨거운 바람이 불며 180건 넘는 산불이 번졌다. 75명이 숨졌다."
+  },
+  {
+    "id": "world-southern-cross-antarctic-1900",
+    "slug": "southern-cross-antarctic-1900",
+    "mmdd": "02-16",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 2월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사우던 크로스호 빙붕 상륙 — 처음 걸어 올라간 남극의 얼음벽",
+    "one_liner": "1900년 2월 16일, 보르크그레빙크 일행이 로스 빙붕 위에 처음으로 올라가 개썰매로 78°50′S까지 나아갔습니다.",
+    "location": {
+      "name": "남극 로스 빙붕 (베일리 만 부근)",
+      "country": "남극",
+      "lat": -78.5,
+      "lng": -164.2
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -11.1,
+      "temp_min_c": -13.0,
+      "temp_max_c": -9.2,
+      "precip_mm": 2.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=-78.5000&longitude=195.8000&time_start=1900-02-16T00:00:00Z&time_end=1900-02-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 2월 16일, 보르크그레빙크가 이끄는 영국 남극 탐험대(사우던 크로스호)가 로스 빙붕(당시 대빙벽) 표면에 처음으로 상륙했다. 세 사람은 개와 썰매를 끌고 빙붕 위를 나아가 남위 78°50′의 최남단 기록을 세웠다. 이 탐험대는 남극 대륙에서 겨울을 처음 난 탐험대이기도 했다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 로스 빙붕 격자는 최저 -13.0°C·최고 -9.2°C, 강수량 2.3mm의 눈 · 추위 날씨로 재분석됩니다. 1900년 2월 16일, 로스해의 차가운 회색 하늘 아래 얼음 절벽 앞에 배가 멈췄다. 세 사람이 개와 썰매를 끌고 사상 처음으로 빙붕 위에 발을 디뎠다.",
+      "significance": "로스 빙붕에 처음 상륙해 빙붕 위 썰매 원정의 문을 연 탐험으로, 남극 탐험 영웅시대의 출발점 중 하나다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Southern Cross Expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Southern_Cross_Expedition"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "antarctic",
+      "1900",
+      "ross-ice-shelf",
+      "exploration",
+      "ice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Camp_and_Hut%2C_Antarctica%2C_Southern_Cross_Expedition%2C_1899.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Camp_and_Hut%2C_Antarctica%2C_Southern_Cross_Expedition%2C_1899.jpg/1280px-Camp_and_Hut%2C_Antarctica%2C_Southern_Cross_Expedition%2C_1899.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_and_Hut,_Antarctica,_Southern_Cross_Expedition,_1899.jpg",
+      "title": "File:Camp and Hut, Antarctica, Southern Cross Expedition, 1899.jpg",
+      "dateLabel": "1899년",
+      "credit": "William Colbeck [attributed] / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1899년 사우던 크로스 탐험대의 남극 캠프",
+      "verified": true
+    },
+    "whyThisDaySky": "1900년 2월 16일, 보르크그레빙크 일행이 로스 빙붕 위에 처음으로 올라가 남위 78°50′까지 걸어갔다."
+  }
+]

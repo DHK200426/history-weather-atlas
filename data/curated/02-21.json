@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-nixon-china-1972",
+    "slug": "nixon-china-1972",
+    "mmdd": "02-21",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 2월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "닉슨의 베이징 도착 — 23년 만의 악수",
+    "one_liner": "1972년 2월 21일, 미국 대통령 리처드 닉슨이 베이징에 도착해 마오쩌둥과 만나고 미·중 관계의 문을 열었습니다.",
+    "location": {
+      "name": "중국 베이징 서우두 공항",
+      "country": "중국",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -3.6,
+      "temp_min_c": -8.9,
+      "temp_max_c": 3.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.6,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9000&longitude=116.4000&start_date=1972-02-21&end_date=1972-02-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 2월 21일, 미국 대통령으로서는 처음으로 리처드 닉슨이 베이징에 도착했다. 공항에서 저우언라이 총리가 그를 맞이했고, 오후에는 마오쩌둥과 만났다. 2월 28일까지 이어진 방문에서 양국은 상하이 공동성명을 발표하며 국교 정상화의 길을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 서우두 공항 격자는 흐림(WMO 3)에 최저 -8.9°C·최고 3.4°C(일평균 -3.6°C)였고, 강수량 0.0mm, 최대 풍속 11.6km/h였습니다. 베이징 서우두 공항의 겨울 하늘 아래, 미국 대통령의 전용기가 내려앉았다. 공항 활주로에 내린 두 사람이 마주 악수하며 23년의 단절을 끝냈다.",
+      "significance": "미·중 대립이 완화되고 아시아의 냉전 구도가 바뀌는 전환점이 된 방문이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1972 visit by Richard Nixon to China (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1972_visit_by_Richard_Nixon_to_China"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "nixon",
+      "china",
+      "1972",
+      "cold-war",
+      "beijing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Nixons_exit_AFO_in_China_1972.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Nixons_exit_AFO_in_China_1972.jpg/1280px-Nixons_exit_AFO_in_China_1972.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nixons_exit_AFO_in_China_1972.jpg",
+      "title": "File:Nixons exit AFO in China 1972.jpg",
+      "dateLabel": "1972-02-21 (확정)",
+      "credit": "Ollie Atkins, White House Photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 2월 21일, 베이징에 도착한 닉슨 부부와 수행원",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 2월 21일, 베이징의 겨울 하늘 아래에 미국 대통령의 전용기가 내려앉아 23년 만의 미·중 접촉이 시작됐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 30분경 (CST)"
+  },
+  {
+    "id": "world-fossett-balloon-1995",
+    "slug": "fossett-balloon-1995",
+    "mmdd": "02-21",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 2월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포셋의 태평양 무착륙 횡단 — 혼자 탄 풍선으로",
+    "one_liner": "1995년 2월 21일, 스티브 포셋이 혼자 탄 풍선으로 한국을 떠나 태평양을 건너 캐나다 사스캐처원에 착륙했습니다.",
+    "location": {
+      "name": "캐나다 사스캐처원주 리더",
+      "country": "캐나다",
+      "lat": 50.87,
+      "lng": -109.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 5.9,
+      "temp_min_c": -1.1,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 33.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8700&longitude=-109.5500&start_date=1995-02-21&end_date=1995-02-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 2월 21일, 미국의 모험가 스티브 포셋이 혼자 탄 풍선으로 한국에서 출발해 태평양을 건너 캐나다 사스캐처원주 리더에 착륙했다. 그는 풍선 하나로 태평양을 단독 횡단한 첫 사람이 됐다. 이후 2002년에는 비행기로 세계 최초의 단독 무착륙 세계 일주에도 성공했다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 사스캐처원주 리더 격자는 이슬비(WMO 51)에 최저 -1.1°C·최고 10.0°C(일평균 5.9°C)였고, 강수량 0.4mm, 최대 풍속 33.3km/h였습니다. 태평양 상공의 겨울 바람을 타고 풍선 하나가 북미 대륙에 닿았다. 2월의 캐나다 평원 하늘 아래에 둥근 풍선이 내려앉았다.",
+      "significance": "단독으로 풍선을 타고 태평양을 횡단한 첫 비행으로, 이후 세계 일주 비행 성공의 밑거름이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Steve Fossett (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Steve_Fossett"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "balloon",
+      "pacific",
+      "1995",
+      "fossett",
+      "saskatchewan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1995년 2월 21일, 스티브 포셋이 혼자 탄 풍선을 몰고 태평양을 건너 캐나다 사스캐처원에 내려앉았다."
+  },
+  {
+    "id": "world-verdun-1916",
+    "slug": "verdun-1916",
+    "mmdd": "02-21",
+    "year": 1916,
+    "solar_year": 1916,
+    "display_date": "1916년 2월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베르됭 전투 개시 — 안개와 폭우가 늦춘 공격",
+    "one_liner": "1916년 2월 21일, 안개와 폭우, 강풍 때문에 열흘 늦춰진 독일군의 공세가 베르됭에서 시작됐습니다.",
+    "location": {
+      "name": "프랑스 베르됭",
+      "country": "프랑스",
+      "lat": 49.208,
+      "lng": 5.422
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 1.1,
+      "temp_min_c": -1.8,
+      "temp_max_c": 4.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1916_TMIN_2m.nc?var=tmin&latitude=49.2080&longitude=5.4220&time_start=1916-02-21T00:00:00Z&time_end=1916-02-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1916년 2월 21일, 독일 제5군이 프랑스 베르됭 북쪽의 요새 방어선을 향해 대규모 포격을 퍼붓고 공격을 시작했다. 공격은 당초 2월 12일로 예정됐지만 안개와 폭우, 강풍 때문에 21일로 미뤄졌다. 이 전투는 12월 18일까지 이어지며 제1차 세계대전에서 가장 긴 전투가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 베르됭 격자는 최저 -1.8°C·최고 4.0°C, 강수량 0.2mm의 쌀쌀함 날씨로 재분석됩니다. 짙은 안개와 폭우, 거센 바람이 독일군의 공격을 2월 12일에서 21일로 미뤘다. 날이 조금 걷힌 21일 아침 7시 15분, 808문의 대포가 일제히 불을 뿜었다.",
+      "significance": "제1차 세계대전의 대표적 소모전으로, 날씨와 지형이 공세의 속도를 좌우한 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Verdun (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Verdun"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "wwi",
+      "verdun",
+      "1916",
+      "france",
+      "weather-delay"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Battle_of_Verdun%2C_February-december_1916_Q69716.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Battle_of_Verdun%2C_February-december_1916_Q69716.jpg/1280px-The_Battle_of_Verdun%2C_February-december_1916_Q69716.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Verdun,_February-december_1916_Q69716.jpg",
+      "title": "File:The Battle of Verdun, February-december 1916 Q69716.jpg",
+      "dateLabel": "1916년",
+      "credit": "French official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1916년 베르됭 전투",
+      "verified": true
+    },
+    "whyThisDaySky": "1916년 2월 21일, 안개와 폭우, 강풍 때문에 열흘 미뤄진 베르됭 공세가 시작됐다. 808문의 대포가 아침을 깨웠다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 7시 15분 (CET)"
+  }
+]

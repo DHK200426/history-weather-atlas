@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-blizzard-1978",
+    "slug": "northeastern-blizzard-1978",
+    "mmdd": "02-06",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 2월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1978년 뉴잉글랜드 대블리자드 — '78년의 눈보라",
+    "one_liner": "1978년 2월 6일, 보스턴과 뉴잉글랜드를 덮친 대블리자드로 시속 100km 바람과 함께 눈이 쏟아졌습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -3.7,
+      "temp_min_c": -9.9,
+      "temp_max_c": 1.1,
+      "precip_mm": 30.2,
+      "wind_kmh_max": 55.8,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3600&longitude=-71.0600&start_date=1978-02-06&end_date=1978-02-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 2월 6일 아침부터 7일 밤까지 뉴잉글랜드와 뉴저지, 펜실베이니아, 뉴욕을 덮친 노어이스터가 기록적인 눈을 뿌렸다. 보스턴 남부와 로드아일랜드에서는 눈이 시간당 10cm 넘게 내려 도로가 모두 막혔고, 해안에는 만조와 겹쳐 높은 물결이 밀려왔다. 수천 명이 고립되고 100명 가까이 숨진 것으로 집계됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 보스턴 격자는 눈(WMO 75)에 최저 -9.9°C·최고 1.1°C(일평균 -3.7°C)였고, 강수량 30.2mm, 최대 풍속 55.8km/h였습니다. 2월 6일 아침, 뉴잉글랜드의 하늘에서 눈이 쏟아지기 시작했다. 천둥번개까지 동반한 눈보라가 시속 100km가 넘는 바람에 실려 도시를 묻었다.",
+      "significance": "미국 북동부 겨울 폭풍의 기준점이 된 대블리자드로, 이후 기상 예보와 제설 체계가 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Northeastern United States blizzard of 1978 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Northeastern_United_States_blizzard_of_1978"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "boston",
+      "1978",
+      "new-england",
+      "nor-easter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Car_in_snow_bank_after_blizzard_%2816348256856%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Car_in_snow_bank_after_blizzard_%2816348256856%29.jpg/1280px-Car_in_snow_bank_after_blizzard_%2816348256856%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Car_in_snow_bank_after_blizzard_(16348256856).jpg",
+      "title": "File:Car in snow bank after blizzard (16348256856).jpg",
+      "dateLabel": "1978년 2월 (확정)",
+      "credit": "City of Boston Archives from West Roxbury, United States / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1978년 2월, 눈더미에 파묻힌 보스턴의 차량",
+      "verified": true
+    },
+    "whyThisDaySky": "1978년 2월 6일, 대서양의 찬 공기와 따뜻한 바다가 만든 눈보라가 보스턴과 뉴잉글랜드를 덮쳤다."
+  },
+  {
+    "id": "world-munich-air-disaster-1958",
+    "slug": "munich-air-disaster-1958",
+    "mmdd": "02-06",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 2월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뮌헨의 눈 — 맨체스터 유나이티드의 비극",
+    "one_liner": "1958년 2월 6일, 눈이 진창이 된 뮌헨 공항 활주로에서 이륙하던 비행기가 추락해 23명이 숨졌습니다.",
+    "location": {
+      "name": "독일 뮌헨리엠 공항",
+      "country": "독일",
+      "lat": 48.126,
+      "lng": 11.678
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": 1.3,
+      "temp_min_c": -1.9,
+      "temp_max_c": 3.8,
+      "precip_mm": 23.8,
+      "wind_kmh_max": 32.1,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1260&longitude=11.6780&start_date=1958-02-06&end_date=1958-02-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 2월 6일, UEFA 챔피언스컵 원정을 마치고 돌아가던 맨체스터 유나이티드의 비행기가 뮌헨-리엠 공항에서 세 번째 이륙을 시도하다 추락했다. 그사이 눈이 내려 활주로 끝에 진창이 생겼고, 비행기는 속도를 잃고 활주로 끝 담장과 집을 들이받았다. 선수 8명을 포함해 23명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 뮌헨리엠 공항 격자는 눈(WMO 75)에 최저 -1.9°C·최고 3.8°C(일평균 1.3°C)였고, 강수량 23.8mm, 최대 풍속 32.1km/h였습니다. 뮌헨의 하늘에서 눈이 내리며 활주로 끝에 슬러시가 생겼다. 영하의 진창을 밟은 비행기는 치솟지 못하고 활주로를 벗어나 부서졌다.",
+      "significance": "당대 최고의 팀이라 불리던 '부스비 베이비스'의 세대가 한순간에 무너진 항공 참사이자, 축구사 최대의 비극으로 남아 있다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Munich air disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Munich_air_disaster"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "aviation",
+      "munich",
+      "1958",
+      "football",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Munich_air_crash_site.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Munich_air_crash_site.JPG/1280px-Munich_air_crash_site.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Munich_air_crash_site.JPG",
+      "title": "File:Munich air crash site.JPG",
+      "dateLabel": "2008-02-08 (확정)",
+      "credit": "Ian Thatcher / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "뮌헨 공항 참사 현장에 세워진 안내 표지 (2008년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 2월 6일, 눈이 내려 진창이 된 뮌헨 활주로에서 이륙하던 비행기가 추락했다. 맨체스터 유나이티드 선수들이 그 안에 있었다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3시경 (CET)"
+  },
+  {
+    "id": "world-falcon-heavy-2018",
+    "slug": "falcon-heavy-2018",
+    "mmdd": "02-06",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 2월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "팰컨 헤비 첫 발사 — 테슬라 로드스터를 태우고",
+    "one_liner": "2018년 2월 6일, 스페이스X의 대형 로켓 팰컨 헤비가 케네디 우주센터에서 첫 비행에 성공했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터 39A 발사대",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.1,
+      "temp_min_c": 15.9,
+      "temp_max_c": 22.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.3,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2018-02-06&end_date=2018-02-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 2월 6일, 스페이스X의 팰컨 헤비가 케네디 우주센터의 39A 발사대에서 첫 발사를 했다. 자사 창업자의 테슬라 로드스터를 시험 탑재체로 실어 화성 궤도로 보내는 장면이 전 세계에 생중계됐고, 두 측면 부스터가 동시에 지상으로 귀환해 착륙했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 39A 발사대 격자는 흐림(WMO 3)에 최저 15.9°C·최고 22.0°C(일평균 19.1°C)였고, 강수량 0.0mm, 최대 풍속 17.3km/h였습니다. 플로리다의 겨울 오후 하늘로 세 갈래의 불꽃이 솟구쳤다. 두 개의 부스터가 나란히 하늘로 돌아와 나란히 땅에 내려앉았다.",
+      "significance": "민간 기업이 개발한 대형 재사용 로켓의 첫 비행으로, 성공적인 병렬 부스터 회수까지 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Falcon Heavy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "spacex",
+      "falcon-heavy",
+      "2018",
+      "rocket",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2018년 2월 6일, 케네디 우주센터의 하늘로 팰컨 헤비가 떠올랐다. 그 머리에는 붉은 테슬라 자동차가 실려 있었다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3시 45분 (EST)"
+  }
+]

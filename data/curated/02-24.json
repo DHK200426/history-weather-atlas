@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-jeongchuk-haseong-1637",
+    "slug": "jeongchuk-haseong-1637",
+    "mmdd": "02-24",
+    "year": 1637,
+    "solar_year": 1637,
+    "display_date": "1637년 2월 24일 (음력 1월 30일)",
+    "calendar_type": "lunar",
+    "calendar_note": "인조실록 기록은 인조 15년 음력 1월 30일이며, 이를 양력 1637년 2월 24일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "정축하성 — 삼전도의 하늘 아래 무릎 꿇다",
+    "one_liner": "1637년 2월 24일, 혹한에 시달린 남한산성의 문이 열리고 인조가 삼전도에서 청 태종에게 항복했습니다.",
+    "location": {
+      "name": "한양 삼전도 (지금의 서울 송파)",
+      "country": "조선",
+      "lat": 37.511,
+      "lng": 127.102
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "혹한",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "인조실록 당시 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "時, 風氣甚寒, 城上軍卒, 有凍死者。 (인조실록 15년 1월 14일) … 日晡後, 始令還都。 (인조실록 15년 1월 30일)",
+      "hanja_seal": "寒",
+      "source_name": "국사편찬위원회 조선왕조실록 (인조실록 15년 1월 30일)",
+      "source_url": "https://sillok.history.go.kr/id/kpa_11501030_002"
+    },
+    "editorial": {
+      "summary": "1637년 2월 24일(음력 1월 30일), 남한산성에서 46일간 버티던 인조가 서문을 나와 한강 삼전도의 청군 진영으로 향했다. 인조는 남색 옷 차림으로 청 태종 앞에서 세 번 절하고 아홉 번 머리를 조아리는 삼배구고두례를 행했다. 이날 항복으로 병자호란은 끝났고, 인조는 해질 무렵에야 서울로 돌아올 수 있었다.",
+      "weather_context": "1637년 2월 24일, 삼전도의 차가운 겨울 하늘 아래에서 인조가 청 태종 앞에 무릎을 꿇었다. 인조실록은 포위 기간 중 '날씨가 매우 추워 성 위 군졸 가운데 얼어 죽은 자가 있었다'고 적었고, 그날 인조는 해질 무렵에야 도성으로 돌아가 허락됐다.",
+      "significance": "병자호란을 끝내고 조선이 청에 신하의 예를 맺게 된 날로, '삼전도의 굴욕'이라 불린다.",
+      "sources": [
+        {
+          "title": "위키백과 — 정축하성 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%B6%95%ED%95%98%EC%84%B1"
+        },
+        {
+          "title": "조선왕조실록 — 인조실록 15년 1월 30일 (삼전도에서 삼배구고두례를 행하다)",
+          "url": "https://sillok.history.go.kr/id/kpa_11501030_002"
+        },
+        {
+          "title": "조선왕조실록 — 인조실록 15년 1월 14일 (얼어 죽은 군졸이 나오다)",
+          "url": "https://sillok.history.go.kr/id/kpa_11501014_002"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "byeongja-horan",
+      "1637",
+      "surrender",
+      "samjeondo",
+      "joseon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1637년 2월 24일, 혹한에 시달리던 남한산성의 문이 열렸다. 인조는 한강 삼전도의 하늘 아래에서 청 태종에게 세 번 절하고 아홉 번 머리를 조아렸다.",
+    "time_of_day": "dusk",
+    "local_time_label": "해질 무렵 (酉時)"
+  },
+  {
+    "id": "world-battle-of-la-1942",
+    "slug": "battle-of-la-1942",
+    "mmdd": "02-24",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 2월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로스앤젤레스 대공습 — 밤하늘을 채운 탐조등",
+    "one_liner": "1942년 2월 24일 밤, 로스앤젤레스 밤하늘에 대공포가 불을 뿜으며 수시간 동안 포화가 이어졌습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 8.9,
+      "temp_min_c": 2.1,
+      "temp_max_c": 16.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0500&longitude=-118.2400&start_date=1942-02-24&end_date=1942-02-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 2월 24일 늦은 밤부터 25일 새벽까지, 로스앤젤레스 상공에 미확인 비행체가 있다는 경보가 내려지며 대공포와 탐조등이 밤하늘을 수색했다. 미 육군은 포화를 퍼부었지만 확인된 일본 항공기는 없었고, 포탄 파편으로 민간인 5명이 숨졌다. 이 사건은 '로스앤젤레스 대공습'으로 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 로스앤젤레스 격자는 구름 조금(WMO 2)에 최저 2.1°C·최고 16.3°C(일평균 8.9°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다. 1942년 2월 24일 밤, 로스앤젤레스의 밤하늘에 탐조등이 부챗살처럼 뻗어 나갔다. 대공포의 불꽃과 검은 연기가 검푸른 하늘을 가득 채웠다.",
+      "significance": "진주만 공격 직후의 전시 공포를 보여준 대표적 오인 사건으로, 오늘날까지 여러 해석을 낳고 있다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Los Angeles (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wwii",
+      "los-angeles",
+      "1942",
+      "night-sky",
+      "air-raid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Battle_of_Los_Angeles%2C_1942.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Battle_of_Los_Angeles%2C_1942.jpg/1280px-Battle_of_Los_Angeles%2C_1942.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Los_Angeles,_1942.jpg",
+      "title": "File:Battle of Los Angeles, 1942.jpg",
+      "dateLabel": "1942-02 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 2월 로스앤젤레스 대공습 당시의 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 2월 24일 밤, 로스앤젤레스의 하늘에 탐조등이 켜지고 대공포가 불을 뿜었다. 적기는 없었지만 포탄 파편이 민간인을 덮쳤다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-sts-133-2011",
+    "slug": "sts-133-2011",
+    "mmdd": "02-24",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 2월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-133 발사 — 디스커버리호의 마지막 비행",
+    "one_liner": "2011년 2월 24일, 우주왕복선 디스커버리호가 39번째이자 마지막 임무를 위해 케네디 우주센터를 떠났습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.1,
+      "temp_min_c": 20.0,
+      "temp_max_c": 22.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.6,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2011-02-24&end_date=2011-02-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 2월 24일, 우주왕복선 디스커버리호가 케네디 우주센터에서 발사돼 39번째이자 마지막 임무인 STS-133을 시작했다. 이 임무에서 디스커버리호는 국제우주정거장에 화물과 실험 장비를 전달하고 귀환했다. 디스커버리호는 이후 2012년 스미스소니언 국립항공우주박물관에 전시됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 20.0°C·최고 22.5°C(일평균 21.1°C)였고, 강수량 0.0mm, 최대 풍속 20.6km/h였습니다. 2011년 2월 24일 오후, 플로리다의 겨울 하늘로 디스커버리호가 마지막으로 떠올랐다. 27년간 39번 우주를 오간 셔틀의 마지막 발사였다.",
+      "significance": "미국 우주왕복선 시대의 종막 중 하나로, 디스커버리호는 27년간 39회 비행하며 허블 우주망원경과 국제우주정거장을 오갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-133 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-133"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "discovery",
+      "2011",
+      "sts-133",
+      "final-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NASA_Directors_view_STS-133_Launch_%28KSC-2011-1674%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/NASA_Directors_view_STS-133_Launch_%28KSC-2011-1674%29.jpg/1280px-NASA_Directors_view_STS-133_Launch_%28KSC-2011-1674%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NASA_Directors_view_STS-133_Launch_(KSC-2011-1674).jpg",
+      "title": "File:NASA Directors view STS-133 Launch (KSC-2011-1674).jpg",
+      "dateLabel": "2011-02-24 (확정)",
+      "credit": "Kim Shiflett / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2011년 2월 24일, STS-133 발사를 지켜보는 NASA 간부들",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 2월 24일, 케네디 우주센터의 오후 하늘로 디스커버리호가 27년의 마지막 비행을 위해 떠올랐다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시 53분 (EST)"
+  }
+]

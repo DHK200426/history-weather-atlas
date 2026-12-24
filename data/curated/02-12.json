@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-sikhote-alin-meteorite-1947",
+    "slug": "sikhote-alin-meteorite-1947",
+    "mmdd": "02-12",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 2월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시호테알린 유성우 — 하늘에서 쏟아진 23톤의 철",
+    "one_liner": "1947년 2월 12일 오전, 러시아 극동 시호테알린 산맥 위에서 해보다 밝은 불덩이가 터져 수십 톤의 철 운석이 쏟아졌습니다.",
+    "location": {
+      "name": "러시아 시호테알린 산맥",
+      "country": "소련 (러시아)",
+      "lat": 46.16,
+      "lng": 134.653
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -25.2,
+      "temp_min_c": -33.6,
+      "temp_max_c": -16.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.1,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.1600&longitude=134.6530&start_date=1947-02-12&end_date=1947-02-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 2월 12일 오전 10시 30분경, 소련 극동 시호테알린 산맥 상공에서 해보다 밝은 불덩이가 폭발했다. 약 23톤의 철 운석 파편이 대기권을 뚫고 지표에 쏟아져 여러 개의 크레이터를 만들었고, 목격된 철 운석 낙하로는 역사상 가장 규모가 큰 사건으로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 러시아 시호테알린 산맥 격자는 구름 조금(WMO 2)에 최저 -33.6°C·최고 -16.8°C(일평균 -25.2°C)였고, 강수량 0.0mm, 최대 풍속 8.1km/h였습니다. 맑고 추운 겨울 오전의 하늘에서 태양보다 밝은 섬광이 번쩍였다. 곧이어 굉음과 함께 철 조각들이 산림 위로 쏟아져 내렸다.",
+      "significance": "목격되고 수집된 철 운석 낙하 중 가장 규모가 큰 사례로, 운석학과 유성체 연구의 중요한 자료가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sikhote-Alin meteorite (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sikhote-Alin_meteorite"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "meteorite",
+      "russia",
+      "1947",
+      "sky",
+      "sikhote-alin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sikhote_Alin_meteorite%2C_oriented.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Sikhote_Alin_meteorite%2C_oriented.jpg/1280px-Sikhote_Alin_meteorite%2C_oriented.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sikhote_Alin_meteorite,_oriented.jpg",
+      "title": "File:Sikhote Alin meteorite, oriented.jpg",
+      "dateLabel": "1947년 이후",
+      "credit": "Jon Taylor / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "시호테알린 철운석 조각",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 2월 12일 오전, 시호테알린 하늘에서 해보다 밝은 불덩이가 터지며 23톤의 철이 땅으로 쏟아졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시 30분경 (현지 시각)"
+  },
+  {
+    "id": "world-tornado-outbreak-1945",
+    "slug": "tornado-outbreak-1945",
+    "mmdd": "02-12",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 2월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1945년 2월 토네이도 — 겨울 남부를 덮친 회오리",
+    "one_liner": "1945년 2월 12일, 미시시피와 앨라배마를 덮친 토네이도로 45명이 숨지고 400명 넘게 다쳤습니다.",
+    "location": {
+      "name": "미국 미시시피주 메리디언",
+      "country": "미국",
+      "lat": 32.36,
+      "lng": -88.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 13.1,
+      "temp_min_c": 7.7,
+      "temp_max_c": 16.9,
+      "precip_mm": 32.1,
+      "wind_kmh_max": 21.0,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.3600&longitude=-88.7000&start_date=1945-02-12&end_date=1945-02-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 2월 12일, 미국 남동부에서 토네이도가 잇달아 발생해 미시시피주 메리디언과 앨라배마주 몽고메리 등지를 덮쳤다. 이 날의 토네이도로 45명이 숨지고 427명이 다쳤으며, 몽고메리 시내에 큰 피해를 준 토네이도를 포함해 겨울철에 드물 만큼 강력한 회오리가 나타났다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미시시피주 메리디언 격자는 비(WMO 63)에 최저 7.7°C·최고 16.9°C(일평균 13.1°C)였고, 강수량 32.1mm, 최대 풍속 21.0km/h였습니다. 겨울의 미시시피 하늘에 남쪽에서 올라온 따뜻한 공기가 불안정한 구름을 만들었다. 회오리들이 하늘에서 내려와 마을과 거리를 갈랐다.",
+      "significance": "겨울철 남부에서도 대형 토네이도가 발생할 수 있음을 보여준 사례로, 20세기 미국 토네이도 기록에 남아 있다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of February 12, 1945 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_February_12,_1945"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "mississippi",
+      "alabama",
+      "1945",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1945년 2월 12일, 겨울 하늘에서 내려온 토네이도가 미시시피와 앨라배마를 덮쳤다. 45명이 숨졌다."
+  },
+  {
+    "id": "world-venera-1-1961",
+    "slug": "venera-1-1961",
+    "mmdd": "02-12",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 2월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베네라 1호 발사 — 금성을 향한 첫 행성 간 비행",
+    "one_liner": "1961년 2월 12일, 소련의 베네라 1호가 바이코누르에서 발사돼 인류 첫 행성 간 비행에 나섰습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": -7.2,
+      "temp_min_c": -12.6,
+      "temp_max_c": 0.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1961-02-12&end_date=1961-02-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 2월 12일 0시 34분(그리니치 표준시), 소련의 베네라 1호가 바이코누르에서 몰니야 로켓으로 발사됐다. 금성으로 향하던 이 탐사선은 5월 19일 금성을 10만km 거리에서 스쳐 지나갔지만, 그 전에 교신이 끊겨 자료를 보내지 못했다. 그래도 인류 최초의 행성 간 비행을 이룬 우주선으로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 구름 조금(WMO 1)에 최저 -12.6°C·최고 0.2°C(일평균 -7.2°C)였고, 강수량 0.0mm, 최대 풍속 18.9km/h였습니다. 맑고 푸른 겨울 하늘로 베네라 1호를 실은 로켓이 솟구쳤다. 지구를 떠난 우주선은 금성을 향해 3개월이 넘는 항해를 시작했다.",
+      "significance": "인류 최초로 다른 행성 궤도로 향한 탐사선으로, 행성 탐사 시대의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Venera 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Venera_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "space",
+      "venera",
+      "1961",
+      "venus",
+      "baikonur"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Venera_1_%28a%29_%28Memorial_Museum_of_Astronautics%29.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Venera_1_%28a%29_%28Memorial_Museum_of_Astronautics%29.JPG/1280px-Venera_1_%28a%29_%28Memorial_Museum_of_Astronautics%29.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Venera_1_(a)_(Memorial_Museum_of_Astronautics).JPG",
+      "title": "File:Venera 1 (a) (Memorial Museum of Astronautics).JPG",
+      "dateLabel": "1960년대 (추정)",
+      "credit": "Armael / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "우주비행 기념박물관에 전시된 베네라 1호 모형",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 2월 12일, 바이코누르의 맑고 푸른 겨울 하늘을 베네라 1호가 떠올라 인류 첫 행성 간 항해를 시작했다.",
+    "time_of_day": "dawn",
+    "local_time_label": "오전 0시 34분 (UTC)"
+  }
+]

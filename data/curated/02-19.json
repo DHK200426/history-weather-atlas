@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-huaynaputina-1600",
+    "slug": "huaynaputina-1600",
+    "mmdd": "02-19",
+    "year": 1600,
+    "solar_year": 1600,
+    "display_date": "1600년 2월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우아이나푸티나 분화 — 남미를 덮은 1600년의 화산 겨울",
+    "one_liner": "1600년 2월 19일, 페루의 우아이나푸티나 화산이 남미 역사상 최대 규모로 분화해 하늘을 재로 덮고 지구 기후를 흔들었습니다.",
+    "location": {
+      "name": "페루 남부 우아이나푸티나 화산",
+      "country": "페루",
+      "lat": -16.616,
+      "lng": -70.85
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "overcast",
+      "label": "화산재 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1600년 분화 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "Huaynaputina has erupted several times during the Holocene, including on 19 February 1600 – the largest recorded eruption ever witnessed in South America ... The eruption had a significant impact on Earth's climate, causing a volcanic winter.",
+      "hanja_seal": "灰",
+      "source_name": "역사 기록 (Wikipedia — Huaynaputina)",
+      "source_url": "https://en.wikipedia.org/wiki/Huaynaputina"
+    },
+    "editorial": {
+      "summary": "1600년 2월 19일, 페루 남부의 우아이나푸티나 화산이 남아메리카에서 기록된 가장 큰 분화(VEI 6)를 시작했다. 분화는 3월까지 이어지며 주변 지역을 화산재로 덮었고, 대기로 퍼진 재와 가스는 북반구 기온을 떨어뜨려 '화산 겨울'을 만들었다. 기후 이상은 17세기 소빙하기의 시작에 영향을 준 것으로도 여겨진다.",
+      "weather_context": "1600년 2월 19일, 페루 남부 우아이나푸티나 화산이 남미 역사상 가장 큰 분화를 시작했다. 화산재는 하늘을 덮고 안데스에 내려앉았으며, 대기로 퍼진 재가 북반구 기온을 끌어내려 '화산 겨울'을 만들었다.",
+      "significance": "남미 역사상 최대의 화산 분화로, 대규모 분화가 지역을 넘어 세계 기후와 사회에 미치는 영향을 보여주는 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Huaynaputina (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Huaynaputina"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "volcano",
+      "peru",
+      "1600",
+      "ash",
+      "volcanic-winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1600년 2월 19일, 페루의 우아이나푸티나 화산이 폭발해 하늘을 재로 덮었다. 그 재는 몇 달 뒤 지구의 기온까지 끌어내렸다."
+  },
+  {
+    "id": "world-iwo-jima-1945",
+    "slug": "iwo-jima-1945",
+    "mmdd": "02-19",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 2월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이오지마 상륙 — 2월의 화산섬",
+    "one_liner": "1945년 2월 19일, 미 해병대가 일본 이오지마섬에 상륙해 5주에 걸친 격전을 시작했습니다.",
+    "location": {
+      "name": "일본 이오지마 (硫黄島)",
+      "country": "일본",
+      "lat": 24.78,
+      "lng": 141.32
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 17.5,
+      "temp_min_c": 17.0,
+      "temp_max_c": 18.2,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.7800&longitude=141.3200&start_date=1945-02-19&end_date=1945-02-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 2월 19일, 미 해병대가 태평양의 작은 화산섬 이오지마에 상륙했다. 상륙 초기에는 거의 저항이 없었지만, 섬 안쪽의 동굴과 지하 진지에 숨어 있던 일본군과의 전투가 본격화되며 3월 26일까지 5주간의 격전이 벌어졌다. 이 섬은 전투기와 폭격기의 이착륙 기지로 쓰였다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 이오지마 격자는 이슬비(WMO 53)에 최저 17.0°C·최고 18.2°C(일평균 17.5°C)였고, 강수량 1.2mm, 최대 풍속 20.9km/h였습니다. 2월의 태평양 하늘 아래, 화산재와 검은 모래가 덮인 섬 앞바다에 상륙정들이 몰려들었다. 수평선 너머 연기 기둥이 하늘을 가르며 상륙이 시작됐다.",
+      "significance": "태평양 전쟁 후반의 대표적 상륙전으로, 섬을 빼앗은 뒤 군사 기지로 활용됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Iwo Jima (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "wwii",
+      "iwo-jima",
+      "1945",
+      "pacific",
+      "landing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Iwo_Jima_landing_color_USN.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Iwo_Jima_landing_color_USN.jpg/1280px-Iwo_Jima_landing_color_USN.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Iwo_Jima_landing_color_USN.jpg",
+      "title": "File:Iwo Jima landing color USN.jpg",
+      "dateLabel": "1945년 2월 (확정)",
+      "credit": "Original 35mm Kodachrome transparency, photographed by Lieutenant Howard W. Whalen, USNR, Boat Group Commander, USS Sanborn (APA-193). / Wik",
+      "license": "Public Domain",
+      "captionKo": "1945년 2월, 이오지마 상륙",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 2월 19일, 이오지마의 겨울 하늘 아래로 미 해병대의 상륙정들이 밀려 들어왔다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시경 (현지 시각)"
+  },
+  {
+    "id": "world-enigma-outbreak-1884",
+    "slug": "enigma-outbreak-1884",
+    "mmdd": "02-19",
+    "year": 1884,
+    "solar_year": 1884,
+    "display_date": "1884년 2월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1884년 이니그마 토네이도 — 기록이 흐린 2월의 대재해",
+    "one_liner": "1884년 2월 19일, 미국 남동부에서 대규모 토네이도가 발생해 420명 넘게 숨지고 수백 명이 다쳤습니다.",
+    "location": {
+      "name": "미국 조지아주 메이컨",
+      "country": "미국",
+      "lat": 32.84,
+      "lng": -83.63
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 17.7,
+      "temp_min_c": 12.5,
+      "temp_max_c": 22.9,
+      "precip_mm": 3.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1884_TMIN_2m.nc?var=tmin&latitude=32.8400&longitude=276.3700&time_start=1884-02-19T00:00:00Z&time_end=1884-02-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1884년 2월 19일부터 20일까지 미국 남동부에서 대규모 토네이도가 잇달아 발생했다. 정확한 회오리 수와 사망자 파악이 어려워 '이니그마(enigma) 폭발'이라는 별칭이 붙었지만, 기록을 종합하면 420명 넘게 숨지고 수백 명이 다쳤으며 앨라배마와 조지아, 캐롤라이나가 가장 큰 피해를 입었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 조지아주 메이컨 격자는 최저 12.5°C·최고 22.9°C, 강수량 3.7mm의 비 날씨로 재분석됩니다. 2월의 남동부 하늘에 뇌우가 연이어 발달하며 수십 개의 회오리가 내려왔다. 숫자를 세기 어려울 만큼 많은 토네이도가 하룻밤 사이에 마을들을 휩쓸었다.",
+      "significance": "19세기 미국 토네이도 역사상 가장 많은 인명을 앗아간 사바나로 기록되며, 정확한 기록의 중요성을 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Enigma tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Enigma_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "usa",
+      "1884",
+      "southeast",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Newnan_Tornado_Damage_1884.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Newnan_Tornado_Damage_1884.png/1280px-Newnan_Tornado_Damage_1884.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Newnan_Tornado_Damage_1884.png",
+      "title": "File:Newnan Tornado Damage 1884.png",
+      "dateLabel": "1884년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1884년 뉴넌 토네이도 피해",
+      "verified": true
+    },
+    "whyThisDaySky": "1884년 2월 19일, 미국 남동부의 겨울 하늘에서 대규모 토네이도가 발생해 420명 넘게 숨졌다."
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-beijing-winter-olympics-2022",
+    "slug": "beijing-winter-olympics-2022",
+    "mmdd": "02-04",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 2월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베이징 동계올림픽 개막 — 입춘에 열린 겨울 축제",
+    "one_liner": "2022년 2월 4일, 베이징 국가체육장에서 입춘에 맞춰 제24회 동계올림픽 개막식이 열렸습니다.",
+    "location": {
+      "name": "중국 베이징 국가체육장 (새둥지)",
+      "country": "중국",
+      "lat": 39.9917,
+      "lng": 116.3906
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -4.8,
+      "temp_min_c": -7.7,
+      "temp_max_c": 0.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9917&longitude=116.3906&start_date=2022-02-04&end_date=2022-02-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 2월 4일 저녁, 베이징 국가체육장(새둥지)에서 2022 베이징 동계올림픽 개막식이 열렸다. 개막일은 중국 24절기의 첫 절기인 입춘이었고, 식전 공연은 봄의 도래를 주제로 꾸며졌다. 베이징은 2008년 하계올림픽에 이어 하계·동계 올림픽을 모두 치른 첫 도시가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 국가체육장 격자는 맑음(WMO 0)에 최저 -7.7°C·최고 0.5°C(일평균 -4.8°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다. 입춘 저녁의 베이징 하늘 아래, 새둥지의 불빛과 불꽃이 차가운 겨울 공기를 밝혔다. 눈 대신 불꽃이 겨울 축제의 시작을 알렸다.",
+      "significance": "코로나19 대유행 속에서 열린 대회로, 베이징은 최초의 '쌍올림픽 도시'가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2022 Winter Olympics opening ceremony (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2022_Winter_Olympics_opening_ceremony"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "olympics",
+      "beijing",
+      "2022",
+      "opening-ceremony",
+      "lichun"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2022년 2월 4일 입춘 저녁, 베이징의 겨울 하늘 아래에서 동계올림픽의 불꽃이 피어올랐다.",
+    "time_of_day": "night",
+    "local_time_label": "저녁 8시 (CST)"
+  },
+  {
+    "id": "world-lunar-orbiter-3-1967",
+    "slug": "lunar-orbiter-3-1967",
+    "mmdd": "02-04",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 2월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루나 오비터 3호 발사 — 착륙 후보지를 찍다",
+    "one_liner": "1967년 2월 4일, NASA의 루나 오비터 3호가 발사돼 아폴로 착륙 후보지를 촬영하기 시작했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.7,
+      "temp_min_c": 13.3,
+      "temp_max_c": 19.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.5,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1967-02-04&end_date=1967-02-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 2월 4일, NASA의 무인 달 탐사선 루나 오비터 3호가 케이프커내버럴에서 발사됐다. 이 탐사선은 서베이어와 아폴로 유인 착륙선이 내릴 안전한 착륙 후보지를 확인하기 위해 달 표면을 촬영했고, 이후 달 궤도에서 임무를 마쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 13.3°C·최고 19.1°C(일평균 17.7°C)였고, 강수량 0.0mm, 최대 풍속 22.5km/h였습니다. 플로리다의 겨울 하늘을 로켓이 떠올라 달을 향했다. 몇 달 뒤 이 탐사선이 보내온 사진들은 인류가 달에 내려설 자리를 고르는 데 쓰였다.",
+      "significance": "아폴로 유인 달 착륙을 위한 지형 확인에 기여한 무인 달 궤도 탐사선이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Lunar Orbiter 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Lunar_Orbiter_3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "nasa",
+      "moon",
+      "1967",
+      "lunar-orbiter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lunar_Orbiter_Spacecraft.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lunar_Orbiter_Spacecraft.jpg/1280px-Lunar_Orbiter_Spacecraft.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lunar_Orbiter_Spacecraft.jpg",
+      "title": "File:Lunar Orbiter Spacecraft.jpg",
+      "dateLabel": "1960년대 (추정)",
+      "credit": "SpaceRef Interactive / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "미국 국립항공우주박물관에 전시된 루나 오비터 탐사선",
+      "verified": true
+    },
+    "whyThisDaySky": "1967년 2월 4일, 케이프커내버럴의 겨울 하늘을 루나 오비터 3호가 떠올라 달의 착륙 후보지를 사진에 담기 시작했다."
+  },
+  {
+    "id": "world-rome-snow-2012",
+    "slug": "rome-snow-2012",
+    "mmdd": "02-04",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 2월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2012년 로마 대설 — 한파가 지중해를 덮다",
+    "one_liner": "2012년 2월 4일, 유럽을 덮친 한파로 로마에 큰 눈이 내려 시내 운전이 거의 불가능해졌습니다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "이탈리아",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -0.5,
+      "temp_min_c": -6.0,
+      "temp_max_c": 1.8,
+      "precip_mm": 16.4,
+      "wind_kmh_max": 19.6,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.9000&longitude=12.5000&start_date=2012-02-04&end_date=2012-02-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 1월 말 유럽을 덮친 강력한 한파가 2월 초까지 이어지며 지중해 연안까지 눈을 몰고 왔다. 2월 4일을 앞두고 로마에도 눈이 내려 시내 운전이 거의 불가능할 정도였고, 시민들은 눈에 덮인 도시를 오가야 했다. 이 한파로 유럽과 북아프리카에서 800명 넘는 사람이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 로마 격자는 눈(WMO 75)에 최저 -6.0°C·최고 1.8°C(일평균 -0.5°C)였고, 강수량 16.4mm, 최대 풍속 19.6km/h였습니다. 지중해의 온화한 겨울 하늘이 회색으로 닫히며 로마에 눈이 쏟아졌다. 오래된 광장과 언덕길이 하얗게 덮이고, 도로는 차를 움직이기 어려울 만큼 미끄워졌다.",
+      "significance": "지중해 연안까지 눈을 몰고 온 2012년 유럽 한파의 대표적 장면으로, 유럽 전역에서 800명 넘는 사망자를 냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Early 2012 European cold wave (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Early_2012_European_cold_wave"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "cold-wave",
+      "europe",
+      "italy",
+      "2012",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2012-02-04_Snow_on_a_tree_in_Rome.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/2012-02-04_Snow_on_a_tree_in_Rome.jpg/1280px-2012-02-04_Snow_on_a_tree_in_Rome.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2012-02-04_Snow_on_a_tree_in_Rome.jpg",
+      "title": "File:2012-02-04 Snow on a tree in Rome.jpg",
+      "dateLabel": "2012-02-04 (확정)",
+      "credit": "Blackcat / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2012년 2월 4일, 눈이 쌓인 로마의 나무",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 2월 4일, 유럽 한파가 지중해까지 밀려와 로마에 큰 눈이 내렸다. 수도 로마의 거리가 눈으로 막혔다."
+  }
+]

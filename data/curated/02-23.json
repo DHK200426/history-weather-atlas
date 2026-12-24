@@ -1,0 +1,211 @@
+[
+  {
+    "id": "world-galtur-avalanche-1999",
+    "slug": "galtur-avalanche-1999",
+    "mmdd": "02-23",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 2월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갈튀르 눈사태 — 알프스 마을을 덮친 50m 눈벽",
+    "one_liner": "1999년 2월 23일 오후, 오스트리아 갈튀르 마을에 높이 50m의 눈사태가 시속 290km로 쏟아져 31명이 숨졌습니다.",
+    "location": {
+      "name": "오스트리아 티롤주 갈튀르",
+      "country": "오스트리아",
+      "lat": 46.968,
+      "lng": 10.188
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -9.6,
+      "temp_min_c": -10.7,
+      "temp_max_c": -8.5,
+      "precip_mm": 23.7,
+      "wind_kmh_max": 8.2,
+      "station_distance_km": 12.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 12.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.9680&longitude=10.1880&start_date=1999-02-23&end_date=1999-02-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 2월 23일 오후 4시경, 오스트리아 티롤주의 산악 마을 갈튀르에 거대한 분설 눈사태가 덮쳤다. 높이 50m, 시속 290km로 쏟아진 눈사태는 차를 뒤집고 건물을 부수며 57명을 매몰시켰고, 하루 만에 구조된 26명을 제외한 31명이 숨졌다. 한 달 사이 4m가 넘는 눈이 내린 데다 낮에는 녹고 밤에는 얼며 생긴 약한 층이 원인이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 오스트리아 티롤주 갈튀르 격자는 눈(WMO 75)에 최저 -10.7°C·최고 -8.5°C(일평균 -9.6°C)였고, 강수량 23.7mm, 최대 풍속 8.2km/h였습니다. 1999년 2월 23일, 몇 주째 이어진 폭설과 강풍으로 산비탈에 4m가 넘는 눈이 쌓여 있었다. 해가 기울 무렵, 약해진 눈층이 무너져 하얀 벽이 마을로 쏟아졌다.",
+      "significance": "알프스에서 40년 만에 가장 심각한 눈사태로, 위험 지도와 산악 마을의 방재 체계를 바꿔 놓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1999 Galtür avalanche (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1999_Galt%C3%BCr_avalanche"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "avalanche",
+      "austria",
+      "1999",
+      "alps",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1999년 2월 23일 오후, 폭설이 쌓인 알프스 산비탈이 무너져 갈튀르 마을을 덮쳤다. 31명이 눈 속에 묻혔다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시경 (CET)"
+  },
+  {
+    "id": "world-sn1987a-1987",
+    "slug": "sn1987a-1987",
+    "mmdd": "02-23",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 2월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "초신성 SN 1987A — 400년 만에 가장 가까운 별의 폭발",
+    "one_liner": "1987년 2월 23일, 칠레 안데스의 관측소에서 대마젤란은하에 나타난 초신성 SN 1987A가 발견됐습니다.",
+    "location": {
+      "name": "칠레 라스 캄파나스 천문대",
+      "country": "칠레",
+      "lat": -29.26,
+      "lng": -70.73
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 14.0,
+      "temp_min_c": 8.8,
+      "temp_max_c": 19.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 11.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 11.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.2600&longitude=-70.7300&start_date=1987-02-23&end_date=1987-02-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 2월 23일, 칠레 라스 캄파나스 천문대의 이언 셸턴이 촬영한 사진 건판에서 대마젤란은하에 새로운 별이 나타난 것을 발견했다. 이 초신성은 1604년 케플러 초신성 이후 지구에서 가장 가까운 곳에서 관측된 초신성으로, 같은 날 지구의 뉴트리노 관측기들에도 별의 폭발을 알리는 신호가 잡혔다.",
+      "weather_context": "ERA5 재분석에서 이날 칠레 라스 캄파나스 천문대 격자는 맑음(WMO 0)에 최저 8.8°C·최고 19.2°C(일평균 14.0°C)였고, 강수량 0.0mm, 최대 풍속 13.0km/h였습니다. 산 위의 맑고 어두운 남반구 겨울 밤하늘에, 대마젤란은하 옆으로 낯선 별 하나가 밝게 빛났다. 오랫동안 볼 수 없었던 가까운 별의 죽음을 천문대가 처음으로 잡아냈다.",
+      "significance": "현대 천문학이 초신성의 전 과정을 가까이서 관측한 첫 사례로, 별의 진화와 우주 거리 측정 연구에 중요하다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SN 1987A (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SN_1987A"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "supernova",
+      "astronomy",
+      "1987",
+      "chile",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Supernova_1987A_%28opo9017a%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Supernova_1987A_%28opo9017a%29.jpg/1280px-Supernova_1987A_%28opo9017a%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Supernova_1987A_(opo9017a).jpg",
+      "title": "File:Supernova 1987A (opo9017a).jpg",
+      "dateLabel": "1990년대 (추정)",
+      "credit": "NASA / ESA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "허블 우주망원경이 찍은 초신성 SN 1987A",
+      "verified": true
+    },
+    "whyThisDaySky": "1987년 2월 23일, 칠레 안데스의 밤하늘에 400년 만에 가장 가까운 초신성이 처음 모습을 드러냈다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-iwo-jima-flag-1945",
+    "slug": "iwo-jima-flag-1945",
+    "mmdd": "02-23",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 2월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이오지마 성조기 — 수리바치산 정상의 여섯 사람",
+    "one_liner": "1945년 2월 23일, 이오지마 전투 중 수리바치산 정상에 여섯 해병이 성조기를 꽂는 장면이 사진에 담겼습니다.",
+    "location": {
+      "name": "일본 이오지마 수리바치산",
+      "country": "일본",
+      "lat": 24.78,
+      "lng": 141.32
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.8,
+      "temp_min_c": 17.3,
+      "temp_max_c": 19.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 44.3,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.7800&longitude=141.3200&start_date=1945-02-23&end_date=1945-02-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 2월 23일, 이오지마 전투 중 미 해병대 소속 여섯 명이 수리바치산 정상에 성조기를 세웠다. 통신사 사진기자 조 로젠털이 찍은 이 사진은 전쟁의 상징이 되어 신문과 잡지에 널리 실렸고, 1945년 퓰리처상 사진 부문을 수상했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 이오지마 수리바치산 격자는 흐림(WMO 3)에 최저 17.3°C·최고 19.8°C(일평균 18.8°C)였고, 강수량 0.0mm, 최대 풍속 44.3km/h였습니다. 2월 23일, 수리바치산 정상의 흐린 하늘 아래에서 병사들이 긴 깃대를 세웠다. 바람에 펄럭인 깃발과 그 아래로 펼쳐진 섬의 모습이 사진 한 장에 담겼다.",
+      "significance": "전쟁 사진의 대표작이자 제2차 세계대전 태평양 전선의 상징적 장면으로, 이오지마 전투를 세계에 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Raising the Flag on Iwo Jima (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wwii",
+      "iwo-jima",
+      "1945",
+      "photography",
+      "pacific"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1945년 2월 23일, 수리바치산 정상의 하늘 아래 여섯 해병이 성조기를 세우는 순간이 사진에 남았다."
+  }
+]

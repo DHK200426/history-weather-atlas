@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-melbourne-dust-storm-1983",
+    "slug": "melbourne-dust-storm-1983",
+    "mmdd": "02-08",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 2월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1983년 멜버른 먼지폭풍 — 도시가 적갈색으로 덮인 날",
+    "one_liner": "1983년 2월 8일 오후, 가뭄에 마른 호주의 흙먼지가 거센 바람에 날려 멜버른을 통째로 덮었습니다.",
+    "location": {
+      "name": "호주 빅토리아주 멜버른",
+      "country": "호주",
+      "lat": -37.81,
+      "lng": 144.96
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 27.7,
+      "temp_min_c": 19.7,
+      "temp_max_c": 40.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 31.0,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-37.8100&longitude=144.9600&start_date=1983-02-08&end_date=1983-02-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 2월 8일 오후, 가뭄으로 마른 빅토리아주의 흙과 모래가 강한 북풍에 실려 멜버른을 덮쳤다. 한낮의 도시가 적갈색 어둠으로 바뀌고 낮 기온이 급격히 떨어졌으며, 먼지는 수백 킬로미터를 날아가 해안까지 퍼졌다. 1982~83년 호주 남동부의 대가뭄과 강한 한랭전선이 만든 현상이었다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 빅토리아주 멜버른 격자는 흐림(WMO 3)에 최저 19.7°C·최고 40.7°C(일평균 27.7°C)였고, 강수량 0.0mm, 최대 풍속 31.0km/h였습니다. 한낮의 하늘이 장막처럼 어두워지며 도시 위로 적갈색 먼지가 쏟아졌다. 건조한 대지에서 끌어올려진 흙이 멜버른의 하늘을 통째로 가렸다.",
+      "significance": "극심한 가뭄과 강풍이 도시의 하늘을 바꿀 수 있음을 보여준 대표적 먼지폭풍 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1983 Melbourne dust storm (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1983_Melbourne_dust_storm"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "dust-storm",
+      "melbourne",
+      "1983",
+      "drought",
+      "australia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1983년 2월 8일 오후, 가뭄에 마른 흙먼지가 멜버른을 덮쳐 한낮의 하늘을 적갈색으로 바꿨다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 (AEDT)"
+  },
+  {
+    "id": "world-nemo-blizzard-2013",
+    "slug": "nemo-blizzard-2013",
+    "mmdd": "02-08",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 2월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2013년 블리자드 '니모' — 뉴잉글랜드를 덮친 눈보라",
+    "one_liner": "2013년 2월 8일, 미국 북동부를 덮친 겨울 폭풍 '니모'로 최대 60cm의 눈과 허리케인급 바람이 몰아쳤습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -1.0,
+      "temp_min_c": -6.5,
+      "temp_max_c": 1.3,
+      "precip_mm": 36.6,
+      "wind_kmh_max": 50.4,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3600&longitude=-71.0600&start_date=2013-02-08&end_date=2013-02-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 2월 8일부터 10일까지 미국 북동부와 캐나다 일부를 덮친 강력한 눈보라가 최대 1~2피트(30~60cm)의 눈과 허리케인급 바람을 몰고 왔다. 매사추세츠와 코네티컷, 로드아일랜드에서 교통이 마비되고 수십만 가구의 전기가 끊겼으며, 여러 명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 보스턴 격자는 눈(WMO 75)에 최저 -6.5°C·최고 1.3°C(일평균 -1.0°C)였고, 강수량 36.6mm, 최대 풍속 50.4km/h였습니다. 대서양의 두 저기압이 만나 거대한 눈구름을 만들었다. 보스턴의 하늘에서 눈이 쉬지 않고 쏟아지며 단 이틀 만에 도시를 하얗게 묻었다.",
+      "significance": "'니모'라는 별칭으로 불린 대형 겨울 폭풍으로, 북동부 대도시들의 눈 대응 체계를 시험한 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — February 2013 North American blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/February_2013_North_American_blizzard"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "boston",
+      "2013",
+      "nemo",
+      "new-england"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Providence_from_Prospect_Park_after_Blizzard_Nemo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Providence_from_Prospect_Park_after_Blizzard_Nemo.jpg/1280px-Providence_from_Prospect_Park_after_Blizzard_Nemo.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Providence_from_Prospect_Park_after_Blizzard_Nemo.jpg",
+      "title": "File:Providence from Prospect Park after Blizzard Nemo.jpg",
+      "dateLabel": "2013년 2월 (확정)",
+      "credit": "RGloucester / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "블리자드 '니모' 이후의 프로비던스 (로드아일랜드)",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 2월 8일, 대서양에서 올라온 눈보라 니모가 보스턴과 뉴잉글랜드의 하늘을 덮쳤다. 60cm 가까운 눈이 도시를 묻었다."
+  },
+  {
+    "id": "world-salang-avalanches-2010",
+    "slug": "salang-avalanches-2010",
+    "mmdd": "02-08",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 2월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "살랑 눈사태 — 힌두쿠시를 덮친 36개의 눈벽",
+    "one_liner": "2010년 2월 8일, 아프가니스탄 살랑 터널 남쪽 진입로에 최소 36개의 눈사태가 쏟아져 170명 넘게 숨졌습니다.",
+    "location": {
+      "name": "아프가니스탄 살랑 터널 (힌두쿠시)",
+      "country": "아프가니스탄",
+      "lat": 35.32,
+      "lng": 69.03
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -12.2,
+      "temp_min_c": -18.2,
+      "temp_max_c": -6.6,
+      "precip_mm": 37.8,
+      "wind_kmh_max": 11.1,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3200&longitude=69.0300&start_date=2010-02-08&end_date=2010-02-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 2월 8일, 힌두쿠시 산맥을 가로지르는 살랑 터널 남쪽 진입로에 최소 36개의 눈사태가 잇달아 쏟아졌다. 유난히 강한 눈보라가 산비탈의 눈을 불려 놓은 상태였고, 눈사태는 도로를 덮쳐 차량과 사람들을 매몰시켰다. 이 사고로 170명 넘게 숨지고 2,000명 넘게 고립됐다.",
+      "weather_context": "ERA5 재분석에서 이날 아프가니스탄 살랑 터널 격자는 눈(WMO 75)에 최저 -18.2°C·최고 -6.6°C(일평균 -12.2°C)였고, 강수량 37.8mm, 최대 풍속 11.1km/h였습니다. 힌두쿠시의 하늘에서 유난히 짙은 눈보라가 며칠간 쏟아졌다. 산비탈에 무겁게 쌓인 눈이 소리를 내며 도로 위로 무너져 내렸다.",
+      "significance": "산악 도로에서 눈사태가 대규모 인명 피해로 이어질 수 있음을 보여준 대표적 사례로, 이후 살랑 도로의 제설과 대피 체계가 문제가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2010 Salang avalanches (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2010_Salang_avalanches"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "avalanche",
+      "afghanistan",
+      "2010",
+      "snow",
+      "hindukush"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Treating_those_wounded_in_the_2010_Salang_Avalanches_-a.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Treating_those_wounded_in_the_2010_Salang_Avalanches_-a.jpg/1280px-Treating_those_wounded_in_the_2010_Salang_Avalanches_-a.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Treating_those_wounded_in_the_2010_Salang_Avalanches_-a.jpg",
+      "title": "File:Treating those wounded in the 2010 Salang Avalanches -a.jpg",
+      "dateLabel": "2010년 2월 (확정)",
+      "credit": "Credited to Brandon Evans by DVIDSHUB / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2010년 살랑 눈사태 부상자를 치료하는 구조대",
+      "verified": true
+    },
+    "whyThisDaySky": "2010년 2월 8일, 힌두쿠시의 눈보라로 불어난 눈이 살랑 도로로 무너져 내렸다. 36개의 눈사태가 170명 넘는 목숨을 앗았다."
+  }
+]

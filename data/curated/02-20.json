@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-john-glenn-1962",
+    "slug": "john-glenn-orbit-1962",
+    "mmdd": "02-20",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 2월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존 글렌의 궤도 비행 — 미국인이 지구를 돌다",
+    "one_liner": "1962년 2월 20일, 머큐리-아틀라스 6호를 탄 존 글렌이 지구를 세 바퀴 돌아 미국 첫 궤도 비행을 해냈습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.6,
+      "temp_min_c": 17.7,
+      "temp_max_c": 21.0,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 25.8,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1962-02-20&end_date=1962-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 2월 20일, 머큐리 계획의 '프렌드십 7호'를 탄 존 글렌이 플로리다 케이프커내버럴에서 발사돼 지구를 세 바퀴 돌고 4시간 55분 만에 귀환했다. 그는 미국인으로서 첫 궤도 비행을 이룬 우주인이 됐다. 비행 중 자세 제어 장치에 이상이 생겼지만 수동 조종으로 대기권에 재진입해 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 17.7°C·최고 21.0°C(일평균 19.6°C)였고, 강수량 0.5mm, 최대 풍속 25.8km/h였습니다. 1962년 2월 20일 아침, 플로리다의 하늘을 아틀라스 로켓이 가르며 머큐리 우주선을 지구 궤도로 올렸다. 우주인은 창밖으로 지구의 푸른 낮과 어두운 밤이 세 번씩 바뀌는 모습을 보았다.",
+      "significance": "미국 최초의 유인 궤도 비행으로, 소련과의 우주 경쟁에서 미국이 궤도 비행의 문턱을 넘어선 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — John Glenn (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/John_Glenn"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "john-glenn",
+      "1962",
+      "mercury",
+      "orbit"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Launch_of_Friendship_7_-_GPN-2000-000686.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Launch_of_Friendship_7_-_GPN-2000-000686.jpg/1280px-Launch_of_Friendship_7_-_GPN-2000-000686.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_Friendship_7_-_GPN-2000-000686.jpg",
+      "title": "File:Launch of Friendship 7 - GPN-2000-000686.jpg",
+      "dateLabel": "1962-02-20 (확정)",
+      "credit": "NASA/photographer unknown / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1962년 2월 20일, 프렌드십 7호를 실은 아틀라스 로켓 발사",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 2월 20일, 케이프커내버럴의 아침 하늘을 머큐리 우주선이 떠올라 미국인으로 처음 지구를 돌았다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 47분 (EST)"
+  },
+  {
+    "id": "world-madeira-floods-2010",
+    "slug": "madeira-floods-2010",
+    "mmdd": "02-20",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 2월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2010년 마데이라 홍수 — 대서양 섬을 덮친 폭우",
+    "one_liner": "2010년 2월 20일, 포르투갈 마데이라섬에 쏟아진 폭우로 산사태와 급류가 번져 50명 넘게 숨졌습니다.",
+    "location": {
+      "name": "포르투갈 마데이라섬 푸눈샬",
+      "country": "포르투갈",
+      "lat": 32.65,
+      "lng": -16.91
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 17.0,
+      "temp_min_c": 15.0,
+      "temp_max_c": 19.0,
+      "precip_mm": 49.7,
+      "wind_kmh_max": 31.4,
+      "station_distance_km": 0.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6500&longitude=-16.9100&start_date=2010-02-20&end_date=2010-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 2월 20일, 포르투갈령 마데이라섬의 푸눈샬과 리베이라브라바 등지에 기록적인 폭우가 쏟아졌다. 급류와 산사태가 도로와 집을 덮쳐 50여 명이 숨지고 250명이 다쳤으며, 600명이 집을 잃었다. 이 섬 역사상 최악의 재난으로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 포르투갈 마데이라섬 푸눈샬 격자는 비(WMO 63)에 최저 15.0°C·최고 19.0°C(일평균 17.0°C)였고, 강수량 49.7mm, 최대 풍속 31.4km/h였습니다. 대서양의 한복판, 마데이라의 산 위 하늘에서 비가 멈추지 않았다. 좁은 계곡을 따라 흙과 바위가 섞인 급류가 시내로 쏟아져 내렸다.",
+      "significance": "지중해성 기후의 섬 산지에서 집중호우가 얼마나 큰 피해를 낼 수 있는지를 보여준 사례로, 마데이라의 재해 대응 체계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2010 Madeira floods and mudslides (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2010_Madeira_floods_and_mudslides"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "flood",
+      "madeira",
+      "2010",
+      "rain",
+      "landslide"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2010_Madeira_floods_and_mudslides_6.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2010_Madeira_floods_and_mudslides_6.jpg/1280px-2010_Madeira_floods_and_mudslides_6.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2010_Madeira_floods_and_mudslides_6.jpg",
+      "title": "File:2010 Madeira floods and mudslides 6.jpg",
+      "dateLabel": "2010년 2월 (확정)",
+      "credit": "Andreas Gehret / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2010년 마데이라 홍수 이후 푸눈샬의 거리",
+      "verified": true
+    },
+    "whyThisDaySky": "2010년 2월 20일, 마데이라섬의 산에 폭우가 쏟아져 흙탕물이 시내를 덮쳤다. 50명 넘게 숨졌다."
+  },
+  {
+    "id": "world-john-rutledge-1856",
+    "slug": "john-rutledge-1856",
+    "mmdd": "02-20",
+    "year": 1856,
+    "solar_year": 1856,
+    "display_date": "1856년 2월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존 러틀리지호 — 빙산과 부딪힌 1856년의 겨울 항해",
+    "one_liner": "1856년 2월 20일, 뉴욕을 향하던 범선 존 러틀리지호가 뉴펀들랜드 앞바다의 빙산과 부딪혀 침몰하고 승객 대부분이 숨졌습니다.",
+    "location": {
+      "name": "캐나다 뉴펀들랜드 그랜드뱅크스 앞바다",
+      "country": "캐나다",
+      "lat": 45.57,
+      "lng": -46.93
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 3.2,
+      "temp_min_c": 1.2,
+      "temp_max_c": 5.2,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1856_TMIN_2m.nc?var=tmin&latitude=45.5700&longitude=313.0700&time_start=1856-02-20T00:00:00Z&time_end=1856-02-20T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1856년 2월 20일 오전, 리버풀을 떠나 뉴욕으로 향하던 범선 존 러틀리지호가 뉴펀들랜드 그랜드뱅크스 앞바다에서 빙산과 충돌했다. 배는 그날 저녁 버려졌고, 다섯 척의 보트로 대피한 사람들 가운데 구조된 사람은 2월 29일 구조된 19세 선원 토머스 나이 단 한 명이었다. 동상에 걸린 그는 배에 실린 소의 젖으로 치료를 받았다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 뉴펀들랜드 그랜드뱅크스 앞바다 격자는 최저 1.2°C·최고 5.2°C, 강수량 1.8mm의 비 날씨로 재분석됩니다. 2월의 북대서양 하늘은 흐리고 차가웠고, 그랜드뱅크스 앞바다에는 빙산이 떠 있었다. 안개와 추위 속에서 범선의 뱃머리가 빙산에 부딪혀 갈라졌다.",
+      "significance": "당시 대서양 항로에서 빙산이 선박에 얼마나 큰 위협인지 보여준 사례로, 국제 빙산 감시 체계가 세워지기 전의 대표적 해난이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — John Rutledge (1851 ship) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/John_Rutledge_(1851_ship)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "shipwreck",
+      "atlantic",
+      "1856",
+      "iceberg",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Destruction_of_the_packet-ship_John_Rutledge_by_an_iceburg%2C_Feb._20%2C_1856_The_only_survivor%2C_Thomas_W._Nye%2C_of_New_Bedford_%28with_others_in_lifeboat%29._LCCN96505501.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Destruction_of_the_packet-ship_John_Rutledge_by_an_iceburg%2C_Feb._20%2C_1856_The_only_survivor%2C_Thomas_W._Nye%2C_of_New_Bedford_%28with_others_in_lifeboat%29._LCCN96505501.jpg/1280px-Destruction_of_the_packet-ship_John_Rutledge_by_an_iceburg%2C_Feb._20%2C_1856_The_only_survivor%2C_Thomas_W._Nye%2C_of_New_Bedford_%28with_others_in_lifeboat%29._LCCN96505501.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Destruction_of_the_packet-ship_John_Rutledge_by_an_iceburg,_Feb._20,_1856_The_only_survivor,_Thomas_W._Nye,_of_New_Bedford_(with_others_in_lifeboat)._LCCN96505501.jpg",
+      "title": "File:Destruction of the packet-ship John Rutledge by an iceburg, Feb. 20, 1856 The only survivor, Thomas W. Nye, of New Bedford (with others in lifeboat). LCCN96505501.jpg",
+      "dateLabel": "1856년",
+      "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1856년 2월 20일, 빙산과 충돌한 존 러틀리지호",
+      "verified": true
+    },
+    "whyThisDaySky": "1856년 2월 20일, 뉴펀들랜드 앞바다에서 뉴욕행 범선이 빙산과 부딪혀 침몰했다. 구조된 사람은 단 한 명이었다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9~10시경"
+  }
+]

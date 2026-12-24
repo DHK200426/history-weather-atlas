@@ -1,0 +1,227 @@
+[
+  {
+    "id": "world-black-saturday-2009",
+    "slug": "black-saturday-2009",
+    "mmdd": "02-07",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 2월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "검은 토요일 산불 — 46.4°C의 바람이 불을 몰다",
+    "one_liner": "2009년 2월 7일, 멜버른이 46.4°C를 기록한 폭염 속에서 빅토리아주 산불이 번져 173명이 숨졌습니다.",
+    "location": {
+      "name": "호주 빅토리아주 킹레이크",
+      "country": "호주",
+      "lat": -37.53,
+      "lng": 145.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 29.7,
+      "temp_min_c": 20.9,
+      "temp_max_c": 41.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 32.0,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-37.5300&longitude=145.3400&start_date=2009-02-07&end_date=2009-02-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 2월 7일, 호주 빅토리아주에서 최대 400건의 산불이 한꺼번에 번져 173명이 숨지고 수천 채의 집이 불탔다. 이날 멜버른 기온은 역대 최고인 46.4°C까지 오르고 습도는 2%까지 떨어졌으며, 강한 바람이 불길을 빠르게 몰았다. 이날은 '검은 토요일'로 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 빅토리아주 킹레이크 격자는 구름 조금(WMO 2)에 최저 20.9°C·최고 41.0°C(일평균 29.7°C)였고, 강수량 0.0mm, 최대 풍속 32.0km/h였습니다. 타는 듯한 폭염으로 하늘은 주황빛으로 물들고, 뜨겁고 마른 바람이 산불을 산등성이 너머로 몰아붙였다. 연기가 하늘을 덮은 채 해가 지지 않았다.",
+      "significance": "호주 역사상 가장 많은 인명을 앗아간 산불로, 극단적 폭염과 산불 위험의 관계를 보여준 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Black Saturday bushfires (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Black_Saturday_bushfires"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "bushfire",
+      "australia",
+      "2009",
+      "heatwave",
+      "victoria"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/February_7_Victoria_Bushfires_-_MODIS_Aqua.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/February_7_Victoria_Bushfires_-_MODIS_Aqua.jpg/1280px-February_7_Victoria_Bushfires_-_MODIS_Aqua.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:February_7_Victoria_Bushfires_-_MODIS_Aqua.jpg",
+      "title": "File:February 7 Victoria Bushfires - MODIS Aqua.jpg",
+      "dateLabel": "2009-02-07 (확정)",
+      "credit": "National Aeronautics and Space Administration (NASA) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2009년 2월 7일, 빅토리아주 산불 연기를 찍은 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2009년 2월 7일, 멜버른의 기온이 46.4°C까지 치솟았다. 뜨거운 바람이 빅토리아의 산불을 키워 173명이 숨졌다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 (AEDT)"
+  },
+  {
+    "id": "kr-kwangmyeongsong-4-2016",
+    "slug": "kwangmyeongsong-4-2016",
+    "mmdd": "02-07",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 2월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "광명성 4호 발사 — 평안북도 겨울 하늘로",
+    "one_liner": "2016년 2월 7일 오전, 북한이 평안북도 동창리 기지에서 장거리 로켓 광명성 4호를 발사했습니다.",
+    "location": {
+      "name": "평안북도 철산군 동창리 미사일 기지",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.66,
+      "lng": 124.71
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -4.8,
+      "temp_min_c": -10.1,
+      "temp_max_c": -0.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.3,
+      "station_distance_km": 10.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 10.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6600&longitude=124.7100&start_date=2016-02-07&end_date=2016-02-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 2월 7일 오전 9시 30분경, 북한이 평안북도 철산군 동창리 서해위성발사장에서 장거리 로켓(광명성 4호)을 발사했다. 로켓은 남쪽으로 날아가 제주도 서쪽 해상을 지났고, 발사장에서는 차량을 촬영한 관측 풍선이 서쪽으로 흘러갔다. 발사는 국제사회의 거센 비판을 받았고, 한 달 뒤 개성공단 가동이 중단되는 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 평안북도 철산군 동창리 미사일 기지 격자는 맑음(WMO 0)에 최저 -10.1°C·최고 -0.6°C(일평균 -4.8°C)였고, 강수량 0.0mm, 최대 풍속 13.3km/h였습니다. 겨울의 맑고 차가운 하늘 아래, 동창리의 발사대에서 로켓이 불꽃을 뿜으며 솟아올라 남쪽 하늘로 흘러갔다.",
+      "significance": "북한이 2012년 광명성 3호 이후 다시 시도한 장거리 로켓 발사로, 탄도미사일 기술 시험으로 여겨져 국제 제재의 대상이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kwangmyŏngsŏng-4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-4"
+        },
+        {
+          "title": "위키백과 — 광명성 4호 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EB%AA%85%EC%84%B1_4%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "north-korea",
+      "rocket",
+      "2016",
+      "dongchang-ri",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2016년 2월 7일 오전, 평안북도 동창리의 겨울 하늘을 가르며 장거리 로켓 광명성 4호가 떠올랐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 30분경 (KST)"
+  },
+  {
+    "id": "world-sts-41b-spacewalk-1984",
+    "slug": "sts-41b-spacewalk-1984",
+    "mmdd": "02-07",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 2월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-41-B 우주유영 — 밧줄 없이 다가간 거리",
+    "one_liner": "1984년 2월 7일, 우주인 브루스 매캔들리스가 밧줄 없이 우주복만으로 지구 궤도 밖을 걷는 첫 우주유영을 했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터 (STS-41-B 임무)",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 8.3,
+      "temp_min_c": 5.4,
+      "temp_max_c": 11.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1984-02-07&end_date=1984-02-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 2월 7일, 챌린저호의 STS-41-B 임무 중 우주인 브루스 매캔들리스가 유인 기동 장치(MMU)를 메고 밧줄 없이 우주선 밖으로 나왔다. 지구 궤도 위를 자유롭게 오가며 촬영된 이 장면은 이후 우주 개발의 상징적 사진이 됐다. 같은 임무에서 로버트 스튜어트도 기동 장치를 함께 시험했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 구름 조금(WMO 2)에 최저 5.4°C·최고 11.5°C(일평균 8.3°C)였고, 강수량 0.0mm, 최대 풍속 26.3km/h였습니다. 지구의 푸른 대기와 검은 우주의 경계에 매달린 사람이 스스로 방향을 돌리며 떠다녔다. 밧줄 하나 없이, 하늘의 가장자리를 걷던 이 장면은 그해 세계를 놀라게 했다.",
+      "significance": "인간이 밧줄 없이 우주를 자유 비행한 첫 사례로, 우주유영과 위성 수리의 가능성을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-41-B (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-41-B"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "spacewalk",
+      "1984",
+      "sts-41-b",
+      "mmu"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/1280px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
+      "title": "File:Bruce McCandless II during EVA in 1984.jpg",
+      "dateLabel": "1984년 2월 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1984년 2월, 밧줄 없이 우주유영 중인 브루스 매캔들리스",
+      "verified": true
+    },
+    "whyThisDaySky": "1984년 2월 7일, 밧줄 없이 지구 궤도 밖으로 나온 우주인이 푸른 지구와 검은 우주의 경계를 떠다녔다."
+  }
+]

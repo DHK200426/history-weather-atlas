@@ -1,0 +1,225 @@
+[
+  {
+    "id": "world-leap-day-tornado-2012",
+    "slug": "leap-day-tornado-2012",
+    "mmdd": "02-29",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 2월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2012년 윤일 토네이도 — 2월 29일 새벽의 EF4",
+    "one_liner": "2012년 2월 29일, 윤일 새벽에 미국 중서부와 남부를 덮친 토네이도로 15명이 숨지고 해리스버그가 초토화됐습니다.",
+    "location": {
+      "name": "미국 일리노이주 해리스버그",
+      "country": "미국",
+      "lat": 37.73,
+      "lng": -88.54
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 17.4,
+      "temp_min_c": 11.5,
+      "temp_max_c": 21.9,
+      "precip_mm": 4.1,
+      "wind_kmh_max": 29.8,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7300&longitude=-88.5400&start_date=2012-02-29&end_date=2012-02-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 2월 28일부터 29일까지 미국 대평원과 오하이오 계곡을 42개의 토네이도가 휩쓸었다. 2월 29일 새벽 일리노이주 해리스버그와 리지웨이를 덮친 EF4 토네이도는 집 200채 넘게와 상가 25곳을 파괴하며 8명이 숨졌고, 이 토네이도 외에도 모두 15명이 숨졌다. 윤일에 일어나 '2012 윤일 토네이도'로 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 해리스버그 격자는 이슬비(WMO 53)에 최저 11.5°C·최고 21.9°C(일평균 17.4°C)였고, 강수량 4.1mm, 최대 풍속 29.8km/h였습니다. 2012년 2월 29일 새벽, 대평원에서 솟은 뇌우가 윤일의 하늘을 가르며 남동쪽으로 달려갔다. 해가 뜨기 전, EF4 회오리가 해리스버그를 덮쳤다.",
+      "significance": "겨울에서 봄으로 넘어가는 시기에 발생한 대형 토네이도로, 윤일에 기록된 대표적 기상 재난이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2012 Leap Day tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2012_Leap_Day_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "2012",
+      "leap-day",
+      "illinois",
+      "ef4"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Harrisburg_damage_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Harrisburg_damage_1.jpg/1280px-Harrisburg_damage_1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Harrisburg_damage_1.jpg",
+      "title": "File:Harrisburg damage 1.jpg",
+      "dateLabel": "2012-02-29 (확정)",
+      "credit": "National Weather Service Paducah, KY / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2012년 2월 29일 EF4 토네이도로 파괴된 해리스버그의 주택",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 2월 29일 윤일 새벽, EF4 토네이도가 일리노이 해리스버그를 덮쳤다. 15명이 숨졌다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 4시 56분경 (CST)"
+  },
+  {
+    "id": "world-bethel-snowwoman-2008",
+    "slug": "bethel-snowwoman-2008",
+    "mmdd": "02-29",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 2월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "올림피아 스노우우먼 — 윤일에 세운 37m 눈사람",
+    "one_liner": "2008년 2월 29일, 미국 메인주 베설에서 높이 37.21m의 세계에서 가장 큰 눈사람 '올림피아'가 공개됐습니다.",
+    "location": {
+      "name": "미국 메인주 베설",
+      "country": "미국",
+      "lat": 44.4,
+      "lng": -70.79
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -14.1,
+      "temp_min_c": -20.9,
+      "temp_max_c": -9.0,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 10.5,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.4000&longitude=-70.7900&start_date=2008-02-29&end_date=2008-02-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 2월 29일, 미국 메인주 베설의 주민들이 한 달간 정성껏 쌓아 올린 높이 37.21m(122피트)의 눈사람 '올림피아 스노우우먼'이 공개됐다. 스키를 눈썹으로, 페인트 칠한 타이어를 입술로, 소나무를 팔로 꾸민 이 눈사람은 기네스 세계기록에 '가장 큰 눈사람'으로 등재됐다. 1999년 베설이 세운 34m의 '앵거스' 기록을 3m 넘게 넘어선 것이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 메인주 베설 격자는 눈(WMO 71)에 최저 -20.9°C·최고 -9.0°C(일평균 -14.1°C)였고, 강수량 0.1mm, 최대 풍속 10.5km/h였습니다. 2008년 2월 29일, 영하 20도의 메인주 하늘 아래 베설의 작은 마을이 공들여 쌓은 37m의 눈사람이 우뚝 서 있었다.",
+      "significance": "마을 주민 모두가 참여해 세운 세계 기록으로, 작은 공동체가 이룬 겨울 축제의 대표적 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Guinness World Records — Tallest snowperson",
+          "url": "https://www.guinnessworldrecords.com/world-records/tallest-snowman"
+        },
+        {
+          "title": "Sun Journal — Tallest snowwoman dedicated in Bethel (2008-03-01)",
+          "url": "https://www.sunjournal.com/2008/03/01/tallest-snowwoman-dedicated-bethel/"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "snowman",
+      "maine",
+      "2008",
+      "leap-day",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2008년 2월 29일 윤일, 메인주 베설의 한겨울 하늘 아래 높이 37m의 세계 최대 눈사람이 공개됐다."
+  },
+  {
+    "id": "world-sarajevo-siege-end-1996",
+    "slug": "sarajevo-siege-end-1996",
+    "mmdd": "02-29",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 2월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사라예보 포위전 종료 — 1,425일 만에 다시 열린 하늘",
+    "one_liner": "1996년 2월 29일, 1,425일간 이어진 사라예보 포위전이 공식적으로 끝나며 도시의 하늘이 다시 열렸습니다.",
+    "location": {
+      "name": "보스니아 헤르체고비나 사라예보",
+      "country": "보스니아 헤르체고비나",
+      "lat": 43.848,
+      "lng": 18.356
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -2.8,
+      "temp_min_c": -6.7,
+      "temp_max_c": 1.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.8,
+      "station_distance_km": 8.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.8480&longitude=18.3560&start_date=1996-02-29&end_date=1996-02-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 2월 29일, 보스니아 전쟁 중 1,425일간 이어진 사라예보 포위전이 공식적으로 종료됐다. 1992년 4월 시작된 포위전은 현대 전쟁사에서 가장 긴 수도 포위전 중 하나로, 레닌그라드 포위전보다도 길었다. 데이턴 협정 이후에도 세르비아계가 장악한 교외 지역의 이관은 3월까지 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 보스니아 헤르체고비나 사라예보 격자는 흐림(WMO 3)에 최저 -6.7°C·최고 1.9°C(일평균 -2.8°C)였고, 강수량 0.0mm, 최대 풍속 7.8km/h였습니다. 1996년 2월 29일, 사라예보의 겨울 하늘 위로 마침내 포격의 불꽃이 걷혔다. 1,425일 동안 도시를 짓누르던 포위가 공식적으로 끝나고, 사람들은 다시 거리를 걸었다.",
+      "significance": "현대 유럽에서 가장 긴 수도 포위전이 끝난 날로, 보스니아 전쟁의 종결과 사라예보 재건의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siege of Sarajevo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Sarajevo"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "sarajevo",
+      "1996",
+      "leap-day",
+      "siege",
+      "bosnia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/United_Nations_peacekeepers_in_Sarajevo%2C_1996.JPEG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/United_Nations_peacekeepers_in_Sarajevo%2C_1996.JPEG/1280px-United_Nations_peacekeepers_in_Sarajevo%2C_1996.JPEG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_peacekeepers_in_Sarajevo,_1996.JPEG",
+      "title": "File:United Nations peacekeepers in Sarajevo, 1996.JPEG",
+      "dateLabel": "1996년",
+      "credit": "MSGT Michael J. Haggerty, U.S. Air Force / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1996년 사라예보의 유엔 평화유지군",
+      "verified": true
+    },
+    "whyThisDaySky": "1996년 2월 29일, 1,425일 동안 이어진 사라예보 포위전이 끝났다. 도시의 하늘이 다시 열렸다."
+  }
+]

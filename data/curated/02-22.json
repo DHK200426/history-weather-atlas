@@ -1,0 +1,210 @@
+[
+  {
+    "id": "world-st-peters-flood-1651",
+    "slug": "st-peters-flood-1651",
+    "mmdd": "02-22",
+    "year": 1651,
+    "solar_year": 1651,
+    "display_date": "1651년 2월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "성 페트루스 홍수 — 북해 연안을 삼킨 폭풍 해일",
+    "one_liner": "1651년 2월 22일, 북해의 폭풍 해일이 동프리슬란트 해안을 덮쳐 섬을 둘로 갈라놓고 수천 명이 숨졌습니다.",
+    "location": {
+      "name": "동프리슬란트 유스트섬 (북해 연안)",
+      "country": "신성로마제국",
+      "lat": 53.68,
+      "lng": 7.0
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍 해일",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "17세기 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The storm tide on 22 February struck the North Sea coast in Northern Germany, including the German Bight. Thousands were drowned; according to some accounts the disaster claimed 15,000 lives. The storm tide broke through the dunes of the islands Juist and Langeoog and split Juist in half.",
+      "hanja_seal": "潮",
+      "source_name": "역사 기록 (Wikipedia — St. Peter's flood)",
+      "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_flood"
+    },
+    "editorial": {
+      "summary": "1651년 2월 22일, 북해의 폭풍 해일이 독일 북부 해안과 독일만 일대를 덮쳤다. 해일은 유스트섬과 랑어오흐섬의 모래 언덕을 무너뜨리고 유스트섬을 두 동강 냈으며, 부이제섬의 서쪽 절반을 바다에 잠기게 했다. 수천 명이 숨졌고 일부 기록은 사망자를 15,000명으로 전한다.",
+      "weather_context": "1651년 2월 22일, 북해의 폭풍이 밀어낸 바닷물이 독일 북부 해안의 모래 언덕을 넘어왔다. 유스트섬은 그날 두 갈래로 갈라졌고, 물은 마을과 들판을 삼켰다.",
+      "significance": "근세 북해 연안의 대표적 폭풍 해일로, 해안 지형과 섬의 모습을 바꿔 놓은 재해다.",
+      "sources": [
+        {
+          "title": "Wikipedia — St. Peter's flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/St._Peter%27s_flood"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "storm-surge",
+      "north-sea",
+      "1651",
+      "flood",
+      "germany"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1651년 2월 22일, 북해의 폭풍 해일이 동프리슬란트 해안을 덮쳐 섬을 둘로 갈라놓았다. 수천 명이 바다에 잠겼다."
+  },
+  {
+    "id": "world-oklahoma-snowstorm-1971",
+    "slug": "oklahoma-snowstorm-1971",
+    "mmdd": "02-22",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 2월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1971년 오클라호마 대설 — 91cm의 눈이 내린 곳",
+    "one_liner": "1971년 2월 22일, 오클라호마주 북서부에 최대 3피트(91cm)의 눈이 쌓여 주 역대 최다 적설 기록을 세웠습니다.",
+    "location": {
+      "name": "미국 오클라호마주 버펄로",
+      "country": "미국",
+      "lat": 36.84,
+      "lng": -99.63
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -5.4,
+      "temp_min_c": -7.3,
+      "temp_max_c": -2.4,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 52.3,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.8400&longitude=-99.6300&start_date=1971-02-22&end_date=1971-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 2월 20일부터 22일까지 오클라호마주 북서부에 기록적인 눈보라가 몰아쳤다. 버펄로에는 36인치(91cm)의 눈이 쌓여 오클라호마 역사상 가장 많은 폭풍 적설로 남았고, 시속 50~80km의 바람으로 눈더미가 6m에 이르렀다. 텍사스주 폴렛에는 26인치, 애머릴로에는 14인치가 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오클라호마주 버펄로 격자는 눈(WMO 73)에 최저 -7.3°C·최고 -2.4°C(일평균 -5.4°C)였고, 강수량 2.2mm, 최대 풍속 52.3km/h였습니다. 2월 22일, 오클라호마 북서부의 하늘에서 눈이 끝내 그치지 않았다. 거센 바람이 눈을 6미터 높이로 쌓아 도로와 목장을 삼켰다.",
+      "significance": "오클라호마 기상 관측 사상 가장 많은 폭풍 적설을 남긴 대설로, 남부 평원의 겨울 재난 기록에 남았다.",
+      "sources": [
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: Feb 22",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Feb_22"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "snowstorm",
+      "oklahoma",
+      "1971",
+      "record",
+      "blizzard"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1971년 2월 22일, 오클라호마 버펄로에 91cm의 눈이 쌓였다. 주 역사상 가장 많은 폭풍 적설이었다."
+  },
+  {
+    "id": "world-florida-tornadoes-1998",
+    "slug": "florida-tornadoes-1998",
+    "mmdd": "02-22",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 2월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1998년 플로리다 토네이도 — 한밤의 회오리",
+    "one_liner": "1998년 2월 22일 밤부터 23일 새벽까지 플로리다 중부를 덮친 토네이도로 42명이 숨지고 265명이 다쳤습니다.",
+    "location": {
+      "name": "미국 플로리다주 키시미",
+      "country": "미국",
+      "lat": 28.29,
+      "lng": -81.41
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 20.9,
+      "temp_min_c": 13.9,
+      "temp_max_c": 25.6,
+      "precip_mm": 2.1,
+      "wind_kmh_max": 31.6,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.2900&longitude=-81.4100&start_date=1998-02-22&end_date=1998-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 2월 22일 밤부터 23일 새벽까지 플로리다주 중부 올랜도와 키시미 일대에 토네이도 15개가 잇달아 발생했다. 키시미와 오세올라 카운티에서만 25명이 숨지는 등 모두 42명이 숨지고 265명이 다쳤다. 플로리다 역사상 가장 많은 인명을 앗아간 토네이도 사건이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 키시미 격자는 이슬비(WMO 53)에 최저 13.9°C·최고 25.6°C(일평균 20.9°C)였고, 강수량 2.1mm, 최대 풍속 31.6km/h였습니다. 2월의 플로리다 하늘에 따뜻한 습기가 흘러들어 강한 뇌우가 밤새 줄지어 발달했다. 잠든 마을 위로 회오리들이 밤하늘을 가르며 내려왔다.",
+      "significance": "플로리다 역사상 최악의 토네이도 재해로, 야간 토네이도 경보의 중요성을 부각시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1998 Central Florida tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1998_Central_Florida_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "florida",
+      "1998",
+      "night",
+      "kissimmee"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/1998_Kissimmee_tornado_damage.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/1998_Kissimmee_tornado_damage.jpg/1280px-1998_Kissimmee_tornado_damage.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1998_Kissimmee_tornado_damage.jpg",
+      "title": "File:1998 Kissimmee tornado damage.jpg",
+      "dateLabel": "1998년",
+      "credit": "National Hurricane Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1998년 키시미 토네이도 피해",
+      "verified": true
+    },
+    "whyThisDaySky": "1998년 2월 22일 밤, 플로리다 중부의 하늘에서 토네이도가 잇달아 내려와 42명이 숨졌다.",
+    "time_of_day": "night",
+    "local_time_label": "밤부터 다음 날 새벽까지 (EST)"
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-pluto-discovery-1930",
+    "slug": "pluto-discovery-1930",
+    "mmdd": "02-18",
+    "year": 1930,
+    "solar_year": 1930,
+    "display_date": "1930년 2월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "명왕성 발견 — 로웰 천문대의 사진 건판 위에서",
+    "one_liner": "1930년 2월 18일, 클라이드 톰보가 로웰 천문대에서 촬영한 사진 건판을 비교하다 명왕성을 찾아냈습니다.",
+    "location": {
+      "name": "미국 애리조나주 플래그스태프 로웰 천문대",
+      "country": "미국",
+      "lat": 35.2,
+      "lng": -111.65
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 9.3,
+      "temp_min_c": 2.2,
+      "temp_max_c": 16.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1930_TMIN_2m.nc?var=tmin&latitude=35.2000&longitude=248.3500&time_start=1930-02-18T00:00:00Z&time_end=1930-02-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1930년 2월 18일, 미국 애리조나주 플래그스태프의 로웰 천문대에서 일하던 클라이드 톰보가 1월에 찍어 둔 밤하늘 사진 건판들을 비교하다가 별들 사이를 움직이는 점을 발견했다. 태양계의 아홉 번째 행성으로 발표된 이 천체는 2006년 국제천문연맹에 의해 왜소행성으로 재분류됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 애리조나주 플래그스태프 로웰 천문대 격자는 최저 2.2°C·최고 16.5°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 플래그스태프의 맑고 어두운 겨울 밤하늘을 오래 노출한 사진 건판 위에서, 아주 작은 점이 별들 사이로 조금씩 움직이고 있었다.",
+      "significance": "태양계의 가장자리에 있던 '행성 X'를 찾아낸 발견으로, 태양계에 대한 인식을 넓혔고 2006년 왜소행성 분류 논의로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Planets beyond Neptune (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Planets_beyond_Neptune"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "pluto",
+      "astronomy",
+      "1930",
+      "lowell-observatory",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Clyde_W._Tombaugh.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Clyde_W._Tombaugh.jpeg/1280px-Clyde_W._Tombaugh.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Clyde_W._Tombaugh.jpeg",
+      "title": "File:Clyde W. Tombaugh.jpeg",
+      "dateLabel": "1930년대 (추정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "천문학자 클라이드 톰보",
+      "verified": true
+    },
+    "whyThisDaySky": "1930년 2월 18일, 로웰 천문대의 사진 건판 위에서 별들 사이를 천천히 움직이는 명왕성이 처음 모습을 드러냈다."
+  },
+  {
+    "id": "world-perseverance-2021",
+    "slug": "perseverance-landing-2021",
+    "mmdd": "02-18",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 2월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "퍼서비어런스 착륙 — 화성의 하늘 아래에 서다",
+    "one_liner": "2021년 2월 18일, NASA의 로버 퍼서비어런스가 화성 예제로 분화구에 착륙해 생명의 흔적을 찾기 시작했습니다.",
+    "location": {
+      "name": "미국 캘리포니아 NASA 제트추진연구소 (화성 착륙 관제)",
+      "country": "미국",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 11.8,
+      "temp_min_c": 4.5,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2000&longitude=-118.1700&start_date=2021-02-18&end_date=2021-02-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 2월 18일, NASA의 화성 탐사 로버 퍼서비어런스가 화성 예제로 분화구에 착륙했다. 착륙 신호는 캘리포니아 패서디나의 제트추진연구소 관제실에 20시 55분(그리니치 표준시)에 도착했고, 로버는 고대 강 삼각주의 퇴적암에서 미생물 흔적을 찾는 임무를 시작했다. 함께 간 소형 헬리콥터 인저뉴어티는 다른 행성에서의 첫 동력 비행을 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 NASA 제트추진연구소 격자는 맑음(WMO 0)에 최저 4.5°C·최고 19.0°C(일평균 11.8°C)였고, 강수량 0.0mm, 최대 풍속 13.4km/h였습니다. 2021년 2월 18일, 화성에 내려앉은 로버의 첫 신호가 지구의 관제실에 닿았다. 먼 행성의 붉은 하늘 아래에서 인류의 로버가 다시 바퀴를 굴렸다.",
+      "significance": "화성 고대 생명 흔적을 찾는 핵심 임무로, 외계 행성에서의 동력 비행을 처음 성공시킨 탐사가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars 2020 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_2020"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "mars",
+      "perseverance",
+      "2021",
+      "nasa",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180057%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180057%29.jpg/1280px-NASA_Perseverance_Rover_Lands_on_Mars_%28NHQ202102180057%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180057).jpg",
+      "title": "File:NASA Perseverance Rover Lands on Mars (NHQ202102180057).jpg",
+      "dateLabel": "2021-02-18 (확정)",
+      "credit": "Bill Ingalls / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2021년 2월 18일, 퍼서비어런스 착륙을 지켜보는 NASA 관제팀",
+      "verified": true
+    },
+    "whyThisDaySky": "2021년 2월 18일, NASA의 로버가 화성의 붉은 하늘 아래 예제로 분화구에 착륙했다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 12시 55분 (PST)"
+  },
+  {
+    "id": "world-van-wert-tornado-1992",
+    "slug": "van-wert-tornado-1992",
+    "mmdd": "02-18",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 2월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1992년 밴 워트 토네이도 — 2월의 F4",
+    "one_liner": "1992년 2월 18일, 오하이오주 밴 워트를 덮친 F4 토네이도로 집이 무너지고 6명이 다쳤습니다.",
+    "location": {
+      "name": "미국 오하이오주 밴 워트 카운티",
+      "country": "미국",
+      "lat": 40.87,
+      "lng": -84.58
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 6.1,
+      "temp_min_c": 0.3,
+      "temp_max_c": 13.1,
+      "precip_mm": 8.3,
+      "wind_kmh_max": 20.3,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.8700&longitude=-84.5800&start_date=1992-02-18&end_date=1992-02-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 2월 18일, 오하이오주 밴 워트 카운티 남부에서 F4 등급 토네이도가 발생해 약 3마일을 지나갔다. 이른 계절에 북쪽에서 발생한 강한 토네이도로, 한 채의 집이 완전히 무너지고 9채가 심하게 손상됐으며 6명이 다쳤다. 같은 날 오하이오와 켄터키 일대에서도 여러 토네이도가 보고됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 밴 워트 카운티 격자는 비(WMO 61)에 최저 0.3°C·최고 13.1°C(일평균 6.1°C)였고, 강수량 8.3mm, 최대 풍속 20.3km/h였습니다. 겨울의 오하이오 하늘에서 뇌우가 솟아오르며 회오리 구름을 만들었다. 2월에는 드문 북쪽의 F4 토네이도가 마을을 스쳐 지나갔다.",
+      "significance": "이른 계절에도 강한 토네이도가 발생할 수 있음을 보여준 사례로, 오하이오의 2월 토네이도 기록으로 남았다.",
+      "sources": [
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: Feb 18",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Feb_18"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "ohio",
+      "1992",
+      "winter",
+      "f4"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1992년 2월 18일, 오하이오주 밴 워트에서 2월에는 드문 강한 토네이도가 발생해 마을을 강타했다."
+  }
+]

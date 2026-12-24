@@ -1,0 +1,210 @@
+[
+  {
+    "id": "world-pale-blue-dot-1990",
+    "slug": "pale-blue-dot-1990",
+    "mmdd": "02-14",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 2월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "창백한 푸른 점 — 60억km 밖에서 본 지구",
+    "one_liner": "1990년 2월 14일, 보이저 1호가 태양계를 등지고 60억km 밖에서 지구를 찍어 '창백한 푸른 점' 사진을 보내왔습니다.",
+    "location": {
+      "name": "미국 캘리포니아 NASA 제트추진연구소 (보이저 1호 관제)",
+      "country": "미국",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 3.9,
+      "temp_min_c": 0.4,
+      "temp_max_c": 8.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2000&longitude=-118.1700&start_date=1990-02-14&end_date=1990-02-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 2월 14일, 보이저 1호가 60억km가 넘는 거리에서 지구를 촬영했다. 이 사진은 '가족 초상(Family Portrait)' 연작의 한 장으로, 지구는 한 줄기 빛 안에 든 작은 푸른 점으로만 보였다. 천문학자 칼 세이건은 이 사진을 '창백한 푸른 점'이라 부르며 인류의 자리를 되돌아보게 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 NASA 제트추진연구소 격자는 구름 조금(WMO 2)에 최저 0.4°C·최고 8.4°C(일평균 3.9°C)였고, 강수량 0.0mm, 최대 풍속 21.2km/h였습니다. 1990년 2월 14일, 보이저 1호는 태양계의 가장자리에서 카메라를 지구 쪽으로 돌렸다. 60억km 밖에서 지구는 사진 속 한 줄기 햇빛 속의 작은 푸른 점이었다.",
+      "significance": "우주 속 인류의 작은 자리를 보여준 상징적 사진으로, 행성 탐사와 지구 환경에 대한 시각을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pale Blue Dot (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pale_Blue_Dot"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "voyager-1",
+      "1990",
+      "pale-blue-dot",
+      "space",
+      "earth"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pale_Blue_Dot.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Pale_Blue_Dot.png/1280px-Pale_Blue_Dot.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png",
+      "title": "File:Pale Blue Dot.png",
+      "dateLabel": "1990-02-14 (확정)",
+      "credit": "Voyager 1 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1990년 2월 14일, 보이저 1호가 찍은 '창백한 푸른 점'",
+      "verified": true
+    },
+    "whyThisDaySky": "1990년 2월 14일, 보이저 1호가 60억km 밖에서 지구를 찍었다. 사진 속 지구는 한 줄기 빛 안의 작은 푸른 점이었다."
+  },
+  {
+    "id": "world-valentine-blizzard-1940",
+    "slug": "valentine-blizzard-1940",
+    "mmdd": "02-14",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 2월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1940년 밸런타인 대설 — 보스턴을 덮친 45cm 눈",
+    "one_liner": "1940년 2월 14일, 밸런타인 데이에 미국 북동부를 덮친 대설로 보스턴에 45cm 가까운 눈이 쌓이고 도심이 고립됐습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -0.5,
+      "temp_min_c": -1.8,
+      "temp_max_c": 0.3,
+      "precip_mm": 27.4,
+      "wind_kmh_max": 53.5,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3600&longitude=-71.0600&start_date=1940-02-14&end_date=1940-02-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 2월 14일, 미국 북동부에 '세인트 밸런타인 데이 블리자드'라 불리는 대설이 몰아쳤다. 뉴잉글랜드 남부에 최대 1.5피트(45cm)의 눈이 쌓이고 돌풍이 동반돼 보스턴 시내에서는 많은 사람들이 발이 묶였다. 남서부 펜실베이니아에서도 눈보라로 교통이 마비되고 여행객들이 대피했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 보스턴 격자는 눈(WMO 75)에 최저 -1.8°C·최고 0.3°C(일평균 -0.5°C)였고, 강수량 27.4mm, 최대 풍속 53.5km/h였습니다. 밸런타인 데이 아침, 대서양의 저기압이 뉴잉글랜드의 하늘에 짙은 눈구름을 불러왔다. 돌풍 섞인 눈보라가 반나절 만에 보스턴의 거리를 하얗게 묻었다.",
+      "significance": "1899년의 대블리자드와 함께 뉴잉글랜드의 대표적 2월 대설로, 겨울 폭풍이 밸런타인 데이를 덮친 사례로 남았다.",
+      "sources": [
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: Feb 14",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Feb_14"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "boston",
+      "1940",
+      "valentine",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1940년 2월 14일 밸런타인 데이, 대설이 뉴잉글랜드를 덮쳐 보스턴에 45cm 가까운 눈이 쌓였다."
+  },
+  {
+    "id": "world-gps-block2-launch-1989",
+    "slug": "gps-block2-launch-1989",
+    "mmdd": "02-14",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 2월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첫 GPS 블록 II 위성 — 델타 II의 처녀 비행",
+    "one_liner": "1989년 2월 14일, 케이프커내버럴에서 델타 II 로켓이 첫 운용형 GPS 위성 USA-35를 궤도에 올렸습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴 17A 발사대",
+      "country": "미국",
+      "lat": 28.43,
+      "lng": -80.57
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 22.3,
+      "temp_min_c": 21.9,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.2,
+      "station_distance_km": 8.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4300&longitude=-80.5700&start_date=1989-02-14&end_date=1989-02-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 2월 14일 18시 30분(그리니치 표준시), 델타 II 로켓의 첫 비행이 케이프커내버럴 17A 발사대에서 이뤄졌다. 이 발사로 첫 실용형 GPS 블록 II 위성 USA-35가 궤도에 올랐다. 이후 GPS는 군사 항법을 넘어 전 세계 민간의 위치 서비스가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 17A 발사대 격자는 맑음(WMO 0)에 최저 21.9°C·최고 23.2°C(일평균 22.3°C)였고, 강수량 0.0mm, 최대 풍속 22.2km/h였습니다. 플로리다의 오후 하늘로 델타 II 로켓이 처음 솟구쳐 올랐다. 그 머리에는 오늘날 사람들이 길을 찾을 때 쓰는 위성 항법의 첫 운용 위성이 실려 있었다.",
+      "significance": "첫 운용형 GPS 위성이자 델타 II 로켓의 첫 발사로, 위성 항법의 실용화를 연 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USA-35 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USA-35"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "gps",
+      "space",
+      "1989",
+      "delta-ii",
+      "cape-canaveral"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1989년 2월 14일, 케이프커내버럴의 하늘로 델타 II가 떠올라 첫 운용형 GPS 위성을 궤도에 올렸다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 1시 30분 (EST)"
+  }
+]

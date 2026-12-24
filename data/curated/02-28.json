@@ -1,0 +1,229 @@
+[
+  {
+    "id": "kr-2-28-daegu-1960",
+    "slug": "2-28-daegu-1960",
+    "mmdd": "02-28",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 2월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2·28 대구 학생의거 — 일요일 등교에 맞선 학생들",
+    "one_liner": "1960년 2월 28일, 부당한 일요일 등교 지시에 항의하던 대구 고등학생들이 거리로 나와 4·19혁명의 도화선이 됐습니다.",
+    "location": {
+      "name": "대구 반월당~경북도청",
+      "country": "대한민국",
+      "lat": 35.87,
+      "lng": 128.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 3.9,
+      "temp_min_c": -2.3,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8700&longitude=128.6000&start_date=1960-02-28&end_date=1960-02-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 2월 28일 정오, 경북고등학교 학생 800여 명이 부당한 일요일 등교 지시에 항의하는 결의문을 읽고 대구 시내로 나왔다. 이어 대구고, 경북여고 등 여러 학교 학생 1,500명이 시위에 합류해 경북도청 앞까지 행진했다. 이날의 학생 시위는 정부의 부정선거에 맞선 자발적 저항으로 4·19혁명의 도화선이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대구 반월당~경북도청 격자는 흐림(WMO 3)에 최저 -2.3°C·최고 10.0°C(일평균 3.9°C)였고, 강수량 0.0mm, 최대 풍속 7.9km/h였습니다. 1960년 2월 28일, 대구의 겨울 하늘 아래 일요일 아침 등교한 학생들이 교문을 박차고 나왔다. 1,500여 명의 학생이 시내를 가로질러 도청 앞에 모였다.",
+      "significance": "학생들이 스스로 조직한 첫 대규모 민주화 시위로, 3·15의거와 4·19혁명으로 이어졌다.",
+      "sources": [
+        {
+          "title": "한국민족문화대백과사전 — 2·28대구학생시위",
+          "url": "https://encykorea.aks.ac.kr/Article/E0075781"
+        },
+        {
+          "title": "위키백과 — 2·28 대구 학생의거 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/2%C2%B728_%EB%8C%80%EA%B5%AC_%ED%95%99%EC%83%9D%EC%9D%98%EA%B1%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "2-28",
+      "1960",
+      "daegu",
+      "student-movement",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1960년 2월 28일, 대구의 겨울 하늘 아래 고등학생 1,500명이 거리로 나와 부정선거에 맞섰다. 4·19혁명의 첫 불꽃이었다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "낮 12시 50분경 (KST)"
+  },
+  {
+    "id": "world-sts-36-1990",
+    "slug": "sts-36-1990",
+    "mmdd": "02-28",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 2월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-36 — 밤하늘을 가른 아틀란티스호",
+    "one_liner": "1990년 2월 28일, 우주왕복선 아틀란티스호가 케네디 우주센터에서 4번째 야간 발사를 시작했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.7,
+      "temp_min_c": 18.5,
+      "temp_max_c": 21.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1990-02-28&end_date=1990-02-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 2월 28일, 우주왕복선 아틀란티스호가 케네디 우주센터에서 STS-36 임무로 발사됐다. 이 임무는 미국 국방부의 위성을 궤도에 올리는 6번째 아틀란티스 비행이자 셔틀의 4번째 야간 발사였다. 임무 내용은 기밀로 분류돼 있었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 18.5°C·최고 21.3°C(일평균 19.7°C)였고, 강수량 0.0mm, 최대 풍속 22.4km/h였습니다. 1990년 2월 28일의 밤하늘로 아틀란티스호가 불꽃을 뿜으며 떠올랐다. 어두운 바다 위에 주황색 불빛이 길게 번지던 야간 발사였다.",
+      "significance": "미국 국방부의 기밀 위성을 실은 셔틀 임무로, 1990년대 초반 우주왕복선의 다목적 운용을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-36 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-36"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "1990",
+      "sts-36",
+      "night-launch",
+      "atlantis"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/STS-36_Launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/STS-36_Launch.jpg/1280px-STS-36_Launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-36_Launch.jpg",
+      "title": "File:STS-36 Launch.jpg",
+      "dateLabel": "1990-02-28 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1990년 2월 28일, STS-36으로 발사되는 아틀란티스호",
+      "verified": true
+    },
+    "whyThisDaySky": "1990년 2월 28일 밤, 케네디 우주센터의 하늘을 아틀란티스호가 가르며 4번째 야간 발사에 나섰다.",
+    "time_of_day": "night",
+    "local_time_label": "오전 2시 50분 (EST)"
+  },
+  {
+    "id": "world-prestonsburg-bus-crash-1958",
+    "slug": "prestonsburg-bus-crash-1958",
+    "mmdd": "02-28",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 2월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프레스턴스버그 스쿨버스 참사 — 불어난 강에 잠긴 버스",
+    "one_liner": "1958년 2월 28일, 비로 불어난 강물에 아침 등굣길 스쿨버스가 추락해 학생 26명과 운전사가 숨졌습니다.",
+    "location": {
+      "name": "미국 켄터키주 플로이드 카운티 (레비사 포크강)",
+      "country": "미국",
+      "lat": 37.55,
+      "lng": -82.75
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.4,
+      "temp_min_c": 5.2,
+      "temp_max_c": 12.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.7,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5500&longitude=-82.7500&start_date=1958-02-28&end_date=1958-02-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 2월 28일 아침 8시 10분, 켄터키주 플로이드 카운티의 23번 국도를 달리던 스쿨버스가 고장 차량을 피하려다 견인 트럭과 부딪혀 비로 불어난 레비사 포크 강으로 추락했다. 버스에는 초·중등학생 48명과 운전사가 타고 있었다. 얼음처럼 찬 강물 속에서 26명의 학생과 운전사가 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 켄터키주 플로이드 카운티 격자는 흐림(WMO 3)에 최저 5.2°C·최고 12.3°C(일평균 8.4°C)였고, 강수량 0.0mm, 최대 풍속 28.7km/h였습니다. 전날까지 내린 비로 레비사 포크 강은 얼음처럼 차갑게 불어나 있었다. 2월의 아침, 스쿨버스는 강둑을 미끄러져 강물로 떨어졌다.",
+      "significance": "미국 역사상 여섯 번째로 큰 버스 참사로, 이후 통학버스 안전 기준과 위험 도로 관리가 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Prestonsburg, Kentucky, bus crash (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Prestonsburg,_Kentucky,_bus_crash"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "bus-crash",
+      "kentucky",
+      "1958",
+      "flood",
+      "tragedy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Prestonsburgbusdisaster.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Prestonsburgbusdisaster.jpg/1280px-Prestonsburgbusdisaster.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Prestonsburgbusdisaster.jpg",
+      "title": "File:Prestonsburgbusdisaster.jpg",
+      "dateLabel": "1958년",
+      "credit": "Kentucky National Guard Public Affairs Office / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1958년 프레스턴스버그 스쿨버스 참사",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 2월 28일, 비로 불어난 켄터키의 강물에 스쿨버스가 빠져 학생 26명이 숨졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 10분 (EST)"
+  }
+]

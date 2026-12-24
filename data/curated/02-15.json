@@ -1,0 +1,225 @@
+[
+  {
+    "id": "world-chelyabinsk-meteor-2013",
+    "slug": "chelyabinsk-meteor-2013",
+    "mmdd": "02-15",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 2월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첼랴빈스크 운석 — 하늘에서 터진 18m의 돌",
+    "one_liner": "2013년 2월 15일, 러시아 첼랴빈스크 상공에서 18m 크기의 소행성이 폭발해 1,500명 넘게 다쳤습니다.",
+    "location": {
+      "name": "러시아 첼랴빈스크",
+      "country": "러시아",
+      "lat": 55.15,
+      "lng": 61.41
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -10.9,
+      "temp_min_c": -13.9,
+      "temp_max_c": -7.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.9,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.1500&longitude=61.4100&start_date=2013-02-15&end_date=2013-02-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 2월 15일 오전 9시 20분경, 러시아 우랄산맥 남부 첼랴빈스크 상공에서 지름 약 18m의 소행성이 대기권에서 폭발했다. 폭발로 생긴 충격파가 유리창을 깨뜨려 1,500명 넘게 다쳤고 건물들이 손상됐다. 이 폭발은 같은 날 지구를 스쳐 지나간 소행성 2012 DA14와는 무관한 것으로 확인됐다.",
+      "weather_context": "ERA5 재분석에서 이날 러시아 첼랴빈스크 격자는 흐림(WMO 3)에 최저 -13.9°C·최고 -7.9°C(일평균 -10.9°C)였고, 강수량 0.0mm, 최대 풍속 9.9km/h였습니다. 추운 겨울 아침의 하늘에 갑자기 태양보다 밝은 불덩이가 나타났다. 몇 초 뒤 하늘에서 터진 충격파가 도시의 유리창을 산산이 부쉈다.",
+      "significance": "현대 도시 상공에서 일어난 가장 큰 규모의 소행성 공중 폭발로, 행성 방어와 소행성 감시의 중요성을 부각시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Chelyabinsk meteor (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "meteor",
+      "russia",
+      "2013",
+      "chelyabinsk",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2013년 2월 15일 아침, 첼랴빈스크의 맑은 겨울 하늘이 돌연 태양보다 밝게 타올랐다. 18m의 운석이 하늘에서 폭발했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 20분 (YEKT)"
+  },
+  {
+    "id": "world-ocean-ranger-1982",
+    "slug": "ocean-ranger-1982",
+    "mmdd": "02-15",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 2월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오션 레인저호 침몰 — 대서양 폭풍 속 굴착기지",
+    "one_liner": "1982년 2월 15일, 뉴펀들랜드 앞바다의 유전 굴착선 오션 레인저호가 폭풍을 맞고 뒤집혀 승무원 84명이 모두 숨졌습니다.",
+    "location": {
+      "name": "캐나다 뉴펀들랜드 그랜드뱅크스 앞바다",
+      "country": "캐나다",
+      "lat": 46.726,
+      "lng": -48.836
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -4.8,
+      "temp_min_c": -5.7,
+      "temp_max_c": -2.3,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 81.3,
+      "station_distance_km": 6.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.7260&longitude=-48.8360&start_date=1982-02-15&end_date=1982-02-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 2월 15일, 뉴펀들랜드 그랜드뱅크스 앞바다에서 석유 굴착선 오션 레인저호가 겨울 폭풍을 맞고 뒤집혀 침몰했다. 시속 190km 가까운 바람과 30m가 넘는 파도가 몰아쳤고, 승무원 84명 전원이 숨졌다. 이 사고로 해상 석유 시설의 안전 기준과 구조 체계가 재검토됐다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 뉴펀들랜드 그랜드뱅크스 앞바다 격자는 눈(WMO 71)에 최저 -5.7°C·최고 -2.3°C(일평균 -4.8°C)였고, 강수량 0.7mm, 최대 풍속 81.3km/h였습니다. 북대서양의 겨울 폭풍이 그랜드뱅크스 앞바다를 뒤덮었다. 거대한 파도가 반잠수식 굴착선을 덮치며 오션 레인저호는 그날 밤 수면 아래로 사라졌다.",
+      "significance": "해상 석유 굴착 시설 안전의 전환점이 된 참사로, 캐나다 해상 안전 규정이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ocean Ranger (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ocean_Ranger"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "ocean",
+      "storm",
+      "newfoundland",
+      "1982",
+      "oil-rig"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/OceanRanger.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/OceanRanger.jpg/1280px-OceanRanger.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:OceanRanger.jpg",
+      "title": "File:OceanRanger.jpg",
+      "dateLabel": "1980년대 (추정)",
+      "credit": "Guarda Costiera statunitens / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "미 해안경비대 보고서에 실린 오션 레인저호 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1982년 2월 15일, 대서양의 겨울 폭풍이 오션 레인저호를 덮쳤다. 30m의 파도 앞에서 84명이 바다에 남았다."
+  },
+  {
+    "id": "world-gulf-snowstorm-1895",
+    "slug": "gulf-snowstorm-1895",
+    "mmdd": "02-15",
+    "year": 1895,
+    "solar_year": 1895,
+    "display_date": "1895년 2월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1895년 걸프 연안 대설 — 휴스턴에 50cm가 쌓이다",
+    "one_liner": "1895년 2월 15일, 멕시코만 연안의 휴스턴과 뉴올리언스에 20~25cm가 넘는 눈이 내려 기록적인 대설이 됐습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴",
+      "country": "미국",
+      "lat": 29.76,
+      "lng": -95.37
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -3.9,
+      "temp_min_c": -6.8,
+      "temp_max_c": -0.9,
+      "precip_mm": 2.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1895_TMIN_2m.nc?var=tmin&latitude=29.7600&longitude=264.6300&time_start=1895-02-15T00:00:00Z&time_end=1895-02-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1895년 2월 14일부터 15일까지 멕시코만 연안을 따라 텍사스에서 루이지애나, 앨라배마까지 큰 눈이 내렸다. 휴스턴에는 약 20인치(50cm), 갤버스턴에 15인치, 레인에는 24인치의 눈이 쌓였고, 뉴올리언스에도 8~10인치의 눈이 내렸다. 멕시코 국경의 브라운즈빌과 탬피코 해안에도 눈이 내려 미국 역사상 가장 이례적인 해안 대설로 꼽힌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 텍사스주 휴스턴 격자는 최저 -6.8°C·최고 -0.9°C, 강수량 2.3mm의 눈 · 추위 날씨로 재분석됩니다. 멕시코만 위로 차가운 북풍과 습한 바다 공기가 부딪히며 눈구름이 만들어졌다. 아열대의 해안 도시에 이틀 밤낮으로 눈이 내려 거리가 하얗게 덮였다.",
+      "significance": "미국 남부 해안 기상 관측 사상 가장 극적인 대설 중 하나로, 멕시코만의 눈을 보여주는 대표 사례다.",
+      "sources": [
+        {
+          "title": "NWS Houston/Galveston — Valentine's Day Climate Data",
+          "url": "https://www.weather.gov/hgx/climate_holidays_valentines"
+        },
+        {
+          "title": "Weather.com — Valentine's 1895 Gulf Snowstorm",
+          "url": "https://weather.com/news/weather/news/2025-02-13-on-todays-date-valentines-1895-snowstorm-gulf-coast"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "snow",
+      "gulf-coast",
+      "houston",
+      "1895",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/New_Orleans_Snow_Feb_1895_in_Carrollton.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/New_Orleans_Snow_Feb_1895_in_Carrollton.jpg/1280px-New_Orleans_Snow_Feb_1895_in_Carrollton.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Orleans_Snow_Feb_1895_in_Carrollton.jpg",
+      "title": "File:New Orleans Snow Feb 1895 in Carrollton.jpg",
+      "dateLabel": "1895년 2월 (확정)",
+      "credit": "Photographer not credited / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1895년 2월, 눈에 덮인 뉴올리언스 캐럴턴",
+      "verified": true
+    },
+    "whyThisDaySky": "1895년 2월 15일, 멕시코만 연안 휴스턴에 50cm의 눈이 쌓였다. 아열대 해안에 기록적인 대설이 내린 날이었다."
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-thames-frost-fair-1814",
+    "slug": "thames-frost-fair-1814",
+    "mmdd": "02-02",
+    "year": 1814,
+    "solar_year": 1814,
+    "display_date": "1814년 2월 2일 (서리 축제 둘째 날)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "템스강 마지막 서리 축제 — 얼음 위의 런던",
+    "one_liner": "1814년 2월, 런던 템스강이 꽁꽁 얼어붙어 인쇄소와 주점이 늘어선 마지막 서리 축제가 열렸습니다.",
+    "location": {
+      "name": "영국 런던 템스강 (블랙프라이어스~런던 브리지)",
+      "country": "영국",
+      "lat": 51.508,
+      "lng": -0.098
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "혹한·결빙",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1814년 당시 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The frost fair of 1814 began on 1 February, and lasted four days, between Blackfriars Bridge and London Bridge. ... Temperatures had been below freezing every night from 27 December 1813 to 7 February 1814 and numerous Londoners made their way onto the frozen Thames. ... This was the last frost fair.",
+      "hanja_seal": "氷",
+      "source_name": "역사 기록 (Wikipedia — River Thames frost fairs)",
+      "source_url": "https://en.wikipedia.org/wiki/River_Thames_frost_fairs"
+    },
+    "editorial": {
+      "summary": "1814년 2월 1일부터 나흘간 런던의 템스강이 얼어붙은 채로 마지막 '서리 축제'가 열렸다. 블랙프라이어스 다리와 런던 브리지 사이 얼음 위에 천막과 인쇄소가 들어서고 코끼리를 강 위로 건너게 하는 구경거리까지 벌어졌다. 1813년 12월 27일부터 1814년 2월 7일까지 밤마다 영하를 기록했지만, 이후 강이 얼지 않아 이것이 마지막 축제가 됐다.",
+      "weather_context": "1814년 2월 1일부터 나흘간 런던 템스강이 얼어붙어 마지막 서리 축제가 열렸다. 1813년 12월 27일부터 이듬해 2월 7일까지 밤마다 기온이 영하로 내려갔고, 시민들은 다리 사이 얼음 위로 걸어 나왔다.",
+      "significance": "소빙하기 런던의 대표적 겨울 풍경이자, 템스강이 완전히 얼어붙어 사람들이 그 위에서 축제를 벌인 마지막 기록이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — River Thames frost fairs (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/River_Thames_frost_fairs"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "london",
+      "1814",
+      "frost-fair",
+      "frozen-river",
+      "little-ice-age"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1814년 2월 2일, 런던 템스강은 얼음 위에 사람들이 모여드는 마지막 서리 축제로 들떠 있었다. 그 뒤로 강은 다시 얼지 않았다."
+  },
+  {
+    "id": "world-serum-run-nome-1925",
+    "slug": "serum-run-nome-1925",
+    "mmdd": "02-02",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 2월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노움 혈청 수송 — 1,085km를 달린 개썰매",
+    "one_liner": "1925년 2월 2일 새벽, 디프테리아 항혈청을 실은 개썰매가 영하의 알래스카를 가로질러 노움에 당도했습니다.",
+    "location": {
+      "name": "미국 알래스카주 노움",
+      "country": "미국",
+      "lat": 64.501,
+      "lng": -165.406
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -27.0,
+      "temp_min_c": -28.9,
+      "temp_max_c": -25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=64.5010&longitude=194.5940&time_start=1925-02-02T00:00:00Z&time_end=1925-02-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 겨울, 알래스카 노움에 디프테리아가 번지자 20명의 머셔와 150여 마리 개를 동원한 혈청 릴레이가 시작됐다. 674마일(1,085km)의 얼어붙은 알래스카 내륙을 5일 반 만에 달려, 2월 2일 새벽 마지막 썰매가 노움에 혈청을 전달했다. 최종 구간을 달린 개 '발토'와 '토고'는 이 수송으로 유명해졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 알래스카주 노움 격자는 최저 -28.9°C·최고 -25.1°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 영하의 알래스카 겨울 하늘 아래, 체감 온도가 영하 57도까지 떨어지는 밤에도 썰매 개들은 쉬지 않았다. 눈보라가 잠시 걷힌 새벽, 마지막 썰매가 노움에 닿았다.",
+      "significance": "극한의 겨울 날씨 속 보급 릴레이로 노움의 유행병을 늦춘 사건으로, 발토는 미국을 상징하는 개가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1925 serum run to Nome (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "alaska",
+      "1925",
+      "serum-run",
+      "dog-sled",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Gunnar_Kaasen_with_Balto.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Gunnar_Kaasen_with_Balto.jpg/1280px-Gunnar_Kaasen_with_Balto.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gunnar_Kaasen_with_Balto.jpg",
+      "title": "File:Gunnar Kaasen with Balto.jpg",
+      "dateLabel": "1925년",
+      "credit": "Brown Brothers / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "혈청 수송을 마치고 돌아온 개 '발토'와 머셔 거너 카센",
+      "verified": true
+    },
+    "whyThisDaySky": "1925년 2월 2일, 영하의 알래스카 하늘 아래를 5일 반 동안 달려온 개썰매가 디프테리아 혈청을 노움에 전했다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 5시 30분경 (AKT)"
+  },
+  {
+    "id": "world-groundhog-day-1887",
+    "slug": "groundhog-day-1887",
+    "mmdd": "02-02",
+    "year": 1887,
+    "solar_year": 1887,
+    "display_date": "1887년 2월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그라운드호그 데이 — 그림자로 겨울을 점치다",
+    "one_liner": "1887년 2월 2일, 펜실베이니아 펑수토니에서 겨울이 더 갈지 봄이 올지 그림자로 점치는 그라운드호그 데이가 처음 지켜졌습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 펑수토니",
+      "country": "미국",
+      "lat": 40.943,
+      "lng": -78.971
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -5.5,
+      "temp_min_c": -10.4,
+      "temp_max_c": -0.6,
+      "precip_mm": 23.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1887_TMIN_2m.nc?var=tmin&latitude=40.9430&longitude=281.0290&time_start=1887-02-02T00:00:00Z&time_end=1887-02-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1887년 2월 2일, 펜실베이니아주 펑수토니에서 지역 신문이 마모트(그라운드호그)의 그림자로 겨울의 길이를 점치는 행사를 치렀다. 이는 독일계 이주민의 전승에서 비롯한 것으로, 그라운드호그가 굴에서 나와 그림자를 보면 겨울이 6주 더 계속되고, 보지 못하면 봄이 일찍 온다고 여겼다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 펜실베이니아주 펑수토니 격자는 최저 -10.4°C·최고 -0.6°C, 강수량 23.2mm의 눈 · 추위 날씨로 재분석됩니다. 2월 2일의 하늘에 해가 비치느냐가 그날의 점괘를 갈랐다. 구름이 해를 가리면 봄이, 맑은 햇살이 그림자를 만들면 6주 더 긴 겨울이 예고됐다.",
+      "significance": "날씨를 점치는 민속이 미국의 대표적 계절 행사로 자리 잡은 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Groundhog Day (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Groundhog_Day"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "groundhog-day",
+      "pennsylvania",
+      "1887",
+      "folklore",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Groundhog_Day%2C_Punxsutawney%2C_2013-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Groundhog_Day%2C_Punxsutawney%2C_2013-1.jpg/1280px-Groundhog_Day%2C_Punxsutawney%2C_2013-1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Groundhog_Day,_Punxsutawney,_2013-1.jpg",
+      "title": "File:Groundhog Day, Punxsutawney, 2013-1.jpg",
+      "dateLabel": "2013-02-02 (확정)",
+      "credit": "Anthony Quintano / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2013년 펑수토니 고블러스 노브의 그라운드호그 데이 행사",
+      "verified": true
+    },
+    "whyThisDaySky": "1887년 2월 2일, 펑수토니의 사람들이 그라운드호그의 그림자로 겨울의 끝을 점치기 시작했다. 맑은 하늘은 6주 더 이어질 겨울을 뜻했다."
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "id": "world-channel-dash-1942",
+    "slug": "channel-dash-1942",
+    "mmdd": "02-11",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "채널 대시 — 겨울 안개 속을 지나간 독일 함대",
+    "one_liner": "1942년 2월 11일 밤, 겨울 안개와 눈으로 항공기가 뜨지 못한 영국 해협을 독일 전함 3척이 그대로 통과했습니다.",
+    "location": {
+      "name": "영국 해협 (두버 해협)",
+      "country": "영국 해협",
+      "lat": 51.1,
+      "lng": 1.4
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 1.0,
+      "temp_min_c": -0.9,
+      "temp_max_c": 2.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.3,
+      "station_distance_km": 8.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.1000&longitude=1.4000&start_date=1942-02-11&end_date=1942-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 2월 11일 밤 10시 45분, 독일 전함 샤른호르스트와 그나이제나우, 순양함 프린츠 오이겐을 포함한 함대가 프랑스 브레스트를 떠나 영국 해협을 따라 독일로 향했다. 겨울 날씨로 시야가 나빠지고 눈에 활주로가 막혀 영국 항공대가 제대로 출격하지 못한 가운데, 함대는 반나절 넘게 발각되지 않고 해협을 통과했다. 영국군은 뒤늦게 공격에 나섰지만 큰 피해를 주지 못했다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 해협 격자는 흐림(WMO 3)에 최저 -0.9°C·최고 2.7°C(일평균 1.0°C)였고, 강수량 0.0mm, 최대 풍속 21.3km/h였습니다. 1942년 2월 11일, 겨울 안개와 눈이 영국 남부의 비행장을 덮었다. 시야가 막힌 해협의 밤바다를 세 척의 큰 배가 조용히 빠져나갔다.",
+      "significance": "겨울 기상과 안개가 정찰과 공군의 출격을 막으며 해전의 승패를 좌우한 사례로, 영국 해군의 해협 봉쇄가 허점을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Channel Dash (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Channel_Dash"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "wwii",
+      "channel-dash",
+      "1942",
+      "fog",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Scharnhorst-29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Scharnhorst-29.jpg/1280px-Scharnhorst-29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Scharnhorst-29.jpg",
+      "title": "File:Scharnhorst-29.jpg",
+      "dateLabel": "1940년대 (추정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "독일 전함 샤른호르스트",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 2월 11일 밤, 겨울 안개와 눈으로 항공기가 뜨지 못한 영국 해협을 독일 전함들이 그대로 빠져나갔다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 10시 45분 (독일 시간)"
+  },
+  {
+    "id": "kr-yeongjong-bridge-pileup-2015",
+    "slug": "yeongjong-bridge-pileup-2015",
+    "mmdd": "02-11",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "영종대교 106중 추돌 — 10m 앞도 보이지 않던 안개",
+    "one_liner": "2015년 2월 11일 오전, 짙은 안개에 덮인 인천 영종대교에서 106대가 잇달아 추돌해 2명이 숨졌습니다.",
+    "location": {
+      "name": "인천 영종대교",
+      "country": "대한민국",
+      "lat": 37.545,
+      "lng": 126.582
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 0.9,
+      "temp_min_c": -2.3,
+      "temp_max_c": 4.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.9,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5450&longitude=126.5820&start_date=2015-02-11&end_date=2015-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 2월 11일 오전 9시 40분경, 인천 영종대교 서울 방향 구간에서 차량 106대가 잇달아 추돌했다. 사고 당시 해무와 복사안개가 겹쳐 가시거리가 10~15m에 불과했고, 앞차의 비상등도 보이지 않을 정도였다. 이 사고로 2명이 숨지고 70여 명이 다쳤으며, 인천공항에는 오전 4시 30분부터 저시정 경보가 내려졌다.",
+      "weather_context": "ERA5 재분석에서 이날 인천 영종대교 격자는 흐림(WMO 3)에 최저 -2.3°C·최고 4.5°C(일평균 0.9°C)였고, 강수량 0.0mm, 최대 풍속 12.9km/h였습니다. 바다에서 밀려온 해무와 밤사이 복사냉각으로 생긴 안개가 다리 위에 엉켜 가시거리를 10m로 줄였다. 앞차의 불빛조차 보이지 않던 회색 하늘 아래에서 연쇄 추돌이 시작됐다.",
+      "significance": "안개가 고속도로에서 얼마나 치명적일 수 있는지 보여준 사고로, 이후 해안 대교의 안개 관측과 통제 시스템이 논의됐다.",
+      "sources": [
+        {
+          "title": "연합뉴스 — 습한 대기·복사냉각 탓 영종대교 '짙은 안개' 휩싸여 (2015-02-11)",
+          "url": "https://www.yna.co.kr/view/AKR20150211104700004"
+        },
+        {
+          "title": "연합뉴스 — 어쩌다가 105중 추돌사고…사고 커진 이유는 (2015-02-11)",
+          "url": "https://www.yna.co.kr/view/AKR20150211173400065"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "fog",
+      "incheon",
+      "2015",
+      "yeongjong-bridge",
+      "traffic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Yeongjong_Bridge.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeongjong_Bridge.jpg/1280px-Yeongjong_Bridge.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yeongjong_Bridge.jpg",
+      "title": "File:Yeongjong Bridge.jpg",
+      "dateLabel": "2000년대 (추정)",
+      "credit": "NHRHS2010 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "인천 영종대교",
+      "verified": true
+    },
+    "whyThisDaySky": "2015년 2월 11일 오전, 영종대교를 덮은 짙은 안개로 시야가 10m까지 좁아졌다. 그 안개 속에서 106대가 잇달아 부딪혔다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 40분경 (KST)"
+  },
+  {
+    "id": "world-sts-82-1997",
+    "slug": "sts-82-1997",
+    "mmdd": "02-11",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-82 발사 — 허블을 다시 손보러 가다",
+    "one_liner": "1997년 2월 11일, 디스커버리호가 허블 우주망원경 수리를 위해 케네디 우주센터를 떠났습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.4,
+      "temp_min_c": 12.3,
+      "temp_max_c": 16.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1997-02-11&end_date=1997-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 2월 11일, 우주왕복선 디스커버리호가 케네디 우주센터에서 발사돼 두 번째 허블 우주망원경 정비 임무를 수행했다. 우주인들은 여러 차례 우주유영으로 허블의 관측 장비를 교체하고 업그레이드해 망원경의 연구 능력을 크게 높였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 12.3°C·최고 16.1°C(일평균 14.4°C)였고, 강수량 0.0mm, 최대 풍속 22.2km/h였습니다. 플로리다의 겨울 밤하늘을 디스커버리호의 불꽃이 가르며 허블을 향해 떠올랐다. 우주로 불어올린 망원경을 다시 손보는 임무였다.",
+      "significance": "허블 우주망원경을 현대 천문학의 중심 도구로 만든 정비 임무 중 하나로, 우주에서의 위성 수리 가능성을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-82 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-82"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "hubble",
+      "1997",
+      "sts-82",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/STS-82_Launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/STS-82_Launch.jpg/1280px-STS-82_Launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-82_Launch.jpg",
+      "title": "File:STS-82 Launch.jpg",
+      "dateLabel": "1997-02-11 (확정)",
+      "credit": "NASA Hubble / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1997년 2월 11일, STS-82 임무로 발사되는 디스커버리호",
+      "verified": true
+    },
+    "whyThisDaySky": "1997년 2월 11일, 케네디 우주센터의 밤하늘을 디스커버리호가 가르며 허블 우주망원경을 다시 손보러 떠났다.",
+    "time_of_day": "night",
+    "local_time_label": "오전 3시 55분 (EST)"
+  }
+]

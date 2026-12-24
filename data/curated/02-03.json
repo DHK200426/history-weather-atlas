@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-iran-blizzard-1972",
+    "slug": "iran-blizzard-1972",
+    "mmdd": "02-03",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 2월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1972년 이란 대설 — 역사상 가장 많은 목숨을 앗은 눈보라",
+    "one_liner": "1972년 2월 3일부터 일주일간 이란을 덮친 눈보라로 4,000명 넘게 숨지고 시골 지역에 7.9m의 눈이 쌓였습니다.",
+    "location": {
+      "name": "이란 아르다빌",
+      "country": "이란",
+      "lat": 38.25,
+      "lng": 48.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -11.5,
+      "temp_min_c": -15.9,
+      "temp_max_c": -7.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.1,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.2500&longitude=48.2900&start_date=1972-02-03&end_date=1972-02-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 2월 3일부터 약 일주일간 이란 북서부와 중부, 남부를 덮친 한파와 눈보라로 4,000명 이상이 숨졌다. 시골 지역 적설량은 7.9m를 넘어 기록상 가장 많은 사망자를 낸 눈보라가 됐다. 이 대설은 4년간 이어진 가뭄 끝에 찾아왔다.",
+      "weather_context": "ERA5 재분석에서 이날 이란 아르다빌 격자는 흐림(WMO 3)에 최저 -15.9°C·최고 -7.5°C(일평균 -11.5°C)였고, 강수량 0.0mm, 최대 풍속 7.1km/h였습니다. 4년 가뭄에 지친 땅 위로 하늘의 문이 열린 듯 눈이 쏟아졌다. 일주일 동안 마을을 통째로 묻은 눈은 그해 이란의 겨울을 기록적인 비극으로 남겼다.",
+      "significance": "기네스북에 '역사상 가장 치명적인 눈보라'로 기록된 기상 재난이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1972 Iran blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1972_Iran_blizzard"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "blizzard",
+      "iran",
+      "1972",
+      "snow",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1972_Blizzard_in_Iran_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1972_Blizzard_in_Iran_2.jpg/1280px-1972_Blizzard_in_Iran_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1972_Blizzard_in_Iran_2.jpg",
+      "title": "File:1972 Blizzard in Iran 2.jpg",
+      "dateLabel": "1972년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 이란 대설 당시 눈보라 속에서 차바퀴에 체인을 감는 사람",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 2월 3일, 이란에 일주일짜리 눈보라가 시작됐다. 7.9m의 눈이 마을을 덮고 4,000명 넘는 사람이 목숨을 잃었다."
+  },
+  {
+    "id": "world-day-the-music-died-1959",
+    "slug": "day-the-music-died-1959",
+    "mmdd": "02-03",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 2월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "음악이 죽은 날 — 겨울 밤의 작은 비행기",
+    "one_liner": "1959년 2월 3일, 눈과 진눈깨비가 몰아치던 아이오와의 밤에 경비행기가 추락해 록 음악가 세 명이 숨졌습니다.",
+    "location": {
+      "name": "미국 아이오와주 클리어레이크",
+      "country": "미국",
+      "lat": 43.22,
+      "lng": -93.381
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -7.8,
+      "temp_min_c": -15.9,
+      "temp_max_c": -4.8,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 29.5,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.2200&longitude=-93.3810&start_date=1959-02-03&end_date=1959-02-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 2월 3일 새벽, 아이오와주 클리어레이크 인근에서 경비행기 비치크래프트 보난자가 이륙 직후 추락해 버디 홀리, 리치 밸런스, J.P. 리처드슨과 조종사 로저 피터슨이 숨졌다. 전날 밤부터 한랭전선이 지나가며 비가 눈으로 바뀌고 공항이 폐쇄될 만큼 날씨가 나빠진 가운데, 조종사는 계기 비행 자격 없이 밤하늘로 이륙했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아이오와주 클리어레이크 격자는 눈(WMO 73)에 최저 -15.9°C·최고 -4.8°C(일평균 -7.8°C)였고, 강수량 1.5mm, 최대 풍속 29.5km/h였습니다. 눈과 진눈깨비가 날리던 한밤의 하늘로 작은 비행기가 떠올랐다. 시야가 막힌 겨울 밤, 비행기는 이륙한 지 몇 분 만에 옥수수밭에 떨어졌다.",
+      "significance": "록 음악의 첫 대형 항공 참사로, 돈 맥클린의 노래 'American Pie'를 통해 '음악이 죽은 날'로 불리게 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Day the Music Died (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Day_the_Music_Died"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "aviation",
+      "iowa",
+      "1959",
+      "rock-and-roll",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1959년 2월 3일, 눈과 진눈깨비가 몰아치던 아이오와의 밤하늘에서 경비행기가 추락했다. 버디 홀리와 동료 가수들이 숨졌다.",
+    "time_of_day": "night",
+    "local_time_label": "새벽 1시경 (CT)"
+  },
+  {
+    "id": "world-sts-63-1995",
+    "slug": "sts-63-1995",
+    "mmdd": "02-03",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 2월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-63 발사 — 여성 최초로 셔틀을 조종한 날",
+    "one_liner": "1995년 2월 3일, 디스커버리호가 밤하늘로 떠올라 아일린 콜린스가 여성 최초의 우주왕복선 조종사가 됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 17.6,
+      "temp_min_c": 14.3,
+      "temp_max_c": 21.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1995-02-03&end_date=1995-02-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 2월 3일 새벽, 우주왕복선 디스커버리호가 케네디 우주센터를 떠나 STS-63 임무를 시작했다. 아일린 콜린스는 여성 최초의 우주왕복선 조종사가 됐고, 이 임무는 미국 셔틀이 러시아의 우주정거장 미르에 처음 근접한 비행이기도 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 구름 조금(WMO 1)에 최저 14.3°C·최고 21.5°C(일평균 17.6°C)였고, 강수량 0.0mm, 최대 풍속 21.4km/h였습니다. 플로리다의 어두운 겨울 새벽 하늘을 주황색 불꽃이 가르며 디스커버리호가 떠올랐다. 밤하늘에 남은 연기 궤적이 새로운 기록의 출발을 알렸다.",
+      "significance": "여성 최초의 셔틀 조종사 탄생과 미·러 우주 협력의 첫 근접 비행이라는 두 이정표를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-63 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-63"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "1995",
+      "sts-63",
+      "eileen-collins",
+      "night-launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/STS-63_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/STS-63_launch.jpg/1280px-STS-63_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-63_launch.jpg",
+      "title": "File:STS-63 launch.jpg",
+      "dateLabel": "1995-02-03 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1995년 2월 3일, STS-63 임무로 발사되는 디스커버리호",
+      "verified": true
+    },
+    "whyThisDaySky": "1995년 2월 3일, 겨울 밤의 케네디 우주센터 하늘을 디스커버리호가 가르며 여성 최초의 셔틀 조종사가 탄생했다.",
+    "time_of_day": "night",
+    "local_time_label": "오전 12시 22분 (EST)"
+  }
+]

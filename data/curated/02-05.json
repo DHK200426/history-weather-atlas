@@ -1,0 +1,214 @@
+[
+  {
+    "id": "world-super-tuesday-tornado-2008",
+    "slug": "super-tuesday-tornado-2008",
+    "mmdd": "02-05",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 2월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2008년 슈퍼 화요일 토네이도 — 겨울 밤의 회오리",
+    "one_liner": "2008년 2월 5일, 미국 남부를 덮친 토네이도로 57명이 숨지고 300건 넘는 회오리 피해가 보고됐습니다.",
+    "location": {
+      "name": "미국 테네시주 잭슨",
+      "country": "미국",
+      "lat": 35.61,
+      "lng": -88.81
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 19.1,
+      "temp_min_c": 17.3,
+      "temp_max_c": 22.2,
+      "precip_mm": 23.9,
+      "wind_kmh_max": 25.2,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6100&longitude=-88.8100&start_date=2008-02-05&end_date=2008-02-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 2월 5일부터 6일까지 미국 남부와 오하이오 밸리, 미주리까지 광범위한 토네이도가 이어졌다. 슈퍼 화요일 예비선거일에 맞춰 발생해 '2008 슈퍼 화요일 토네이도'라 불리며, 57명이 숨지고 300건이 넘는 토네이도·강풍 피해 보고가 이어졌다. 테네시주가 가장 큰 피해를 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 테네시주 잭슨 격자는 비(WMO 63)에 최저 17.3°C·최고 22.2°C(일평균 19.1°C)였고, 강수량 23.9mm, 최대 풍속 25.2km/h였습니다. 따뜻한 남풍이 겨울의 찬 공기와 부딪히며 남부의 하늘에 회오리 구름이 늘어섰다. 해가 진 뒤에도 슈퍼셀이 밤하늘을 가로지르며 마을을 덮쳤다.",
+      "significance": "겨울철에도 대규모 토네이도가 발생할 수 있음을 보여준 사례로, 미국 토네이도 연구와 경보 체계에 중요한 기록으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2008 Super Tuesday tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2008_Super_Tuesday_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "usa",
+      "2008",
+      "super-tuesday",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tornado_damage_Clinton.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tornado_damage_Clinton.jpg/1280px-Tornado_damage_Clinton.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tornado_damage_Clinton.jpg",
+      "title": "File:Tornado damage Clinton.jpg",
+      "dateLabel": "2008-02-05 (확정)",
+      "credit": "NOAA. Uploader was JForget at en.wikipedia / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2008년 2월 5일, 아칸소주 클린턴의 토네이도 피해",
+      "verified": true
+    },
+    "whyThisDaySky": "2008년 2월 5일, 겨울에서 봄으로 넘어가는 남부의 하늘에서 대규모 토네이도가 시작됐다. 밤새 회오리가 마을을 덮쳤다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 늦게부터 밤사이 (CT)"
+  },
+  {
+    "id": "world-san-francisco-snow-1887",
+    "slug": "san-francisco-snow-1887",
+    "mmdd": "02-05",
+    "year": 1887,
+    "solar_year": 1887,
+    "display_date": "1887년 2월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1887년 샌프란시스코 대설 — 안개 도시에 내린 눈",
+    "one_liner": "1887년 2월 5일, 샌프란시스코 시내에 4인치(10cm) 가까운 눈이 내려 기록상 가장 큰 적설로 남았습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코",
+      "country": "미국",
+      "lat": 37.775,
+      "lng": -122.419
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 4.8,
+      "temp_min_c": 3.4,
+      "temp_max_c": 6.2,
+      "precip_mm": 9.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1887_TMIN_2m.nc?var=tmin&latitude=37.7750&longitude=237.5810&time_start=1887-02-05T00:00:00Z&time_end=1887-02-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1887년 2월 5일, 샌프란시스코 시내에 약 4인치(10cm)의 눈이 내리고 서쪽 언덕에는 7인치가 쌓였다. 기록상 샌프란시스코에서 가장 큰 눈으로, 시민들은 눈싸움을 벌이며 놀았다. 1976년 2월 5일에도 새크라멘토에 2인치의 눈이 내리는 등, 캘리포니아의 2월은 가끔 이런 이례적인 눈을 만든다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 최저 3.4°C·최고 6.2°C, 강수량 9.1mm의 비 날씨로 재분석됩니다. 태평양의 안개 도시에 하늘에서 눈이 내렸다. 평소 비가 내리던 하늘이 눈송이를 흘려보내자 도시의 언덕이 하얗게 덮였다. 20CRv3 재분석은 이날 강수를 비로 분류했지만, 당시 기록은 시내에 10cm 가까이 눈이 쌓였다고 전한다.",
+      "significance": "샌프란시스코 기상 관측 사상 가장 큰 적설로 남은 이례적인 해안 대설이다.",
+      "sources": [
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: Feb 5",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Feb_05"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "snow",
+      "san-francisco",
+      "1887",
+      "california",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1887년 2월 5일, 샌프란시스코의 하늘에서 눈이 쏟아졌다. 시내에 10cm 가까이 쌓인 기록상 가장 큰 눈이었다."
+  },
+  {
+    "id": "world-uk-snow-2012",
+    "slug": "uk-snow-2012",
+    "mmdd": "02-05",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 2월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2012년 영국 폭설 — 히드로 공항의 절반이 멈추다",
+    "one_liner": "2012년 2월 5일, 잉글랜드 동부와 런던에 10~15cm의 눈이 내려 히드로 공항 항공편이 절반 이상 취소됐습니다.",
+    "location": {
+      "name": "영국 런던 히드로 공항",
+      "country": "영국",
+      "lat": 51.47,
+      "lng": -0.454
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": 0.9,
+      "temp_min_c": 0.0,
+      "temp_max_c": 2.0,
+      "precip_mm": 4.8,
+      "wind_kmh_max": 22.1,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=-0.4540&start_date=2012-02-05&end_date=2012-02-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 2월 4일부터 5일 사이 잉글랜드 중부와 동부, 런던에 10~15cm의 눈이 내렸다. 히드로 공항은 예정된 1,300편 가운데 절반 이상을 미리 취소했고, M40 고속도로에는 운전자 100여 명이 고립됐다. 2011~12년 겨울 들어 처음 찾아온 대규모 눈으로, 유럽을 덮친 한파의 일부였다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 히드로 공항 격자는 눈(WMO 75)에 최저 0.0°C·최고 2.0°C(일평균 0.9°C)였고, 강수량 4.8mm, 최대 풍속 22.1km/h였습니다. 차가운 동풍이 북해의 습기를 머금고 잉글랜드의 하늘로 들어와 눈을 뿌렸다. 잔디마저 덮은 눈 때문에 런던의 공항과 도로가 동시에 멈춰 섰다.",
+      "significance": "영국 수도의 겨울 교통이 눈 하나로 마비될 수 있음을 보여준 사례로, 기상청이 폭설 사례로 남겼다.",
+      "sources": [
+        {
+          "title": "Met Office — UK Snow 4 to 5 February 2012",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/snow-feb-2012"
+        },
+        {
+          "title": "The Guardian — Snow forces Heathrow to cancel half of flights (2012-02-05)",
+          "url": "https://www.theguardian.com/uk/2012/feb/05/travel-disruption-snow-blankets-uk"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "snow",
+      "uk",
+      "london",
+      "2012",
+      "heathrow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2012년 2월 5일, 런던과 잉글랜드 동부에 10~15cm의 눈이 내려 히드로의 항공편 절반이 취소됐다."
+  }
+]

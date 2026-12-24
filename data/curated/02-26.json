@@ -1,0 +1,242 @@
+[
+  {
+    "id": "world-feb-26-incident-1936",
+    "slug": "feb-26-incident-1936",
+    "mmdd": "02-26",
+    "year": 1936,
+    "solar_year": 1936,
+    "display_date": "1936년 2월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2·26 사건 — 눈 내린 도쿄의 반란",
+    "one_liner": "1936년 2월 26일 새벽, 눈이 쌓인 도쿄에서 젊은 육군 장교들이 반란을 일으켜 정부 요인들을 습격했습니다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.664,
+      "lng": 139.697
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.5,
+      "temp_min_c": 0.2,
+      "temp_max_c": 2.8,
+      "precip_mm": 6.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1936_TMIN_2m.nc?var=tmin&latitude=35.6640&longitude=139.6970&time_start=1936-02-26T00:00:00Z&time_end=1936-02-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1936년 2월 26일 새벽, 일본 육군의 젊은 장교들이 약 1,400명의 병력을 이끌고 도쿄의 정부·군 수뇌부를 습격했다. 내무대신과 재무대신 등이 숨졌고 반군은 정부 중심가를 점거했지만, 황제의 반란 진압 명령 앞에 29일 투항했다. 전날 밤 도쿄에 큰 눈이 내려 도시는 흰 눈에 덮여 있었다.",
+      "weather_context": "20CRv3 재분석에서 이날 일본 도쿄 격자는 최저 0.2°C·최고 2.8°C, 강수량 6.8mm의 비 날씨로 재분석됩니다. 기록에 따르면 2월 25일 밤 도쿄에 큰 눈이 내려 성 안팎이 하얗게 덮였다. 20CRv3 재분석은 이날 도쿄의 강수를 비로 분류했지만, 당시 관측은 22cm의 적설을 남겼다. 그 눈길을 밟고 26일 새벽 젊은 장교들과 병사들이 반란을 향해 나섰다.",
+      "significance": "일본 군부의 정치 개입이 본격화되며 이후 군국주의가 강화되는 분기점이 된 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — February 26 incident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/February_26_incident"
+        },
+        {
+          "title": "Digital Typhoon — 二・二六事件の天気 (Past Weather Charts)",
+          "url": "https://agora.ex.nii.ac.jp/digital-typhoon/contribution/weather-chart/006.html.en"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "japan",
+      "1936",
+      "tokyo",
+      "snow",
+      "coup"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Hanzomon_February_2x_1936.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Hanzomon_February_2x_1936.jpg/1280px-Hanzomon_February_2x_1936.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hanzomon_February_2x_1936.jpg",
+      "title": "File:Hanzomon February 2x 1936.jpg",
+      "dateLabel": "1936-02-26 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1936년 2월 26일, 눈이 쌓인 도쿄 거리와 병사들",
+      "verified": true
+    },
+    "whyThisDaySky": "1936년 2월 26일, 큰 눈이 내린 도쿄의 새벽에 젊은 장교들이 반란을 일으켰다. 그날의 눈은 그들을 부추긴 것처럼 내렸다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 5시경 (JST)"
+  },
+  {
+    "id": "kr-ganghwa-treaty-1876",
+    "slug": "ganghwa-treaty-1876",
+    "mmdd": "02-26",
+    "year": 1876,
+    "solar_year": 1876,
+    "display_date": "1876년 2월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "강화도 조약 — 겨울 바다 건너온 개항의 압력",
+    "one_liner": "1876년 2월 26일, 조선과 일본이 강화도에서 조일수호조규에 서명하며 조선의 문이 처음 열렸습니다.",
+    "location": {
+      "name": "경기도 강화도",
+      "country": "조선",
+      "lat": 37.71,
+      "lng": 126.45
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -0.7,
+      "temp_min_c": -2.3,
+      "temp_max_c": 0.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1876_TMIN_2m.nc?var=tmin&latitude=37.7100&longitude=126.4500&time_start=1876-02-26T00:00:00Z&time_end=1876-02-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1876년 2월 26일, 조선의 개항을 요구한 일본과의 협상 끝에 강화도에서 '조일수호조규(강화도 조약)'가 체결됐다. 이 조약으로 부산과 원산, 인천이 차례로 개항됐고, 일본은 해안 측량권과 영사재판권 등 불평등한 조항을 얻었다. 이 조약은 조선이 외국과 맺은 첫 근대적 조약이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 경기도 강화도 격자는 최저 -2.3°C·최고 0.8°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1876년 2월 26일, 한강 하구 강화도의 차가운 겨울 하늘 아래 회담장이 차려졌다. 바다 건너온 군함과 외교관들이 머문 자리에서 조선의 첫 근대 조약이 서명됐다.",
+      "significance": "조선이 외국과 맺은 첫 근대적 조약이자 개항의 출발점으로, 이후 열강의 침투가 본격화됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 강화도 조약 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%ED%99%94%EB%8F%84_%EC%A1%B0%EC%95%BD"
+        },
+        {
+          "title": "Wikipedia — Japan–Korea Treaty of 1876 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "ganghwa-treaty",
+      "1876",
+      "joseon",
+      "japan",
+      "opening"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/GanghwaTreaty.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/GanghwaTreaty.jpg/1280px-GanghwaTreaty.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GanghwaTreaty.jpg",
+      "title": "File:GanghwaTreaty.jpg",
+      "dateLabel": "1876년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "강화도 조약 체결 장면을 그린 그림",
+      "verified": true
+    },
+    "whyThisDaySky": "1876년 2월 26일, 강화도의 겨울 하늘 아래에서 조선이 처음으로 외국과 근대적 조약에 서명했다."
+  },
+  {
+    "id": "world-as-201-1966",
+    "slug": "as-201-1966",
+    "mmdd": "02-26",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 2월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "AS-201 — 새턴 IB 로켓의 첫 비행",
+    "one_liner": "1966년 2월 26일, 새턴 IB 로켓이 첫 비행으로 아폴로 우주선을 준궤도에 올려 시험했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 14.1,
+      "temp_min_c": 11.3,
+      "temp_max_c": 16.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.1,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1966-02-26&end_date=1966-02-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 2월 26일, 아폴로 계획의 AS-201 시험이 케이프커내버럴에서 진행돼 새턴 IB 로켓과 아폴로 사령선·기동선이 처음으로 우주로 올랐다. 준궤도 비행이었지만 대형 로켓과 우주선의 비행 성능을 확인했고, 귀환 캡슐은 대서양에서 회수됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 맑음(WMO 0)에 최저 11.3°C·최고 16.7°C(일평균 14.1°C)였고, 강수량 0.0mm, 최대 풍속 18.1km/h였습니다. 1966년 2월 26일, 플로리다의 겨울 하늘로 새턴 IB 로켓이 처음 떠올랐다. 아폴로 우주선을 태운 채 남대서양으로 이어지는 준궤도 시험이었다.",
+      "significance": "새턴 IB 로켓과 아폴로 사령선·기동선의 첫 비행 시험으로, 달 착륙을 향한 아폴로 계획의 검증 단계였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — AS-201 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/AS-201"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "apollo",
+      "saturn-ib",
+      "1966",
+      "nasa",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Saturn_IB_%28AS-201%29_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Saturn_IB_%28AS-201%29_launch.jpg/1280px-Saturn_IB_%28AS-201%29_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Saturn_IB_(AS-201)_launch.jpg",
+      "title": "File:Saturn IB (AS-201) launch.jpg",
+      "dateLabel": "1966-02-26 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1966년 2월 26일, AS-201 시험으로 발사되는 새턴 IB",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 2월 26일, 케이프커내버럴의 하늘로 새턴 IB 로켓이 처음 떠올라 아폴로 우주선을 시험했다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시 52분 (EST)"
+  }
+]
