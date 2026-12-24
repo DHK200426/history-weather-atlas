@@ -69,6 +69,20 @@
 - 권장 원본: 1080×1350 이상 세로 PNG, 글자·로고·워터마크 없음. 같은 파일명으로 덮어쓰면 하늘이 바뀐다.
 - 새 하늘은 **플레이트 1장 추가 + `THEMES` 1항목 추가**로 끝난다(코드 합성 없음).
 
+### 3.1.1 시간대별 하늘 플레이트 (`timeOfDay`: `day | sunset | night`)
+
+`condition`(날씨)과 별개로 하루의 시간대를 `timeOfDay: "day" | "sunset" | "night"`로 고를 수 있는 실사 플레이트 4장을 `public/sky/`에 추가했다. 4:5 세로 `895×1120` RGB PNG, 글자·로고·워터마크·인물·건물 없음. 웹(`history-weather-atlas/public/sky/`)과 카드(`history-weather-cards/assets/sky/`)가 같은 파일명을 쓴다.
+
+| 파일 | `timeOfDay` | 장면 |
+|---|---|---|
+| `clear_sunset.png` | `sunset` | 맑은 노을 — 지평선 낮게 뜬 황금빛 해와 자연스러운 렌즈플레어, 황금·호박빛에서 황혼 인디고로 짙어지는 하늘, 위쪽이 넓고 고요해 흰 글자에 좋음 |
+| `cloudy_sunset.png` | `sunset` | 구름 많은 노을 — 아래에서 코랄·피치·호박·짙은 보라빛으로 빛나는 적운·층적운, 왼쪽 위가 살짝 어두워 흰 글자가 잘 읽힘 |
+| `clear_night_moon.png` | `night` | 맑은 밤 달 — 짙은 남색 자정 하늘과 사실적인 별들, 오른쪽 위로 치우친 밝은 상현망간~보름달, 왼쪽 위·아래가 어두워 글자에 좋음 |
+| `snow_night.png` | `night` | 눈 내리는 밤 — 얇은 겨울 구름 뒤로 번지는 달빛, 여러 깊이의 보케 눈송이, 깊은 청회색 겨울 밤 하늘 |
+
+- `timeOfDay`는 `condition`과 직교한다(예: `clear_cold` ↔ `clear_sunset` ↔ `clear_night_moon`, `snow_heavy` ↔ `snow_night`). 시간대 표기가 없는 기존 5장은 `day`에 해당한다.
+- 이 4장도 한 번 만들어 영구 재사용하는 고정 자산이다 — 렌더 시 불러오기만 하고 코드 합성은 없다(§1 규칙 1).
+
 ### 3.2 날씨 커버 배경 = 플레이트 + 스크림 + 비네트
 
 - 플레이트를 1080 기준으로 리샘플 → `scrim` 적용 → `vignette` 적용 → 2x 업스케일.
