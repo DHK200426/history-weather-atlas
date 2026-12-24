@@ -1,0 +1,65 @@
+[
+  {
+    "id": "world-amundsen-south-pole-1911",
+    "slug": "amundsen-south-pole-1911",
+    "mmdd": "12-14",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 12월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로알 아문센 원정대, 인류 최초 남극점 도달",
+    "one_liner": "영하 24°C대 백야의 남극 고원 한가운데, 노르웨이 탐험대가 인류 최초로 남극점에 깃발을 꽂았습니다.",
+    "location": {
+      "name": "남극점 (폴하임)",
+      "country": "남극",
+      "lat": -89.5,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "cold",
+      "label": "남극 백야 한파",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -24.7,
+      "temp_max_c": -23.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 4.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 앙상블 평균 (남극 내륙 관측 희소로 오차 매우 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=-89.5&longitude=0.0&time_start=1911-12-14T00:00:00Z&time_end=1911-12-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 12월 14일 오후, 노르웨이 탐험가 로알 아문센과 4명의 대원이 개썰매를 이끌고 남극점에 인류 최초로 도달해 텐트 '폴하임(Polheim)'을 세웠습니다. 영국 스콧 원정대보다 34일 앞선 도착이었습니다.",
+      "weather_context": "남반구 한여름 백야 시기임에도 NOAA 20CRv3 재분석 기준 이날 남극 고원은 강수 없이 최저 -24.7°C, 최고 -23.3°C의 매서운 극지 저온이 이어졌습니다.",
+      "significance": "철저한 극지 기상 대비와 보급 전략으로 지구 최남단 미답지를 정복한 대탐험 시대의 정점입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amundsen's South Pole expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "antarctica",
+      "expedition",
+      "cold",
+      "polar"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-14/amundsen-south-pole-1911-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

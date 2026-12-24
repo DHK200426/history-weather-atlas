@@ -1,0 +1,43 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { AtlasApp } from '@/components/AtlasApp';
+import { getMessages, buildEventPath } from '@/i18n';
+import { loadAtlasIndexSync, loadDayEventsSync, formatMmddKo } from '@/lib/data';
+
+const t = getMessages('ko');
+const atlasIndex = loadAtlasIndexSync('ko');
+const availableDays = Object.keys(atlasIndex.days).sort();
+const initialMmdd = availableDays.includes('12-24')
+  ? '12-24'
+  : availableDays.includes('03-01')
+    ? '03-01'
+    : (availableDays[0] ?? '03-01');
+const initialEvents = loadDayEventsSync(initialMmdd, 'ko');
+---
+
+<BaseLayout title={t.site.tagline} canonicalPath="/">
+  <main class="h-dvh w-full overflow-hidden">
+    <AtlasApp
+      client:only="preact"
+      initialMmdd={initialMmdd}
+      initialEvents={initialEvents}
+      atlasIndex={atlasIndex}
+      locale="ko"
+    />
+    <noscript>
+      <div class="mx-auto max-w-3xl space-y-4 p-8 text-slate-200">
+        <h1 class="font-editorial text-2xl font-semibold">{t.site.name} — {formatMmddKo(initialMmdd)}</h1>
+        <p class="text-sm text-slate-400">{t.site.description}</p>
+        <ul class="space-y-2 text-sm">
+          {initialEvents.map((ev) => (
+            <li>
+              <a href={buildEventPath(ev.mmdd, ev.slug, 'ko')} class="underline">
+                {ev.display_date} — {ev.title} ({ev.location.name}, {ev.weather.label})
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </noscript>
+  </main>
+</BaseLayout>

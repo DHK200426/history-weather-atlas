@@ -1,0 +1,43 @@
+{
+  "$comment": "한국사·세계사 지오코딩 사전 (WGS84, 소수 4자리). 모호한 지명 기각 및 한국어 위키백과 날짜 문서 좌표 매칭용.",
+  "korea": [
+    { "keywords": ["탑골공원", "종로", "경복궁", "덕수궁", "창덕궁", "광화문", "한양", "한성", "경성", "서울", "여의도", "남산", "청와대", "국회의사당", "마포", "용산", "영등포", "서대문", "성북", "강남"], "name": "서울", "country": "대한민국", "lat": 37.5665, "lng": 126.978, "tz": "Asia/Seoul" },
+    { "keywords": ["개경", "개성", "수창궁", "송도"], "name": "개성(개경)", "country": "한반도", "lat": 37.9704, "lng": 126.5544, "tz": "Asia/Seoul" },
+    { "keywords": ["평양", "대동강"], "name": "평양", "country": "한반도", "lat": 39.0392, "lng": 125.7625, "tz": "Asia/Seoul" },
+    { "keywords": ["흥남", "함흥"], "name": "함경남도 흥남", "country": "한반도", "lat": 39.83, "lng": 127.62, "tz": "Asia/Seoul" },
+    { "keywords": ["인천", "제물포", "월미도", "강화도", "강화"], "name": "인천", "country": "대한민국", "lat": 37.4563, "lng": 126.7052, "tz": "Asia/Seoul" },
+    { "keywords": ["부산", "동래", "해운대", "영도"], "name": "부산", "country": "대한민국", "lat": 35.1796, "lng": 129.0756, "tz": "Asia/Seoul" },
+    { "keywords": ["광주", "금남로", "무등산"], "name": "광주", "country": "대한민국", "lat": 35.1595, "lng": 126.8526, "tz": "Asia/Seoul" },
+    { "keywords": ["대구", "달성", "낙동강"], "name": "대구", "country": "대한민국", "lat": 35.8714, "lng": 128.6014, "tz": "Asia/Seoul" },
+    { "keywords": ["대전", "유성"], "name": "대전", "country": "대한민국", "lat": 36.3504, "lng": 127.3845, "tz": "Asia/Seoul" },
+    { "keywords": ["수원", "화성행궁"], "name": "경기도 수원", "country": "대한민국", "lat": 37.2636, "lng": 127.0286, "tz": "Asia/Seoul" },
+    { "keywords": ["경주", "서라벌", "불국사"], "name": "경북 경주", "country": "대한민국", "lat": 35.8562, "lng": 129.2247, "tz": "Asia/Seoul" },
+    { "keywords": ["제주", "한라산", "서귀포"], "name": "제주도", "country": "대한민국", "lat": 33.4996, "lng": 126.5312, "tz": "Asia/Seoul" },
+    { "keywords": ["춘천", "강원"], "name": "강원 춘천", "country": "대한민국", "lat": 37.8813, "lng": 127.7298, "tz": "Asia/Seoul" },
+    { "keywords": ["강릉", "동해안"], "name": "강원 강릉", "country": "대한민국", "lat": 37.7519, "lng": 128.8761, "tz": "Asia/Seoul" },
+    { "keywords": ["판문점", "임진강", "파주"], "name": "경기도 파주 판문점", "country": "대한민국", "lat": 37.9562, "lng": 126.677, "tz": "Asia/Seoul" },
+    { "keywords": ["울산"], "name": "울산", "country": "대한민국", "lat": 35.5384, "lng": 129.3114, "tz": "Asia/Seoul" },
+    { "keywords": ["마산", "창원", "진해"], "name": "경남 창원(마산)", "country": "대한민국", "lat": 35.2279, "lng": 128.6811, "tz": "Asia/Seoul" },
+    { "keywords": ["진주", "남강"], "name": "경남 진주", "country": "대한민국", "lat": 35.18, "lng": 128.1076, "tz": "Asia/Seoul" },
+    { "keywords": ["통영", "한산도", "거제", "옥포"], "name": "경남 통영", "country": "대한민국", "lat": 34.8544, "lng": 128.4332, "tz": "Asia/Seoul" },
+    { "keywords": ["여수", "순천", "광양"], "name": "전남 여수", "country": "대한민국", "lat": 34.7604, "lng": 127.6622, "tz": "Asia/Seoul" },
+    { "keywords": ["목포", "진도", "명량"], "name": "전남 목포", "country": "대한민국", "lat": 34.8118, "lng": 126.3922, "tz": "Asia/Seoul" },
+    { "keywords": ["전주", "정읍", "고부"], "name": "전북 전주", "country": "대한민국", "lat": 35.8242, "lng": 127.148, "tz": "Asia/Seoul" },
+    { "keywords": ["포항", "경북"], "name": "경북 포항", "country": "대한민국", "lat": 36.019, "lng": 129.3435, "tz": "Asia/Seoul" },
+    { "keywords": ["안동", "영주"], "name": "경북 안동", "country": "대한민국", "lat": 36.5684, "lng": 128.7294, "tz": "Asia/Seoul" },
+    { "keywords": ["천안", "공주", "부여"], "name": "충남 천안", "country": "대한민국", "lat": 36.8151, "lng": 127.1139, "tz": "Asia/Seoul" },
+    { "keywords": ["청주", "충주"], "name": "충북 청주", "country": "대한민국", "lat": 36.6424, "lng": 127.489, "tz": "Asia/Seoul" },
+    { "keywords": ["독도", "울릉도"], "name": "경북 울릉군 독도", "country": "대한민국", "lat": 37.2429, "lng": 131.8649, "tz": "Asia/Seoul" },
+    { "keywords": ["상하이", "상해"], "name": "중국 상하이", "country": "중국", "lat": 31.2304, "lng": 121.4737, "tz": "Asia/Shanghai" },
+    { "keywords": ["하얼빈", "만주", "봉오동", "청산리"], "name": "중국 하얼빈", "country": "중국", "lat": 45.8038, "lng": 126.5349, "tz": "Asia/Shanghai" },
+    { "keywords": ["도쿄", "동경"], "name": "일본 도쿄", "country": "일본", "lat": 35.6762, "lng": 139.6503, "tz": "Asia/Tokyo" }
+  ],
+  "stations_ghcn": [
+    { "id": "KSM00047108", "name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108)", "lat": 37.567, "lng": 126.967, "start_year": 1951 },
+    { "id": "KS000047112", "name": "기상청 인천관측소 (NOAA GHCN-Daily KS000047112)", "lat": 37.467, "lng": 126.633, "start_year": 1949 },
+    { "id": "KSM00047159", "name": "기상청 부산관측소 (NOAA GHCN-Daily KSM00047159)", "lat": 35.1, "lng": 129.033, "start_year": 1973 },
+    { "id": "GM000003342", "name": "NOAA GHCN-Daily · Potsdam 관측소 (GM000003342)", "lat": 52.3833, "lng": 13.0639, "start_year": 1893 },
+    { "id": "USW00094728", "name": "NOAA GHCN-Daily · NYC Central Park 관측소 (USW00094728)", "lat": 40.779, "lng": -73.9693, "start_year": 1869 },
+    { "id": "BE000006447", "name": "NOAA GHCN-Daily · Brussels Uccle 관측소 (BE000006447)", "lat": 50.8, "lng": 4.35, "start_year": 1833 }
+  ]
+}

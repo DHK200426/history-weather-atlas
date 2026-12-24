@@ -184,16 +184,17 @@ public/data/
 
 ---
 
-## 7. 정적 아키텍처 — 서버 0원
+## 7. 정적 아키텍처 — 서버 0원 (v2 확정)
 
 | 층 | 선택 | 이유 |
 |---|---|---|
-| 호스팅 | Cloudflare Pages (1순위) / GitHub Pages | 무료, 전 세계 CDN, 정적 파일만 |
-| 프론트엔드 | 바닐라 HTML/CSS/JS, 빌드 도구 없음 | 의존성 0, 오래 감, 빠름 |
-| 지도 | 저장소에 포함한 **Natural Earth 1:110m 육지 GeoJSON**(퍼블릭 도메인)을 equirectangular 투영한 SVG | 외부 타일·API 키·CDN 없이 오프라인에서도 동작. 이후 필요하면 MapLibre GL + OpenFreeMap 으로 교체 검토(미결정) |
-| 데이터 | 사전 계산된 `MM-DD` JSON 366개 | 날짜 선택 시 fetch 1번, 캐시 가능, 서버 함수 불필요 |
-| 수집·빌드 | GitHub Actions(스케줄) + Python 3 (표준 라이브러리 우선) | 무료 한도 내. 결과를 커밋하거나 Pages 아티팩트로 배포 |
-| 카드뉴스 | HTML/CSS 템플릿 → 헤드리스 Chromium 스크린샷(1080×1350) | 디자인 반복 가능, 한글 폰트는 저장소에 동봉(OFL) |
+| 호스팅 | Cloudflare Pages | 무료, 전 세계 CDN, 정적 에셋 + 사전 생성 PNG 포함 |
+| 프론트엔드 | **Astro (SSG) + Preact + TypeScript + Tailwind CSS** | 날짜별(`/{mmdd}`)·사건별(`/{mmdd}/{slug}`) 정적 HTML 및 동적 `og:image` 사전 생성 |
+| 지도 | **MapLibre GL JS + OpenFreeMap 무료 벡터 타일** (추후 Protomaps PMTiles 교체 가능 구조) | 다크 에디토리얼 커스텀 스타일(도로·POI 제거), 네이티브 클러스터링(`cluster: true`), `flyTo` 동기화 |
+| 디자인 토큰 | `shared/theme-tokens.json` (SSOT) | 웹 UI 와 `scripts/render.py` 가 동일한 하늘 그라데이션·파티클·등급·낙관 토큰 공유 |
+| 데이터 | 2단 분할 정적 JSON (`public/data/{lang}/index.json`, `public/data/{lang}/days/{MM-DD}.json`) | DB 없이 날짜당 1 fetch, 비대칭 다국어(`scope: global \| kr_only`) 격리 |
+| 수집·빌드 | Python 3 (`scripts/validate.py` 표준 라이브러리 0-의존성) + `scripts/render.py` | 1080×1350 2장 캐러셀 PNG 사전 생성 |
+| 수익/운영 | 광고 없음 · 절제된 후원 링크(About 모달 및 2장 하단) | 에디토리얼 몰입감 유지, 서버비 0원 |
 
 - **성능 예산**: 초기 JS ≤ 40KB(gzip), 지도 GeoJSON ≤ 150KB(gzip), 날짜 스냅샷 ≤ 30KB(gzip). 외부 폰트·CDN 요청 0.
 - **접근성**: 날짜 선택기·핀·카드는 키보드로 이동 가능, 등급은 색만으로 구분하지 않고 문자(S/A/B/C)를 함께 표시, `aria-live` 로 카드 변경 알림, `prefers-reduced-motion` 존중.

@@ -1,0 +1,289 @@
+[
+  {
+    "id": "kr-hungnam-evacuation-1950",
+    "slug": "hungnam-evacuation-1950",
+    "mmdd": "12-24",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "흥남철수작전 마지막 날",
+    "one_liner": "마지막 수송선들이 피난민을 싣고 흥남항을 떠나며 10일간의 해상 철수 작전이 막을 내렸습니다.",
+    "location": {
+      "name": "함경남도 흥남항",
+      "country": "한반도(함경남도)",
+      "lat": 39.83,
+      "lng": 127.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -7.8,
+      "temp_min_c": -12.3,
+      "temp_max_c": -2.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.5,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.83&longitude=127.62&start_date=1950-12-24&end_date=1950-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1950년 12월 15일부터 열흘간 이어진 흥남철수작전이 12월 24일 마지막 수송선의 출항과 항만 시설 폭파로 마무리되었습니다. 미 제10군단과 국군, 그리고 약 10만 명에 달하는 피난민이 해상 수송을 통해 남쪽으로 이동했습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 흥남항 일대는 강수 없이 구름이 조금 낀 겨울 하늘 아래 일평균 -7.8°C, 최저 -12.3°C까지 떨어지는 혹한이 이어졌습니다. 최대 풍속은 17.5km/h로 매서운 바닷바람이 부는 가운데 철수가 진행되었습니다.",
+      "significance": "한국전쟁 초기 동부전선의 대규모 해상 철수 작전이자, 수많은 피난민을 함께 실어 나른 인도적 구출 사례로 '크리스마스의 기적'이라 기억됩니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 흥남 철수 작전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%9D%A5%EB%82%A8_%EC%B2%A0%EC%88%98_%EC%9E%91%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korean-war",
+      "hungnam",
+      "evacuation",
+      "christmas",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-24/hungnam-evacuation-1950-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/USS_Saint_Paul_%28CA-73%29_off_Hungnam_December_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/USS_Saint_Paul_%28CA-73%29_off_Hungnam_December_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Saint_Paul_(CA-73)_off_Hungnam_December_1950.jpg",
+      "title": "File:USS Saint Paul (CA-73) off Hungnam December 1950.jpg",
+      "dateLabel": "1950년 12월 (확정)",
+      "credit": "National Archives photo NA 80-G-424455 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 12월 흥남 철수 작전 당시 흥남 앞바다에서 엄호 작전을 수행 중인 미 해군 세인트폴호(CA-73) 야간 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-apollo8-earthrise-1968",
+    "slug": "apollo8-earthrise-1968",
+    "mmdd": "12-24",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 8호 '지구돋이(Earthrise)' 촬영과 휴스턴 관제",
+    "one_liner": "달 궤도를 돌던 아폴로 8호가 '지구돋이'를 포착한 날, 휴스턴의 겨울 하늘은 맑았습니다.",
+    "location": {
+      "name": "미국 텍사스 휴스턴 (유인우주선센터)",
+      "country": "미국",
+      "lat": 29.5593,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "대체로 맑음",
+      "wmo_code": 1,
+      "temp_c": 5.5,
+      "temp_min_c": 0.0,
+      "temp_max_c": 11.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5593&longitude=-95.09&start_date=1968-12-24&end_date=1968-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=America/Chicago"
+    },
+    "editorial": {
+      "summary": "1968년 12월 24일(UTC 16:40, 휴스턴 현지 오전), 인류 최초로 달 궤도에 진입한 아폴로 8호의 우주비행사 윌리엄 앤더스가 달 지평선 너머로 떠오르는 지구의 모습을 컬러 필름에 담았습니다.",
+      "weather_context": "임무를 교신·관제하던 휴스턴 유인우주선센터 일대는 ERA5 재분석 기준 비 없는 대체로 맑은 날씨(WMO 1)였으며, 최저 0.0°C에서 최고 11.8°C(일평균 5.5°C)의 선선한 겨울 기온을 보였습니다.",
+      "significance": "어두운 우주 공간 속 푸른 지구의 취약함과 아름다움을 보여준 '지구돋이' 사진은 현대 환경운동과 인류의 우주관에 깊은 영향을 남겼습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Earthrise (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Earthrise"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "apollo-8",
+      "christmas",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-24/apollo8-earthrise-1968-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-bastogne-siege-1944",
+    "slug": "bastogne-siege-1944",
+    "mmdd": "12-24",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바스토뉴 포위전 — 크리스마스이브의 맑은 하늘",
+    "one_liner": "악천후가 걷힌 크리스마스이브, 포위된 바스토뉴 상공에 맑은 겨울 하늘이 열렸습니다.",
+    "location": {
+      "name": "벨기에 바스토뉴",
+      "country": "벨기에",
+      "lat": 50.0,
+      "lng": 5.72
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -4.9,
+      "temp_min_c": -6.4,
+      "temp_max_c": -2.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.3,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0&longitude=5.72&start_date=1944-12-24&end_date=1944-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe/Brussels"
+    },
+    "editorial": {
+      "summary": "아르덴 대공세(벌지 전투) 중 1944년 12월 20일부터 26일까지 독일군에 포위된 바스토뉴에서 연합군 방어전이 벌어졌습니다. 12월 23일까지 짙은 구름과 악천후로 막혀 있던 연합군 항공 보급과 근접 지원이 기상 호전과 함께 재개되었습니다.",
+      "weather_context": "ERA5 재분석에서 12월 24일 바스토뉴는 WMO 코드 0(맑음), 강수량 0.0mm로 구름이 걷혔고, 기온은 최저 -6.4°C에서 최고 -2.2°C(일평균 -4.9°C)의 매서운 영하권에 머물렀습니다.",
+      "significance": "기상 회복에 따른 연합군의 공중 보급과 전술 항공 지원 재개는 바스토뉴 방어선 유지와 벌지 전투의 전세 반전에 결정적 계기가 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siege of Bastogne (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Bastogne"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "world-war-ii",
+      "battle-of-the-bulge",
+      "bastogne",
+      "air-support",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-24/bastogne-siege-1944-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/1944_Cobra_King_first_in_Bastogne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/1944_Cobra_King_first_in_Bastogne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg",
+      "title": "File:1944 Cobra King first in Bastogne.jpg",
+      "dateLabel": "1944년 12월 (확정)",
+      "credit": "U.S. ARMY PHOTO / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 12월 바스토뉴 포위전 당시 아르덴 겨울 전선 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-christmas-truce-1914",
+    "slug": "christmas-truce-1914",
+    "mmdd": "12-24",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1차 세계대전 서부전선 크리스마스 휴전",
+    "one_liner": "벨기에 이프르 참호전 한가운데, 양측 병사들이 캐럴을 부르며 비공식 정전을 맞았습니다.",
+    "location": {
+      "name": "벨기에 이프르 전선",
+      "country": "벨기에",
+      "lat": 50.8511,
+      "lng": 2.8857
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐리고 쌀쌀함",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -0.2,
+      "temp_max_c": 4.0,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 5.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 3시간 앙상블 평균 (근대 이전 관측 기반, 오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=50.8511&longitude=2.8857&time_start=1914-12-24T00:00:00Z&time_end=1914-12-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "제1차 세계대전 발발 5개월 만인 1914년 12월 24일 밤, 벨기에 이프르 일대 서부전선 곳곳에서 독일군과 영국·프랑스군 병사들이 자발적으로 사격을 멈추고 무인지대로 나와 인사와 선물을 나누었습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석에서 이날 이프르 격자의 기온은 최저 -0.2°C, 최고 4.0°C, 강수량은 약 1.0mm로 추정됩니다. 수 주간 이어진 빗물과 진흙탕 참호가 밤사이 빙점 부근으로 얼어붙던 초겨울 밤이었습니다.",
+      "significance": "전면전 속에서도 병사들 사이의 인간적 연대가 드러난 드문 장면으로, 이듬해부터 양국 사령부는 유사한 비공식 정전을 엄격히 금지했습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Christmas truce (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "christmas",
+      "winter",
+      "world-war-i",
+      "truce"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-24/christmas-truce-1914-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weihachtsfriede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weihachtsfriede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Weihachtsfriede.jpg",
+      "title": "File:Weihachtsfriede.jpg",
+      "dateLabel": "1914년 (추정)",
+      "credit": "Imperial War Museum / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년 (추정) 벨기에 이프르 전선 — 제1차 세계대전 서부전선 크리스마스 휴전 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

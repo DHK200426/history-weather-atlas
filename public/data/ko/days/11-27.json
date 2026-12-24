@@ -1,0 +1,77 @@
+[
+  {
+    "id": "kr-chosin-reservoir-1950",
+    "slug": "chosin-reservoir-1950",
+    "mmdd": "11-27",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 11월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "장진호 전투 개시 — 영하 21.9°C 눈보라 속 포위전",
+    "one_liner": "함경남도 개마고원 장진호 일대에 기록적 혹한과 눈이 덮친 밤, 한국전쟁 최악의 겨울 전투가 시작되었습니다.",
+    "location": {
+      "name": "함경남도 장진호 (개마고원)",
+      "country": "한반도(함경남도)",
+      "lat": 40.4833,
+      "lng": 127.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 혹한",
+      "wmo_code": 71,
+      "temp_c": -13.7,
+      "temp_min_c": -21.9,
+      "temp_max_c": -9.8,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (산악 고원 지형으로 실제 체감·국지 기온은 더 낮았을 가능성 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4833&longitude=127.2&start_date=1950-11-27&end_date=1950-11-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1950년 11월 27일 밤, 함경남도 장진호 일대에 전개된 유엔군(미 제1해병사단 등)을 중공군 제9병단이 대규모로 포위 공격하면서 17일간의 장진호 전투가 시작되었습니다.",
+      "weather_context": "ERA5 재분석 기준 이날 장진호 격자는 눈(WMO 71)이 내리는 가운데 최저 -21.9°C, 최고 -9.8°C(일평균 -13.7°C)까지 급강하했습니다. 고원 지대의 살인적 한파로 양측 모두 총기 작동 불량과 극심한 동상 피해에 시달렸습니다.",
+      "significance": "극한 기상과 포위망을 뚫고 흥남으로 남하한 이 철수전은 이어진 흥남철수작전(12월 24일)의 시간을 벌어준 한국전쟁사의 상징적 전투입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 장진호 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%A7%84%ED%98%B8_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "korean-war",
+      "chosin",
+      "snow",
+      "winter",
+      "freeze"
+    ],
+    "assets": {
+      "card_slide1": "/cards/11-27/chosin-reservoir-1950-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marine_with_Image_of_Stalin_Found_in_a_Bunker%2C_Yudam-ni%2C_27_November_1950_%288224015611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marine_with_Image_of_Stalin_Found_in_a_Bunker%2C_Yudam-ni%2C_27_November_1950_%288224015611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marine_with_Image_of_Stalin_Found_in_a_Bunker,_Yudam-ni,_27_November_1950_(8224015611).jpg",
+      "title": "File:Marine with Image of Stalin Found in a Bunker, Yudam-ni, 27 November 1950 (8224015611).jpg",
+      "dateLabel": "1950-11-27 (확정)",
+      "credit": "USMC Archives from Quantico, USA / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1950-11-27 (확정) 함경남도 장진호 (개마고원) — 장진호 전투 개시 — 영하 21.9°C 눈보라 속 포위전 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

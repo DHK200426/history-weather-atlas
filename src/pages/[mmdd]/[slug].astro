@@ -1,0 +1,40 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { EventDetailPage } from '@/components/EventDetailPage';
+import { loadAllEventsSync } from '@/lib/data';
+import type { HistoricalEvent } from '@/types/event';
+
+export function getStaticPaths() {
+  const events = loadAllEventsSync('ko');
+  return events.map((event) => ({
+    params: { mmdd: event.mmdd, slug: event.slug },
+    props: { event },
+  }));
+}
+
+interface Props {
+  event: HistoricalEvent;
+}
+
+const { event } = Astro.props;
+---
+
+<BaseLayout
+  title={`${event.title} (${event.display_date})`}
+  description={event.one_liner}
+  ogImage={event.assets.card_slide1}
+  canonicalPath={`/${event.mmdd}/${event.slug}/`}
+>
+  <main class="min-h-dvh w-full">
+    <EventDetailPage client:only="preact" event={event} locale="ko" />
+    <noscript>
+      <article class="mx-auto max-w-3xl space-y-4 p-8 text-slate-200">
+        <p class="text-xs text-slate-400">{event.display_date} · {event.location.name}</p>
+        <h1 class="font-editorial text-3xl font-semibold">{event.title}</h1>
+        <p>{event.one_liner}</p>
+        <p class="text-sm text-slate-300">{event.editorial.summary}</p>
+        <p class="text-sm text-slate-300">{event.editorial.weather_context}</p>
+      </article>
+    </noscript>
+  </main>
+</BaseLayout>

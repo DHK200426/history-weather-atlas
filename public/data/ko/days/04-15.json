@@ -1,0 +1,76 @@
+[
+  {
+    "id": "world-titanic-sinking-1912",
+    "slug": "titanic-sinking-1912",
+    "mmdd": "04-15",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타이타닉호 침몰 — 달빛 없고 바람 멎은 북대서양의 밤",
+    "one_liner": "파도조차 일지 않는 잔잔한 어둠과 차가운 북대서양 해수 위에서 빙산과의 충돌이 대형 해난으로 이어졌습니다.",
+    "location": {
+      "name": "북대서양 해상 (뉴펀들랜드 남동쪽)",
+      "country": "북대서양",
+      "lat": 41.7325,
+      "lng": -49.9469
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "cold",
+      "label": "해상 한기",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 1.4,
+      "temp_max_c": 3.0,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 3.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 해상 광역 격자 앙상블 평균 (오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (해상 격자, UCAR RDA)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1912_TMIN_2m.nc?var=tmin&latitude=41.7325&longitude=310.0531&time_start=1912-04-15T00:00:00Z&time_end=1912-04-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1912년 4월 14일 밤 11시 40분 북대서양 항로에서 빙산과 충돌한 여객선 RMS 타이타닉호가 이튿날인 4월 15일 새벽 2시 20분 침몰하며 1,500여 명이 목숨을 잃었습니다.",
+      "weather_context": "NOAA 20CRv3 해상 재분석에서 사고 해역의 기온은 1.4°C~3.0°C로 매우 차가웠습니다. 당시 선원 기록에 따르면 바람과 파도가 거의 없어 빙산 바닥에 부딪히는 흰 물보라가 보이지 않았고, 저온 대기가 해상 신기루와 저체온증을 악화시켰습니다.",
+      "significance": "국제해상인명안전협약(SOLAS)과 국제빙산순찰대 창설을 이끌어 현대 해상 안전 기준을 근본적으로 바꾸었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sinking of the Titanic (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "titanic",
+      "atlantic",
+      "iceberg",
+      "maritime"
+    ],
+    "assets": {
+      "card_slide1": "/cards/04-15/titanic-sinking-1912-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Possible_Titanic_iceberg_from_SS_Birma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Possible_Titanic_iceberg_from_SS_Birma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Possible_Titanic_iceberg_from_SS_Birma.jpg",
+      "title": "File:Possible Titanic iceberg from SS Birma.jpg",
+      "dateLabel": "1912-04-15 (확정)",
+      "credit": "Crew of SS Birma / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1912-04-15 (확정) 북대서양 해상 (뉴펀들랜드 남동쪽) — 타이타닉호 침몰 — 달빛 없고 바람 멎은 북대서양의 밤 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

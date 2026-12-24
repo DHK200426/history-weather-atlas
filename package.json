@@ -1,0 +1,37 @@
+{
+  "name": "history-weather-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "그날의 하늘 (History Weather Atlas) — 다크 에디토리얼 역사 기상 아카이브",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "validate:data": "python3 scripts/validate.py",
+    "collect:important": "python3 scripts/collect_important_events.py",
+    "attach:weather": "python3 scripts/attach_weather.py",
+    "collect:sample": "python3 scripts/collect_events.py",
+    "collect:all": "python3 scripts/collect_events.py --all",
+    "editorial:build": "python3 scripts/generate_editorial.py",
+    "render:og": "python3 scripts/render.py --mode og --all --format jpg",
+    "render:sns": "python3 scripts/render.py --mode sns --date",
+    "build:data": "python3 scripts/build_snapshots.py && python3 scripts/validate.py --dir public/data/ko/days",
+    "verify:pages": "python3 scripts/check_cf_pages.py",
+    "build:pages": "npm run build:data && npm run build && npm run verify:pages"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^4.1.0",
+    "@tailwindcss/vite": "^4.1.4",
+    "astro": "^5.7.10",
+    "maplibre-gl": "^5.4.0",
+    "preact": "^10.26.5",
+    "tailwindcss": "^4.1.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.8.3"
+  }
+}

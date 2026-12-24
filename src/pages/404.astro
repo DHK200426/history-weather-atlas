@@ -1,0 +1,70 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getMessages, buildDayPath } from '@/i18n';
+import { loadAtlasIndexSync, formatMmddKo } from '@/lib/data';
+import { getGradeToken } from '@/lib/theme';
+
+const t = getMessages('ko');
+const index = loadAtlasIndexSync('ko');
+const availableDays = Object.keys(index.days).sort();
+---
+
+<BaseLayout
+  title={t.notFound.title}
+  description={t.notFound.description}
+  canonicalPath="/404.html"
+  noIndex={true}
+>
+  <main class="mx-auto flex min-h-dvh max-w-3xl flex-col justify-center gap-8 px-6 py-16">
+    <div class="space-y-4">
+      <p class="font-mono text-xs tracking-[0.22em] text-amber-300/80 uppercase">
+        {t.notFound.code}
+      </p>
+      <h1 class="font-editorial text-3xl font-semibold tracking-tight text-slate-50 sm:text-4xl">
+        {t.notFound.title}
+      </h1>
+      <p class="max-w-xl text-sm leading-relaxed text-slate-400">
+        {t.notFound.description}
+      </p>
+      <div class="pt-2">
+        <a
+          href="/"
+          class="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900 px-5 py-2.5 text-sm font-medium text-slate-100 transition hover:border-slate-500 hover:bg-slate-800"
+        >
+          ← {t.notFound.backHome}
+        </a>
+      </div>
+    </div>
+
+    <section class="space-y-3 border-t border-slate-800/80 pt-8">
+      <h2 class="text-xs font-medium tracking-[0.18em] text-slate-400 uppercase">
+        {t.notFound.availableDatesHeading}
+      </h2>
+      <div class="grid gap-3 sm:grid-cols-2">
+        {availableDays.map((mmdd) => {
+          const day = index.days[mmdd];
+          const gradeToken = getGradeToken(day.featured_grade);
+          return (
+            <a
+              href={buildDayPath(mmdd, 'ko')}
+              class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 transition hover:border-slate-600 hover:bg-slate-900"
+            >
+              <div class="flex items-center justify-between">
+                <span class="font-editorial text-base font-semibold text-slate-100">
+                  {formatMmddKo(mmdd)}
+                </span>
+                <span
+                  class="rounded-full px-2 py-0.5 text-[11px] font-semibold"
+                  style={`color:${gradeToken.color};background:${gradeToken.bg};border:1px solid ${gradeToken.border};`}
+                >
+                  {day.featured_grade}
+                </span>
+              </div>
+              <p class="mt-1.5 line-clamp-1 text-xs text-slate-400">{day.featured_title}</p>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  </main>
+</BaseLayout>

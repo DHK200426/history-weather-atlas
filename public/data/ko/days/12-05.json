@@ -1,0 +1,66 @@
+[
+  {
+    "id": "world-great-smog-london-1952",
+    "slug": "great-smog-london-1952",
+    "mmdd": "12-05",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 12월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "런던 그레이트 스모그 개시 — 도시를 삼킨 닷새간의 짙은 안개",
+    "one_liner": "영하권 한파와 무풍에 가까운 고기압 기온역전이 겹치며 석탄 매연이 런던 시내를 짙은 황색 스모그로 덮었습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "fog",
+      "label": "짙은 스모그 · 한파",
+      "wmo_code": 3,
+      "temp_c": -0.5,
+      "temp_min_c": -3.1,
+      "temp_max_c": 2.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.0,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 평균값 — 국지 스모그·시정 악화는 격자 재분석보다 훨씬 극심했음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1952-12-05&end_date=1952-12-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe/London"
+    },
+    "editorial": {
+      "summary": "1952년 12월 5일부터 9일까지 닷새 동안 영국 런던 전역이 시야가 몇 미터도 확보되지 않는 유독성 스모그에 갇혀 대중교통이 마비되고 수천 명의 호흡기 희생자가 발생했습니다.",
+      "weather_context": "ERA5 재분석에서 이날 런던은 일평균 -0.5°C(최저 -3.1°C)의 한파와 강수 0.0mm, 최대 풍속 7.0km/h의 극도로 정체된 대기를 보였습니다. 추위로 급증한 석탄 난방 연기가 기온 역전층 아래 갇히면서 전례 없는 대기 재난으로 이어졌습니다.",
+      "significance": "1956년 영국 대기청정법(Clean Air Act) 제정을 이끌어 현대 환경 규제와 대기오염 감시 체계의 출발점이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Smog of London (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "london",
+      "smog",
+      "fog",
+      "environment",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-05/great-smog-london-1952-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  }
+]

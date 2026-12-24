@@ -1,0 +1,77 @@
+[
+  {
+    "id": "world-challenger-launch-1986",
+    "slug": "challenger-launch-1986",
+    "mmdd": "01-28",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 1월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우주왕복선 챌린저호 발사 — 플로리다의 이례적 영하권 아침",
+    "one_liner": "플로리다 발사장이 영하 1.1°C까지 얼어붙은 아침, 저온 경화 경고를 넘기고 강행된 발사가 73초 만에 참사로 이어졌습니다.",
+    "location": {
+      "name": "미국 플로리다 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음 · 이례적 한파",
+      "wmo_code": 0,
+      "temp_c": 3.2,
+      "temp_min_c": -1.1,
+      "temp_max_c": 7.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 31.5,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.608&longitude=-80.604&start_date=1986-01-28&end_date=1986-01-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/New_York"
+    },
+    "editorial": {
+      "summary": "1986년 1월 28일 오전 11시 38분, 플로리다 케네디 우주센터에서 발사된 우주왕복선 챌린저호가 이륙 73초 만에 공중 분해되며 승무원 7명 전원이 희생되었습니다.",
+      "weather_context": "ERA5 재분석에 따르면 아열대 지역인 플로리다 발사장 일대는 이날 맑은 하늘(WMO 0) 아래 최저 -1.1°C의 이례적 한파와 31.5km/h의 강한 북서풍이 불었습니다. 발사 전날 기술진의 저온 경고대로 고체로켓부스터 고무 O-링이 추위에 탄성을 잃은 것이 직접 원인이었습니다.",
+      "significance": "기상 한계치와 현장 엔지니어의 안전 경고를 무시한 조직 의사결정의 위험을 영원히 각인시킨 현대 공학 안전사의 교훈입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Space Shuttle Challenger disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "space",
+      "nasa",
+      "freeze",
+      "winter",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": "/cards/01-28/challenger-launch-1986-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Challenger_right_SRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Challenger_right_SRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Challenger_right_SRB.jpg",
+      "title": "File:Challenger right SRB.jpg",
+      "dateLabel": "1986-01-28 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1986-01-28 (확정) 미국 플로리다 케네디 우주센터 — 우주왕복선 챌린저호 발사 — 플로리다의 이례적 영하권 아침 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

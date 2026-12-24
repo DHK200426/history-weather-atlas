@@ -1,0 +1,51 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { AtlasApp } from '@/components/AtlasApp';
+import { getMessages, buildEventPath } from '@/i18n';
+import { loadAtlasIndexSync, loadDayEventsSync, formatMmddKo } from '@/lib/data';
+
+export function getStaticPaths() {
+  const index = loadAtlasIndexSync('ko');
+  return Object.keys(index.days)
+    .sort()
+    .map((mmdd) => ({
+      params: { mmdd },
+    }));
+}
+
+const { mmdd } = Astro.params;
+const t = getMessages('ko');
+const atlasIndex = loadAtlasIndexSync('ko');
+const events = loadDayEventsSync(mmdd, 'ko');
+const dayLabel = formatMmddKo(mmdd);
+---
+
+<BaseLayout
+  title={`${dayLabel}의 하늘`}
+  description={`${dayLabel}에 일어난 한국사·세계사 사건 ${events.length}건과 그날의 검증된 역사 기상 기록.`}
+  canonicalPath={`/${mmdd}/`}
+>
+  <main class="h-dvh w-full overflow-hidden">
+    <AtlasApp
+      client:only="preact"
+      initialMmdd={mmdd}
+      initialEvents={events}
+      atlasIndex={atlasIndex}
+      locale="ko"
+    />
+    <noscript>
+      <div class="mx-auto max-w-3xl space-y-4 p-8 text-slate-200">
+        <h1 class="font-editorial text-2xl font-semibold">{dayLabel} — {t.site.name}</h1>
+        <ul class="space-y-2 text-sm">
+          {events.map((ev) => (
+            <li>
+              <a href={buildEventPath(ev.mmdd, ev.slug, 'ko')} class="underline">
+                {ev.display_date} — {ev.title} ({ev.location.name}, {ev.weather.label})
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </noscript>
+  </main>
+</BaseLayout>

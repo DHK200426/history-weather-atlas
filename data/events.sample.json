@@ -1,138 +1,2518 @@
 [
   {
     "id": "kr-hungnam-evacuation-1950",
-    "monthDay": "12-24",
+    "slug": "hungnam-evacuation-1950",
+    "mmdd": "12-24",
     "year": 1950,
-    "solarYear": 1950,
-    "dateDisplay": "1950년 12월 24일",
-    "calendarType": "gregorian",
+    "solar_year": 1950,
+    "display_date": "1950년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
     "era": "korean-modern",
-    "region": "korea",
-    "titleKo": "흥남철수작전 마지막 날",
-    "summaryKo": "마지막 수송선들이 피난민을 싣고 흥남항을 떠났습니다. '크리스마스의 기적'이라 불린 철수 작전의 마지막 날, ERA5 재분석 최저기온은 -12.3°C였습니다.",
-    "placeName": "함경남도 흥남항",
-    "lat": 39.83,
-    "lon": 127.62,
-    "weather": {
-      "tier": "A",
-      "measurement": "reanalysis",
-      "source": "Open-Meteo · Copernicus ERA5 (ERA5 재분석, ~25km 격자)",
-      "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=39.83&longitude=127.62&start_date=1950-12-24&end_date=1950-12-24&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Asia/Seoul",
-      "conditionCode": "partly-cloudy",
-      "conditionLabel": "구름 조금",
-      "wmoCode": 2,
-      "tempMinC": -12.3,
-      "tempMaxC": -2.3,
-      "precipMm": 0.0,
-      "windKmhMax": 17.5,
-      "stationDistanceKm": 1.5,
-      "rawText": null
+    "region": "kr",
+    "scope": "global",
+    "title": "흥남철수작전 마지막 날",
+    "one_liner": "마지막 수송선들이 피난민을 싣고 흥남항을 떠나며 10일간의 해상 철수 작전이 막을 내렸습니다.",
+    "location": {
+      "name": "함경남도 흥남항",
+      "country": "한반도(함경남도)",
+      "lat": 39.83,
+      "lng": 127.62
     },
-    "eventSourceUrl": "https://ko.wikipedia.org/wiki/%ED%9D%A5%EB%82%A8_%EC%B2%A0%EC%88%98_%EC%9E%91%EC%A0%84",
-    "cardTone": "cloud-cold",
-    "tags": ["korean-war", "hungnam", "evacuation", "christmas", "winter"],
-    "verifiedDate": "2026-12-24"
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -7.8,
+      "temp_min_c": -12.3,
+      "temp_max_c": -2.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.5,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.83&longitude=127.62&start_date=1950-12-24&end_date=1950-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1950년 12월 15일부터 열흘간 이어진 흥남철수작전이 12월 24일 마지막 수송선의 출항과 항만 시설 폭파로 마무리되었습니다. 미 제10군단과 국군, 그리고 약 10만 명에 달하는 피난민이 해상 수송을 통해 남쪽으로 이동했습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 흥남항 일대는 강수 없이 구름이 조금 낀 겨울 하늘 아래 일평균 -7.8°C, 최저 -12.3°C까지 떨어지는 혹한이 이어졌습니다. 최대 풍속은 17.5km/h로 매서운 바닷바람이 부는 가운데 철수가 진행되었습니다.",
+      "significance": "한국전쟁 초기 동부전선의 대규모 해상 철수 작전이자, 수많은 피난민을 함께 실어 나른 인도적 구출 사례로 '크리스마스의 기적'이라 기억됩니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 흥남 철수 작전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%9D%A5%EB%82%A8_%EC%B2%A0%EC%88%98_%EC%9E%91%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korean-war",
+      "hungnam",
+      "evacuation",
+      "christmas",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/USS_Saint_Paul_%28CA-73%29_off_Hungnam_December_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/USS_Saint_Paul_%28CA-73%29_off_Hungnam_December_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Saint_Paul_(CA-73)_off_Hungnam_December_1950.jpg",
+      "title": "File:USS Saint Paul (CA-73) off Hungnam December 1950.jpg",
+      "dateLabel": "1950년 12월 (확정)",
+      "credit": "National Archives photo NA 80-G-424455 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 12월 흥남 철수 작전 당시 흥남 앞바다에서 엄호 작전을 수행 중인 미 해군 세인트폴호(CA-73) 야간 기록 사진",
+      "verified": true
+    }
   },
   {
     "id": "world-bastogne-siege-1944",
-    "monthDay": "12-24",
+    "slug": "bastogne-siege-1944",
+    "mmdd": "12-24",
     "year": 1944,
-    "solarYear": 1944,
-    "dateDisplay": "1944년 12월 24일",
-    "calendarType": "gregorian",
+    "solar_year": 1944,
+    "display_date": "1944년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
     "era": "world-modern",
     "region": "world",
-    "titleKo": "바스토뉴 포위전 — 크리스마스이브의 맑은 하늘",
-    "summaryKo": "23일까지 연합군 항공 지원을 막아섰던 악천후가 걷힌 뒤, 포위된 바스토뉴에 크리스마스이브의 맑은 하늘과 영하의 추위가 찾아왔습니다.",
-    "placeName": "벨기에 바스토뉴",
-    "lat": 50.0,
-    "lon": 5.72,
-    "weather": {
-      "tier": "A",
-      "measurement": "reanalysis",
-      "source": "Open-Meteo · Copernicus ERA5 (ERA5 재분석, ~25km 격자)",
-      "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0&longitude=5.72&start_date=1944-12-24&end_date=1944-12-24&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe/Brussels",
-      "conditionCode": "clear",
-      "conditionLabel": "맑음",
-      "wmoCode": 0,
-      "tempMinC": -6.4,
-      "tempMaxC": -2.2,
-      "precipMm": 0.0,
-      "windKmhMax": 20.3,
-      "stationDistanceKm": 5.1,
-      "rawText": null
+    "scope": "global",
+    "title": "바스토뉴 포위전 — 크리스마스이브의 맑은 하늘",
+    "one_liner": "악천후가 걷힌 크리스마스이브, 포위된 바스토뉴 상공에 맑은 겨울 하늘이 열렸습니다.",
+    "location": {
+      "name": "벨기에 바스토뉴",
+      "country": "벨기에",
+      "lat": 50.0,
+      "lng": 5.72
     },
-    "eventSourceUrl": "https://en.wikipedia.org/wiki/Siege_of_Bastogne",
-    "cardTone": "clear-cold",
-    "tags": ["world-war-ii", "battle-of-the-bulge", "bastogne", "air-support", "winter"],
-    "verifiedDate": "2026-12-24"
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -4.9,
+      "temp_min_c": -6.4,
+      "temp_max_c": -2.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.3,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0&longitude=5.72&start_date=1944-12-24&end_date=1944-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe/Brussels"
+    },
+    "editorial": {
+      "summary": "아르덴 대공세(벌지 전투) 중 1944년 12월 20일부터 26일까지 독일군에 포위된 바스토뉴에서 연합군 방어전이 벌어졌습니다. 12월 23일까지 짙은 구름과 악천후로 막혀 있던 연합군 항공 보급과 근접 지원이 기상 호전과 함께 재개되었습니다.",
+      "weather_context": "ERA5 재분석에서 12월 24일 바스토뉴는 WMO 코드 0(맑음), 강수량 0.0mm로 구름이 걷혔고, 기온은 최저 -6.4°C에서 최고 -2.2°C(일평균 -4.9°C)의 매서운 영하권에 머물렀습니다.",
+      "significance": "기상 회복에 따른 연합군의 공중 보급과 전술 항공 지원 재개는 바스토뉴 방어선 유지와 벌지 전투의 전세 반전에 결정적 계기가 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siege of Bastogne (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Bastogne"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "world-war-ii",
+      "battle-of-the-bulge",
+      "bastogne",
+      "air-support",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/1944_Cobra_King_first_in_Bastogne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/1944_Cobra_King_first_in_Bastogne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1944_Cobra_King_first_in_Bastogne.jpg",
+      "title": "File:1944 Cobra King first in Bastogne.jpg",
+      "dateLabel": "1944년 12월 (확정)",
+      "credit": "U.S. ARMY PHOTO / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 12월 바스토뉴 포위전 당시 아르덴 겨울 전선 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-christmas-truce-1914",
+    "slug": "christmas-truce-1914",
+    "mmdd": "12-24",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1차 세계대전 서부전선 크리스마스 휴전",
+    "one_liner": "벨기에 이프르 참호전 한가운데, 양측 병사들이 캐럴을 부르며 비공식 정전을 맞았습니다.",
+    "location": {
+      "name": "벨기에 이프르 전선",
+      "country": "벨기에",
+      "lat": 50.8511,
+      "lng": 2.8857
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐리고 쌀쌀함",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -0.2,
+      "temp_max_c": 4.0,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 5.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 3시간 앙상블 평균 (근대 이전 관측 기반, 오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=50.8511&longitude=2.8857&time_start=1914-12-24T00:00:00Z&time_end=1914-12-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "제1차 세계대전 발발 5개월 만인 1914년 12월 24일 밤, 벨기에 이프르 일대 서부전선 곳곳에서 독일군과 영국·프랑스군 병사들이 자발적으로 사격을 멈추고 무인지대로 나와 인사와 선물을 나누었습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석에서 이날 이프르 격자의 기온은 최저 -0.2°C, 최고 4.0°C, 강수량은 약 1.0mm로 추정됩니다. 수 주간 이어진 빗물과 진흙탕 참호가 밤사이 빙점 부근으로 얼어붙던 초겨울 밤이었습니다.",
+      "significance": "전면전 속에서도 병사들 사이의 인간적 연대가 드러난 드문 장면으로, 이듬해부터 양국 사령부는 유사한 비공식 정전을 엄격히 금지했습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Christmas truce (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "christmas",
+      "winter",
+      "world-war-i",
+      "truce"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weihachtsfriede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weihachtsfriede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Weihachtsfriede.jpg",
+      "title": "File:Weihachtsfriede.jpg",
+      "dateLabel": "1914년 (추정)",
+      "credit": "Imperial War Museum / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년 (추정) 벨기에 이프르 전선 — 제1차 세계대전 서부전선 크리스마스 휴전 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-apollo8-earthrise-1968",
+    "slug": "apollo8-earthrise-1968",
+    "mmdd": "12-24",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 8호 '지구돋이(Earthrise)' 촬영과 휴스턴 관제",
+    "one_liner": "달 궤도를 돌던 아폴로 8호가 '지구돋이'를 포착한 날, 휴스턴의 겨울 하늘은 맑았습니다.",
+    "location": {
+      "name": "미국 텍사스 휴스턴 (유인우주선센터)",
+      "country": "미국",
+      "lat": 29.5593,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "대체로 맑음",
+      "wmo_code": 1,
+      "temp_c": 5.5,
+      "temp_min_c": 0.0,
+      "temp_max_c": 11.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5593&longitude=-95.09&start_date=1968-12-24&end_date=1968-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=America/Chicago"
+    },
+    "editorial": {
+      "summary": "1968년 12월 24일(UTC 16:40, 휴스턴 현지 오전), 인류 최초로 달 궤도에 진입한 아폴로 8호의 우주비행사 윌리엄 앤더스가 달 지평선 너머로 떠오르는 지구의 모습을 컬러 필름에 담았습니다.",
+      "weather_context": "임무를 교신·관제하던 휴스턴 유인우주선센터 일대는 ERA5 재분석 기준 비 없는 대체로 맑은 날씨(WMO 1)였으며, 최저 0.0°C에서 최고 11.8°C(일평균 5.5°C)의 선선한 겨울 기온을 보였습니다.",
+      "significance": "어두운 우주 공간 속 푸른 지구의 취약함과 아름다움을 보여준 '지구돋이' 사진은 현대 환경운동과 인류의 우주관에 깊은 영향을 남겼습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Earthrise (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Earthrise"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "apollo-8",
+      "christmas",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
   },
   {
     "id": "world-berlin-wall-fall-1989",
-    "monthDay": "11-09",
+    "slug": "berlin-wall-fall-1989",
+    "mmdd": "11-09",
     "year": 1989,
-    "solarYear": 1989,
-    "dateDisplay": "1989년 11월 9일",
-    "calendarType": "gregorian",
+    "solar_year": 1989,
+    "display_date": "1989년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
     "era": "world-modern",
     "region": "world",
-    "titleKo": "베를린 장벽 붕괴의 밤",
-    "summaryKo": "차가운 이슬비가 흩날리던 목요일 밤, 분단 28년 만에 베를린 시민들이 장벽 위로 올라섰습니다.",
-    "placeName": "독일 베를린",
-    "lat": 52.52,
-    "lon": 13.41,
-    "weather": {
-      "tier": "A",
-      "measurement": "reanalysis",
-      "source": "Open-Meteo · Copernicus ERA5 (ERA5 재분석, ~25km 격자)",
-      "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=1989-11-09&end_date=1989-11-09&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe/Berlin",
-      "conditionCode": "drizzle",
-      "conditionLabel": "이슬비",
-      "wmoCode": 53,
-      "tempMinC": 4.0,
-      "tempMaxC": 9.1,
-      "precipMm": 1.3,
-      "windKmhMax": 18.9,
-      "stationDistanceKm": 3.2,
-      "rawText": null
+    "scope": "global",
+    "title": "베를린 장벽 붕괴의 밤",
+    "one_liner": "차가운 이슬비가 흩날리던 목요일 밤, 분단 28년 만에 베를린 시민들이 장벽 위로 올라섰습니다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.52,
+      "lng": 13.41
     },
-    "eventSourceUrl": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
-    "cardTone": "drizzle-night",
-    "tags": ["cold-war", "berlin-wall", "1989", "night", "drizzle"],
-    "verifiedDate": "2026-12-24"
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 6.8,
+      "temp_min_c": 4.0,
+      "temp_max_c": 9.1,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=1989-11-09&end_date=1989-11-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe/Berlin"
+    },
+    "editorial": {
+      "summary": "1989년 11월 9일 저녁 동독 대변인 귄터 샤보프스키가 국경 통행 자유화 조치가 즉각 발효된다고 발표하자, 수만 명의 동베를린 시민이 검문소로 몰려들었고 밤사이 장벽이 열렸습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 베를린에는 강수량 1.3mm의 이슬비(WMO 53)가 내렸으며 기온은 4.0°C~9.1°C(일평균 6.8°C)로 늦가을의 습하고 서늘한 밤공기가 감돌았습니다.",
+      "significance": "냉전 시대 동서 분단의 상징이 무너진 결정적 전환점으로, 이듬해 10월 독일 통일과 동유럽 체제 전환을 가속화했습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fall of the Berlin Wall (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "cold-war",
+      "berlin-wall",
+      "1989",
+      "night",
+      "drizzle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/BerlinWall-BrandenburgGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/BerlinWall-BrandenburgGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+      "title": "File:BerlinWall-BrandenburgGate.jpg",
+      "dateLabel": "1989-11-09 (확정)",
+      "credit": "Sue Ream , photographer (San Francisco, California) / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1989년 11월 베를린 장벽 붕괴 당시 현장에 모인 시민들",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-german-revolution-1918",
+    "slug": "german-revolution-1918",
+    "mmdd": "11-09",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일 11월 혁명 — 베를린 공화국 선포",
+    "one_liner": "빌헬름 2세의 퇴위가 발표되고 제국의회 의사당 창가에서 독일 공화국이 선포되었습니다.",
+    "location": {
+      "name": "독일 베를린 (제국의회 의사당)",
+      "country": "독일",
+      "lat": 52.5186,
+      "lng": 13.3761
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "rain",
+      "label": "약한 비",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 6.7,
+      "temp_max_c": 10.1,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA GHCN-Daily · Potsdam 관측소 (GM000003342, 26.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/GM000003342.csv"
+    },
+    "editorial": {
+      "summary": "제1차 세계대전 패전이 임박한 1918년 11월 9일, 전국적 혁명 물결 속에 독일 황제 빌헬름 2세의 퇴위가 공표되었고 사민당의 필리프 샤이데만이 제국의회 창가에서 독일 공화국을 선포했습니다.",
+      "weather_context": "인접 포츠담 관측소(GM000003342, 26.0km)의 당일 실측 기록은 최저 6.7°C, 최고 10.1°C, 강수량 0.5mm로 가벼운 비가 스친 늦가을 날씨였습니다.",
+      "significance": "독일 제국이 막을 내리고 바이마르 공화국이 출범한 날로, 71년 뒤 같은 날짜에 베를린 장벽이 무너지며 '독일사의 운명의 날'로 불립니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German revolution of 1918–1919 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_revolution_of_1918%E2%80%931919"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world-war-i",
+      "berlin",
+      "revolution",
+      "republic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Alte_Sch%C3%BCtzen_Strasse._Bildseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Alte_Sch%C3%BCtzen_Strasse._Bildseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Alte_Sch%C3%BCtzen_Strasse._Bildseite.jpg",
+      "title": "File:Alfred Grohs zur Revolution 1918 1919 in Berlin Alte Schützen Strasse. Bildseite.jpg",
+      "dateLabel": "1918년 (추정)",
+      "credit": "Alfred Grohs / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1918년 (추정) 독일 베를린 (제국의회 의사당) — 독일 11월 혁명 — 베를린 공화국 선포 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-northeast-blackout-1965",
+    "slug": "northeast-blackout-1965",
+    "mmdd": "11-09",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국 북동부 대정전 — 어둠에 잠긴 뉴욕",
+    "one_liner": "퇴근 시간대 전력망 연쇄 차단으로 뉴욕과 북동부 3,000만 명이 암흑의 밤을 보냈습니다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음 · 선선함",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 3.3,
+      "temp_max_c": 13.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 8.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA GHCN-Daily · NYC Central Park 관측소 (USW00094728, 8.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094728.csv"
+    },
+    "editorial": {
+      "summary": "1965년 11월 9일 오후 5시 16분경 온타리오 수력발전소 계전기 오작동에서 시작된 연쇄 정전으로 미국 북동부 7개 주와 캐나다 온타리오주에 걸쳐 약 3,000만 명이 최대 13시간 동안 전기를 잃었습니다.",
+      "weather_context": "맨해튼에서 8.0km 떨어진 뉴욕 센트럴파크 관측소 실측 기록은 강수량 0.0mm, 최저 3.3°C, 최고 13.9°C였습니다. 비가 내리지 않고 기온도 극심한 한파는 아니었던 늦가을 저녁이어서 보름달 아래 수많은 시민이 도보로 귀가했습니다.",
+      "significance": "현대 광역 전력망의 취약성을 드러낸 대표적 사건으로, 이후 북미전력신뢰도위원회(NERC) 설립과 계통 보호 기준 강화로 이어졌습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Northeast blackout of 1965 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_1965"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "new-york",
+      "blackout",
+      "night",
+      "infrastructure"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
   },
   {
     "id": "kr-gyeongjong-funeral-rain-1724",
-    "monthDay": "01-29",
+    "slug": "gyeongjong-funeral-rain-1724",
+    "mmdd": "01-29",
     "year": 1724,
-    "solarYear": 1725,
-    "dateDisplay": "영조 즉위년(1724) 음력 12월 16일 · 양력 1725년 1월 29일",
-    "calendarType": "lunar",
+    "solar_year": 1725,
+    "display_date": "영조 즉위년(1724) 음력 12월 16일 · 양력 1725년 1월 29일",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 영조 즉위년(갑진년, 1724) 음력 12월 16일이며, 1724년 윤4월을 반영해 그레고리력으로 환산하면 양력 1725년 1월 29일입니다.",
     "era": "joseon",
-    "region": "korea",
-    "titleKo": "영조 즉위년, 경종 발인(發靷) 날의 폭우",
-    "summaryKo": "비가 동이를 붓듯 쏟아져(雨如翻盆) 흥인문 아래 물이 한 자 넘게 찼고, 백관들은 빗속에 서서 진향했습니다.",
-    "placeName": "한양 흥인문 ~ 의릉(양주 천장산)",
-    "lat": 37.5712,
-    "lon": 127.0095,
-    "weather": {
-      "tier": "S",
-      "measurement": "documentary",
-      "source": "승정원일기 (국사편찬위원회) — 영조 즉위년 12월 16일",
-      "sourceUrl": "https://sjw.history.go.kr/id/SJW-F00120160-02500",
-      "conditionCode": "heavy-rain",
-      "conditionLabel": "폭우",
-      "wmoCode": null,
-      "tempMinC": null,
-      "tempMaxC": null,
-      "precipMm": null,
-      "windKmhMax": null,
-      "stationDistanceKm": null,
-      "rawText": "雨如翻盆"
+    "region": "kr",
+    "scope": "global",
+    "title": "영조 즉위년, 경종 발인(發靷) 날의 겨울 폭우",
+    "one_liner": "비가 동이를 붓듯 쏟아져 흥인문 아래 물이 한 자 넘게 찼고, 백관들이 빗속에서 예를 올렸습니다.",
+    "location": {
+      "name": "한양 흥인문 ~ 의릉 (서울)",
+      "country": "조선(한양)",
+      "lat": 37.5712,
+      "lng": 127.0095
     },
-    "eventSourceUrl": "https://sjw.history.go.kr/id/SJW-F00120160-02500",
-    "cardTone": "joseon-ink",
-    "tags": ["joseon", "seungjeongwon-ilgi", "heavy-rain", "funeral", "hanyang"],
-    "verifiedDate": "2026-12-24"
+    "weather": {
+      "grade": "S",
+      "measurement": "documentary",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "승정원일기 당일 한양 도심 직접 기록 (기온 계측 수치 없음)",
+      "raw_text": "門底水深，已尺許 … 留都百官進香時，雨如翻盆，百官雨立，進香僅如儀",
+      "hanja_seal": "雨",
+      "source_name": "국사편찬위원회 승정원일기 (영조 즉위년 12월 16일)",
+      "source_url": "https://sjw.history.go.kr/id/SJW-F00120160-02500"
+    },
+    "editorial": {
+      "summary": "영조 즉위년(1724) 음력 12월 16일, 선왕 경종의 대여(大轝)가 한양 흥인문을 나서 양주 천장산 의릉으로 향하는 국장 발인 의식이 거행되었습니다. 상여가 문에 걸려 지체되는 가운데 한겨울답지 않은 폭우가 쏟아졌습니다.",
+      "weather_context": "승정원일기는 문 아래 물이 한 자(약 30cm)가량 고였고 백관들이 진향할 때 '비가 동이를 엎은 듯 쏟아졌다(雨如翻盆)'고 기록했습니다. 온도계 계측 이전의 사료이므로 기온 수치는 병기하지 않습니다.",
+      "significance": "조선 국장의 의례 절차와 더불어 한겨울 한양의 이례적 호우를 당일 목격 기록으로 생생하게 전하는 1차 기상 사료입니다.",
+      "sources": [
+        {
+          "title": "국사편찬위원회 승정원일기 — 영조 즉위년 12월 16일 (공공누리 제1유형)",
+          "url": "https://sjw.history.go.kr/id/SJW-F00120160-02500"
+        },
+        {
+          "title": "국사편찬위원회 조선왕조실록 — 영조실록 즉위년 12월 16일",
+          "url": "https://sillok.history.go.kr/id/kua_10012016_001"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "joseon",
+      "seungjeongwon-ilgi",
+      "heavy-rain",
+      "funeral",
+      "hanyang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-george-iii-death-1820",
+    "slug": "george-iii-death-1820",
+    "mmdd": "01-29",
+    "year": 1820,
+    "solar_year": 1820,
+    "display_date": "1820년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영국 국왕 조지 3세 서거",
+    "one_liner": "약 60년 재위를 마치고 윈저성에서 조지 3세가 눈을 감은 날, 잉글랜드 중부 일평균 기온은 3.8°C였습니다.",
+    "location": {
+      "name": "영국 윈저성",
+      "country": "영국",
+      "lat": 51.4839,
+      "lng": -0.6044
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "cold",
+      "label": "겨울 한기",
+      "wmo_code": null,
+      "temp_c": 3.8,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.6,
+      "uncertainty": "Met Office HadCET 영국 중부 일평균 기온 단일 계열 (최저·최고·강수 미제공)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Met Office HadCET (영국 중부 일평균 기온 관측 계열)",
+      "source_url": "https://www.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt"
+    },
+    "editorial": {
+      "summary": "1760년 즉위해 미국 독립전쟁과 나폴레옹 전쟁기를 거친 영국 국왕 조지 3세가 1820년 1월 29일 밤 윈저성에서 81세로 서거했습니다. 섭정이던 장남이 조지 4세로 왕위를 이었습니다.",
+      "weather_context": "세계에서 가장 오래된 연속 기온 관측 계열인 영국 기상청 HadCET 일별 기록에 따르면 1820년 1월 29일 잉글랜드 중부의 일평균 기온은 3.8°C였습니다.",
+      "significance": "조지 시대(Georgian era)의 핵심 전환점이자, 19세기 초반 영국 기상 관측 기록이 일 단위로 남아 있는 초기 계측 시대의 단면을 보여줍니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — George III (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/George_III"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "britain",
+      "monarchy",
+      "hadcet",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-benz-patent-1886",
+    "slug": "benz-patent-1886",
+    "mmdd": "01-29",
+    "year": 1886,
+    "solar_year": 1886,
+    "display_date": "1886년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카를 벤츠, 세계 최초 가솔린 자동차 특허 출원",
+    "one_liner": "만하임의 차가운 겨울 공기 속, 내연기관 자동차 시대를 연 특허 번호 37435가 접수되었습니다.",
+    "location": {
+      "name": "독일 만하임",
+      "country": "독일",
+      "lat": 49.4875,
+      "lng": 8.466
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀하고 흐림",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -1.1,
+      "temp_max_c": 3.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 2.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 3시간 앙상블 평균 (19세기 재분석, 오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1886_TMIN_2m.nc?var=tmin&latitude=49.4875&longitude=8.466&time_start=1886-01-29T00:00:00Z&time_end=1886-01-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "독일 발명가 카를 벤츠는 1886년 1월 29일 가스 엔진 구동 차량(벤츠 페이턴트 모터바겐)에 대한 특허를 독일 제국 특허청에 출원했습니다. 같은 해 여름 만하임 시내에서 첫 공개 주행을 선보였습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석에서 이날 만하임 격자는 최저 -1.1°C, 최고 3.2°C, 강수량 0.3mm로 영하와 영상을 오가는 습하고 차가운 한겨울 날씨로 추정됩니다.",
+      "significance": "오늘날 현대 내연기관 자동차의 공식 탄생일로 널리 인정되며, 20세기 교통·산업 지형을 바꾼 기술사의 분기점이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Benz Patent-Motorwagen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "germany",
+      "invention",
+      "automobile",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-march-first-movement-1919",
+    "slug": "march-first-movement-1919",
+    "mmdd": "03-01",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "3·1 운동 — 탑골공원 독립선언서 낭독",
+    "one_liner": "비 없는 이른 봄날 오후, 서울 탑골공원과 태화관에서 시작된 만세 함성이 전국으로 퍼졌습니다.",
+    "location": {
+      "name": "서울 종로 탑골공원 (당시 경성)",
+      "country": "한반도(서울)",
+      "lat": 37.5711,
+      "lng": 126.9882
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "비 없음 · 이른 봄",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -0.2,
+      "temp_max_c": 6.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 추정값 (기상청 ASOS 지점 원시자료 연동 시 S등급으로 승격 예정)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=37.5711&longitude=126.9882&time_start=1919-03-01T00:00:00Z&time_end=1919-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 3월 1일 오후, 민족대표들이 태화관에서 독립선언식을 열고 탑골공원에 모인 학생과 시민들이 독립선언서를 낭독한 뒤 평화 만세 시위를 시작했습니다. 시위는 곧 전국과 해외 한인 사회로 확산되었습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석 기준 이날 경성 격자는 강수량 0.0mm에 최저 -0.2°C, 최고 6.4°C로 비가 내리지 않은 이른 봄날로 나타납니다. (향후 기상청 서울측후소 원시 일자료 연동 시 지점 실측값으로 고도화 예정)",
+      "significance": "일제강점기 최대 규모의 비폭력 독립운동으로, 대한민국 임시정부 수립과 민주공화정 헌법 정신의 직접적 토대가 되었습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 3·1 운동 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/3%C2%B71_%EC%9A%B4%EB%8F%99"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "march-first",
+      "independence",
+      "seoul",
+      "spring"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-yellowstone-act-1872",
+    "slug": "yellowstone-act-1872",
+    "mmdd": "03-01",
+    "year": 1872,
+    "solar_year": 1872,
+    "display_date": "1872년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세계 최초 국립공원 '옐로스톤' 지정법 서명",
+    "one_liner": "고원 지대가 영하 17도대 한파에 잠겨 있던 3월 첫날, 옐로스톤이 세계 최초의 국립공원이 되었습니다.",
+    "location": {
+      "name": "미국 와이오밍 옐로스톤 고원",
+      "country": "미국",
+      "lat": 44.428,
+      "lng": -110.5885
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "고원 한파 · 눈",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -17.5,
+      "temp_max_c": -7.8,
+      "precip_mm": 2.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 3시간 앙상블 평균 (산악 고원 지형 및 19세기 관측 희소로 오차 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1872_TMIN_2m.nc?var=tmin&latitude=44.428&longitude=249.4115&time_start=1872-03-01T00:00:00Z&time_end=1872-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1872년 3월 1일 미국 대통령 율리시스 그랜트가 옐로스톤 국립공원 지정법에 서명하면서, 로키산맥 고원의 대규모 간헐천과 야생 생태계가 공공 자연보전 구역으로 지정되었습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석 기준 이날 옐로스톤 고원 격자는 최저 -17.5°C, 최고 -7.8°C, 강수(눈) 2.5mm로 한겨울 설원의 매서운 추위가 남아 있었습니다.",
+      "significance": "근대적 의미의 세계 최초 국립공원 제도를 열어, 이후 전 세계 자연유산 보호와 공공 공원 정책의 모델이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Yellowstone National Park (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "nature",
+      "national-park",
+      "snow",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-castle-bravo-1954",
+    "slug": "castle-bravo-1954",
+    "mmdd": "03-01",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비키니 환초 '캐슬 브라보' 수소폭탄 실험",
+    "one_liner": "태평양 해상 무역풍이 불던 이른 아침, 예상을 크게 웃돈 15메가톤급 핵실험이 방사능 낙진 참사를 불렀습니다.",
+    "location": {
+      "name": "마셜 제도 비키니 환초",
+      "country": "마셜 제도",
+      "lat": 11.6972,
+      "lng": 165.2719
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "wind",
+      "label": "해상 강풍 · 흐림",
+      "wmo_code": 3,
+      "temp_c": 26.0,
+      "temp_min_c": 25.6,
+      "temp_max_c": 26.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 32.3,
+      "station_distance_km": 0.9,
+      "uncertainty": "ERA5 해상 격자 (~25km, 격자 중심 거리 0.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (해상 격자, ~25km)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.6972&longitude=165.2719&start_date=1954-03-01&end_date=1954-03-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Pacific/Majuro"
+    },
+    "editorial": {
+      "summary": "1954년 3월 1일 미국이 마셜 제도 비키니 환초에서 실시한 '캐슬 브라보' 수소폭탄 실험은 당초 예측의 2.5배인 약 15메가톤의 위력을 기록하며 인근 롱겔라프 환초 주민과 일본 어선 제5후쿠류마루 선원들에게 심각한 방사능 낙진 피해를 입혔습니다.",
+      "weather_context": "ERA5 해상 격자 재분석에서 이날 비키니 환초는 25.6°C~26.3°C의 열대 기온과 최대 풍속 32.3km/h의 강한 바람이 관측되었습니다. 상층 풍향 변화까지 겹치며 방사능 낙진이 동쪽 유인 환초로 광범위하게 확산되었습니다.",
+      "significance": "냉전기 대기권 핵실험의 위험성을 전 세계에 각인시켜, 1963년 부분적 핵실험 금지조약(PTBT) 체결의 주요 배경이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Castle Bravo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Castle_Bravo"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "cold-war",
+      "pacific",
+      "wind",
+      "nuclear"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Castle_Bravo_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Castle_Bravo_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_005.jpg",
+      "title": "File:Castle Bravo 005.jpg",
+      "dateLabel": "1954-03-01 (확정)",
+      "credit": "Federal government of the United States / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1954-03-01 (확정) 마셜 제도 비키니 환초 — 비키니 환초 '캐슬 브라보' 수소폭탄 실험 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "kr-taejo-enthronement-rain-1392",
+    "slug": "taejo-enthronement-rain-1392",
+    "mmdd": "08-14",
+    "year": 1392,
+    "solar_year": 1392,
+    "display_date": "태조 1년(1392) 음력 7월 18일 · 양력 1392년 8월 14일",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 태조 1년 음력 7월 18일(정유)입니다. 당대 서양 율리우스력으로는 1392년 8월 6일(화), 선행 그레고리력(MM-DD 지도 키)으로 환산하면 1392년 8월 14일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "태조 즉위 이튿날, 오랜 가뭄 끝에 내린 단비",
+    "one_liner": "수창궁에서 조선 개국을 선포한 이튿날, 오래 이어진 가뭄을 적시는 굵은 비가 쏟아졌습니다.",
+    "location": {
+      "name": "개경 수창궁 (개성)",
+      "country": "조선(개경)",
+      "lat": 37.9704,
+      "lng": 126.5544
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "heavy-rain",
+      "label": "단비 · 큰비",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "조선왕조실록 정성 사료 기록 (기온·강수 계측 수치 없음)",
+      "raw_text": "雨。前此久旱，及上卽位，霈然下雨，人心大悅。",
+      "hanja_seal": "雨",
+      "source_name": "국사편찬위원회 조선왕조실록 (태조실록 1권, 태조 1년 7월 18일)",
+      "source_url": "https://sillok.history.go.kr/id/kaa_10107018_001"
+    },
+    "editorial": {
+      "summary": "1392년 음력 7월 17일 이성계가 개경 수창궁에서 왕위에 올라 새 왕조를 연 이튿날(음력 7월 18일), 태조실록은 오랜 가뭄 끝에 억수같이 비가 내렸다는 기사를 첫머리에 실었습니다.",
+      "weather_context": "실록 원문은 '전부터 오래 가물었는데 임금이 즉위하자 억수같이 비가 내리니 인심이 크게 기뻐하였다(前此久旱, 及上卽位, 霈然下雨, 人心大悅)'고 전합니다. 측우기 도입(1441) 이전 기록이므로 기온과 강수 수치는 적지 않습니다.",
+      "significance": "조선왕조실록에 실린 가장 이른 기상 기사 중 하나로, 전통 왕조 사관이 하늘의 기상 현상을 새 왕조의 정통성과 민심에 연결해 기록하던 사필(史筆) 문화를 보여줍니다.",
+      "sources": [
+        {
+          "title": "국사편찬위원회 조선왕조실록 — 태조실록 1년 7월 18일 (공공누리 제1유형)",
+          "url": "https://sillok.history.go.kr/id/kaa_10107018_001"
+        },
+        {
+          "title": "기상청 조선왕조실록 기상기록 — 1392년 8월 6일(율리우스력)",
+          "url": "https://data.kma.go.kr/data/history/selectJoseonDynastyHistoryList.do"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "joseon",
+      "sillok",
+      "heavy-rain",
+      "founding"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-dday-normandy-1944",
+    "slug": "dday-normandy-1944",
+    "mmdd": "06-06",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 6월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노르망디 상륙작전 (D-Day) — 기상 예보가 바꾼 24시간",
+    "one_liner": "폭풍으로 하루 연기된 상륙작전이 구름과 이슬비가 잠시 걷힌 틈을 타 새벽 노르망디 해안에서 개시되었습니다.",
+    "location": {
+      "name": "프랑스 노르망디 오마하 해변",
+      "country": "프랑스",
+      "lat": 49.3697,
+      "lng": -0.8711
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비 · 강풍",
+      "wmo_code": 51,
+      "temp_c": 13.4,
+      "temp_min_c": 12.0,
+      "temp_max_c": 15.2,
+      "precip_mm": 0.6,
+      "wind_kmh_max": 22.7,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3697&longitude=-0.8711&start_date=1944-06-06&end_date=1944-06-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe/Paris"
+    },
+    "editorial": {
+      "summary": "1944년 6월 6일 새벽, 연합군 15만여 병력이 프랑스 노르망디 5개 해안에 상륙하며 서부전선을 열었습니다. 당초 6월 5일로 예정되었던 작전은 연합군 수석 기상예보관 제임스 스태그의 폭풍 경보로 24시간 연기된 끝에 단행되었습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 오마하 해변 일대는 강수량 0.6mm의 약한 이슬비(WMO 51), 기온 12.0°C~15.2°C, 최대 풍속 22.7km/h였습니다. 독일군 기상대는 악천후가 이어질 것으로 보고 상륙이 불가능하다고 오판한 반면, 연합군은 짧게 열린 기상 호전 구간을 정확히 포착했습니다.",
+      "significance": "역사상 가장 유명한 '기상 예보가 승패를 가른 군사 작전'으로, 유럽 해방과 제2차 세계대전 종전의 결정적 분기점이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Normandy landings (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Normandy_landings"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world-war-ii",
+      "d-day",
+      "normandy",
+      "drizzle",
+      "forecast"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-chosin-reservoir-1950",
+    "slug": "chosin-reservoir-1950",
+    "mmdd": "11-27",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 11월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "장진호 전투 개시 — 영하 21.9°C 눈보라 속 포위전",
+    "one_liner": "함경남도 개마고원 장진호 일대에 기록적 혹한과 눈이 덮친 밤, 한국전쟁 최악의 겨울 전투가 시작되었습니다.",
+    "location": {
+      "name": "함경남도 장진호 (개마고원)",
+      "country": "한반도(함경남도)",
+      "lat": 40.4833,
+      "lng": 127.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 혹한",
+      "wmo_code": 71,
+      "temp_c": -13.7,
+      "temp_min_c": -21.9,
+      "temp_max_c": -9.8,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (산악 고원 지형으로 실제 체감·국지 기온은 더 낮았을 가능성 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4833&longitude=127.2&start_date=1950-11-27&end_date=1950-11-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1950년 11월 27일 밤, 함경남도 장진호 일대에 전개된 유엔군(미 제1해병사단 등)을 중공군 제9병단이 대규모로 포위 공격하면서 17일간의 장진호 전투가 시작되었습니다.",
+      "weather_context": "ERA5 재분석 기준 이날 장진호 격자는 눈(WMO 71)이 내리는 가운데 최저 -21.9°C, 최고 -9.8°C(일평균 -13.7°C)까지 급강하했습니다. 고원 지대의 살인적 한파로 양측 모두 총기 작동 불량과 극심한 동상 피해에 시달렸습니다.",
+      "significance": "극한 기상과 포위망을 뚫고 흥남으로 남하한 이 철수전은 이어진 흥남철수작전(12월 24일)의 시간을 벌어준 한국전쟁사의 상징적 전투입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 장진호 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%A7%84%ED%98%B8_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "korean-war",
+      "chosin",
+      "snow",
+      "winter",
+      "freeze"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marine_with_Image_of_Stalin_Found_in_a_Bunker%2C_Yudam-ni%2C_27_November_1950_%288224015611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marine_with_Image_of_Stalin_Found_in_a_Bunker%2C_Yudam-ni%2C_27_November_1950_%288224015611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marine_with_Image_of_Stalin_Found_in_a_Bunker,_Yudam-ni,_27_November_1950_(8224015611).jpg",
+      "title": "File:Marine with Image of Stalin Found in a Bunker, Yudam-ni, 27 November 1950 (8224015611).jpg",
+      "dateLabel": "1950-11-27 (확정)",
+      "credit": "USMC Archives from Quantico, USA / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1950-11-27 (확정) 함경남도 장진호 (개마고원) — 장진호 전투 개시 — 영하 21.9°C 눈보라 속 포위전 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "kr-incheon-landing-1950",
+    "slug": "incheon-landing-1950",
+    "mmdd": "09-15",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 9월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "인천상륙작전 — 태풍 케지아 통과 직후의 조수 간만",
+    "one_liner": "태풍이 대한해협을 스쳐 지나간 직후, 조수 간만의 차가 극대화되는 만조 시각에 맞춰 월미도 상륙이 감행되었습니다.",
+    "location": {
+      "name": "인천 월미도 앞바다",
+      "country": "대한민국",
+      "lat": 37.4563,
+      "lng": 126.7052
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "약한 이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.5,
+      "temp_min_c": 19.3,
+      "temp_max_c": 27.3,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 12.5,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4563&longitude=126.7052&start_date=1950-09-15&end_date=1950-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1950년 9월 15일 새벽, 유엔군과 국군이 인천 월미도와 인천항 일대에 전격 상륙하며 낙동강 방어선에 몰려 있던 한국전쟁의 전세를 단숨에 역전시켰습니다.",
+      "weather_context": "작전 직전 태풍 케지아(Kezia)가 한반도 남쪽을 통과하며 기상 변수가 컸으나, ERA5 재분석상 9월 15일 인천은 강수량 0.2mm의 약한 이슬비, 기온 19.3°C~27.3°C, 풍속 12.5km/h로 잦아들어 대조기 만조 시각에 맞춘 상륙이 가능했습니다.",
+      "significance": "조석과 기상 조건의 짧은 창을 활용해 서울 수복의 물꼬를 튼 현대 해군 상륙작전사의 대표 사례입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 인천 상륙 작전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C_%EC%83%81%EB%A5%99_%EC%9E%91%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korean-war",
+      "incheon",
+      "landing",
+      "typhoon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/North_Korean_76mm_gun_Inchon_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/North_Korean_76mm_gun_Inchon_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:North_Korean_76mm_gun_Inchon_1950.jpg",
+      "title": "File:North Korean 76mm gun Inchon 1950.jpg",
+      "dateLabel": "1950-09-15 (확정)",
+      "credit": "National Archives photo 80-G-420387 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950-09-15 (확정) 인천 월미도 앞바다 — 인천상륙작전 — 태풍 케지아 통과 직후의 조수 간만 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-great-smog-london-1952",
+    "slug": "great-smog-london-1952",
+    "mmdd": "12-05",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 12월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "런던 그레이트 스모그 개시 — 도시를 삼킨 닷새간의 짙은 안개",
+    "one_liner": "영하권 한파와 무풍에 가까운 고기압 기온역전이 겹치며 석탄 매연이 런던 시내를 짙은 황색 스모그로 덮었습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "fog",
+      "label": "짙은 스모그 · 한파",
+      "wmo_code": 3,
+      "temp_c": -0.5,
+      "temp_min_c": -3.1,
+      "temp_max_c": 2.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.0,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 평균값 — 국지 스모그·시정 악화는 격자 재분석보다 훨씬 극심했음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1952-12-05&end_date=1952-12-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe/London"
+    },
+    "editorial": {
+      "summary": "1952년 12월 5일부터 9일까지 닷새 동안 영국 런던 전역이 시야가 몇 미터도 확보되지 않는 유독성 스모그에 갇혀 대중교통이 마비되고 수천 명의 호흡기 희생자가 발생했습니다.",
+      "weather_context": "ERA5 재분석에서 이날 런던은 일평균 -0.5°C(최저 -3.1°C)의 한파와 강수 0.0mm, 최대 풍속 7.0km/h의 극도로 정체된 대기를 보였습니다. 추위로 급증한 석탄 난방 연기가 기온 역전층 아래 갇히면서 전례 없는 대기 재난으로 이어졌습니다.",
+      "significance": "1956년 영국 대기청정법(Clean Air Act) 제정을 이끌어 현대 환경 규제와 대기오염 감시 체계의 출발점이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Smog of London (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "london",
+      "smog",
+      "fog",
+      "environment",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-everest-first-ascent-1953",
+    "slug": "everest-first-ascent-1953",
+    "mmdd": "05-29",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에드먼드 힐러리·텐징 노르가이, 에베레스트 인류 초등",
+    "one_liner": "몬순이 들이닥치기 직전 고산 바람이 잦아든 짧은 기상 창을 뚫고 인류가 처음 8,848m 정상에 섰습니다.",
+    "location": {
+      "name": "히말라야 에베레스트산",
+      "country": "네팔·티베트",
+      "lat": 27.9881,
+      "lng": 86.925
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "고산 한파 · 약한 눈",
+      "wmo_code": 71,
+      "temp_c": -21.7,
+      "temp_min_c": -25.4,
+      "temp_max_c": -19.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 5.8,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 재분석 (극고산 지형 특성상 정상 실제 풍속·기온과 편차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.925&start_date=1953-05-29&end_date=1953-05-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Kathmandu"
+    },
+    "editorial": {
+      "summary": "1953년 5월 29일 오전 11시 30분, 영국 원정대의 에드먼드 힐러리와 셰르파 텐징 노르가이가 사우스 콜 루트를 거쳐 세계 최고봉 에베레스트 정상에 인류 최초로 도달했습니다.",
+      "weather_context": "ERA5 재분석에서 이날 에베레스트 격자는 최저 -25.4°C, 최고 -19.0°C의 극한 저온이었으나 최대 풍속이 5.8km/h로 극도로 잔잔했습니다. 제트기류와 여름 몬순 사이 잠깐 열리는 '등정 기상창'의 전형적 단면입니다.",
+      "significance": "지구상 가장 높은 지점에 인간의 발자국을 남긴 20세기 탐험사의 금자탑으로 기록됩니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1953 British Mount Everest expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "everest",
+      "expedition",
+      "mountaineering",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Edmund_Hillary_and_Tenzing_Norgay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Edmund_Hillary_and_Tenzing_Norgay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
+      "title": "File:Edmund Hillary and Tenzing Norgay.jpg",
+      "dateLabel": "1953-05-29 (확정)",
+      "credit": "Jamling Tenzing Norgay / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1953-05-29 (확정) 히말라야 에베레스트산 — 에드먼드 힐러리·텐징 노르가이, 에베레스트 인류 초등 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-eddington-eclipse-1919",
+    "slug": "eddington-eclipse-1919",
+    "mmdd": "05-29",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에딩턴 개기일식 관측 — 폭우 뒤 구름 틈이 증명한 상대성이론",
+    "one_liner": "열대 폭우가 쏟아지던 프린시페섬 하늘이 일식 순간 잠깐 열리며 아인슈타인의 일반상대성이론이 입증되었습니다.",
+    "location": {
+      "name": "상투메 프린시페 프린시페섬",
+      "country": "상투메 프린시페",
+      "lat": 1.6139,
+      "lng": 7.4097
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "열대 폭우 · 구름",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 26.7,
+      "temp_max_c": 27.2,
+      "precip_mm": 21.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 앙상블 평균 — 국지 열대 호우·구름 틈새 차이는 크며 오차 범위 큼",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=1.6139&longitude=7.4097&time_start=1919-05-29T00:00:00Z&time_end=1919-05-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 5월 29일, 영국 천문학자 아서 에딩턴 원정대는 서아프리카 프린시페섬에서 개기일식 중 태양 가장자리 별빛이 중력으로 휘어지는 현상을 사진 건판에 담아 아인슈타인의 일반상대성이론을 실험적으로 검증했습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석은 이날 프린시페섬 일대에 21.2mm의 굵은 비와 26.7°C~27.2°C의 무더운 열대 기상을 보여줍니다. 실제로 아침부터 폭풍우가 쏟아졌으나, 개기일식 마지막 순간 구름이 살짝 걷히며 결정적인 사진 두 장을 건질 수 있었습니다.",
+      "significance": "현대 물리학의 패러다임을 뉴턴에서 아인슈타인으로 바꾼 순간이자, 관측 천문학이 하늘의 날씨에 얼마나 극적으로 좌우되는지를 보여주는 상징적 사건입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eddington experiment (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eddington_experiment"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "science",
+      "eclipse",
+      "einstein",
+      "heavy-rain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-wright-brothers-flight-1903",
+    "slug": "wright-brothers-flight-1903",
+    "mmdd": "12-17",
+    "year": 1903,
+    "solar_year": 1903,
+    "display_date": "1903년 12월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라이트 형제, 인류 최초 동력 비행 성공",
+    "one_liner": "영하권 겨울 바닷바람이 부는 키티호크 모래언덕에서 '플라이어 1호'가 12초간 인류 최초의 동력 비행을 해냈습니다.",
+    "location": {
+      "name": "미국 노스캐롤라이나 키티호크",
+      "country": "미국",
+      "lat": 36.0176,
+      "lng": -75.6679
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "wind",
+      "label": "차가운 맞바람",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -1.6,
+      "temp_max_c": 2.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 앙상블 평균 (오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1903_TMIN_2m.nc?var=tmin&latitude=36.0176&longitude=284.3321&time_start=1903-12-17T00:00:00Z&time_end=1903-12-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1903년 12월 17일 오전 10시 35분, 오빌과 윌버 라이트 형제는 노스캐롤라이나 킬 데블 힐스 모래언덕에서 자체 제작한 동력 비행기 '라이트 플라이어'로 12초 동안 36.5m를 날았고, 네 번째 시도에서는 59초간 260m 비행에 성공했습니다.",
+      "weather_context": "NOAA 20CRv3 재분석 기준 이날 키티호크 일대는 강수 없이 최저 -1.6°C, 최고 2.5°C의 차가운 겨울 날씨였습니다. 라이트 형제는 강한 해안 맞바람을 양력 확보에 활용하기 위해 일부러 키티호크를 시험장으로 택했습니다.",
+      "significance": "인류가 중력을 이기고 제어 가능한 동력 비행 시대를 연 항공사의 기원입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wright Flyer (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "aviation",
+      "invention",
+      "wind",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-amundsen-south-pole-1911",
+    "slug": "amundsen-south-pole-1911",
+    "mmdd": "12-14",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 12월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로알 아문센 원정대, 인류 최초 남극점 도달",
+    "one_liner": "영하 24°C대 백야의 남극 고원 한가운데, 노르웨이 탐험대가 인류 최초로 남극점에 깃발을 꽂았습니다.",
+    "location": {
+      "name": "남극점 (폴하임)",
+      "country": "남극",
+      "lat": -89.5,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "cold",
+      "label": "남극 백야 한파",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -24.7,
+      "temp_max_c": -23.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 4.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 앙상블 평균 (남극 내륙 관측 희소로 오차 매우 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=-89.5&longitude=0.0&time_start=1911-12-14T00:00:00Z&time_end=1911-12-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 12월 14일 오후, 노르웨이 탐험가 로알 아문센과 4명의 대원이 개썰매를 이끌고 남극점에 인류 최초로 도달해 텐트 '폴하임(Polheim)'을 세웠습니다. 영국 스콧 원정대보다 34일 앞선 도착이었습니다.",
+      "weather_context": "남반구 한여름 백야 시기임에도 NOAA 20CRv3 재분석 기준 이날 남극 고원은 강수 없이 최저 -24.7°C, 최고 -23.3°C의 매서운 극지 저온이 이어졌습니다.",
+      "significance": "철저한 극지 기상 대비와 보급 전략으로 지구 최남단 미답지를 정복한 대탐험 시대의 정점입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amundsen's South Pole expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "antarctica",
+      "expedition",
+      "cold",
+      "polar"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-great-blizzard-nyc-1888",
+    "slug": "great-blizzard-nyc-1888",
+    "mmdd": "03-12",
+    "year": 1888,
+    "solar_year": 1888,
+    "display_date": "1888년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1888년 미국 동부 대폭설 — 뉴욕을 멈춘 '백색 허리케인'",
+    "one_liner": "전날 봄비에서 하루 만에 영하 13.3°C 폭설로 돌변하며 뉴욕의 전신과 철도를 마비시키고 지하철 건설을 촉발했습니다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "snow",
+      "label": "기록적 폭설",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -13.3,
+      "temp_max_c": 0.6,
+      "precip_mm": 36.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 8.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA GHCN-Daily · NYC Central Park 관측소 (USW00094728, 8.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094728.csv"
+    },
+    "editorial": {
+      "summary": "1888년 3월 12일, 미국 북동부 대서양 연안을 강타한 '1888년 대폭설(Great Blizzard of 1888)'로 뉴욕과 보스턴 등 대도시의 고가철도·전신망·항만이 사흘간 완전히 마비되었습니다.",
+      "weather_context": "뉴욕 센트럴파크 관측소(8.0km) 당일 실측 기록은 최저 -13.3°C, 최고 0.6°C, 강수량(강설 환산) 36.8mm에 달했습니다. 전날 내리던 비가 한기 남하로 순식간에 폭설과 강풍으로 바뀌며 3~4층 높이의 눈더미가 쌓였습니다.",
+      "significance": "지상 전신선과 고가철도의 취약성을 절감한 뉴욕시는 이 폭설 직후 전선 지중화와 뉴욕 지하철 건설을 본격 추진하게 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Blizzard of 1888 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Blizzard_of_1888"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "snow",
+      "new-york",
+      "infrastructure",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-challenger-launch-1986",
+    "slug": "challenger-launch-1986",
+    "mmdd": "01-28",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 1월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우주왕복선 챌린저호 발사 — 플로리다의 이례적 영하권 아침",
+    "one_liner": "플로리다 발사장이 영하 1.1°C까지 얼어붙은 아침, 저온 경화 경고를 넘기고 강행된 발사가 73초 만에 참사로 이어졌습니다.",
+    "location": {
+      "name": "미국 플로리다 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음 · 이례적 한파",
+      "wmo_code": 0,
+      "temp_c": 3.2,
+      "temp_min_c": -1.1,
+      "temp_max_c": 7.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 31.5,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.608&longitude=-80.604&start_date=1986-01-28&end_date=1986-01-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/New_York"
+    },
+    "editorial": {
+      "summary": "1986년 1월 28일 오전 11시 38분, 플로리다 케네디 우주센터에서 발사된 우주왕복선 챌린저호가 이륙 73초 만에 공중 분해되며 승무원 7명 전원이 희생되었습니다.",
+      "weather_context": "ERA5 재분석에 따르면 아열대 지역인 플로리다 발사장 일대는 이날 맑은 하늘(WMO 0) 아래 최저 -1.1°C의 이례적 한파와 31.5km/h의 강한 북서풍이 불었습니다. 발사 전날 기술진의 저온 경고대로 고체로켓부스터 고무 O-링이 추위에 탄성을 잃은 것이 직접 원인이었습니다.",
+      "significance": "기상 한계치와 현장 엔지니어의 안전 경고를 무시한 조직 의사결정의 위험을 영원히 각인시킨 현대 공학 안전사의 교훈입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Space Shuttle Challenger disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "space",
+      "nasa",
+      "freeze",
+      "winter",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Challenger_right_SRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Challenger_right_SRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Challenger_right_SRB.jpg",
+      "title": "File:Challenger right SRB.jpg",
+      "dateLabel": "1986-01-28 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1986-01-28 (확정) 미국 플로리다 케네디 우주센터 — 우주왕복선 챌린저호 발사 — 플로리다의 이례적 영하권 아침 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-titanic-sinking-1912",
+    "slug": "titanic-sinking-1912",
+    "mmdd": "04-15",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타이타닉호 침몰 — 달빛 없고 바람 멎은 북대서양의 밤",
+    "one_liner": "파도조차 일지 않는 잔잔한 어둠과 차가운 북대서양 해수 위에서 빙산과의 충돌이 대형 해난으로 이어졌습니다.",
+    "location": {
+      "name": "북대서양 해상 (뉴펀들랜드 남동쪽)",
+      "country": "북대서양",
+      "lat": 41.7325,
+      "lng": -49.9469
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "cold",
+      "label": "해상 한기",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 1.4,
+      "temp_max_c": 3.0,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 3.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 해상 광역 격자 앙상블 평균 (오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (해상 격자, UCAR RDA)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1912_TMIN_2m.nc?var=tmin&latitude=41.7325&longitude=310.0531&time_start=1912-04-15T00:00:00Z&time_end=1912-04-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1912년 4월 14일 밤 11시 40분 북대서양 항로에서 빙산과 충돌한 여객선 RMS 타이타닉호가 이튿날인 4월 15일 새벽 2시 20분 침몰하며 1,500여 명이 목숨을 잃었습니다.",
+      "weather_context": "NOAA 20CRv3 해상 재분석에서 사고 해역의 기온은 1.4°C~3.0°C로 매우 차가웠습니다. 당시 선원 기록에 따르면 바람과 파도가 거의 없어 빙산 바닥에 부딪히는 흰 물보라가 보이지 않았고, 저온 대기가 해상 신기루와 저체온증을 악화시켰습니다.",
+      "significance": "국제해상인명안전협약(SOLAS)과 국제빙산순찰대 창설을 이끌어 현대 해상 안전 기준을 근본적으로 바꾸었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sinking of the Titanic (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "titanic",
+      "atlantic",
+      "iceberg",
+      "maritime"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Possible_Titanic_iceberg_from_SS_Birma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Possible_Titanic_iceberg_from_SS_Birma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Possible_Titanic_iceberg_from_SS_Birma.jpg",
+      "title": "File:Possible Titanic iceberg from SS Birma.jpg",
+      "dateLabel": "1912-04-15 (확정)",
+      "credit": "Crew of SS Birma / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1912-04-15 (확정) 북대서양 해상 (뉴펀들랜드 남동쪽) — 타이타닉호 침몰 — 달빛 없고 바람 멎은 북대서양의 밤 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "kr-eulchuk-great-flood-1925",
+    "slug": "eulchuk-great-flood-1925",
+    "mmdd": "07-18",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 7월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "을축년 대홍수 — 한강 제방을 무너뜨린 한반도 근대 최악의 폭우",
+    "one_liner": "7월 중순 한강 유역에 쏟아진 기록적 폭우로 용산·뚝섬·잠실이 물에 잠기고 한강의 물줄기까지 바뀌었습니다.",
+    "location": {
+      "name": "서울 한강 용산·뚝섬 일대",
+      "country": "한반도(서울)",
+      "lat": 37.5326,
+      "lng": 126.9645
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "장마 폭우",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 20.9,
+      "temp_max_c": 23.1,
+      "precip_mm": 19.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 평균값 — 국지 집중호우는 격자 평균(19mm)보다 훨씬 막대했음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=37.5326&longitude=126.9645&time_start=1925-07-18T00:00:00Z&time_end=1925-07-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 7월 중순 한반도 중부를 강타한 '을축년 대홍수'가 7월 18일 절정에 달해 한강 수위가 사상 최고치를 넘기며 용산·영등포·뚝섬·잠실 일대가 거대한 호수로 변했습니다.",
+      "weather_context": "NOAA 20CRv3 광역 격자 재분석에서도 20.9°C~23.1°C의 습한 장마 기온과 뚜렷한 광역 강수(19.0mm)가 확인됩니다. 국지 집중호우 특성상 실제 한강 유역 관측 강우량은 격자 평균을 크게 웃돌았습니다.",
+      "significance": "이 대홍수로 송파나루와 잠실 일대 지형이 바뀌었고, 암사동 선사유적지가 물에 깎여 세상에 드러나는 뜻밖의 계기가 되기도 했습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 을축년 대홍수 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%84%EC%B6%95%EB%85%84_%EB%8C%80%ED%99%8D%EC%88%98"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "seoul",
+      "flood",
+      "heavy-rain",
+      "han-river"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-apollo11-moon-landing-1969",
+    "slug": "apollo11-moon-landing-1969",
+    "mmdd": "07-20",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 7월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 11호 달 착륙 — 휴스턴 관제실의 한여름 소나기",
+    "one_liner": "고요의 바다에 착륙선 이글이 내려앉던 날, 교신을 지휘한 휴스턴에는 33.1°C 무더위와 소나기가 내렸습니다.",
+    "location": {
+      "name": "미국 텍사스 휴스턴 (유인우주선센터)",
+      "country": "미국",
+      "lat": 29.5593,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "무더위 · 비",
+      "wmo_code": 63,
+      "temp_c": 28.6,
+      "temp_min_c": 25.1,
+      "temp_max_c": 33.1,
+      "precip_mm": 8.9,
+      "wind_kmh_max": 14.6,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5593&longitude=-95.09&start_date=1969-07-20&end_date=1969-07-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/Chicago"
+    },
+    "editorial": {
+      "summary": "1969년 7월 20일(UTC 20:17, 휴스턴 현지 오후 3시 17분), 아폴로 11호 달 착륙선 '이글'이 달의 고요의 바다에 착륙하며 닐 암스트롱과 버즈 올드린이 인류 최초로 달 표면에 발을 디뎠습니다.",
+      "weather_context": "달에는 대기가 없지만, 착륙을 실시간 관제하던 휴스턴 유인우주선센터 일대는 ERA5 재분석 기준 최고 33.1°C(일평균 28.6°C)의 무더위와 8.9mm의 여름 비(WMO 63)가 내렸습니다.",
+      "significance": "인류가 지구를 벗어나 다른 천체에 첫발을 내디딘 과학기술사의 최대 이정표입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 11 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_11"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "apollo-11",
+      "moon",
+      "rain",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Buzz_on_the_porch_of_Apollo_11_Eagle.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Buzz_on_the_porch_of_Apollo_11_Eagle.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Buzz_on_the_porch_of_Apollo_11_Eagle.webp",
+      "title": "File:Buzz on the porch of Apollo 11 Eagle.webp",
+      "dateLabel": "1969-07-20 (확정)",
+      "credit": "NASA/Neil Armstrong/Dave Byrne / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969-07-20 (확정) 미국 텍사스 휴스턴 (유인우주선센터) — 아폴로 11호 달 착륙 — 휴스턴 관제실의 한여름 소나기 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "kr-liberation-day-1945",
+    "slug": "liberation-day-1945",
+    "mmdd": "08-15",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "8·15 광복 — 30도 무더위와 소나기 속 거리로 쏟아진 만세",
+    "one_liner": "일제 강점 35년이 끝나던 8월 보름 정오, 30도에 육박한 한여름 서울 거리에서 시민들이 해방을 맞았습니다.",
+    "location": {
+      "name": "서울 종로 · 서대문 일대",
+      "country": "한반도(서울)",
+      "lat": 37.5711,
+      "lng": 126.9882
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "무더위 · 약한 비",
+      "wmo_code": 61,
+      "temp_c": 26.3,
+      "temp_min_c": 23.6,
+      "temp_max_c": 29.9,
+      "precip_mm": 2.4,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5711&longitude=126.9882&start_date=1945-08-15&end_date=1945-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1945년 8월 15일 정오, 일본의 무조건 항복 방송이 전해지면서 35년간 이어진 일제강점기가 끝났습니다. 이튿날까지 서대문형무소에서 출옥한 독립운동가들과 시민들이 서울 도심으로 쏟아져 나와 광복을 외쳤습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 서울은 최저 23.6°C, 최고 29.9°C(일평균 26.3°C)의 후텁지근한 한여름 기온 속에 2.4mm의 약한 비(WMO 61)가 스쳐 지나갔습니다.",
+      "significance": "한민족이 주권을 되찾은 현대사의 출발점이자, 제2차 세계대전 태평양전선이 종결된 날입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 광복절 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EB%B3%B5%EC%A0%88"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "liberation",
+      "seoul",
+      "independence",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-woodstock-festival-1969",
+    "slug": "woodstock-festival-1969",
+    "mmdd": "08-15",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우드스톡 페스티벌 개막 — 초원을 진흙탕으로 바꾼 비의 서막",
+    "one_liner": "뉴욕주 베델 목장에 40만 명이 모여든 첫날, 이슬비가 시작되며 사흘간의 전설적인 '진흙 속 음악 축제'가 열렸습니다.",
+    "location": {
+      "name": "미국 뉴욕주 베델",
+      "country": "미국",
+      "lat": 41.7014,
+      "lng": -74.8803
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비 · 온화함",
+      "wmo_code": 51,
+      "temp_c": 21.1,
+      "temp_min_c": 16.9,
+      "temp_max_c": 25.2,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.7014&longitude=-74.8803&start_date=1969-08-15&end_date=1969-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/New_York"
+    },
+    "editorial": {
+      "summary": "1969년 8월 15일 오후, 미국 뉴욕주 베델의 젖소 목장에서 '평화와 음악의 사흘'을 내건 우드스톡 페스티벌이 개막했습니다. 예상 인원의 8배가 넘는 40만여 명이 몰리며 도로가 마비되어 무료 개방 축제로 전환되었습니다.",
+      "weather_context": "ERA5 재분석 기준 개막일 베델은 기온 16.9°C~25.2°C 속에 0.8mm의 이슬비(WMO 51)가 내리기 시작했고, 주말 내내 이어진 소나기와 폭우로 축제장 초원이 유명한 진흙밭으로 변했습니다.",
+      "significance": "1960년대 반전·청년 문화를 대표하는 상징적 사건으로, 궂은 날씨조차 연대의 기억으로 남긴 대중음악사의 전설입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Woodstock (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Woodstock"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "woodstock",
+      "music",
+      "festival",
+      "drizzle",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Woodstock-kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Woodstock-kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Woodstock-kids.jpg",
+      "title": "File:Woodstock-kids.jpg",
+      "dateLabel": "1969년 8월 (확정)",
+      "credit": "Own work / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1969년 8월 (확정) 미국 뉴욕주 베델 — 우드스톡 페스티벌 개막 — 초원을 진흙탕으로 바꾼 비의 서막 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-mlk-dream-speech-1963",
+    "slug": "mlk-dream-speech-1963",
+    "mmdd": "08-28",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 8월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마틴 루터 킹 '나에게는 꿈이 있습니다' 워싱턴 대행진",
+    "one_liner": "비 없이 구름이 햇볕을 가려준 8월 말 오후, 25만 명의 시민이 링컨 기념관 앞 광장을 가득 메웠습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 링컨 기념관",
+      "country": "미국",
+      "lat": 38.8893,
+      "lng": -77.0502
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "구름 많음 · 온화함",
+      "wmo_code": 3,
+      "temp_c": 22.1,
+      "temp_min_c": 17.0,
+      "temp_max_c": 26.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.4,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8893&longitude=-77.0502&start_date=1963-08-28&end_date=1963-08-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/New_York"
+    },
+    "editorial": {
+      "summary": "1963년 8월 28일, 일자리와 자유를 요구하는 워싱턴 대행진에 약 25만 명이 운집했고, 마틴 루터 킹 목사가 링컨 기념관 계단에서 '나에게는 꿈이 있습니다(I Have a Dream)' 연설을 펼쳤습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 워싱턴 D.C.는 강수 0.0mm, 최저 17.0°C~최고 26.8°C(일평균 22.1°C)에 구름이 햇살을 누그러뜨린(WMO 3) 온화한 늦여름 날씨였습니다.",
+      "significance": "미국 민권운동의 분수령이 되어 1964년 민권법과 1965년 투표권법 제정으로 이어졌습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — March on Washington for Jobs and Freedom (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "civil-rights",
+      "washington",
+      "speech",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:March_on_Washington_edit.jpg",
+      "title": "File:March on Washington edit.jpg",
+      "dateLabel": "1963년 (추정)",
+      "credit": "Warren K. Leffler / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1963년 (추정) 미국 워싱턴 D.C. 링컨 기념관 — 마틴 루터 킹 '나에게는 꿈이 있습니다' 워싱턴 대행진 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-mandela-release-1990",
+    "slug": "mandela-release-1990",
+    "mmdd": "02-11",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "넬슨 만델라, 27년 수감 끝 자유의 걸음",
+    "one_liner": "32.4°C 남반구 한여름의 눈부신 맑은 하늘 아래, 넬슨 만델라가 빅토르 페르스터 교도소 정문을 걸어 나왔습니다.",
+    "location": {
+      "name": "남아프리카공화국 케이프타운 (파를)",
+      "country": "남아프리카공화국",
+      "lat": -33.8442,
+      "lng": 18.9628
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음 · 한여름",
+      "wmo_code": 0,
+      "temp_c": 23.2,
+      "temp_min_c": 15.6,
+      "temp_max_c": 32.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.3,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.8442&longitude=18.9628&start_date=1990-02-11&end_date=1990-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Africa/Johannesburg"
+    },
+    "editorial": {
+      "summary": "1990년 2월 11일 오후, 반아파르트헤이트 투쟁으로 27년간 수감되어 있던 넬슨 만델라가 케이프타운 인근 빅토르 페르스터 교도소에서 석방되어 지지자들과 전 세계 중계 카메라 앞에 주먹을 들어 올렸습니다.",
+      "weather_context": "북반구가 한겨울인 2월이지만 남반구 케이프타운은 한여름이었습니다. ERA5 재분석상 이날은 구름 한 점 없는 맑은 하늘(WMO 0), 강수 0.0mm, 최고 32.4°C의 뜨거운 햇살이 쏟아졌습니다.",
+      "significance": "남아프리카공화국 인종차별 정책(아파르트헤이트) 종식과 다인종 민주주의 이행을 알린 세계사의 상징적 순간입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nelson Mandela (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "south-africa",
+      "mandela",
+      "freedom",
+      "clear"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-april-19-revolution-1960",
+    "slug": "april-19-revolution-1960",
+    "mmdd": "04-19",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "4·19 혁명 — 봄날 서울 도심을 메운 학생과 시민의 함성",
+    "one_liner": "3·15 부정선거에 항거한 학생과 시민들이 일평균 12.7°C의 봄날 서울 세종로와 경무대 앞으로 행진했습니다.",
+    "location": {
+      "name": "서울 종로구 세종로 · 경무대 앞",
+      "country": "대한민국",
+      "lat": 37.5759,
+      "lng": 126.9769
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "partly-cloudy",
+      "label": "온화한 봄날",
+      "wmo_code": null,
+      "temp_c": 12.7,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 1.3,
+      "uncertainty": "기상청 서울관측소(송월동, 1.3km) 일평균 기온 실측 기록",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108, 1.3km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/KSM00047108.csv"
+    },
+    "editorial": {
+      "summary": "1960년 4월 19일, 3·15 부정선거와 김주열 열사 희생에 분노한 대학생과 중고등학생, 시민 10만여 명이 서울과 전국 주요 도시에서 민주주의 수호를 외치며 시위를 벌였습니다.",
+      "weather_context": "시위 현장에서 불과 1.3km 떨어진 서울관측소 당일 실측 일평균 기온은 12.7°C로 완연한 4월 중순의 봄 날씨였습니다.",
+      "significance": "이승만 정권 퇴진을 이끌어낸 대한민국 헌정사 최초의 시민 민주주의 혁명으로 헌법 전문에 명시되어 있습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 4·19 혁명 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/4%C2%B719_%ED%98%81%EB%AA%85"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "seoul",
+      "democracy",
+      "revolution",
+      "spring"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-june-10-uprising-1987",
+    "slug": "june-10-uprising-1987",
+    "mmdd": "06-10",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 6월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6월 민주항쟁 — 초여름 28.6°C 서울 거리의 함성과 경적",
+    "one_liner": "최고 28.6°C까지 오른 초여름 오후 6시, 전국 주요 도시에서 호헌 철폐와 직선제를 외치는 시민 시위가 터져 나왔습니다.",
+    "location": {
+      "name": "서울 중구 시청 앞 · 명동성당",
+      "country": "대한민국",
+      "lat": 37.5658,
+      "lng": 126.9779
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "clear",
+      "label": "초여름 더위",
+      "wmo_code": null,
+      "temp_c": 22.6,
+      "temp_min_c": 15.6,
+      "temp_max_c": 28.6,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 1.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108, 1.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/KSM00047108.csv"
+    },
+    "editorial": {
+      "summary": "1987년 6월 10일, '박종철군 고문치사 조작·은폐 규탄 및 호헌 철폐 국민대회'가 서울 시청과 명동성당을 비롯해 전국 22개 도시에서 동시다발로 열리며 6월 민주항쟁이 본격화되었습니다.",
+      "weather_context": "시청에서 1.0km 떨어진 서울관측소 당일 실측 기온은 최저 15.6°C, 최고 28.6°C(일평균 22.6°C)로 한낮 더위가 짙었던 초여름이었습니다.",
+      "significance": "열아홉 날 뒤 6·29 선언과 대통령 직선제 개헌을 이끌어낸 한국 현대 민주화의 결정적 전환점입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 6월 민주 항쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6%EC%9B%94_%EB%AF%BC%EC%A3%BC_%ED%95%AD%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "seoul",
+      "democracy",
+      "june-uprising",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-seoul-olympics-opening-1988",
+    "slug": "seoul-olympics-opening-1988",
+    "mmdd": "09-17",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "제24회 서울올림픽 개막식 — 초가을 잠실 하늘과 굴렁쇠 소년",
+    "one_liner": "12년 만에 동서 진영이 한자리에 모인 잠실 주경기장 위, 28.4°C의 따스한 초가을 햇살이 비쳤습니다.",
+    "location": {
+      "name": "서울 송파구 잠실 올림픽주경기장",
+      "country": "대한민국",
+      "lat": 37.5158,
+      "lng": 127.0728
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "clear",
+      "label": "따스한 초가을",
+      "wmo_code": null,
+      "temp_c": 22.9,
+      "temp_min_c": 17.5,
+      "temp_max_c": 28.4,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 10.9,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108, 10.9km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/KSM00047108.csv"
+    },
+    "editorial": {
+      "summary": "1988년 9월 17일 오전, 서울 잠실 올림픽주경기장에서 160개국 선수단이 참가한 제24회 하계올림픽 개막식이 열렸습니다. 고요한 트랙을 가로지른 '굴렁쇠 소년' 장면은 올림픽사의 명장면으로 남았습니다.",
+      "weather_context": "서울관측소(10.9km) 당일 실측 기온은 최저 17.5°C, 최고 28.4°C(일평균 22.9°C)로 낮에는 다소 덥지만 야외 개막식과 성화 봉송에 쾌적한 초가을 날씨였습니다.",
+      "significance": "냉전기 연속 보이콧을 끝내고 동서 화합의 장을 열었으며, 대한민국이 국제 사회의 중심으로 도약한 상징적 행사였습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1988년 하계 올림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1988%EB%85%84_%ED%95%98%EA%B3%84_%EC%98%AC%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "seoul",
+      "olympics",
+      "1988",
+      "autumn"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Seul_1988_-_Romania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Seul_1988_-_Romania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Seul_1988_-_Romania.jpg",
+      "title": "File:Seul 1988 - Romania.jpg",
+      "dateLabel": "1988-09-17 (확정)",
+      "credit": "Unknown (Comitetul Olimpic si Sportiv Roman) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1988-09-17 (확정) 서울 송파구 잠실 올림픽주경기장 — 제24회 서울올림픽 개막식 — 초가을 잠실 하늘과 굴렁쇠 소년 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "kr-korean-war-outbreak-1950",
+    "slug": "korean-war-outbreak-1950",
+    "mmdd": "06-25",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 6월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6·25 한국전쟁 발발 — 흐린 일요일 새벽의 38선",
+    "one_liner": "구름이 낮게 깔린 일요일 새벽 4시, 38선 전역에서 포성이 울리며 3년간의 동족상잔이 시작되었습니다.",
+    "location": {
+      "name": "경기도 파주 · 38선 일대",
+      "country": "한반도",
+      "lat": 37.9562,
+      "lng": 126.677
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.7,
+      "temp_min_c": 15.3,
+      "temp_max_c": 25.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.8,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km — 일부 국지 소나기와 차이 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9562&longitude=126.677&start_date=1950-06-25&end_date=1950-06-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1950년 6월 25일 새벽 4시, 북한군이 38선 전역에서 전면 남침을 개시하면서 한국전쟁이 발발했습니다. 유엔 안전보장이사회 결의로 국제전으로 확대되며 3년 1개월간 이어졌습니다.",
+      "weather_context": "ERA5 재분석 기준 이날 38선 서부(파주 일대) 격자는 흐린 하늘(WMO 3), 기온 15.3°C~25.7°C(일평균 20.7°C), 최대 풍속 11.8km/h였습니다.",
+      "significance": "냉전 시대 최초의 대규모 열전이자 오늘날까지 이어지는 한반도 분단 구조를 고착시킨 현대사의 비극입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 6·25 전쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6%C2%B725_%EC%A0%84%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korean-war",
+      "1950",
+      "cold-war",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-korean-armistice-1953",
+    "slug": "korean-armistice-1953",
+    "mmdd": "07-27",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 7월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한국전쟁 정전협정 조인 — 장맛비 내린 판문점의 침묵",
+    "one_liner": "장맛비가 내린 7월 27일 오전 판문점에서 정전협정이 서명되었고, 그날 밤 10시 전선의 포성이 멈추었습니다.",
+    "location": {
+      "name": "경기도 파주 판문점",
+      "country": "한반도(판문점)",
+      "lat": 37.9562,
+      "lng": 126.677
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "장맛비",
+      "wmo_code": 63,
+      "temp_c": 25.2,
+      "temp_min_c": 22.2,
+      "temp_max_c": 28.5,
+      "precip_mm": 8.2,
+      "wind_kmh_max": 12.6,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9562&longitude=126.677&start_date=1953-07-27&end_date=1953-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1953년 7월 27일 오전 10시, 판문점에서 유엔군·북한군·중공군 대표가 한국전쟁 정전협정에 서명했습니다. 협정 발효 시각인 밤 10시를 기해 1,129일간 이어진 전쟁의 총성이 멎었습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 판문점 일대에는 8.2mm의 장맛비(WMO 63)가 내렸으며 기온은 22.2°C~28.5°C(일평균 25.2°C)의 습한 한여름 날씨였습니다.",
+      "significance": "비무장지대(DMZ)와 군사분계선이 설정되어 현재까지 한반도 정전 체제의 기준이 되고 있습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 한국 군사 정전에 관한 협정 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD_%EA%B5%B0%EC%82%AC_%EC%A0%95%EC%A0%84%EC%97%90_%EA%B4%80%ED%95%9C_%ED%98%91%EC%A0%95"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korean-war",
+      "armistice",
+      "panmunjom",
+      "rain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "kr-worldcup-opening-2002",
+    "slug": "worldcup-opening-2002",
+    "mmdd": "05-31",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 5월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2002 한일월드컵 개막식 — 2.5mm 단비 뒤 열린 상암의 밤",
+    "one_liner": "아시아 최초의 월드컵이 서울월드컵경기장에서 막을 올린 날, 서울에는 2.5mm의 가벼운 비가 내린 뒤 선선한 초여름 밤이 열렸습니다.",
+    "location": {
+      "name": "서울 마포구 상암 월드컵경기장",
+      "country": "대한민국",
+      "lat": 37.5683,
+      "lng": 126.8973
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "rain",
+      "label": "약한 비 · 선선함",
+      "wmo_code": null,
+      "temp_c": 19.9,
+      "temp_min_c": 16.4,
+      "temp_max_c": 25.7,
+      "precip_mm": 2.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 6.1,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108, 6.1km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/KSM00047108.csv"
+    },
+    "editorial": {
+      "summary": "2002년 5월 31일 저녁, 서울월드컵경기장에서 아시아 최초이자 사상 첫 공동 개최 대회인 2002 FIFA 한일월드컵이 개막했습니다. 이어진 개막전에서는 세네갈이 전 대회 우승국 프랑스를 1-0으로 꺾는 이변을 연출했습니다.",
+      "weather_context": "서울관측소(6.1km) 당일 실측 기록은 최저 16.4°C, 최고 25.7°C(일평균 19.9°C), 강수량 2.5mm였습니다. 가벼운 비가 먼지를 씻어낸 선선한 5월 마지막 밤이었습니다.",
+      "significance": "한 달 내내 전국 광장을 붉게 물들인 거리 응원 문화와 대한민국 4강 신화의 서막을 연 날입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 2002년 FIFA 월드컵 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2002%EB%85%84_FIFA_%EC%9B%94%EB%93%9C%EC%BB%B5"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "seoul",
+      "world-cup",
+      "2002",
+      "rain",
+      "spring"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
   }
 ]

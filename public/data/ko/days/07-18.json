@@ -1,0 +1,65 @@
+[
+  {
+    "id": "kr-eulchuk-great-flood-1925",
+    "slug": "eulchuk-great-flood-1925",
+    "mmdd": "07-18",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 7월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "을축년 대홍수 — 한강 제방을 무너뜨린 한반도 근대 최악의 폭우",
+    "one_liner": "7월 중순 한강 유역에 쏟아진 기록적 폭우로 용산·뚝섬·잠실이 물에 잠기고 한강의 물줄기까지 바뀌었습니다.",
+    "location": {
+      "name": "서울 한강 용산·뚝섬 일대",
+      "country": "한반도(서울)",
+      "lat": 37.5326,
+      "lng": 126.9645
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "장마 폭우",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 20.9,
+      "temp_max_c": 23.1,
+      "precip_mm": 19.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 평균값 — 국지 집중호우는 격자 평균(19mm)보다 훨씬 막대했음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=37.5326&longitude=126.9645&time_start=1925-07-18T00:00:00Z&time_end=1925-07-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 7월 중순 한반도 중부를 강타한 '을축년 대홍수'가 7월 18일 절정에 달해 한강 수위가 사상 최고치를 넘기며 용산·영등포·뚝섬·잠실 일대가 거대한 호수로 변했습니다.",
+      "weather_context": "NOAA 20CRv3 광역 격자 재분석에서도 20.9°C~23.1°C의 습한 장마 기온과 뚜렷한 광역 강수(19.0mm)가 확인됩니다. 국지 집중호우 특성상 실제 한강 유역 관측 강우량은 격자 평균을 크게 웃돌았습니다.",
+      "significance": "이 대홍수로 송파나루와 잠실 일대 지형이 바뀌었고, 암사동 선사유적지가 물에 깎여 세상에 드러나는 뜻밖의 계기가 되기도 했습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 을축년 대홍수 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%84%EC%B6%95%EB%85%84_%EB%8C%80%ED%99%8D%EC%88%98"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "seoul",
+      "flood",
+      "heavy-rain",
+      "han-river"
+    ],
+    "assets": {
+      "card_slide1": "/cards/07-18/eulchuk-great-flood-1925-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  }
+]

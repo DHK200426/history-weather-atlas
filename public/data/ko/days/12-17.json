@@ -1,0 +1,65 @@
+[
+  {
+    "id": "world-wright-brothers-flight-1903",
+    "slug": "wright-brothers-flight-1903",
+    "mmdd": "12-17",
+    "year": 1903,
+    "solar_year": 1903,
+    "display_date": "1903년 12월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라이트 형제, 인류 최초 동력 비행 성공",
+    "one_liner": "영하권 겨울 바닷바람이 부는 키티호크 모래언덕에서 '플라이어 1호'가 12초간 인류 최초의 동력 비행을 해냈습니다.",
+    "location": {
+      "name": "미국 노스캐롤라이나 키티호크",
+      "country": "미국",
+      "lat": 36.0176,
+      "lng": -75.6679
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "wind",
+      "label": "차가운 맞바람",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -1.6,
+      "temp_max_c": 2.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 앙상블 평균 (오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1903_TMIN_2m.nc?var=tmin&latitude=36.0176&longitude=284.3321&time_start=1903-12-17T00:00:00Z&time_end=1903-12-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1903년 12월 17일 오전 10시 35분, 오빌과 윌버 라이트 형제는 노스캐롤라이나 킬 데블 힐스 모래언덕에서 자체 제작한 동력 비행기 '라이트 플라이어'로 12초 동안 36.5m를 날았고, 네 번째 시도에서는 59초간 260m 비행에 성공했습니다.",
+      "weather_context": "NOAA 20CRv3 재분석 기준 이날 키티호크 일대는 강수 없이 최저 -1.6°C, 최고 2.5°C의 차가운 겨울 날씨였습니다. 라이트 형제는 강한 해안 맞바람을 양력 확보에 활용하기 위해 일부러 키티호크를 시험장으로 택했습니다.",
+      "significance": "인류가 중력을 이기고 제어 가능한 동력 비행 시대를 연 항공사의 기원입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wright Flyer (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "aviation",
+      "invention",
+      "wind",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/12-17/wright-brothers-flight-1903-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

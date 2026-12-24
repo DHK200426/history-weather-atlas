@@ -1,0 +1,140 @@
+[
+  {
+    "id": "kr-liberation-day-1945",
+    "slug": "liberation-day-1945",
+    "mmdd": "08-15",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "8·15 광복 — 30도 무더위와 소나기 속 거리로 쏟아진 만세",
+    "one_liner": "일제 강점 35년이 끝나던 8월 보름 정오, 30도에 육박한 한여름 서울 거리에서 시민들이 해방을 맞았습니다.",
+    "location": {
+      "name": "서울 종로 · 서대문 일대",
+      "country": "한반도(서울)",
+      "lat": 37.5711,
+      "lng": 126.9882
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "무더위 · 약한 비",
+      "wmo_code": 61,
+      "temp_c": 26.3,
+      "temp_min_c": 23.6,
+      "temp_max_c": 29.9,
+      "precip_mm": 2.4,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5711&longitude=126.9882&start_date=1945-08-15&end_date=1945-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+    },
+    "editorial": {
+      "summary": "1945년 8월 15일 정오, 일본의 무조건 항복 방송이 전해지면서 35년간 이어진 일제강점기가 끝났습니다. 이튿날까지 서대문형무소에서 출옥한 독립운동가들과 시민들이 서울 도심으로 쏟아져 나와 광복을 외쳤습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 서울은 최저 23.6°C, 최고 29.9°C(일평균 26.3°C)의 후텁지근한 한여름 기온 속에 2.4mm의 약한 비(WMO 61)가 스쳐 지나갔습니다.",
+      "significance": "한민족이 주권을 되찾은 현대사의 출발점이자, 제2차 세계대전 태평양전선이 종결된 날입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 광복절 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EB%B3%B5%EC%A0%88"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "liberation",
+      "seoul",
+      "independence",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": "/cards/08-15/liberation-day-1945-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-woodstock-festival-1969",
+    "slug": "woodstock-festival-1969",
+    "mmdd": "08-15",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우드스톡 페스티벌 개막 — 초원을 진흙탕으로 바꾼 비의 서막",
+    "one_liner": "뉴욕주 베델 목장에 40만 명이 모여든 첫날, 이슬비가 시작되며 사흘간의 전설적인 '진흙 속 음악 축제'가 열렸습니다.",
+    "location": {
+      "name": "미국 뉴욕주 베델",
+      "country": "미국",
+      "lat": 41.7014,
+      "lng": -74.8803
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비 · 온화함",
+      "wmo_code": 51,
+      "temp_c": 21.1,
+      "temp_min_c": 16.9,
+      "temp_max_c": 25.2,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.7014&longitude=-74.8803&start_date=1969-08-15&end_date=1969-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/New_York"
+    },
+    "editorial": {
+      "summary": "1969년 8월 15일 오후, 미국 뉴욕주 베델의 젖소 목장에서 '평화와 음악의 사흘'을 내건 우드스톡 페스티벌이 개막했습니다. 예상 인원의 8배가 넘는 40만여 명이 몰리며 도로가 마비되어 무료 개방 축제로 전환되었습니다.",
+      "weather_context": "ERA5 재분석 기준 개막일 베델은 기온 16.9°C~25.2°C 속에 0.8mm의 이슬비(WMO 51)가 내리기 시작했고, 주말 내내 이어진 소나기와 폭우로 축제장 초원이 유명한 진흙밭으로 변했습니다.",
+      "significance": "1960년대 반전·청년 문화를 대표하는 상징적 사건으로, 궂은 날씨조차 연대의 기억으로 남긴 대중음악사의 전설입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Woodstock (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Woodstock"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "woodstock",
+      "music",
+      "festival",
+      "drizzle",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": "/cards/08-15/woodstock-festival-1969-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Woodstock-kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Woodstock-kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Woodstock-kids.jpg",
+      "title": "File:Woodstock-kids.jpg",
+      "dateLabel": "1969년 8월 (확정)",
+      "credit": "Own work / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1969년 8월 (확정) 미국 뉴욕주 베델 — 우드스톡 페스티벌 개막 — 초원을 진흙탕으로 바꾼 비의 서막 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

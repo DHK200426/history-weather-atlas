@@ -1,0 +1,65 @@
+[
+  {
+    "id": "world-mandela-release-1990",
+    "slug": "mandela-release-1990",
+    "mmdd": "02-11",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "넬슨 만델라, 27년 수감 끝 자유의 걸음",
+    "one_liner": "32.4°C 남반구 한여름의 눈부신 맑은 하늘 아래, 넬슨 만델라가 빅토르 페르스터 교도소 정문을 걸어 나왔습니다.",
+    "location": {
+      "name": "남아프리카공화국 케이프타운 (파를)",
+      "country": "남아프리카공화국",
+      "lat": -33.8442,
+      "lng": 18.9628
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음 · 한여름",
+      "wmo_code": 0,
+      "temp_c": 23.2,
+      "temp_min_c": 15.6,
+      "temp_max_c": 32.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.3,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.8442&longitude=18.9628&start_date=1990-02-11&end_date=1990-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Africa/Johannesburg"
+    },
+    "editorial": {
+      "summary": "1990년 2월 11일 오후, 반아파르트헤이트 투쟁으로 27년간 수감되어 있던 넬슨 만델라가 케이프타운 인근 빅토르 페르스터 교도소에서 석방되어 지지자들과 전 세계 중계 카메라 앞에 주먹을 들어 올렸습니다.",
+      "weather_context": "북반구가 한겨울인 2월이지만 남반구 케이프타운은 한여름이었습니다. ERA5 재분석상 이날은 구름 한 점 없는 맑은 하늘(WMO 0), 강수 0.0mm, 최고 32.4°C의 뜨거운 햇살이 쏟아졌습니다.",
+      "significance": "남아프리카공화국 인종차별 정책(아파르트헤이트) 종식과 다인종 민주주의 이행을 알린 세계사의 상징적 순간입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nelson Mandela (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "south-africa",
+      "mandela",
+      "freedom",
+      "clear"
+    ],
+    "assets": {
+      "card_slide1": "/cards/02-11/mandela-release-1990-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

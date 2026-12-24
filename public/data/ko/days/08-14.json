@@ -1,0 +1,69 @@
+[
+  {
+    "id": "kr-taejo-enthronement-rain-1392",
+    "slug": "taejo-enthronement-rain-1392",
+    "mmdd": "08-14",
+    "year": 1392,
+    "solar_year": 1392,
+    "display_date": "태조 1년(1392) 음력 7월 18일 · 양력 1392년 8월 14일",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 태조 1년 음력 7월 18일(정유)입니다. 당대 서양 율리우스력으로는 1392년 8월 6일(화), 선행 그레고리력(MM-DD 지도 키)으로 환산하면 1392년 8월 14일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "태조 즉위 이튿날, 오랜 가뭄 끝에 내린 단비",
+    "one_liner": "수창궁에서 조선 개국을 선포한 이튿날, 오래 이어진 가뭄을 적시는 굵은 비가 쏟아졌습니다.",
+    "location": {
+      "name": "개경 수창궁 (개성)",
+      "country": "조선(개경)",
+      "lat": 37.9704,
+      "lng": 126.5544
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "heavy-rain",
+      "label": "단비 · 큰비",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "조선왕조실록 정성 사료 기록 (기온·강수 계측 수치 없음)",
+      "raw_text": "雨。前此久旱，及上卽位，霈然下雨，人心大悅。",
+      "hanja_seal": "雨",
+      "source_name": "국사편찬위원회 조선왕조실록 (태조실록 1권, 태조 1년 7월 18일)",
+      "source_url": "https://sillok.history.go.kr/id/kaa_10107018_001"
+    },
+    "editorial": {
+      "summary": "1392년 음력 7월 17일 이성계가 개경 수창궁에서 왕위에 올라 새 왕조를 연 이튿날(음력 7월 18일), 태조실록은 오랜 가뭄 끝에 억수같이 비가 내렸다는 기사를 첫머리에 실었습니다.",
+      "weather_context": "실록 원문은 '전부터 오래 가물었는데 임금이 즉위하자 억수같이 비가 내리니 인심이 크게 기뻐하였다(前此久旱, 及上卽位, 霈然下雨, 人心大悅)'고 전합니다. 측우기 도입(1441) 이전 기록이므로 기온과 강수 수치는 적지 않습니다.",
+      "significance": "조선왕조실록에 실린 가장 이른 기상 기사 중 하나로, 전통 왕조 사관이 하늘의 기상 현상을 새 왕조의 정통성과 민심에 연결해 기록하던 사필(史筆) 문화를 보여줍니다.",
+      "sources": [
+        {
+          "title": "국사편찬위원회 조선왕조실록 — 태조실록 1년 7월 18일 (공공누리 제1유형)",
+          "url": "https://sillok.history.go.kr/id/kaa_10107018_001"
+        },
+        {
+          "title": "기상청 조선왕조실록 기상기록 — 1392년 8월 6일(율리우스력)",
+          "url": "https://data.kma.go.kr/data/history/selectJoseonDynastyHistoryList.do"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "joseon",
+      "sillok",
+      "heavy-rain",
+      "founding"
+    ],
+    "assets": {
+      "card_slide1": "/cards/08-14/taejo-enthronement-rain-1392-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

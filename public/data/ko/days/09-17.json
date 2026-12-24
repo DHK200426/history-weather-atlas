@@ -1,0 +1,76 @@
+[
+  {
+    "id": "kr-seoul-olympics-opening-1988",
+    "slug": "seoul-olympics-opening-1988",
+    "mmdd": "09-17",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "제24회 서울올림픽 개막식 — 초가을 잠실 하늘과 굴렁쇠 소년",
+    "one_liner": "12년 만에 동서 진영이 한자리에 모인 잠실 주경기장 위, 28.4°C의 따스한 초가을 햇살이 비쳤습니다.",
+    "location": {
+      "name": "서울 송파구 잠실 올림픽주경기장",
+      "country": "대한민국",
+      "lat": 37.5158,
+      "lng": 127.0728
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "clear",
+      "label": "따스한 초가을",
+      "wmo_code": null,
+      "temp_c": 22.9,
+      "temp_min_c": 17.5,
+      "temp_max_c": 28.4,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 10.9,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108, 10.9km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/KSM00047108.csv"
+    },
+    "editorial": {
+      "summary": "1988년 9월 17일 오전, 서울 잠실 올림픽주경기장에서 160개국 선수단이 참가한 제24회 하계올림픽 개막식이 열렸습니다. 고요한 트랙을 가로지른 '굴렁쇠 소년' 장면은 올림픽사의 명장면으로 남았습니다.",
+      "weather_context": "서울관측소(10.9km) 당일 실측 기온은 최저 17.5°C, 최고 28.4°C(일평균 22.9°C)로 낮에는 다소 덥지만 야외 개막식과 성화 봉송에 쾌적한 초가을 날씨였습니다.",
+      "significance": "냉전기 연속 보이콧을 끝내고 동서 화합의 장을 열었으며, 대한민국이 국제 사회의 중심으로 도약한 상징적 행사였습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1988년 하계 올림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1988%EB%85%84_%ED%95%98%EA%B3%84_%EC%98%AC%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "seoul",
+      "olympics",
+      "1988",
+      "autumn"
+    ],
+    "assets": {
+      "card_slide1": "/cards/09-17/seoul-olympics-opening-1988-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Seul_1988_-_Romania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Seul_1988_-_Romania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Seul_1988_-_Romania.jpg",
+      "title": "File:Seul 1988 - Romania.jpg",
+      "dateLabel": "1988-09-17 (확정)",
+      "credit": "Unknown (Comitetul Olimpic si Sportiv Roman) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1988-09-17 (확정) 서울 송파구 잠실 올림픽주경기장 — 제24회 서울올림픽 개막식 — 초가을 잠실 하늘과 굴렁쇠 소년 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

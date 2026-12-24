@@ -1,0 +1,202 @@
+[
+  {
+    "id": "kr-march-first-movement-1919",
+    "slug": "march-first-movement-1919",
+    "mmdd": "03-01",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "3·1 운동 — 탑골공원 독립선언서 낭독",
+    "one_liner": "비 없는 이른 봄날 오후, 서울 탑골공원과 태화관에서 시작된 만세 함성이 전국으로 퍼졌습니다.",
+    "location": {
+      "name": "서울 종로 탑골공원 (당시 경성)",
+      "country": "한반도(서울)",
+      "lat": 37.5711,
+      "lng": 126.9882
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "비 없음 · 이른 봄",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -0.2,
+      "temp_max_c": 6.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 추정값 (기상청 ASOS 지점 원시자료 연동 시 S등급으로 승격 예정)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=37.5711&longitude=126.9882&time_start=1919-03-01T00:00:00Z&time_end=1919-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 3월 1일 오후, 민족대표들이 태화관에서 독립선언식을 열고 탑골공원에 모인 학생과 시민들이 독립선언서를 낭독한 뒤 평화 만세 시위를 시작했습니다. 시위는 곧 전국과 해외 한인 사회로 확산되었습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석 기준 이날 경성 격자는 강수량 0.0mm에 최저 -0.2°C, 최고 6.4°C로 비가 내리지 않은 이른 봄날로 나타납니다. (향후 기상청 서울측후소 원시 일자료 연동 시 지점 실측값으로 고도화 예정)",
+      "significance": "일제강점기 최대 규모의 비폭력 독립운동으로, 대한민국 임시정부 수립과 민주공화정 헌법 정신의 직접적 토대가 되었습니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 3·1 운동 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/3%C2%B71_%EC%9A%B4%EB%8F%99"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "march-first",
+      "independence",
+      "seoul",
+      "spring"
+    ],
+    "assets": {
+      "card_slide1": "/cards/03-01/march-first-movement-1919-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-yellowstone-act-1872",
+    "slug": "yellowstone-act-1872",
+    "mmdd": "03-01",
+    "year": 1872,
+    "solar_year": 1872,
+    "display_date": "1872년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세계 최초 국립공원 '옐로스톤' 지정법 서명",
+    "one_liner": "고원 지대가 영하 17도대 한파에 잠겨 있던 3월 첫날, 옐로스톤이 세계 최초의 국립공원이 되었습니다.",
+    "location": {
+      "name": "미국 와이오밍 옐로스톤 고원",
+      "country": "미국",
+      "lat": 44.428,
+      "lng": -110.5885
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "고원 한파 · 눈",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -17.5,
+      "temp_max_c": -7.8,
+      "precip_mm": 2.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 3시간 앙상블 평균 (산악 고원 지형 및 19세기 관측 희소로 오차 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1872_TMIN_2m.nc?var=tmin&latitude=44.428&longitude=249.4115&time_start=1872-03-01T00:00:00Z&time_end=1872-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1872년 3월 1일 미국 대통령 율리시스 그랜트가 옐로스톤 국립공원 지정법에 서명하면서, 로키산맥 고원의 대규모 간헐천과 야생 생태계가 공공 자연보전 구역으로 지정되었습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석 기준 이날 옐로스톤 고원 격자는 최저 -17.5°C, 최고 -7.8°C, 강수(눈) 2.5mm로 한겨울 설원의 매서운 추위가 남아 있었습니다.",
+      "significance": "근대적 의미의 세계 최초 국립공원 제도를 열어, 이후 전 세계 자연유산 보호와 공공 공원 정책의 모델이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Yellowstone National Park (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "nature",
+      "national-park",
+      "snow",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/03-01/yellowstone-act-1872-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-castle-bravo-1954",
+    "slug": "castle-bravo-1954",
+    "mmdd": "03-01",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비키니 환초 '캐슬 브라보' 수소폭탄 실험",
+    "one_liner": "태평양 해상 무역풍이 불던 이른 아침, 예상을 크게 웃돈 15메가톤급 핵실험이 방사능 낙진 참사를 불렀습니다.",
+    "location": {
+      "name": "마셜 제도 비키니 환초",
+      "country": "마셜 제도",
+      "lat": 11.6972,
+      "lng": 165.2719
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "wind",
+      "label": "해상 강풍 · 흐림",
+      "wmo_code": 3,
+      "temp_c": 26.0,
+      "temp_min_c": 25.6,
+      "temp_max_c": 26.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 32.3,
+      "station_distance_km": 0.9,
+      "uncertainty": "ERA5 해상 격자 (~25km, 격자 중심 거리 0.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (해상 격자, ~25km)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.6972&longitude=165.2719&start_date=1954-03-01&end_date=1954-03-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Pacific/Majuro"
+    },
+    "editorial": {
+      "summary": "1954년 3월 1일 미국이 마셜 제도 비키니 환초에서 실시한 '캐슬 브라보' 수소폭탄 실험은 당초 예측의 2.5배인 약 15메가톤의 위력을 기록하며 인근 롱겔라프 환초 주민과 일본 어선 제5후쿠류마루 선원들에게 심각한 방사능 낙진 피해를 입혔습니다.",
+      "weather_context": "ERA5 해상 격자 재분석에서 이날 비키니 환초는 25.6°C~26.3°C의 열대 기온과 최대 풍속 32.3km/h의 강한 바람이 관측되었습니다. 상층 풍향 변화까지 겹치며 방사능 낙진이 동쪽 유인 환초로 광범위하게 확산되었습니다.",
+      "significance": "냉전기 대기권 핵실험의 위험성을 전 세계에 각인시켜, 1963년 부분적 핵실험 금지조약(PTBT) 체결의 주요 배경이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Castle Bravo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Castle_Bravo"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "cold-war",
+      "pacific",
+      "wind",
+      "nuclear"
+    ],
+    "assets": {
+      "card_slide1": "/cards/03-01/castle-bravo-1954-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Castle_Bravo_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Castle_Bravo_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_005.jpg",
+      "title": "File:Castle Bravo 005.jpg",
+      "dateLabel": "1954-03-01 (확정)",
+      "credit": "Federal government of the United States / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1954-03-01 (확정) 마셜 제도 비키니 환초 — 비키니 환초 '캐슬 브라보' 수소폭탄 실험 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

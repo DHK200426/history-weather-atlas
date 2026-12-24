@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "그날의 하늘 (History Weather Atlas) — events file",
-  "description": "날짜(MM-DD) 스냅샷 파일과 검증된 사건 데이터의 계약. 최상위는 사건 객체의 배열이다. 각 사건은 지도 핀 1개와 카드 1장을 만든다. 계약을 바꾸면 같은 커밋에서 scripts/validate.py 와 docs/SPEC.md, AGENTS.md 를 함께 갱신한다.",
+  "title": "그날의 하늘 (History Weather Atlas) — Unified Event Schema v2",
+  "description": "원천 사건 파일(data/events/)과 공개 스냅샷(public/data/{lang}/days/{MM-DD}.json)의 단일 통합 계약. 계약을 바꾸면 같은 커밋에서 data/events.schema.json, scripts/validate.py, src/types/event.ts, docs/SPEC.md, AGENTS.md 를 함께 갱신한다.",
   "type": "array",
   "minItems": 1,
   "items": {
@@ -13,23 +13,26 @@
       "additionalProperties": false,
       "required": [
         "id",
-        "monthDay",
+        "slug",
+        "mmdd",
         "year",
-        "solarYear",
-        "dateDisplay",
-        "calendarType",
+        "solar_year",
+        "display_date",
+        "calendar_type",
+        "calendar_note",
         "era",
         "region",
-        "titleKo",
-        "summaryKo",
-        "placeName",
-        "lat",
-        "lon",
+        "scope",
+        "title",
+        "one_liner",
+        "location",
         "weather",
-        "eventSourceUrl",
-        "cardTone",
+        "editorial",
+        "card_tone",
         "tags",
-        "verifiedDate"
+        "assets",
+        "sensitive",
+        "verified_date"
       ],
       "properties": {
         "id": {
@@ -39,33 +42,45 @@
           "maxLength": 64,
           "description": "공개 후 불변인 사건 식별자 (kebab-case). 예: kr-hungnam-evacuation-1950"
         },
-        "monthDay": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "minLength": 3,
+          "maxLength": 64,
+          "description": "딥링크 URL 세그먼트 (/{mmdd}/{slug}). 예: hungnam-evacuation-1950"
+        },
+        "mmdd": {
           "type": "string",
           "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$",
-          "description": "날짜 선택기와 핀을 거는 그레고리력 MM-DD 키. 음력·율리우스력 원기록도 그레고리력으로 환산한 날짜를 쓴다."
+          "description": "지도·날짜 선택기 기준 그레고리력 MM-DD 키. 음력·율리우스력 원기록도 그레고리력으로 환산한 날짜를 쓴다."
         },
         "year": {
           "type": "integer",
           "minimum": -1000,
           "maximum": 2100,
-          "description": "원기록(원력) 기준 사건 연도. 기원전은 음수."
+          "description": "원기록(원력) 기준 연도. 기원전은 음수."
         },
-        "solarYear": {
+        "solar_year": {
           "type": "integer",
           "minimum": -1000,
           "maximum": 2100,
-          "description": "monthDay 가 속한 양력(그레고리력) 연도. 음력 11~12월처럼 해를 넘기는 날은 year 와 1년 다를 수 있다."
+          "description": "mmdd 가 속한 양력(그레고리력) 연도. 음력·율리우스력 해 경계에서는 year 와 0~1년 차이 허용."
         },
-        "dateDisplay": {
+        "display_date": {
           "type": "string",
           "minLength": 4,
-          "maxLength": 80,
-          "description": "사람이 읽는 날짜. 양력 날짜를 반드시 포함하고, 음력·율리우스력이면 원기록 날짜와 '음력'/'율리우스력' 표기를 함께 적는다."
+          "maxLength": 100,
+          "description": "사람이 읽는 날짜. 양력 연도·월일을 반드시 포함하고, 음력·율리우스력이면 원기록과 '음력'/'율리우스력' 표기를 병기한다."
         },
-        "calendarType": {
+        "calendar_type": {
           "type": "string",
           "enum": ["gregorian", "julian", "lunar"],
-          "description": "원기록에 쓰인 달력. gregorian=그레고리력, julian=율리우스력, lunar=음력(조선·동아시아)."
+          "description": "원기록에 쓰인 역법."
+        },
+        "calendar_note": {
+          "type": ["string", "null"],
+          "maxLength": 240,
+          "description": "1582년 이전 율리우스력·조선 음력/윤달 변환 근거. lunar/julian 이면 필수, UI 툴팁 및 신뢰도 드로어에 노출."
         },
         "era": {
           "type": "string",
@@ -78,53 +93,40 @@
             "world-medieval",
             "world-modern"
           ],
-          "description": "시대 코드. 배지 문구는 UI 매핑 표(docs/SPEC.md)를 따른다. region 과 어긋날 수 없다."
+          "description": "시대 코드. region 및 solar_year 범위와 일치해야 한다."
         },
         "region": {
           "type": "string",
-          "enum": ["korea", "world"],
-          "description": "korea=한국사, world=세계사."
+          "enum": ["kr", "world"],
+          "description": "kr=한국사, world=세계사."
         },
-        "titleKo": {
+        "scope": {
+          "type": "string",
+          "enum": ["global", "kr_only"],
+          "description": "비대칭 다국어 큐레이션 필드. global=영어판 확장 시에도 노출할 세계사·글로벌 흥미 한국사, kr_only=한국어판 중심 사건."
+        },
+        "title": {
           "type": "string",
           "minLength": 2,
-          "maxLength": 60,
+          "maxLength": 64,
           "description": "카드 제목 한 줄. 출처가 말하는 사실만."
         },
-        "summaryKo": {
+        "one_liner": {
           "type": "string",
           "minLength": 10,
-          "maxLength": 220,
-          "description": "카드 본문 1~2문장. 모든 숫자는 weather 블록 또는 eventSourceUrl 로 확인 가능한 것만."
+          "maxLength": 160,
+          "description": "1장 비주얼 및 하단 Peek 카드에 띄우는 담백한 한 줄 요약."
         },
-        "placeName": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 60,
-          "description": "한국어 지명. 필요하면 현재 행정구역·옛 지명을 괄호로 함께 적는다."
-        },
-        "lat": {
-          "type": "number",
-          "minimum": -90,
-          "maximum": 90,
-          "description": "핀 좌표 위도 (WGS84, 소수 4자리 이하 권장)."
-        },
-        "lon": {
-          "type": "number",
-          "minimum": -180,
-          "maximum": 180,
-          "description": "핀 좌표 경도 (WGS84)."
+        "location": {
+          "$ref": "#/$defs/location"
         },
         "weather": {
           "$ref": "#/$defs/weather"
         },
-        "eventSourceUrl": {
-          "type": "string",
-          "format": "uri",
-          "pattern": "^https://",
-          "description": "사건 사실(날짜·내용·좌표)을 확인한 https 출처 URL. 직접 열어 확인한 것만."
+        "editorial": {
+          "$ref": "#/$defs/editorial"
         },
-        "cardTone": {
+        "card_tone": {
           "type": "string",
           "enum": [
             "clear-cold",
@@ -138,7 +140,7 @@
             "wind",
             "joseon-ink"
           ],
-          "description": "1080×1350 카드뉴스 팔레트 키. joseon-ink 는 사료(먹빛·한지) 카드."
+          "description": "shared/theme-tokens.json 의 cardTones 키."
         },
         "tags": {
           "type": "array",
@@ -148,14 +150,64 @@
           "items": {
             "type": "string",
             "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
-            "maxLength": 30
+            "maxLength": 32
           },
-          "description": "검색·필터용 영문 kebab-case 태그. AGENTS.md 의 추천 어휘를 우선 쓴다."
+          "description": "검색·필터용 영문 kebab-case 태그."
         },
-        "verifiedDate": {
+        "assets": {
+          "$ref": "#/$defs/assets"
+        },
+        "sensitive": {
+          "type": "boolean",
+          "description": "학살·대규모 민간인 희생·민감한 비극 여부. true 면 웹 아카이브에는 사실대로 남기되 SNS 일일 캐러셀 회전에서 제외한다."
+        },
+        "verified_date": {
           "type": "string",
           "format": "date",
-          "description": "출처 URL 을 마지막으로 열어 확인한 날짜 YYYY-MM-DD. 미래 날짜 금지."
+          "description": "출처 URL 을 마지막으로 확인한 날짜 YYYY-MM-DD (KST 기준 미래 날짜 금지)."
+        },
+        "archivalPhoto": {
+          "oneOf": [
+            { "$ref": "#/$defs/archivalPhoto" },
+            { "type": "null" }
+          ],
+          "description": "Wikimedia Commons 에서 검증한 당일/당시 실제 기록 사진 메타데이터. 사진이 없거나 검증 미통과 시 생략 또는 null."
+        },
+        "whyThisDaySky": {
+          "type": ["string", "null"],
+          "maxLength": 280,
+          "description": "docs/CURATION.md §5 큐레이션 게이트 — 왜 이날 그곳의 하늘과 날씨가 기억할 만한지 1~2줄 핵심 문장."
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "country", "lat", "lng"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "한국어 지명 (현재 지명 + 필요 시 옛 지명 괄호 병기)."
+        },
+        "country": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "국가 또는 역사 지역 표기. 예: 대한민국, 벨기에, 독일, 조선(한양)"
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "description": "WGS84 위도."
+        },
+        "lng": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "description": "WGS84 경도."
         }
       }
     },
@@ -163,95 +215,265 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "tier",
+        "grade",
         "measurement",
-        "source",
-        "sourceUrl",
-        "conditionCode",
-        "conditionLabel",
-        "wmoCode",
-        "tempMinC",
-        "tempMaxC",
-        "precipMm",
-        "windKmhMax",
-        "stationDistanceKm",
-        "rawText"
+        "condition_code",
+        "label",
+        "wmo_code",
+        "temp_c",
+        "temp_min_c",
+        "temp_max_c",
+        "precip_mm",
+        "wind_kmh_max",
+        "station_distance_km",
+        "uncertainty",
+        "raw_text",
+        "hanja_seal",
+        "source_name",
+        "source_url"
       ],
       "properties": {
-        "tier": {
+        "grade": {
           "type": "string",
           "enum": ["S", "A", "B", "C"],
-          "description": "공간·측정 신뢰도 등급. S=관측소 실측 또는 한양 승정원일기 직접 기록, A=ERA5 재분석(~25km), B=20CRv3 재분석(~75km), C=사료의 정성 기록만."
+          "description": "공간·측정 신뢰도 등급. S=관측소 실측·HadCET·한양 승정원일기, A=ERA5(~25km), B=20CRv3(~75km), C=사료 원문 정성 기록."
         },
         "measurement": {
           "type": "string",
           "enum": ["instrumental", "reanalysis", "documentary"],
-          "description": "instrumental=관측소 계측, reanalysis=재분석 격자, documentary=사료의 정성 기술."
+          "description": "측정 방식. grade 와 짝이 맞아야 한다."
         },
-        "source": {
+        "condition_code": {
           "type": "string",
-          "minLength": 2,
-          "maxLength": 100,
-          "description": "사람이 읽는 출처 이름. 예: Open-Meteo · Copernicus ERA5 (ERA5 재분석, ~25km 격자)"
+          "enum": [
+            "clear",
+            "partly-cloudy",
+            "overcast",
+            "fog",
+            "drizzle",
+            "rain",
+            "heavy-rain",
+            "shower",
+            "snow",
+            "sleet",
+            "wind",
+            "thunderstorm",
+            "hot",
+            "cold",
+            "unknown"
+          ],
+          "description": "shared/theme-tokens.json 의 conditions 키."
         },
-        "sourceUrl": {
-          "type": "string",
-          "format": "uri",
-          "pattern": "^https://",
-          "description": "그 값이 실제로 나온 API 요청 URL 또는 원문 레코드 URL."
-        },
-        "conditionCode": {
-          "type": "string",
-          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
-          "maxLength": 30,
-          "description": "날씨 아이콘·테마용 정규화 코드. 예: clear, partly-cloudy, overcast, fog, drizzle, rain, heavy-rain, snow, sleet, wind, thunderstorm"
-        },
-        "conditionLabel": {
+        "label": {
           "type": "string",
           "minLength": 1,
           "maxLength": 20,
-          "description": "한국어 날씨 한 단어. 예: 구름 조금, 맑음, 이슬비, 폭우"
+          "description": "한국어 날씨 요약어 (예: 맑음, 구름 조금, 이슬비, 폭우)."
         },
-        "wmoCode": {
+        "wmo_code": {
           "type": ["integer", "null"],
           "minimum": 0,
           "maximum": 99,
-          "description": "Open-Meteo weather_code (WMO). 재분석이 아니거나 코드가 없으면 null."
+          "description": "Open-Meteo WMO weather_code. 재분석이 아니면 null."
         },
-        "tempMinC": {
+        "temp_c": {
           "type": ["number", "null"],
           "minimum": -90,
           "maximum": 60,
-          "description": "일 최저기온(°C). documentary 등급에서는 반드시 null."
+          "description": "일 평균 또는 대표 기온(°C). 실측/재분석 API 가 직접 제공한 값만 입력. documentary 는 반드시 null."
         },
-        "tempMaxC": {
+        "temp_min_c": {
           "type": ["number", "null"],
           "minimum": -90,
           "maximum": 60,
-          "description": "일 최고기온(°C). documentary 등급에서는 반드시 null."
+          "description": "일 최저기온(°C). documentary 는 반드시 null."
         },
-        "precipMm": {
+        "temp_max_c": {
+          "type": ["number", "null"],
+          "minimum": -90,
+          "maximum": 60,
+          "description": "일 최고기온(°C). documentary 는 반드시 null."
+        },
+        "precip_mm": {
           "type": ["number", "null"],
           "minimum": 0,
           "maximum": 3000,
-          "description": "일 강수량(mm). documentary 등급에서는 반드시 null."
+          "description": "일 강수량(mm). documentary 는 반드시 null."
         },
-        "windKmhMax": {
+        "wind_kmh_max": {
           "type": ["number", "null"],
           "minimum": 0,
           "maximum": 500,
-          "description": "일 최대 풍속(km/h). documentary 등급에서는 반드시 null."
+          "description": "일 최대 풍속(km/h). documentary 는 반드시 null."
         },
-        "stationDistanceKm": {
+        "station_distance_km": {
           "type": ["number", "null"],
           "minimum": 0,
           "maximum": 500,
-          "description": "사건 좌표에서 관측소(또는 재분석 격자 중심)까지의 거리(km). reanalysis·instrumental 에서는 필수. 50km 초과 시 등급을 낮추거나 수치를 비운다."
+          "description": "사건 좌표 ↔ 관측소/격자 중심 구면 거리(km, haversine R=6371.0088). instrumental/reanalysis 필수."
         },
-        "rawText": {
+        "uncertainty": {
+          "type": ["string", "null"],
+          "maxLength": 160,
+          "description": "격자 해상도·오차 안내 문구. B등급(20CRv3) 필수, A등급 국지 현상(heavy-rain/fog/thunderstorm) 필수."
+        },
+        "raw_text": {
           "type": ["string", "null"],
           "maxLength": 400,
-          "description": "사료 원문 인용(한자 원문 그대로). documentary 에서는 필수, 계측·재분석이면 null."
+          "description": "사료 원문 인용(한자 원문 등). documentary 필수, instrumental/reanalysis 는 null."
+        },
+        "hanja_seal": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 2,
+          "description": "사료 등급(C 또는 S-documentary) 1장 비주얼용 한자 낙관 문자 (예: 雨, 雪, 晴, 霧, 寒)."
+        },
+        "source_name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120,
+          "description": "사람이 읽는 날씨 출처 이름."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "실제 값이 나온 API 요청 URL 또는 사료 원문 레코드 URL."
+        }
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "weather_context", "significance", "sources"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 420,
+          "description": "사건의 역사적 배경과 경과 (출처로 확인되는 사실만)."
+        },
+        "weather_context": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 360,
+          "description": "당일 기상 기록과 계절감·대기 분위기. 근거 없는 인과관계 날조 금지."
+        },
+        "significance": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 320,
+          "description": "사건의 역사적 의의."
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "url"],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 120
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              }
+            }
+          }
+        }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["card_slide1", "card_slide2"],
+      "properties": {
+        "card_slide1": {
+          "type": ["string", "null"],
+          "pattern": "^/cards/",
+          "maxLength": 160,
+          "description": "사전 생성된 1080×1350 1장 PNG 경로 (예: /cards/12-24/hungnam-evacuation-1950-1.png)."
+        },
+        "card_slide2": {
+          "type": ["string", "null"],
+          "pattern": "^/cards/",
+          "maxLength": 160,
+          "description": "사전 생성된 1080×1350 2장 PNG 경로."
+        }
+      }
+    },
+    "archivalPhoto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "thumbUrl",
+        "pageUrl",
+        "title",
+        "dateLabel",
+        "credit",
+        "license",
+        "captionKo",
+        "verified"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://upload\\.wikimedia\\.org/",
+          "description": "Wikimedia Commons 원본 이미지 URL."
+        },
+        "thumbUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://upload\\.wikimedia\\.org/",
+          "description": "웹 노출용 리사이즈 썸네일 URL (≥800px)."
+        },
+        "pageUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://commons\\.wikimedia\\.org/",
+          "description": "Wikimedia Commons 파일 설명 페이지 URL."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 240,
+          "description": "Commons 파일명 (예: File:Hungnam evacuation.jpg)."
+        },
+        "dateLabel": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 60,
+          "description": "촬영일 표기 — 확정/추정 구분 (예: 1950-12-24 (확정), 1944년 12월 (추정))."
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140,
+          "description": "촬영자/기관 및 Wikimedia Commons 출처 표기."
+        },
+        "license": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60,
+          "description": "허용 라이선스 (Public Domain, CC0, CC BY, CC BY-SA 계열만 허용)."
+        },
+        "captionKo": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 220,
+          "description": "사진 아래 노출되는 한국어 1줄 설명."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "수동 검수 완료 여부. false 는 프로덕션 UI에서 숨김."
         }
       }
     }

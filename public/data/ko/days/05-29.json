@@ -1,0 +1,139 @@
+[
+  {
+    "id": "world-everest-first-ascent-1953",
+    "slug": "everest-first-ascent-1953",
+    "mmdd": "05-29",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에드먼드 힐러리·텐징 노르가이, 에베레스트 인류 초등",
+    "one_liner": "몬순이 들이닥치기 직전 고산 바람이 잦아든 짧은 기상 창을 뚫고 인류가 처음 8,848m 정상에 섰습니다.",
+    "location": {
+      "name": "히말라야 에베레스트산",
+      "country": "네팔·티베트",
+      "lat": 27.9881,
+      "lng": 86.925
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "고산 한파 · 약한 눈",
+      "wmo_code": 71,
+      "temp_c": -21.7,
+      "temp_min_c": -25.4,
+      "temp_max_c": -19.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 5.8,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 재분석 (극고산 지형 특성상 정상 실제 풍속·기온과 편차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.925&start_date=1953-05-29&end_date=1953-05-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Kathmandu"
+    },
+    "editorial": {
+      "summary": "1953년 5월 29일 오전 11시 30분, 영국 원정대의 에드먼드 힐러리와 셰르파 텐징 노르가이가 사우스 콜 루트를 거쳐 세계 최고봉 에베레스트 정상에 인류 최초로 도달했습니다.",
+      "weather_context": "ERA5 재분석에서 이날 에베레스트 격자는 최저 -25.4°C, 최고 -19.0°C의 극한 저온이었으나 최대 풍속이 5.8km/h로 극도로 잔잔했습니다. 제트기류와 여름 몬순 사이 잠깐 열리는 '등정 기상창'의 전형적 단면입니다.",
+      "significance": "지구상 가장 높은 지점에 인간의 발자국을 남긴 20세기 탐험사의 금자탑으로 기록됩니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1953 British Mount Everest expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "everest",
+      "expedition",
+      "mountaineering",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": "/cards/05-29/everest-first-ascent-1953-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Edmund_Hillary_and_Tenzing_Norgay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Edmund_Hillary_and_Tenzing_Norgay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
+      "title": "File:Edmund Hillary and Tenzing Norgay.jpg",
+      "dateLabel": "1953-05-29 (확정)",
+      "credit": "Jamling Tenzing Norgay / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1953-05-29 (확정) 히말라야 에베레스트산 — 에드먼드 힐러리·텐징 노르가이, 에베레스트 인류 초등 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-eddington-eclipse-1919",
+    "slug": "eddington-eclipse-1919",
+    "mmdd": "05-29",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에딩턴 개기일식 관측 — 폭우 뒤 구름 틈이 증명한 상대성이론",
+    "one_liner": "열대 폭우가 쏟아지던 프린시페섬 하늘이 일식 순간 잠깐 열리며 아인슈타인의 일반상대성이론이 입증되었습니다.",
+    "location": {
+      "name": "상투메 프린시페 프린시페섬",
+      "country": "상투메 프린시페",
+      "lat": 1.6139,
+      "lng": 7.4097
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "열대 폭우 · 구름",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 26.7,
+      "temp_max_c": 27.2,
+      "precip_mm": 21.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 앙상블 평균 — 국지 열대 호우·구름 틈새 차이는 크며 오차 범위 큼",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=1.6139&longitude=7.4097&time_start=1919-05-29T00:00:00Z&time_end=1919-05-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 5월 29일, 영국 천문학자 아서 에딩턴 원정대는 서아프리카 프린시페섬에서 개기일식 중 태양 가장자리 별빛이 중력으로 휘어지는 현상을 사진 건판에 담아 아인슈타인의 일반상대성이론을 실험적으로 검증했습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석은 이날 프린시페섬 일대에 21.2mm의 굵은 비와 26.7°C~27.2°C의 무더운 열대 기상을 보여줍니다. 실제로 아침부터 폭풍우가 쏟아졌으나, 개기일식 마지막 순간 구름이 살짝 걷히며 결정적인 사진 두 장을 건질 수 있었습니다.",
+      "significance": "현대 물리학의 패러다임을 뉴턴에서 아인슈타인으로 바꾼 순간이자, 관측 천문학이 하늘의 날씨에 얼마나 극적으로 좌우되는지를 보여주는 상징적 사건입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eddington experiment (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eddington_experiment"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "science",
+      "eclipse",
+      "einstein",
+      "heavy-rain"
+    ],
+    "assets": {
+      "card_slide1": "/cards/05-29/eddington-eclipse-1919-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

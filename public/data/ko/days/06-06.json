@@ -1,0 +1,66 @@
+[
+  {
+    "id": "world-dday-normandy-1944",
+    "slug": "dday-normandy-1944",
+    "mmdd": "06-06",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 6월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노르망디 상륙작전 (D-Day) — 기상 예보가 바꾼 24시간",
+    "one_liner": "폭풍으로 하루 연기된 상륙작전이 구름과 이슬비가 잠시 걷힌 틈을 타 새벽 노르망디 해안에서 개시되었습니다.",
+    "location": {
+      "name": "프랑스 노르망디 오마하 해변",
+      "country": "프랑스",
+      "lat": 49.3697,
+      "lng": -0.8711
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비 · 강풍",
+      "wmo_code": 51,
+      "temp_c": 13.4,
+      "temp_min_c": 12.0,
+      "temp_max_c": 15.2,
+      "precip_mm": 0.6,
+      "wind_kmh_max": 22.7,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3697&longitude=-0.8711&start_date=1944-06-06&end_date=1944-06-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe/Paris"
+    },
+    "editorial": {
+      "summary": "1944년 6월 6일 새벽, 연합군 15만여 병력이 프랑스 노르망디 5개 해안에 상륙하며 서부전선을 열었습니다. 당초 6월 5일로 예정되었던 작전은 연합군 수석 기상예보관 제임스 스태그의 폭풍 경보로 24시간 연기된 끝에 단행되었습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 오마하 해변 일대는 강수량 0.6mm의 약한 이슬비(WMO 51), 기온 12.0°C~15.2°C, 최대 풍속 22.7km/h였습니다. 독일군 기상대는 악천후가 이어질 것으로 보고 상륙이 불가능하다고 오판한 반면, 연합군은 짧게 열린 기상 호전 구간을 정확히 포착했습니다.",
+      "significance": "역사상 가장 유명한 '기상 예보가 승패를 가른 군사 작전'으로, 유럽 해방과 제2차 세계대전 종전의 결정적 분기점이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Normandy landings (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Normandy_landings"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world-war-ii",
+      "d-day",
+      "normandy",
+      "drizzle",
+      "forecast"
+    ],
+    "assets": {
+      "card_slide1": "/cards/06-06/dday-normandy-1944-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

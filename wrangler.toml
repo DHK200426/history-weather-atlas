@@ -1,0 +1,6 @@
+# Cloudflare Pages — History Weather Atlas (그날의 하늘)
+# Static output directory: dist/
+
+name = "history-weather-atlas"
+compatibility_date = "2026-12-24"
+pages_build_output_dir = "dist"

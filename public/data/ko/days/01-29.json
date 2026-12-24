@@ -1,0 +1,196 @@
+[
+  {
+    "id": "kr-gyeongjong-funeral-rain-1724",
+    "slug": "gyeongjong-funeral-rain-1724",
+    "mmdd": "01-29",
+    "year": 1724,
+    "solar_year": 1725,
+    "display_date": "영조 즉위년(1724) 음력 12월 16일 · 양력 1725년 1월 29일",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 영조 즉위년(갑진년, 1724) 음력 12월 16일이며, 1724년 윤4월을 반영해 그레고리력으로 환산하면 양력 1725년 1월 29일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "영조 즉위년, 경종 발인(發靷) 날의 겨울 폭우",
+    "one_liner": "비가 동이를 붓듯 쏟아져 흥인문 아래 물이 한 자 넘게 찼고, 백관들이 빗속에서 예를 올렸습니다.",
+    "location": {
+      "name": "한양 흥인문 ~ 의릉 (서울)",
+      "country": "조선(한양)",
+      "lat": 37.5712,
+      "lng": 127.0095
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "documentary",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "승정원일기 당일 한양 도심 직접 기록 (기온 계측 수치 없음)",
+      "raw_text": "門底水深，已尺許 … 留都百官進香時，雨如翻盆，百官雨立，進香僅如儀",
+      "hanja_seal": "雨",
+      "source_name": "국사편찬위원회 승정원일기 (영조 즉위년 12월 16일)",
+      "source_url": "https://sjw.history.go.kr/id/SJW-F00120160-02500"
+    },
+    "editorial": {
+      "summary": "영조 즉위년(1724) 음력 12월 16일, 선왕 경종의 대여(大轝)가 한양 흥인문을 나서 양주 천장산 의릉으로 향하는 국장 발인 의식이 거행되었습니다. 상여가 문에 걸려 지체되는 가운데 한겨울답지 않은 폭우가 쏟아졌습니다.",
+      "weather_context": "승정원일기는 문 아래 물이 한 자(약 30cm)가량 고였고 백관들이 진향할 때 '비가 동이를 엎은 듯 쏟아졌다(雨如翻盆)'고 기록했습니다. 온도계 계측 이전의 사료이므로 기온 수치는 병기하지 않습니다.",
+      "significance": "조선 국장의 의례 절차와 더불어 한겨울 한양의 이례적 호우를 당일 목격 기록으로 생생하게 전하는 1차 기상 사료입니다.",
+      "sources": [
+        {
+          "title": "국사편찬위원회 승정원일기 — 영조 즉위년 12월 16일 (공공누리 제1유형)",
+          "url": "https://sjw.history.go.kr/id/SJW-F00120160-02500"
+        },
+        {
+          "title": "국사편찬위원회 조선왕조실록 — 영조실록 즉위년 12월 16일",
+          "url": "https://sillok.history.go.kr/id/kua_10012016_001"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "joseon",
+      "seungjeongwon-ilgi",
+      "heavy-rain",
+      "funeral",
+      "hanyang"
+    ],
+    "assets": {
+      "card_slide1": "/cards/01-29/gyeongjong-funeral-rain-1724-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-george-iii-death-1820",
+    "slug": "george-iii-death-1820",
+    "mmdd": "01-29",
+    "year": 1820,
+    "solar_year": 1820,
+    "display_date": "1820년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영국 국왕 조지 3세 서거",
+    "one_liner": "약 60년 재위를 마치고 윈저성에서 조지 3세가 눈을 감은 날, 잉글랜드 중부 일평균 기온은 3.8°C였습니다.",
+    "location": {
+      "name": "영국 윈저성",
+      "country": "영국",
+      "lat": 51.4839,
+      "lng": -0.6044
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "cold",
+      "label": "겨울 한기",
+      "wmo_code": null,
+      "temp_c": 3.8,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.6,
+      "uncertainty": "Met Office HadCET 영국 중부 일평균 기온 단일 계열 (최저·최고·강수 미제공)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Met Office HadCET (영국 중부 일평균 기온 관측 계열)",
+      "source_url": "https://www.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt"
+    },
+    "editorial": {
+      "summary": "1760년 즉위해 미국 독립전쟁과 나폴레옹 전쟁기를 거친 영국 국왕 조지 3세가 1820년 1월 29일 밤 윈저성에서 81세로 서거했습니다. 섭정이던 장남이 조지 4세로 왕위를 이었습니다.",
+      "weather_context": "세계에서 가장 오래된 연속 기온 관측 계열인 영국 기상청 HadCET 일별 기록에 따르면 1820년 1월 29일 잉글랜드 중부의 일평균 기온은 3.8°C였습니다.",
+      "significance": "조지 시대(Georgian era)의 핵심 전환점이자, 19세기 초반 영국 기상 관측 기록이 일 단위로 남아 있는 초기 계측 시대의 단면을 보여줍니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — George III (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/George_III"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "britain",
+      "monarchy",
+      "hadcet",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/01-29/george-iii-death-1820-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-benz-patent-1886",
+    "slug": "benz-patent-1886",
+    "mmdd": "01-29",
+    "year": 1886,
+    "solar_year": 1886,
+    "display_date": "1886년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카를 벤츠, 세계 최초 가솔린 자동차 특허 출원",
+    "one_liner": "만하임의 차가운 겨울 공기 속, 내연기관 자동차 시대를 연 특허 번호 37435가 접수되었습니다.",
+    "location": {
+      "name": "독일 만하임",
+      "country": "독일",
+      "lat": 49.4875,
+      "lng": 8.466
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀하고 흐림",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -1.1,
+      "temp_max_c": 3.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 2.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 격자 3시간 앙상블 평균 (19세기 재분석, 오차 범위 큼)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1886_TMIN_2m.nc?var=tmin&latitude=49.4875&longitude=8.466&time_start=1886-01-29T00:00:00Z&time_end=1886-01-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "독일 발명가 카를 벤츠는 1886년 1월 29일 가스 엔진 구동 차량(벤츠 페이턴트 모터바겐)에 대한 특허를 독일 제국 특허청에 출원했습니다. 같은 해 여름 만하임 시내에서 첫 공개 주행을 선보였습니다.",
+      "weather_context": "NOAA 20CRv3 광역 재분석에서 이날 만하임 격자는 최저 -1.1°C, 최고 3.2°C, 강수량 0.3mm로 영하와 영상을 오가는 습하고 차가운 한겨울 날씨로 추정됩니다.",
+      "significance": "오늘날 현대 내연기관 자동차의 공식 탄생일로 널리 인정되며, 20세기 교통·산업 지형을 바꾼 기술사의 분기점이 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Benz Patent-Motorwagen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "germany",
+      "invention",
+      "automobile",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/01-29/benz-patent-1886-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]

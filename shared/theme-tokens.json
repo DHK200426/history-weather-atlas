@@ -1,0 +1,238 @@
+{
+  "$comment": "그날의 하늘 (History Weather Atlas) — Single Source of Truth (SSOT) 디자인 토큰. 웹 UI(src/lib/theme.ts)와 Python 카드 렌더러(scripts/render.py)가 공통 참조한다.",
+  "version": "1.0.0",
+  "palette": {
+    "surface": {
+      "canvas": "#090d14",
+      "elevated": "#111827",
+      "panel": "rgba(13, 18, 28, 0.86)",
+      "border": "rgba(148, 163, 184, 0.16)",
+      "borderStrong": "rgba(226, 232, 240, 0.28)"
+    },
+    "text": {
+      "primary": "#f4f6fa",
+      "secondary": "#b8c2d4",
+      "muted": "#7b879e",
+      "inkDark": "#1c1917"
+    },
+    "accent": {
+      "gold": "#d8b46c",
+      "sky": "#7dd3fc",
+      "korea": "#e07a5f",
+      "world": "#60a5fa",
+      "vermilionSeal": "#b53b2e",
+      "hanjiBg": "#ede4d3",
+      "hanjiInk": "#26221e"
+    }
+  },
+  "typography": {
+    "sans": "\"Pretendard Variable\", \"Pretendard\", \"Noto Sans KR\", system-ui, -apple-system, sans-serif",
+    "serif": "\"Noto Serif KR\", \"Batang\", Georgia, serif",
+    "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+    "cardCanvas": {
+      "width": 1080,
+      "height": 1350,
+      "paddingX": 76,
+      "paddingY": 84
+    }
+  },
+  "grades": {
+    "S": {
+      "code": "S",
+      "color": "#34d399",
+      "bg": "rgba(16, 185, 129, 0.16)",
+      "border": "rgba(52, 211, 153, 0.52)",
+      "glow": "rgba(52, 211, 153, 0.45)",
+      "pinStyle": "glow-ring"
+    },
+    "A": {
+      "code": "A",
+      "color": "#60a5fa",
+      "bg": "rgba(59, 130, 246, 0.16)",
+      "border": "rgba(96, 165, 250, 0.48)",
+      "glow": "rgba(96, 165, 250, 0.35)",
+      "pinStyle": "solid-ring"
+    },
+    "B": {
+      "code": "B",
+      "color": "#fbbf24",
+      "bg": "rgba(245, 158, 11, 0.16)",
+      "border": "rgba(251, 191, 36, 0.48)",
+      "glow": "rgba(251, 191, 36, 0.32)",
+      "pinStyle": "dashed-ring"
+    },
+    "C": {
+      "code": "C",
+      "color": "#e07a5f",
+      "bg": "rgba(181, 59, 46, 0.22)",
+      "border": "rgba(224, 122, 95, 0.56)",
+      "glow": "rgba(181, 59, 46, 0.40)",
+      "pinStyle": "seal-dashed"
+    }
+  },
+  "cardTones": {
+    "clear-cold": {
+      "gradient": ["#07172e", "#10325c", "#24578a"],
+      "overlayScrim": "rgba(6, 14, 28, 0.56)",
+      "textColor": "#f4f8ff",
+      "accentColor": "#93c5fd",
+      "particle": "stars-frost"
+    },
+    "clear-mild": {
+      "gradient": ["#0f294a", "#1f5382", "#4b84b0"],
+      "overlayScrim": "rgba(8, 20, 36, 0.52)",
+      "textColor": "#f8fbff",
+      "accentColor": "#fde68a",
+      "particle": "sun-haze"
+    },
+    "cloud-cold": {
+      "gradient": ["#111824", "#233044", "#3c4d63"],
+      "overlayScrim": "rgba(10, 14, 22, 0.58)",
+      "textColor": "#f1f5f9",
+      "accentColor": "#cbd5e1",
+      "particle": "clouds-drift"
+    },
+    "cloud-mild": {
+      "gradient": ["#1a2433", "#314154", "#55687d"],
+      "overlayScrim": "rgba(12, 18, 28, 0.55)",
+      "textColor": "#f8fafc",
+      "accentColor": "#e2e8f0",
+      "particle": "clouds-drift"
+    },
+    "rain": {
+      "gradient": ["#0c1724", "#1b2e42", "#2b465e"],
+      "overlayScrim": "rgba(7, 13, 22, 0.62)",
+      "textColor": "#eef6ff",
+      "accentColor": "#7dd3fc",
+      "particle": "rain"
+    },
+    "downpour": {
+      "gradient": ["#070d17", "#121f30", "#1e3247"],
+      "overlayScrim": "rgba(5, 9, 16, 0.68)",
+      "textColor": "#eaf2fb",
+      "accentColor": "#60a5fa",
+      "particle": "heavy-rain"
+    },
+    "drizzle-night": {
+      "gradient": ["#080d18", "#141d30", "#223047"],
+      "overlayScrim": "rgba(6, 10, 18, 0.64)",
+      "textColor": "#edf2f7",
+      "accentColor": "#94a3b8",
+      "particle": "drizzle"
+    },
+    "snow": {
+      "gradient": ["#131d2d", "#263850", "#49617c"],
+      "overlayScrim": "rgba(11, 18, 28, 0.56)",
+      "textColor": "#f8fbff",
+      "accentColor": "#e0f2fe",
+      "particle": "snow"
+    },
+    "wind": {
+      "gradient": ["#121a24", "#243445", "#3d5366"],
+      "overlayScrim": "rgba(9, 14, 20, 0.58)",
+      "textColor": "#f1f5f9",
+      "accentColor": "#a5f3fc",
+      "particle": "wind-streaks"
+    },
+    "joseon-ink": {
+      "gradient": ["#181512", "#27221d", "#3a322a"],
+      "overlayScrim": "rgba(16, 13, 10, 0.64)",
+      "textColor": "#f5ede0",
+      "accentColor": "#d8b46c",
+      "sealColor": "#b53b2e",
+      "particle": "ink-mist"
+    }
+  },
+  "conditions": {
+    "clear": {
+      "particle": "sun-haze",
+      "defaultTone": "clear-mild",
+      "hanja": "晴",
+      "icon": "sun"
+    },
+    "partly-cloudy": {
+      "particle": "clouds-drift",
+      "defaultTone": "cloud-mild",
+      "hanja": "雲",
+      "icon": "cloud-sun"
+    },
+    "overcast": {
+      "particle": "clouds-drift",
+      "defaultTone": "cloud-cold",
+      "hanja": "陰",
+      "icon": "cloud"
+    },
+    "fog": {
+      "particle": "fog",
+      "defaultTone": "cloud-cold",
+      "hanja": "霧",
+      "icon": "fog"
+    },
+    "drizzle": {
+      "particle": "drizzle",
+      "defaultTone": "drizzle-night",
+      "hanja": "微",
+      "icon": "drizzle"
+    },
+    "rain": {
+      "particle": "rain",
+      "defaultTone": "rain",
+      "hanja": "雨",
+      "icon": "rain"
+    },
+    "heavy-rain": {
+      "particle": "heavy-rain",
+      "defaultTone": "downpour",
+      "hanja": "雨",
+      "icon": "heavy-rain"
+    },
+    "shower": {
+      "particle": "rain",
+      "defaultTone": "rain",
+      "hanja": "驟",
+      "icon": "rain"
+    },
+    "snow": {
+      "particle": "snow",
+      "defaultTone": "snow",
+      "hanja": "雪",
+      "icon": "snow"
+    },
+    "sleet": {
+      "particle": "snow",
+      "defaultTone": "snow",
+      "hanja": "霰",
+      "icon": "sleet"
+    },
+    "wind": {
+      "particle": "wind-streaks",
+      "defaultTone": "wind",
+      "hanja": "風",
+      "icon": "wind"
+    },
+    "thunderstorm": {
+      "particle": "heavy-rain",
+      "defaultTone": "downpour",
+      "hanja": "雷",
+      "icon": "storm"
+    },
+    "hot": {
+      "particle": "sun-haze",
+      "defaultTone": "clear-mild",
+      "hanja": "暑",
+      "icon": "sun"
+    },
+    "cold": {
+      "particle": "stars-frost",
+      "defaultTone": "clear-cold",
+      "hanja": "寒",
+      "icon": "frost"
+    },
+    "unknown": {
+      "particle": "clouds-drift",
+      "defaultTone": "cloud-cold",
+      "hanja": "天",
+      "icon": "cloud"
+    }
+  }
+}

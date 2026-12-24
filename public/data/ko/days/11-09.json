@@ -1,0 +1,214 @@
+[
+  {
+    "id": "world-northeast-blackout-1965",
+    "slug": "northeast-blackout-1965",
+    "mmdd": "11-09",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국 북동부 대정전 — 어둠에 잠긴 뉴욕",
+    "one_liner": "퇴근 시간대 전력망 연쇄 차단으로 뉴욕과 북동부 3,000만 명이 암흑의 밤을 보냈습니다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음 · 선선함",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 3.3,
+      "temp_max_c": 13.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 8.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA GHCN-Daily · NYC Central Park 관측소 (USW00094728, 8.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094728.csv"
+    },
+    "editorial": {
+      "summary": "1965년 11월 9일 오후 5시 16분경 온타리오 수력발전소 계전기 오작동에서 시작된 연쇄 정전으로 미국 북동부 7개 주와 캐나다 온타리오주에 걸쳐 약 3,000만 명이 최대 13시간 동안 전기를 잃었습니다.",
+      "weather_context": "맨해튼에서 8.0km 떨어진 뉴욕 센트럴파크 관측소 실측 기록은 강수량 0.0mm, 최저 3.3°C, 최고 13.9°C였습니다. 비가 내리지 않고 기온도 극심한 한파는 아니었던 늦가을 저녁이어서 보름달 아래 수많은 시민이 도보로 귀가했습니다.",
+      "significance": "현대 광역 전력망의 취약성을 드러낸 대표적 사건으로, 이후 북미전력신뢰도위원회(NERC) 설립과 계통 보호 기준 강화로 이어졌습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Northeast blackout of 1965 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_1965"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "new-york",
+      "blackout",
+      "night",
+      "infrastructure"
+    ],
+    "assets": {
+      "card_slide1": "/cards/11-09/northeast-blackout-1965-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "world-german-revolution-1918",
+    "slug": "german-revolution-1918",
+    "mmdd": "11-09",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일 11월 혁명 — 베를린 공화국 선포",
+    "one_liner": "빌헬름 2세의 퇴위가 발표되고 제국의회 의사당 창가에서 독일 공화국이 선포되었습니다.",
+    "location": {
+      "name": "독일 베를린 (제국의회 의사당)",
+      "country": "독일",
+      "lat": 52.5186,
+      "lng": 13.3761
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "rain",
+      "label": "약한 비",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": 6.7,
+      "temp_max_c": 10.1,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA GHCN-Daily · Potsdam 관측소 (GM000003342, 26.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/GM000003342.csv"
+    },
+    "editorial": {
+      "summary": "제1차 세계대전 패전이 임박한 1918년 11월 9일, 전국적 혁명 물결 속에 독일 황제 빌헬름 2세의 퇴위가 공표되었고 사민당의 필리프 샤이데만이 제국의회 창가에서 독일 공화국을 선포했습니다.",
+      "weather_context": "인접 포츠담 관측소(GM000003342, 26.0km)의 당일 실측 기록은 최저 6.7°C, 최고 10.1°C, 강수량 0.5mm로 가벼운 비가 스친 늦가을 날씨였습니다.",
+      "significance": "독일 제국이 막을 내리고 바이마르 공화국이 출범한 날로, 71년 뒤 같은 날짜에 베를린 장벽이 무너지며 '독일사의 운명의 날'로 불립니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German revolution of 1918–1919 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_revolution_of_1918%E2%80%931919"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world-war-i",
+      "berlin",
+      "revolution",
+      "republic"
+    ],
+    "assets": {
+      "card_slide1": "/cards/11-09/german-revolution-1918-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Alte_Sch%C3%BCtzen_Strasse._Bildseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Alte_Sch%C3%BCtzen_Strasse._Bildseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Alte_Sch%C3%BCtzen_Strasse._Bildseite.jpg",
+      "title": "File:Alfred Grohs zur Revolution 1918 1919 in Berlin Alte Schützen Strasse. Bildseite.jpg",
+      "dateLabel": "1918년 (추정)",
+      "credit": "Alfred Grohs / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1918년 (추정) 독일 베를린 (제국의회 의사당) — 독일 11월 혁명 — 베를린 공화국 선포 당시 기록 사진",
+      "verified": true
+    }
+  },
+  {
+    "id": "world-berlin-wall-fall-1989",
+    "slug": "berlin-wall-fall-1989",
+    "mmdd": "11-09",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베를린 장벽 붕괴의 밤",
+    "one_liner": "차가운 이슬비가 흩날리던 목요일 밤, 분단 28년 만에 베를린 시민들이 장벽 위로 올라섰습니다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.52,
+      "lng": 13.41
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 6.8,
+      "temp_min_c": 4.0,
+      "temp_max_c": 9.1,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=1989-11-09&end_date=1989-11-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe/Berlin"
+    },
+    "editorial": {
+      "summary": "1989년 11월 9일 저녁 동독 대변인 귄터 샤보프스키가 국경 통행 자유화 조치가 즉각 발효된다고 발표하자, 수만 명의 동베를린 시민이 검문소로 몰려들었고 밤사이 장벽이 열렸습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 베를린에는 강수량 1.3mm의 이슬비(WMO 53)가 내렸으며 기온은 4.0°C~9.1°C(일평균 6.8°C)로 늦가을의 습하고 서늘한 밤공기가 감돌았습니다.",
+      "significance": "냉전 시대 동서 분단의 상징이 무너진 결정적 전환점으로, 이듬해 10월 독일 통일과 동유럽 체제 전환을 가속화했습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fall of the Berlin Wall (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "cold-war",
+      "berlin-wall",
+      "1989",
+      "night",
+      "drizzle"
+    ],
+    "assets": {
+      "card_slide1": "/cards/11-09/berlin-wall-fall-1989-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/BerlinWall-BrandenburgGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/BerlinWall-BrandenburgGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+      "title": "File:BerlinWall-BrandenburgGate.jpg",
+      "dateLabel": "1989-11-09 (확정)",
+      "credit": "Sue Ream , photographer (San Francisco, California) / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1989년 11월 베를린 장벽 붕괴 당시 현장에 모인 시민들",
+      "verified": true
+    }
+  }
+]

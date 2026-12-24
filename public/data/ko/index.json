@@ -1,0 +1,346 @@
+{
+  "lang": "ko",
+  "generated_at": "2026-12-24T11:32:24+00:00",
+  "total_events": 37,
+  "active_days": 26,
+  "days": {
+    "01-28": {
+      "mmdd": "01-28",
+      "count": 1,
+      "featured_condition": "clear",
+      "featured_grade": "A",
+      "featured_title": "우주왕복선 챌린저호 발사 — 플로리다의 이례적 영하권 아침",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "01-29": {
+      "mmdd": "01-29",
+      "count": 3,
+      "featured_condition": "heavy-rain",
+      "featured_grade": "S",
+      "featured_title": "영조 즉위년, 경종 발인(發靷) 날의 겨울 폭우",
+      "grades": {
+        "S": 2,
+        "A": 0,
+        "B": 1,
+        "C": 0
+      }
+    },
+    "02-11": {
+      "mmdd": "02-11",
+      "count": 1,
+      "featured_condition": "clear",
+      "featured_grade": "A",
+      "featured_title": "넬슨 만델라, 27년 수감 끝 자유의 걸음",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "03-01": {
+      "mmdd": "03-01",
+      "count": 3,
+      "featured_condition": "clear",
+      "featured_grade": "B",
+      "featured_title": "3·1 운동 — 탑골공원 독립선언서 낭독",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 2,
+        "C": 0
+      }
+    },
+    "03-12": {
+      "mmdd": "03-12",
+      "count": 1,
+      "featured_condition": "snow",
+      "featured_grade": "S",
+      "featured_title": "1888년 미국 동부 대폭설 — 뉴욕을 멈춘 '백색 허리케인'",
+      "grades": {
+        "S": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "04-15": {
+      "mmdd": "04-15",
+      "count": 1,
+      "featured_condition": "cold",
+      "featured_grade": "B",
+      "featured_title": "타이타닉호 침몰 — 달빛 없고 바람 멎은 북대서양의 밤",
+      "grades": {
+        "S": 0,
+        "A": 0,
+        "B": 1,
+        "C": 0
+      }
+    },
+    "04-19": {
+      "mmdd": "04-19",
+      "count": 1,
+      "featured_condition": "partly-cloudy",
+      "featured_grade": "S",
+      "featured_title": "4·19 혁명 — 봄날 서울 도심을 메운 학생과 시민의 함성",
+      "grades": {
+        "S": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "05-29": {
+      "mmdd": "05-29",
+      "count": 2,
+      "featured_condition": "snow",
+      "featured_grade": "A",
+      "featured_title": "에드먼드 힐러리·텐징 노르가이, 에베레스트 인류 초등",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 1,
+        "C": 0
+      }
+    },
+    "05-31": {
+      "mmdd": "05-31",
+      "count": 1,
+      "featured_condition": "rain",
+      "featured_grade": "S",
+      "featured_title": "2002 한일월드컵 개막식 — 2.5mm 단비 뒤 열린 상암의 밤",
+      "grades": {
+        "S": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "06-06": {
+      "mmdd": "06-06",
+      "count": 1,
+      "featured_condition": "drizzle",
+      "featured_grade": "A",
+      "featured_title": "노르망디 상륙작전 (D-Day) — 기상 예보가 바꾼 24시간",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "06-10": {
+      "mmdd": "06-10",
+      "count": 1,
+      "featured_condition": "clear",
+      "featured_grade": "S",
+      "featured_title": "6월 민주항쟁 — 초여름 28.6°C 서울 거리의 함성과 경적",
+      "grades": {
+        "S": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "06-25": {
+      "mmdd": "06-25",
+      "count": 1,
+      "featured_condition": "overcast",
+      "featured_grade": "A",
+      "featured_title": "6·25 한국전쟁 발발 — 흐린 일요일 새벽의 38선",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "07-18": {
+      "mmdd": "07-18",
+      "count": 1,
+      "featured_condition": "heavy-rain",
+      "featured_grade": "B",
+      "featured_title": "을축년 대홍수 — 한강 제방을 무너뜨린 한반도 근대 최악의 폭우",
+      "grades": {
+        "S": 0,
+        "A": 0,
+        "B": 1,
+        "C": 0
+      }
+    },
+    "07-20": {
+      "mmdd": "07-20",
+      "count": 1,
+      "featured_condition": "rain",
+      "featured_grade": "A",
+      "featured_title": "아폴로 11호 달 착륙 — 휴스턴 관제실의 한여름 소나기",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "07-27": {
+      "mmdd": "07-27",
+      "count": 1,
+      "featured_condition": "rain",
+      "featured_grade": "A",
+      "featured_title": "한국전쟁 정전협정 조인 — 장맛비 내린 판문점의 침묵",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "08-14": {
+      "mmdd": "08-14",
+      "count": 1,
+      "featured_condition": "heavy-rain",
+      "featured_grade": "C",
+      "featured_title": "태조 즉위 이튿날, 오랜 가뭄 끝에 내린 단비",
+      "grades": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    "08-15": {
+      "mmdd": "08-15",
+      "count": 2,
+      "featured_condition": "rain",
+      "featured_grade": "A",
+      "featured_title": "8·15 광복 — 30도 무더위와 소나기 속 거리로 쏟아진 만세",
+      "grades": {
+        "S": 0,
+        "A": 2,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "08-28": {
+      "mmdd": "08-28",
+      "count": 1,
+      "featured_condition": "overcast",
+      "featured_grade": "A",
+      "featured_title": "마틴 루터 킹 '나에게는 꿈이 있습니다' 워싱턴 대행진",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "09-15": {
+      "mmdd": "09-15",
+      "count": 1,
+      "featured_condition": "drizzle",
+      "featured_grade": "A",
+      "featured_title": "인천상륙작전 — 태풍 케지아 통과 직후의 조수 간만",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "09-17": {
+      "mmdd": "09-17",
+      "count": 1,
+      "featured_condition": "clear",
+      "featured_grade": "S",
+      "featured_title": "제24회 서울올림픽 개막식 — 초가을 잠실 하늘과 굴렁쇠 소년",
+      "grades": {
+        "S": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "11-09": {
+      "mmdd": "11-09",
+      "count": 3,
+      "featured_condition": "partly-cloudy",
+      "featured_grade": "S",
+      "featured_title": "미국 북동부 대정전 — 어둠에 잠긴 뉴욕",
+      "grades": {
+        "S": 2,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "11-27": {
+      "mmdd": "11-27",
+      "count": 1,
+      "featured_condition": "snow",
+      "featured_grade": "A",
+      "featured_title": "장진호 전투 개시 — 영하 21.9°C 눈보라 속 포위전",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "12-05": {
+      "mmdd": "12-05",
+      "count": 1,
+      "featured_condition": "fog",
+      "featured_grade": "A",
+      "featured_title": "런던 그레이트 스모그 개시 — 도시를 삼킨 닷새간의 짙은 안개",
+      "grades": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "12-14": {
+      "mmdd": "12-14",
+      "count": 1,
+      "featured_condition": "cold",
+      "featured_grade": "B",
+      "featured_title": "로알 아문센 원정대, 인류 최초 남극점 도달",
+      "grades": {
+        "S": 0,
+        "A": 0,
+        "B": 1,
+        "C": 0
+      }
+    },
+    "12-17": {
+      "mmdd": "12-17",
+      "count": 1,
+      "featured_condition": "wind",
+      "featured_grade": "B",
+      "featured_title": "라이트 형제, 인류 최초 동력 비행 성공",
+      "grades": {
+        "S": 0,
+        "A": 0,
+        "B": 1,
+        "C": 0
+      }
+    },
+    "12-24": {
+      "mmdd": "12-24",
+      "count": 4,
+      "featured_condition": "partly-cloudy",
+      "featured_grade": "A",
+      "featured_title": "흥남철수작전 마지막 날",
+      "grades": {
+        "S": 0,
+        "A": 3,
+        "B": 1,
+        "C": 0
+      }
+    }
+  }
+}

@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
 """그날의 하늘 (History Weather Atlas) 사건 데이터 검증기 — 표준 라이브러리만 사용, 의존성 0.
 
-하는 일:
-  1. data/events.schema.json (JSON Schema Draft 2020-12) 으로 사건 파일을 검증
-  2. 스키마만으로 표현하기 어려운 무결성 규칙을 추가 점검
-     - 달력 일관성 (그레고리력/율리우스력/음력, 2월 29일, 양력 연도·날짜 표기)
-     - 시대(era)·지역(region)·연도 일치
-     - 신뢰도 등급(tier) ↔ 측정 방식(measurement) ↔ 수치 필드 규칙
-       * documentary(사료 정성 기록)는 기온·강수·풍속 수치 금지 (지어낸 °C 방지)
-       * reanalysis·instrumental 은 stationDistanceKm 필수 + 거리 상한 (50/100km)
-     - 중복 id / 중복 (연도·월일·제목), 출처 URL 형식, 이메일 주소 금지
+Unified Event Schema v2 검증:
+  1. data/events.schema.json (JSON Schema Draft 2020-12) 구조 검증
+  2. 무결성 규칙 점검:
+     - 달력 일관성 (gregorian/julian/lunar, 2월 29일 윤년, solar_year·display_date·calendar_note)
+     - 시대(era)·지역(region)·연도(solar_year) 일치
+     - 신뢰도 등급(grade) ↔ 측정 방식(measurement) ↔ 수치 필드 규칙
+       * documentary(사료)는 기온·강수·풍속 수치 5종 모두 null, raw_text·hanja_seal 필수, 본문 °C/℃ 금지
+       * reanalysis·instrumental 은 station_distance_km 필수 + 거리 상한(S/A ≤ 50km, B ≤ 100km)
+       * B 등급은 uncertainty 필수, A/B 국지 현상(heavy-rain/fog/thunderstorm)도 uncertainty 필수
+     - 중복 id / 중복 (mmdd, slug) / 중복 (solar_year, mmdd, title)
+     - https 출처 URL, 예시 도메인 금지, 이메일(개인정보) 금지, verified_date 미래 날짜 금지
   3. --list 로 사건 목록 요약 출력
 
 사용법:
   python3 scripts/validate.py
   python3 scripts/validate.py --data data/events.sample.json --list
-
-종료 코드: 통과 0, 실패 1
+  python3 scripts/validate.py --dir public/data/ko/days
 """
 from __future__ import annotations
 
@@ -38,7 +39,6 @@ KST = dt.timezone(dt.timedelta(hours=9))
 KOREA_ERAS = {"three-kingdoms", "goryeo", "joseon", "korean-modern"}
 WORLD_ERAS = {"world-ancient", "world-medieval", "world-modern"}
 
-# era -> (최소 solarYear, 최대 solarYear). None 은 제한 없음(경계 포함).
 ERA_RANGES: dict[str, tuple[int | None, int | None]] = {
     "three-kingdoms": (None, 918),
     "goryeo": (918, 1392),
@@ -49,37 +49,25 @@ ERA_RANGES: dict[str, tuple[int | None, int | None]] = {
     "world-modern": (1500, None),
 }
 
-TIER_MEASUREMENT = {
+GRADE_MEASUREMENT = {
     "S": {"instrumental", "documentary"},
     "A": {"reanalysis"},
     "B": {"reanalysis"},
     "C": {"documentary"},
 }
 
-# 등급별 사건 좌표 ↔ 관측소/격자 중심 허용 거리(km). 넘으면 등급을 낮추거나 수치를 비운다.
 MAX_STATION_DISTANCE_KM = {"S": 50.0, "A": 50.0, "B": 100.0}
-
-NUMERIC_WEATHER_FIELDS = ("tempMinC", "tempMaxC", "precipMm", "windKmhMax")
-
-# AGENTS.md 의 '추천 태그 어휘'. 목록에 없는 태그는 오류가 아니라 안내만 한다.
-RECOMMENDED_TAGS = {
-    "korean-war", "world-war-ii", "cold-war", "joseon", "goryeo", "three-kingdoms",
-    "seungjeongwon-ilgi", "sillok", "heavy-rain", "drizzle", "snow", "winter",
-    "funeral", "hanyang", "hungnam", "evacuation", "christmas", "battle-of-the-bulge",
-    "bastogne", "air-support", "berlin-wall", "1989", "night",
-}
-
-RECOMMENDED_CONDITION_CODES = {
-    "clear", "partly-cloudy", "overcast", "fog", "drizzle", "rain", "heavy-rain",
-    "shower", "snow", "sleet", "wind", "thunderstorm", "hot", "cold", "unknown",
-}
+LOCALIZED_CONDITIONS = {"heavy-rain", "fog", "thunderstorm"}
+NUMERIC_WEATHER_FIELDS = ("temp_c", "temp_min_c", "temp_max_c", "precip_mm", "wind_kmh_max")
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
 DEGREE_SYMBOL_RE = re.compile(r"°|℃")
+FORBIDDEN_PHOTO_LICENSE_RE = re.compile(r"fair\s*use|\bnc\b|non-?commercial|\bnd\b|no-?deriv|all\s*rights\s*reserved", re.I)
+ALLOWED_PHOTO_LICENSE_RE = re.compile(r"^(public\s*domain|pd[\s\-/]|cc0|cc[\s\-]by(?:[\s\-]sa)?(?:\s*[\d.]+)?)", re.I)
 
 
 # ---------------------------------------------------------------------------
-# 미니 JSON Schema 검증기 (이 저장소 스키마가 쓰는 키워드만 지원)
+# 미니 JSON Schema 검증기 (표준 라이브러리 전용)
 # ---------------------------------------------------------------------------
 def _is_type(value, expected: str) -> bool:
     if expected == "object":
@@ -131,6 +119,24 @@ def validate_against_schema(value, schema: dict, path: str, errors: list[str], r
             errors.append(f"{path}: 해석할 수 없는 $ref {schema['$ref']!r}")
             return
         validate_against_schema(value, resolved, path, errors, root_schema)
+        return
+
+    if "oneOf" in schema:
+        branches = schema["oneOf"]
+        branch_errors = []
+        matched = 0
+        for br in branches:
+            be: list[str] = []
+            validate_against_schema(value, br, path, be, root_schema)
+            if not be:
+                matched += 1
+            else:
+                branch_errors.append(be)
+        if matched != 1:
+            if branch_errors:
+                errors.extend(branch_errors[0])
+            else:
+                errors.append(f"{path}: oneOf 조건과 정확히 하나만 일치해야 합니다")
         return
 
     expected_type = schema.get("type")
@@ -190,7 +196,7 @@ def validate_against_schema(value, schema: dict, path: str, errors: list[str], r
 
 
 # ---------------------------------------------------------------------------
-# 데이터 무결성 점검 (스키마 밖의 규칙)
+# 데이터 무결성 점검
 # ---------------------------------------------------------------------------
 def _is_gregorian_leap(year: int) -> bool:
     return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)
@@ -214,17 +220,21 @@ def _is_example_host(host: str) -> bool:
     )
 
 
-def check_integrity(entries: list, today_kst: dt.date) -> tuple[list[str], list[str]]:
+def check_integrity(entries: list, today_kst: dt.date) -> list[str]:
     errors: list[str] = []
-    notes: list[str] = []
 
     id_counts = Counter(e.get("id") for e in entries if isinstance(e, dict))
     for value, n in id_counts.items():
         if n > 1:
             errors.append(f"중복된 id: {value!r} ({n}개 항목)")
 
+    slug_counts = Counter((e.get("mmdd"), e.get("slug")) for e in entries if isinstance(e, dict))
+    for value, n in slug_counts.items():
+        if n > 1:
+            errors.append(f"중복된 (mmdd, slug): {value!r} ({n}개 항목)")
+
     triple_counts = Counter(
-        (e.get("solarYear"), e.get("monthDay"), e.get("titleKo"))
+        (e.get("solar_year"), e.get("mmdd"), e.get("title"))
         for e in entries
         if isinstance(e, dict)
     )
@@ -233,14 +243,18 @@ def check_integrity(entries: list, today_kst: dt.date) -> tuple[list[str], list[
             errors.append(f"중복된 사건(연도·월일·제목): {value!r} ({n}개 항목)")
 
     for i, entry in enumerate(entries):
+        if not isinstance(entry, dict):
+            continue
         label = f"events[{i}] ({entry.get('id', '?')})"
 
         # --- 달력 일관성 ------------------------------------------------
-        cal = entry.get("calendarType")
+        cal = entry.get("calendar_type")
         year = entry.get("year")
-        sy = entry.get("solarYear")
-        md = entry.get("monthDay", "")
-        disp = entry.get("dateDisplay", "")
+        sy = entry.get("solar_year")
+        md = entry.get("mmdd", "")
+        disp = entry.get("display_date", "")
+        cal_note = entry.get("calendar_note")
+
         if isinstance(md, str) and re.fullmatch(r"\d{2}-\d{2}", md):
             month, day = int(md[:2]), int(md[3:])
         else:
@@ -249,24 +263,28 @@ def check_integrity(entries: list, today_kst: dt.date) -> tuple[list[str], list[
         if isinstance(year, int) and isinstance(sy, int):
             if cal == "gregorian":
                 if sy != year:
-                    errors.append(f"{label}: gregorian 인데 solarYear({sy}) != year({year})")
+                    errors.append(f"{label}: gregorian 인데 solar_year({sy}) != year({year})")
             elif cal == "julian":
                 if sy - year not in (0, 1):
-                    errors.append(f"{label}: julian 인데 solarYear({sy}) 가 year({year}) 와 0~1년 차이가 아닙니다")
+                    errors.append(f"{label}: julian 인데 solar_year({sy}) 와 year({year}) 차이가 0~1년이 아닙니다")
                 if "율리우스력" not in disp:
-                    errors.append(f"{label}: julian 인데 dateDisplay 에 '율리우스력' 표기가 없습니다")
+                    errors.append(f"{label}: julian 인데 display_date 에 '율리우스력' 표기가 없습니다")
+                if not (cal_note or "").strip():
+                    errors.append(f"{label}: julian 인데 calendar_note 가 비어 있습니다")
             elif cal == "lunar":
                 if sy - year not in (0, 1):
-                    errors.append(f"{label}: lunar 인데 solarYear({sy}) 가 year({year}) 와 0~1년 차이가 아닙니다")
+                    errors.append(f"{label}: lunar 인데 solar_year({sy}) 와 year({year}) 차이가 0~1년이 아닙니다")
                 if "음력" not in disp:
-                    errors.append(f"{label}: lunar 인데 dateDisplay 에 '음력' 표기가 없습니다")
+                    errors.append(f"{label}: lunar 인데 display_date 에 '음력' 표기가 없습니다")
+                if not (cal_note or "").strip():
+                    errors.append(f"{label}: lunar 인데 calendar_note 가 비어 있습니다")
 
             if sy > 0 and str(sy) not in disp:
-                errors.append(f"{label}: dateDisplay 에 양력 연도({sy})가 없습니다: {disp!r}")
+                errors.append(f"{label}: display_date 에 양력 연도({sy})가 없습니다: {disp!r}")
 
         if month != -1 and cal in {"gregorian", "julian", "lunar"}:
             if f"{month}월 {day}일" not in disp:
-                errors.append(f"{label}: dateDisplay 에 양력 날짜({month}월 {day}일)가 없습니다: {disp!r}")
+                errors.append(f"{label}: display_date 에 양력 날짜({month}월 {day}일)가 없습니다: {disp!r}")
 
         if md == "02-29" and isinstance(sy, int):
             if cal == "julian":
@@ -278,67 +296,89 @@ def check_integrity(entries: list, today_kst: dt.date) -> tuple[list[str], list[
         # --- 시대·지역·연도 일치 ----------------------------------------
         era = entry.get("era")
         region = entry.get("region")
-        if region == "korea" and era not in KOREA_ERAS:
-            errors.append(f"{label}: region=korea 인데 era={era!r} 가 한국사 시대가 아닙니다")
+        if region == "kr" and era not in KOREA_ERAS:
+            errors.append(f"{label}: region=kr 인데 era={era!r} 가 한국사 시대가 아닙니다")
         if region == "world" and era not in WORLD_ERAS:
             errors.append(f"{label}: region=world 인데 era={era!r} 가 세계사 시대가 아닙니다")
         if era in ERA_RANGES and isinstance(sy, int):
             lo, hi = ERA_RANGES[era]
             if lo is not None and sy < lo:
-                errors.append(f"{label}: era={era} 인데 solarYear {sy} 가 시대 범위 밖입니다 (>= {lo})")
+                errors.append(f"{label}: era={era} 인데 solar_year {sy} 가 시대 범위 밖입니다 (>= {lo})")
             if hi is not None and sy > hi:
-                errors.append(f"{label}: era={era} 인데 solarYear {sy} 가 시대 범위 밖입니다 (<= {hi})")
+                errors.append(f"{label}: era={era} 인데 solar_year {sy} 가 시대 범위 밖입니다 (<= {hi})")
 
         # --- 날씨 등급·수치 규칙 ----------------------------------------
         weather = entry.get("weather") if isinstance(entry.get("weather"), dict) else {}
-        tier = weather.get("tier")
+        editorial = entry.get("editorial") if isinstance(entry.get("editorial"), dict) else {}
+        grade = weather.get("grade")
         measurement = weather.get("measurement")
 
-        if tier in TIER_MEASUREMENT and measurement not in TIER_MEASUREMENT[tier]:
-            allowed = "/".join(sorted(TIER_MEASUREMENT[tier]))
-            errors.append(f"{label}: tier={tier} 에 measurement={measurement!r} 는 맞지 않습니다 ({allowed})")
+        if grade in GRADE_MEASUREMENT and measurement not in GRADE_MEASUREMENT[grade]:
+            allowed = "/".join(sorted(GRADE_MEASUREMENT[grade]))
+            errors.append(f"{label}: grade={grade} 에 measurement={measurement!r} 는 맞지 않습니다 ({allowed})")
 
         if measurement == "documentary":
             for field in NUMERIC_WEATHER_FIELDS:
                 if weather.get(field) is not None:
-                    errors.append(f"{label}: documentary 등급인데 {field} 에 수치가 있습니다 (지어낸 수치 금지)")
-            if weather.get("wmoCode") is not None:
-                errors.append(f"{label}: documentary 등급인데 wmoCode 가 있습니다")
-            if not (weather.get("rawText") or "").strip():
-                errors.append(f"{label}: documentary 등급인데 rawText(원문 인용)가 비어 있습니다")
-            if DEGREE_SYMBOL_RE.search(weather.get("conditionLabel", "") or ""):
-                errors.append(f"{label}: documentary 등급 conditionLabel 에 온도 기호가 있습니다")
-            for field in ("titleKo", "summaryKo"):
-                if DEGREE_SYMBOL_RE.search(entry.get(field, "") or ""):
-                    errors.append(f"{label}: documentary 등급인데 {field} 에 온도 기호(°C/℃)가 있습니다")
+                    errors.append(f"{label}: documentary 인데 weather.{field} 에 수치가 있습니다 (지어낸 수치 금지)")
+            if weather.get("wmo_code") is not None:
+                errors.append(f"{label}: documentary 인데 wmo_code 가 있습니다")
+            if not (weather.get("raw_text") or "").strip():
+                errors.append(f"{label}: documentary 인데 raw_text(원문 인용)가 비어 있습니다")
+            if not (weather.get("hanja_seal") or "").strip():
+                errors.append(f"{label}: documentary 인데 hanja_seal(한자 낙관)이 비어 있습니다")
+            if DEGREE_SYMBOL_RE.search(weather.get("label", "") or ""):
+                errors.append(f"{label}: documentary 인데 weather.label 에 온도 기호가 있습니다")
+            for text_name, text_val in (
+                ("title", entry.get("title")),
+                ("one_liner", entry.get("one_liner")),
+                ("editorial.summary", editorial.get("summary")),
+                ("editorial.weather_context", editorial.get("weather_context")),
+            ):
+                if DEGREE_SYMBOL_RE.search(text_val or ""):
+                    errors.append(f"{label}: documentary 인데 {text_name} 에 온도 기호(°C/℃)가 있습니다")
         else:
-            if weather.get("rawText") is not None:
-                errors.append(f"{label}: measurement={measurement} 인데 rawText 가 있습니다")
+            if weather.get("raw_text") is not None:
+                errors.append(f"{label}: measurement={measurement} 인데 raw_text 가 있습니다")
 
         if measurement == "reanalysis":
-            if weather.get("tempMinC") is None or weather.get("tempMaxC") is None:
-                errors.append(f"{label}: reanalysis 인데 tempMinC/tempMaxC 가 비어 있습니다")
+            if weather.get("temp_min_c") is None and weather.get("temp_max_c") is None and weather.get("temp_c") is None:
+                errors.append(f"{label}: reanalysis 인데 기온 수치가 모두 비어 있습니다")
         if measurement == "instrumental":
             if all(weather.get(f) is None for f in NUMERIC_WEATHER_FIELDS):
                 errors.append(f"{label}: instrumental 인데 수치 필드가 모두 비어 있습니다")
 
-        dist = weather.get("stationDistanceKm")
+        dist = weather.get("station_distance_km")
         if measurement in {"reanalysis", "instrumental"}:
             if dist is None:
-                errors.append(f"{label}: measurement={measurement} 인데 stationDistanceKm 가 없습니다")
-            elif tier in MAX_STATION_DISTANCE_KM and dist > MAX_STATION_DISTANCE_KM[tier]:
-                cap = MAX_STATION_DISTANCE_KM[tier]
+                errors.append(f"{label}: measurement={measurement} 인데 station_distance_km 가 없습니다")
+            elif grade in MAX_STATION_DISTANCE_KM and dist > MAX_STATION_DISTANCE_KM[grade]:
+                cap = MAX_STATION_DISTANCE_KM[grade]
                 errors.append(
-                    f"{label}: stationDistanceKm {dist}km > {cap}km — 등급을 낮추거나 수치를 비우세요"
+                    f"{label}: station_distance_km {dist}km > {cap}km — 등급을 낮추거나 수치를 비우세요"
                 )
 
-        tmin, tmax = weather.get("tempMinC"), weather.get("tempMaxC")
+        if grade == "B" and not (weather.get("uncertainty") or "").strip():
+            errors.append(f"{label}: B등급(20CRv3)에는 오차 범위(uncertainty) 표기가 필수입니다")
+
+        if grade in {"A", "B"} and weather.get("condition_code") in LOCALIZED_CONDITIONS:
+            if not (weather.get("uncertainty") or "").strip():
+                errors.append(
+                    f"{label}: {grade}등급 국지 현상({weather.get('condition_code')})에는 uncertainty(국지 차이 안내)가 필수입니다"
+                )
+
+        tmin, tmax = weather.get("temp_min_c"), weather.get("temp_max_c")
         if isinstance(tmin, (int, float)) and isinstance(tmax, (int, float)) and tmin > tmax:
-            errors.append(f"{label}: tempMinC({tmin}) 가 tempMaxC({tmax}) 보다 큽니다")
+            errors.append(f"{label}: temp_min_c({tmin}) 가 temp_max_c({tmax}) 보다 큽니다")
 
         # --- 출처 URL / 이메일 금지 --------------------------------------
-        for field_name, url in (("eventSourceUrl", entry.get("eventSourceUrl")),
-                                ("weather.sourceUrl", weather.get("sourceUrl"))):
+        urls_to_check = [("weather.source_url", weather.get("source_url"))]
+        sources = editorial.get("sources") if isinstance(editorial.get("sources"), list) else []
+        for si, src in enumerate(sources):
+            if isinstance(src, dict):
+                urls_to_check.append((f"editorial.sources[{si}].url", src.get("url")))
+
+        for field_name, url in urls_to_check:
             if not isinstance(url, str) or not url.startswith("https://"):
                 errors.append(f"{label}: {field_name} 은 https 여야 합니다: {url!r}")
             elif _is_example_host(urlparse(url).netloc):
@@ -351,86 +391,111 @@ def check_integrity(entries: list, today_kst: dt.date) -> tuple[list[str], list[
                 errors.append(f"{path}: 이메일 주소처럼 보이는 문자열이 있습니다 — 개인정보 금지")
 
         # --- 확인 날짜 ---------------------------------------------------
-        verified = entry.get("verifiedDate")
+        verified = entry.get("verified_date")
         if isinstance(verified, str):
             try:
                 vd = dt.date.fromisoformat(verified)
             except ValueError:
-                errors.append(f"{label}: verifiedDate 가 YYYY-MM-DD 형식이 아닙니다: {verified!r}")
+                errors.append(f"{label}: verified_date 가 YYYY-MM-DD 형식이 아닙니다: {verified!r}")
             else:
                 if vd > today_kst:
-                    errors.append(f"{label}: verifiedDate({verified}) 가 오늘({today_kst.isoformat()})보다 미래입니다")
+                    errors.append(f"{label}: verified_date({verified}) 가 오늘({today_kst.isoformat()})보다 미래입니다")
 
-        # --- 안내(오류 아님) ---------------------------------------------
-        for tag in entry.get("tags", []) if isinstance(entry.get("tags"), list) else []:
-            if tag not in RECOMMENDED_TAGS:
-                notes.append(f"{label}: 추천 태그 어휘에 없는 태그 '{tag}' (허용되지만 AGENTS.md 어휘에 추가 권장)")
-        code = weather.get("conditionCode")
-        if isinstance(code, str) and code not in RECOMMENDED_CONDITION_CODES:
-            notes.append(f"{label}: 추천 conditionCode 어휘에 없는 '{code}' (허용되지만 어휘 통일 권장)")
+        # --- 기록 사진(archivalPhoto) 라이선스·출처 무결성 ----------------
+        photo = entry.get("archivalPhoto")
+        if isinstance(photo, dict):
+            lic = photo.get("license", "")
+            if FORBIDDEN_PHOTO_LICENSE_RE.search(lic) or not ALLOWED_PHOTO_LICENSE_RE.search(lic.strip()):
+                errors.append(f"{label}: archivalPhoto.license 허용 불가 ({lic!r}) — PD/CC0/CC BY/CC BY-SA만 허용")
+            if isinstance(sy, int) and sy < 1839:
+                errors.append(f"{label}: 사진 발명(1839) 이전 연도({sy})에 archivalPhoto 가 붙어 있습니다")
+            for pfield in ("url", "thumbUrl", "pageUrl"):
+                purl = photo.get(pfield, "")
+                if not isinstance(purl, str) or not purl.startswith("https://"):
+                    errors.append(f"{label}: archivalPhoto.{pfield} 는 https URL 이어야 합니다")
 
-    return errors, notes
+    return errors
 
 
-# ---------------------------------------------------------------------------
-# main
-# ---------------------------------------------------------------------------
+def validate_file(path: Path, schema: dict, today_kst: dt.date, show_list: bool = False) -> tuple[bool, int]:
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"❌ {path}: 파일을 읽지 못했습니다: {exc}")
+        return False, 0
+
+    if not isinstance(entries, list):
+        print(f"❌ {path}: 최상위는 사건 배열이어야 합니다")
+        return False, 0
+
+    errors: list[str] = []
+    validate_against_schema(entries, schema, "events", errors, schema)
+    errors.extend(check_integrity(entries, today_kst))
+
+    try:
+        shown = path.resolve().relative_to(ROOT)
+    except ValueError:
+        shown = path
+
+    if errors:
+        print(f"❌ {shown} 검증 실패 — 오류 {len(errors)}건")
+        for err in errors:
+            print(f"   - {err}")
+        return False, len(entries)
+
+    grades = Counter(e["weather"]["grade"] for e in entries)
+    regions = Counter(e["region"] for e in entries)
+    scopes = Counter(e["scope"] for e in entries)
+    days = Counter(e["mmdd"] for e in entries)
+
+    print(f"✅ {shown} 검증 통과 — 사건 {len(entries)}개 (스키마: data/events.schema.json v2)")
+    print("   월일: " + ", ".join(f"{d}({n})" for d, n in sorted(days.items())))
+    print("   등급: " + ", ".join(f"{g} {grades.get(g, 0)}" for g in ("S", "A", "B", "C")))
+    print(f"   지역: kr {regions.get('kr', 0)}, world {regions.get('world', 0)} | "
+          f"scope: global {scopes.get('global', 0)}, kr_only {scopes.get('kr_only', 0)}")
+
+    if show_list:
+        print("\n   날짜(MM-DD)  연도   등급  지역   스코프   장소 | 제목")
+        for e in sorted(entries, key=lambda x: (x["mmdd"], x["solar_year"])):
+            print(f"   {e['mmdd']}       {e['solar_year']:>5}  {e['weather']['grade']}    "
+                  f"{e['region']:<5}  {e['scope']:<7}  {e['location']['name']} | {e['title']}")
+
+    return True, len(entries)
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="그날의 하늘 사건 데이터 검증")
+    parser = argparse.ArgumentParser(description="그날의 하늘 사건 데이터 검증 (v2)")
     parser.add_argument("--data", type=Path, default=DEFAULT_DATA_PATH, metavar="PATH",
                         help="검증할 사건 JSON 파일 (기본: data/events.sample.json)")
-    parser.add_argument("--list", action="store_true", help="사건 목록 요약표를 출력")
+    parser.add_argument("--dir", type=Path, default=None, metavar="DIR",
+                        help="디렉토리 안의 모든 *.json 사건 파일을 검증")
+    parser.add_argument("--list", action="store_true", help="사건 목록 요약표 출력")
     args = parser.parse_args()
 
     try:
         schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
-        entries = json.loads(args.data.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
-        print(f"❌ 파일을 읽지 못했습니다: {exc}")
+        print(f"❌ 스키마를 읽지 못했습니다: {exc}")
         return 1
-
-    if not isinstance(entries, list):
-        print("❌ 사건 파일 최상위는 배열이어야 합니다")
-        return 1
-
-    errors: list[str] = []
-    validate_against_schema(entries, schema, "events", errors, schema)
 
     today_kst = dt.datetime.now(dt.timezone.utc).astimezone(KST).date()
-    integrity_errors, notes = check_integrity(entries, today_kst)
-    errors.extend(integrity_errors)
 
-    if errors:
-        print(f"❌ 검증 실패 — 오류 {len(errors)}건")
-        for err in errors:
-            print(f"   - {err}")
-        return 1
+    if args.dir is not None:
+        files = sorted(args.dir.glob("*.json"))
+        if not files:
+            print(f"❌ {args.dir} 에 검증할 JSON 파일이 없습니다")
+            return 1
+        all_ok = True
+        total = 0
+        for f in files:
+            ok, count = validate_file(f, schema, today_kst, show_list=args.list)
+            all_ok = all_ok and ok
+            total += count
+        print(f"\n총 {len(files)}개 파일 / {total}건 검증 {'완료' if all_ok else '실패'}")
+        return 0 if all_ok else 1
 
-    try:
-        shown = args.data.resolve().relative_to(ROOT)
-    except ValueError:
-        shown = args.data
-
-    tiers = Counter(e["weather"]["tier"] for e in entries)
-    eras = Counter(e["era"] for e in entries)
-    days = Counter(e["monthDay"] for e in entries)
-
-    print(f"✅ {shown} 검증 통과 — 사건 {len(entries)}개 (스키마: data/events.schema.json)")
-    print("   월일: " + ", ".join(f"{d} {n}" for d, n in sorted(days.items())))
-    print("   등급: " + ", ".join(f"{t} {tiers.get(t, 0)}" for t in ("S", "A", "B", "C")))
-    print("   시대: " + ", ".join(f"{name} {n}" for name, n in sorted(eras.items())))
-    print(f"   고유 출처 URL: 사건 {len({e['eventSourceUrl'] for e in entries})}개 / "
-          f"날씨 {len({e['weather']['sourceUrl'] for e in entries})}개")
-    for note in notes:
-        print(f"   ℹ {note}")
-
-    if args.list:
-        print("\n   날짜(월-일)  연도   등급  장소 | 제목")
-        for e in sorted(entries, key=lambda x: (x["monthDay"], x["solarYear"])):
-            print(f"   {e['monthDay']}  {e['solarYear']:>5}  {e['weather']['tier']}   "
-                  f"{e['placeName']} | {e['titleKo']}")
-
-    return 0
+    ok, _ = validate_file(args.data, schema, today_kst, show_list=args.list)
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

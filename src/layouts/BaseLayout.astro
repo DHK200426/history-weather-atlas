@@ -1,0 +1,56 @@
+---
+import '@/styles/global.css';
+import { getMessages, DEFAULT_LOCALE } from '@/i18n';
+import type { Locale } from '@/types/event';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogImage?: string | null;
+  canonicalPath?: string;
+  locale?: Locale;
+  noIndex?: boolean;
+}
+
+const {
+  locale = DEFAULT_LOCALE,
+  title,
+  description,
+  ogImage = null,
+  canonicalPath = '/',
+  noIndex = false,
+} = Astro.props;
+
+const t = getMessages(locale);
+const siteBase = Astro.site ?? new URL('https://history-weather-atlas.pages.dev');
+const fullTitle = title ? `${title} — ${t.site.name}` : `${t.site.name} (${t.site.englishName})`;
+const metaDescription = description ?? t.site.description;
+const canonicalUrl = new URL(canonicalPath, siteBase).toString();
+const ogImageUrl = new URL(ogImage || '/og-default.png', siteBase).toString();
+---
+
+<!doctype html>
+<html lang={locale} class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={metaDescription} />
+    {noIndex && <meta name="robots" content="noindex, follow" />}
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="theme-color" content="#090d14" />
+  </head>
+  <body class="min-h-dvh bg-[#090d14] text-[#f4f6fa] antialiased selection:bg-sky-400/25">
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "world-apollo11-moon-landing-1969",
+    "slug": "apollo11-moon-landing-1969",
+    "mmdd": "07-20",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 7월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 11호 달 착륙 — 휴스턴 관제실의 한여름 소나기",
+    "one_liner": "고요의 바다에 착륙선 이글이 내려앉던 날, 교신을 지휘한 휴스턴에는 33.1°C 무더위와 소나기가 내렸습니다.",
+    "location": {
+      "name": "미국 텍사스 휴스턴 (유인우주선센터)",
+      "country": "미국",
+      "lat": 29.5593,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "무더위 · 비",
+      "wmo_code": 63,
+      "temp_c": 28.6,
+      "temp_min_c": 25.1,
+      "temp_max_c": 33.1,
+      "precip_mm": 8.9,
+      "wind_kmh_max": 14.6,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5593&longitude=-95.09&start_date=1969-07-20&end_date=1969-07-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/Chicago"
+    },
+    "editorial": {
+      "summary": "1969년 7월 20일(UTC 20:17, 휴스턴 현지 오후 3시 17분), 아폴로 11호 달 착륙선 '이글'이 달의 고요의 바다에 착륙하며 닐 암스트롱과 버즈 올드린이 인류 최초로 달 표면에 발을 디뎠습니다.",
+      "weather_context": "달에는 대기가 없지만, 착륙을 실시간 관제하던 휴스턴 유인우주선센터 일대는 ERA5 재분석 기준 최고 33.1°C(일평균 28.6°C)의 무더위와 8.9mm의 여름 비(WMO 63)가 내렸습니다.",
+      "significance": "인류가 지구를 벗어나 다른 천체에 첫발을 내디딘 과학기술사의 최대 이정표입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 11 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_11"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "apollo-11",
+      "moon",
+      "rain",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": "/cards/07-20/apollo11-moon-landing-1969-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Buzz_on_the_porch_of_Apollo_11_Eagle.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Buzz_on_the_porch_of_Apollo_11_Eagle.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Buzz_on_the_porch_of_Apollo_11_Eagle.webp",
+      "title": "File:Buzz on the porch of Apollo 11 Eagle.webp",
+      "dateLabel": "1969-07-20 (확정)",
+      "credit": "NASA/Neil Armstrong/Dave Byrne / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969-07-20 (확정) 미국 텍사스 휴스턴 (유인우주선센터) — 아폴로 11호 달 착륙 — 휴스턴 관제실의 한여름 소나기 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

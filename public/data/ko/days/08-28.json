@@ -1,0 +1,76 @@
+[
+  {
+    "id": "world-mlk-dream-speech-1963",
+    "slug": "mlk-dream-speech-1963",
+    "mmdd": "08-28",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 8월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마틴 루터 킹 '나에게는 꿈이 있습니다' 워싱턴 대행진",
+    "one_liner": "비 없이 구름이 햇볕을 가려준 8월 말 오후, 25만 명의 시민이 링컨 기념관 앞 광장을 가득 메웠습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 링컨 기념관",
+      "country": "미국",
+      "lat": 38.8893,
+      "lng": -77.0502
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "구름 많음 · 온화함",
+      "wmo_code": 3,
+      "temp_c": 22.1,
+      "temp_min_c": 17.0,
+      "temp_max_c": 26.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.4,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8893&longitude=-77.0502&start_date=1963-08-28&end_date=1963-08-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=America/New_York"
+    },
+    "editorial": {
+      "summary": "1963년 8월 28일, 일자리와 자유를 요구하는 워싱턴 대행진에 약 25만 명이 운집했고, 마틴 루터 킹 목사가 링컨 기념관 계단에서 '나에게는 꿈이 있습니다(I Have a Dream)' 연설을 펼쳤습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 워싱턴 D.C.는 강수 0.0mm, 최저 17.0°C~최고 26.8°C(일평균 22.1°C)에 구름이 햇살을 누그러뜨린(WMO 3) 온화한 늦여름 날씨였습니다.",
+      "significance": "미국 민권운동의 분수령이 되어 1964년 민권법과 1965년 투표권법 제정으로 이어졌습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — March on Washington for Jobs and Freedom (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "civil-rights",
+      "washington",
+      "speech",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": "/cards/08-28/mlk-dream-speech-1963-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:March_on_Washington_edit.jpg",
+      "title": "File:March on Washington edit.jpg",
+      "dateLabel": "1963년 (추정)",
+      "credit": "Warren K. Leffler / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1963년 (추정) 미국 워싱턴 D.C. 링컨 기념관 — 마틴 루터 킹 '나에게는 꿈이 있습니다' 워싱턴 대행진 당시 기록 사진",
+      "verified": true
+    }
+  }
+]

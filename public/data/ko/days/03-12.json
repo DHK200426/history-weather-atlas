@@ -1,0 +1,66 @@
+[
+  {
+    "id": "world-great-blizzard-nyc-1888",
+    "slug": "great-blizzard-nyc-1888",
+    "mmdd": "03-12",
+    "year": 1888,
+    "solar_year": 1888,
+    "display_date": "1888년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1888년 미국 동부 대폭설 — 뉴욕을 멈춘 '백색 허리케인'",
+    "one_liner": "전날 봄비에서 하루 만에 영하 13.3°C 폭설로 돌변하며 뉴욕의 전신과 철도를 마비시키고 지하철 건설을 촉발했습니다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "snow",
+      "label": "기록적 폭설",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": -13.3,
+      "temp_max_c": 0.6,
+      "precip_mm": 36.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 8.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA GHCN-Daily · NYC Central Park 관측소 (USW00094728, 8.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094728.csv"
+    },
+    "editorial": {
+      "summary": "1888년 3월 12일, 미국 북동부 대서양 연안을 강타한 '1888년 대폭설(Great Blizzard of 1888)'로 뉴욕과 보스턴 등 대도시의 고가철도·전신망·항만이 사흘간 완전히 마비되었습니다.",
+      "weather_context": "뉴욕 센트럴파크 관측소(8.0km) 당일 실측 기록은 최저 -13.3°C, 최고 0.6°C, 강수량(강설 환산) 36.8mm에 달했습니다. 전날 내리던 비가 한기 남하로 순식간에 폭설과 강풍으로 바뀌며 3~4층 높이의 눈더미가 쌓였습니다.",
+      "significance": "지상 전신선과 고가철도의 취약성을 절감한 뉴욕시는 이 폭설 직후 전선 지중화와 뉴욕 지하철 건설을 본격 추진하게 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Blizzard of 1888 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Blizzard_of_1888"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "snow",
+      "new-york",
+      "infrastructure",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": "/cards/03-12/great-blizzard-nyc-1888-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24"
+  }
+]

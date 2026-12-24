@@ -1,0 +1,65 @@
+[
+  {
+    "id": "kr-june-10-uprising-1987",
+    "slug": "june-10-uprising-1987",
+    "mmdd": "06-10",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 6월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6월 민주항쟁 — 초여름 28.6°C 서울 거리의 함성과 경적",
+    "one_liner": "최고 28.6°C까지 오른 초여름 오후 6시, 전국 주요 도시에서 호헌 철폐와 직선제를 외치는 시민 시위가 터져 나왔습니다.",
+    "location": {
+      "name": "서울 중구 시청 앞 · 명동성당",
+      "country": "대한민국",
+      "lat": 37.5658,
+      "lng": 126.9779
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "clear",
+      "label": "초여름 더위",
+      "wmo_code": null,
+      "temp_c": 22.6,
+      "temp_min_c": 15.6,
+      "temp_max_c": 28.6,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 1.0,
+      "uncertainty": null,
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "기상청 서울관측소 (NOAA GHCN-Daily KSM00047108, 1.0km)",
+      "source_url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/KSM00047108.csv"
+    },
+    "editorial": {
+      "summary": "1987년 6월 10일, '박종철군 고문치사 조작·은폐 규탄 및 호헌 철폐 국민대회'가 서울 시청과 명동성당을 비롯해 전국 22개 도시에서 동시다발로 열리며 6월 민주항쟁이 본격화되었습니다.",
+      "weather_context": "시청에서 1.0km 떨어진 서울관측소 당일 실측 기온은 최저 15.6°C, 최고 28.6°C(일평균 22.6°C)로 한낮 더위가 짙었던 초여름이었습니다.",
+      "significance": "열아홉 날 뒤 6·29 선언과 대통령 직선제 개헌을 이끌어낸 한국 현대 민주화의 결정적 전환점입니다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 6월 민주 항쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6%EC%9B%94_%EB%AF%BC%EC%A3%BC_%ED%95%AD%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "seoul",
+      "democracy",
+      "june-uprising",
+      "summer"
+    ],
+    "assets": {
+      "card_slide1": "/cards/06-10/june-10-uprising-1987-og.jpg",
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24"
+  }
+]
