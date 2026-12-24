@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (used only by external tooling, never committed)
+node_modules/
+npm-debug.log*
+
+# Local env / secrets
+.env
+.env.*
+*.local
+
+# Build / temporary output
+dist/
+.tmp/
+.cache/
+*.log

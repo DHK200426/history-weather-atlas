@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "그날의 하늘 (History Weather Atlas) — events file",
+  "description": "날짜(MM-DD) 스냅샷 파일과 검증된 사건 데이터의 계약. 최상위는 사건 객체의 배열이다. 각 사건은 지도 핀 1개와 카드 1장을 만든다. 계약을 바꾸면 같은 커밋에서 scripts/validate.py 와 docs/SPEC.md, AGENTS.md 를 함께 갱신한다.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "$ref": "#/$defs/event"
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "monthDay",
+        "year",
+        "solarYear",
+        "dateDisplay",
+        "calendarType",
+        "era",
+        "region",
+        "titleKo",
+        "summaryKo",
+        "placeName",
+        "lat",
+        "lon",
+        "weather",
+        "eventSourceUrl",
+        "cardTone",
+        "tags",
+        "verifiedDate"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "minLength": 5,
+          "maxLength": 64,
+          "description": "공개 후 불변인 사건 식별자 (kebab-case). 예: kr-hungnam-evacuation-1950"
+        },
+        "monthDay": {
+          "type": "string",
+          "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$",
+          "description": "날짜 선택기와 핀을 거는 그레고리력 MM-DD 키. 음력·율리우스력 원기록도 그레고리력으로 환산한 날짜를 쓴다."
+        },
+        "year": {
+          "type": "integer",
+          "minimum": -1000,
+          "maximum": 2100,
+          "description": "원기록(원력) 기준 사건 연도. 기원전은 음수."
+        },
+        "solarYear": {
+          "type": "integer",
+          "minimum": -1000,
+          "maximum": 2100,
+          "description": "monthDay 가 속한 양력(그레고리력) 연도. 음력 11~12월처럼 해를 넘기는 날은 year 와 1년 다를 수 있다."
+        },
+        "dateDisplay": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 80,
+          "description": "사람이 읽는 날짜. 양력 날짜를 반드시 포함하고, 음력·율리우스력이면 원기록 날짜와 '음력'/'율리우스력' 표기를 함께 적는다."
+        },
+        "calendarType": {
+          "type": "string",
+          "enum": ["gregorian", "julian", "lunar"],
+          "description": "원기록에 쓰인 달력. gregorian=그레고리력, julian=율리우스력, lunar=음력(조선·동아시아)."
+        },
+        "era": {
+          "type": "string",
+          "enum": [
+            "three-kingdoms",
+            "goryeo",
+            "joseon",
+            "korean-modern",
+            "world-ancient",
+            "world-medieval",
+            "world-modern"
+          ],
+          "description": "시대 코드. 배지 문구는 UI 매핑 표(docs/SPEC.md)를 따른다. region 과 어긋날 수 없다."
+        },
+        "region": {
+          "type": "string",
+          "enum": ["korea", "world"],
+          "description": "korea=한국사, world=세계사."
+        },
+        "titleKo": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60,
+          "description": "카드 제목 한 줄. 출처가 말하는 사실만."
+        },
+        "summaryKo": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 220,
+          "description": "카드 본문 1~2문장. 모든 숫자는 weather 블록 또는 eventSourceUrl 로 확인 가능한 것만."
+        },
+        "placeName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "한국어 지명. 필요하면 현재 행정구역·옛 지명을 괄호로 함께 적는다."
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "description": "핀 좌표 위도 (WGS84, 소수 4자리 이하 권장)."
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "description": "핀 좌표 경도 (WGS84)."
+        },
+        "weather": {
+          "$ref": "#/$defs/weather"
+        },
+        "eventSourceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "사건 사실(날짜·내용·좌표)을 확인한 https 출처 URL. 직접 열어 확인한 것만."
+        },
+        "cardTone": {
+          "type": "string",
+          "enum": [
+            "clear-cold",
+            "clear-mild",
+            "cloud-cold",
+            "cloud-mild",
+            "rain",
+            "downpour",
+            "drizzle-night",
+            "snow",
+            "wind",
+            "joseon-ink"
+          ],
+          "description": "1080×1350 카드뉴스 팔레트 키. joseon-ink 는 사료(먹빛·한지) 카드."
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 30
+          },
+          "description": "검색·필터용 영문 kebab-case 태그. AGENTS.md 의 추천 어휘를 우선 쓴다."
+        },
+        "verifiedDate": {
+          "type": "string",
+          "format": "date",
+          "description": "출처 URL 을 마지막으로 열어 확인한 날짜 YYYY-MM-DD. 미래 날짜 금지."
+        }
+      }
+    },
+    "weather": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tier",
+        "measurement",
+        "source",
+        "sourceUrl",
+        "conditionCode",
+        "conditionLabel",
+        "wmoCode",
+        "tempMinC",
+        "tempMaxC",
+        "precipMm",
+        "windKmhMax",
+        "stationDistanceKm",
+        "rawText"
+      ],
+      "properties": {
+        "tier": {
+          "type": "string",
+          "enum": ["S", "A", "B", "C"],
+          "description": "공간·측정 신뢰도 등급. S=관측소 실측 또는 한양 승정원일기 직접 기록, A=ERA5 재분석(~25km), B=20CRv3 재분석(~75km), C=사료의 정성 기록만."
+        },
+        "measurement": {
+          "type": "string",
+          "enum": ["instrumental", "reanalysis", "documentary"],
+          "description": "instrumental=관측소 계측, reanalysis=재분석 격자, documentary=사료의 정성 기술."
+        },
+        "source": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "description": "사람이 읽는 출처 이름. 예: Open-Meteo · Copernicus ERA5 (ERA5 재분석, ~25km 격자)"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "그 값이 실제로 나온 API 요청 URL 또는 원문 레코드 URL."
+        },
+        "conditionCode": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "maxLength": 30,
+          "description": "날씨 아이콘·테마용 정규화 코드. 예: clear, partly-cloudy, overcast, fog, drizzle, rain, heavy-rain, snow, sleet, wind, thunderstorm"
+        },
+        "conditionLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "description": "한국어 날씨 한 단어. 예: 구름 조금, 맑음, 이슬비, 폭우"
+        },
+        "wmoCode": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 99,
+          "description": "Open-Meteo weather_code (WMO). 재분석이 아니거나 코드가 없으면 null."
+        },
+        "tempMinC": {
+          "type": ["number", "null"],
+          "minimum": -90,
+          "maximum": 60,
+          "description": "일 최저기온(°C). documentary 등급에서는 반드시 null."
+        },
+        "tempMaxC": {
+          "type": ["number", "null"],
+          "minimum": -90,
+          "maximum": 60,
+          "description": "일 최고기온(°C). documentary 등급에서는 반드시 null."
+        },
+        "precipMm": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 3000,
+          "description": "일 강수량(mm). documentary 등급에서는 반드시 null."
+        },
+        "windKmhMax": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 500,
+          "description": "일 최대 풍속(km/h). documentary 등급에서는 반드시 null."
+        },
+        "stationDistanceKm": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 500,
+          "description": "사건 좌표에서 관측소(또는 재분석 격자 중심)까지의 거리(km). reanalysis·instrumental 에서는 필수. 50km 초과 시 등급을 낮추거나 수치를 비운다."
+        },
+        "rawText": {
+          "type": ["string", "null"],
+          "maxLength": 400,
+          "description": "사료 원문 인용(한자 원문 그대로). documentary 에서는 필수, 계측·재분석이면 null."
+        }
+      }
+    }
+  }
+}
