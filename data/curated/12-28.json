@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-yeongnam-snowstorm-2012",
+    "slug": "yeongnam-snowstorm-2012",
+    "mmdd": "12-28",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 12월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "영남 60년 만의 기록적 폭설 — 남해 20cm",
+    "one_liner": "2012년 12월 28일, 영남 지방에 1950년대 이후 가장 많은 눈이 내려 남해에 20cm가 쌓였습니다.",
+    "location": {
+      "name": "경상남도 남해 (영남 일대)",
+      "country": "대한민국",
+      "lat": 34.837,
+      "lng": 127.892
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": 2.4,
+      "temp_min_c": 0.5,
+      "temp_max_c": 4.4,
+      "precip_mm": 22.9,
+      "wind_kmh_max": 13.8,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8370&longitude=127.8920&start_date=2012-12-28&end_date=2012-12-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 12월 28일 오전부터 영남 지방에 20cm 안팎의 폭설이 쏟아졌습니다. 남해에 20cm, 경주 16.5cm, 진주 14.6cm, 대구 12cm, 울산 6.7cm가 쌓였고, 기상청은 영남 지방에 1950년대 이후 60년 만에 가장 많은 눈이 내렸다고 밝혔습니다.",
+      "weather_context": "ERA5 재분석에서 이날 남해 격자는 눈(WMO 75)이 내리고 최저 0.5°C·최고 4.4°C, 강수량 22.9mm, 최대 풍속 13.8km/h로 나타났습니다. 영남 전역에 기온이 영상권에 머문 습한 눈이 내렸습니다.",
+      "significance": "1950년대 이후 영남 최대 적설로, 대구는 2000년대 들어 가장 많은 눈을 기록하는 등 지역 교통과 일상에 큰 영향을 미쳤습니다.",
+      "sources": [
+        {
+          "title": "경향신문 — 영남 60여년 만에 기록적 폭설…대구 2000년대 최고 적설량 (2012-12-28)",
+          "url": "https://www.khan.co.kr/article/201212281430071"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "heavy-snow",
+      "winter",
+      "yeongnam",
+      "namhae",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2012년 12월 28일, 영남 지방에 1950년대 이후 60년 만에 가장 많은 눈이 내려 남해에 20cm가 쌓였다."
+  },
+  {
+    "id": "world-tay-bridge-disaster-1879",
+    "slug": "tay-bridge-disaster-1879",
+    "mmdd": "12-28",
+    "year": 1879,
+    "solar_year": 1879,
+    "display_date": "1879년 12월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "테이교 붕괴 — 폭풍 속을 달리던 기차가 강으로",
+    "one_liner": "1879년 12월 28일 저녁, 폭풍이 몰아친 가운데 스코틀랜드 테이강 철교가 무너져 기차가 강물로 떨어졌습니다.",
+    "location": {
+      "name": "영국 스코틀랜드 테이 철교 (던디 앞)",
+      "country": "영국",
+      "lat": 56.4381,
+      "lng": -2.9889
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.3,
+      "temp_min_c": 4.5,
+      "temp_max_c": 8.2,
+      "precip_mm": 8.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1879_TMIN_2m.nc?var=tmin&latitude=56.4381&longitude=357.0111&time_start=1879-12-28T00:00:00Z&time_end=1879-12-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1879년 12월 28일 오후 7시 16분경, 에든버러에서 던디로 향하던 기차가 테이 철교를 건너던 중 폭풍 속에서 교량이 무너져 강물로 떨어졌습니다. 열차에 탔던 74~75명으로 추정되는 사람들이 희생됐고, 개통 1년 반 만의 참사였습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 테이강 하구 격자는 최저 4.5°C, 최고 8.2°C, 강수량 8.5mm의 비 날씨였습니다. 당시 증언과 조사 기록에는 교량에 거의 직각으로 부는 폭풍이 있었고, 현대 해석은 돌풍이 약 130km/h에 달했을 것으로 추정합니다.",
+      "significance": "빅토리아 시대 최악의 철도 참사 중 하나로, 철교 설계와 풍하중 기준의 부실을 드러내 공학 윤리의 교과서적 사례로 남았습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tay Bridge disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tay_Bridge_disaster"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "storm",
+      "bridge",
+      "scotland",
+      "1879",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Large_girders%2C_Tay_Bridge.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Large_girders%2C_Tay_Bridge.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Large_girders,_Tay_Bridge.jpg",
+      "title": "File:Large girders, Tay Bridge.jpg",
+      "dateLabel": "1878–1879 (추정)",
+      "credit": "Great Britain Board of Trade / National Library of Scotland / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1879년 붕괴 이전 테이 철교의 대형 철제 거더와 기차 (1878~1879년 촬영)",
+      "verified": false
+    },
+    "whyThisDaySky": "1879년 12월 28일 저녁, 폭풍이 테이 철교에 거의 직각으로 불어붙었다. 그 바람 속에서 다리가 무너지고 기차가 강으로 떨어졌다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 19:16 (GMT)"
+  },
+  {
+    "id": "world-battle-ortona-1943",
+    "slug": "battle-ortona-1943",
+    "mmdd": "12-28",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 12월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오르토나 전투 종료 — 진창과 비 속의 '작은 스탈린그라드'",
+    "one_liner": "1943년 12월 28일, 캐나다군이 비와 진창, 추위 속의 시가전 끝에 이탈리아 오르토나를 장악했습니다.",
+    "location": {
+      "name": "이탈리아 오르토나",
+      "country": "이탈리아",
+      "lat": 42.3531,
+      "lng": 14.4036
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 6.4,
+      "temp_min_c": 4.8,
+      "temp_max_c": 8.5,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 27.9,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3531&longitude=14.4036&start_date=1943-12-28&end_date=1943-12-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 12월 20일부터 시작된 캐나다 제1사단의 오르토나 공격은 거리 전투와 건물 폭파를 이용한 독일군 방어로 '이탈리아의 스탈린그라드'라 불리며 12월 28일 도시 장악으로 끝났습니다.",
+      "weather_context": "ERA5 재분석에서 이날 오르토나 격자는 이슬비(WMO 51)와 함께 최저 4.8°C·최고 8.5°C, 강수량 1.1mm, 최대 풍속 27.9km/h로 나타났습니다. 전투 기록에도 추위와 진창, 비가 시가전의 고단함을 더했다고 전합니다.",
+      "significance": "이탈리아 전선에서 캐나다군이 치른 가장 힘든 시가전 중 하나로, 겨울철 도시 전투의 참혹함을 보여주는 사례로 남았습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Ortona (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Ortona"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world-war-ii",
+      "italy",
+      "winter",
+      "urban-warfare",
+      "1943"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Loyal_Edmonton_Regiment_infantry_and_Three_Rivers_Regiment_Sherman_tanks_advancing_in_Ortona_December_1943.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Loyal_Edmonton_Regiment_infantry_and_Three_Rivers_Regiment_Sherman_tanks_advancing_in_Ortona_December_1943.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Loyal_Edmonton_Regiment_infantry_and_Three_Rivers_Regiment_Sherman_tanks_advancing_in_Ortona_December_1943.jpg",
+      "title": "File:Loyal Edmonton Regiment infantry and Three Rivers Regiment Sherman tanks advancing in Ortona December 1943.jpg",
+      "dateLabel": "1943-12-23 (확정)",
+      "credit": "Terry F. Rowe / Library and Archives Canada / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1943년 12월, 오르토나 시내를 전진하는 로열 에드먼턴 연대 보병과 제3리버스 연대 셔먼 전차",
+      "verified": false
+    },
+    "whyThisDaySky": "1943년 12월 28일, 이슬비와 진창, 추위가 감도는 오르토나에서 캐나다군이 '작은 스탈린그라드'라 불린 시가전을 끝냈다."
+  }
+]

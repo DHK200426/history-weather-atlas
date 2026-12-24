@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-seoul-cold-wave-1980",
+    "slug": "seoul-cold-wave-1980",
+    "mmdd": "12-29",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 12월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울 −16.2°C, 호남 폭설과 함께 온 1980년 혹한",
+    "one_liner": "1980년 12월 29일 아침 서울이 영하 16.2°C까지 떨어지고, 사흘 넘게 내린 호남 폭설에 국도 곳곳이 끊겼습니다.",
+    "location": {
+      "name": "서울기상관측소 (종로구 송월동)",
+      "country": "대한민국",
+      "lat": 37.5714,
+      "lng": 126.9658
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -15.5,
+      "temp_min_c": -19.6,
+      "temp_max_c": -10.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.5,
+      "station_distance_km": 0.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5714&longitude=126.9658&start_date=1980-12-29&end_date=1980-12-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 12월 29일 아침, 서울의 최저기온은 영하 16.2°C, 춘천은 영하 20.4°C까지 떨어졌습니다. 사흘 넘게 이어진 호남 폭설로 고창 74cm, 정읍 55cm, 목포 23.5cm, 광주 23.3cm의 눈이 쌓여 전북 국도 14곳의 교통이 끊겼습니다.",
+      "weather_context": "중앙관상대에 따르면 이날 아침 전국은 예년보다 8~9도 낮은 영하 10도 이하의 혹한에 들었고, 바람 없이 맑은 가운데 추위가 이어졌습니다. ERA5 재분석에서도 서울 격자는 구름 조금(WMO 2)에 최저 −19.6°C, 최고 −10.3°C로 기록됐습니다.",
+      "significance": "1980년대 초 극한 한파와 호남 대설을 함께 보여주는 기록으로, 2021년 12월 한파가 비교된 기준이 된 날씨입니다.",
+      "sources": [
+        {
+          "title": "매일경제 — 춘천 지방은 령하20도3분 전국이 혹한속에… 호남엔 폭설 (1980-12-29)",
+          "url": "https://www.mk.co.kr/news/economy/481343"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "cold-wave",
+      "heavy-snow",
+      "winter",
+      "seoul",
+      "1980"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1980년 12월 29일 아침, 서울 기온이 영하 16.2°C까지 떨어졌다. 사흘 넘게 내린 호남 폭설은 국도를 끊고 마을을 눈에 묻었다.",
+    "time_of_day": "morning",
+    "local_time_label": "아침 최저기온"
+  },
+  {
+    "id": "world-ashtabula-disaster-1876",
+    "slug": "ashtabula-disaster-1876",
+    "mmdd": "12-29",
+    "year": 1876,
+    "solar_year": 1876,
+    "display_date": "1876년 12월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애슈터뷸러 열차 참사 — 눈보라 속 다리가 무너지다",
+    "one_liner": "1876년 12월 29일 저녁, 눈보라가 몰아친 오하이오 애슈터뷸러강 다리가 붕괴해 열차가 강으로 떨어졌습니다.",
+    "location": {
+      "name": "미국 오하이오주 애슈터뷸러",
+      "country": "미국",
+      "lat": 41.8785,
+      "lng": -80.7894
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -3.6,
+      "temp_min_c": -5.5,
+      "temp_max_c": -1.8,
+      "precip_mm": 11.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 15.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 15.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1876_TMIN_2m.nc?var=tmin&latitude=41.8785&longitude=279.2106&time_start=1876-12-29T00:00:00Z&time_end=1876-12-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1876년 12월 29일 저녁 7시 30분경, 뉴욕주 버펄로에서 시카고로 향하던 '퍼시픽 익스프레스'가 오하이오주 애슈터뷸러강 철교를 건너던 중 다리가 붕괴해 얼음 덮인 강으로 떨어졌습니다. 열차에 타고 있던 약 160명 가운데 약 92명이 숨져 19세기 미국 최악의 철도 사고로 기록됐습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 애슈터뷸러 격자는 최저 −5.5°C, 최고 −1.8°C, 강수량 11.2mm의 눈 날씨였습니다. 당시 기록에는 이틀 전부터 시작된 강한 눈보라로 20인치가 넘는 눈이 쌓이고 시속 24~54마일의 바람이 눈더미를 만들었으며, 열차에는 눈 때문에 기관차가 더 붙었다고 전합니다.",
+      "significance": "19세기 미국 최악의 철도 참사로, 다리 설계·검사와 재난 대응의 문제가 공론화된 사건입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ashtabula River railroad disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "rail-disaster",
+      "blizzard",
+      "snow",
+      "ohio",
+      "1876"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%22The_Ashtabula_Bridge_Disaster%22_%2851360007881%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/%22The_Ashtabula_Bridge_Disaster%22_%2851360007881%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%22The_Ashtabula_Bridge_Disaster%22_(51360007881).jpg",
+      "title": "File:\"The Ashtabula Bridge Disaster\" (51360007881).jpg",
+      "dateLabel": "1876–1877 (추정)",
+      "credit": "Frederick W. Blakeslee / Ashtabula Archive / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1876년 12월 애슈터뷸러 열차 참사 현장의 잔해와 눈 — 사후 촬영 사진",
+      "verified": false
+    },
+    "whyThisDaySky": "1876년 12월 29일, 이틀째 눈보라가 몰아치던 오하이오에서 애슈터뷸러강 철교가 무너졌다. 눈과 얼음, 불길 속에서 약 92명이 숨졌다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 19:30경"
+  },
+  {
+    "id": "world-hms-warrior-launch-1860",
+    "slug": "hms-warrior-launch-1860",
+    "mmdd": "12-29",
+    "year": 1860,
+    "solar_year": 1860,
+    "display_date": "1860년 12월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "철갑함 워리어호 진수 — 50년 만의 추위에 얼어붙어",
+    "one_liner": "1860년 12월 29일, 50년 만에 가장 추운 겨울에 배가 진수대에 얼어붙으면서도 세계 첫 철제 철갑함 워리어호가 물에 닿았습니다.",
+    "location": {
+      "name": "영국 런던 블랙월 템스 조선소",
+      "country": "영국",
+      "lat": 51.5094,
+      "lng": 0.0091
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -6.1,
+      "temp_min_c": -10.4,
+      "temp_max_c": -1.8,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 7.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 7.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1860_TMIN_2m.nc?var=tmin&latitude=51.5094&longitude=0.0091&time_start=1860-12-29T00:00:00Z&time_end=1860-12-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1860년 12월 29일, 템스강 블랙월의 템스 아이언워크스에서 철제 철갑함 HMS 워리어호가 진수됐습니다. 프랑스의 철갑함 글로아르에 맞서 영국이 건조한 이 함선은 철제 선체와 철갑을 갖춘 세계 최초의 장갑 전함으로, 영국 해군의 철갑 전환을 알렸습니다.",
+      "weather_context": "당시 기록에 따르면 워리어호의 진수일은 50년 만에 가장 추운 겨울이었고, 배는 진수대에 얼어붙어 유압 램과 예인선, 갑판 위를 뛰어다니는 조선소 인부들의 무게로 겨우 움직일 수 있었습니다. 20CRv3 재분석에서도 이날 런던은 최저 −10.4°C, 최고 −1.8°C의 혹한이었습니다.",
+      "significance": "세계 최초의 철제 철갑 전함으로, 이후 각국 해군의 철갑 경쟁과 군함 설계 혁명을 촉발한 기념비적 함선입니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — HMS Warrior (1860) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Warrior_(1860)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "ship-launch",
+      "ironclad",
+      "winter",
+      "london",
+      "1860"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/HMS_Warrior_in_drydock_around_1860._%2851070268398%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/HMS_Warrior_in_drydock_around_1860._%2851070268398%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_Warrior_in_drydock_around_1860._(51070268398).jpg",
+      "title": "File:HMS Warrior in drydock around 1860. (51070268398).jpg",
+      "dateLabel": "1860년경 (추정)",
+      "credit": "tormentor4555 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1860년경 드라이독에 들어선 철갑함 HMS 워리어호",
+      "verified": false
+    },
+    "whyThisDaySky": "1860년 12월 29일 런던은 50년 만에 가장 추운 겨울이었다. 배가 진수대에 얼어붙은 가운데 철갑함 워리어호가 겨우 물에 닿았다."
+  }
+]

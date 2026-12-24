@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-chinese-new-year-offensive-1950",
+    "slug": "chinese-new-year-offensive-1950",
+    "mmdd": "12-31",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 12월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "중공군 신정 공세 — 얼어붙은 임진강에서 시작되다",
+    "one_liner": "1950년 12월 31일 늦은 오후, 얼어붙은 임진강을 건넌 중공군이 제3차 공세를 시작했습니다.",
+    "location": {
+      "name": "경기도 파주 임진강 전선",
+      "country": "대한민국",
+      "lat": 37.95,
+      "lng": 126.95
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -8.6,
+      "temp_min_c": -13.2,
+      "temp_max_c": -3.0,
+      "precip_mm": 0.6,
+      "wind_kmh_max": 12.9,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9500&longitude=126.9500&start_date=1950-12-31&end_date=1950-12-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 12월 31일 늦은 오후, 중공군은 얼어붙은 임진강을 건너 국군과 유엔군 진지를 공격하며 제3차 공세(신정 공세)를 시작했습니다. 이 공세로 서울이 다시 중공군 수중에 들어갔고, 연합군은 한강 이남으로 후퇴해야 했습니다.",
+      "weather_context": "당시 기억에는 그해 겨울이 유난히 추워 임진강이 이미 얼음덩어리로 변해 있었고, 단단하게 얼어붙은 땅 때문에 참호를 파는 것도 어려웠다고 전합니다. ERA5 재분석에서도 이날 임진강 격자는 눈(WMO 73)이 내리고 최저 −13.2°C·최고 −3.0°C, 최대 풍속 12.9km/h의 혹한이었습니다.",
+      "significance": "한국전쟁에서 서울이 다시 함락되는 계기가 된 공세로, 1·4 후퇴로 이어졌습니다.",
+      "sources": [
+        {
+          "title": "중앙일보 — [6·25 전쟁 60년] 적유령 산맥의 중공군 ⑮ 밀리고 밀리는 전선",
+          "url": "https://www.joongang.co.kr/article/3975976"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "korean-war",
+      "winter",
+      "imjin-river",
+      "1950",
+      "offensive"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1950년 12월 31일, 임진강은 얼음덩어리로 변해 있었다. 얼어붙은 강과 땅을 넘어 중공군의 신정 공세가 시작됐다.",
+    "time_of_day": "dusk",
+    "local_time_label": "늦은 오후~저녁"
+  },
+  {
+    "id": "world-times-square-ball-drop-1907",
+    "slug": "times-square-ball-drop-1907",
+    "mmdd": "12-31",
+    "year": 1907,
+    "solar_year": 1907,
+    "display_date": "1907년 12월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타임스스퀘어 첫 볼 드롭 — 1908년을 맞이하다",
+    "one_liner": "1907년 12월 31일, 뉴욕 타임스스퀘어에서 새해를 알리는 첫 번째 볼 드롭이 시작됐습니다.",
+    "location": {
+      "name": "미국 뉴욕 타임스스퀘어 (원 타임스스퀘어)",
+      "country": "미국",
+      "lat": 40.7564,
+      "lng": -73.9865
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 2.6,
+      "temp_min_c": -4.3,
+      "temp_max_c": 9.4,
+      "precip_mm": 2.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 35.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 35.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1907_TMIN_2m.nc?var=tmin&latitude=40.7564&longitude=286.0135&time_start=1907-12-31T00:00:00Z&time_end=1907-12-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1907년 12월 31일 밤, 뉴욕 타임스스퀘어의 원 타임스스퀘어 옥상에서 전구로 장식한 공이 내려와 1908년의 시작을 알렸습니다. 뉴욕 타임스의 아돌프 오크스가 새해 축제의 상징으로 시작한 이 볼 드롭은 1942~1943년 전시 소등 기간을 제외하고 매년 이어지고 있습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 뉴욕 격자는 최저 −4.3°C, 최고 9.4°C, 강수량 2.1mm의 비 날씨였습니다. 기온은 영하와 영상을 오갔고 가벼운 비가 내린 것으로 재분석됩니다.",
+      "significance": "오늘날 전 세계가 지켜보는 새해맞이 상징이 된 타임스스퀘어 볼 드롭의 시작으로, 도시의 축제 문화가 방송과 함께 확산되는 계기가 되었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Times Square Ball (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "new-year",
+      "times-square",
+      "1907",
+      "night",
+      "new-york"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1907년 12월 31일 밤, 뉴욕에는 가벼운 비가 내렸다. 그 비 내리는 밤하늘 아래에서 처음으로 타임스스퀘어의 공이 내려왔다.",
+    "time_of_day": "night",
+    "local_time_label": "자정 무렵 (1907→1908)"
+  },
+  {
+    "id": "world-tu-144-first-flight-1968",
+    "slug": "tu-144-first-flight-1968",
+    "mmdd": "12-31",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 12월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "Tu-144 초음속 여객기 첫 비행 — 콩코드보다 두 달 먼저",
+    "one_liner": "1968년 12월 31일, 소련의 Tu-144가 모스크바 인근 주콥스키 공항에서 세계 최초의 초음속 여객기 첫 비행을 했습니다.",
+    "location": {
+      "name": "러시아 주콥스키 공항 (모스크바주)",
+      "country": "러시아",
+      "lat": 55.5533,
+      "lng": 38.1517
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -7.7,
+      "temp_min_c": -9.5,
+      "temp_max_c": -5.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.9,
+      "station_distance_km": 6.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.5533&longitude=38.1517&start_date=1968-12-31&end_date=1968-12-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 12월 31일, 소련의 튜폴레프 Tu-144 원형기가 모스크바주 주콥스키 공항에서 첫 비행에 성공했습니다. 영국·프랑스의 콩코드보다 약 두 달 먼저 하늘을 난 세계 최초의 초음속 여객기였습니다.",
+      "weather_context": "ERA5 재분석에서 이날 주콥스키 격자는 흐린 하늘(WMO 3) 아래 최저 −9.5°C·최고 −5.6°C(일평균 −7.7°C)였고, 강수는 없었으며 최대 풍속은 14.9km/h였습니다.",
+      "significance": "세계 최초의 초음속 여객기 첫 비행으로, 1960년대 초음속 시대의 막을 연 사건이었지만 이후 운항과 사고로 굴곡을 겪었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tupolev Tu-144 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-144"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "aviation",
+      "supersonic",
+      "tu-144",
+      "1968",
+      "russia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Tupolev_TU-144_%286060104119%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Tupolev_TU-144_%286060104119%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_TU-144_(6060104119).jpg",
+      "title": "File:Tupolev TU-144 (6060104119).jpg",
+      "dateLabel": "2011-08-09 (확정)",
+      "credit": "clipperarctic / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "이륙하는 튜폴레프 Tu-144 (2011년 8월 촬영)",
+      "verified": false
+    },
+    "whyThisDaySky": "1968년 12월 31일, 주콥스키 공항은 흐리고 최고 −5.6°C까지 오른 겨울 하늘이었다. 그 추운 하늘을 Tu-144 초음속 여객기가 콩코드보다 먼저 갈랐다."
+  }
+]

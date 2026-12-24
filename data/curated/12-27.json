@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-danuri-lunar-orbit-2022",
+    "slug": "danuri-lunar-orbit-2022",
+    "mmdd": "12-27",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 12월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "다누리, 달 궤도 진입 성공 — 한국 첫 달 궤도선",
+    "one_liner": "2022년 12월 27일, 한국항공우주연구원이 다누리의 달 임무궤도 진입 성공을 확인했습니다.",
+    "location": {
+      "name": "대전 한국항공우주연구원 (관제)",
+      "country": "대한민국",
+      "lat": 36.378,
+      "lng": 127.364
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -2.5,
+      "temp_min_c": -6.4,
+      "temp_max_c": 3.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.7,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3780&longitude=127.3640&start_date=2022-12-27&end_date=2022-12-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "과학기술정보통신부와 한국항공우주연구원은 2022년 12월 27일 다누리가 달 임무궤도에 진입하는 데 성공했다고 밝혔습니다. 12월 26일 오전 11시 6분 마지막(세 번째) 진입기동을 수행한 결과, 다누리는 달 상공 100km±30km의 목표 궤도에 안착해 약 2시간 주기로 달을 돌게 되었습니다.",
+      "weather_context": "ERA5 재분석에서 이날 대전은 흐린 하늘(WMO 3) 아래 최저 −6.4°C, 최고 3.1°C(일평균 −2.5°C)의 겨울 날씨였고 강수는 없었습니다. 최대 풍속은 6.7km/h로 잔잔했습니다.",
+      "significance": "달 탐사 궤도선을 자력으로 운영하며 달 궤도에 진입한 첫 한국 임무로, 이후 달 표면 관측과 우주 탐사 역량의 출발점이 되었습니다.",
+      "sources": [
+        {
+          "title": "한국항공우주연구원 보도자료 — 다누리, 달 궤도 진입 성공 (2022-12-28)",
+          "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c/17790"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "space",
+      "danuri",
+      "moon",
+      "kari",
+      "2022"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2022년 12월 27일, 대전의 흐린 겨울 하늘 아래에서 한국 첫 달 궤도선 다누리가 달 상공 궤도에 안착했음이 확인됐다."
+  },
+  {
+    "id": "world-lewes-avalanche-1836",
+    "slug": "lewes-avalanche-1836",
+    "mmdd": "12-27",
+    "year": 1836,
+    "solar_year": 1836,
+    "display_date": "1836년 12월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루이스 눈사태 — 영국 사상 최악의 눈사태",
+    "one_liner": "1836년 12월 27일, 잉글랜드 루이스의 백악 절벽에 쌓인 눈이 무너져 내려 집 7채가 파괴되고 8명이 숨졌습니다.",
+    "location": {
+      "name": "영국 잉글랜드 루이스 (이스트서식스)",
+      "country": "영국",
+      "lat": 50.8722,
+      "lng": 0.0228
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -3.9,
+      "temp_min_c": -5.2,
+      "temp_max_c": -2.6,
+      "precip_mm": 4.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 1.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 1.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1836_TMIN_2m.nc?var=tmin&latitude=50.8722&longitude=0.0228&time_start=1836-12-27T00:00:00Z&time_end=1836-12-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1836년 12월 27일 오전 10시 15분경, 이스트서식스 루이스의 절벽 위에 쌓여 있던 눈이 무너져 내려 아래 사우스 스트리트의 집 7채를 덮쳤습니다. 8명이 숨졌고, 이는 영국에서 기록된 가장 인명 피해가 큰 눈사태로 남아 있습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 루이스 격자는 최저 −5.2°C, 최고 −2.6°C, 강수량 4.3mm로 눈이 내리는 영하의 날씨였습니다. 1836년 겨울은 10월 말부터 이듬해 4월까지 영국 전역에 강풍과 혹한이 이어진 혹독한 계절로 기록됐습니다.",
+      "significance": "영국 사상 최악의 눈사태로, 사면에 쌓인 눈의 무게와 지형이 만든 재난이자 눈사태 위험의 고전적 사례로 기억됩니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Lewes avalanche (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Lewes_avalanche"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "avalanche",
+      "snow",
+      "winter",
+      "england",
+      "1836"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1836년 12월 27일 오전, 영하의 추위 속에서 루이스 절벽에 쌓인 눈이 무너져 내려 마을을 덮쳤다. 영국 사상 최악의 눈사태였다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10:15 (GMT)"
+  },
+  {
+    "id": "world-apollo-8-splashdown-1968",
+    "slug": "apollo-8-splashdown-1968",
+    "mmdd": "12-27",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 12월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 8호 귀환 — 새벽의 태평양에 내리다",
+    "one_liner": "1968년 12월 27일, 달 궤도를 돈 아폴로 8호가 하와이 남서쪽 태평양에 착수해 요크타운호에 구조됐습니다.",
+    "location": {
+      "name": "태평양 하와이 남서쪽 해상",
+      "country": "태평양",
+      "lat": 8.1333,
+      "lng": -165.0167
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.3,
+      "temp_min_c": 25.2,
+      "temp_max_c": 26.9,
+      "precip_mm": 18.9,
+      "wind_kmh_max": 33.6,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=8.1333&longitude=-165.0167&start_date=1968-12-27&end_date=1968-12-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 12월 27일 15시 51분(UTC), 아폴로 8호의 사령선이 하와이 남서쪽 북태평양 해상(북위 8도 8분, 서경 165도 1분)에 착수했습니다. 약 10피트의 너울 속에서 우주비행사들은 구조를 기다렸고, 43분 뒤 해군 잠수부가 도착해 약 6분 만에 캡슐을 바로 세운 뒤 요크타운호로 구조했습니다.",
+      "weather_context": "ERA5 재분석에서 이날 착수 해역 격자는 비(WMO 63)가 내리고 최저 25.2°C·최고 26.9°C, 강수량 18.9mm, 최대 풍속 33.6km/h로 열대 해상의 흐린 날씨를 보였습니다. 기록에 따르면 캡슐은 해가 뜨기 전인 현지 새벽에 바다에 내렸습니다.",
+      "significance": "인류 최초로 달 궤도를 돌고 귀환한 유인 우주선으로, 아폴로 11호의 달 착륙을 가능하게 한 임무였습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 8 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_8"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "apollo-8",
+      "pacific",
+      "splashdown",
+      "1968"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/UDT-12_divers_at_the_Apollo_8_capsule_1968.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/UDT-12_divers_at_the_Apollo_8_capsule_1968.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:UDT-12_divers_at_the_Apollo_8_capsule_1968.jpg",
+      "title": "File:UDT-12 divers at the Apollo 8 capsule 1968.jpg",
+      "dateLabel": "1968-12-27 (확정)",
+      "credit": "U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1968년 12월 27일 착수한 아폴로 8호 사령선과 미 해군 UDT-12 잠수부들",
+      "verified": true
+    },
+    "whyThisDaySky": "1968년 12월 27일 새벽, 하와이 남서쪽 태평양에 비가 내리는 가운데 달에서 돌아온 아폴로 8호가 바다에 내렸다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 04:51 (UTC−11)"
+  }
+]

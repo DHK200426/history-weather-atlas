@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-independence-club-dissolved-1898",
+    "slug": "independence-club-dissolved-1898",
+    "mmdd": "12-25",
+    "year": 1898,
+    "solar_year": 1898,
+    "display_date": "1898년 12월 25일 (음력 11월 13일)",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 고종 35년(1898) 음력 11월 13일이며, 그레고리력(양력)으로 환산하면 1898년 12월 25일입니다.",
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "독립협회·만민공동회 강제 해산 — 눈 내린 한양의 칙어",
+    "one_liner": "음력 11월 13일, 한양에 눈이 내린 날 황제의 칙어가 독립협회와 만민공동회를 불법화하고 해산시켰습니다.",
+    "location": {
+      "name": "한양 종로 일대 (서울)",
+      "country": "대한제국(한성)",
+      "lat": 37.57,
+      "lng": 126.985
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "승정원일기 당일 한양 기록 (기온 계측 수치 없음)",
+      "raw_text": "向日之雪, 頗有助於兩麥",
+      "hanja_seal": "雪",
+      "source_name": "국사편찬위원회 승정원일기 (고종 35년 음력 11월 13일)",
+      "source_url": "https://sjw.history.go.kr/id/SJW-K35110130-00500"
+    },
+    "editorial": {
+      "summary": "1898년 12월 25일(음력 11월 13일), 계엄 상태의 한양에서 고종의 칙어가 내려져 독립협회와 만민공동회가 불법 단체로 규정되고 강제 해산되었습니다. 칙어는 만민공동회의 11개 죄목을 열거하며 협회를 해체하라고 명했습니다.",
+      "weather_context": "승정원일기 고종 35년 음력 11월 13일 기사에는 고종이 능을 살피고 돌아온 신하에게 '지난번 내린 눈이 두 가지 보리(兩麥)에 꽤 도움이 되느냐'고 묻고, 신하가 '지난날의 눈이 두 가지 보리에 꽤 도움이 된다고 합니다'고 아뢰는 대목이 전합니다. 기온 계측 기록이 없는 사료 날씨입니다.",
+      "significance": "개화파의 대표적 자강 운동이던 독립협회와 만민공동회가 칙어와 무력으로 해산된 사건으로, 대한제국 초기 정치 갈등의 전환점이 되었습니다.",
+      "sources": [
+        {
+          "title": "우리역사넷 — 2) 독립협회·만민공동회의 강제 해산 (국사편찬위원회)",
+          "url": "https://contents.history.go.kr/front/nh/view.do?levelId=nh_041_0060_0020_0020"
+        },
+        {
+          "title": "국사편찬위원회 승정원일기 — 고종 35년 음력 11월 13일",
+          "url": "https://sjw.history.go.kr/id/SJW-K35110130-00500"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "korean-empire",
+      "independence-club",
+      "seungjeongwon-ilgi",
+      "snow",
+      "hanyang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "음력 11월 13일, 승정원일기에 한양에 내린 눈이 보리에 도움이 된다고 적힌 날 독립협회와 만민공동회가 강제 해산됐다."
+  },
+  {
+    "id": "world-washington-crossing-delaware-1776",
+    "slug": "washington-crossing-delaware-1776",
+    "mmdd": "12-25",
+    "year": 1776,
+    "solar_year": 1776,
+    "display_date": "1776년 12월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "워싱턴의 델라웨어강 도하 — 진눈깨비 속 기습",
+    "one_liner": "크리스마스 저녁 진눈깨비가 눈으로 바뀌며 강물에 유빙이 떠밀려오는 가운데, 워싱턴 군이 델라웨어강을 건넜습니다.",
+    "location": {
+      "name": "미국 델라웨어강 워싱턴 크로싱 (펜실베이니아)",
+      "country": "미국",
+      "lat": 40.3,
+      "lng": -74.8733
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "snow",
+      "label": "진눈깨비·눈",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "역사 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "As the evening progressed, the weather became progressively worse, turning from drizzle to rain and then to sleet and snow. \"It blew a hurricane,\" one soldier recalled.",
+      "hanja_seal": "雪",
+      "source_name": "역사 기록 (Wikipedia — George Washington's crossing of the Delaware River)",
+      "source_url": "https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River"
+    },
+    "editorial": {
+      "summary": "1776년 12월 25일 저녁, 조지 워싱턴의 대륙군이 뉴저지 트렌턴의 헤센 용병 부대를 기습하기 위해 델라웨어강을 건넜습니다. 도하는 자정을 넘겨 새벽 3시경에야 포병대까지 마쳐졌고, 다음 날 아침 트렌턴 전투에서 승리를 거두었습니다.",
+      "weather_context": "기록에 따르면 그 저녁 날씨는 이슬비에서 비, 다시 진눈깨비와 눈으로 변했고 '허리케인처럼 불었다'는 병사의 증언이 남아 있습니다. 강에 떠다니는 얼음과 눈보라로 도하는 큰 어려움을 겪었습니다.",
+      "significance": "열세였던 대륙군의 사기를 되살린 트렌턴 전투의 서막으로, 독립전쟁의 흐름을 바꾼 크리스마스 밤의 기습이었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — George Washington's crossing of the Delaware River (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "american-revolution",
+      "winter",
+      "snow",
+      "delaware",
+      "1776"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "크리스마스 저녁 이슬비가 진눈깨비와 눈으로 바뀌고 강에 유빙이 떠밀려온 밤, 워싱턴 군이 델라웨어강을 건넜다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 4시경 도하 시작"
+  },
+  {
+    "id": "world-jwst-launch-2021",
+    "slug": "jwst-launch-2021",
+    "mmdd": "12-25",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 12월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제임스 웹 우주망원경 발사 — 남미의 아침 하늘을 가르다",
+    "one_liner": "2021년 12월 25일, 아리안 5호가 남미 쿠루의 이른 아침 하늘을 가르며 제임스 웹 우주망원경을 궤도로 올려보냈습니다.",
+    "location": {
+      "name": "프랑스령 기니 쿠루 우주센터 (ELA-3)",
+      "country": "프랑스령 기니",
+      "lat": 5.236,
+      "lng": -52.768
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 24.7,
+      "temp_min_c": 23.7,
+      "temp_max_c": 26.3,
+      "precip_mm": 6.3,
+      "wind_kmh_max": 13.5,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.2360&longitude=-52.7680&start_date=2021-12-25&end_date=2021-12-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 12월 25일 12시 20분(UTC), 아리안 5호 로켓(VA256편)이 프랑스령 기니 쿠루 우주센터 ELA-3 발사대에서 제임스 웹 우주망원경을 지구 궤도 밖으로 올려보냈습니다. 웹 망원경은 이후 지구-태양 L2 지점을 향한 항해를 시작했습니다.",
+      "weather_context": "ERA5 재분석에 따르면 발사 당일 쿠루 일대는 비(WMO 61)가 내렸고 기온은 최저 23.7°C, 최고 26.3°C(일평균 24.7°C)였습니다. 강수량은 6.3mm, 최대 풍속은 13.5km/h였습니다.",
+      "significance": "허블 우주망원경의 뒤를 잇는 차세대 적외선 우주망원경으로, 우주 초기 은하와 외계행성 대기 연구의 새로운 장을 열었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — James Webb Space Telescope (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+        },
+        {
+          "title": "Wikipedia — Ariane flight VA256 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ariane_flight_VA256"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "jwst",
+      "rocket-launch",
+      "christmas",
+      "2021"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/James_Webb_Space_Telescope_Launch_%28NHQ202112250012%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/James_Webb_Space_Telescope_Launch_%28NHQ202112250012%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_(NHQ202112250012).jpg",
+      "title": "File:James Webb Space Telescope Launch (NHQ202112250012).jpg",
+      "dateLabel": "2021-12-25 09:20 (현지 시각, 확정)",
+      "credit": "Bill Ingalls / NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2021년 12월 25일 프랑스령 기니 쿠루에서 아리안 5호가 제임스 웹 우주망원경을 싣고 이륙하는 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "크리스마스 아침, 남미 쿠루에는 비가 내렸다. 그 빗줄기 아래 이른 아침 하늘을 가르며 제임스 웹 우주망원경이 떠올랐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 09:20 (현지 시각)"
+  }
+]

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "kr-seoul-snowstorm-2023",
+    "slug": "seoul-snowstorm-2023",
+    "mmdd": "12-30",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 12월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울 12.2cm 폭설 — 1981년 이후 12월 최다",
+    "one_liner": "2023년 12월 30일, 서울기상관측소 최심신적설이 12.2cm를 기록하며 1981년 이후 12월 최대 적설을 보였습니다.",
+    "location": {
+      "name": "서울기상관측소 (종로구 송월동)",
+      "country": "대한민국",
+      "lat": 37.5714,
+      "lng": 126.9658
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -0.8,
+      "temp_min_c": -3.9,
+      "temp_max_c": 1.2,
+      "precip_mm": 11.4,
+      "wind_kmh_max": 13.8,
+      "station_distance_km": 0.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5714&longitude=126.9658&start_date=2023-12-30&end_date=2023-12-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 12월 30일, 서해상에서 발달한 구름대의 유입으로 수도권과 강원, 충남 등에 눈이 내렸습니다. 서울기상관측소의 최심신적설은 12.2cm로, 1981년 12월 19일(18.3cm) 이후 12월 최심신적설로는 가장 많았고 겨울 전체로는 2010년 1월 4일(25.4cm) 이후 최고였습니다.",
+      "weather_context": "ERA5 재분석에서도 이날 서울 격자는 눈(WMO 75)이 내리고 최저 −3.9°C·최고 1.2°C, 강수량 11.4mm, 최대 풍속 13.8km/h로 나타났습니다. 오후에는 따뜻한 공기 유입으로 눈이 진눈깨비나 비로 바뀌었습니다.",
+      "significance": "1980년대 이후 서울의 12월 최대 적설 기록으로, 연말 해넘이와 새해 맞이에 영향을 준 도심 폭설이었습니다.",
+      "sources": [
+        {
+          "title": "연합뉴스 — 서울 1981년 이후 12월 최대 적설…올해 마지막날까지 눈·비 (2023-12-30)",
+          "url": "https://www.yna.co.kr/view/AKR20231230038000530"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "heavy-snow",
+      "winter",
+      "seoul",
+      "2023"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2023년 12월 30일, 서울에 12.2cm의 눈이 쌓였다. 1981년 이후 12월에 가장 많이 내린 눈이었다."
+  },
+  {
+    "id": "world-bose-port-blair-flag-1943",
+    "slug": "bose-port-blair-flag-1943",
+    "mmdd": "12-30",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 12월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보스, 포트블레어에서 인도 국기를 올리다",
+    "one_liner": "1943년 12월 30일, 수바스 찬드라 보스가 일본 점령하의 안다만 제도 포트블레어에서 인도 국기를 게양했습니다.",
+    "location": {
+      "name": "인도 안다만 제도 포트블레어 (네타지 스타디움 일대)",
+      "country": "인도(안다만니코바르 제도)",
+      "lat": 11.6694,
+      "lng": 92.7461
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 26.3,
+      "temp_min_c": 25.9,
+      "temp_max_c": 26.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.6,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.6694&longitude=92.7461&start_date=1943-12-30&end_date=1943-12-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 12월 29일 포트블레어에 도착한 아자드 힌드 임시정부 수반 수바스 찬드라 보스는 이튿날인 12월 30일 포트블레어의 집회장에서 인도 국기를 게양하고 연설했습니다. 안다만니코바르 제도는 영국령 인도에서 처음으로 '해방된 인도 영토'로 선포됐습니다.",
+      "weather_context": "ERA5 재분석에 따르면 이날 포트블레어 격자는 구름 조금(WMO 1)에 최저 25.9°C·최고 26.7°C, 강수량 0.0mm, 최대 풍속 24.6km/h로 적도권의 따뜻하고 습한 날씨였습니다.",
+      "significance": "제2차 세계대전 중 인도 독립운동 진영이 인도 영토에서 국기를 게양한 상징적 사건으로, 안다만 제도는 이를 기려 12월 30일에 기념식을 이어가고 있습니다.",
+      "sources": [
+        {
+          "title": "Andaman & Nicobar Administration — Directorate of Art and Culture (30th December Memorial)",
+          "url": "https://artculture.andamannicobar.gov.in/heritagestructure"
+        },
+        {
+          "title": "The News Minute — Netaji and hoisting of tricolour in the Andamans (2018-12-31)",
+          "url": "https://www.thenewsminute.com/news/netaji-and-hoisting-tricolour-andamans-what-really-happened-1943-94277"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-ii",
+      "india",
+      "azad-hind",
+      "flag-hoisting",
+      "1943"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1943년 12월 30일, 포트블레어는 구름 조금 낀 따뜻한 하늘 아래였다. 그 하늘 아래에서 수바스 찬드라 보스가 인도 국기를 올렸다."
+  },
+  {
+    "id": "world-samoa-skips-day-2011",
+    "slug": "samoa-skips-day-2011",
+    "mmdd": "12-30",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 12월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사모아, 12월 30일을 통째로 건너뛰다",
+    "one_liner": "2011년 12월 30일, 사모아는 날짜 변경선을 넘어 이 날을 건너뛰고 목요일에서 곧바로 토요일로 넘어갔습니다.",
+    "location": {
+      "name": "사모아 아피아",
+      "country": "사모아",
+      "lat": -13.8333,
+      "lng": -171.7667
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.3,
+      "temp_min_c": 25.6,
+      "temp_max_c": 29.8,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 7.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.8333&longitude=-171.7667&start_date=2011-12-30&end_date=2011-12-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 12월 30일, 사모아는 국제날짜변경선을 넘어 서쪽(UTC+13)으로 시간대를 옮기며 이 날을 통째로 건너뛰었습니다. 목요일인 12월 29일이 끝나자 곧바로 토요일인 12월 31일이 시작됐고, 호주·뉴질랜드와 같은 날짜를 쓰게 되었습니다.",
+      "weather_context": "ERA5 재분석에서 이날 아피아 격자는 이슬비(WMO 51), 최저 25.6°C·최고 29.8°C, 강수량 1.4mm, 최대 풍속 10.7km/h로 나타났습니다. 사모아 현지에서 건너뛴 날짜이므로 참고값으로만 읽어야 합니다.",
+      "significance": "국가 전체가 달력에서 하루를 건너뛴 드문 사례로, 날짜 변경선이 국가의 일상과 경제에 어떤 의미인지 보여준 결정이었습니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Time in Samoa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Time_in_Samoa"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "samoa",
+      "date-line",
+      "time-zone",
+      "2011"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2011년 12월 30일은 사모아의 달력에 없었다. 태평양 날짜 변경선을 넘은 사모아는 목요일 밤에서 곧장 토요일 새벽으로 건너뛰었다."
+  }
+]
