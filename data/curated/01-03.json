@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-dutch-storm-surge-gates-2018",
+    "slug": "dutch-storm-surge-gates-2018",
+    "mmdd": "01-03",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 1월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "네덜란드 방조제 다섯 곳이 동시에 닫힌 날",
+    "one_liner": "2018년 1월 3일, 겨울 폭풍 '엘리너'가 북해를 강타하자 네덜란드의 대형 방조제 다섯 곳이 사상 처음으로 함께 닫혔습니다.",
+    "location": {
+      "name": "네덜란드 마슬란트 방조제 (로테르담 항 입구)",
+      "country": "네덜란드",
+      "lat": 51.955,
+      "lng": 4.12
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 8.6,
+      "temp_min_c": 7.7,
+      "temp_max_c": 10.6,
+      "precip_mm": 9.9,
+      "wind_kmh_max": 56.6,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.9550&longitude=4.1200&start_date=2018-01-03&end_date=2018-01-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 1월 3일, 겨울 폭풍 '엘리너'가 북해 연안을 강타했다. 네덜란드 수자원청은 마슬란트케이링과 하르텔케이링, 오스터르스헬더케이링, 홀란드세에이설케이링, 람스폴케이링 등 대형 방조제 다섯 곳을 모두 닫았는데, 다섯 곳이 동시에 닫힌 것은 처음이었다.",
+      "weather_context": "ERA5 재분석에서 이날 네덜란드 마슬란트 방조제 격자는 비(WMO 63)에 최저 7.7°C·최고 10.6°C(일평균 8.6°C)였고, 강수량 9.9mm, 최대 풍속 56.6km/h였습니다. 폭풍이 부른 해일이 북해에서 밀려들자, 1953년 참사를 거울삼아 지은 방조제들이 일제히 닫혔다.",
+      "significance": "1953년 북해 홍수 이후 지은 델타제 방조제 체계가 처음으로 총력 가동된 날.",
+      "sources": [
+        {
+          "title": "Rijkswaterstaat — Hollandsche IJsselkering (네덜란드 수자원청)",
+          "url": "https://www.rijkswaterstaat.nl/over-ons/onze-organisatie/onze-historie/onze-monumenten/hollandsche-ijsselkering"
+        },
+        {
+          "title": "DutchNews.nl — The Netherlands closes all five storm surge barriers (2018-01-03)",
+          "url": "https://www.dutchnews.nl/2018/01/the-netherlands-closes-all-five-storm-surge-barriers-as-winds-reach-up-to-110kph/"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "windstorm",
+      "netherlands",
+      "storm-surge",
+      "2018",
+      "storm-eleanor"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Maeslantkering_closed.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Maeslantkering_closed.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Maeslantkering_closed.jpg",
+      "title": "File:Maeslantkering closed.jpg",
+      "dateLabel": "촬영일 미상",
+      "credit": "World66 / Wikimedia Commons",
+      "license": "CC BY-SA 1.0",
+      "captionKo": "닫힌 마슬란트 방조제 (로테르담 항 입구)",
+      "verified": false
+    },
+    "whyThisDaySky": "2018년 1월 3일, 폭풍 '엘리너'가 북해에서 밀려오자 네덜란드 방조제 다섯 곳이 사상 처음으로 함께 닫혔다."
+  },
+  {
+    "id": "world-january-1913-atlantic-storm",
+    "slug": "january-1913-atlantic-storm",
+    "mmdd": "01-03",
+    "year": 1913,
+    "solar_year": 1913,
+    "display_date": "1913년 1월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1913년 1월 동부 해안 폭풍 — 955hPa의 기록",
+    "one_liner": "1913년 1월 3일, 비열대성 저기압이 미국 동부 해안을 강타하며 대륙 비열대성 저기압 최저 기압 기록(955hPa)을 세웠습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 8.5,
+      "temp_min_c": 3.9,
+      "temp_max_c": 13.2,
+      "precip_mm": 19.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1913_TMIN_2m.nc?var=tmin&latitude=42.3600&longitude=288.9400&time_start=1913-01-03T00:00:00Z&time_end=1913-01-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1913년 1월 3일, 강력한 온대 저기압이 미국 동부 해안을 강타했다. 중심 기압은 955hPa까지 떨어져 미국 대륙의 비열대성 저기압 최저 기압 기록이 됐고, 강풍과 폭설로 뉴잉글랜드 일대에 큰 피해가 났다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠주 보스턴 격자는 최저 3.9°C·최고 13.2°C, 강수량 19.2mm의 강한 비 날씨로 재분석됩니다. 기압계의 눈금이 955hPa까지 내려앉은 날, 겨울 폭풍이 미국 동부 해안을 짓눌렀다.",
+      "significance": "미국 기상 관측 사상 가장 낮은 비열대성 저기압 중심 기압 기록으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 1913 Atlantic coast storm (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/January_1913_Atlantic_coast_storm"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "winter-storm",
+      "low-pressure",
+      "new-england",
+      "1913",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1913년 1월 3일, 미국 동부 해안의 기압계가 955hPa까지 떨어졌다. 겨울 폭풍이 하늘을 짓누른 날이었다."
+  },
+  {
+    "id": "world-mars-polar-lander-1999",
+    "slug": "mars-polar-lander-1999",
+    "mmdd": "01-03",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 1월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스 폴라 랜더 발사 — 화성 남극의 얼음을 찾아",
+    "one_liner": "1999년 1월 3일, NASA의 마스 폴라 랜더가 케이프커내버럴에서 화성 남극 착륙을 향해 발사됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 20.2,
+      "temp_min_c": 13.3,
+      "temp_max_c": 22.5,
+      "precip_mm": 3.9,
+      "wind_kmh_max": 33.6,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1999-01-03&end_date=1999-01-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 1월 3일, NASA의 마스 폴라 랜더와 딥 스페이스 2호가 델타 II 로켓으로 케이프커내버럴에서 발사됐다. 화성 남극의 얼음층을 파고들어 물과 기후 흔적을 찾으려 했으나, 그해 12월 착륙 직후 교신이 끊겼다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 55)에 최저 13.3°C·최고 22.5°C(일평균 20.2°C)였고, 강수량 3.9mm, 최대 풍속 33.6km/h였습니다. 플로리다의 겨울 하늘을 델타 II 로켓이 가르며, 화성 남극의 얼음을 향한 항해가 시작됐다.",
+      "significance": "화성 극지의 얼음과 기후를 직접 조사하려 한 첫 착륙선 시도 중 하나.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars Polar Lander (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_Polar_Lander"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "mars",
+      "nasa",
+      "1999",
+      "cape-canaveral"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Delta_II_7425_launches_with_Mars_Polar_Lander_%28KSC-99PC-7%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Delta_II_7425_launches_with_Mars_Polar_Lander_%28KSC-99PC-7%29.jpg/1280px-Delta_II_7425_launches_with_Mars_Polar_Lander_%28KSC-99PC-7%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Delta_II_7425_launches_with_Mars_Polar_Lander_(KSC-99PC-7).jpg",
+      "title": "File:Delta II 7425 launches with Mars Polar Lander (KSC-99PC-7).jpg",
+      "dateLabel": "1999-01-03 (확정)",
+      "credit": "NASA/KSC / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1999년 1월 3일, 흐린 하늘로 솟아오르는 델타 II 로켓과 마스 폴라 랜더",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 1월 3일, 케이프커내버럴의 겨울 하늘을 델타 II 로켓이 가르며 화성 남극으로 향했다."
+  }
+]

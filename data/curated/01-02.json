@@ -1,0 +1,201 @@
+[
+  {
+    "id": "world-luna-1-1959",
+    "slug": "luna-1-1959",
+    "mmdd": "01-02",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 1월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루나 1호 발사 — 달 근처에 닿은 첫 우주선",
+    "one_liner": "1959년 1월 2일, 소련의 루나 1호가 바이코누르에서 발사돼 달 근처에 도달한 최초의 우주선이 됐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -10.8,
+      "temp_min_c": -12.0,
+      "temp_max_c": -10.1,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 21.5,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1959-01-02&end_date=1959-01-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 1월 2일, 소련의 루나 1호가 바이코누르에서 발사됐다. 당초 달 표면 충돌을 노렸으나 궤도 오차로 달을 5,995km 거리에서 스쳐 지나갔고, 인류 최초로 달 근처에 도달해 태양 궤도를 도는 인공물이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 눈(WMO 71)에 최저 -12.0°C·최고 -10.1°C(일평균 -10.8°C)였고, 강수량 1.1mm, 최대 풍속 21.5km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 솟아올라, 인류는 처음으로 달의 곁에 닿았다.",
+      "significance": "달 근처에 도달한 최초의 우주선이자 최초로 태양 궤도에 오른 우주선.",
+      "sources": [
+        {
+          "title": "Wikipedia — Luna 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Luna_1"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "space",
+      "moon",
+      "soviet",
+      "1959",
+      "baikonur"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1959년 1월 2일, 바이코누르의 한겨울 하늘을 뚫고 루나 1호가 달을 향해 떠올랐다."
+  },
+  {
+    "id": "world-gale-january-1976",
+    "slug": "gale-january-1976",
+    "mmdd": "01-02",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 1월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1976년 1월 대풍랑 '카펠라' — 북해 연안을 덮친 겨울 폭풍",
+    "one_liner": "1976년 1월 2일부터 사흘간 서유럽을 강타한 겨울 폭풍이 북해 연안을 뒤덮어 벨기에 저지대가 물에 잠겼습니다.",
+    "location": {
+      "name": "영국 스코틀랜드 로더힐스",
+      "country": "영국",
+      "lat": 55.4,
+      "lng": -3.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": 0.5,
+      "temp_min_c": -4.1,
+      "temp_max_c": 7.4,
+      "precip_mm": 11.7,
+      "wind_kmh_max": 46.2,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.4000&longitude=-3.7000&start_date=1976-01-02&end_date=1976-01-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 1월 2일부터 5일까지 서유럽과 중부 유럽을 강타한 겨울 폭풍 '카펠라'는 스코틀랜드 남부에서 강한 돌풍을 기록하고 북해 남부에 폭풍 해일을 일으켰다. 해일이 연안 방조제를 넘어 벨기에 뤼스브뤼크를 비롯한 저지대를 침수시켰다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 스코틀랜드 로더힐스 격자는 눈(WMO 75)에 최저 -4.1°C·최고 7.4°C(일평균 0.5°C)였고, 강수량 11.7mm, 최대 풍속 46.2km/h였습니다. 북해 남부의 하늘이 폭풍에 짙게 흐려지며 바닷물이 연안 방조제를 넘어왔다.",
+      "significance": "북해 연안의 홍수 방어와 해일 경보 체계를 다시 점검하게 한 겨울 폭풍.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gale of January 1976 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gale_of_January_1976"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "windstorm",
+      "north-sea",
+      "storm-surge",
+      "1976",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1976년 1월 2일, 북해 남부에 겨울 폭풍이 불어닥쳤다. 밀려든 바닷물이 연안 방조제를 넘어 저지대를 삼켰다."
+  },
+  {
+    "id": "world-alemanni-frozen-rhine-366",
+    "slug": "alemanni-frozen-rhine-366",
+    "mmdd": "01-02",
+    "year": 366,
+    "solar_year": 366,
+    "display_date": "366년 1월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-ancient",
+    "region": "world",
+    "scope": "global",
+    "title": "얼어붙은 라인강을 건넌 알레만니족",
+    "one_liner": "366년 1월 2일, 알레만니족이 얼어붙은 라인강을 대거 건너 로마 제국의 갈리아로 침입했습니다.",
+    "location": {
+      "name": "라인강 중류 (마인츠 부근)",
+      "country": "로마 제국",
+      "lat": 50.0,
+      "lng": 8.27
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "혹한",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "고대 사료의 정성 기록 (계측 수치 없음)",
+      "raw_text": "The Alemanni cross the frozen Rhine in large numbers, invading the Roman Empire.",
+      "hanja_seal": "氷",
+      "source_name": "역사 기록 (Wikipedia — January 2, On this day)",
+      "source_url": "https://en.wikipedia.org/wiki/January_2"
+    },
+    "editorial": {
+      "summary": "366년 1월 2일, 라인강이 얼어붙자 알레만니족이 강을 대거 건너 로마 제국의 갈리아로 침입했다. 로마군은 샬롱 부근에서 이들을 맞아 싸웠고, 이듬해 황제 발렌티니아누스 1세가 라인 방면으로 반격에 나섰다.",
+      "weather_context": "혹한이 라인강을 얼려붙여, 국경을 지키던 강물이 사람과 말이 걸어 건널 수 있는 얼음길로 바뀌었습니다.",
+      "significance": "겨울 혹한이 라인강의 천연 방어선을 무력화시켜 로마 변경의 방어 구도를 흔든 사건.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 2 (On this day)",
+          "url": "https://en.wikipedia.org/wiki/January_2"
+        },
+        {
+          "title": "Wikipedia — Alemanni (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Alemanni"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "roman-empire",
+      "alemannic",
+      "rhine",
+      "frozen-river",
+      "366"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "366년 1월 2일, 라인강이 얼어붙었다. 로마의 국경을 지키던 강이 얼음길이 되자 알레만니족이 그 위를 걸어 제국 안으로 들어왔다."
+  }
+]

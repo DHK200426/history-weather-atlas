@@ -1,0 +1,212 @@
+[
+  {
+    "id": "world-scott-south-pole-1912",
+    "slug": "scott-south-pole-1912",
+    "mmdd": "01-17",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 1월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스콧의 남극점 — 두 번째로 도착한 다섯 사람",
+    "one_liner": "1912년 1월 17일, 로버트 스콧의 원정대가 남극점에 도착했지만 한 달 전 아문센이 남긴 텐트와 국기를 발견했습니다.",
+    "location": {
+      "name": "남극점",
+      "country": "남극",
+      "lat": -89.95,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "overcast",
+      "label": "흐림·강풍·혹한",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "탐험대 일기 기반 정성 기록 (기온·풍속은 일기에 적힌 관측값이며 재분석 수치 아님)",
+      "raw_text": "Then the weather overcast … add to our disappointment a head wind 4 to 5, with a temperature -22°, and companions labouring on with cold feet and hands … the wind is blowing hard, T. -21°",
+      "hanja_seal": "寒",
+      "source_name": "로버트 팰컨 스콧의 일기 (1912년 1월 17일, Scott Polar Research Institute)",
+      "source_url": "https://www.spri.cam.ac.uk/museum/diaries/scottslastexpedition/1912/01/17/wednesday-january-17th-1912/"
+    },
+    "editorial": {
+      "summary": "1912년 1월 17일, 로버트 팰컨 스콧과 대원 4명이 남극점에 도달했다. 그러나 그곳에는 한 달 전 아문센 일행이 남긴 텐트와 노르웨이 국기가 있었고, 실망한 스콧 일행은 귀환길에 혹한과 식량 부족으로 전원 숨졌다.",
+      "weather_context": "스콧은 일기에 '날씨가 흐려졌다', '맞바람 속에 영하 22도', '바람이 세게 분다'고 적었습니다. 하늘은 흐리고 바람은 그들의 얼굴을 향해 불었습니다.",
+      "significance": "남극점을 향한 영국과 노르웨이의 경쟁을 마무리한 비극적 도착으로, 극지 탐험사의 상징적 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Terra Nova Expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Terra_Nova_Expedition"
+        },
+        {
+          "title": "Scott Polar Research Institute — Scott's Last Expedition, 1912년 1월 17일 일기",
+          "url": "https://www.spri.cam.ac.uk/museum/diaries/scottslastexpedition/1912/01/17/wednesday-january-17th-1912/"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "scott",
+      "south-pole",
+      "1912",
+      "terra-nova"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1912년 1월 17일, 스콧 일행은 남극점의 하늘 아래에 섰다. 그곳에는 이미 다른 이의 발자국이 남아 있었다."
+  },
+  {
+    "id": "world-battle-monte-cassino-1944",
+    "slug": "battle-monte-cassino-1944",
+    "mmdd": "01-17",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 1월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "몬테카시노 첫 공격 — 진창과 비의 겨울 산",
+    "one_liner": "1944년 1월 17일, 연합군이 이탈리아 몬테카시노를 향해 첫 공격을 시작했지만 겨울 비와 진창에 막혔습니다.",
+    "location": {
+      "name": "이탈리아 몬테카시노",
+      "country": "이탈리아",
+      "lat": 41.49,
+      "lng": 13.83
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 4.3,
+      "temp_min_c": 0.4,
+      "temp_max_c": 9.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.4900&longitude=13.8300&start_date=1944-01-17&end_date=1944-01-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 1월 17일, 연합군이 이탈리아 몬테카시노 수도원이 내려다보는 구스타브 방어선을 향해 첫 공격을 시작했다. 겨우내 이어진 비와 눈 녹은 물로 진창이 된 산악 지형에서 공격은 번번이 막혔고, 이 요충지를 둘러싼 전투는 5월까지 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 몬테카시노 격자는 구름 조금(WMO 2)에 최저 0.4°C·최고 9.9°C(일평균 4.3°C)였고, 강수량 0.0mm, 최대 풍속 8.7km/h였습니다. 몬테카시노의 겨울 산은 비와 진창에 젖어 있었다. 그 진창 속에서 연합군의 첫 공격이 시작됐다.",
+      "significance": "이탈리아 전선의 최대 난관이었던 몬테카시노 전투의 시작으로, 네 차례 공격 끝에 5월에야 돌파됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Monte Cassino (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-2",
+      "italy",
+      "monte-cassino",
+      "1944",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_ruins_of_Cassino%2C_May_1944-_a_wrecked_Sherman_tank_and_Bailey_bridge_in_the_foreground%2C_with_Monastery_Ridge_and_Castle_Hill_in_the_background._TR1799.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/The_ruins_of_Cassino%2C_May_1944-_a_wrecked_Sherman_tank_and_Bailey_bridge_in_the_foreground%2C_with_Monastery_Ridge_and_Castle_Hill_in_the_background._TR1799.jpg/1280px-The_ruins_of_Cassino%2C_May_1944-_a_wrecked_Sherman_tank_and_Bailey_bridge_in_the_foreground%2C_with_Monastery_Ridge_and_Castle_Hill_in_the_background._TR1799.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_ruins_of_Cassino,_May_1944-_a_wrecked_Sherman_tank_and_Bailey_bridge_in_the_foreground,_with_Monastery_Ridge_and_Castle_Hill_in_the_background._TR1799.jpg",
+      "title": "File:The ruins of Cassino, May 1944- a wrecked Sherman tank and Bailey bridge in the foreground, with Monastery Ridge and Castle Hill in the background. TR1799.jpg",
+      "dateLabel": "1944-05-18 (확정)",
+      "credit": "Tanner, War Office official photographer / Imperial War Museums / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 5월, 몬테카시노 폐허와 파괴된 셔먼 전차 (전투 종료 후 촬영)",
+      "verified": false
+    },
+    "whyThisDaySky": "1944년 1월 17일, 몬테카시노의 겨울 산은 비와 진창에 젖어 있었다. 그 진창 속에서 연합군의 첫 공격이 시작됐다."
+  },
+  {
+    "id": "world-cook-antarctic-circle-1773",
+    "slug": "cook-antarctic-circle-1773",
+    "mmdd": "01-17",
+    "year": 1773,
+    "solar_year": 1773,
+    "display_date": "1773년 1월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쿡의 남극권 횡단 — 얼음밖에 보이지 않던 남쪽 하늘",
+    "one_liner": "1773년 1월 17일, 제임스 쿡의 레졸루션호가 인류 최초로 남극권을 넘어 남쪽 바다로 들어갔습니다.",
+    "location": {
+      "name": "남극권 남위 66°36′ (남극해)",
+      "country": "남극해",
+      "lat": -66.61,
+      "lng": 39.58
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "혹한·빙해",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "항해 일지 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "On 17 January 1773, just before noon, he became the first to cross the Antarctic Circle … From the masthead I could see nothing to the Southward but Ice",
+      "hanja_seal": "氷",
+      "source_name": "역사 기록 (Wikipedia — Second voyage of James Cook, 쿡의 일지 인용)",
+      "source_url": "https://en.wikipedia.org/wiki/Second_voyage_of_James_Cook"
+    },
+    "editorial": {
+      "summary": "1773년 1월 17일 정오 직전, 제임스 쿡의 레졸루션호가 남위 66도 36분에서 남극권을 처음으로 넘었다. 쿡은 돛대 위에서 남쪽으로 얼음밖에 보이지 않는다고 일지에 적었고, 이 항해로 남방 대륙에 대한 오랜 상상이 흔들리기 시작했다.",
+      "weather_context": "짙은 안개와 눈, 그리고 얼음이 앞을 가로막는 가운데, 쿡은 돛대 위에서 남쪽에 얼음밖에 보이지 않는다고 기록했습니다.",
+      "significance": "인류 최초의 남극권 횡단으로, 남방 대륙 '테라 아우스트랄리스'의 실체를 밝히는 항해의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Second voyage of James Cook (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Second_voyage_of_James_Cook"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "age-of-discovery",
+      "cook",
+      "antarctic-circle",
+      "1773",
+      "ice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1773년 1월 17일, 쿡의 배가 처음으로 남극권을 넘었다. 돛대 위에서 본 남쪽 하늘 아래에는 끝없는 얼음만 펼쳐져 있었다."
+  }
+]

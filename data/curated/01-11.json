@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-karluk-crushed-1914",
+    "slug": "karluk-crushed-1914",
+    "mmdd": "01-11",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 1월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "칼룩호 빙해에 부서지다 — 추크치해의 겨울",
+    "one_liner": "1914년 1월 11일, 캐나다 북극 원정대의 기함 칼룩호가 추크치해의 유빙에 눌려 부서지고 침몰했습니다.",
+    "location": {
+      "name": "추크치해 (헤럴드섬 북동쪽, 북위 72°)",
+      "country": "북극해",
+      "lat": 72.18,
+      "lng": -174.6
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -27.4,
+      "temp_min_c": -28.5,
+      "temp_max_c": -26.4,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=72.1800&longitude=185.4000&time_start=1914-01-11T00:00:00Z&time_end=1914-01-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 1월 11일 오후 4시, 캐나다 북극 원정대의 기함 칼룩호가 북위 72°, 서경 174°의 추크치해에서 얼음에 눌려 침몰했다. 선원과 대원, 이누이트 사냥꾼 25명은 얼음 위로 옮겨 탔으나, 이후 랭글섬으로 향하던 중 11명이 목숨을 잃었다.",
+      "weather_context": "20CRv3 재분석에서 이날 추크치해 격자는 최저 -28.5°C·최고 -26.4°C, 강수량 0.9mm의 쌀쌀함 날씨로 재분석됩니다. 해가 지지 않는 겨울의 희미한 빛 아래, 바다는 얼음으로 굳어 배를 감싸고 조여 왔다.",
+      "significance": "북극 탐험사에 남은 대표적 빙해 조난으로, 극지 항해의 위험을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Karluk (ship) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Karluk_(ship)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "arctic",
+      "karluk",
+      "sea-ice",
+      "1914",
+      "shipwreck"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/FMIB_41197_Karluk_Survivors_on_Board_the_Bear_-_Munro%2C_Hadley%2C_Captain_Bartlett%2C_Keruk%2C_McKinlay%2C_Chafe%2C_Williams%2C_Williamson%2C_Helen.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/FMIB_41197_Karluk_Survivors_on_Board_the_Bear_-_Munro%2C_Hadley%2C_Captain_Bartlett%2C_Keruk%2C_McKinlay%2C_Chafe%2C_Williams%2C_Williamson%2C_Helen.jpeg/1280px-FMIB_41197_Karluk_Survivors_on_Board_the_Bear_-_Munro%2C_Hadley%2C_Captain_Bartlett%2C_Keruk%2C_McKinlay%2C_Chafe%2C_Williams%2C_Williamson%2C_Helen.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMIB_41197_Karluk_Survivors_on_Board_the_Bear_-_Munro,_Hadley,_Captain_Bartlett,_Keruk,_McKinlay,_Chafe,_Williams,_Williamson,_Helen.jpeg",
+      "title": "File:FMIB 41197 Karluk Survivors on Board the Bear - Munro, Hadley, Captain Bartlett, Keruk, McKinlay, Chafe, Williams, Williamson, Helen.jpeg",
+      "dateLabel": "1914년 (확정)",
+      "credit": "Lomen Bros. / Robert A. Bartlett, Last Voyage of the Karluk / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년, 칼룩호 생존자들이 구조선 베어호 갑판에 모인 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 1월 11일, 추크치해의 얼음이 캐나다 원정대의 배 칼룩호를 감싸고 부수었다. 배는 겨울 바다에 잠겼다."
+  },
+  {
+    "id": "world-earhart-hawaii-california-1935",
+    "slug": "earhart-hawaii-california-1935",
+    "mmdd": "01-11",
+    "year": 1935,
+    "solar_year": 1935,
+    "display_date": "1935년 1월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에어하트의 하와이–캘리포니아 단독 비행",
+    "one_liner": "1935년 1월 11일, 아멜리아 에어하트가 하와이에서 캘리포니아까지 태평양을 홀로 날아 최초의 단독 횡단 기록을 세웠습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 오클랜드",
+      "country": "미국",
+      "lat": 37.72,
+      "lng": -122.22
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 10.8,
+      "temp_min_c": 9.5,
+      "temp_max_c": 12.2,
+      "precip_mm": 2.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1935_TMIN_2m.nc?var=tmin&latitude=37.7200&longitude=237.7800&time_start=1935-01-11T00:00:00Z&time_end=1935-01-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1935년 1월 11일, 아멜리아 에어하트가 하와이 휠러 필드에서 출발해 약 18시간 만에 캘리포니아 오클랜드에 도착했다. 하와이와 미국 본토 사이를 단독으로 처음 횡단한 비행이었고, 태평양 횡단 가능성을 넓혔다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 오클랜드 격자는 최저 9.5°C·최고 12.2°C, 강수량 2.1mm의 비 날씨로 재분석됩니다. 태평양 상공의 긴 하늘을 홀로 가른 에어하트가 캘리포니아 오클랜드의 비행장에 내렸다.",
+      "significance": "하와이–미국 본토 간 최초의 단독 비행으로, 이후 태평양 횡단 항공로의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amelia Earhart (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "aviation",
+      "amelia-earhart",
+      "pacific",
+      "1935",
+      "solo-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Amelia_Earhart_-_GPN-2002-000211.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Amelia_Earhart_-_GPN-2002-000211.jpg/1280px-Amelia_Earhart_-_GPN-2002-000211.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_-_GPN-2002-000211.jpg",
+      "title": "File:Amelia Earhart - GPN-2002-000211.jpg",
+      "dateLabel": "1930년대 (추정)",
+      "credit": "Smithsonian Institution / NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "록히드 일렉트라 앞의 아멜리아 에어하트",
+      "verified": false
+    },
+    "whyThisDaySky": "1935년 1월 11일, 태평양 상공의 하늘을 홀로 가른 에어하트가 캘리포니아 오클랜드의 비행장에 내렸다."
+  },
+  {
+    "id": "world-sts-72-1996",
+    "slug": "sts-72-1996",
+    "mmdd": "01-11",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 1월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-72 발사 — 우주왕복선 엔데버의 10번째 비행",
+    "one_liner": "1996년 1월 11일, 엔데버호가 케네디 우주센터에서 발사돼 일본의 우주실험 위성을 회수했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.4,
+      "temp_min_c": 10.4,
+      "temp_max_c": 18.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1996-01-11&end_date=1996-01-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 1월 11일, 우주왕복선 엔데버호가 STS-72 임무로 케네디 우주센터에서 발사됐다. 승무원 6명은 일본의 반환식 우주실험 위성 SFU를 회수하고 우주유영을 수행했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 10.4°C·최고 18.0°C(일평균 14.4°C)였고, 강수량 0.0mm, 최대 풍속 18.4km/h였습니다. 겨울 아침 케네디 우주센터의 하늘을 엔데버호가 가르며 떠올랐다.",
+      "significance": "우주왕복선의 74번째 임무이자 엔데버호의 10번째 비행.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-72 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-72"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "endeavour",
+      "sts-72",
+      "1996",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1996년 1월 11일, 케네디 우주센터의 겨울 하늘을 엔데버호가 가르며 떠올랐다."
+  }
+]

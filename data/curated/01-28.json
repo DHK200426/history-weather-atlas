@@ -1,0 +1,205 @@
+[
+  {
+    "id": "kr-seoul-snowstorm-1969",
+    "slug": "seoul-snowstorm-1969",
+    "mmdd": "01-28",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 1월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "1969년 서울 대설 — 하루 25.6cm, 당시 역대 최다",
+    "one_liner": "1969년 1월 28일, 서울에 하루 만에 25.6cm의 눈이 쌓여 1937년 관측 이래 최대 적설 기록을 세웠습니다.",
+    "location": {
+      "name": "서울 (서울기상관측소)",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.97
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -0.7,
+      "temp_min_c": -2.8,
+      "temp_max_c": 1.0,
+      "precip_mm": 28.4,
+      "wind_kmh_max": 19.9,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9700&start_date=1969-01-28&end_date=1969-01-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 1월 28일, 서울에 하루 만에 25.6cm의 눈이 쌓였다. 1937년 적설 관측 이래 최대 기록으로, 2010년 1월 4일 25.8cm가 나올 때까지 41년간 서울의 하루 최대 적설 기록으로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 격자는 눈(WMO 75)에 최저 -2.8°C·최고 1.0°C(일평균 -0.7°C)였고, 강수량 28.4mm, 최대 풍속 19.9km/h였습니다. 서울의 하늘에서 하루 종일 눈이 쏟아져 25.6cm가 쌓였다. 도시 전체가 흰 눈에 덮였다.",
+      "significance": "41년간 깨지지 않은 서울의 하루 최대 적설 기록으로, 한국 현대 기상 관측사의 대표적 대설 사례다.",
+      "sources": [
+        {
+          "title": "기상청 — 서울에 '대설'…하루 내린 양 1937년 관측 이후 최다 (2010-01-04)",
+          "url": "https://www.kma.go.kr/kma/news/photo.jsp?bid=focus&from=2025-11-28&mode=list&page=162&to=2026-02-28"
+        },
+        {
+          "title": "위키백과 — 서울기상관측소 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/서울기상관측소"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "snowstorm",
+      "seoul",
+      "1969",
+      "record",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1969년 1월 28일, 서울의 하늘에서 하루 종일 눈이 쏟아졌다. 25.6cm의 눈이 쌓여 도시가 하얗게 덮였다."
+  },
+  {
+    "id": "world-challenger-disaster-1986",
+    "slug": "challenger-disaster-1986",
+    "mmdd": "01-28",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 1월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "챌린저호 참사 — 영하의 아침, 하늘에서 부서지다",
+    "one_liner": "1986년 1월 28일, 우주왕복선 챌린저호가 발사 73초 만에 공중에서 부서져 탑승자 7명이 모두 숨졌습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.61,
+      "lng": -80.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 3.3,
+      "temp_min_c": -1.0,
+      "temp_max_c": 7.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 31.5,
+      "station_distance_km": 7.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6100&longitude=-80.6000&start_date=1986-01-28&end_date=1986-01-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 1월 28일, 우주왕복선 챌린저호가 발사 73초 만에 공중에서 부서져 탑승자 7명이 모두 숨졌다. 발사 당일 아침 기온은 영하권으로, 추위에 굳은 고무 고리(O링)가 연료 누출의 원인이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 맑음(WMO 0)에 최저 -1.0°C·최고 7.4°C(일평균 3.3°C)였고, 강수량 0.0mm, 최대 풍속 31.5km/h였습니다. 케이프커내버럴은 영하의 추위였다. 그 추운 하늘을 가르고 떠오른 챌린저호는 73초 만에 부서졌다.",
+      "significance": "우주왕복선 시대의 안전 문제를 드러낸 참사로, NASA의 발사 절차와 조직 문화가 크게 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Space Shuttle Challenger disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space-shuttle",
+      "challenger",
+      "1986",
+      "cape-canaveral",
+      "cold"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1986년 1월 28일 아침, 케이프커내버럴은 영하의 추위였다. 그 추운 하늘을 가르고 떠오른 챌린저호는 73초 만에 부서졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11:38 (현지 시각)"
+  },
+  {
+    "id": "world-knickerbocker-storm-1922",
+    "slug": "knickerbocker-storm-1922",
+    "mmdd": "01-28",
+    "year": 1922,
+    "solar_year": 1922,
+    "display_date": "1922년 1월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "니커보커 극장 지붕 붕괴 — 워싱턴 최대 적설의 밤",
+    "one_liner": "1922년 1월 28일 밤, 기록적 대설의 무게를 이기지 못한 워싱턴의 니커보커 극장 지붕이 무너져 98명이 숨졌습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -4.2,
+      "temp_min_c": -6.0,
+      "temp_max_c": -2.5,
+      "precip_mm": 17.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1922_TMIN_2m.nc?var=tmin&latitude=38.9000&longitude=282.9600&time_start=1922-01-28T00:00:00Z&time_end=1922-01-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1922년 1월 27~28일, 워싱턴 D.C.에 기록적인 대설이 내렸다. 28일 밤 9시경 눈의 무게를 이기지 못한 니커보커 극장 지붕이 무너져 관객 98명이 숨지고 133명이 다쳤고, 이 폭설은 '니커보커 스톰'이라 불리게 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 격자는 최저 -6.0°C·최고 -2.5°C, 강수량 17.8mm의 눈 · 추위 날씨로 재분석됩니다. 워싱턴의 지붕 위에 기록적인 눈이 쌓였다. 무게를 이기지 못한 극장 지붕이 무너져 내렸다.",
+      "significance": "워싱턴 D.C. 기록상 최대 적설 중 하나로, 도시 건축의 적설 하중 안전 문제를 일깨웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Knickerbocker storm (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Knickerbocker_storm"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "washington-dc",
+      "1922",
+      "snow",
+      "collapse"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1922년 1월 28일 새벽, 워싱턴의 지붕 위에 기록적인 눈이 쌓였다. 무게를 이기지 못한 극장 지붕이 무너져 내렸다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 9시경"
+  }
+]

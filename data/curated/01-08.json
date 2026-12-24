@@ -1,0 +1,208 @@
+[
+  {
+    "id": "kr-ibongchang-attack-1932",
+    "slug": "ibongchang-attack-1932",
+    "mmdd": "01-08",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 1월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "이봉창 의거 — 도쿄 사쿠라다몬의 수류탄",
+    "one_liner": "1932년 1월 8일, 이봉창이 도쿄 사쿠라다몬 부근에서 히로히토 일왕의 행렬에 수류탄을 던졌습니다.",
+    "location": {
+      "name": "일본 도쿄 사쿠라다몬",
+      "country": "일본",
+      "lat": 35.677,
+      "lng": 139.753
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 9.6,
+      "temp_min_c": 4.1,
+      "temp_max_c": 15.2,
+      "precip_mm": 3.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 30.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 30.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=35.6770&longitude=139.7530&time_start=1932-01-08T00:00:00Z&time_end=1932-01-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 1월 8일, 한인 독립운동가 이봉창(1900~1932)이 도쿄 사쿠라다몬 부근에서 히로히토 일왕의 행렬을 향해 수류탄을 던졌다. 수류탄은 왕의 차량 옆에서 터졌으나 왕은 다치지 않았고, 이봉창은 현장에서 체포되어 그해 순국했다.",
+      "weather_context": "20CRv3 재분석에서 이날 일본 도쿄 사쿠라다몬 격자는 최저 4.1°C·최고 15.2°C, 강수량 3.5mm의 비 날씨로 재분석됩니다. 한겨울 도쿄의 하늘 아래, 일왕의 행렬이 지나가는 길목에서 수류탄이 터졌다.",
+      "significance": "대한민국 임시정부 한인애국단 소속 이봉창의 의거로, 일제의 식민 통치에 정면으로 맞선 항일 무장투쟁의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 이봉창 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/이봉창"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korean-independence",
+      "ibongchang",
+      "tokyo",
+      "1932",
+      "hanin-aegukdan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1932년 1월 8일, 한겨울 도쿄의 하늘 아래 사쿠라다몬 길목에서 이봉창이 일왕의 행렬에 수류탄을 던졌다."
+  },
+  {
+    "id": "world-luna-21-1973",
+    "slug": "luna-21-1973",
+    "mmdd": "01-08",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 1월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루나 21호 발사 — 달에 내려간 루노호트 2호",
+    "one_liner": "1973년 1월 8일, 소련의 루나 21호가 바이코누르에서 발사돼 달에 루노호트 2호를 내려놓았습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -1.1,
+      "temp_min_c": -10.7,
+      "temp_max_c": 0.3,
+      "precip_mm": 6.6,
+      "wind_kmh_max": 50.6,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1973-01-08&end_date=1973-01-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 1월 8일, 소련의 루나 21호가 바이코누르에서 발사됐다. 1월 15일 달 앞면의 레몬티예르 분화구에 착륙해 달 탐사 로봇 루노호트 2호를 내려놓았고, 루노호트 2호는 4개월간 39km를 이동하며 달 표면을 탐사했다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 눈(WMO 73)에 최저 -10.7°C·최고 0.3°C(일평균 -1.1°C)였고, 강수량 6.6mm, 최대 풍속 50.6km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 떠올라, 달 위를 누비는 두 번째 바퀴 달린 탐사로봇을 실어 날랐다.",
+      "significance": "달 표면 탐사로봇 루노호트 2호를 실은 임무로, 루나 21호는 무인 달 착륙과 탐사 기술의 정점을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Luna 21 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Luna_21"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "space",
+      "moon",
+      "lunokhod",
+      "soviet",
+      "1973"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Luna_21.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Luna_21.jpg/1280px-Luna_21.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Luna_21.jpg",
+      "title": "File:Luna 21.jpg",
+      "dateLabel": "촬영일 미상",
+      "credit": "Paulocarmona / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "달 착륙선 루나 21호의 모형 (박물관 전시)",
+      "verified": false
+    },
+    "whyThisDaySky": "1973년 1월 8일, 바이코누르의 한겨울 하늘을 뚫고 루나 21호가 달을 향해 떠났다."
+  },
+  {
+    "id": "world-battle-new-orleans-1815",
+    "slug": "battle-new-orleans-1815",
+    "mmdd": "01-08",
+    "year": 1815,
+    "solar_year": 1815,
+    "display_date": "1815년 1월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴올리언스 전투 — 안개가 걷히자 드러난 영군",
+    "one_liner": "1815년 1월 8일, 짙은 안개 속에서 접근한 영군이 미군 진지 앞에서 안개가 걷히며 집중 사격에 무너졌습니다.",
+    "location": {
+      "name": "미국 루이지애나주 뉴올리언스",
+      "country": "미국",
+      "lat": 29.95,
+      "lng": -89.99
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "fog",
+      "label": "짙은 안개",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "역사 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The main attack began in darkness and a heavy fog, but the fog lifted as the British neared the main American line, exposing them to withering artillery fire.",
+      "hanja_seal": "霧",
+      "source_name": "역사 기록 (Wikipedia — Battle of New Orleans)",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans"
+    },
+    "editorial": {
+      "summary": "1815년 1월 8일, 앤드루 잭슨의 미군이 뉴올리언스 동쪽 방어선에서 영군의 대규모 공격을 격퇴했다. 영군은 어둠과 짙은 안개 속에서 접근했으나 미군 진지 앞에서 안개가 걷히며 집중 포격에 노출됐고, 지휘관 패컨햄을 잃고 물러났다. 양국은 이미 헨트 조약을 맺었지만 소식은 아직 닿지 않았다.",
+      "weather_context": "영군은 어둠과 짙은 안개를 엄폐 삼아 다가갔지만, 진지 앞에서 안개가 걷히며 그들을 사격선 위에 드러냈다.",
+      "significance": "종전 소식이 닿기 전에 벌어진 전쟁의 마지막 대전투로, 잭슨의 명성을 높이고 미국의 애국적 신화가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of New Orleans (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "war-of-1812",
+      "new-orleans",
+      "fog",
+      "1815",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1815년 1월 8일, 영군은 짙은 안개 속에서 뉴올리언스의 미군 진지로 다가갔다. 그러나 진지 앞에서 안개가 걷히며 그들을 집중 사격에 노출시켰다."
+  }
+]

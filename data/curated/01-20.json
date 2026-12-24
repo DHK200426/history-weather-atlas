@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-jfk-inauguration-1961",
+    "slug": "jfk-inauguration-1961",
+    "mmdd": "01-20",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 1월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "케네디 취임식 — 눈 덮인 워싱턴의 야외 연단",
+    "one_liner": "1961년 1월 20일, 전날 밤 내린 눈이 워싱턴을 덮은 가운데 존 F. 케네디가 야외 연단에서 대통령에 취임했습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 국회의사당",
+      "country": "미국",
+      "lat": 38.89,
+      "lng": -77.01
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -8.0,
+      "temp_min_c": -14.5,
+      "temp_max_c": -5.1,
+      "precip_mm": 3.7,
+      "wind_kmh_max": 25.8,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8900&longitude=-77.0100&start_date=1961-01-20&end_date=1961-01-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 1월 20일, 존 F. 케네디가 미국 제35대 대통령으로 취임해 '국가가 그대를 위해 무엇을 할 수 있는지 묻지 말라'는 취임사를 남겼다. 전날 밤 내린 눈이 워싱턴을 덮은 가운데 국회의사당 앞 야외 연단에서 식이 치러졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 눈(WMO 75)에 최저 -14.5°C·최고 -5.1°C(일평균 -8.0°C)였고, 강수량 3.7mm, 최대 풍속 25.8km/h였습니다. 전날 밤 내린 눈이 국회의사당 앞뜰을 덮은 가운데, 케네디는 추운 겨울 공기 속에서 취임사를 읽었다.",
+      "significance": "냉전 시대 미국의 방향을 제시한 취임사로, '국가에 바란 것을 묻지 말라'는 문구가 유명하다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Inauguration of John F. Kennedy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Inauguration_of_John_F._Kennedy"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "inauguration",
+      "kennedy",
+      "washington-dc",
+      "1961",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Flickr_-_USCapitol_-_John_F._Kennedy_Inauguration.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Flickr_-_USCapitol_-_John_F._Kennedy_Inauguration.jpg/1280px-Flickr_-_USCapitol_-_John_F._Kennedy_Inauguration.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_John_F._Kennedy_Inauguration.jpg",
+      "title": "File:Flickr - USCapitol - John F. Kennedy Inauguration.jpg",
+      "dateLabel": "1961-01-20 (확정)",
+      "credit": "USCapitol / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 1월 20일, 국회의사당 앞 야외 연단에서 열린 케네디 취임식",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 1월 20일, 전날 밤 내린 눈이 워싱턴을 덮은 가운데 케네디가 야외 연단에서 대통령에 취임했다."
+  },
+  {
+    "id": "world-f16-first-flight-1974",
+    "slug": "f16-first-flight-1974",
+    "mmdd": "01-20",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 1월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "F-16 첫 비행 — 맑은 겨울 하늘을 위한 전투기",
+    "one_liner": "1974년 1월 20일, 텍사스 포트워스에서 F-16 파이팅 팰컨 원형기가 비공식 첫 비행에 성공했습니다.",
+    "location": {
+      "name": "미국 텍사스주 포트워스 카스웰 공군기지",
+      "country": "미국",
+      "lat": 32.75,
+      "lng": -97.33
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.5,
+      "temp_min_c": 5.1,
+      "temp_max_c": 16.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.9,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7500&longitude=-97.3300&start_date=1974-01-20&end_date=1974-01-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 1월 20일, 미국 텍사스주 포트워스의 카스웰 공군기지에서 F-16 파이팅 팰컨 원형기가 비공식 첫 비행에 성공했다. 가벼운 동체와 플라이바이와이어 조종으로 '날아다니는 전투기'의 기준을 바꾼 기종이다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 포트워스 카스웰 공군기지 격자는 흐림(WMO 3)에 최저 5.1°C·최고 16.0°C(일평균 9.5°C)였고, 강수량 0.0mm, 최대 풍속 10.9km/h였습니다. 텍사스의 맑은 겨울 하늘 아래에서 F-16 원형기가 처음으로 떠올랐다.",
+      "significance": "미국과 동맹국 공군의 주력이 된 다목적 전투기의 첫 비행.",
+      "sources": [
+        {
+          "title": "Wikipedia — General Dynamics F-16 Fighting Falcon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "f-16",
+      "1974",
+      "texas",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1974년 1월 20일, 텍사스의 맑은 겨울 하늘 아래에서 F-16 원형기가 처음으로 떠올랐다."
+  },
+  {
+    "id": "world-east-prussia-evacuation-1945",
+    "slug": "east-prussia-evacuation-1945",
+    "mmdd": "01-20",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 1월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "동프로이센 대피 시작 — 얼어붙은 발트해의 겨울",
+    "one_liner": "1945년 1월 20일, 소련군이 동프로이센 국경에 다다르자 독일 당국이 주민 180만 명의 대피를 시작했습니다.",
+    "location": {
+      "name": "동프로이센 (현 칼리닌그라드)",
+      "country": "독일",
+      "lat": 54.71,
+      "lng": 20.51
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -4.4,
+      "temp_min_c": -9.8,
+      "temp_max_c": -0.4,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 23.1,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.7100&longitude=20.5100&start_date=1945-01-20&end_date=1945-01-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 1월 20일, 소련군이 동프로이센 국경에 다다르자 독일 당국은 주민 180만 명을 서쪽으로 피난시키는 대피를 시작했다. 영하의 혹한과 얼어붙은 발트해 항구에서 시작된 이 대피는 제2차 세계대전 말 최대 규모의 민간인 이동 중 하나가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 동프로이센 격자는 눈(WMO 71)에 최저 -9.8°C·최고 -0.4°C(일평균 -4.4°C)였고, 강수량 0.1mm, 최대 풍속 23.1km/h였습니다. 동프로이센은 혹한에 얼어붙어 있었다. 얼어붙은 항구로부터 수십만 명의 피난 행렬이 시작됐다.",
+      "significance": "제2차 세계대전 말 최대 규모의 민간인 대피 중 하나로, 전후 동유럽의 인구 지형을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Evacuation of East Prussia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Evacuation_of_East_Prussia"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "world-war-2",
+      "east-prussia",
+      "1945",
+      "evacuation",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1945년 1월 20일, 동프로이센은 혹한에 얼어붙어 있었다. 얼어붙은 항구로부터 수십만 명의 피난 행렬이 시작됐다."
+  }
+]

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "kr-naro-launch-2013",
+    "slug": "naro-launch-2013",
+    "mmdd": "01-30",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 1월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "나로호 발사 성공 — 한국 첫 궤도 진입 위성",
+    "one_liner": "2013년 1월 30일 오후 4시, 나로호가 전남 고흥 나로우주센터에서 발사돼 과학기술위성 2호를 궤도에 올렸습니다.",
+    "location": {
+      "name": "전라남도 고흥 나로우주센터",
+      "country": "대한민국",
+      "lat": 34.55,
+      "lng": 127.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.7,
+      "temp_min_c": 2.1,
+      "temp_max_c": 10.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.3,
+      "station_distance_km": 9.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5500&longitude=127.4300&start_date=2013-01-30&end_date=2013-01-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 1월 30일 오후 4시, 나로호(KSLV-I)가 전남 고흥 나로우주센터에서 발사돼 과학기술위성 2호를 궤도에 올렸다. 두 차례 실패 끝의 성공으로, 한국은 자국 발사체로 위성을 궤도에 올린 11번째 국가가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 전라남도 고흥 나로우주센터 격자는 흐림(WMO 3)에 최저 2.1°C·최고 10.2°C(일평균 6.7°C)였고, 강수량 0.0mm, 최대 풍속 11.3km/h였습니다. 전남 고흥 나로우주센터의 겨울 하늘을 나로호가 가르며 한국의 첫 위성을 궤도로 올려보냈다.",
+      "significance": "한국 최초로 자국 발사체를 이용해 위성을 궤도에 올린 성공으로, 한국 우주 개발의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 나로호 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/나로호"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "naro",
+      "korea",
+      "2013",
+      "rocket-launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2013년 1월 30일, 전남 고흥 나로우주센터의 겨울 하늘을 나로호가 가르며 한국의 첫 위성을 궤도로 올려보냈다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시 (한국 시각)"
+  },
+  {
+    "id": "world-beatles-rooftop-concert-1969",
+    "slug": "beatles-rooftop-concert-1969",
+    "mmdd": "01-30",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 1월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비틀즈 옥상 공연 — 런던 하늘 위 마지막 라이브",
+    "one_liner": "1969년 1월 30일 점심, 비틀즈가 런던 사옥 옥상에서 깜짝 공연을 열었습니다. 42분간 다섯 곡을 연주한 비틀즈의 마지막 공개 라이브였습니다.",
+    "location": {
+      "name": "영국 런던 세빌로 애플레코드 사옥 옥상",
+      "country": "영국",
+      "lat": 51.514,
+      "lng": -0.14
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.6,
+      "temp_min_c": 2.1,
+      "temp_max_c": 8.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.6,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5140&longitude=-0.1400&start_date=1969-01-30&end_date=1969-01-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 1월 30일 점심, 비틀즈가 런던 세빌로의 애플레코드 사옥 옥상에서 깜짝 공연을 열었다. 42분간 다섯 곡을 연주한 이 공연은 비틀즈의 마지막 공개 라이브로, 경찰의 중단 요청으로 끝났다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 세빌로 애플레코드 사옥 옥상 격자는 흐림(WMO 3)에 최저 2.1°C·최고 8.6°C(일평균 5.6°C)였고, 강수량 0.0mm, 최대 풍속 26.6km/h였습니다. 런던 사옥 옥상에 올라선 비틀즈가 겨울 하늘 아래에서 마지막 라이브를 연주했고, 거리에는 사람들이 몰려들었다.",
+      "significance": "비틀즈의 마지막 공개 공연으로, 대중음악사에 남은 상징적 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Beatles' rooftop concert (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Beatles%27_rooftop_concert"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "beatles",
+      "london",
+      "1969",
+      "concert",
+      "rooftop"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1969년 1월 30일, 런던 애플레코드 사옥 옥상에 올라선 비틀즈가 겨울 하늘 아래에서 마지막 라이브를 연주했다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "점심 무렵 (현지 시각)"
+  },
+  {
+    "id": "world-bransfield-antarctica-1820",
+    "slug": "bransfield-antarctica-1820",
+    "mmdd": "01-30",
+    "year": 1820,
+    "solar_year": 1820,
+    "display_date": "1820년 1월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브랜스필드, 남극반도를 보다 — 눈 덮인 두 산",
+    "one_liner": "1820년 1월 30일, 영국 해군 장교 에드워드 브랜스필드가 남극반도 북단 트리니티반도를 목격하고 일지에 '눈으로 덮인 두 산'을 기록했습니다.",
+    "location": {
+      "name": "남극반도 트리니티반도",
+      "country": "남극",
+      "lat": -63.37,
+      "lng": -57.0
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "snow",
+      "label": "눈 덮인 산",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "항해 일지 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "Bransfield made a note in his log of two \"high mountains, covered with snow\"",
+      "hanja_seal": "雪",
+      "source_name": "역사 기록 (Wikipedia — Edward Bransfield, 항해일지 인용)",
+      "source_url": "https://en.wikipedia.org/wiki/Edward_Bransfield"
+    },
+    "editorial": {
+      "summary": "1820년 1월 30일, 영국 왕립해군의 에드워드 브랜스필드가 윌리엄 스미스 선장의 배를 타고 남극반도 북단 트리니티반도를 목격하고 일지에 '눈으로 덮인 두 고산'을 기록했다. 사흘 전에는 러시아 벨링스하우젠 원정대도 남극 연안을 보았고, 이들은 남극 대륙 발견의 공적을 나눠 갖는다.",
+      "weather_context": "브랜스필드는 항해일지에 '눈으로 덮인 두 고산'을 적었습니다. 남극반도의 흰 산이 처음으로 기록에 남은 순간이었습니다.",
+      "significance": "남극반도가 처음 문헌에 기록된 사건으로, 남극 대륙 발견의 중요한 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Edward Bransfield (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Edward_Bransfield"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "antarctica",
+      "bransfield",
+      "1820",
+      "snow",
+      "discovery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1820년 1월 30일, 브랜스필드가 남극반도 북단에서 눈으로 덮인 두 산을 보고 일지에 적었다."
+  }
+]

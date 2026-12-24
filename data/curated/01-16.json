@@ -1,0 +1,212 @@
+[
+  {
+    "id": "world-saint-marcellus-flood-1362",
+    "slug": "saint-marcellus-flood-1362",
+    "mmdd": "01-16",
+    "year": 1362,
+    "solar_year": 1362,
+    "display_date": "1362년 1월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "성 마르켈루스의 홍수 — 북해 연안을 삼킨 폭풍 해일",
+    "one_liner": "1362년 1월 16일, 북해의 폭풍 해일이 잉글랜드 동부와 네덜란드·독일 북부 해안을 덮쳐 44개 마을이 사라지고 최소 2만 5천 명이 숨졌습니다.",
+    "location": {
+      "name": "북해 연안 (프리슬란트)",
+      "country": "신성 로마 제국 (프리슬란트)",
+      "lat": 53.35,
+      "lng": 7.2
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍 해일",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "중세 연대기 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The storm arrived with northwesterly winds and a spring tide … An immense storm tide from the North Sea swept far inland from England and the Netherlands to Denmark and the German coast.",
+      "hanja_seal": "潮",
+      "source_name": "역사 기록 (Wikipedia — Saint Marcellus's flood)",
+      "source_url": "https://en.wikipedia.org/wiki/Saint_Marcellus%27s_flood"
+    },
+    "editorial": {
+      "summary": "1362년 1월 16일(성 마르켈루스 축일), 강력한 저기압과 보름 조수가 겹쳐 북해에서 거대한 폭풍 해일이 밀려왔다. 잉글랜드 동부와 네덜란드, 독일 북부, 덴마크 해안이 덮쳐 44개 마을이 파괴되고 최소 2만 5천 명이 숨졌으며, 해일은 이후 쥐이더해가 형성되는 데에도 영향을 줬다.",
+      "weather_context": "북서풍과 보름 조수가 겹친 북해에서 거대한 물벽이 밀려와 해안의 마을과 방파제를 통째로 삼켰습니다.",
+      "significance": "중세 유럽을 덮친 최악의 폭풍 해일 중 하나로, 북해 연안의 지형과 해안선을 바꾸었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Saint Marcellus's flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Saint_Marcellus%27s_flood"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "storm-surge",
+      "north-sea",
+      "1362",
+      "flood",
+      "medieval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1362년 1월 16일, 북서풍과 보름 조수가 겹친 북해에서 거대한 폭풍 해일이 밀려와 해안의 마을 44곳을 삼켰다."
+  },
+  {
+    "id": "world-sudavik-avalanche-1995",
+    "slug": "sudavik-avalanche-1995",
+    "mmdd": "01-16",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 1월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "수다비크 눈사태 — 아이슬란드 피오르의 겨울 산",
+    "one_liner": "1995년 1월 16일, 아이슬란드 북서부 수다비크 마을에 눈사태가 덮쳐 집 25채가 파괴되고 14명이 숨졌습니다.",
+    "location": {
+      "name": "아이슬란드 수다비크",
+      "country": "아이슬란드",
+      "lat": 66.03,
+      "lng": -22.99
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -7.6,
+      "temp_min_c": -8.5,
+      "temp_max_c": -6.1,
+      "precip_mm": 30.1,
+      "wind_kmh_max": 52.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=66.0300&longitude=-22.9900&start_date=1995-01-16&end_date=1995-01-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 1월 16일, 아이슬란드 북서부 피오르 끝자락의 수다비크 마을에 눈사태가 덮쳤다. 집 25채가 파괴되고 14명이 숨졌으며, 이후 아이슬란드에서는 눈사태 위험 지구 관리가 강화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 아이슬란드 수다비크 격자는 눈(WMO 75)에 최저 -8.5°C·최고 -6.1°C(일평균 -7.6°C)였고, 강수량 30.1mm, 최대 풍속 52.3km/h였습니다. 눈이 무겁게 쌓인 피오르의 산비탈이 무너져 내려, 그 아래 마을을 하얗게 덮쳤다.",
+      "significance": "북유럽의 겨울 눈사태 위험을 보여준 참사로, 아이슬란드의 눈사태 대비 체계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Súðavík (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/S%C3%BA%C3%B0av%C3%ADk"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "avalanche",
+      "iceland",
+      "1995",
+      "snow",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Samsett-sudavik2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Samsett-sudavik2.jpg/1280px-Samsett-sudavik2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Samsett-sudavik2.jpg",
+      "title": "File:Samsett-sudavik2.jpg",
+      "dateLabel": "2006년 7월 (확정)",
+      "credit": "Salvör Gissurardóttir / Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "captionKo": "눈사태 이후 다시 세워진 수다비크 마을 (2006년 촬영)",
+      "verified": false
+    },
+    "whyThisDaySky": "1995년 1월 16일, 눈이 무겁게 쌓인 아이슬란드 피오르의 산비탈이 무너져 내려 마을을 덮쳤다."
+  },
+  {
+    "id": "world-soyuz-4-5-docking-1969",
+    "slug": "soyuz-4-5-docking-1969",
+    "mmdd": "01-16",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 1월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "소유즈 4·5호 도킹 — 우주인이 우주에서 배를 갈아타다",
+    "one_liner": "1969년 1월 16일, 소유즈 4호와 5호가 궤도에서 도킹해 인류 최초의 유인 우주선 간 도킹과 승무원 이동이 이뤄졌습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지 (발사)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -15.7,
+      "temp_min_c": -18.0,
+      "temp_max_c": -11.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.5,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1969-01-16&end_date=1969-01-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 1월 16일, 소유즈 4호와 5호가 지구 궤도에서 도킹에 성공해 인류 최초로 유인 우주선 간 도킹이 이뤄졌다. 소유즈 5호의 우주인 2명이 우주유영으로 소유즈 4호로 옮겨 타, 우주 공간에서 처음으로 승무원이 다른 우주선으로 이동했다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -18.0°C·최고 -11.8°C(일평균 -15.7°C)였고, 강수량 0.0mm, 최대 풍속 19.5km/h였습니다. 지구 궤도의 검은 밤하늘 아래에서 두 우주선이 처음으로 손을 맞잡고, 우주인이 배를 갈아탔다.",
+      "significance": "최초의 유인 우주선 도킹과 승무원 이동으로, 우주정거장 시대의 기술적 토대를 놓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Soyuz 4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Soyuz_4"
+        },
+        {
+          "title": "Wikipedia — Soyuz 5 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Soyuz_5"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "space",
+      "soyuz",
+      "docking",
+      "soviet",
+      "1969"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1969년 1월 16일, 지구 궤도의 밤하늘에서 두 우주선이 처음으로 맞붙었다. 우주인이 우주에서 다른 배로 옮겨 탔다."
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "kr-kimsangok-1923",
+    "slug": "kimsangok-1923",
+    "mmdd": "01-12",
+    "year": 1923,
+    "solar_year": 1923,
+    "display_date": "1923년 1월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김상옥 의거 — 종로경찰서에 던진 폭탄",
+    "one_liner": "1923년 1월 12일, 의열단원 김상옥이 서울 종로경찰서에 폭탄을 던져 일제 경찰에 맞섰습니다.",
+    "location": {
+      "name": "서울 종로경찰서",
+      "country": "일제강점기 조선",
+      "lat": 37.571,
+      "lng": 126.983
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 1.3,
+      "temp_min_c": -2.3,
+      "temp_max_c": 4.9,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1923_TMIN_2m.nc?var=tmin&latitude=37.5710&longitude=126.9830&time_start=1923-01-12T00:00:00Z&time_end=1923-01-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1923년 1월 12일, 의열단원 김상옥(1889~1923)이 서울 종로경찰서에 폭탄을 던졌다. 일본 경찰의 추적을 받던 그는 같은 달 22일 효제동에서 천여 명의 일본 군경에 포위돼 총격전을 벌이다 스스로 목숨을 끊었다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 종로경찰서 격자는 최저 -2.3°C·최고 4.9°C, 강수량 0.3mm의 쌀쌀함 날씨로 재분석됩니다. 한겨울 서울 종로의 하늘 아래, 폭탄이 터지고 총성이 거리를 채웠다.",
+      "significance": "의열단의 대표적 무장투쟁으로, 일제강점기 서울 도심에서 벌어진 당당한 항거로 기억된다.",
+      "sources": [
+        {
+          "title": "위키백과 — 김상옥 (1889년) (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/김상옥_(1889년)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korean-independence",
+      "uijoldan",
+      "kimsangok",
+      "1923",
+      "jongno"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1923년 1월 12일, 한겨울 서울 종로의 하늘 아래에서 김상옥이 종로경찰서를 향해 폭탄을 던졌다."
+  },
+  {
+    "id": "world-schoolhouse-blizzard-1888",
+    "slug": "schoolhouse-blizzard-1888",
+    "mmdd": "01-12",
+    "year": 1888,
+    "solar_year": 1888,
+    "display_date": "1888년 1월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스쿨하우스 블리자드 — 교실에 갇힌 아이들",
+    "one_liner": "1888년 1월 12일, 따뜻하던 대평원의 하늘에서 갑자기 눈보라가 덮쳐 235명이 목숨을 잃었습니다.",
+    "location": {
+      "name": "미국 사우스다코타주",
+      "country": "미국",
+      "lat": 44.37,
+      "lng": -100.35
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -10.8,
+      "temp_min_c": -17.0,
+      "temp_max_c": -4.5,
+      "precip_mm": 2.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1888_TMIN_2m.nc?var=tmin&latitude=44.3700&longitude=259.6500&time_start=1888-01-12T00:00:00Z&time_end=1888-01-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1888년 1월 12일, 한낮까지 비교적 따뜻했던 미국 대평원에 갑자기 눈보라가 몰아쳤다. 한 칸 교실에 있던 아이들과 교사들이 눈보라에 갇혔고, 추정 235명이 목숨을 잃어 세계 열 번째로 치명적인 겨울 폭풍으로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 사우스다코타주 격자는 최저 -17.0°C·최고 -4.5°C, 강수량 2.0mm의 눈 · 추위 날씨로 재분석됩니다. 따뜻하던 하늘이 순식간에 눈보라로 뒤덮이며 기온이 급락했다. 한 칸 학교 교실이 눈과 추위에 갇혔다.",
+      "significance": "급변하는 겨울 날씨의 위험과 기상 예보의 중요성을 일깨운 대표적 눈보라.",
+      "sources": [
+        {
+          "title": "Wikipedia — Schoolhouse Blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Schoolhouse_Blizzard"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "great-plains",
+      "1888",
+      "snow",
+      "schoolhouse"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1888년 1월 12일, 따뜻하던 대평원의 하늘이 순식간에 눈보라로 뒤덮였다. 한 칸 학교 교실이 눈과 추위에 갇혔다."
+  },
+  {
+    "id": "world-taal-volcano-2020",
+    "slug": "taal-volcano-2020",
+    "mmdd": "01-12",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 1월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타알 화산 폭발 — 하늘로 치솟은 화산재 기둥",
+    "one_liner": "2020년 1월 12일, 필리핀 타알 화산이 갑자기 분화해 높이 수 킬로미터의 화산재 기둥을 뿜어 올렸습니다.",
+    "location": {
+      "name": "필리핀 타알 화산",
+      "country": "필리핀",
+      "lat": 14.0,
+      "lng": 120.99
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 24.8,
+      "temp_min_c": 23.0,
+      "temp_max_c": 27.8,
+      "precip_mm": 1.6,
+      "wind_kmh_max": 15.5,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.0000&longitude=120.9900&start_date=2020-01-12&end_date=2020-01-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 1월 12일, 필리핀 루손섬의 타알 화산이 43년 만에 분화해 화산재와 증기 기둥을 수 킬로미터 하늘로 뿜어 올렸다. 분화는 이튿날까지 이어져 주변 지역에 화산재가 쏟아지고 주민 수십만 명이 대피했다.",
+      "weather_context": "ERA5 재분석에서 이날 필리핀 타알 화산 격자는 이슬비(WMO 53)에 최저 23.0°C·최고 27.8°C(일평균 24.8°C)였고, 강수량 1.6mm, 최대 풍속 15.5km/h였습니다. 잿빛 화산재 기둥이 호수 위로 치솟아 하늘을 덮었고, 번개가 번쩍이는 화산재 구름이 만들어졌다.",
+      "significance": "도심에서 가까운 활화산이 일으킨 대규모 분화로, 필리핀의 화산 감시와 대피 체계가 시험대에 올랐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Taal Volcano (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Taal_Volcano"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "volcano",
+      "philippines",
+      "taal",
+      "2020",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Volcanic_Eruption_in_the_Philippines_Forces_Thousands_to_Evacuate_%28NESDIS_2020-01-13%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Volcanic_Eruption_in_the_Philippines_Forces_Thousands_to_Evacuate_%28NESDIS_2020-01-13%29.jpg/1280px-Volcanic_Eruption_in_the_Philippines_Forces_Thousands_to_Evacuate_%28NESDIS_2020-01-13%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Volcanic_Eruption_in_the_Philippines_Forces_Thousands_to_Evacuate_(NESDIS_2020-01-13).jpg",
+      "title": "File:Volcanic Eruption in the Philippines Forces Thousands to Evacuate (NESDIS 2020-01-13).jpg",
+      "dateLabel": "2020-01-13 (확정, 위성 영상)",
+      "credit": "NOAA/NESDIS / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2020년 1월 13일, 타알 화산이 뿜어낸 화산재 구름을 찍은 위성 영상",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 1월 12일, 타알 화산이 하늘로 거대한 화산재 기둥을 뿜어 올려 호수와 마을을 잿빛으로 덮었다."
+  }
+]

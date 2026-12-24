@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-1-21-saetae-1968",
+    "slug": "1-21-saetae-1968",
+    "mmdd": "01-21",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 1월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "1·21 사태 — 조명탄으로 밝아진 서울의 밤하늘",
+    "one_liner": "1968년 1월 21일 밤, 북한 124부대 무장공비 31명이 청와대 앞 500m까지 침투해 경찰과 총격전을 벌였습니다.",
+    "location": {
+      "name": "서울 청운동 세검정·청와대 인근",
+      "country": "대한민국",
+      "lat": 37.592,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -8.2,
+      "temp_min_c": -12.0,
+      "temp_max_c": -4.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.2,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5920&longitude=126.9800&start_date=1968-01-21&end_date=1968-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 1월 21일 밤 9시 30분경, 북한 124부대 무장공비 31명이 청와대 앞 500m까지 침투해 경찰 검문에 불응하고 총격전을 벌였다. 이들은 나흘 전 얼어붙은 임진강을 건너 서울에 들어왔고, 군경은 조명탄을 쏘아 밤하늘을 대낮같이 밝히며 추적했다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 청운동 세검정·청와대 인근 격자는 흐림(WMO 3)에 최저 -12.0°C·최고 -4.0°C(일평균 -8.2°C)였고, 강수량 0.0mm, 최대 풍속 18.2km/h였습니다. 그날은 대한(大寒). 영하의 서울 밤하늘에 조명탄이 터지며 도망치는 공비들이 대낮처럼 드러났다.",
+      "significance": "청와대 습격 미수 사건으로, 이후 향토예비군 창설과 주민등록증 제도 시행의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 1·21 사태 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/1·21_사태"
+        },
+        {
+          "title": "한국민족문화대백과사전 — 1·21사태",
+          "url": "https://encykorea.aks.ac.kr/Article/E0047307"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "cold-war",
+      "seoul",
+      "1968",
+      "january-21",
+      "blue-house"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bukaksan_pine_tree_with_bulletholes_marked.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bukaksan_pine_tree_with_bulletholes_marked.jpg/1280px-Bukaksan_pine_tree_with_bulletholes_marked.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bukaksan_pine_tree_with_bulletholes_marked.jpg",
+      "title": "File:Bukaksan pine tree with bulletholes marked.jpg",
+      "dateLabel": "2011-07-10 (확정)",
+      "credit": "Mztourist / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1·21 사태 당시 총탄 자국이 남은 북악산 소나무 (2011년 촬영)",
+      "verified": false
+    },
+    "whyThisDaySky": "1968년 1월 21일은 대한(大寒). 영하의 서울 밤하늘 아래 무장공비 31명이 청와대 500m 앞까지 들어왔고, 조명탄이 밤하늘을 대낮같이 밝혔다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 09:30경"
+  },
+  {
+    "id": "world-uss-nautilus-launch-1954",
+    "slug": "uss-nautilus-launch-1954",
+    "mmdd": "01-21",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 1월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노틸러스호 진수 — 원자력 잠수함 시대의 개막",
+    "one_liner": "1954년 1월 21일, 세계 최초의 원자력 잠수함 USS 노틸러스가 코네티컷주 그로턴에서 진수됐습니다.",
+    "location": {
+      "name": "미국 코네티컷주 그로턴",
+      "country": "미국",
+      "lat": 41.35,
+      "lng": -72.08
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 5.9,
+      "temp_min_c": -4.9,
+      "temp_max_c": 9.7,
+      "precip_mm": 5.7,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.3500&longitude=-72.0800&start_date=1954-01-21&end_date=1954-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1954년 1월 21일, 세계 최초의 원자력 잠수함 USS 노틸러스가 코네티컷주 그로턴의 조선소에서 진수됐다. 아이젠하워 영부인이 명명했고, 노틸러스는 1955년 취역해 1958년 처음으로 수중에서 북극점을 통과했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 코네티컷주 그로턴 격자는 이슬비(WMO 55)에 최저 -4.9°C·최고 9.7°C(일평균 5.9°C)였고, 강수량 5.7mm, 최대 풍속 18.9km/h였습니다. 코네티컷의 겨울 하늘 아래에서, 원자로로 움직이는 첫 잠수함이 물에 닿았다.",
+      "significance": "원자력 추진 잠수함의 시초로, 냉전 시대 해군 전력과 핵추진 기술의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Nautilus (SSN-571) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "navy",
+      "nuclear",
+      "nautilus",
+      "1954",
+      "submarine"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1954년 1월 21일, 코네티컷의 겨울 하늘 아래에서 세계 첫 원자력 잠수함이 물에 닿았다."
+  },
+  {
+    "id": "world-concorde-service-1976",
+    "slug": "concorde-service-1976",
+    "mmdd": "01-21",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 1월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콩코드 취항 — 초음속 여객기 시대의 시작",
+    "one_liner": "1976년 1월 21일, 콩코드가 런던–바레인과 파리–리우데자네이루 노선으로 첫 상업 운항을 시작했습니다.",
+    "location": {
+      "name": "영국 런던 히스로 공항",
+      "country": "영국",
+      "lat": 51.47,
+      "lng": -0.45
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.2,
+      "temp_min_c": 3.9,
+      "temp_max_c": 8.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 34.2,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=-0.4500&start_date=1976-01-21&end_date=1976-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 1월 21일, 콩코드가 처음으로 상업 운항에 나서 영국항공은 런던–바레인, 에어프랑스는 파리–리우데자네이루 노선을 열었다. 마하 2의 초음속 여객기 시대가 열렸지만 운항 비용과 소음 문제로 2003년 운항을 끝냈다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 히스로 공항 격자는 흐림(WMO 3)에 최저 3.9°C·최고 8.4°C(일평균 6.2°C)였고, 강수량 0.0mm, 최대 풍속 34.2km/h였습니다. 런던 히스로의 겨울 하늘을 콩코드가 가르며 첫 상업 비행을 시작했다.",
+      "significance": "마하 2 초음속 여객 운송의 시작으로, 항공사와 기술사의 상징이 된 기종.",
+      "sources": [
+        {
+          "title": "Wikipedia — Concorde (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Concorde"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "concorde",
+      "supersonic",
+      "1976",
+      "london"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Air_France_schenkt_model_Concorde_aan_Madurodam_vlnr_gezagvoerder_van_Conco%2C_Bestanddeelnr_928-3822.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Air_France_schenkt_model_Concorde_aan_Madurodam_vlnr_gezagvoerder_van_Conco%2C_Bestanddeelnr_928-3822.jpg/1280px-Air_France_schenkt_model_Concorde_aan_Madurodam_vlnr_gezagvoerder_van_Conco%2C_Bestanddeelnr_928-3822.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Air_France_schenkt_model_Concorde_aan_Madurodam_vlnr_gezagvoerder_van_Conco,_Bestanddeelnr_928-3822.jpg",
+      "title": "File:Air France schenkt model Concorde aan Madurodam vlnr gezagvoerder van Conco, Bestanddeelnr 928-3822.jpg",
+      "dateLabel": "1976-01-27 (확정)",
+      "credit": "Bert Verhoeff / Anefo / Nationaal Archief / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1976년 1월, 콩코드 모형을 마두로담에 기증하는 에어프랑스 관계자들",
+      "verified": false
+    },
+    "whyThisDaySky": "1976년 1월 21일, 런던 히스로의 겨울 하늘을 콩코드가 가르며 첫 상업 비행을 시작했다."
+  }
+]

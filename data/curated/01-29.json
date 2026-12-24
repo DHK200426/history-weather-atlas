@@ -1,0 +1,205 @@
+[
+  {
+    "id": "world-great-olympic-blowdown-1921",
+    "slug": "great-olympic-blowdown-1921",
+    "mmdd": "01-29",
+    "year": 1921,
+    "solar_year": 1921,
+    "display_date": "1921년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그레이트 올림픽 블로우다운 — 워싱턴 해안의 나무숲이 눕다",
+    "one_liner": "1921년 1월 29일 정오 무렵, 돌풍이 워싱턴주 해안을 강타해 노스헤드 등대의 풍속계가 날아가고 올림픽반도의 거목들이 쓰러졌습니다.",
+    "location": {
+      "name": "미국 워싱턴주 노스헤드 등대",
+      "country": "미국",
+      "lat": 46.3,
+      "lng": -124.04
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 4.8,
+      "temp_min_c": 3.9,
+      "temp_max_c": 5.6,
+      "precip_mm": 24.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 43.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 43.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1921_TMIN_2m.nc?var=tmin&latitude=46.3000&longitude=235.9600&time_start=1921-01-29T00:00:00Z&time_end=1921-01-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1921년 1월 29일 정오 무렵, 강력한 저기압성 돌풍이 워싱턴주 해안을 강타했다. 노스헤드 등대에서 순간풍속이 시속 150마일에 이르는 바람이 불어 풍속계가 날아갔고, 올림픽반도 남서쪽 나무의 40% 이상이 쓰러졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴주 노스헤드 등대 격자는 최저 3.9°C·최고 5.6°C, 강수량 24.6mm의 강한 비 날씨로 재분석됩니다. 워싱턴주 해안의 하늘이 돌풍으로 뒤집혔다. 거센 바람이 올림픽반도의 거목들을 한꺼번에 눕혔다.",
+      "significance": "미국 역사상 최대 규모의 바람 피해 중 하나로, 1980년 세인트헬렌스 화산 폭발로 쓰러진 나무의 여덟 배를 넘었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Olympic Blowdown (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Olympic_Blowdown"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "windstorm",
+      "washington-state",
+      "1921",
+      "olympic-peninsula",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1921년 1월 29일 정오, 워싱턴주 해안의 하늘이 돌풍으로 뒤집혔다. 거센 바람이 올림픽반도의 거목들을 한꺼번에 눕혔다."
+  },
+  {
+    "id": "world-boston-blizzard-2022",
+    "slug": "boston-blizzard-2022",
+    "mmdd": "01-29",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2022년 1월 보스턴 대설 — 하루 최다 적설 기록",
+    "one_liner": "2022년 1월 29일, 노리'이스터가 미국 동부 해안을 강타해 보스턴에 하루 23.6인치(약 60cm)의 눈이 내렸습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.36,
+      "lng": -71.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -8.9,
+      "temp_min_c": -12.9,
+      "temp_max_c": -2.0,
+      "precip_mm": 38.2,
+      "wind_kmh_max": 44.4,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3600&longitude=-71.0600&start_date=2022-01-29&end_date=2022-01-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 1월 29일, 노리'이스터가 미국 동부 해안을 강타해 매사추세츠주 보스턴에 하루 23.6인치(약 60cm)의 눈이 내렸다. 보스턴 관측 사상 하루 최다 적설 기록이었고, 프로비던스 등 뉴잉글랜드 곳곳에서도 기록이 쏟아졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 보스턴 격자는 눈(WMO 75)에 최저 -12.9°C·최고 -2.0°C(일평균 -8.9°C)였고, 강수량 38.2mm, 최대 풍속 44.4km/h였습니다. 보스턴의 하늘에서 하루 만에 60cm 가까운 눈이 쏟아졌다. 관측 사상 가장 많은 하루 적설이었다.",
+      "significance": "보스턴의 하루 최다 적설 기록을 세운 겨울 폭풍으로, 뉴잉글랜드 해안에 큰 눈과 바람 피해를 냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 2022 North American blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/January_2022_North_American_blizzard"
+        },
+        {
+          "title": "NRCC — January 29 Blizzard (2022)",
+          "url": "https://www.nrcc.cornell.edu/services/blog/2022/01/31/"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "boston",
+      "2022",
+      "snow",
+      "nor-easter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2022년 1월 29일, 보스턴의 하늘에서 하루 만에 60cm 가까운 눈이 쏟아졌다. 관측 사상 가장 많은 하루 적설이었다."
+  },
+  {
+    "id": "world-milwaukee-blizzard-1947",
+    "slug": "milwaukee-blizzard-1947",
+    "mmdd": "01-29",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1947년 밀워키 대설 — 10피트 눈더미에 갇힌 도시",
+    "one_liner": "1947년 1월 29~30일, 위스콘신 남부를 덮친 겨울 폭풍이 2피트의 눈과 10피트 높이의 눈더미를 만들어 밀워키를 이틀간 멈춰 세웠습니다.",
+    "location": {
+      "name": "미국 위스콘신주 밀워키",
+      "country": "미국",
+      "lat": 43.04,
+      "lng": -87.91
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -4.9,
+      "temp_min_c": -6.9,
+      "temp_max_c": -2.0,
+      "precip_mm": 26.0,
+      "wind_kmh_max": 48.0,
+      "station_distance_km": 6.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.0400&longitude=-87.9100&start_date=1947-01-29&end_date=1947-01-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 1월 29~30일, 강력한 겨울 폭풍이 위스콘신 남부를 덮쳐 2피트(약 60cm)의 눈을 쏟아내고 강풍으로 10피트(약 3m) 높이의 눈더미를 만들었다. 밀워키는 이틀간 멈춰 섰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 위스콘신주 밀워키 격자는 눈(WMO 75)에 최저 -6.9°C·최고 -2.0°C(일평균 -4.9°C)였고, 강수량 26.0mm, 최대 풍속 48.0km/h였습니다. 위스콘신 남부의 하늘에서 폭설이 쏟아지기 시작했다. 강풍이 눈을 쓸어 3미터 높이의 눈더미를 만들었다.",
+      "significance": "미국 중서부의 대표적 겨울 폭풍으로, 도시 교통과 생활이 완전히 멈춘 사례로 남았다.",
+      "sources": [
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: January 29th",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Jan_29"
+        },
+        {
+          "title": "WeatherForYou — Weather History for January 29",
+          "url": "https://www.weatherforyou.com/weather_history/1/29"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "milwaukee",
+      "1947",
+      "snow",
+      "winter-storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1947년 1월 29일, 위스콘신 남부의 하늘에서 폭설이 쏟아지기 시작했다. 강풍이 눈을 쓸어 3미터 높이의 눈더미를 만들었다."
+  }
+]

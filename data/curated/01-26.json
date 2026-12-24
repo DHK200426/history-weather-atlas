@@ -1,0 +1,198 @@
+[
+  {
+    "id": "kr-deokhye-princess-return-1962",
+    "slug": "deokhye-princess-return-1962",
+    "mmdd": "01-26",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 1월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "덕혜옹주 귀국 — 37년 만에 고국의 하늘 아래로",
+    "one_liner": "1962년 1월 26일, 일제에 끌려가 일본에 머물던 조선의 마지막 황녀 덕혜옹주가 37년 만에 귀국해 김포공항에 닿았습니다.",
+    "location": {
+      "name": "서울 김포국제공항",
+      "country": "대한민국",
+      "lat": 37.558,
+      "lng": 126.791
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -5.3,
+      "temp_min_c": -7.6,
+      "temp_max_c": -1.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.6,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5580&longitude=126.7910&start_date=1962-01-26&end_date=1962-01-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 1월 26일, 14세이던 1925년 일본으로 건너간 조선의 마지막 황녀 덕혜옹주가 37년 만에 귀국해 김포공항에 닿았다. 광복 후에도 오랜 세월 귀국하지 못하다 이날 고국 땅을 밟았고, 이후 낙선재에서 여생을 보냈다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 김포국제공항 격자는 구름 조금(WMO 2)에 최저 -7.6°C·최고 -1.5°C(일평균 -5.3°C)였고, 강수량 0.0mm, 최대 풍속 22.6km/h였습니다. 김포공항의 겨울 하늘 아래로, 37년 만에 고국으로 돌아온 덕혜옹주의 비행기가 내려앉았다.",
+      "significance": "일제강점기 황실의 비극을 상징하는 인물의 귀국으로, 근대 한일 관계의 아픈 장면으로 기억된다.",
+      "sources": [
+        {
+          "title": "위키백과 — 덕혜옹주 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/덕혜옹주"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korean-empire",
+      "deokhye",
+      "gimpo",
+      "1962",
+      "return"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1962년 1월 26일, 김포공항의 겨울 하늘 아래로 37년 만에 고국으로 돌아온 덕혜옹주의 비행기가 내려앉았다."
+  },
+  {
+    "id": "world-hale-telescope-first-light-1949",
+    "slug": "hale-telescope-first-light-1949",
+    "mmdd": "01-26",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 1월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "헤일 망원경 첫 관측 — 5미터 거울이 밤하늘을 열다",
+    "one_liner": "1949년 1월 26일, 캘리포니아 팔로마산의 헤일 망원경이 처음으로 별빛을 받아들였습니다. 수십 년간 세계 최대 광학 망원경이었습니다.",
+    "location": {
+      "name": "미국 캘리포니아 팔로마산 천문대",
+      "country": "미국",
+      "lat": 33.36,
+      "lng": -116.86
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -5.8,
+      "temp_min_c": -12.1,
+      "temp_max_c": 0.7,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3600&longitude=-116.8600&start_date=1949-01-26&end_date=1949-01-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 1월 26일, 캘리포니아 팔로마산의 헤일 망원경이 처음으로 밤하늘을 비췄다. 지름 5미터(200인치)의 거울을 가진 이 망원경은 수십 년간 세계 최대 광학 망원경으로 준항성체와 우주론 연구를 이끌었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 팔로마산 천문대 격자는 눈(WMO 71)에 최저 -12.1°C·최고 0.7°C(일평균 -5.8°C)였고, 강수량 0.1mm, 최대 풍속 8.7km/h였습니다. 팔로마산 위로 겨울 밤하늘이 열렸다. 지름 5m의 거대한 거울이 처음으로 별빛을 받았다.",
+      "significance": "20세기 천문학의 상징이 된 대형 반사 망원경으로, 현대 관측 우주론의 기초를 놓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hale Telescope (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hale_Telescope"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "astronomy",
+      "telescope",
+      "palomar",
+      "1949",
+      "hale"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1949년 1월 26일 밤, 팔로마산 위로 겨울 밤하늘이 열렸다. 지름 5m의 거대한 거울이 처음으로 별빛을 받았다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-ranger-3-1962",
+    "slug": "ranger-3-1962",
+    "mmdd": "01-26",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 1월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레인저 3호 발사 — 달을 향한 미국의 첫 탐사선 시도",
+    "one_liner": "1962년 1월 26일, NASA의 레인저 3호가 케이프커내버럴에서 발사돼 달을 향했지만 3만 5천 km를 빗나갔습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 21.0,
+      "temp_min_c": 18.1,
+      "temp_max_c": 23.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1962-01-26&end_date=1962-01-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 1월 26일, NASA의 레인저 3호가 케이프커내버럴에서 발사돼 달을 향한 첫 미국 탐사선 비행에 나섰다. 그러나 1월 28일 달을 약 3만 5천 km 거리에서 빗나가며 충돌에 실패했고, 이후 레인저 계획의 경험이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 구름 조금(WMO 1)에 최저 18.1°C·최고 23.7°C(일평균 21.0°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다. 케이프커내버럴의 겨울 하늘을 레인저 3호가 가르며 달을 향한 첫 시도를 시작했다.",
+      "significance": "미국의 첫 달 탐사 시도로, 이후 레인저 계획과 아폴로 계획의 기술적 경험이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ranger 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ranger_3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "moon",
+      "ranger",
+      "1962",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1962년 1월 26일, 케이프커내버럴의 겨울 하늘을 레인저 3호가 가르며 달을 향해 떠났다."
+  }
+]

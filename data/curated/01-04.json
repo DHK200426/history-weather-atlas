@@ -1,0 +1,208 @@
+[
+  {
+    "id": "kr-retreat-1-4-1951",
+    "slug": "retreat-1-4-1951",
+    "mmdd": "01-04",
+    "year": 1951,
+    "solar_year": 1951,
+    "display_date": "1951년 1월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "1·4 후퇴 — 얼어붙은 한강을 넘어 물러나다",
+    "one_liner": "1951년 1월 4일, 중공군과 북한군이 서울을 점령하자 국군과 유엔군은 한강 이남으로 후퇴했습니다.",
+    "location": {
+      "name": "서울 한강 일대",
+      "country": "대한민국",
+      "lat": 37.53,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -5.5,
+      "temp_min_c": -12.6,
+      "temp_max_c": -0.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5300&longitude=126.9800&start_date=1951-01-04&end_date=1951-01-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1951년 1월 4일, 새해 들어 시작된 중공군의 공세에 밀려 국군과 유엔군이 서울을 다시 내주고 후퇴했다. 한강 인도교가 폭파되며 서울은 다시 중공군과 북한군의 손에 들어갔고, 피난민 수십만 명이 남으로 내려갔다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 한강 일대 격자는 흐림(WMO 3)에 최저 -12.6°C·최고 -0.1°C(일평균 -5.5°C)였고, 강수량 0.0mm, 최대 풍속 11.5km/h였습니다. 영하의 겨울 하늘 아래, 얼어붙은 한강 너머로 서울을 떠나는 후퇴 행렬이 이어졌다.",
+      "significance": "'1·4 후퇴'로 불리는 한국전쟁 겨울의 대표적 장면으로, 이후 3월 14일 서울 재탈환의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 1·4 후퇴 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/1·4_후퇴"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korean-war",
+      "seoul",
+      "winter",
+      "1951",
+      "retreat"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1951년 1월 4일, 서울은 영하의 겨울 하늘 아래 다시 함락됐다. 얼어붙은 한강을 넘어 남으로 물러나는 후퇴가 시작됐다."
+  },
+  {
+    "id": "world-north-american-ice-storm-1998",
+    "slug": "north-american-ice-storm-1998",
+    "mmdd": "01-04",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 1월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1998년 북미 얼음 폭풍 — 빙판에 갇힌 캐나다",
+    "one_liner": "1998년 1월 4일 시작된 얼음 폭풍이 온타리오와 퀘벡에 며칠간 얼음비를 쏟아부어 수백만 가구의 전기를 끊었습니다.",
+    "location": {
+      "name": "캐나다 퀘벡주 몬트리올",
+      "country": "캐나다",
+      "lat": 45.5,
+      "lng": -73.57
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -5.6,
+      "temp_min_c": -10.7,
+      "temp_max_c": 4.9,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 21.9,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.5000&longitude=-73.5700&start_date=1998-01-04&end_date=1998-01-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 1월 4일부터 10일까지 세인트로렌스 계곡과 북미 북동부를 덮친 얼음 폭풍은 며칠간 얼음비를 쏟아냈다. 송전탑 수천 기가 무너지고 몬트리올과 오타와 일대 수백만 가구가 정전과 추위 속에 갇혔다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 퀘벡주 몬트리올 격자는 눈(WMO 73)에 최저 -10.7°C·최고 4.9°C(일평균 -5.6°C)였고, 강수량 1.4mm, 최대 풍속 21.9km/h였습니다. 하늘에서 떨어진 빗방울이 닿는 곳마다 얼어붙어, 나무도 전선도 송전탑도 얼음 껍질에 싸였다.",
+      "significance": "현대 도시 인프라가 얼음비에 얼마나 취약한지 보여준 북미 최악의 겨울 폭풍 중 하나.",
+      "sources": [
+        {
+          "title": "Wikipedia — North American ice storm of 1998 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/North_American_ice_storm_of_1998"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "ice-storm",
+      "canada",
+      "1998",
+      "blackout",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/1998_Ice_Storm_GOES8-ir-1998-01-09-0015TU.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/1998_Ice_Storm_GOES8-ir-1998-01-09-0015TU.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1998_Ice_Storm_GOES8-ir-1998-01-09-0015TU.png",
+      "title": "File:1998 Ice Storm GOES8-ir-1998-01-09-0015TU.png",
+      "dateLabel": "1998-01-09 (확정, 위성 영상)",
+      "credit": "NOAA National Climatic Data Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1998년 1월 9일, 북미 북동부를 덮은 얼음 폭풍의 GOES-8 적외선 위성 영상",
+      "verified": true
+    },
+    "whyThisDaySky": "1998년 1월 4일, 비가 얼어붙는 얼음비가 몬트리올에 쏟아지기 시작했다. 나무도 전선도 얼음 껍질에 갇혔다."
+  },
+  {
+    "id": "world-tornado-outbreak-1946",
+    "slug": "tornado-outbreak-1946",
+    "mmdd": "01-04",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 1월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1946년 1월 남부 토네이도 — 겨울 하늘에서 내려온 회오리",
+    "one_liner": "1946년 1월 4일부터 사흘간 미국 남중부를 휩쓴 토네이도가 47명의 목숨을 앗아가고 400명 넘게 다치게 했습니다.",
+    "location": {
+      "name": "미국 아칸소주",
+      "country": "미국",
+      "lat": 34.75,
+      "lng": -92.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 14.0,
+      "temp_min_c": 11.2,
+      "temp_max_c": 16.1,
+      "precip_mm": 6.9,
+      "wind_kmh_max": 25.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.7500&longitude=-92.2900&start_date=1946-01-04&end_date=1946-01-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 1월 4일~6일, 작지만 강력한 토네이도가 미국 남중부를 덮쳤다. 최소 10개의 토네이도가 확인됐고 47명이 숨지고 412명 이상이 다쳤으며, 미 기상국은 그해 '가장 참혹한' 토네이도 사건으로 기록했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아칸소주 격자는 비(WMO 61)에 최저 11.2°C·최고 16.1°C(일평균 14.0°C)였고, 강수량 6.9mm, 최대 풍속 25.3km/h였습니다. 한겨울의 따뜻하고 불안정한 남부 하늘에서 회오리가 내려와 마을들을 할퀴었다.",
+      "significance": "한겨울에도 강력한 토네이도가 발생할 수 있음을 보여준 사례로 기상국 연례 기록에 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of January 4–6, 1946 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_January_4–6,_1946"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "south-central-us",
+      "1946",
+      "winter",
+      "outbreak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1946년 1월 4일, 겨울 하늘에서 내려온 토네이도가 아칸소와 오클라호마의 마을들을 휩쓸었다."
+  }
+]

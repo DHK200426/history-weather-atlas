@@ -1,0 +1,205 @@
+[
+  {
+    "id": "world-night-of-the-big-wind-1839",
+    "slug": "night-of-the-big-wind-1839",
+    "mmdd": "01-06",
+    "year": 1839,
+    "solar_year": 1839,
+    "display_date": "1839년 1월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "대바람의 밤 — 아일랜드를 덮친 1839년 폭풍",
+    "one_liner": "1839년 1월 6일 오후부터 아일랜드를 강타한 폭풍이 더블린 주택의 4분의 1을 부수고 수백 명의 목숨을 앗아갔습니다.",
+    "location": {
+      "name": "아일랜드 더블린",
+      "country": "아일랜드 (당시 영국)",
+      "lat": 53.35,
+      "lng": -6.26
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 3.3,
+      "temp_min_c": 1.7,
+      "temp_max_c": 4.9,
+      "precip_mm": 5.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1839_TMIN_2m.nc?var=tmin&latitude=53.3500&longitude=353.7400&time_start=1839-01-06T00:00:00Z&time_end=1839-01-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1839년 1월 6일 오후, '대바람의 밤(The Night of the Big Wind)'이라 불리는 폭풍이 아일랜드 전역을 휩쓸었다. 북더블린 주택의 20~25%가 부서지고 배 42척이 좌초했으며, 수백 명이 숨졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 아일랜드 더블린 격자는 최저 1.7°C·최고 4.9°C, 강수량 5.7mm의 비 날씨로 재분석됩니다. 오후부터 하늘이 검게 무너져 내리더니 밤새 폭풍이 지붕을 날리고 배를 부쉈다.",
+      "significance": "아일랜드 300년 만의 최악의 폭풍으로, 폭풍 피해 기록과 기상 관측의 중요성을 일깨운 사건.",
+      "sources": [
+        {
+          "title": "Wikipedia — Night of the Big Wind (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Night_of_the_Big_Wind"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "windstorm",
+      "ireland",
+      "1839",
+      "storm",
+      "dublin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1839년 1월 6일 오후, 아일랜드의 하늘이 검게 무너져 내렸다. 밤새 휩쓴 폭풍이 지붕을 날리고 배를 부쉈다."
+  },
+  {
+    "id": "world-blizzard-of-1996",
+    "slug": "blizzard-of-1996",
+    "mmdd": "01-06",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 1월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1996년 블리자드 — 워싱턴을 덮친 'Furlough Storm'",
+    "one_liner": "1996년 1월 6일 시작된 북동부 대설이 워싱턴·필라델피아·뉴욕을 덮쳐 수십 인치의 눈과 함께 동부 해안을 마비시켰습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -4.9,
+      "temp_min_c": -6.7,
+      "temp_max_c": -2.8,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9000&longitude=-77.0400&start_date=1996-01-06&end_date=1996-01-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 1월 6일~8일, 노리'이스터가 미국 동부 해안을 강타해 워싱턴 D.C.에 17~21인치, 필라델피아에 30인치가 넘는 눈을 쏟았다. 연방정부 셧다운 기간과 겹쳐 'Furlough Storm'이라 불렸고, 100명 이상이 목숨을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 격자는 눈(WMO 73)에 최저 -6.7°C·최고 -2.8°C(일평균 -4.9°C)였고, 강수량 0.8mm, 최대 풍속 12.7km/h였습니다. 멕시코만에서 태어난 저기압이 동부 해안으로 올라가며 눈구름을 쏟아냈고, 수도 워싱턴이 흰 눈에 묻히기 시작했다.",
+      "significance": "20세기 후반 미국 동부 최악의 겨울 폭풍 중 하나로, 워싱턴과 필라델피아의 기록적 적설을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 1996 United States blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/January_1996_United_States_blizzard"
+        },
+        {
+          "title": "NOAA/NWS — Blizzard of '96 Service Assessment (January 6-8, 1996)",
+          "url": "https://www.weather.gov/media/publications/assessments/bz-mrg.pdf"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "us-east-coast",
+      "1996",
+      "snow",
+      "nor-easter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1996년 1월 6일, 멕시코만에서 태어난 저기압이 동부 해안으로 올라가며 눈구름을 쏟아냈다. 수도 워싱턴이 흰 눈에 묻히기 시작했다."
+  },
+  {
+    "id": "world-blizzard-1886",
+    "slug": "blizzard-1886",
+    "mmdd": "01-06",
+    "year": 1886,
+    "solar_year": 1886,
+    "display_date": "1886년 1월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1886년 1월 대블리자드 — 대평원의 소떼가 얼어 죽다",
+    "one_liner": "1886년 1월 6일부터 미국 대평원을 덮친 눈보라로 수많은 소가 얼어 죽어 'Big Die-Up'이라 불렸습니다.",
+    "location": {
+      "name": "미국 캔자스주 닷지시티",
+      "country": "미국",
+      "lat": 37.75,
+      "lng": -100.02
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -2.3,
+      "temp_min_c": -6.2,
+      "temp_max_c": 1.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1886_TMIN_2m.nc?var=tmin&latitude=37.7500&longitude=259.9800&time_start=1886-01-06T00:00:00Z&time_end=1886-01-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1886년 1월 6일, 텍사스에서 발달한 온대 저기압이 대평원과 동부로 북상하며 캔자스·네브래스카·콜로라도에 눈보라를 몰고 왔다. 혹한과 강풍으로 대평원의 소떼가 대거 얼어 죽는 'Big Die-Up'이 벌어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캔자스주 닷지시티 격자는 최저 -6.2°C·최고 1.6°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 늦은 밤 대평원에 다시 눈보라가 몰아쳤다. 바람에 실린 눈과 혹한이 들판의 소떼를 얼려 세웠다.",
+      "significance": "미국 목축업의 지형을 바꾼 겨울 재난으로, 이후 겨울 방목 방식이 달라졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 1886 blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/January_1886_blizzard"
+        },
+        {
+          "title": "NWS Aberdeen — This Day in Weather History: January 6th",
+          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Jan_06"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "blizzard",
+      "great-plains",
+      "1886",
+      "cattle",
+      "snow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1886년 1월 6일 늦은 밤, 대평원에 다시 눈보라가 몰아쳤다. 바람에 실린 눈과 혹한이 들판의 소떼를 얼려 세웠다."
+  }
+]

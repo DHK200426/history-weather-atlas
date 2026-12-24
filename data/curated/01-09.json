@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-changgyeongho-sinking-1953",
+    "slug": "changgyeongho-sinking-1953",
+    "mmdd": "01-09",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 1월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "창경호 침몰 — 부산 앞바다의 거센 바람",
+    "one_liner": "1953년 1월 9일 밤, 여수에서 부산으로 가던 정기 여객선 창경호가 다대포 앞바다에서 강풍과 풍랑을 만나 침몰했습니다.",
+    "location": {
+      "name": "부산 다대포 앞바다",
+      "country": "대한민국",
+      "lat": 35.04,
+      "lng": 128.96
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 6.9,
+      "temp_min_c": -1.0,
+      "temp_max_c": 12.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.6,
+      "station_distance_km": 8.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0400&longitude=128.9600&start_date=1953-01-09&end_date=1953-01-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 1월 9일 밤 10시 20분경, 여수에서 부산으로 가던 정기 여객선 창경호가 다대포 앞바다에서 갑자기 몰아친 강풍과 풍랑을 만나 침몰했다. 승선 인원 230~300명 가운데 7~8명만 구조됐고, 과적과 노후 선체가 피해를 키웠다.",
+      "weather_context": "ERA5 재분석에서 이날 부산 다대포 앞바다 격자는 구름 조금(WMO 2)에 최저 -1.0°C·최고 12.8°C(일평균 6.9°C)였고, 강수량 0.0mm, 최대 풍속 24.6km/h였습니다. 겨울 밤 부산 앞바다에 강풍이 몰아치며 높은 파도가 일었다. 그 어둠과 바람이 여객선을 삼켰다.",
+      "significance": "한국전쟁 중이던 1953년 겨울 발생한 대형 해난으로, 이후 해상 안전과 선박 검사 문제가 도마에 올랐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 창경호 침몰 사고 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/창경호_침몰_사고"
+        },
+        {
+          "title": "연합뉴스 — [사진오늘] 잊힌 '창경호'의 비극 (2018-01-08)",
+          "url": "https://www.yna.co.kr/view/AKR20180107026000013"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "maritime-disaster",
+      "busan",
+      "1953",
+      "storm",
+      "ferry"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1953년 1월 9일 밤, 부산 앞바다에 강풍이 몰아쳤다. 그 바람과 파도가 여객선 창경호를 삼켰다."
+  },
+  {
+    "id": "world-nimrod-farthest-south-1909",
+    "slug": "nimrod-farthest-south-1909",
+    "mmdd": "01-09",
+    "year": 1909,
+    "solar_year": 1909,
+    "display_date": "1909년 1월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "님로드 원정대 — 88°23′, 가장 남쪽에 닿은 사람들",
+    "one_liner": "1909년 1월 9일, 섀클턴이 이끄는 님로드 원정대가 남위 88°23′에 도달해 당시 인류 최남단 기록을 세웠습니다.",
+    "location": {
+      "name": "남극 대륙 남위 88°23′ (로스빙붕 위)",
+      "country": "남극",
+      "lat": -88.38,
+      "lng": 162.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -22.0,
+      "temp_min_c": -23.4,
+      "temp_max_c": -20.6,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1909_TMIN_2m.nc?var=tmin&latitude=-88.3800&longitude=162.0000&time_start=1909-01-09T00:00:00Z&time_end=1909-01-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1909년 1월 9일, 어니스트 섀클턴의 님로드 원정대(영국 남극 원정대)가 남극점에서 약 180km 못 미친 남위 88°23′에 도달했다. 극점 정복에는 실패했지만 당시 인류가 도달한 가장 남쪽 지점이었고, 식량 부족과 혹한 속에서 무사히 귀환했다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 대륙 남위 88°23′ 격자는 최저 -23.4°C·최고 -20.6°C, 강수량 Nonemm의 쌀쌀함 날씨로 재분석됩니다. 끝없이 펼쳐진 남극의 얼음벌판 위, 여름 햇살이 낮게 비스듬히 드리운 자리에서 깃발이 꽂혔다.",
+      "significance": "인류 최초의 최남단 기록으로, 3년 뒤 아문센과 스콧의 남극점 경쟁을 앞당긴 선구적 도전.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nimrod Expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nimrod_Expedition"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "shackleton",
+      "nimrod-expedition",
+      "1909",
+      "south-pole"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1909년 1월 9일, 끝없이 펼쳐진 남극의 얼음벌판 위에서 섀클턴의 일행이 남위 88°23′에 깃발을 꽂았다."
+  },
+  {
+    "id": "world-cierva-autogyro-1923",
+    "slug": "cierva-autogyro-1923",
+    "mmdd": "01-09",
+    "year": 1923,
+    "solar_year": 1923,
+    "display_date": "1923년 1월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시에르바의 오토자이로 첫 비행 — 회전날개로 하늘을 나르다",
+    "one_liner": "1923년 1월 9일, 후안 데 라 시에르바가 마드리드에서 회전날개 항공기 '오토자이로'를 처음으로 날렸습니다.",
+    "location": {
+      "name": "스페인 마드리드 헤타페 비행장",
+      "country": "스페인",
+      "lat": 40.3,
+      "lng": -3.72
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 5.7,
+      "temp_min_c": 1.7,
+      "temp_max_c": 9.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1923_TMIN_2m.nc?var=tmin&latitude=40.3000&longitude=356.2800&time_start=1923-01-09T00:00:00Z&time_end=1923-01-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1923년 1월 9일, 스페인 엔지니어 후안 데 라 시에르바가 마드리드 헤타페 비행장에서 회전날개 항공기 C.4 오토자이로를 처음으로 날렸다. 날개가 엔진이 아니라 바람을 받아 스스로 회전하며 양력을 만드는 방식으로, 헬리콥터와 회전익 항공 시대의 문을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 스페인 마드리드 헤타페 비행장 격자는 최저 1.7°C·최고 9.7°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 겨울 마드리드의 맑은 하늘 아래, 바람을 받아 스스로 도는 날개를 단 비행기가 처음으로 떠올랐다.",
+      "significance": "오토자이로(자전 회전익기)의 첫 비행으로, 현대 헬리콥터와 회전익 항공 기술의 출발점.",
+      "sources": [
+        {
+          "title": "Wikipedia — Juan de la Cierva (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Juan_de_la_Cierva"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "autogyro",
+      "cierva",
+      "1923",
+      "madrid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ciervas_1st_autogiro.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ciervas_1st_autogiro.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ciervas_1st_autogiro.jpg",
+      "title": "File:Ciervas 1st autogiro.jpg",
+      "dateLabel": "1923년경 (추정)",
+      "credit": "centennialofflight.net / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1923년 첫 비행에 성공한 후안 데 라 시에르바의 C.4 오토자이로",
+      "verified": false
+    },
+    "whyThisDaySky": "1923년 1월 9일, 마드리드의 겨울 하늘 아래에서 바람을 받아 스스로 도는 날개를 단 오토자이로가 처음으로 떠올랐다."
+  }
+]

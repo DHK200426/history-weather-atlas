@@ -1,0 +1,201 @@
+[
+  {
+    "id": "kr-hanseongho-sinking-1973",
+    "slug": "hanseongho-sinking-1973",
+    "mmdd": "01-25",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 1월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한성호 침몰 — 폭풍주의보 속에 떠난 여객선",
+    "one_liner": "1973년 1월 25일, 진도 앞바다에서 여객선 한성호가 거센 파도에 뒤집혀 60명 넘게 숨지거나 실종됐습니다.",
+    "location": {
+      "name": "전라남도 진도군 지산면 앞바다",
+      "country": "대한민국",
+      "lat": 34.47,
+      "lng": 126.27
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 6.5,
+      "temp_min_c": 4.3,
+      "temp_max_c": 7.6,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 31.8,
+      "station_distance_km": 1.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.4700&longitude=126.2700&start_date=1973-01-25&end_date=1973-01-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 1월 25일 오후 2시 30분경, 목포를 떠나 조도로 가던 여객선 한성호가 진도군 지산면 앞바다에서 거센 파도에 기울어 침몰했다. 폭풍주의보가 내려진 가운데 강한 북서풍과 높은 파도가 일었고, 60명 넘게 숨지거나 실종됐다.",
+      "weather_context": "ERA5 재분석에서 이날 전라남도 진도군 지산면 앞바다 격자는 이슬비(WMO 51)에 최저 4.3°C·최고 7.6°C(일평균 6.5°C)였고, 강수량 1.5mm, 최대 풍속 31.8km/h였습니다. 남서해에 폭풍주의보가 내려진 가운데 북서풍이 몰아쳤다. 그 바람과 삼각파도가 여객선 한성호를 뒤집었다.",
+      "significance": "폭풍주의보 속 무리한 출항과 과적으로 피해가 커진 해난으로, 이후 해상 안전 규정이 강화됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 한성호 침몰 사고 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/한성호_침몰_사고"
+        },
+        {
+          "title": "한겨레 — [역사 속 오늘] 45년 전 오늘, 진도 앞바다에서 여객선 한성호 침몰 (2018-01-25)",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/829331.html"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "maritime-disaster",
+      "jindo",
+      "1973",
+      "storm",
+      "ferry"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1973년 1월 25일, 남서해에 폭풍주의보가 내려진 가운데 북서풍이 몰아쳤다. 그 바람과 삼각파도가 여객선 한성호를 뒤집었다."
+  },
+  {
+    "id": "world-battle-of-the-bulge-ends-1945",
+    "slug": "battle-of-the-bulge-ends-1945",
+    "mmdd": "01-25",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 1월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "벌지 전투 종료 — 눈과 혹한의 한 달이 끝나다",
+    "one_liner": "1945년 1월 25일, 독일군의 마지막 대반격이던 벌지 전투가 끝났습니다. 한 달 가까이 눈보라와 혹한 속에서 벌어진 싸움이었습니다.",
+    "location": {
+      "name": "벨기에 바스토뉴 (아르덴)",
+      "country": "벨기에",
+      "lat": 50.0,
+      "lng": 5.72
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -14.6,
+      "temp_min_c": -17.3,
+      "temp_max_c": -11.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.9,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0000&longitude=5.7200&start_date=1945-01-25&end_date=1945-01-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 1월 25일, 독일군의 마지막 대반격이던 벌지 전투가 끝났다. 1944년 12월 16일 시작된 공세는 눈보라와 혹한 속에서 벌어졌고, 연합군은 아르덴의 바스토뉴를 지켜내며 독일군을 밀어냈다.",
+      "weather_context": "ERA5 재분석에서 이날 벨기에 바스토뉴 격자는 흐림(WMO 3)에 최저 -17.3°C·최고 -11.0°C(일평균 -14.6°C)였고, 강수량 0.0mm, 최대 풍속 14.9km/h였습니다. 아르덴의 겨울 숲에서 벌지 전투가 끝났다. 눈과 혹한이 지배했던 한 달의 싸움이었다.",
+      "significance": "서부전선 최대의 전투 중 하나로, 독일군의 마지막 대반격을 좌절시켜 전쟁 종결을 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Bulge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world-war-2",
+      "ardennes",
+      "1945",
+      "winter",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1945년 1월 25일, 아르덴의 겨울 숲에서 벌지 전투가 끝났다. 눈과 혹한이 지배했던 한 달의 싸움이었다."
+  },
+  {
+    "id": "world-clementine-launch-1994",
+    "slug": "clementine-launch-1994",
+    "mmdd": "01-25",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 1월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "클레멘타인 발사 — 달로 향한 값싼 탐사선",
+    "one_liner": "1994년 1월 25일, 미국의 달 탐사선 클레멘타인이 캘리포니아 밴덴버그에서 발사돼 달 궤도에서 달 표면 전체를 관측했습니다.",
+    "location": {
+      "name": "미국 캘리포니아 밴덴버그 공군기지",
+      "country": "미국",
+      "lat": 34.63,
+      "lng": -120.58
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.4,
+      "temp_min_c": 7.2,
+      "temp_max_c": 11.0,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6300&longitude=-120.5800&start_date=1994-01-25&end_date=1994-01-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 1월 25일, 미국 국방부와 NASA의 달 탐사선 클레멘타인이 캘리포니아 밴덴버그 공군기지에서 발사됐다. 달 궤도를 돌며 달 표면 전체를 관측했고, 이듬해 달의 남극에서 물의 흔적을 시사하는 신호를 보냈다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 밴덴버그 공군기지 격자는 이슬비(WMO 51)에 최저 7.2°C·최고 11.0°C(일평균 9.4°C)였고, 강수량 1.8mm, 최대 풍속 14.8km/h였습니다. 캘리포니아 해안의 겨울 하늘을 클레멘타인이 가르며 달 궤도로 향했다.",
+      "significance": "달 전체를 값싸게 관측한 탐사선으로, 달 남극 물 탐사의 단서를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Clementine (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Clementine_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "moon",
+      "clementine",
+      "1994",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1994년 1월 25일, 캘리포니아 해안의 겨울 하늘을 클레멘타인이 가르며 달 궤도로 향했다."
+  }
+]

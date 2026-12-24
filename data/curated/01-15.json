@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-us-airways-1549-2009",
+    "slug": "us-airways-1549-2009",
+    "mmdd": "01-15",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 1월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허드슨강의 기적 — 새 떼와 부딪힌 뒤 강 위에 내리다",
+    "one_liner": "2009년 1월 15일, 이륙 직후 새 떼와 충돌해 엔진을 잃은 여객기가 허드슨강에 비상 착륙해 155명 전원이 살았습니다.",
+    "location": {
+      "name": "미국 뉴욕 허드슨강",
+      "country": "미국",
+      "lat": 40.77,
+      "lng": -74.01
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -8.8,
+      "temp_min_c": -12.0,
+      "temp_max_c": -5.9,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 16.0,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7700&longitude=-74.0100&start_date=2009-01-15&end_date=2009-01-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 1월 15일 오후, 라과디아 공항을 이륙한 US 에어웨이스 1549편(에어버스 A320)이 캐나다기러기 떼와 충돌해 양쪽 엔진이 멈췄다. 체슬리 설렌버거 기장은 6분 만에 맨해튼 서쪽 허드슨강 수면에 비상 착륙해 탑승자 155명 전원을 살렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 허드슨강 격자는 눈(WMO 71)에 최저 -12.0°C·최고 -5.9°C(일평균 -8.8°C)였고, 강수량 0.9mm, 최대 풍속 16.0km/h였습니다. 영하의 겨울 하늘을 나던 여객기가 새 떼와 부딪힌 뒤, 허드슨강 수면 위에 극적으로 내려앉았다.",
+      "significance": "겨울철 조류 충돌과 수상 불시착 대응을 보여준 사례로 '허드슨강의 기적'이라 불린다.",
+      "sources": [
+        {
+          "title": "Wikipedia — US Airways Flight 1549 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "aviation",
+      "new-york",
+      "hudson",
+      "2009",
+      "emergency-landing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/US_Air_Flight_1549_rescue_efforts.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/US_Air_Flight_1549_rescue_efforts.jpg/1280px-US_Air_Flight_1549_rescue_efforts.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg",
+      "title": "File:US Air Flight 1549 rescue efforts.jpg",
+      "dateLabel": "2009-01-15 (확정)",
+      "credit": "Chris Gardner, USACE New York District / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2009년 1월 15일, 허드슨강에 내려앉은 US 에어웨이스 1549편과 구조 보트들",
+      "verified": true
+    },
+    "whyThisDaySky": "2009년 1월 15일, 영하의 겨울 하늘을 나던 여객기가 새 떼와 부딪혀 엔진을 잃었다. 기장은 허드슨강 위에 비행기를 내려 앉혔다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3:31 (현지 시각)"
+  },
+  {
+    "id": "world-regents-park-ice-collapse-1867",
+    "slug": "regents-park-ice-collapse-1867",
+    "mmdd": "01-15",
+    "year": 1867,
+    "solar_year": 1867,
+    "display_date": "1867년 1월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리젠츠 파크 얼음 붕괴 — 런던 호수가 삼킨 사람들",
+    "one_liner": "1867년 1월 15일, 런던 리젠츠 파크 호수의 얼음이 갑자기 꺼지며 빙판 위에 있던 사람들이 얼음물에 빠져 40명이 숨졌습니다.",
+    "location": {
+      "name": "영국 런던 리젠츠 파크",
+      "country": "영국",
+      "lat": 51.531,
+      "lng": -0.157
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -2.8,
+      "temp_min_c": -5.2,
+      "temp_max_c": -0.4,
+      "precip_mm": 1.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1867_TMIN_2m.nc?var=tmin&latitude=51.5310&longitude=0.0000&time_start=1867-01-15T00:00:00Z&time_end=1867-01-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1867년 1월 15일, 런던 리젠츠 파크의 스키팅 호수에서 열린 아이스 스케이팅 자리에서 얼음이 갑자기 무너져 내렸다. 수백 명이 얼음물에 빠졌고 40명이 목숨을 잃어, 빙판 안전에 대한 경각심을 일으켰다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 리젠츠 파크 격자는 최저 -5.2°C·최고 -0.4°C, 강수량 1.2mm의 쌀쌀함 날씨로 재분석됩니다. 추위로 얼어붙은 호수 위에 사람들이 모였지만, 얼음은 견디지 못하고 한순간에 꺼져 내렸다.",
+      "significance": "빙판 위 안전과 얼음 두께 확인의 중요성을 일깨운 빅토리아 시대의 비극.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 15 (On this day)",
+          "url": "https://en.wikipedia.org/wiki/January_15"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "ice",
+      "london",
+      "1867",
+      "winter",
+      "accident"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1867년 1월 15일, 추위로 얼어붙은 리젠츠 파크 호수의 빙판이 꺼져 내리며 그 위에 있던 사람들을 삼켰다."
+  },
+  {
+    "id": "world-hunga-tonga-eruption-2022",
+    "slug": "hunga-tonga-eruption-2022",
+    "mmdd": "01-15",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 1월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "훙가 통가 화산 폭발 — 하늘을 갈라 놓은 화산재 기둥",
+    "one_liner": "2022년 1월 15일, 남태평양의 훙가 통가 화산이 대폭발해 화산재 기둥이 대기권 높이까지 치솟고 쓰나미가 태평양 전역으로 퍼졌습니다.",
+    "location": {
+      "name": "남태평양 훙가 통가·훙가 하아파이 화산",
+      "country": "통가",
+      "lat": -20.55,
+      "lng": -175.38
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.3,
+      "temp_min_c": 26.3,
+      "temp_max_c": 27.9,
+      "precip_mm": 2.0,
+      "wind_kmh_max": 22.4,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.5500&longitude=-175.3800&start_date=2022-01-15&end_date=2022-01-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 1월 15일, 남태평양의 훙가 통가 화산이 대규모로 폭발했다. 화산재와 수증기 기둥이 대기권 높이까지 치솟으며 충격파와 쓰나미가 태평양 전역으로 퍼졌고, 통가의 통신이 끊기고 해안 지역이 쓰나미에 휩쓸렸다.",
+      "weather_context": "ERA5 재분석에서 이날 남태평양 훙가 통가·훙가 하아파이 화산 격자는 이슬비(WMO 51)에 최저 26.3°C·최고 27.9°C(일평균 27.3°C)였고, 강수량 2.0mm, 최대 풍속 22.4km/h였습니다. 작은 화산섬이 하늘로 거대한 화산재 구름을 뿜어 올려, 위성에서도 보이는 충격파가 대기를 흔들었다.",
+      "significance": "21세기 가장 강력한 화산 분화 중 하나로, 대기 중 수증기와 기후 영향 연구의 중요한 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2022 Hunga Tonga–Hunga Haʻapai eruption and tsunami (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2022_Hunga_Tonga–Hunga_Haʻapai_eruption_and_tsunami"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "volcano",
+      "tonga",
+      "2022",
+      "tsunami",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/ISS-66_Atmospheric_plume_from_2022_Hunga_Tonga_eruption.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ISS-66_Atmospheric_plume_from_2022_Hunga_Tonga_eruption.jpg/1280px-ISS-66_Atmospheric_plume_from_2022_Hunga_Tonga_eruption.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:ISS-66_Atmospheric_plume_from_2022_Hunga_Tonga_eruption.jpg",
+      "title": "File:ISS-66 Atmospheric plume from 2022 Hunga Tonga eruption.jpg",
+      "dateLabel": "2022-01-16 (확정)",
+      "credit": "NASA / Kayla Barron (ISS) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2022년 1월 16일, 국제우주정거장에서 본 훙가 통가 화산재 기둥",
+      "verified": true
+    },
+    "whyThisDaySky": "2022년 1월 15일, 남태평양의 작은 화산섬이 하늘로 거대한 화산재 구름을 뿜어 올려 지구의 대기까지 흔들었다."
+  }
+]

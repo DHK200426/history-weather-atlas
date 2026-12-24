@@ -1,0 +1,214 @@
+[
+  {
+    "id": "world-ms-jan-heweliusz-1993",
+    "slug": "ms-jan-heweliusz-1993",
+    "mmdd": "01-14",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "얀 헤벨리우스호 침몰 — 발트해 겨울 폭풍 속에서",
+    "one_liner": "1993년 1월 14일 새벽, 발트해에서 폴란드 페리가 허리케인급 폭풍을 만나 전복해 55명이 숨졌습니다.",
+    "location": {
+      "name": "발트해 뤼겐섬 아르코나 곶 앞바다",
+      "country": "독일 (발트해)",
+      "lat": 54.65,
+      "lng": 13.45
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 5.3,
+      "temp_min_c": 3.9,
+      "temp_max_c": 9.7,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 94.0,
+      "station_distance_km": 8.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.6500&longitude=13.4500&start_date=1993-01-14&end_date=1993-01-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 1월 14일 새벽 4시 10분경, 폴란드 페리 얀 헤벨리우스호가 뤼겐섬 아르코나 곶 앞 발트해에서 허리케인급 폭풍을 만나 기울기 시작해 한 시간 뒤 뒤집혔다. 승객과 승무원 64명 중 55명이 숨지고 9명만 구조돼, 폴란드 최악의 평시 해난 사고로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 발트해 뤼겐섬 아르코나 곶 앞바다 격자는 이슬비(WMO 53)에 최저 3.9°C·최고 9.7°C(일평균 5.3°C)였고, 강수량 1.2mm, 최대 풍속 94.0km/h였습니다. 새벽의 발트해에 폭풍이 몰아쳐 높은 파도가 일었고, 어둠 속에서 페리가 뒤집혔다.",
+      "significance": "발트해 겨울 폭풍이 일으킨 대형 해난으로, 이후 페리 안전 규정이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — MS Jan Heweliusz (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/MS_Jan_Heweliusz"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "maritime-disaster",
+      "baltic-sea",
+      "1993",
+      "storm",
+      "ferry"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1993년 1월 14일 새벽, 발트해에 겨울 폭풍이 몰아쳤다. 그 어둠과 파도 속에서 폴란드 페리가 뒤집혔다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 04:10 (현지 시각)"
+  },
+  {
+    "id": "world-amundsen-ross-ice-shelf-1911",
+    "slug": "amundsen-ross-ice-shelf-1911",
+    "mmdd": "01-14",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아문센, 로스빙붕에 닿다 — 남극점을 향한 출발",
+    "one_liner": "1911년 1월 14일, 아문센의 남극 원정대가 로스빙붕 동쪽 끝 베일 오브 웨일스에 상륙해 기지를 세웠습니다.",
+    "location": {
+      "name": "남극 로스빙붕 베일 오브 웨일스",
+      "country": "남극",
+      "lat": -78.5,
+      "lng": -164.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -4.8,
+      "temp_min_c": -6.9,
+      "temp_max_c": -2.8,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 28.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 28.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=-78.5000&longitude=196.0000&time_start=1911-01-14T00:00:00Z&time_end=1911-01-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 1월 14일, 로알 아문센의 프람호가 로스빙붕 동쪽 끝 베일 오브 웨일스에 상륙해 기지 '프람하임'을 세웠다. 여기서 10개월간 준비한 원정대는 같은 해 12월 14일 인류 최초로 남극점에 도달했다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 로스빙붕 베일 오브 웨일스 격자는 최저 -6.9°C·최고 -2.8°C, 강수량 1.0mm의 쌀쌀함 날씨로 재분석됩니다. 남극의 여름, 밤에도 해가 지지 않는 하늘 아래 거대한 얼음벽 끝에 배가 닿았다.",
+      "significance": "인류 최초 남극점 도달로 이어진 원정의 출발점이 된 상륙.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amundsen's South Pole expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "amundsen",
+      "framheim",
+      "1911",
+      "south-pole"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1911년 1월 14일, 아문센의 배가 남극의 거대한 얼음벽 로스빙붕 끝에 닿았다. 남극점을 향한 백야의 여정이 그곳에서 시작됐다."
+  },
+  {
+    "id": "world-chicago-blizzard-1979",
+    "slug": "chicago-blizzard-1979",
+    "mmdd": "01-14",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1979년 시카고 대폭설 — 도시가 눈에 묻히다",
+    "one_liner": "1979년 1월 13~14일, 30시간 넘게 이어진 폭설로 시카고에 20인치 넘는 눈이 쌓이고 도시 기능이 마비됐습니다.",
+    "location": {
+      "name": "미국 일리노이주 시카고",
+      "country": "미국",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -15.1,
+      "temp_min_c": -23.4,
+      "temp_max_c": -6.7,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 38.8,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.8800&longitude=-87.6300&start_date=1979-01-14&end_date=1979-01-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 1월 13일부터 14일까지 시카고를 덮친 겨울 폭풍은 30시간 동안 20.7인치(약 53cm)의 눈을 쏟아냈다. 폭설과 강풍으로 도로와 공항이 마비되고 수십 명이 목숨을 잃어, 시카고 역사상 두 번째로 무거운 적설로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 시카고 격자는 눈(WMO 73)에 최저 -23.4°C·최고 -6.7°C(일평균 -15.1°C)였고, 강수량 2.2mm, 최대 풍속 38.8km/h였습니다. 눈구름이 시카고 상공에 머물며 30시간 넘게 눈을 쏟아냈고, 호수에서 부는 바람이 도시를 하얗게 뒤덮었다.",
+      "significance": "1970년대 미국 오하이오 계곡에서 유일하게 '도시 마비' 등급으로 기록된 겨울 폭풍.",
+      "sources": [
+        {
+          "title": "Wikipedia — January 1979 North American blizzard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/January_1979_North_American_blizzard"
+        },
+        {
+          "title": "NWS — Weather History for January 14 (Chicago 20.7인치)",
+          "url": "https://www.weatherforyou.com/weather_history/1/14"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "chicago",
+      "1979",
+      "snow",
+      "winter-storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/38_Jan_1979_Shoveling_snow_Chicago.jpg/1280px-38_Jan_1979_Shoveling_snow_Chicago.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:38_Jan_1979_Shoveling_snow_Chicago.jpg",
+      "title": "File:38 Jan 1979 Shoveling snow Chicago.jpg",
+      "dateLabel": "1979년 1월 (확정)",
+      "credit": "Downtowngal / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1979년 1월 시카고 미시간가에서 눈을 치우는 사람들",
+      "verified": true
+    },
+    "whyThisDaySky": "1979년 1월 14일, 시카고의 하늘에서 30시간째 눈이 쏟아지고 있었다. 도시는 50cm 넘는 눈 아래 멈춰 섰다."
+  }
+]

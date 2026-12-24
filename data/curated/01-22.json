@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-boeing-747-first-flight-1970",
+    "slug": "boeing-747-first-flight-1970",
+    "mmdd": "01-22",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 1월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보잉 747 첫 상업 비행 — 점보 제트 시대의 개막",
+    "one_liner": "1970년 1월 22일, 팬아메리칸항공의 보잉 747이 뉴욕 JFK 공항을 떠나 런던으로 향하며 세계 첫 점보 제트 상업 운항을 시작했습니다.",
+    "location": {
+      "name": "미국 뉴욕 JFK 국제공항",
+      "country": "미국",
+      "lat": 40.64,
+      "lng": -73.78
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -14.1,
+      "temp_min_c": -17.6,
+      "temp_max_c": -9.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 25.3,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.6400&longitude=-73.7800&start_date=1970-01-22&end_date=1970-01-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 1월 22일, 팬아메리칸항공의 보잉 747이 뉴욕 JFK 공항을 출발해 런던으로 향하며 세계 최초의 점보 제트 여객기 상업 운항을 시작했다. 광동체 설계로 좌석 단가를 낮춰 대중 항공 시대를 넓힌 기종이다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 JFK 국제공항 격자는 흐림(WMO 3)에 최저 -17.6°C·최고 -9.2°C(일평균 -14.1°C)였고, 강수량 0.0mm, 최대 풍속 25.3km/h였습니다. 뉴욕 JFK 공항의 겨울 하늘을 400석이 넘는 점보 제트가 처음으로 승객을 태우고 떠났다.",
+      "significance": "세계 최초의 광동체 점보 여객기 상업 운항으로, 국제선 항공 여행의 대중화를 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boeing 747 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boeing_747"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "aviation",
+      "boeing-747",
+      "jfk",
+      "1970",
+      "jumbo-jet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/N736PA_Clipper_Victor_Pan_Am_Boeing_747-121%2C_London_Heathrow.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/N736PA_Clipper_Victor_Pan_Am_Boeing_747-121%2C_London_Heathrow.jpg/1280px-N736PA_Clipper_Victor_Pan_Am_Boeing_747-121%2C_London_Heathrow.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:N736PA_Clipper_Victor_Pan_Am_Boeing_747-121,_London_Heathrow.jpg",
+      "title": "File:N736PA Clipper Victor Pan Am Boeing 747-121, London Heathrow.jpg",
+      "dateLabel": "1977-03-05 (확정)",
+      "credit": "Paul Seymour / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "첫 상업 비행 기체인 팬아메리칸 보잉 747 '클리퍼 빅터' (1977년 히스로)",
+      "verified": false
+    },
+    "whyThisDaySky": "1970년 1월 22일, 뉴욕 JFK 공항의 겨울 하늘을 400석이 넘는 점보 제트가 처음으로 승객을 태우고 떠났다."
+  },
+  {
+    "id": "world-apollo-5-1968",
+    "slug": "apollo-5-1968",
+    "mmdd": "01-22",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 1월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 5호 발사 — 달 착륙선의 첫 무인 시험",
+    "one_liner": "1968년 1월 22일, NASA가 아폴로 5호를 발사해 달 착륙선의 첫 무인 비행 시험을 치렀습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 17.7,
+      "temp_min_c": 14.7,
+      "temp_max_c": 21.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1968-01-22&end_date=1968-01-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 1월 22일, NASA가 아폴로 5호를 발사해 달 착륙선(LM-1)의 첫 무인 비행 시험을 치렀다. 시험 중 엔진이 예정보다 일찍 꺼지는 문제가 드러났지만, 달 착륙선의 구조와 추진 체계를 지상에서 검증한 첫 걸음이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 맑음(WMO 0)에 최저 14.7°C·최고 21.3°C(일평균 17.7°C)였고, 강수량 0.0mm, 최대 풍속 12.7km/h였습니다. 케네디 우주센터의 겨울 하늘을 아폴로 5호가 가르며 달 착륙선의 첫 시험을 시작했다.",
+      "significance": "달 착륙선의 첫 비행 시험으로, 아폴로 달 착륙 계획의 핵심 장비를 검증했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 5 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_5"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "apollo",
+      "lunar-module",
+      "1968",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Early_evening_launch_of_Apollo_5_from_pad_37B.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Early_evening_launch_of_Apollo_5_from_pad_37B.jpg/1280px-Early_evening_launch_of_Apollo_5_from_pad_37B.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Early_evening_launch_of_Apollo_5_from_pad_37B.jpg",
+      "title": "File:Early evening launch of Apollo 5 from pad 37B.jpg",
+      "dateLabel": "1968-01-22 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1968년 1월 22일 저녁, 패드 37B에서 발사되는 아폴로 5호",
+      "verified": true
+    },
+    "whyThisDaySky": "1968년 1월 22일, 케네디 우주센터의 겨울 하늘을 아폴로 5호가 가르며 달 착륙선의 첫 시험을 시작했다."
+  },
+  {
+    "id": "world-battle-of-anzio-1944",
+    "slug": "battle-of-anzio-1944",
+    "mmdd": "01-22",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 1월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "안치오 상륙 — 로마 뒤통수를 노린 기습 상륙",
+    "one_liner": "1944년 1월 22일, 연합군이 이탈리아 안치오와 네투노 해안에 상륙해 로마 남서쪽에 교두보를 만들었습니다.",
+    "location": {
+      "name": "이탈리아 안치오",
+      "country": "이탈리아",
+      "lat": 41.45,
+      "lng": 12.63
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.2,
+      "temp_min_c": 6.6,
+      "temp_max_c": 11.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 8.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.4500&longitude=12.6300&start_date=1944-01-22&end_date=1944-01-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 1월 22일, 연합군이 이탈리아 안치오와 네투노 해안에 상륙해 로마 남서쪽에 교두보를 만들었다. 기습은 성공했지만 해안에 머무는 사이 독일군이 반격을 준비하며 전선은 넉 달 가까이 교착됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 안치오 격자는 흐림(WMO 3)에 최저 6.6°C·최고 11.9°C(일평균 9.2°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다. 1944년 1월 22일 이른 새벽, 안치오 해안에 연합군 상륙정이 닿았다. 겨울 바다 위로 지원 함대가 늘어섰다.",
+      "significance": "로마를 우회하려 한 연합군의 상륙 작전으로, 이후 이탈리아 전선의 교착을 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Anzio (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Anzio"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-2",
+      "italy",
+      "anzio",
+      "1944",
+      "amphibious"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1944년 1월 22일 이른 새벽, 안치오 해안에 연합군 상륙정이 닿았다. 겨울 바다 위로 지원 함대가 늘어섰다."
+  }
+]

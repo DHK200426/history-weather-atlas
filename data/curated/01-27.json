@@ -1,0 +1,197 @@
+[
+  {
+    "id": "world-siege-of-leningrad-lifted-1944",
+    "slug": "siege-of-leningrad-lifted-1944",
+    "mmdd": "01-27",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 1월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레닌그라드 포위 해제 — 872일 만에 열린 길",
+    "one_liner": "1944년 1월 27일, 소련군이 레닌그라드를 둘러싼 독일군의 포위를 완전히 풀었습니다. 872일간의 포위 속에서 혹한과 굶주림으로 수십만 명이 목숨을 잃었습니다.",
+    "location": {
+      "name": "소련 레닌그라드 (현 상트페테르부르크)",
+      "country": "소련",
+      "lat": 59.93,
+      "lng": 30.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -0.5,
+      "temp_min_c": -1.3,
+      "temp_max_c": 0.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.9300&longitude=30.3400&start_date=1944-01-27&end_date=1944-01-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 1월 27일, 소련군이 레닌그라드를 둘러싼 독일군의 포위를 완전히 풀었다. 1941년 9월부터 872일간 이어진 포위 속에서 혹한과 굶주림으로 수십만 명의 시민이 목숨을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 레닌그라드 격자는 눈(WMO 71)에 최저 -1.3°C·최고 0.2°C(일평균 -0.5°C)였고, 강수량 0.1mm, 최대 풍속 18.4km/h였습니다. 혹한과 굶주림에 시달린 레닌그라드의 겨울 하늘이 872일 만에 열렸다.",
+      "significance": "제2차 세계대전 최장의 도시 포위전으로, 포위 해제는 소련군의 대대적 반격의 신호탄이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siege of Leningrad (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "world-war-2",
+      "leningrad",
+      "1944",
+      "siege",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1944년 1월 27일, 혹한과 굶주림에 시달린 레닌그라드의 겨울 하늘이 872일 만에 열렸다."
+  },
+  {
+    "id": "world-bellingshausen-antarctica-1820",
+    "slug": "bellingshausen-antarctica-1820",
+    "mmdd": "01-27",
+    "year": 1820,
+    "solar_year": 1820,
+    "display_date": "1820년 1월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "벨링스하우젠의 남극 — 얼음벌판 너머 처음 본 대륙",
+    "one_liner": "1820년 1월 27일, 러시아 남극 원정대가 남극 연안에 접근해 얼음벌판을 목격했습니다. 인류가 남극 대륙을 처음 본 순간으로 평가됩니다.",
+    "location": {
+      "name": "남극 연안 (남위 69°21′, 서경 2°14′)",
+      "country": "남극",
+      "lat": -69.36,
+      "lng": -2.25
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "혹한·빙해",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "탐험대 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "…approaching the Antarctic coast at a point with coordinates 69º21'28\"S 2º14'50\"W and seeing ice-fields there.",
+      "hanja_seal": "氷",
+      "source_name": "역사 기록 (Wikipedia — Fabian Gottlieb von Bellingshausen)",
+      "source_url": "https://en.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen"
+    },
+    "editorial": {
+      "summary": "1820년 1월 27일(신력), 파비안 폰 벨링스하우젠과 미하일 라자레프가 이끄는 러시아 남극 원정대가 남위 69도 21분, 서경 2도 14분의 남극 연안에 접근해 얼음벌판을 목격했다. 인류가 남극 대륙을 처음 본 것으로 평가되는 순간이었다.",
+      "weather_context": "남극해의 흰 하늘 아래에서 러시아 원정대가 얼음벌판 너머 남극 대륙의 해안에 처음 다가섰습니다.",
+      "significance": "인류 최초로 남극 대륙을 목격한 것으로 평가되는 항해로, 쿡의 '남방 대륙은 없다'는 주장을 뒤집었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fabian Gottlieb von Bellingshausen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "antarctica",
+      "bellingshausen",
+      "1820",
+      "ice",
+      "discovery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1820년 1월 27일, 남극해의 흰 하늘 아래에서 러시아 원정대가 얼음벌판 너머 남극 대륙의 해안에 처음 다가섰다."
+  },
+  {
+    "id": "world-eighth-air-force-wilhelmshaven-1943",
+    "slug": "eighth-air-force-wilhelmshaven-1943",
+    "mmdd": "01-27",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 1월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첫 미국 폭격기 편대, 독일 상공에 뜨다",
+    "one_liner": "1943년 1월 27일, 미 육군 제8공군의 B-17 91대가 독일 빌헬름스하펜의 U보트 조선소를 공습했습니다. 미국 중폭격기의 독일 본토 첫 공격이었습니다.",
+    "location": {
+      "name": "독일 빌헬름스하펜",
+      "country": "독일",
+      "lat": 53.53,
+      "lng": 8.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 5.6,
+      "temp_min_c": 4.2,
+      "temp_max_c": 7.2,
+      "precip_mm": 1.6,
+      "wind_kmh_max": 24.9,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.5300&longitude=8.1100&start_date=1943-01-27&end_date=1943-01-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 1월 27일, 미 육군 제8공군의 B-17 91대가 독일 빌헬름스하펜의 U보트 조선소를 공습했다. 미국 중폭격기가 독일 본토를 공격한 첫 작전이었으나, 큰 피해를 내지는 못했다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 빌헬름스하펜 격자는 이슬비(WMO 51)에 최저 4.2°C·최고 7.2°C(일평균 5.6°C)였고, 강수량 1.6mm, 최대 풍속 24.9km/h였습니다. 겨울 북해 연안의 흐린 하늘을 B-17 편대가 가르며 독일 본토로 들어갔다.",
+      "significance": "미국 중폭격기의 독일 본토 첫 공습으로, 이후 유럽 전략 폭격의 시작을 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eighth Air Force (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eighth_Air_Force"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world-war-2",
+      "eighth-air-force",
+      "1943",
+      "bomber",
+      "wilhelmshaven"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1943년 1월 27일, 겨울 북해 연안의 흐린 하늘을 B-17 편대가 가르며 독일 본토로 들어갔다."
+  }
+]

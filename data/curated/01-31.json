@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-apollo-14-launch-1971",
+    "slug": "apollo-14-launch-1971",
+    "mmdd": "01-31",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 1월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 14호 발사 — 프라마우로 고지를 향해",
+    "one_liner": "1971년 1월 31일, 아폴로 14호가 케네디 우주센터에서 새턴 V 로켓으로 발사돼 달의 프라마우로 고지로 향했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.4,
+      "temp_min_c": 18.2,
+      "temp_max_c": 23.7,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 25.1,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1971-01-31&end_date=1971-01-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 1월 31일, 아폴로 14호가 케네디 우주센터에서 새턴 V 로켓으로 발사됐다. 앨런 셰퍼드와 에드거 미첼이 달의 프라마우로 고지에 착륙해 달표면을 탐사했고, 셰퍼드는 달에서 골프를 쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 18.2°C·최고 23.7°C(일평균 20.4°C)였고, 강수량 0.4mm, 최대 풍속 25.1km/h였습니다. 케네디 우주센터의 겨울 하늘을 새턴 V 로켓이 가르며 아폴로 14호를 달로 올려보냈다.",
+      "significance": "아폴로 계획의 세 번째 달 착륙 임무로, 달 고지대 탐사와 달 과학의 폭을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 14 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_14"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "apollo",
+      "moon",
+      "1971",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Apollo_14_Saturn_V_climbs.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Apollo_14_Saturn_V_climbs.jpg/1280px-Apollo_14_Saturn_V_climbs.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_14_Saturn_V_climbs.jpg",
+      "title": "File:Apollo 14 Saturn V climbs.jpg",
+      "dateLabel": "1971-01-31 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1971년 1월 31일, 케네디 우주센터를 떠오르는 아폴로 14호 새턴 V",
+      "verified": true
+    },
+    "whyThisDaySky": "1971년 1월 31일, 케네디 우주센터의 겨울 하늘을 새턴 V 로켓이 가르며 아폴로 14호를 달로 올려보냈다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4:03 (현지 시각)"
+  },
+  {
+    "id": "world-north-sea-flood-1953",
+    "slug": "north-sea-flood-1953",
+    "mmdd": "01-31",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 1월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1953년 북해 대홍수 — 밤사이 무너진 방조제",
+    "one_liner": "1953년 1월 31일 밤, 북해의 폭풍 해일이 네덜란드 남서부와 영국 동부 연안을 덮쳐 1,800명 넘게 숨졌습니다.",
+    "location": {
+      "name": "네덜란드 남서부 제일란트",
+      "country": "네덜란드",
+      "lat": 51.65,
+      "lng": 3.92
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 5.5,
+      "temp_min_c": 2.8,
+      "temp_max_c": 8.2,
+      "precip_mm": 8.8,
+      "wind_kmh_max": 63.1,
+      "station_distance_km": 6.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.6500&longitude=3.9200&start_date=1953-01-31&end_date=1953-01-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 1월 31일 밤부터 2월 1일 새벽까지, 북해의 폭풍 해일이 네덜란드 남서부와 영국 동부 연안의 방조제를 넘었다. 네덜란드에서 1,800명 이상, 영국에서 300명 이상이 숨졌고, 이 참사가 네덜란드 델타제 공사와 영국 템스 배리어의 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 네덜란드 남서부 제일란트 격자는 눈(WMO 73)에 최저 2.8°C·최고 8.2°C(일평균 5.5°C)였고, 강수량 8.8mm, 최대 풍속 63.1km/h였습니다. 1월 31일 밤, 북서풍과 보름 조수가 겹친 북해에서 폭풍 해일이 밀려와 방조제를 넘어 마을을 삼켰다.",
+      "significance": "네덜란드와 영국의 현대 홍수 방어 체계를 만든 참사로, 2018년 방조제 5곳 동시 폐쇄로 이어진 역사의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — North Sea flood of 1953 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "storm-surge",
+      "netherlands",
+      "1953",
+      "flood",
+      "north-sea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Watersnoodramp_1953.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Watersnoodramp_1953.jpg/1280px-Watersnoodramp_1953.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Watersnoodramp_1953.jpg",
+      "title": "File:Watersnoodramp 1953.jpg",
+      "dateLabel": "1953년 (확정)",
+      "credit": "U.S. Agency for International Development / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1953년 북해 대홍수로 물에 잠긴 네덜란드 마을 (미 육군 헬기에서 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1953년 1월 31일 밤, 북해의 폭풍 해일이 방조제를 넘어 네덜란드와 영국 동부의 마을을 삼켰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-stalingrad-surrender-1943",
+    "slug": "stalingrad-surrender-1943",
+    "mmdd": "01-31",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 1월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스탈린그라드의 항복 — 혹한에 얼어붙은 제6군",
+    "one_liner": "1943년 1월 31일, 스탈린그라드에 포위된 독일 제6군 사령관 파울루스가 소련군에 항복했습니다.",
+    "location": {
+      "name": "소련 스탈린그라드 (현 볼고그라드)",
+      "country": "소련",
+      "lat": 48.71,
+      "lng": 44.51
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -19.6,
+      "temp_min_c": -23.7,
+      "temp_max_c": -14.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.9,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7100&longitude=44.5100&start_date=1943-01-31&end_date=1943-01-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 1월 31일, 스탈린그라드에 포위된 독일 제6군 사령관 프리드리히 파울루스가 소련군에 항복했다. 영하의 혹한과 굶주림 속에 1942년 11월부터 닫힌 포위망이 완성되며 제2차 세계대전 동부전선의 흐름이 바뀌었다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 스탈린그라드 격자는 흐림(WMO 3)에 최저 -23.7°C·최고 -14.1°C(일평균 -19.6°C)였고, 강수량 0.0mm, 최대 풍속 8.9km/h였습니다. 스탈린그라드의 겨울은 혹한과 굶주림으로 얼어붙어 있었다. 포위된 독일 제6군이 그 자리에서 항복했다.",
+      "significance": "제2차 세계대전의 대전환점이 된 전투로, 독일군 최대의 패배이자 소련군의 반격이 시작된 순간이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Stalingrad (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world-war-2",
+      "stalingrad",
+      "1943",
+      "winter",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%D0%9F%D0%BB%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB-%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%D0%BC%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%B0_%D0%9F%D0%B0%D1%83%D0%BB%D1%8E%D1%81%D0%B0_%D0%B2_%D0%B3._%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%D0%9F%D0%BB%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB-%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%D0%BC%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%B0_%D0%9F%D0%B0%D1%83%D0%BB%D1%8E%D1%81%D0%B0_%D0%B2_%D0%B3._%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB-%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%D0%BC%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%B0_%D0%9F%D0%B0%D1%83%D0%BB%D1%8E%D1%81%D0%B0_%D0%B2_%D0%B3._%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5.jpg",
+      "title": "File:Пленение генерал-фельдмаршала Паулюса в г. Сталинграде.jpg",
+      "dateLabel": "1943-01-31 (확정)",
+      "credit": "Anton Zenin / Russian State Archive of Film and Photo Documents / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1943년 1월 31일, 스탈린그라드에서 소련군 장교들과 마주한 항복 직후의 파울루스 원수",
+      "verified": true
+    },
+    "whyThisDaySky": "1943년 1월 31일, 스탈린그라드의 겨울은 혹한과 굶주림으로 얼어붙어 있었다. 포위된 독일 제6군이 그 자리에서 항복했다."
+  }
+]

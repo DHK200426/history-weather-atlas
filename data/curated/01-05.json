@@ -1,0 +1,197 @@
+[
+  {
+    "id": "world-mv-braer-1993",
+    "slug": "mv-braer-1993",
+    "mmdd": "01-05",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 1월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "MV 브레어호 좌초 — 셰틀랜드 폭풍 속에서",
+    "one_liner": "1993년 1월 5일, 폭풍이 몰아치던 셰틀랜드 제도에서 유조선 브레어호가 좌초해 원유 8만여 톤이 바다로 흘러나왔습니다.",
+    "location": {
+      "name": "영국 셰틀랜드 제도 가스 네스",
+      "country": "영국",
+      "lat": 59.87,
+      "lng": -1.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 6.4,
+      "temp_min_c": 5.0,
+      "temp_max_c": 8.2,
+      "precip_mm": 8.2,
+      "wind_kmh_max": 77.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.8700&longitude=-1.4300&start_date=1993-01-05&end_date=1993-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 1월 5일, 유조선 MV 브레어호가 폭풍 속에서 셰틀랜드 제도 남단 가스 네스에 좌초했다. 선체가 부서지며 약 84,700톤의 원유가 유출됐으나, 폭풍이 원유 대부분을 먼 바다로 쓸어가 연안 피해는 예상보다 작았다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 셰틀랜드 제도 가스 네스 격자는 비(WMO 61)에 최저 5.0°C·최고 8.2°C(일평균 6.4°C)였고, 강수량 8.2mm, 최대 풍속 77.7km/h였습니다. 셰틀랜드 앞바다에 폭풍이 몰아치며 하늘이 어두워졌고, 바람에 밀린 배가 암초에 걸렸다.",
+      "significance": "영국 해상 최대 원유 유출 사고 중 하나로, 폭풍이 사고의 원인이자 피해 규모를 바꾼 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — MV Braer (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/MV_Braer"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "oil-spill",
+      "shetland",
+      "storm",
+      "1993",
+      "shipwreck"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1993년 1월 5일, 셰틀랜드 앞바다에 폭풍이 몰아쳤다. 그 바람에 밀린 유조선이 암초에 걸리며 검은 기름이 바다로 번졌다."
+  },
+  {
+    "id": "world-venera-5-1969",
+    "slug": "venera-5-1969",
+    "mmdd": "01-05",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 1월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베네라 5호 발사 — 금성 대기로 낙하산을 띄우다",
+    "one_liner": "1969년 1월 5일, 소련의 베네라 5호가 바이코누르에서 발사돼 5월 16일 금성 대기에 낙하산을 펼쳤습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -23.1,
+      "temp_min_c": -27.0,
+      "temp_max_c": -18.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.4,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1969-01-05&end_date=1969-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 1월 5일, 소련의 베네라 5호가 바이코누르에서 몰니야 로켓으로 발사됐다. 5월 16일 금성 대기권에 진입해 낙하산을 펼치고 약 53분간 대기 성분을 측정한 뒤, 표면의 높은 기압과 열에 부서졌다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -27.0°C·최고 -18.0°C(일평균 -23.1°C)였고, 강수량 0.0mm, 최대 풍속 11.4km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 솟아올라, 4개월 뒤 금성의 두꺼운 구름 속으로 낙하산을 내렸다.",
+      "significance": "베네라 6호와 함께 금성 대기의 압력과 성분을 직접 측정한 첫 탐사선.",
+      "sources": [
+        {
+          "title": "Wikipedia — Venera 5 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Venera_5"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "space",
+      "venus",
+      "soviet",
+      "1969",
+      "baikonur"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1969년 1월 5일, 바이코누르의 한겨울 하늘을 뚫고 베네라 5호가 금성을 향해 떠났다."
+  },
+  {
+    "id": "world-eris-discovery-2005",
+    "slug": "eris-discovery-2005",
+    "mmdd": "01-05",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 1월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에리스 발견 — 명왕성의 자리를 흔든 태양계의 열 번째 행성",
+    "one_liner": "2005년 1월 5일, 팔로마 천문대 연구팀이 명왕성보다 먼 왜소행성 에리스를 발견했습니다.",
+    "location": {
+      "name": "미국 캘리포니아 팔로마 천문대",
+      "country": "미국",
+      "lat": 33.36,
+      "lng": -116.86
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": -0.0,
+      "temp_min_c": -3.6,
+      "temp_max_c": 4.1,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 7.7,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3600&longitude=-116.8600&start_date=2005-01-05&end_date=2005-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 1월 5일, 캘리포니아 팔로마 천문대의 마이클 브라운 연구팀이 2003년에 찍힌 사진을 분석해 해왕성 바깥 천체 에리스(당시 별칭 '제나')를 확인했다. 에리스는 명왕성보다 무거운 것으로 밝혀졌고, 이듬해 국제천문연맹의 행성 정의 개정과 명왕성 강등의 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 팔로마 천문대 격자는 이슬비(WMO 51)에 최저 -3.6°C·최고 4.1°C(일평균 -0.0°C)였고, 강수량 0.4mm, 최대 풍속 7.7km/h였습니다. 팔로마 천문대의 밤하늘 사진 속에서, 명왕성 너머의 또 다른 세계가 모습을 드러냈다.",
+      "significance": "태양계 행성 정의를 바꾸고 명왕성을 왜소행성으로 물러나게 한 발견.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eris (dwarf planet) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eris_(dwarf_planet)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "astronomy",
+      "dwarf-planet",
+      "eris",
+      "2005",
+      "palomar"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2005년 1월 5일, 팔로마 천문대의 밤하늘 사진 속에서 명왕성 너머의 또 다른 세계가 모습을 드러냈다."
+  }
+]

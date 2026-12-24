@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-project-diana-1946",
+    "slug": "project-diana-1946",
+    "mmdd": "01-10",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 1월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프로젝트 다이애나 — 달에서 되돌아온 전파",
+    "one_liner": "1946년 1월 10일, 미 육군이 달을 향해 전파를 쏘아 반사파를 받아내며 대기권 밖 통신의 가능성을 처음 보여줬습니다.",
+    "location": {
+      "name": "미국 뉴저지주 포트 몬머스",
+      "country": "미국",
+      "lat": 40.16,
+      "lng": -74.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.3,
+      "temp_min_c": 3.9,
+      "temp_max_c": 12.1,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 23.8,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1600&longitude=-74.0600&start_date=1946-01-10&end_date=1946-01-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 1월 10일 오전 11시 58분, 미 육군 통신대가 뉴저지 포트 몬머스에서 달을 향해 전파를 쏘아 달 표면에서 반사된 신호를 받아냈다. 이 실험은 달까지 전파가 왕복할 수 있음을 입증하며 레이더 천문학의 문을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴저지주 포트 몬머스 격자는 이슬비(WMO 51)에 최저 3.9°C·최고 12.1°C(일평균 9.3°C)였고, 강수량 0.1mm, 최대 풍속 23.8km/h였습니다. 뉴저지의 겨울 하늘 위로 전파를 쏘아 올려, 달에서 돌아온 메아리를 처음으로 받아냈다.",
+      "significance": "지구 밖 물체의 레이더 반사를 처음 확인한 실험으로, 레이더 천문학과 우주 통신의 출발점.",
+      "sources": [
+        {
+          "title": "Wikipedia — Project Diana (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Project_Diana"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "radar",
+      "moon",
+      "1946",
+      "radio",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/First_radar_return_from_the_Moon_-_Project_Diana_1946.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/First_radar_return_from_the_Moon_-_Project_Diana_1946.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_radar_return_from_the_Moon_-_Project_Diana_1946.jpg",
+      "title": "File:First radar return from the Moon - Project Diana 1946.jpg",
+      "dateLabel": "1946년 (확정)",
+      "credit": "U.S. Army Signal Corps / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1946년, 달에서 되돌아온 첫 레이더 반사 신호를 찍은 오실로스코프 화면",
+      "verified": true
+    },
+    "whyThisDaySky": "1946년 1월 10일, 뉴저지의 겨울 하늘 위로 전파를 쏘아 올려 달에서 돌아온 메아리를 처음으로 받아냈다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11:58 (현지 시각)"
+  },
+  {
+    "id": "world-ross-sea-party-rescue-1917",
+    "slug": "ross-sea-party-rescue-1917",
+    "mmdd": "01-10",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 1월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로스해 파티 구조 — 1년 넘게 남극 얼음에 갇혔던 사람들",
+    "one_liner": "1917년 1월 10일, 남극 로스섬에 발이 묶여 있던 섀클턴 원정대의 로스해 파티가 오로라호에 구조됐습니다.",
+    "location": {
+      "name": "남극 로스섬 (케이프 에번스)",
+      "country": "남극",
+      "lat": -77.63,
+      "lng": 166.4
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -9.8,
+      "temp_min_c": -14.6,
+      "temp_max_c": -4.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=-77.6300&longitude=166.4000&time_start=1917-01-10T00:00:00Z&time_end=1917-01-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 1월 10일, 수리와 재정비를 마친 쇄빙선 오로라호가 남극 로스섬에 도착해 로스해 파티의 생존자들을 구조했다. 이들은 1914년 오로라호가 폭풍에 유실된 뒤 1년 넘게 극지의 얼음 위에서 고립돼 있었다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 로스섬 격자는 최저 -14.6°C·최고 -4.9°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 남극의 짧은 여름, 백야에 가까운 하늘 아래 오로라호가 얼음에 갇혀 있던 이들을 찾아냈다.",
+      "significance": "극한의 남극에서 1년 넘게 버틴 원정대의 구조로, 제1차 세계대전 중에도 이어진 탐험의 마지막 장면.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ross Sea party (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ross_Sea_party"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "ross-sea-party",
+      "shackleton",
+      "1917",
+      "rescue"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Aurora_1914_Sydney_Harbour.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Aurora_1914_Sydney_Harbour.jpg/1280px-Aurora_1914_Sydney_Harbour.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aurora_1914_Sydney_Harbour.jpg",
+      "title": "File:Aurora 1914 Sydney Harbour.jpg",
+      "dateLabel": "1914년 12월 (확정)",
+      "credit": "William Hall collection, Australian National Maritime Museum / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "로스해 파티의 쇄빙선 오로라호 (1914년 시드니항)",
+      "verified": false
+    },
+    "whyThisDaySky": "1917년 1월 10일, 남극의 여름 하늘 아래 오로라호가 얼음에 갇혀 있던 로스해 파티를 찾아냈다."
+  },
+  {
+    "id": "world-freezer-bowl-1982",
+    "slug": "freezer-bowl-1982",
+    "mmdd": "01-10",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 1월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프리저 볼 — NFL 역사상 가장 추운 경기",
+    "one_liner": "1982년 1월 10일, 신시내티에서 열린 AFC 챔피언십은 체감온도가 영하 30도를 훨씬 밑도는 혹한 속에 치러졌습니다.",
+    "location": {
+      "name": "미국 오하이오주 신시내티 리버프론트 스타디움",
+      "country": "미국",
+      "lat": 39.1,
+      "lng": -84.51
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -20.4,
+      "temp_min_c": -24.0,
+      "temp_max_c": -16.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 27.4,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.1000&longitude=-84.5100&start_date=1982-01-10&end_date=1982-01-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 1월 10일, 신시내티 리버프론트 스타디움에서 열린 샌디에이고 차저스와 신시내티 벵골스의 AFC 챔피언십은 기온 영하 9°F, 강한 바람에 체감온도가 영하 30도대 후반까지 떨어진 NFL 역사상 가장 추운 경기로 기록됐다. 벵골스가 27-7로 이겨 슈퍼볼에 진출했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 신시내티 리버프론트 스타디움 격자는 흐림(WMO 3)에 최저 -24.0°C·최고 -16.5°C(일평균 -20.4°C)였고, 강수량 0.0mm, 최대 풍속 27.4km/h였습니다. 하늘은 맑았지만 북서풍이 강가의 냉기를 몰아와, 경기장의 체감온도를 영하 30도대 후반까지 끌어내렸다.",
+      "significance": "날씨가 경기의 변수가 된 대표 사례로, '프리저 볼'이라는 이름으로 NFL 역사에 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Freezer Bowl (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Freezer_Bowl"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "nfl",
+      "cold",
+      "cincinnati",
+      "1982",
+      "freezer-bowl"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/AFC_Championship_Game_1981.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/AFC_Championship_Game_1981.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:AFC_Championship_Game_1981.jpg",
+      "title": "File:AFC Championship Game 1981.jpg",
+      "dateLabel": "1982-01-10 (확정)",
+      "credit": "Jeno's Pizza Rolls / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1982년 1월 10일, 신시내티 리버프론트 스타디움의 AFC 챔피언십 '프리저 볼'",
+      "verified": true
+    },
+    "whyThisDaySky": "1982년 1월 10일, 신시내티의 하늘은 맑았지만 강풍이 체감온도를 영하 30도대 후반까지 끌어내렸다. 그 혹한 속에서 AFC 챔피언십이 치러졌다."
+  }
+]

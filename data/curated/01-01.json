@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-geonyang-calendar-1896",
+    "slug": "geonyang-calendar-1896",
+    "mmdd": "01-01",
+    "year": 1896,
+    "solar_year": 1896,
+    "display_date": "1896년 1월 1일 (건양 원년 1월 1일, 음력 1895년 11월 17일)",
+    "calendar_type": "gregorian",
+    "calendar_note": "1895년 음력 11월 17일을 건양 원년 양력 1월 1일로 삼아 시헌력에서 그레고리력으로 개력한 첫날입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "건양 원년 1월 1일 — 조선의 달력이 하루 앞당겨지다",
+    "one_liner": "1895년 음력 11월 17일이 양력 1896년 1월 1일이 되어, 조선이 태양력으로 맞은 첫 새해가 시작됐습니다.",
+    "location": {
+      "name": "한양 (서울)",
+      "country": "조선",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 0.2,
+      "temp_min_c": -2.8,
+      "temp_max_c": 3.1,
+      "precip_mm": 1.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1896_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1896-01-01T00:00:00Z&time_end=1896-01-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1895년(고종 32년) 음력 11월 17일을 양력 1896년 1월 1일로 정하고 연호를 건양(建陽)이라 했다. 시헌력 대신 그레고리력을 쓰는 개력이 시행되면서 이날이 조선의 태양력 첫 새해가 됐고, 이듬해 국호를 대한제국으로 고칠 때까지 건양 연호가 쓰였다.",
+      "weather_context": "20CRv3 재분석에서 이날 한양 격자는 최저 -2.8°C·최고 3.1°C, 강수량 1.9mm의 비 날씨로 재분석됩니다. 달력이 바뀐 첫 새해, 한양은 깊은 겨울의 하늘 아래 있었다.",
+      "significance": "조선이 태음태양력에서 태양력으로 전환한 첫날로, 오늘날 양력 새해의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 건양 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/건양"
+        },
+        {
+          "title": "위키백과 — 1896년 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/1896년"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korean-empire",
+      "gregorian-calendar",
+      "geonyang",
+      "1896",
+      "hanyang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1896년 1월 1일은 조선이 태양력으로 맞은 첫 새해였다. 한양의 겨울 하늘 아래, 음력 11월 17일이 하루아침에 양력 1월 1일이 됐다."
+  },
+  {
+    "id": "world-draupner-wave-1995",
+    "slug": "draupner-wave-1995",
+    "mmdd": "01-01",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 1월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "드라우프너 파 — 25.6m의 괴물파가 계측기 앞에 솟다",
+    "one_liner": "1995년 새해 첫날, 북해의 드라우프너 가스전 계측기가 높이 25.6m의 괴물파(이상파랑)를 처음으로 기록했습니다.",
+    "location": {
+      "name": "북해 드라우프너 E 플랫폼 (노르웨이 해역)",
+      "country": "노르웨이",
+      "lat": 58.1833,
+      "lng": 1.9
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": 2.5,
+      "temp_min_c": 0.2,
+      "temp_max_c": 4.8,
+      "precip_mm": 18.5,
+      "wind_kmh_max": 83.7,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=58.1833&longitude=1.9000&start_date=1995-01-01&end_date=1995-01-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 1월 1일 오후, 북해 드라우프너 E 가스 플랫폼의 파고계가 유의파고의 두 배가 넘는 25.6m의 단일 파도를 기록했다. 기존 이론이 존재하지 않는다고 보던 '괴물파'의 실측 사례로, 이상파랑 연구의 전환점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 북해 드라우프너 E 플랫폼 격자는 눈(WMO 75)에 최저 0.2°C·최고 4.8°C(일평균 2.5°C)였고, 강수량 18.5mm, 최대 풍속 83.7km/h였습니다. 폭풍으로 하늘이 어두웠던 새해 첫날, 검푸른 북해 위에 사람 키의 몇 배나 되는 파도가 솟구쳤다.",
+      "significance": "괴물파(rogue wave)의 존재를 실측으로 처음 확인한 사례로, 해양 구조물 설계 기준을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Draupner wave (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Draupner_wave"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "rogue-wave",
+      "north-sea",
+      "storm",
+      "1995",
+      "ocean"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1995년 1월 1일, 폭풍이 몰아친 북해의 물결 위로 25.6m의 파도가 솟구쳐 계측기에 잡혔다."
+  },
+  {
+    "id": "world-spt-airboat-line-1914",
+    "slug": "spt-airboat-line-1914",
+    "mmdd": "01-01",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 1월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세인트피터즈버그–탬파 수상비행선 — 세계 첫 정기 항공편",
+    "one_liner": "1914년 1월 1일, 미국 플로리다에서 수상비행기를 이용한 세계 최초의 정기 여객 항공편이 떠올랐습니다.",
+    "location": {
+      "name": "미국 플로리다주 세인트피터즈버그",
+      "country": "미국",
+      "lat": 27.77,
+      "lng": -82.64
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.8,
+      "temp_min_c": 12.8,
+      "temp_max_c": 16.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=27.7700&longitude=277.3600&time_start=1914-01-01T00:00:00Z&time_end=1914-01-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 1월 1일, 파일럿 토니 재너스가 조종하는 벤와 B-1 수상비행기가 플로리다 세인트피터즈버그와 탬파 사이 약 28km를 23분 만에 날라 세계 최초의 정기 여객 항공편을 열었다. 편당 5달러를 받았고 운항은 몇 달 만에 끝났지만 상업 항공의 문을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 플로리다주 세인트피터즈버그 격자는 최저 12.8°C·최고 16.8°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 새해 첫날 플로리다의 온화한 겨울 하늘 아래, 수상비행기가 첫 정기 여객을 태우고 떠올랐다.",
+      "significance": "세계 최초의 정기 항공 여객 노선으로, 오늘날 상업 항공 시대의 출발점으로 꼽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — St. Petersburg–Tampa Airboat Line (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/St._Petersburg–Tampa_Airboat_Line"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "first-airline",
+      "florida",
+      "1914",
+      "seaplane"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/First_flight_by_St._Petersburg-Tampa_Airboat_Line.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/First_flight_by_St._Petersburg-Tampa_Airboat_Line.jpg/1280px-First_flight_by_St._Petersburg-Tampa_Airboat_Line.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_flight_by_St._Petersburg-Tampa_Airboat_Line.jpg",
+      "title": "File:First flight by St. Petersburg-Tampa Airboat Line.jpg",
+      "dateLabel": "1914-01-01 (확정)",
+      "credit": "Unknown author / Smithsonian National Air and Space Museum / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년 1월 1일, 탬파만에서 첫 정기 항공편을 위해 이륙하는 베누아 XIV 수상비행기",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 새해 첫날, 플로리다의 겨울 하늘 아래 수상비행기가 세계 첫 정기 여객을 태우고 떠올랐다."
+  }
+]

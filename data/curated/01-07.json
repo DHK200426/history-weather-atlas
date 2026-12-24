@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-hongbeom-14-1895",
+    "slug": "hongbeom-14-1895",
+    "mmdd": "01-07",
+    "year": 1894,
+    "solar_year": 1895,
+    "display_date": "1895년 1월 7일 (음력 1894년 12월 12일)",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 고종 31년(1894) 음력 12월 12일이며, 그레고리력(양력)으로 환산하면 1895년 1월 7일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "홍범 14조 선포 — 종묘의 맑은 겨울 하늘",
+    "one_liner": "1895년 1월 7일, 고종이 종묘에서 홍범 14조를 선포했습니다. 승정원일기에는 그날 '날씨가 맑았다'고 적혔습니다.",
+    "location": {
+      "name": "한양 종묘",
+      "country": "조선",
+      "lat": 37.574,
+      "lng": 126.994
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "승정원일기 당일 한양 기록 (기온 계측 수치 없음)",
+      "raw_text": "冬候溫和 …… 日氣適晴於動駕之時, 萬萬可幸矣",
+      "hanja_seal": "晴",
+      "source_name": "국사편찬위원회 승정원일기 (고종 31년 음력 12월 12일)",
+      "source_url": "https://sjw.history.go.kr/id/SJW-K31120120-01100"
+    },
+    "editorial": {
+      "summary": "1895년 1월 7일(음력 1894년 12월 12일), 고종은 세자와 대원군·종친·백관을 거느리고 종묘에 나아가 독립의 서고문을 고하고 홍범 14조를 선포했다. 자주독립과 왕위 세습, 재정·군제 개혁 등 14개 조항은 한국 최초의 근대적 헌법으로 평가되며, 이튿날 전국에 반포됐다.",
+      "weather_context": "승정원일기에는 그날 '겨울 날씨가 온화하고, 거둥하던 때 마침 날이 맑아 만만 다행'이라고 적혀 있습니다. 사료에 기온 수치는 없습니다.",
+      "significance": "갑오·을미개혁기의 대표적 개혁 문서로, 조선이 근대 헌법 체계로 나아가는 첫걸음이었다.",
+      "sources": [
+        {
+          "title": "위키백과 — 홍범 14조 (한국어)",
+          "url": "https://ko.wikipedia.org/wiki/홍범_14조"
+        },
+        {
+          "title": "국사편찬위원회 승정원일기 — 고종 31년 음력 12월 12일",
+          "url": "https://sjw.history.go.kr/id/SJW-K31120120-01100"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "joseon",
+      "hongbeom-14",
+      "gojong",
+      "seungjeongwon-ilgi",
+      "1895"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1895년 1월 7일, 승정원일기에 '거둥하던 때 마침 날이 맑았다'고 적힌 날 고종이 종묘에서 홍범 14조를 선포했다."
+  },
+  {
+    "id": "world-thames-flood-1928",
+    "slug": "thames-flood-1928",
+    "mmdd": "01-07",
+    "year": 1928,
+    "solar_year": 1928,
+    "display_date": "1928년 1월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1928년 템스강 범람 — 런던을 덮친 겨울 홍수",
+    "one_liner": "1928년 1월 7일, 눈 녹은 물과 폭풍 해일이 겹쳐 템스강이 범람하고 런던 중심가가 물에 잠겼습니다.",
+    "location": {
+      "name": "영국 런던 템스강변",
+      "country": "영국",
+      "lat": 51.5,
+      "lng": -0.12
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.1,
+      "temp_min_c": 2.2,
+      "temp_max_c": 10.0,
+      "precip_mm": 3.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=51.5000&longitude=0.0000&time_start=1928-01-07T00:00:00Z&time_end=1928-01-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1928년 1월 7일, 템스강 상류의 눈이 녹은 물에 북해에서 밀려든 폭풍 해일이 겹치면서 강물이 제방을 넘었다. 런던 중심가의 여러 구역이 물에 잠기고 14명이 숨졌으며 수천 명이 집을 잃었다. 이 참사는 훗날 템스 배리어 건설의 계기가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 템스강변 격자는 최저 2.2°C·최고 10.0°C, 강수량 3.1mm의 비 날씨로 재분석됩니다. 눈 녹은 템스강에 폭풍 해일이 밀려들어, 강물이 런던의 제방을 넘어 거리를 잠갔다.",
+      "significance": "중심 런던을 덮친 마지막 대홍수로, 템스 배리어 등 현대 홍수 방어 체계를 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1928 Thames flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1928_Thames_flood"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "flood",
+      "london",
+      "thames",
+      "1928",
+      "storm-surge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tate_Britain_-_1928_flood_line.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tate_Britain_-_1928_flood_line.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tate_Britain_-_1928_flood_line.jpg",
+      "title": "File:Tate Britain - 1928 flood line.jpg",
+      "dateLabel": "2016년 (확정)",
+      "credit": "Gts-tg / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1928년 템스강 범람 수위를 새긴 테이트 브리튼의 표지",
+      "verified": false
+    },
+    "whyThisDaySky": "1928년 1월 7일, 눈 녹은 템스강에 폭풍 해일이 밀려들었다. 강물이 런던의 제방을 넘어 거리를 잠갔다."
+  },
+  {
+    "id": "world-battle-of-raate-road-1940",
+    "slug": "battle-of-raate-road-1940",
+    "mmdd": "01-07",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 1월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라테 도로 전투 — 혹한의 눈숲에서 끝난 소련군 종대",
+    "one_liner": "1940년 1월 7일, 핀란드군이 라테 도로에 멈춰 선 소련군 종대를 혹한과 눈 속에서 격파했습니다.",
+    "location": {
+      "name": "핀란드 수오무스살미 라테 도로",
+      "country": "핀란드",
+      "lat": 64.88,
+      "lng": 29.05
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -25.5,
+      "temp_min_c": -28.8,
+      "temp_max_c": -20.4,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 8.8,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=64.8800&longitude=29.0500&start_date=1940-01-07&end_date=1940-01-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "겨울전쟁 중이던 1940년 1월 1일~7일, 핀란드군이 수오무스살미 라테 도로에 길게 늘어선 소련군 제44사단을 포위해 격파했다. 깊은 눈과 혹한 속에서 벌어진 이 전투로 소련군의 대규모 종대가 무너졌다.",
+      "weather_context": "ERA5 재분석에서 이날 핀란드 수오무스살미 라테 도로 격자는 눈(WMO 71)에 최저 -28.8°C·최고 -20.4°C(일평균 -25.5°C)였고, 강수량 0.7mm, 최대 풍속 8.8km/h였습니다. 라테 도로의 숲은 깊은 눈에 파묻혀 있었다. 그 눈과 혹한이 길게 늘어선 종대를 멈춰 세웠다.",
+      "significance": "겨울전쟁에서 핀란드군의 '모티' 포위 전술이 통한 대표적 승리.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Raate Road (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Raate_Road"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "winter-war",
+      "finland",
+      "1940",
+      "snow",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Raate_road.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Raate_road.jpg/1280px-Raate_road.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Raate_road.jpg",
+      "title": "File:Raate road.jpg",
+      "dateLabel": "1940년 1월 (확정)",
+      "credit": "SA-kuva (핀란드 전시 사진 기록) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "라테 도로에 버려진 소련군 장비와 눈에 덮인 숲 (1940년 1월)",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 1월 7일, 라테 도로의 숲은 깊은 눈에 파묻혀 있었다. 그 눈과 혹한 속에서 핀란드군이 소련군 종대를 무너뜨렸다."
+  }
+]

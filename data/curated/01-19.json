@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-new-horizons-2006",
+    "slug": "new-horizons-2006",
+    "mmdd": "01-19",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 1월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴 호라이즌스 발사 — 명왕성을 향한 9년의 항해",
+    "one_liner": "2006년 1월 19일, NASA의 뉴 호라이즌스호가 케이프커내버럴에서 발사돼 명왕성을 향한 항해를 시작했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.3,
+      "temp_min_c": 12.5,
+      "temp_max_c": 19.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.8,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2006-01-19&end_date=2006-01-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 1월 19일, NASA의 뉴 호라이즌스호가 케이프커내버럴에서 아틀라스 V 로켓으로 발사돼 명왕성을 향한 9년 반의 항해를 시작했다. 2015년 7월 명왕성에 근접해 최초로 그 표면의 자세한 사진을 지구로 보내왔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 12.5°C·최고 19.3°C(일평균 16.3°C)였고, 강수량 0.0mm, 최대 풍속 21.8km/h였습니다. 케이프커내버럴의 겨울 하늘을 뚫고 뉴 호라이즌스호가 태양계 끝 명왕성을 향해 떠났다.",
+      "significance": "명왕성과 카이퍼대를 근접 탐사한 첫 우주선으로, 태양계에 대한 이해를 크게 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — New Horizons (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/New_Horizons"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "pluto",
+      "nasa",
+      "2006",
+      "new-horizons"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Atlas_V_551_launches_with_New_Horizons.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Atlas_V_551_launches_with_New_Horizons.jpg/1280px-Atlas_V_551_launches_with_New_Horizons.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Atlas_V_551_launches_with_New_Horizons.jpg",
+      "title": "File:Atlas V 551 launches with New Horizons.jpg",
+      "dateLabel": "2006-01-19 (확정)",
+      "credit": "NASA/Ken Thornsley / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2006년 1월 19일, 뉴 호라이즌스를 싣고 아틀라스 V 로켓이 발사되는 순간",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 1월 19일, 케이프커내버럴의 겨울 하늘을 뚫고 뉴 호라이즌스호가 명왕성을 향해 떠났다."
+  },
+  {
+    "id": "world-bristow-56c-lightning-1995",
+    "slug": "bristow-56c-lightning-1995",
+    "mmdd": "01-19",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 1월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브리스토우 56C편 — 번개를 맞은 북해의 헬리콥터",
+    "one_liner": "1995년 1월 19일, 북해 유전으로 향하던 헬리콥터가 번개를 맞고 조종 불능에 빠져 바다에 비상 착수했지만 18명 전원이 구조됐습니다.",
+    "location": {
+      "name": "북해 브레이 알파 유전 (영국 해역)",
+      "country": "영국",
+      "lat": 58.7,
+      "lng": 1.1
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 5.8,
+      "temp_min_c": 4.7,
+      "temp_max_c": 6.7,
+      "precip_mm": 6.0,
+      "wind_kmh_max": 76.3,
+      "station_distance_km": 6.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=58.7000&longitude=1.1000&start_date=1995-01-19&end_date=1995-01-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 1월 19일, 북해 브레이 알파 석유시추선을 향하던 브리스토우 56C편 헬리콥터가 번개를 맞고 조종 불능에 빠졌다. 조종사는 바다에 비상 착수해 18명 전원이 구조됐다.",
+      "weather_context": "ERA5 재분석에서 이날 북해 브레이 알파 유전 격자는 비(WMO 61)에 최저 4.7°C·최고 6.7°C(일평균 5.8°C)였고, 강수량 6.0mm, 최대 풍속 76.3km/h였습니다. 북해 상공의 겨울 폭풍 구름에서 번개가 헬리콥터를 내리쳤다. 조종사는 북해 위에 비상 착수했다.",
+      "significance": "유인 헬리콥터가 낙뢰를 맞고도 전원 생존한 드문 사례로, 항공 낙뢰 대비 연구의 자료가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bristow Helicopters Flight 56C (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bristow_Helicopters_Flight_56C"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "aviation",
+      "lightning",
+      "north-sea",
+      "1995",
+      "helicopter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "1995년 1월 19일, 북해 상공의 겨울 폭풍 구름에서 번개가 헬리콥터를 내리쳤다. 조종사는 북해 위에 비상 착수했다."
+  },
+  {
+    "id": "world-antarctic-pole-inaccessibility-2007",
+    "slug": "antarctic-pole-inaccessibility-2007",
+    "mmdd": "01-19",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 1월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "남극 난접근점 — 48년 만에 다시 선 자리",
+    "one_liner": "2007년 1월 19일, 스키와 연만으로 남극의 난접근점에 도착해 1965년 소련 원정대 이후 48년 만에 이 외딴 곳에 다시 섰습니다.",
+    "location": {
+      "name": "남극 난접근점 (남위 82°06′, 동경 54°58′)",
+      "country": "남극",
+      "lat": -82.1,
+      "lng": 54.97
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -36.5,
+      "temp_min_c": -38.8,
+      "temp_max_c": -34.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.8,
+      "station_distance_km": 10.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 10.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-82.1000&longitude=54.9700&start_date=2007-01-19&end_date=2007-01-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 1월 19일, 영국-캐나다 합동팀이 스키와 연만으로 남극의 난접근점(남위 82°06′, 동경 54°58′)에 도착했다. 1965년 소련 원정대가 처음 이곳에 닿은 이후 48년 만이었고, 이들은 외부 보급 없이 걸어서 도달했다.",
+      "weather_context": "ERA5 재분석에서 이날 남극 난접근점 격자는 흐림(WMO 3)에 최저 -38.8°C·최고 -34.3°C(일평균 -36.5°C)였고, 강수량 0.0mm, 최대 풍속 22.8km/h였습니다. 남극 대륙 안쪽 가장 외진 곳, 하늘에는 끝없는 하얀 빙원만 펼쳐져 있었다.",
+      "significance": "보급 지원 없이 남극 난접근점에 도달한 첫 기록으로, 극지 탐험의 새 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pole of inaccessibility (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "expedition",
+      "2007",
+      "snow",
+      "pole-of-inaccessibility"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "2007년 1월 19일, 남극 대륙 안쪽 가장 외딴 곳에 48년 만에 사람이 다시 닿았다. 하늘에는 끝없는 하얀 빙원만 있었다."
+  }
+]
