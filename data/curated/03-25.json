@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-first-tornado-forecast-1948",
+    "slug": "first-tornado-forecast-1948",
+    "mmdd": "03-25",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 3월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첫 토네이도 예보 — 하늘을 읽어 회오리를 알리다",
+    "one_liner": "1948년 3월 25일, 미국 오클라호마의 기상관들이 사상 처음으로 토네이도 예보를 내놓았습니다.",
+    "location": {
+      "name": "미국 오클라호마주 틴커 공군기지",
+      "country": "미국",
+      "lat": 35.41,
+      "lng": -97.38
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 17.6,
+      "temp_min_c": 13.6,
+      "temp_max_c": 22.2,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 29.3,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.4100&longitude=-97.3800&start_date=1948-03-25&end_date=1948-03-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 3월 25일, 미국 오클라호마 틴커 공군기지의 기상관들이 평화시 최초로 토네이도 예보를 내놓았다. 같은 날 저녁 기지를 토네이도가 실제로 덮치면서 이 예보는 기상 예보의 새 장을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오클라호마주 틴커 공군기지 격자는 이슬비(WMO 53)에 최저 13.6°C·최고 22.2°C(일평균 17.6°C)였고, 강수량 1.4mm, 최대 풍속 29.3km/h였습니다. 1948년 3월 25일, 오클라호마의 하늘을 읽은 기상관들이 사상 처음으로 토네이도가 온다고 알렸다. 그날 저녁 회오리가 실제로 기지를 덮쳤다.",
+      "significance": "토네이도 예보가 실제로 적중한 첫 사례로, 이후 미국의 토네이도 경보 체계가 자리 잡는 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tinker Air Force Base (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tinker_Air_Force_Base"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "1948",
+      "oklahoma",
+      "forecast",
+      "weather"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tinker_AFB_tornado_damage_3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tinker_AFB_tornado_damage_3.jpg/1280px-Tinker_AFB_tornado_damage_3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tinker_AFB_tornado_damage_3.jpg",
+      "title": "File:Tinker AFB tornado damage 3.jpg",
+      "dateLabel": "1948-03-25 (확정)",
+      "credit": "US Government Employee / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년 3월 25일, 틴커 공군기지를 덮친 토네이도로 파괴된 항공기",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 3월 25일, 오클라호마의 하늘을 읽은 기상관들이 사상 처음으로 토네이도가 온다고 알렸고, 그날 저녁 회오리가 기지를 덮쳤다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-selma-montgomery-1965",
+    "slug": "selma-montgomery-1965",
+    "mmdd": "03-25",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 3월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "셀마에서 몽고메리까지 — 행진의 끝",
+    "one_liner": "1965년 3월 25일, 마틴 루터 킹이 이끄는 2만 5천 명의 행진대가 몽고메리에 도착했습니다.",
+    "location": {
+      "name": "미국 앨라배마주 몽고메리",
+      "country": "미국",
+      "lat": 32.37,
+      "lng": -86.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.0,
+      "temp_min_c": 17.8,
+      "temp_max_c": 24.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 20.6,
+      "station_distance_km": 1.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.3700&longitude=-86.3000&start_date=1965-03-25&end_date=1965-03-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 3월 25일, 마틴 루터 킹이 이끄는 2만 5천 명의 행진대가 셀마를 떠난 지 나흘 만에 앨라배마주 몽고메리에 도착했다. 이 행진은 같은 해 유권자권리법 통과의 촉매가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 앨라배마주 몽고메리 격자는 이슬비(WMO 51)에 최저 17.8°C·최고 24.0°C(일평균 20.0°C)였고, 강수량 0.2mm, 최대 풍속 20.6km/h였습니다. 1965년 3월 25일, 2만 5천 명의 행진대가 몽고메리의 하늘 아래에 닿았다. 유권자권리법을 불러낸 행진의 끝이었다.",
+      "significance": "셀마 행진의 완주로 유권자권리법 제정을 앞당긴 미국 시민권 운동의 정점이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Selma to Montgomery marches (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "selma",
+      "1965",
+      "civil-rights",
+      "montgomery",
+      "march"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Selma_to_Montgomery_Marches.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Selma_to_Montgomery_Marches.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Selma_to_Montgomery_Marches.jpg",
+      "title": "File:Selma to Montgomery Marches.jpg",
+      "dateLabel": "1965-03 (확정)",
+      "credit": "Peter Pettus / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 3월, 몽고메리로 향하는 셀마 행진대",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 3월 25일, 2만 5천 명의 행진대가 몽고메리의 하늘 아래에 닿았다. 유권자권리법을 불러낸 행진의 끝이었다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-columbia-delivery-1979",
+    "slug": "columbia-delivery-1979",
+    "mmdd": "03-25",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 3월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "컬럼비아호 도착 — 첫 우주왕복선의 첫걸음",
+    "one_liner": "1979년 3월 25일, 첫 우주왕복선 궤도선 컬럼비아호가 케네디 우주센터에 도착했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.6,
+      "temp_min_c": 13.5,
+      "temp_max_c": 19.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 37.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1979-03-25&end_date=1979-03-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 3월 25일, 첫 우주왕복선 궤도선 컬럼비아호가 케네디 우주센터에 도착했다. 1977년 비행 시험을 마친 컬럼비아호는 2년 뒤 STS-1으로 첫 궤도 비행에 나섰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 13.5°C·최고 19.1°C(일평균 16.6°C)였고, 강수량 0.0mm, 최대 풍속 37.2km/h였습니다. 1979년 3월 25일, 첫 우주왕복선 컬럼비아호가 케네디 우주센터의 하늘 아래 도착했다.",
+      "significance": "재사용 우주선 시대를 연 첫 궤도선이 발사장에 자리한 날로, 우주왕복선 계획의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Space Shuttle Columbia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Columbia"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "columbia",
+      "1979",
+      "space-shuttle",
+      "nasa",
+      "kennedy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1979년 3월 25일, 첫 우주왕복선 컬럼비아호가 케네디 우주센터의 하늘 아래 도착했다."
+  }
+]

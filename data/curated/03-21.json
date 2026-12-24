@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-operation-michael-1918",
+    "slug": "operation-michael-1918",
+    "mmdd": "03-21",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 3월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미하엘 작전 — 안개 속 독일군 대공세",
+    "one_liner": "1918년 3월 21일 새벽, 독일군이 짙은 안개를 타고 제1차 세계대전 최대의 공세를 시작했습니다.",
+    "location": {
+      "name": "프랑스 생캉탱",
+      "country": "프랑스",
+      "lat": 49.85,
+      "lng": 3.29
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 8.3,
+      "temp_min_c": 3.2,
+      "temp_max_c": 13.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1918_TMIN_2m.nc?var=tmin&latitude=49.8500&longitude=3.2900&time_start=1918-03-21T00:00:00Z&time_end=1918-03-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1918년 3월 21일 새벽, 독일군이 제1차 세계대전 최대의 공세 '미하엘 작전'을 개시했다. 짙은 봄 안개와 연기를 이용해 포격 뒤 보병과 돌격대가 연합군 전선을 뚫었고, 전선은 센강 근처까지 밀렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 생캉탱 격자는 최저 3.2°C·최고 13.5°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1918년 3월 21일 새벽, 짙은 안개가 연합군의 시야를 가린 사이 독일군의 대공세가 시작됐다.",
+      "significance": "제1차 세계대전의 흐름을 바꾸려던 마지막 대공세로, 연합군의 반격과 전쟁 종결로 이어지는 분기점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Michael (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Michael"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wwi",
+      "1918",
+      "operation-michael",
+      "fog",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/German_troops_cross_the_Bapaume-Albert_road_on_March_25%2C_1918.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/German_troops_cross_the_Bapaume-Albert_road_on_March_25%2C_1918.png/1280px-German_troops_cross_the_Bapaume-Albert_road_on_March_25%2C_1918.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:German_troops_cross_the_Bapaume-Albert_road_on_March_25,_1918.png",
+      "title": "File:German troops cross the Bapaume-Albert road on March 25, 1918.png",
+      "dateLabel": "1918년",
+      "credit": "Ernst Zimmer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1918년, 바포므-알베르 길을 건너는 독일군을 그린 그림 (에른스트 치머)",
+      "verified": true
+    },
+    "whyThisDaySky": "1918년 3월 21일 새벽, 짙은 안개가 연합군의 시야를 가린 사이 독일군의 대공세가 시작됐다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 4시 40분 (CET)"
+  },
+  {
+    "id": "world-piccard-balloon-1999",
+    "slug": "piccard-balloon-1999",
+    "mmdd": "03-21",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 3월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브라이틀링 오비터 3호 — 열기구로 세계 일주",
+    "one_liner": "1999년 3월 21일, 베르트랑 피카르와 브라이언 존스가 열기구로 무착륙 세계 일주를 마쳤습니다.",
+    "location": {
+      "name": "이집트 다클라 오아시스",
+      "country": "이집트",
+      "lat": 25.49,
+      "lng": 28.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 17.3,
+      "temp_min_c": 8.4,
+      "temp_max_c": 23.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.6,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.4900&longitude=28.9800&start_date=1999-03-21&end_date=1999-03-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 3월 21일, 베르트랑 피카르와 브라이언 존스가 열기구 브라이틀링 오비터 3호로 이집트 사하라 사막에 착륙하며 무착륙 세계 일주를 마쳤다. 3월 1일 스위스에서 출발한 비행은 약 20일 만에 42,000km를 돌아 세계 최초 기록을 세웠다.",
+      "weather_context": "ERA5 재분석에서 이날 이집트 다클라 오아시스 격자는 맑음(WMO 0)에 최저 8.4°C·최고 23.9°C(일평균 17.3°C)였고, 강수량 0.0mm, 최대 풍속 19.6km/h였습니다. 1999년 3월 21일, 20일간 하늘을 떠돌던 열기구가 이집트 사막에 내려앉으며 세계 일주를 마쳤다.",
+      "significance": "열기구로 이뤄진 최초의 무착륙 세계 일주로, 장거리 기구 비행의 기록이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bertrand Piccard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bertrand_Piccard"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "balloon",
+      "1999",
+      "piccard",
+      "circumnavigation",
+      "egypt"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Breitling_Orbiter_3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Breitling_Orbiter_3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Breitling_Orbiter_3.jpg",
+      "title": "File:Breitling Orbiter 3.jpg",
+      "dateLabel": "2004-08-08 (확정)",
+      "credit": "Raimond Spekking / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "전시된 브라이틀링 오비터 3호 열기구 (2004년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 3월 21일, 20일간 하늘을 떠돌던 열기구가 이집트 사막에 내려앉으며 세계 일주를 마쳤다."
+  },
+  {
+    "id": "world-namibia-1990",
+    "slug": "namibia-1990",
+    "mmdd": "03-21",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 3월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "나미비아 독립 — 75년 지배의 끝",
+    "one_liner": "1990년 3월 21일, 나미비아가 남아프리카의 지배에서 벗어나 독립 국가가 됐습니다.",
+    "location": {
+      "name": "나미비아 빈트후크",
+      "country": "나미비아",
+      "lat": -22.56,
+      "lng": 17.08
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.7,
+      "temp_min_c": 14.8,
+      "temp_max_c": 26.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.5600&longitude=17.0800&start_date=1990-03-21&end_date=1990-03-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 3월 21일, 남아프리카의 지배를 받던 나미비아가 독립했다. 75년간의 남아프리카 통치와 독립운동 끝에, 당시 아프리카에서 가장 늦게 식민지배를 벗어난 나라가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 나미비아 빈트후크 격자는 흐림(WMO 3)에 최저 14.8°C·최고 26.1°C(일평균 20.7°C)였고, 강수량 0.0mm, 최대 풍속 12.6km/h였습니다. 1990년 3월 21일, 빈트후크의 하늘 아래에서 나미비아가 75년 남아프리카 통치를 끝내고 독립했다.",
+      "significance": "아프리카 식민지배의 마지막 장을 장식한 독립으로, 남아프리카공화국의 아파르트헤이트 종식과 함께 아프리카 현대사의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Namibia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Namibia"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "namibia",
+      "1990",
+      "independence",
+      "africa",
+      "windhoek"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1990년 3월 21일, 빈트후크의 하늘 아래에서 나미비아가 75년 남아프리카 통치를 끝내고 독립했다."
+  }
+]

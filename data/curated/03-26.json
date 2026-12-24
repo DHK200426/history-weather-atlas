@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-egypt-israel-treaty-1979",
+    "slug": "egypt-israel-treaty-1979",
+    "mmdd": "03-26",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 3월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이집트·이스라엘 평화조약 — 백악관 잔디밭의 악수",
+    "one_liner": "1979년 3월 26일, 이집트와 이스라엘이 워싱턴 백악관에서 평화조약에 서명했습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 백악관",
+      "country": "미국",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 4.9,
+      "temp_min_c": 1.8,
+      "temp_max_c": 9.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.0,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9000&longitude=-77.0400&start_date=1979-03-26&end_date=1979-03-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 3월 26일, 이집트의 안와르 사다트 대통령과 이스라엘의 메나헴 베긴 총리가 워싱턴 백악관 잔디밭에서 평화조약에 서명했다. 중동 전쟁의 주적이던 두 나라가 처음으로 평화를 맺고, 이스라엘은 시나이반도를 이집트에 돌려줬다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 백악관 격자는 흐림(WMO 3)에 최저 1.8°C·최고 9.3°C(일평균 4.9°C)였고, 강수량 0.0mm, 최대 풍속 23.0km/h였습니다. 1979년 3월 26일, 백악관 잔디밭의 봄 하늘 아래에서 이집트와 이스라엘 지도자가 손을 맞잡았다.",
+      "significance": "중동 평화의 첫 공식 조약으로, 이후 이스라엘과 요르단의 평화협정 논의에 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Egypt–Israel peace treaty (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Israel_peace_treaty"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "egypt",
+      "israel",
+      "1979",
+      "peace",
+      "camp-david"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Flickr_-_Government_Press_Office_%28GPO%29_-_THE_TRIPLE_HANDSHAKE_IN_THE_PEACE_TREATY_SIGNING_BETWEEN_ISRAEL_AND_EGYPT.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Flickr_-_Government_Press_Office_%28GPO%29_-_THE_TRIPLE_HANDSHAKE_IN_THE_PEACE_TREATY_SIGNING_BETWEEN_ISRAEL_AND_EGYPT.jpg/1280px-Flickr_-_Government_Press_Office_%28GPO%29_-_THE_TRIPLE_HANDSHAKE_IN_THE_PEACE_TREATY_SIGNING_BETWEEN_ISRAEL_AND_EGYPT.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_THE_TRIPLE_HANDSHAKE_IN_THE_PEACE_TREATY_SIGNING_BETWEEN_ISRAEL_AND_EGYPT.jpg",
+      "title": "File:Flickr - Government Press Office (GPO) - THE TRIPLE HANDSHAKE IN THE PEACE TREATY SIGNING BETWEEN ISRAEL AND EGYPT.jpg",
+      "dateLabel": "1979-03-26 (확정)",
+      "credit": "Yaakov Saar / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1979년 3월 26일, 백악관 평화조약 서명식의 세 지도자 악수",
+      "verified": true
+    },
+    "whyThisDaySky": "1979년 3월 26일, 백악관 잔디밭의 봄 하늘 아래에서 이집트와 이스라엘 지도자가 손을 맞잡았다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-bangladesh-1971",
+    "slug": "bangladesh-1971",
+    "mmdd": "03-26",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 3월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "방글라데시 독립 선언 — 동파키스탄의 외침",
+    "one_liner": "1971년 3월 26일, 동파키스탄이 방글라데시의 독립을 선언하며 독립전쟁이 시작됐습니다.",
+    "location": {
+      "name": "동파키스탄 다카",
+      "country": "파키스탄 (동파키스탄)",
+      "lat": 23.81,
+      "lng": 90.41
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 29.0,
+      "temp_min_c": 23.4,
+      "temp_max_c": 35.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.8100&longitude=90.4100&start_date=1971-03-26&end_date=1971-03-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 3월 26일, 동파키스탄의 셰이크 무지부르 라흐만이 방글라데시의 독립을 선언했다. 이 선언은 파키스탄군의 진압과 9개월의 독립전쟁으로 이어져, 1971년 12월 방글라데시가 독립국이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 동파키스탄 다카 격자는 구름 조금(WMO 1)에 최저 23.4°C·최고 35.2°C(일평균 29.0°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다. 1971년 3월 26일, 동파키스탄의 밤하늘 아래에서 방글라데시 독립 선언이 터져 나왔다.",
+      "significance": "9개월의 독립전쟁 끝에 방글라데시를 탄생시킨 선언으로, 남아시아의 전쟁과 국경을 다시 그렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bangladesh Liberation War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "bangladesh",
+      "1971",
+      "independence",
+      "dhaka",
+      "war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bangladesh_Liberation_War_independence_celebration_Dohar_Dhaka_1971-12-16_%28PID-h0039%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bangladesh_Liberation_War_independence_celebration_Dohar_Dhaka_1971-12-16_%28PID-h0039%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bangladesh_Liberation_War_independence_celebration_Dohar_Dhaka_1971-12-16_(PID-h0039).jpg",
+      "title": "File:Bangladesh Liberation War independence celebration Dohar Dhaka 1971-12-16 (PID-h0039).jpg",
+      "dateLabel": "1971-12 (확정)",
+      "credit": "Press Information Department / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1971년 12월, 독립전쟁에서 승리한 방글라데시 자유투사들",
+      "verified": true
+    },
+    "whyThisDaySky": "1971년 3월 26일, 동파키스탄의 밤하늘 아래에서 방글라데시 독립 선언이 터져 나왔다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-explorer-3-1958",
+    "slug": "explorer-3-1958",
+    "mmdd": "03-26",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 3월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "익스플로러 3호 — 방사능 띠를 다시 재다",
+    "one_liner": "1958년 3월 26일, 미국의 익스플로러 3호가 발사돼 지구를 두른 방사능 띠 연구에 자료를 보탰습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.4,
+      "temp_min_c": 17.5,
+      "temp_max_c": 22.1,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 19.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1958-03-26&end_date=1958-03-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 3월 26일, 미국의 익스플로러 3호가 케이프커내버럴에서 발사됐다. 익스플로러 1호와 거의 같은 위성으로, 궤도에서 우주선 계측기를 돌려 밴앨런대 연구에 데이터를 보탰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 17.5°C·최고 22.1°C(일평균 19.4°C)였고, 강수량 1.3mm, 최대 풍속 19.4km/h였습니다. 1958년 3월 26일, 익스플로러 3호가 플로리다의 하늘로 올라 지구를 두르는 방사능 띠를 다시 측정했다.",
+      "significance": "우주선 관측으로 지구 자기권의 구조를 밝힌 초기 위성 탐사 중 하나였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Explorer 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Explorer_3"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "explorer-3",
+      "1958",
+      "satellite",
+      "van-allen",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Explorer_III.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Explorer_III.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Explorer_III.jpg",
+      "title": "File:Explorer III.jpg",
+      "dateLabel": "1958년",
+      "credit": "U.S. Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "주노 1호 로켓에 실린 익스플로러 3호 위성 (1958년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 3월 26일, 익스플로러 3호가 플로리다의 하늘로 올라 지구를 두르는 방사능 띠를 다시 측정했다."
+  }
+]

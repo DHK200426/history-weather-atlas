@@ -1,0 +1,236 @@
+[
+  {
+    "id": "kr-manmin-1898",
+    "slug": "manmin-1898",
+    "mmdd": "03-10",
+    "year": 1898,
+    "solar_year": 1898,
+    "display_date": "1898년 3월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "만민공동회 — 종로에 모인 1만 시민",
+    "one_liner": "1898년 3월 10일, 독립협회가 서울 종로에서 1만여 시민이 모인 만민공동회를 열어 열강의 이권 침탈을 규탄했습니다.",
+    "location": {
+      "name": "서울 종로 (한성부 종로)",
+      "country": "대한제국",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 1.6,
+      "temp_min_c": -1.9,
+      "temp_max_c": 5.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1898_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1898-03-10T00:00:00Z&time_end=1898-03-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1898년 3월 10일 오후 2시, 독립협회는 서울 종로에서 1만여 시민이 모인 만민공동회를 열었다. 미곡상 현덕호를 회장으로 추대한 시민들은 백목전 다락 위에서 러시아의 절영도 조차 요구와 한러은행, 외국인 고문의 철수를 규탄하는 연설을 이어갔다. 정부는 이틀 뒤 이 요구를 받아들여 러시아 고문과 교관을 돌려보냈다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 종로 격자는 최저 -1.9°C·최고 5.1°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1898년 3월 10일 오후, 서울 종로의 봄 하늘 아래로 1만 명이 넘는 시민이 모여들었다. 백목전 다락 위에서 자주 독립을 외치는 연설이 이어졌다.",
+      "significance": "한국에서 처음 열린 근대적 시민 대회로 평가되는 만민공동회의 첫날이었다.",
+      "sources": [
+        {
+          "title": "한국민족문화대백과사전 — 만민공동회",
+          "url": "https://encykorea.aks.ac.kr/Article/E0017594"
+        },
+        {
+          "title": "위키백과 — 만민공동회 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "manmin",
+      "1898",
+      "seoul",
+      "jongno",
+      "civil-movement"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/People%27s_Joint_Association.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/People%27s_Joint_Association.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:People%27s_Joint_Association.jpg",
+      "title": "File:People's Joint Association.jpg",
+      "dateLabel": "1898년",
+      "credit": "National Institute of Korean History / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1898년 독립협회가 주최한 만민공동회 (기록화)",
+      "verified": true
+    },
+    "whyThisDaySky": "1898년 3월 10일, 서울 종로에 모인 시민과 관료들이 만민공동회를 열어 나라의 이권을 지키자고 외쳤다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시"
+  },
+  {
+    "id": "world-mro-2006",
+    "slug": "mro-2006",
+    "mmdd": "03-10",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 3월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "화성 정찰위성 도착 — 붉은 행성을 내려다보다",
+    "one_liner": "2006년 3월 10일, NASA의 화성 정찰위성이 화성 궤도에 진입해 고해상도 관측을 시작했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (NASA 제트추진연구소)",
+      "country": "미국",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 6.5,
+      "temp_min_c": 4.4,
+      "temp_max_c": 9.7,
+      "precip_mm": 7.0,
+      "wind_kmh_max": 16.0,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2000&longitude=-118.1700&start_date=2006-03-10&end_date=2006-03-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 3월 10일, NASA의 화성 정찰위성(MRO)이 화성 궤도에 진입했다. 50cm급 해상도의 카메라와 레이더로 화성 지표와 지하를 조사하며 이후 화성 착륙 후보지 선정과 물 탐사에 핵심 자료를 보탰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 비(WMO 61)에 최저 4.4°C·최고 9.7°C(일평균 6.5°C)였고, 강수량 7.0mm, 최대 풍속 16.0km/h였습니다. 2006년 3월 10일, 화성에 도착한 정찰위성이 붉은 행성의 하늘 아래를 정밀하게 들여다보기 시작했다.",
+      "significance": "화성 표면을 센티미터급으로 관측한 최초의 궤도 탐사로, 화성 탐사의 기준을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars Reconnaissance Orbiter (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_Reconnaissance_Orbiter"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "mars",
+      "2006",
+      "mro",
+      "nasa",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Phobos_colour_2008.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Phobos_colour_2008.jpg/1280px-Phobos_colour_2008.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg",
+      "title": "File:Phobos colour 2008.jpg",
+      "dateLabel": "2008-03-23 (확정)",
+      "credit": "NASA / JPL-Caltech / University of Arizona / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "화성 정찰위성이 촬영한 화성의 위성 포보스 (2008년)",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 3월 10일, 화성에 도착한 정찰위성이 붉은 행성의 하늘 아래를 정밀하게 들여다보기 시작했다."
+  },
+  {
+    "id": "world-syzygy-1982",
+    "slug": "syzygy-1982",
+    "mmdd": "03-10",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 3월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1982년 행성 정렬 — 아홉 행성이 한쪽으로",
+    "one_liner": "1982년 3월 10일, 수성부터 명왕성까지 아홉 행성이 태양의 같은 쪽에 늘어섰습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (NASA 제트추진연구소)",
+      "country": "미국",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.9,
+      "temp_min_c": 11.3,
+      "temp_max_c": 22.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2000&longitude=-118.1700&start_date=1982-03-10&end_date=1982-03-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 3월 10일, 당시 행성으로 불리던 수성부터 명왕성까지 아홉 행성이 태양의 같은 쪽에 모이는 '합' 배열이 이뤄졌다. 해왕성과 명왕성이 발견된 뒤 처음 찾아온 이 정렬은 '1982년 행성 정렬'로 불리며 화제가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 흐림(WMO 3)에 최저 11.3°C·최고 22.9°C(일평균 16.9°C)였고, 강수량 0.0mm, 최대 풍속 10.9km/h였습니다. 1982년 3월 10일, 태양계의 아홉 행성이 태양의 같은 쪽에 나란히 늘어섰다. 밤하늘의 행성들이 한자리에 모인 드문 날이었다.",
+      "significance": "태양계 행성의 궤도 역학을 대중이 체감한 드문 정렬 현상으로, 천문학 교육과 대중 과학의 소재가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Jupiter effect (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Jupiter_effect"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "planets",
+      "1982",
+      "alignment",
+      "astronomy",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Planetary_alignment.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Planetary_alignment.jpg/1280px-Planetary_alignment.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Planetary_alignment.jpg",
+      "title": "File:Planetary alignment.jpg",
+      "dateLabel": "2022-06-18 (확정)",
+      "credit": "ZarlokX / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "행성 정렬 (2022년 프랑스에서 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1982년 3월 10일, 수성부터 명왕성까지 아홉 행성이 태양의 같은 쪽에 늘어섰다."
+  }
+]

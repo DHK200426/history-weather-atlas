@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-jinju-uprising-1862",
+    "slug": "jinju-uprising-1862",
+    "mmdd": "03-14",
+    "year": 1862,
+    "solar_year": 1862,
+    "display_date": "1862년 3월 14일 (음력 2월 14일)",
+    "calendar_type": "lunar",
+    "calendar_note": "임술농민봉기의 진주민란은 음력 2월 14일에 일어났으며, 이를 양력 1862년 3월 14일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "진주민란 — 봄날 진주에서 터진 농민의 외침",
+    "one_liner": "1862년 3월 14일(음력 2월 14일), 진주 농민들이 수탈에 맞서 관아를 습격하고 봉기했습니다.",
+    "location": {
+      "name": "경상도 진주 (진주성)",
+      "country": "조선",
+      "lat": 35.19,
+      "lng": 128.08
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 4.5,
+      "temp_min_c": -0.5,
+      "temp_max_c": 9.4,
+      "precip_mm": 0.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1862_TMIN_2m.nc?var=tmin&latitude=35.1900&longitude=128.0800&time_start=1862-03-14T00:00:00Z&time_end=1862-03-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1862년 3월 14일(음력 2월 14일), 진주의 농민들이 백낙신의 가혹한 세금 수탈에 맞서 관아를 습격했다. 봉기는 유계춘의 지휘 아래 사흘간 이어졌고, 진주 목사는 쫓겨났다. 같은 해 단성과 진주에서 시작된 '임술농민봉기'는 삼남 전역으로 번졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 경상도 진주 격자는 최저 -0.5°C·최고 9.4°C, 강수량 0.7mm의 쌀쌀함 날씨로 재분석됩니다. 1862년 3월 14일, 진주성 아래 마을에 농민들이 모여들었다. 조세에 짓눌린 봄날의 봉기였다.",
+      "significance": "조선 후기 최대 규모의 농민 봉기인 임술농민봉기의 출발점으로, 세도정치의 모순을 드러냈다.",
+      "sources": [
+        {
+          "title": "위키백과 — 임술농민봉기 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%88%A0%EB%86%8D%EB%AF%BC%EB%B4%89%EA%B8%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "jinju",
+      "1862",
+      "peasant-revolt",
+      "joseon",
+      "uprising"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1862년 3월 14일, 진주의 농민들이 관아를 향해 봉기했다. 봄날 진주에서 시작된 외침은 삼남 전역으로 번졌다."
+  },
+  {
+    "id": "world-cyclone-idai-2019",
+    "slug": "cyclone-idai-2019",
+    "mmdd": "03-14",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 3월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 이다이 — 베이라를 삼킨 바람",
+    "one_liner": "2019년 3월 14일, 사이클론 이다이가 모잠비크 베이라를 덮쳐 남동부 아프리카에 1,500명 넘는 희생을 남겼습니다.",
+    "location": {
+      "name": "모잠비크 베이라",
+      "country": "모잠비크",
+      "lat": -19.83,
+      "lng": 34.85
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.0,
+      "temp_min_c": 24.2,
+      "temp_max_c": 26.3,
+      "precip_mm": 142.7,
+      "wind_kmh_max": 101.1,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.8300&longitude=34.8500&start_date=2019-03-14&end_date=2019-03-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 3월 14일 밤, 사이클론 이다이가 모잠비크 중부 베이라를 지나며 상륙했다. 3월 15일 새벽 도시를 덮친 바람과 폭우로 지붕이 뜯기고 강이 범람해 모잠비크·짐바브웨·말라위에서 1,500명 넘게 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 모잠비크 베이라 격자는 폭우(WMO 65)에 최저 24.2°C·최고 26.3°C(일평균 25.0°C)였고, 강수량 142.7mm, 최대 풍속 101.1km/h였습니다. 2019년 3월 14일 밤, 사이클론 이다이가 모잠비크 베이라 앞바다에서 상륙해 도시를 덮쳤다.",
+      "significance": "남동부 아프리카를 강타한 대형 사이클론으로, 기후 변화와 도시 방재의 취약성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cyclone Idai (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cyclone_Idai"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "cyclone",
+      "2019",
+      "mozambique",
+      "beira",
+      "africa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Cyclone_Idai_floods_near_Beira_2019-3-19_by_ESA_Copernicus_Sentinel-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Cyclone_Idai_floods_near_Beira_2019-3-19_by_ESA_Copernicus_Sentinel-1.jpg/1280px-Cyclone_Idai_floods_near_Beira_2019-3-19_by_ESA_Copernicus_Sentinel-1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cyclone_Idai_floods_near_Beira_2019-3-19_by_ESA_Copernicus_Sentinel-1.jpg",
+      "title": "File:Cyclone Idai floods near Beira 2019-3-19 by ESA Copernicus Sentinel-1.jpg",
+      "dateLabel": "2019-03-19 (확정)",
+      "credit": "Copernicus Sentinel-1 -satellite (modified Copernicus Sentinel data (2019), processed by ESA, CC BY-SA 3.0 IGO) / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 igo",
+      "captionKo": "2019년 3월 19일, 사이클론 이다이로 홍수가 난 베이라 항 인근 (위성 영상)",
+      "verified": true
+    },
+    "whyThisDaySky": "2019년 3월 14일, 사이클론 이다이가 모잠비크 베이라를 삼키며 아프리카 남동부에 폭우와 홍수를 남겼다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-thagard-1995",
+    "slug": "thagard-1995",
+    "mmdd": "03-14",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 3월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노먼 세가드 — 러시아 우주선을 탄 첫 미국인",
+    "one_liner": "1995년 3월 14일, 미국 우주비행사 노먼 세가드가 소유즈 TM-21호를 타고 바이코누르에서 미르로 향했습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "러시아 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -7.0,
+      "temp_min_c": -11.9,
+      "temp_max_c": -2.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 36.8,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1995-03-14&end_date=1995-03-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 3월 14일, NASA 우주비행사 노먼 세가드가 소유즈 TM-21호를 타고 바이코누르에서 미르 우주정거장으로 향했다. 미국인이 러시아 우주선을 타고 우주로 간 첫 사례로, 미·러 우주 협력의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 맑음(WMO 0)에 최저 -11.9°C·최고 -2.4°C(일평균 -7.0°C)였고, 강수량 0.0mm, 최대 풍속 36.8km/h였습니다. 1995년 3월 14일, 바이코누르의 하늘을 소유즈 TM-21호가 올랐다. 미국인으로는 처음 러시아 우주선을 탄 날이었다.",
+      "significance": "미국과 러시아의 우주 협력이 본격화된 사건으로, 이후 미르·국제우주정거장 공동 운용으로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Norman Thagard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Norman_Thagard"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "thagard",
+      "1995",
+      "soyuz",
+      "mir",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Soyuz_TM-21_Patch.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Soyuz_TM-21_Patch.png/1280px-Soyuz_TM-21_Patch.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Soyuz_TM-21_Patch.png",
+      "title": "File:Soyuz TM-21 Patch.png",
+      "dateLabel": "1995년",
+      "credit": "Russian Federal Space Agency / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "소유즈 TM-21 임무 패치",
+      "verified": true
+    },
+    "whyThisDaySky": "1995년 3월 14일, 바이코누르의 하늘을 소유즈 TM-21호가 올랐다. 미국인으로는 처음 러시아 우주선을 탄 날이었다."
+  }
+]

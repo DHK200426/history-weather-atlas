@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-sheffield-flood-1864",
+    "slug": "sheffield-flood-1864",
+    "mmdd": "03-11",
+    "year": 1864,
+    "solar_year": 1864,
+    "display_date": "1864년 3월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "셰필드 대홍수 — 새 댐이 무너진 밤",
+    "one_liner": "1864년 3월 11일 밤, 잉글랜드 셰필드의 새 댐이 무너져 240명 넘게 숨졌습니다.",
+    "location": {
+      "name": "영국 잉글랜드 셰필드",
+      "country": "영국",
+      "lat": 53.38,
+      "lng": -1.47
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.4,
+      "temp_min_c": -0.6,
+      "temp_max_c": 3.4,
+      "precip_mm": 5.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1864_TMIN_2m.nc?var=tmin&latitude=53.3800&longitude=358.5300&time_start=1864-03-11T00:00:00Z&time_end=1864-03-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1864년 3월 11일 밤부터 12일 새벽 사이, 잉글랜드 셰필드의 댐이 처음 물을 채우다 균열이 생겨 무너졌다. 쏟아진 물로 240명 넘게 숨지고 600채가 넘는 집이 무너졌다. 영국 재난 구호 기금과 수해 보험 제도의 계기가 된 참사였다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 잉글랜드 셰필드 격자는 최저 -0.6°C·최고 3.4°C, 강수량 5.1mm의 비 날씨로 재분석됩니다. 1864년 3월 11일 밤, 셰필드의 새 댐이 물을 채운 채 무너져 내렸다. 물벽이 어둠 속 마을을 그대로 덮쳤다.",
+      "significance": "영국 빅토리아 시대 최악의 홍수 중 하나로, 댐 안전 점검과 재해 구호 제도를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Sheffield Flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Sheffield_Flood"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "flood",
+      "1864",
+      "sheffield",
+      "dam",
+      "england"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Great_Sheffield_Flood.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Great_Sheffield_Flood.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Sheffield_Flood.jpg",
+      "title": "File:Great Sheffield Flood.jpg",
+      "dateLabel": "1864년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1864년 대홍수로 무너진 데일 다이크 저수지 제방",
+      "verified": true
+    },
+    "whyThisDaySky": "1864년 3월 11일 밤, 셰필드의 새 댐이 무너져 물벽이 어둠 속 마을을 덮쳤다. 240명 넘는 사람이 그 물에 잠겼다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-sts-123-2008",
+    "slug": "sts-123-2008",
+    "mmdd": "03-11",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 3월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-123 — 엔데버호와 일본 실험실 '기보'",
+    "one_liner": "2008년 3월 11일, 우주왕복선 엔데버호가 발사돼 국제우주정거장에 일본 실험실 첫 부분을 가져갔습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.7,
+      "temp_min_c": 18.2,
+      "temp_max_c": 21.4,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 16.0,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=2008-03-11&end_date=2008-03-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 3월 11일, 우주왕복선 엔데버호가 STS-123 임무로 케네디 우주센터에서 발사됐다. 16일간의 임무에서 일본 우주실험실 '기보'의 첫 부분과 캐나다의 특수 로봇팔 손 '데스터'를 국제우주정거장에 설치했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 18.2°C·최고 21.4°C(일평균 19.7°C)였고, 강수량 0.1mm, 최대 풍속 16.0km/h였습니다. 2008년 3월 11일 새벽, 엔데버호가 케네디 우주센터의 밤하늘을 불꽃으로 가르며 떠올랐다.",
+      "significance": "국제우주정거장에 일본 실험실을 처음 설치한 임무로, 동아시아 국가의 유인 우주 활동 확대를 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-123 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-123"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "sts-123",
+      "2008",
+      "endeavour",
+      "iss",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/STS-123-launch2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/STS-123-launch2.jpg/1280px-STS-123-launch2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-123-launch2.jpg",
+      "title": "File:STS-123-launch2.jpg",
+      "dateLabel": "2008-03-11 (확정)",
+      "credit": "NASA/Jerry Cannon, Rusty Backer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2008년 3월 11일, STS-123 임무로 발사되는 엔데버호",
+      "verified": true
+    },
+    "whyThisDaySky": "2008년 3월 11일 새벽, 엔데버호가 케네디 우주센터의 밤하늘을 가르며 일본 실험실을 싣고 떠났다.",
+    "time_of_day": "night",
+    "local_time_label": "오전 2시 28분 (EDT)"
+  },
+  {
+    "id": "world-lithuania-1990",
+    "slug": "lithuania-1990",
+    "mmdd": "03-11",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 3월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리투아니아 독립 선언 — 발트의 첫 불씨",
+    "one_liner": "1990년 3월 11일, 리투아니아가 소련으로부터의 독립 회복을 선언했습니다.",
+    "location": {
+      "name": "리투아니아 빌뉴스",
+      "country": "리투아니아",
+      "lat": 54.69,
+      "lng": 25.28
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 2.5,
+      "temp_min_c": -1.3,
+      "temp_max_c": 6.4,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 31.4,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.6900&longitude=25.2800&start_date=1990-03-11&end_date=1990-03-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 3월 11일, 리투아니아 최고회의가 소련으로부터의 독립 회복을 선언했다. 발트 3국 중 처음 나온 독립 선언으로, 리투아니아는 소련 해체의 물꼬를 텄다.",
+      "weather_context": "ERA5 재분석에서 이날 리투아니아 빌뉴스 격자는 눈(WMO 73)에 최저 -1.3°C·최고 6.4°C(일평균 2.5°C)였고, 강수량 3.3mm, 최대 풍속 31.4km/h였습니다. 1990년 3월 11일, 빌뉴스의 하늘 아래에서 리투아니아가 소련으로부터의 독립을 선언했다.",
+      "significance": "소련을 구성하던 공화국이 처음으로 독립을 선언한 사건으로, 1991년 소련 붕괴의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Act of the Re-Establishment of the State of Lithuania (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Act_of_the_Re-Establishment_of_the_State_of_Lithuania"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "lithuania",
+      "1990",
+      "independence",
+      "baltic",
+      "soviet-union"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1990년 3월 11일, 빌뉴스의 하늘 아래에서 리투아니아가 소련으로부터의 독립을 선언했다."
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-storm-of-century-1993",
+    "slug": "storm-of-century-1993",
+    "mmdd": "03-13",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 3월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "'세기의 폭풍' — 1993년 미국 동부 대설",
+    "one_liner": "1993년 3월 13일, 멕시코만에서 올라온 저기압이 미국 동부를 눈과 강풍으로 덮쳐 300명 가까이 숨졌습니다.",
+    "location": {
+      "name": "미국 뉴욕주 뉴욕",
+      "country": "미국",
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": 0.0,
+      "temp_min_c": -2.5,
+      "temp_max_c": 4.0,
+      "precip_mm": 49.0,
+      "wind_kmh_max": 41.1,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7100&longitude=-74.0100&start_date=1993-03-13&end_date=1993-03-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 3월 13일, 멕시코만에서 올라온 저기압이 '세기의 폭풍'으로 미국 동부를 덮쳤다. 앨라배마에서 캐나다까지 폭설과 강풍이 몰아쳐 뉴욕주 올버니에는 60cm가 넘는 눈이 쌓였고, 300명 가까이 숨졌다. 남부에서는 토네이도, 북부에서는 눈보라가 함께 일어났다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕주 뉴욕 격자는 눈(WMO 75)에 최저 -2.5°C·최고 4.0°C(일평균 0.0°C)였고, 강수량 49.0mm, 최대 풍속 41.1km/h였습니다. 1993년 3월 13일, 멕시코만에서 올라온 거대한 저기압이 미국 동부의 하늘을 눈과 바람으로 뒤덮었다.",
+      "significance": "세대에 한 번 올 만한 겨울 폭풍으로 기억되며, 미국 동부의 기상 예보와 재난 대응 체계를 크게 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1993 Storm of the Century (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1993_Storm_of_the_Century"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "blizzard",
+      "1993",
+      "east-coast",
+      "snowstorm",
+      "usa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/1993_Storm_of_the_Century_Asheville%2C_North_Carolina_snowfall.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/1993_Storm_of_the_Century_Asheville%2C_North_Carolina_snowfall.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1993_Storm_of_the_Century_Asheville,_North_Carolina_snowfall.jpg",
+      "title": "File:1993 Storm of the Century Asheville, North Carolina snowfall.jpg",
+      "dateLabel": "1993-03-14 (확정)",
+      "credit": "National Oceanic and Atmospheric Administration / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1993년 3월 14일, 폭설로 쓰러진 나무가 도로를 막은 노스캐롤라이나주 애슈빌",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 3월 13일, 멕시코만에서 올라온 거대한 저기압이 미국 동부를 눈과 바람으로 덮었다."
+  },
+  {
+    "id": "world-dien-bien-phu-1954",
+    "slug": "dien-bien-phu-1954",
+    "mmdd": "03-13",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 3월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "디엔비엔푸 전투 — 프랑스 지배가 무너진 계곡",
+    "one_liner": "1954년 3월 13일, 베트남 독립군이 프랑스군의 최대 요새 디엔비엔푸를 포격하기 시작했습니다.",
+    "location": {
+      "name": "베트남 라이쩌우성 디엔비엔푸",
+      "country": "베트남",
+      "lat": 21.39,
+      "lng": 103.02
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 20.8,
+      "temp_min_c": 18.9,
+      "temp_max_c": 24.5,
+      "precip_mm": 12.0,
+      "wind_kmh_max": 8.4,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.3900&longitude=103.0200&start_date=1954-03-13&end_date=1954-03-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1954년 3월 13일, 보응우옌잡의 베트남 독립군이 프랑스군의 최대 요새 디엔비엔푸를 포격하기 시작했다. 56일간의 공세 끝에 프랑스군은 항복했고, 이 패배로 프랑스는 인도차이나에서 손을 떼게됐다.",
+      "weather_context": "ERA5 재분석에서 이날 베트남 라이쩌우성 디엔비엔푸 격자는 비(WMO 61)에 최저 18.9°C·최고 24.5°C(일평균 20.8°C)였고, 강수량 12.0mm, 최대 풍속 8.4km/h였습니다. 1954년 3월 13일, 산으로 둘러싸인 디엔비엔푸의 계곡에 포탄이 떨어지기 시작했다. 이 전투가 프랑스의 인도차이나 지배를 끝냈다.",
+      "significance": "프랑스의 인도차이나 철수를 이끌어낸 전투로, 제네바 회의와 베트남 분단의 배경이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Dien Bien Phu (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "vietnam",
+      "1954",
+      "france",
+      "battle",
+      "indochina"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Victory_in_Battle_of_Dien_Bien_Phu.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Victory_in_Battle_of_Dien_Bien_Phu.jpg/1280px-Victory_in_Battle_of_Dien_Bien_Phu.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Victory_in_Battle_of_Dien_Bien_Phu.jpg",
+      "title": "File:Victory in Battle of Dien Bien Phu.jpg",
+      "dateLabel": "1954년",
+      "credit": "Vietnam People's Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1954년, 디엔비엔푸 함락 뒤 프랑스군 사령부에 깃발을 올리는 베트남 독립군",
+      "verified": true
+    },
+    "whyThisDaySky": "1954년 3월 13일, 산으로 둘러싸인 디엔비엔푸의 계곡에 포탄이 떨어지기 시작했다. 이 전투가 프랑스의 인도차이나 지배를 끝냈다."
+  },
+  {
+    "id": "world-ritter-island-1888",
+    "slug": "ritter-island-1888",
+    "mmdd": "03-13",
+    "year": 1888,
+    "solar_year": 1888,
+    "display_date": "1888년 3월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리터섬 화산 붕괴 — 15m 쓰나미가 섬들을 덮다",
+    "one_liner": "1888년 3월 13일, 뉴기니 앞바다 리터섬 화산의 한쪽이 무너져 내리며 거대한 쓰나미가 일어났습니다.",
+    "location": {
+      "name": "파푸아뉴기니 비스마르크해 리터섬",
+      "country": "파푸아뉴기니",
+      "lat": -5.52,
+      "lng": 148.12
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 27.3,
+      "temp_min_c": 27.1,
+      "temp_max_c": 27.5,
+      "precip_mm": 7.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1888_TMIN_2m.nc?var=tmin&latitude=-5.5200&longitude=148.1200&time_start=1888-03-13T00:00:00Z&time_end=1888-03-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1888년 3월 13일 아침, 뉴기니 동북부 비스마르크해의 리터섬 화산이 한쪽으로 무너져 바다로 흘러들었다. 이 붕괴로 12~15m의 쓰나미가 일어나 주변 섬들을 덮쳤고, 최대 3,000명 가까이 숨진 것으로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 파푸아뉴기니 비스마르크해 리터섬 격자는 최저 27.1°C·최고 27.5°C, 강수량 7.8mm의 비 날씨로 재분석됩니다. 1888년 3월 13일 아침, 리터섬 화산의 한쪽이 굉음과 함께 바다로 무너졌다. 그 충격으로 솟은 15m의 파도가 주변 섬들을 덮쳤다.",
+      "significance": "화산 옆면 붕괴가 거대한 쓰나미를 만든 대표 사례로, 이후 화산 해일 연구의 중요한 기록이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1888 Ritter Island eruption and tsunami (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1888_Ritter_Island_eruption_and_tsunami"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "volcano",
+      "1888",
+      "tsunami",
+      "papua-new-guinea",
+      "ritter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1888년 3월 13일, 리터섬 화산의 한쪽이 바다로 무너지며 15m의 쓰나미가 주변 섬들을 삼켰다.",
+    "time_of_day": "morning"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-cyclone-mahina-1899",
+    "slug": "cyclone-mahina-1899",
+    "mmdd": "03-04",
+    "year": 1899,
+    "solar_year": 1899,
+    "display_date": "1899년 3월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 마히나 — 배서스트만을 삼킨 12m 해일",
+    "one_liner": "1899년 3월 4일, 사이클론 마히나가 12m의 폭풍 해일을 몰고 퀸즐랜드 배서스트만을 덮쳐 300명 넘게 숨졌습니다.",
+    "location": {
+      "name": "호주 퀸즐랜드주 배서스트만 (케이프요크반도)",
+      "country": "호주",
+      "lat": -14.5,
+      "lng": 144.55
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 27.6,
+      "temp_min_c": 27.2,
+      "temp_max_c": 28.1,
+      "precip_mm": 13.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1899_TMIN_2m.nc?var=tmin&latitude=-14.5000&longitude=144.5500&time_start=1899-03-04T00:00:00Z&time_end=1899-03-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1899년 3월 4일 밤, 사이클론 마히나가 퀸즐랜드 북부 배서스트만을 강타했다. 12m에 이르는 폭풍 해일과 강풍으로 진주조개 잡이 배 수십 척이 침몰하고 300명 넘게 숨졌다. 호주 기록상 가장 많은 인명을 앗아간 사이클론이다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 퀸즐랜드주 배서스트만 격자는 최저 27.2°C·최고 28.1°C, 강수량 13.4mm의 비 날씨로 재분석됩니다. 1899년 3월 4일 밤, 사이클론 마히나가 12m의 폭풍 해일을 몰고 배서스트만으로 밀려들었다. 배들은 항구에 닿기도 전에 부서지고 뒤집혔다.",
+      "significance": "호주 기록상 최악의 사이클론으로, 진주조개 잡이 산업과 해안 경보 체계에 큰 충격을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cyclone Mahina (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cyclone_Mahina"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "cyclone",
+      "1899",
+      "queensland",
+      "storm-surge",
+      "australia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1899년 3월 4일, 12m의 폭풍 해일을 몰고 온 사이클론이 퀸즐랜드 배서스트만을 삼켰다. 호주 기록상 가장 참혹한 사이클론이었다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-vega-1-1986",
+    "slug": "vega-1-1986",
+    "mmdd": "03-04",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 3월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베가 1호 — 핼리 혜성 핵의 첫 영상",
+    "one_liner": "1986년 3월 4일, 소련의 베가 1호가 핼리 혜성의 핵을 가까이서 촬영한 첫 영상을 지구로 보내왔습니다.",
+    "location": {
+      "name": "러시아 모스크바 (베가 임무 관제)",
+      "country": "소련",
+      "lat": 55.75,
+      "lng": 37.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -8.4,
+      "temp_min_c": -11.8,
+      "temp_max_c": -4.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7500&longitude=37.6200&start_date=1986-03-04&end_date=1986-03-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 3월 4일, 소련의 베가 1호가 핼리 혜성의 핵을 촬영한 영상을 보내기 시작했다. 베가 1호는 3월 6일 혜성 핵에서 약 8,900km 거리까지 접근했고, 이 영상은 혜성 핵이 검고 울퉁불퉁한 모습임을 처음 보여줬다.",
+      "weather_context": "ERA5 재분석에서 이날 러시아 모스크바 격자는 흐림(WMO 3)에 최저 -11.8°C·최고 -4.4°C(일평균 -8.4°C)였고, 강수량 0.0mm, 최대 풍속 15.0km/h였습니다. 1986년 3월 4일, 핼리 혜성이 다시 찾아온 밤하늘에 소련의 베가 1호가 다가가 혜성 핵의 첫 영상을 지구로 보내왔다.",
+      "significance": "혜성 핵을 근접 촬영한 초기 탐사로, 핼리 혜성 탐사선 계획(베가·조토·지오토)의 첫 성과였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vega 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vega_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "halley",
+      "1986",
+      "vega",
+      "space",
+      "comet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Vega_Solar_System_Probe_Bus_and_Landing_Apparatus.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Vega_Solar_System_Probe_Bus_and_Landing_Apparatus.jpg/1280px-Vega_Solar_System_Probe_Bus_and_Landing_Apparatus.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vega_Solar_System_Probe_Bus_and_Landing_Apparatus.jpg",
+      "title": "File:Vega Solar System Probe Bus and Landing Apparatus.jpg",
+      "dateLabel": "1980년대 (추정)",
+      "credit": "Ryan Somma / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "전시된 베가 탐사선 본체와 착륙 장치 모형",
+      "verified": true
+    },
+    "whyThisDaySky": "1986년 3월 4일, 핼리 혜성 곁을 지나던 베가 1호가 혜성 핵의 첫 영상 신호를 지구로 보내왔다."
+  },
+  {
+    "id": "world-sts-62-1994",
+    "slug": "sts-62-1994",
+    "mmdd": "03-04",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 3월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-62 — 컬럼비아호의 16번째 비행",
+    "one_liner": "1994년 3월 4일, 우주왕복선 컬럼비아호가 STS-62 임무로 발사돼 약 14일간 궤도 실험을 수행했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.7,
+      "temp_min_c": 10.7,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 27.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1994-03-04&end_date=1994-03-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 3월 4일, 우주왕복선 컬럼비아호가 STS-62 임무로 케네디 우주센터에서 발사됐다. 존 카스퍼·앤드루 앨런·피에르 두케·찰스 게마·마샤 아이빈스 다섯 우주비행사는 약 14일간 궤도에서 재료와 생명공학 실험을 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 10.7°C·최고 19.9°C(일평균 14.7°C)였고, 강수량 0.0mm, 최대 풍속 27.3km/h였습니다. 1994년 3월 4일 아침, 컬럼비아호가 케네디 우주센터의 맑은 하늘을 가르며 STS-62 임무를 시작했다.",
+      "significance": "장기 궤도 체류 실험을 통해 우주에서의 재료·생명과학 연구와 왕복선 운용 경험을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-62 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-62"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sts-62",
+      "1994",
+      "columbia",
+      "space-shuttle",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/STS-062_shuttle.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/STS-062_shuttle.jpg/1280px-STS-062_shuttle.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-062_shuttle.jpg",
+      "title": "File:STS-062 shuttle.jpg",
+      "dateLabel": "1994-03-04 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1994년 3월 4일, 케네디 우주센터에서 발사되는 STS-62 컬럼비아호",
+      "verified": true
+    },
+    "whyThisDaySky": "1994년 3월 4일 아침, 컬럼비아호가 케네디 우주센터의 하늘로 떠올라 STS-62 임무를 시작했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 53분 (EST)"
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-tenerife-1977",
+    "slug": "tenerife-1977",
+    "mmdd": "03-27",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 3월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "테네리페 공항 참사 — 안개 속 두 점보기의 충돌",
+    "one_liner": "1977년 3월 27일, 테네리페의 짙은 안개 속 활주로에서 두 대의 보잉 747이 충돌해 583명이 숨졌습니다.",
+    "location": {
+      "name": "스페인 카나리아 제도 테네리페 로스 로데오스 공항",
+      "country": "스페인",
+      "lat": 28.48,
+      "lng": -16.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.1,
+      "temp_min_c": 14.0,
+      "temp_max_c": 16.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.5,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4800&longitude=-16.3400&start_date=1977-03-27&end_date=1977-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 3월 27일, 카나리아 제도 테네리페의 로스 로데오스 공항에서 KLM 4805편과 팬암 1736편 두 대의 보잉 747이 안개로 시야가 가려진 활주로에서 충돌했다. 탑승자 583명이 숨져 항공 역사상 최악의 참사로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 스페인 카나리아 제도 테네리페 로스 로데오스 공항 격자는 흐림(WMO 3)에 최저 14.0°C·최고 16.5°C(일평균 15.1°C)였고, 강수량 0.0mm, 최대 풍속 19.5km/h였습니다. 1977년 3월 27일, 짙은 안개가 테네리페의 활주로를 덮은 사이 두 대의 점보 제트기가 부딪혔다.",
+      "significance": "항공 역사상 최악의 참사로, 공항의 안개 대비 절차와 조종사 간 통신 규정이 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tenerife airport disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1977",
+      "tenerife",
+      "fog",
+      "crash"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Het_verongelukte_KLM-toestel_De_Rijn%2C_Bestanddeelnr_929-1005_-_cropped.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Het_verongelukte_KLM-toestel_De_Rijn%2C_Bestanddeelnr_929-1005_-_cropped.jpg/1280px-Het_verongelukte_KLM-toestel_De_Rijn%2C_Bestanddeelnr_929-1005_-_cropped.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Het_verongelukte_KLM-toestel_De_Rijn,_Bestanddeelnr_929-1005_-_cropped.jpg",
+      "title": "File:Het verongelukte KLM-toestel De Rijn, Bestanddeelnr 929-1005 - cropped.jpg",
+      "dateLabel": "1977-03-27 (확정)",
+      "credit": "Unknown; uploaded to commons by User:Mr.Nostalgic in light of a donation by the Dutch National Archives / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1977년 3월 27일, 로스 로데오스 공항 활주로에 남은 KLM기의 잔해",
+      "verified": true
+    },
+    "whyThisDaySky": "1977년 3월 27일, 짙은 안개가 테네리페의 활주로를 덮은 사이 두 대의 점보 제트기가 부딪혔다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 5시 6분 (현지)"
+  },
+  {
+    "id": "world-kielland-1980",
+    "slug": "kielland-1980",
+    "mmdd": "03-27",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 3월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알렉산더 L. 키엘란드호 전복 — 북해의 파도",
+    "one_liner": "1980년 3월 27일, 북해 에코피스크 유전의 시추선이 거센 파도와 강풍 속에서 뒤집혀 123명이 숨졌습니다.",
+    "location": {
+      "name": "북해 에코피스크 유전",
+      "country": "노르웨이 앞바다",
+      "lat": 56.5,
+      "lng": 3.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 4.7,
+      "temp_min_c": 3.9,
+      "temp_max_c": 6.0,
+      "precip_mm": 7.6,
+      "wind_kmh_max": 57.3,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.5000&longitude=3.2000&start_date=1980-03-27&end_date=1980-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 3월 27일, 북해 에코피스크 유전에 있던 노르웨이 반잠수식 시추선 알렉산더 L. 키엘란드호가 거센 파도와 강풍 속에서 뒤집혔다. 승선원 212명 중 123명이 숨져 제2차 세계대전 이후 노르웨이 바다 최악의 참사가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 북해 에코피스크 유전 격자는 비(WMO 61)에 최저 3.9°C·최고 6.0°C(일평균 4.7°C)였고, 강수량 7.6mm, 최대 풍속 57.3km/h였습니다. 1980년 3월 27일, 북해의 10m 파도와 강풍 앞에서 거대한 시추선이 기울어 뒤집혔다.",
+      "significance": "북해 석유 시추의 안전 규정과 구조 장비 기준을 전면적으로 바꾼 참사였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Alexander L. Kielland (platform) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Alexander_L._Kielland_(platform)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "oil-rig",
+      "1980",
+      "north-sea",
+      "storm",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Alexander_L_Kielland_and_Edda_2-7C_NOMF-02663-1-650.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Alexander_L_Kielland_and_Edda_2-7C_NOMF-02663-1-650.jpg/1280px-Alexander_L_Kielland_and_Edda_2-7C_NOMF-02663-1-650.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alexander_L_Kielland_and_Edda_2-7C_NOMF-02663-1-650.jpg",
+      "title": "File:Alexander L Kielland and Edda 2-7C NOMF-02663-1-650.jpg",
+      "dateLabel": "촬영일 미상 (추정)",
+      "credit": "Norsk Oljemuseum / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "에코피스크 유전의 알렉산더 L. 키엘란드호 (오른쪽)와 에다 2/7C",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 3월 27일, 북해의 10m 파도와 강풍 앞에서 거대한 시추선이 기울어 뒤집혔다. 123명이 숨졌다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-situ-gintung-2009",
+    "slug": "situ-gintung-2009",
+    "mmdd": "03-27",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 3월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "수투 긴퉁 댐 붕괴 — 폭우가 부른 새벽의 물벽",
+    "one_liner": "2009년 3월 27일 새벽, 인도네시아 수투 긴퉁 댐이 폭우로 무너져 마을을 덮치고 100명 가까이 숨졌습니다.",
+    "location": {
+      "name": "인도네시아 남탄그랑 수투 긴퉁",
+      "country": "인도네시아",
+      "lat": -6.3,
+      "lng": 106.63
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.5,
+      "temp_min_c": 20.9,
+      "temp_max_c": 30.5,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 7.0,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.3000&longitude=106.6300&start_date=2009-03-27&end_date=2009-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 3월 27일 새벽, 인도네시아 탕그랑의 판잣집 마을 위에 있던 수투 긴퉁 댐이 무너졌다. 전날 밤 내린 폭우로 가득 찬 물이 마을을 덮치며 100명 가까이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 남탄그랑 수투 긴퉁 격자는 이슬비(WMO 51)에 최저 20.9°C·최고 30.5°C(일평균 25.5°C)였고, 강수량 0.3mm, 최대 풍속 7.0km/h였습니다. 2009년 3월 27일 새벽, 밤새 내린 폭우로 불어난 수투 긴퉁 댐이 터져 마을을 덮쳤다.",
+      "significance": "노후한 식민지 시대 댐의 안전 문제를 드러내며, 인도네시아의 댐 점검과 재난 대응이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Situ Gintung (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Situ_Gintung"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "dam",
+      "2009",
+      "indonesia",
+      "rain",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Situ_Gintung_2014.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Situ_Gintung_2014.jpg/1280px-Situ_Gintung_2014.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Situ_Gintung_2014.jpg",
+      "title": "File:Situ Gintung 2014.jpg",
+      "dateLabel": "2014-10-16 (확정)",
+      "credit": "Denny eR Ge / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "댐이 있던 자리의 수투 긴퉁 호수 (2014년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2009년 3월 27일 새벽, 밤새 내린 폭우로 불어난 수투 긴퉁 댐이 터져 마을을 덮쳤다.",
+    "time_of_day": "dawn"
+  }
+]

@@ -1,0 +1,238 @@
+[
+  {
+    "id": "kr-stevens-1908",
+    "slug": "stevens-1908",
+    "mmdd": "03-23",
+    "year": 1908,
+    "solar_year": 1908,
+    "display_date": "1908년 3월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "전명운·장인환 의거 — 샌프란시스코의 총성",
+    "one_liner": "1908년 3월 23일, 전명운과 장인환이 샌프란시스코에서 을사늑약의 고문 더럼 스티븐스를 저격했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코 (페어몬트 호텔 앞)",
+      "country": "미국",
+      "lat": 37.792,
+      "lng": -122.41
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.6,
+      "temp_min_c": 10.0,
+      "temp_max_c": 19.1,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 28.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 28.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1908_TMIN_2m.nc?var=tmin&latitude=37.7920&longitude=237.5900&time_start=1908-03-23T00:00:00Z&time_end=1908-03-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1908년 3월 23일, 전명운과 장인환이 미국 샌프란시스코 페어몬트 호텔 앞에서 더럼 스티븐스를 저격했다. 스티븐스는 을사늑약 뒤 미국의 '고문'으로 파견돼 일본의 한국 지배를 옹호하던 인물이었다. 장인환의 총에 스티븐스가 숨지자 재미 한인 사회는 크게 고양됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 최저 10.0°C·최고 19.1°C로 재분석됐고, 강수량 자료는 이 격자에서 제공되지 않습니다. 1908년 3월 23일, 샌프란시스코 노브힐의 봄 아침 거리에서 두 한인 청년이 스티븐스를 기다렸다.",
+      "significance": "미국 땅에서 이뤄진 항일 의거로, 재미 한인 사회의 민족 운동을 결집시켰다.",
+      "sources": [
+        {
+          "title": "위키백과 — 장인환 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%9D%B8%ED%99%98"
+        },
+        {
+          "title": "위키백과 — 전명운 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EB%AA%85%EC%9A%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1908",
+      "independence",
+      "san-francisco",
+      "stevens"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/JangInhwan.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/JangInhwan.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:JangInhwan.jpg",
+      "title": "File:JangInhwan.jpg",
+      "dateLabel": "1907년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "장인환 의사 (1907년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1908년 3월 23일, 샌프란시스코의 거리에서 전명운과 장인환이 을사늑약의 고문 스티븐스를 저격했다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-ever-given-2021",
+    "slug": "ever-given-2021",
+    "mmdd": "03-23",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 3월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에버기븐호 좌초 — 수에즈 운하가 멈춘 6일",
+    "one_liner": "2021년 3월 23일, 초대형 컨테이너선 에버기븐호가 모래바람 속에서 수에즈 운하를 막아섰습니다.",
+    "location": {
+      "name": "이집트 수에즈 운하",
+      "country": "이집트",
+      "lat": 30.02,
+      "lng": 32.58
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 25.3,
+      "temp_min_c": 17.2,
+      "temp_max_c": 32.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 42.9,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0200&longitude=32.5800&start_date=2021-03-23&end_date=2021-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 3월 23일, 초대형 컨테이너선 에버기븐호가 수에즈 운하를 지나다 옆으로 돌아서며 운하 양쪽을 막아섰다. 거센 모래바람으로 시야가 나빠진 가운데 배는 6일간 운하를 막아 세계 해운을 멈췄다.",
+      "weather_context": "ERA5 재분석에서 이날 이집트 수에즈 운하 격자는 구름 조금(WMO 2)에 최저 17.2°C·최고 32.3°C(일평균 25.3°C)였고, 강수량 0.0mm, 최대 풍속 42.9km/h였습니다. 2021년 3월 23일, 수에즈 운하에 모래바람이 불며 시야가 흐려졌다. 그 바람 속에서 거대한 배가 운하 가운데에 걸려 앉았다.",
+      "significance": "세계 해운의 핵심 통로가 6일간 막히며 공급망이 흔들려, 해상 물류의 취약성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ever Given (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ever_Given"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "suez",
+      "2021",
+      "ever-given",
+      "sandstorm",
+      "shipping"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal%2C_Egypt_-_March_24th%2C_2021_cropped.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal%2C_Egypt_-_March_24th%2C_2021_cropped.jpg/1280px-Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal%2C_Egypt_-_March_24th%2C_2021_cropped.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal,_Egypt_-_March_24th,_2021_cropped.jpg",
+      "title": "File:Container Ship 'Ever Given' stuck in the Suez Canal, Egypt - March 24th, 2021 cropped.jpg",
+      "dateLabel": "2021-03-25 (확정)",
+      "credit": "Contains modified Copernicus Sentinel data [2021], processed by Pierre Markuse / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2021년 3월, 수에즈 운하를 막고 서 있는 에버기븐호",
+      "verified": true
+    },
+    "whyThisDaySky": "2021년 3월 23일, 모래바람이 몰아치던 수에즈 운하에서 에버기븐호가 옆으로 돌아앉아 6일간 세계 해운을 막았다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-gemini-3-1965",
+    "slug": "gemini-3-1965",
+    "mmdd": "03-23",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 3월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제미니 3호 — 미국 첫 2인 우주 비행",
+    "one_liner": "1965년 3월 23일, 제미니 3호가 발사돼 거스 그리섬과 존 영이 미국 첫 2인 우주 비행을 했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.4,
+      "temp_min_c": 19.9,
+      "temp_max_c": 23.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1965-03-23&end_date=1965-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 3월 23일, NASA의 제미니 3호가 케네디 우주센터에서 발사돼 거스 그리섬과 존 영이 미국 첫 유인 2인 우주 비행을 했다. 두 사람은 지구 궤도를 세 바퀴 돌고 돌아왔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 19.9°C·최고 23.1°C(일평균 21.4°C)였고, 강수량 0.0mm, 최대 풍속 22.2km/h였습니다. 1965년 3월 23일, 제미니 3호가 플로리다의 하늘을 올라 미국 첫 2인 우주 비행을 시작했다.",
+      "significance": "미국 유인 우주 비행의 첫 2인 임무로, 달 착륙을 향한 제미니 계획의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gemini 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gemini_3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "gemini-3",
+      "1965",
+      "nasa",
+      "launch",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gus_Grissom%2C_Gemini_3_command_pilot_on_launch_day.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Gus_Grissom%2C_Gemini_3_command_pilot_on_launch_day.jpg/1280px-Gus_Grissom%2C_Gemini_3_command_pilot_on_launch_day.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gus_Grissom,_Gemini_3_command_pilot_on_launch_day.jpg",
+      "title": "File:Gus Grissom, Gemini 3 command pilot on launch day.jpg",
+      "dateLabel": "1965-03-23 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 3월 23일, 발사 당일의 제미니 3호 조종사 거스 그리섬",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 3월 23일, 제미니 3호가 플로리다의 하늘을 올라 미국 첫 2인 우주 비행을 시작했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 24분 (EST)"
+  }
+]

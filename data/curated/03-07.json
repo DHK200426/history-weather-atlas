@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-remagen-1945",
+    "slug": "remagen-1945",
+    "mmdd": "03-07",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 3월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레마겐 철교 — 라인강을 건넌 첫 다리",
+    "one_liner": "1945년 3월 7일, 미군이 폭파 직전의 레마겐 철교를 온전한 상태로 점령했습니다.",
+    "location": {
+      "name": "독일 레마겐 (루덴도르프 다리)",
+      "country": "독일",
+      "lat": 50.58,
+      "lng": 7.23
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 5.2,
+      "temp_min_c": 4.1,
+      "temp_max_c": 6.6,
+      "precip_mm": 9.3,
+      "wind_kmh_max": 26.3,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.5800&longitude=7.2300&start_date=1945-03-07&end_date=1945-03-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 3월 7일, 미군 제9기갑사단 선발대가 독일 레마겐의 루덴도르프 철교를 온전한 상태로 차지했다. 독일군의 폭파 시도는 불발됐고, 미군은 이 다리로 라인강을 처음 건너 교두보를 마련했다. 다리는 3월 17일 무게를 이기지 못하고 붕괴했다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 레마겐 격자는 이슬비(WMO 53)에 최저 4.1°C·최고 6.6°C(일평균 5.2°C)였고, 강수량 9.3mm, 최대 풍속 26.3km/h였습니다. 1945년 3월 7일, 라인강의 안개가 걷히자 미군이 온전한 철교를 눈앞에 두었다.",
+      "significance": "연합군이 라인강을 건널 첫 교두보를 확보한 사건으로, 독일 본토로 향한 진격을 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Remagen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Remagen"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "remagen",
+      "1945",
+      "rhine",
+      "wwii",
+      "bridge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ludendorff_Bridge_at_Remagen.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ludendorff_Bridge_at_Remagen.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludendorff_Bridge_at_Remagen.jpg",
+      "title": "File:Ludendorff Bridge at Remagen.jpg",
+      "dateLabel": "1945-03-07 (확정)",
+      "credit": "U.S. Signal Corps/ National Archives / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 3월 7일, 라인강 위의 루덴도르프 철교",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 3월 7일, 독일군이 폭파를 미룬 레마겐 철교를 미군이 온전히 차지했다. 라인강 위로 첫 교두보가 열렸다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-bloody-sunday-selma-1965",
+    "slug": "bloody-sunday-selma-1965",
+    "mmdd": "03-07",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 3월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "셀마의 피의 일요일 — 다리 위의 행진",
+    "one_liner": "1965년 3월 7일, 셀마에서 몽고메리로 향하던 흑인 유권자 행진대가 다리 위에서 경찰의 공격을 받았습니다.",
+    "location": {
+      "name": "미국 앨라배마주 셀마 (에드먼드 페터스 다리)",
+      "country": "미국",
+      "lat": 32.407,
+      "lng": -87.02
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 5.9,
+      "temp_min_c": 2.1,
+      "temp_max_c": 9.0,
+      "precip_mm": 5.0,
+      "wind_kmh_max": 17.4,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.4070&longitude=-87.0200&start_date=1965-03-07&end_date=1965-03-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 3월 7일, 앨라배마주 셀마에서 몽고메리로 향하던 유권자 등록 행진대 600여 명이 에드먼드 페터스 다리에서 주 경찰의 최루탄과 곤봉 공격을 받았다. '피의 일요일'로 불린 이날의 모습은 전국적 분노를 불러일으켜 시민권 운동을 다시 끌어올렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 앨라배마주 셀마 격자는 비(WMO 61)에 최저 2.1°C·최고 9.0°C(일평균 5.9°C)였고, 강수량 5.0mm, 최대 풍속 17.4km/h였습니다. 1965년 3월 7일, 셀마의 다리 위로 평화 행진대가 들어섰다. 봄 햇살 아래에서 경찰의 최루탄이 터졌다.",
+      "significance": "유권자권리법(1965) 제정의 결정적 계기가 된 사건으로, 미국 시민권 운동의 대표적 장면으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Selma to Montgomery marches (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "selma",
+      "1965",
+      "civil-rights",
+      "alabama",
+      "march"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bloody_Sunday-Alabama_police_attack.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bloody_Sunday-Alabama_police_attack.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bloody_Sunday-Alabama_police_attack.jpeg",
+      "title": "File:Bloody Sunday-Alabama police attack.jpeg",
+      "dateLabel": "1965-03-07 (확정)",
+      "credit": "Federal Bureau of Investigation / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 3월 7일, 에드먼드 페터스 다리에서 경찰의 공격을 받는 행진대",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 3월 7일, 셀마의 다리 위에서 평화 행진대가 경찰에게 짓밟혔다. 그날의 장면이 미국 유권자권리법을 불러냈다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-rhineland-1936",
+    "slug": "rhineland-1936",
+    "mmdd": "03-07",
+    "year": 1936,
+    "solar_year": 1936,
+    "display_date": "1936년 3월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라인란트 재무장 — 베르사유 조약이 깨진 날",
+    "one_liner": "1936년 3월 7일, 독일군이 비무장지대 라인란트로 진입하며 베르사유 조약을 공개적으로 어겼습니다.",
+    "location": {
+      "name": "독일 마인츠 (라인란트)",
+      "country": "독일",
+      "lat": 49.99,
+      "lng": 8.25
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 3.8,
+      "temp_min_c": -0.1,
+      "temp_max_c": 7.6,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1936_TMIN_2m.nc?var=tmin&latitude=49.9900&longitude=8.2500&time_start=1936-03-07T00:00:00Z&time_end=1936-03-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1936년 3월 7일, 히틀러의 지시로 독일군 소규모 부대가 비무장지대로 규정된 라인란트로 진입했다. 프랑스와 영국은 군사 대응을 하지 않았고, 독일은 이날 베르사유 조약을 공개적으로 깨고 재무장에 나섰다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 마인츠 격자는 최저 -0.1°C·최고 7.6°C, 강수량 0.3mm의 쌀쌀함 날씨로 재분석됩니다. 1936년 3월 7일, 독일군이 라인강을 다시 건너 라인란트의 도시들에 들어섰다. 유럽의 하늘이 다시 전운으로 짙어지기 시작했다.",
+      "significance": "나치 독일의 재무장이 본격화된 분기점으로, 제2차 세계대전으로 가는 길목이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Remilitarisation of the Rhineland (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Remilitarisation_of_the_Rhineland"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "1936",
+      "rhineland",
+      "germany",
+      "versailles",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1936년 3월 7일, 독일군이 라인강을 다시 건너 라인란트에 들어섰다. 유럽의 하늘이 전운으로 짙어지기 시작했다."
+  }
+]

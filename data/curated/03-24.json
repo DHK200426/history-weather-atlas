@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-eurydice-1878",
+    "slug": "eurydice-1878",
+    "mmdd": "03-24",
+    "year": 1878,
+    "solar_year": 1878,
+    "display_date": "1878년 3월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "HMS 유리디케호 침몰 — 눈보라가 삼킨 코르벳함",
+    "one_liner": "1878년 3월 24일, 영국 군함 HMS 유리디케호가 와이트섬 앞바다의 눈보라 속에서 순식간에 가라앉았습니다.",
+    "location": {
+      "name": "영국 와이트섬 앞바다",
+      "country": "영국",
+      "lat": 50.65,
+      "lng": -1.2
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 0.5,
+      "temp_min_c": -3.4,
+      "temp_max_c": 4.4,
+      "precip_mm": 2.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1878_TMIN_2m.nc?var=tmin&latitude=50.6500&longitude=358.8000&time_start=1878-03-24T00:00:00Z&time_end=1878-03-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1878년 3월 24일, 영국 해군 코르벳함 HMS 유리디케호가 와이트섬 앞바다에서 갑작스러운 눈보라를 만나 순식간에 가라앉았다. 승조원 300여 명 중 둘만 살아남았다. 영국 해군 사상 최악의 평화시 참사 중 하나로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 와이트섬 앞바다 격자는 최저 -3.4°C·최고 4.4°C, 강수량 2.3mm의 비 날씨로 재분석됩니다. 1878년 3월 24일, 와이트섬 앞바다에 눈보라가 밀려들며 HMS 유리디케호가 순식간에 뒤집혀 가라앉았다.",
+      "significance": "영국 해군 사상 최악의 평화시 해난 중 하나로, 군함의 복원성과 기상 경보에 대한 논의를 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — HMS Eurydice (1843) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Eurydice_(1843)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "shipwreck",
+      "1878",
+      "snowstorm",
+      "royal-navy",
+      "england"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/HMS_%27Eurydice%27_as_last_seen_by_Benjamin_Cuddiford%2C_one_of_the_two_Survivors_-_ILN_1878.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/HMS_%27Eurydice%27_as_last_seen_by_Benjamin_Cuddiford%2C_one_of_the_two_Survivors_-_ILN_1878.jpg/1280px-HMS_%27Eurydice%27_as_last_seen_by_Benjamin_Cuddiford%2C_one_of_the_two_Survivors_-_ILN_1878.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_%27Eurydice%27_as_last_seen_by_Benjamin_Cuddiford,_one_of_the_two_Survivors_-_ILN_1878.jpg",
+      "title": "File:HMS 'Eurydice' as last seen by Benjamin Cuddiford, one of the two Survivors - ILN 1878.jpg",
+      "dateLabel": "1878년",
+      "credit": "William James Palmer / After William Heysham Overend / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1878년, 침몰 직전의 HMS 유리디케호 (생존자 벤저민 커디포드의 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1878년 3월 24일, 와이트섬 앞바다에 눈보라가 밀려들며 HMS 유리디케호가 순식간에 뒤집혀 가라앉았다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-rolling-fork-tornado-2023",
+    "slug": "rolling-fork-tornado-2023",
+    "mmdd": "03-24",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 3월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "롤링포크 EF4 토네이도 — 밤하늘에서 내려온 회오리",
+    "one_liner": "2023년 3월 24일 밤, EF4 토네이도가 미시시피주 롤링포크를 덮쳐 마을을 파괴하고 20명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 미시시피주 롤링포크",
+      "country": "미국",
+      "lat": 32.91,
+      "lng": -90.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.2,
+      "temp_min_c": 19.0,
+      "temp_max_c": 28.2,
+      "precip_mm": 16.6,
+      "wind_kmh_max": 34.1,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.9100&longitude=-90.8800&start_date=2023-03-24&end_date=2023-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 3월 24일 밤, EF4 토네이도가 미시시피주 롤링포크와 실버시티를 강타했다. 마을의 상당 부분이 파괴되고 20명 넘게 숨졌다. 같은 날 미시시피와 앨라배마에서 여러 토네이도가 밤 시간대에 일어났다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미시시피주 롤링포크 격자는 비(WMO 63)에 최저 19.0°C·최고 28.2°C(일평균 22.2°C)였고, 강수량 16.6mm, 최대 풍속 34.1km/h였습니다. 2023년 3월 24일 밤, EF4 회오리가 미시시피 롤링포크를 덮쳤다. 봄 폭풍이 밤하늘에서 마을을 지워버렸다.",
+      "significance": "밤 시간대 토네이도의 치명성을 보여준 사례로, 야간 토네이도 경보와 대피 체계의 중요성이 커졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of March 24–27, 2023 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_March_24%E2%80%9327,_2023"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "2023",
+      "mississippi",
+      "rolling-fork",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rolling_Fork%2C_Mississippi_tornado_disaster_area_on_April_12%2C_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Rolling_Fork%2C_Mississippi_tornado_disaster_area_on_April_12%2C_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg/1280px-Rolling_Fork%2C_Mississippi_tornado_disaster_area_on_April_12%2C_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rolling_Fork,_Mississippi_tornado_disaster_area_on_April_12,_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "title": "File:Rolling Fork, Mississippi tornado disaster area on April 12, 2023 - 20230412-USDA-RD-MS-LSC- - 27.jpg",
+      "dateLabel": "2023-04-12 (확정)",
+      "credit": "USDAgov / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2023년 4월, EF4 토네이도가 지나간 미시시피주 롤링포크",
+      "verified": true
+    },
+    "whyThisDaySky": "2023년 3월 24일 밤, EF4 회오리가 미시시피 롤링포크를 덮쳤다. 봄 폭풍이 밤하늘에서 마을을 지워버렸다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-sts-45-1992",
+    "slug": "sts-45-1992",
+    "mmdd": "03-24",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 3월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-45 — 아틀란티스호와 지구 대기 연구",
+    "one_liner": "1992년 3월 24일, 우주왕복선 아틀란티스호가 STS-45 임무로 발사돼 지구 대기 연구를 수행했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 18.6,
+      "temp_min_c": 17.1,
+      "temp_max_c": 20.7,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 31.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1992-03-24&end_date=1992-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 3월 24일, 우주왕복선 아틀란티스호가 STS-45 임무로 케네디 우주센터에서 발사됐다. 9일 가까이 궤도를 돌며 지구 대기 연구를 위한 '아틀라스 1' 과학 장비를 운용했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 17.1°C·최고 20.7°C(일평균 18.6°C)였고, 강수량 1.2mm, 최대 풍속 31.3km/h였습니다. 1992년 3월 24일, 아틀란티스호가 플로리다의 봄 하늘을 가르며 지구 대기 연구에 나섰다.",
+      "significance": "궤도에서 지구 대기를 집중 관측한 임무로, 기후와 오존층 연구에 자료를 보탰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-45 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-45"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "sts-45",
+      "1992",
+      "atlantis",
+      "space-shuttle",
+      "atmosphere"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/STS-45_Launch_-_GPN-2000-000736.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/STS-45_Launch_-_GPN-2000-000736.jpg/1280px-STS-45_Launch_-_GPN-2000-000736.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-45_Launch_-_GPN-2000-000736.jpg",
+      "title": "File:STS-45 Launch - GPN-2000-000736.jpg",
+      "dateLabel": "1992-03-24 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1992년 3월 24일, 발사되는 STS-45 아틀란티스호",
+      "verified": true
+    },
+    "whyThisDaySky": "1992년 3월 24일, 아틀란티스호가 플로리다의 봄 하늘을 가르며 지구 대기 연구에 나섰다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 13분 (EST)"
+  }
+]

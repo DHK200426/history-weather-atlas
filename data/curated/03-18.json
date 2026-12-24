@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-tri-state-tornado-1925",
+    "slug": "tri-state-tornado-1925",
+    "mmdd": "03-18",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 3월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "트라이스테이트 토네이도 — 352km를 달린 회오리",
+    "one_liner": "1925년 3월 18일, 하나의 토네이도가 미주리·일리노이·인디애나를 가로지르며 695명의 목숨을 앗아갔습니다.",
+    "location": {
+      "name": "미국 일리노이주 머피스버러",
+      "country": "미국",
+      "lat": 37.76,
+      "lng": -89.33
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 13.4,
+      "temp_min_c": 10.1,
+      "temp_max_c": 16.7,
+      "precip_mm": 28.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=37.7600&longitude=270.6700&time_start=1925-03-18T00:00:00Z&time_end=1925-03-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 3월 18일, 하나의 토네이도가 미주리·일리노이·인디애나 3개 주를 가로지르며 352km를 이동했다. 오후 시간대에 마을들을 지워버린 이 '트라이스테이트 토네이도'로 695명이 숨져, 미국 역사상 가장 많은 인명을 앗아간 토네이도가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 일리노이주 머피스버러 격자는 최저 10.1°C·최고 16.7°C, 강수량 28.2mm의 강한 비 날씨로 재분석됩니다. 1925년 3월 18일 오후, 352km를 달린 하나의 토네이도가 미주리와 일리노이, 인디애나를 덮쳤다. 695명이 숨진 미국 최악의 토네이도였다.",
+      "significance": "미국 역사상 최악의 토네이도로, 장거리 토네이도의 위험성과 기상 경보의 필요성을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1925 Tri-State tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tri-State_Tornado"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "tornado",
+      "1925",
+      "illinois",
+      "missouri",
+      "indiana"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/1925_tornado_damage_13.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/1925_tornado_damage_13.png/1280px-1925_tornado_damage_13.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1925_tornado_damage_13.png",
+      "title": "File:1925 tornado damage 13.png",
+      "dateLabel": "1925-03-18 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1925년 3월 18일, 토네이도로 파괴된 일리노이주 머피스버러의 공장",
+      "verified": true
+    },
+    "whyThisDaySky": "1925년 3월 18일 오후, 352km를 달린 하나의 토네이도가 미주리와 일리노이, 인디애나를 덮쳤다. 695명이 숨진 미국 최악의 토네이도였다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-leonov-1965",
+    "slug": "leonov-1965",
+    "mmdd": "03-18",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 3월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레오노프의 우주유영 — 인류 첫 발걸음",
+    "one_liner": "1965년 3월 18일, 알렉세이 레오노프가 보스호드 2호 밖으로 나와 12분간 인류 첫 우주유영을 했습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지 (발사)",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 1.0,
+      "temp_min_c": -1.8,
+      "temp_max_c": 4.7,
+      "precip_mm": 1.0,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1965-03-18&end_date=1965-03-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 3월 18일, 보스호드 2호를 타고 우주에 오른 알렉세이 레오노프가 12분 9초 동안 선외로 나와 인류 최초의 우주유영을 했다. 우주복이 부풀어 되돌아오느라 고전했지만, 이날 우주를 걷는 첫 사람이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 눈(WMO 73)에 최저 -1.8°C·최고 4.7°C(일평균 1.0°C)였고, 강수량 1.0mm, 최대 풍속 17.7km/h였습니다. 1965년 3월 18일, 보스호드 2호에서 나온 레오노프가 검은 우주와 지구의 하늘 사이를 12분간 걸었다.",
+      "significance": "인류 최초의 선외 활동으로, 이후 우주정거장 건설과 위성 수리 작업의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Alexei Leonov (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Alexei_Leonov"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "leonov",
+      "1965",
+      "spacewalk",
+      "voskhod",
+      "soviet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alexei_Leonov.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alexei_Leonov.jpg/1280px-Alexei_Leonov.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alexei_Leonov.jpg",
+      "title": "File:Alexei Leonov.jpg",
+      "dateLabel": "1974-04 (확정)",
+      "credit": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NAS",
+      "license": "Public Domain",
+      "captionKo": "우주비행사 알렉세이 레오노프 (1974년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 3월 18일, 보스호드 2호에서 나온 레오노프가 검은 우주와 지구의 하늘 사이를 12분간 걸었다."
+  },
+  {
+    "id": "world-vesuvius-1944",
+    "slug": "vesuvius-1944",
+    "mmdd": "03-18",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 3월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베수비오 분화 — 나폴리만의 하늘에 재구름",
+    "one_liner": "1944년 3월 18일, 베수비오 화산이 분화해 마을을 덮치고 26명이 숨졌습니다.",
+    "location": {
+      "name": "이탈리아 캄파니아주 산세바스티아노",
+      "country": "이탈리아",
+      "lat": 40.83,
+      "lng": 14.37
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.0,
+      "temp_min_c": 6.2,
+      "temp_max_c": 12.0,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 18.8,
+      "station_distance_km": 6.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.8300&longitude=14.3700&start_date=1944-03-18&end_date=1944-03-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 3월 18일, 베수비오 화산이 분화해 용암과 화산재가 산자락 마을들을 덮쳤다. 분화는 2주 가까이 이어지며 26명이 숨지고 수천 명이 대피했고, 연합군의 비행장도 화산재로 마비됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 캄파니아주 산세바스티아노 격자는 이슬비(WMO 51)에 최저 6.2°C·최고 12.0°C(일평균 9.0°C)였고, 강수량 0.5mm, 최대 풍속 18.8km/h였습니다. 1944년 3월 18일, 베수비오가 다시 깨어나 나폴리만의 하늘에 화산재를 뿌렸다.",
+      "significance": "베수비오의 마지막 대분화로, 79년 폼페이를 묻은 화산이 여전히 살아 있음을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Vesuvius (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "vesuvius",
+      "1944",
+      "naples",
+      "eruption",
+      "italy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Vesuvius_eruption_1944_%282%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Vesuvius_eruption_1944_%282%29.jpg/1280px-Vesuvius_eruption_1944_%282%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vesuvius_eruption_1944_(2).jpg",
+      "title": "File:Vesuvius eruption 1944 (2).jpg",
+      "dateLabel": "1944-03 (확정)",
+      "credit": "unknown member of 12th USAAF, 340th bomb group / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 3월, 베수비오 분화 곁을 지나가는 미군 B-25 폭격기",
+      "verified": true
+    },
+    "whyThisDaySky": "1944년 3월 18일, 베수비오가 다시 깨어나 나폴리만의 하늘에 화산재를 뿌렸다."
+  }
+]

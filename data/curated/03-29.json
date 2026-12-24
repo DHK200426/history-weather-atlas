@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-terracotta-army-1974",
+    "slug": "terracotta-army-1974",
+    "mmdd": "03-29",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 3월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "병마용 발견 — 흙 속에서 깨어난 진시황의 군대",
+    "one_liner": "1974년 3월 29일, 중국 산시성 린퉁의 농민이 우물을 파다가 진시황릉의 병마용을 세상에 드러냈습니다.",
+    "location": {
+      "name": "중국 산시성 시안 린퉁",
+      "country": "중국",
+      "lat": 34.38,
+      "lng": 109.27
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 13.0,
+      "temp_min_c": 4.7,
+      "temp_max_c": 20.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 4.1,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.3800&longitude=109.2700&start_date=1974-03-29&end_date=1974-03-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 3월 29일, 중국 산시성 린퉁의 농민이 우물을 파다가 진시황릉의 병마용들을 세상에 드러냈다. 수천 점의 도용이 발견되며 2,200년 전의 거대한 군대가 모습을 드러냈다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 산시성 시안 린퉁 격자는 구름 조금(WMO 1)에 최저 4.7°C·최고 20.6°C(일평균 13.0°C)였고, 강수량 0.0mm, 최대 풍속 4.1km/h였습니다. 1974년 3월 29일, 산시성 린퉁의 흙 밑에서 진시황의 도용 군대가 무덤을 깨어났다.",
+      "significance": "고고학 사상 최대 발견 중 하나로, 진나라의 군사 조직과 조각 기술을 생생하게 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Terracotta Army (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "terracotta",
+      "1974",
+      "china",
+      "archaeology",
+      "xian"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rows_of_terracota_warriors_are_arranged_in_rows_of_pits_%2835648437816%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Rows_of_terracota_warriors_are_arranged_in_rows_of_pits_%2835648437816%29.jpg/1280px-Rows_of_terracota_warriors_are_arranged_in_rows_of_pits_%2835648437816%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rows_of_terracota_warriors_are_arranged_in_rows_of_pits_(35648437816).jpg",
+      "title": "File:Rows of terracota warriors are arranged in rows of pits (35648437816).jpg",
+      "dateLabel": "2017-05-01 (확정)",
+      "credit": "shankar s. from Dubai, united arab emirates / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "발굴 현장의 병마용 (2017년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1974년 3월 29일, 산시성 린퉁의 흙 밑에서 진시황의 도용 군대가 무덤을 깨어났다."
+  },
+  {
+    "id": "world-mangal-pandey-1857",
+    "slug": "mangal-pandey-1857",
+    "mmdd": "03-29",
+    "year": 1857,
+    "solar_year": 1857,
+    "display_date": "1857년 3월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "망갈 판데이의 반란 — 인도 대반란의 불씨",
+    "one_liner": "1857년 3월 29일, 영국 동인도회사 병사 망갈 판데이가 반란을 일으켜 인도 대반란의 도화선이 됐습니다.",
+    "location": {
+      "name": "인도 벵골주 바라크푸르",
+      "country": "인도",
+      "lat": 22.77,
+      "lng": 88.37
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 30.8,
+      "temp_min_c": 24.8,
+      "temp_max_c": 36.8,
+      "precip_mm": 1.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1857_TMIN_2m.nc?var=tmin&latitude=22.7700&longitude=88.3700&time_start=1857-03-29T00:00:00Z&time_end=1857-03-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1857년 3월 29일, 인도 벵골 주둔 영국 동인도회사 제34보병연대의 병사 망갈 판데이가 영국 장교들을 공격하고 반란을 촉구했다. 이날의 사건은 인도 대반란(세포이 항쟁)의 도화선이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 인도 벵골주 바라크푸르 격자는 최저 24.8°C·최고 36.8°C, 강수량 1.3mm의 더위 날씨로 재분석됩니다. 1857년 3월 29일, 바라크푸르의 병영에서 망갈 판데이가 일어서며 인도 대반란의 불씨를 댕겼다.",
+      "significance": "인도 대반란의 출발점으로, 이후 동인도회사의 지배가 끝나고 영국령 인도 제국이 출범했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mangal Pandey (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mangal_Pandey"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "india",
+      "1857",
+      "rebellion",
+      "sepoy",
+      "britain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1857년 3월 29일, 바라크푸르의 병영에서 망갈 판데이가 일어서며 인도 대반란의 불씨를 댕겼다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-mariner-10-1974",
+    "slug": "mariner-10-1974",
+    "mmdd": "03-29",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 3월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마리너 10호 — 수성을 처음 스치다",
+    "one_liner": "1974년 3월 29일, NASA의 마리너 10호가 수성 700km 상공을 통과하며 인류 최초로 수성을 탐사했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (NASA 제트추진연구소)",
+      "country": "미국",
+      "lat": 34.2,
+      "lng": -118.17
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.1,
+      "temp_min_c": 10.6,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2000&longitude=-118.1700&start_date=1974-03-29&end_date=1974-03-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 3월 29일, NASA의 마리너 10호가 수성 700km 상공을 통과하며 인류 최초로 수성을 탐사했다. 같은 탐사선은 같은 해 9월 다시 수성을 스치며 표면의 45%를 촬영했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 흐림(WMO 3)에 최저 10.6°C·최고 20.5°C(일평균 15.1°C)였고, 강수량 0.0mm, 최대 풍속 9.2km/h였습니다. 1974년 3월 29일, 마리너 10호가 수성의 하늘 가까이를 스치며 태양에 가장 가까운 행성을 처음 보여줬다.",
+      "significance": "수성을 최초로 근접 관측한 탐사로, 수성의 표면과 자기장에 대한 첫 자료를 보내왔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mariner 10 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mariner_10"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "mariner-10",
+      "1974",
+      "mercury",
+      "nasa",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mercury_-_Mariner_10_-_March_29_1974_%2849721908712%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mercury_-_Mariner_10_-_March_29_1974_%2849721908712%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mercury_-_Mariner_10_-_March_29_1974_(49721908712).jpg",
+      "title": "File:Mercury - Mariner 10 - March 29 1974 (49721908712).jpg",
+      "dateLabel": "1974-03-29 (확정)",
+      "credit": "Kevin M. Gill / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1974년 3월 29일, 마리너 10호가 촬영한 수성",
+      "verified": true
+    },
+    "whyThisDaySky": "1974년 3월 29일, 마리너 10호가 수성의 하늘 가까이를 스치며 태양에 가장 가까운 행성을 처음 보여줬다."
+  }
+]

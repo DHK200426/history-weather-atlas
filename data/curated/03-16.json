@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-goddard-1926",
+    "slug": "goddard-1926",
+    "mmdd": "03-16",
+    "year": 1926,
+    "solar_year": 1926,
+    "display_date": "1926년 3월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "고다드의 액체연료 로켓 — 양배추밭의 첫 비행",
+    "one_liner": "1926년 3월 16일, 로버트 고다드가 매사추세츠의 밭에서 액체연료 로켓을 처음으로 쏘아 올렸습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 오번",
+      "country": "미국",
+      "lat": 42.19,
+      "lng": -71.83
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -6.5,
+      "temp_min_c": -12.0,
+      "temp_max_c": -0.9,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1926_TMIN_2m.nc?var=tmin&latitude=42.1900&longitude=288.1700&time_start=1926-03-16T00:00:00Z&time_end=1926-03-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1926년 3월 16일, 미국의 로버트 고다드가 매사추세츠주 오번의 양배추밭에서 액체연료 로켓을 처음으로 쏘아 올렸다. 로켓은 2.5초간 날아올라 약 12m를 올라갔다. 액체 추진 로켓의 첫 비행이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠주 오번 격자는 최저 -12.0°C·최고 -0.9°C, 강수량 1.8mm의 눈 · 추위 날씨로 재분석됩니다. 1926년 3월 16일, 매사추세츠의 눈 녹은 밭에서 액체연료 로켓이 2.5초간 처음 하늘로 떠올랐다.",
+      "significance": "액체연료 로켓의 첫 비행으로, 오늘날 우주 발사체의 원형이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Robert H. Goddard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Robert_H._Goddard"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "goddard",
+      "1926",
+      "rocket",
+      "massachusetts",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16%2C_1926.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16%2C_1926.jpg/1280px-Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16%2C_1926.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16,_1926.jpg",
+      "title": "File:Dr Robert H Goddard and a liquid oxygen-gasoline rocket in the frame from which it was fired on March 16, 1926.jpg",
+      "dateLabel": "1926-03 (확정)",
+      "credit": "Esther Goddard, from the Clark University archive / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1926년 3월, 액체연료 로켓과 함께 선 로버트 고다드",
+      "verified": true
+    },
+    "whyThisDaySky": "1926년 3월 16일, 매사추세츠의 눈 녹은 밭에서 액체연료 로켓이 2.5초간 처음 하늘로 떠올랐다."
+  },
+  {
+    "id": "world-amoco-cadiz-1978",
+    "slug": "amoco-cadiz-1978",
+    "mmdd": "03-16",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 3월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아모코 카디즈호 좌초 — 브르타뉴를 덮친 원유",
+    "one_liner": "1978년 3월 16일, 유조선 아모코 카디즈호가 브르타뉴 앞바다에서 좌초해 원유 22만 톤이 흘러나왔습니다.",
+    "location": {
+      "name": "프랑스 브르타뉴 포르살 암초",
+      "country": "프랑스",
+      "lat": 48.57,
+      "lng": -4.75
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 6.5,
+      "temp_min_c": 4.6,
+      "temp_max_c": 8.5,
+      "precip_mm": 9.4,
+      "wind_kmh_max": 55.2,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.5700&longitude=-4.7500&start_date=1978-03-16&end_date=1978-03-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 3월 16일, 유조선 아모코 카디즈호가 브르타뉴 연안의 포르살 암초에 좌초해 원유 22만 톤이 바다로 흘러나왔다. 사흘간 이어진 폭풍으로 기름이 프랑스 해안 300km를 덮치며 당시 최악의 원유 유출 사고가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 브르타뉴 포르살 암초 격자는 비(WMO 61)에 최저 4.6°C·최고 8.5°C(일평균 6.5°C)였고, 강수량 9.4mm, 최대 풍속 55.2km/h였습니다. 1978년 3월 16일, 겨울 폭풍이 몰아치는 브르타뉴 앞바다에서 아모코 카디즈호가 암초에 걸렸다.",
+      "significance": "당시 역사상 최악의 해상 기름 유출 사고로, 해상 운항 안전과 기름 유출 방제 제도를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amoco Cadiz oil spill (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amoco_Cadiz_oil_spill"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "oil-spill",
+      "1978",
+      "brittany",
+      "storm",
+      "shipwreck"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Amoco_Cadiz_1_edit1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amoco_Cadiz_1_edit1.jpg/1280px-Amoco_Cadiz_1_edit1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amoco_Cadiz_1_edit1.jpg",
+      "title": "File:Amoco Cadiz 1 edit1.jpg",
+      "dateLabel": "1978-03 (확정)",
+      "credit": "Amoco_Cadiz_1.jpg : noaa.gov / *derivative work: Mfield ( talk ) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1978년 3월, 브르타뉴 앞바다에서 좌초한 아모코 카디즈호",
+      "verified": true
+    },
+    "whyThisDaySky": "1978년 3월 16일, 겨울 폭풍이 몰아치는 브르타뉴 앞바다에서 아모코 카디즈호가 암초에 걸려 원유를 쏟았다."
+  },
+  {
+    "id": "world-pittsburgh-flood-1936",
+    "slug": "pittsburgh-flood-1936",
+    "mmdd": "03-16",
+    "year": 1936,
+    "solar_year": 1936,
+    "display_date": "1936년 3월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1936년 피츠버그 대홍수 — 녹은 눈이 강을 삼키다",
+    "one_liner": "1936년 3월 16일, 급격히 따뜻해진 날씨로 겨우내 쌓인 눈이 녹아 피츠버그의 강물이 14m까지 불어났습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 피츠버그",
+      "country": "미국",
+      "lat": 40.44,
+      "lng": -79.99
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.9,
+      "temp_min_c": 2.0,
+      "temp_max_c": 11.8,
+      "precip_mm": 3.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1936_TMIN_2m.nc?var=tmin&latitude=40.4400&longitude=280.0100&time_start=1936-03-16T00:00:00Z&time_end=1936-03-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1936년 3월 16일부터 18일까지 미국 펜실베이니아주 피츠버그에서 역사상 최악의 홍수가 일어났다. 앞선 한파에 얼었던 눈이 갑자기 따뜻해진 기온과 봄비로 한꺼번에 녹아 강물이 14m까지 불어났고, 여러 주에서 수십 명이 숨졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 펜실베이니아주 피츠버그 격자는 최저 2.0°C·최고 11.8°C, 강수량 3.2mm의 비 날씨로 재분석됩니다. 1936년 3월 16일, 급격히 따뜻해진 날씨가 겨우내 쌓인 눈을 한꺼번에 녹이면서 피츠버그의 강물이 14m까지 불어났다.",
+      "significance": "미국 동부를 덮친 대홍수로, 봄철 융설 홍수 예보와 하천 제방 관리의 중요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pittsburgh flood of 1936 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pittsburgh_flood_of_1936"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "flood",
+      "1936",
+      "pittsburgh",
+      "snowmelt",
+      "usa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/1936_Pittsburgh_flood0007.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/1936_Pittsburgh_flood0007.jpg/1280px-1936_Pittsburgh_flood0007.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1936_Pittsburgh_flood0007.jpg",
+      "title": "File:1936 Pittsburgh flood0007.jpg",
+      "dateLabel": "1936-03-17 (확정)",
+      "credit": "Mother of \"upheld\" on Flickr [2] / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1936년 3월 17일, 물에 잠긴 피츠버그",
+      "verified": true
+    },
+    "whyThisDaySky": "1936년 3월 16일, 급격히 따뜻해진 날씨가 겨우내 쌓인 눈을 한꺼번에 녹이고 피츠버그의 강물을 14m까지 불렸다."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-alamo-1836",
+    "slug": "alamo-1836",
+    "mmdd": "03-06",
+    "year": 1836,
+    "solar_year": 1836,
+    "display_date": "1836년 3월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알라모 전투 — 13일 포위의 끝",
+    "one_liner": "1836년 3월 6일 새벽, 13일간 포위된 알라모가 함락되며 텍사스 혁명이 불타올랐습니다.",
+    "location": {
+      "name": "미국 텍사스주 샌안토니오 (알라모)",
+      "country": "미국 (당시 멕시코령 텍사스)",
+      "lat": 29.426,
+      "lng": -98.486
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 12.6,
+      "temp_min_c": 8.8,
+      "temp_max_c": 16.4,
+      "precip_mm": 4.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1836_TMIN_2m.nc?var=tmin&latitude=29.4260&longitude=261.5140&time_start=1836-03-06T00:00:00Z&time_end=1836-03-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1836년 3월 6일 새벽, 안토니오 로페스 데 산타 안나가 이끄는 멕시코군이 13일간의 포위 끝에 샌안토니오의 알라모 요새를 돌파했다. 텍사스 의용군은 거의 모두 숨졌고, 이 소식은 텍사스 독립을 향한 지지를 불태웠다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 텍사스주 샌안토니오 격자는 최저 8.8°C·최고 16.4°C, 강수량 4.2mm의 비 날씨로 재분석됩니다. 1836년 3월 6일 새벽, 텍사스의 봄 하늘 아래 작은 요새가 13일을 버티다 무너졌다.",
+      "significance": "텍사스 독립 전쟁의 상징이 된 전투로, '알라모를 기억하라'는 구호로 텍사스 공화국 수립에 힘을 보탰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Alamo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Alamo"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "alamo",
+      "1836",
+      "texas",
+      "battle",
+      "mexico"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1836년 3월 6일 새벽, 13일간 포위된 알라모의 벽이 무너졌다. 텍사스의 봄 하늘 아래 작은 요새가 함락됐다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-ghana-independence-1957",
+    "slug": "ghana-independence-1957",
+    "mmdd": "03-06",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 3월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "가나 독립 — 사하라 이남 첫 독립국",
+    "one_liner": "1957년 3월 6일, 골드코스트가 가나로 독립하며 사하라 이남 아프리카 첫 독립국이 탄생했습니다.",
+    "location": {
+      "name": "가나 아크라",
+      "country": "가나",
+      "lat": 5.56,
+      "lng": -0.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 27.2,
+      "temp_min_c": 25.2,
+      "temp_max_c": 30.3,
+      "precip_mm": 2.4,
+      "wind_kmh_max": 11.9,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.5600&longitude=-0.2000&start_date=1957-03-06&end_date=1957-03-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 3월 6일, 영국령 골드코스트가 가나라는 이름으로 독립했다. 콰메 은크루마 총리가 이끄는 가나는 사하라 이남 아프리카에서 유럽 식민지배를 벗어난 첫 국가가 됐다. 독립 기념식은 아크라의 경기장에서 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 가나 아크라 격자는 이슬비(WMO 55)에 최저 25.2°C·최고 30.3°C(일평균 27.2°C)였고, 강수량 2.4mm, 최대 풍속 11.9km/h였습니다. 1957년 3월 6일 자정, 아크라의 따뜻한 밤하늘 아래에서 가나의 새 국기가 올라갔다.",
+      "significance": "사하라 이남 아프리카 최초의 독립국으로, 이후 아프리카의 탈식민화 운동에 불을 지폈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ghana Independence Act 1957 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ghana_Independence_Act_1957"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "ghana",
+      "1957",
+      "independence",
+      "africa",
+      "nkrumah"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nixons_in_Ghana_1957.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nixons_in_Ghana_1957.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nixons_in_Ghana_1957.jpg",
+      "title": "File:Nixons in Ghana 1957.jpg",
+      "dateLabel": "1957년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1957년 가나 독립식에 참석한 닉슨 미국 부통령 부부와 은크루마",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 3월 6일, 아크라의 밤하늘 아래에서 가나가 사하라 이남 아프리카 첫 독립국으로 깃발을 올렸다.",
+    "time_of_day": "night",
+    "local_time_label": "자정 (GMT)"
+  },
+  {
+    "id": "world-cologne-1945",
+    "slug": "cologne-1945",
+    "mmdd": "03-06",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 3월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쾰른 함락 — 라인강 서쪽의 마지막 관문",
+    "one_liner": "1945년 3월 6일, 미군이 라인강 서쪽의 대도시 쾰른을 점령했습니다.",
+    "location": {
+      "name": "독일 쾰른",
+      "country": "독일",
+      "lat": 50.94,
+      "lng": 6.96
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": 4.7,
+      "temp_min_c": 2.7,
+      "temp_max_c": 7.1,
+      "precip_mm": 4.9,
+      "wind_kmh_max": 24.6,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.9400&longitude=6.9600&start_date=1945-03-06&end_date=1945-03-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 3월 6일, 미군 제1군이 라인강 서안의 대도시 쾰른에 들어가 도시를 점령했다. 치열한 시가전 끝에 대성당은 남았지만 시내 대부분이 폐허가 됐다. 쾰른의 함락으로 미군은 라인강 전선의 서쪽을 사실상 정리했다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 쾰른 격자는 눈(WMO 71)에 최저 2.7°C·최고 7.1°C(일평균 4.7°C)였고, 강수량 4.9mm, 최대 풍속 24.6km/h였습니다. 1945년 3월 6일, 폐허가 된 쾰른의 하늘 위로 미군이 들어섰다.",
+      "significance": "라인강 서쪽의 핵심 도시 함락으로, 연합군의 독일 본토 진격이 한 단계 더 나아갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Cologne (1945) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Cologne_(1945)"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "1945",
+      "cologne",
+      "wwii",
+      "rhine",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Yank%2C_The_Army_Weekly%2C_April_20%2C_1945_%28Cologne%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yank%2C_The_Army_Weekly%2C_April_20%2C_1945_%28Cologne%29.jpg/1280px-Yank%2C_The_Army_Weekly%2C_April_20%2C_1945_%28Cologne%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yank,_The_Army_Weekly,_April_20,_1945_(Cologne).jpg",
+      "title": "File:Yank, The Army Weekly, April 20, 1945 (Cologne).jpg",
+      "dateLabel": "1945-04-20 (확정)",
+      "credit": "Sgt. Reg Kenny, Yank photographer, U.S. Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 4월 《Yank》 잡지 표지에 실린 폭격 뒤의 쾰른",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 3월 6일, 라인강 서쪽의 쾰른이 미군 손에 넘어갔다. 전쟁의 끝이 가까워지고 있었다."
+  }
+]

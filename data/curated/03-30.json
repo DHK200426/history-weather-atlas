@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-alaska-purchase-1867",
+    "slug": "alaska-purchase-1867",
+    "mmdd": "03-30",
+    "year": 1867,
+    "solar_year": 1867,
+    "display_date": "1867년 3월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알래스카 매입 — 722만 달러의 땅",
+    "one_liner": "1867년 3월 30일, 미국이 러시아와 알래스카 매입 조약에 서명하며 거대한 영토를 얻었습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. (조약 서명)",
+      "country": "미국",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 0.1,
+      "temp_min_c": -5.2,
+      "temp_max_c": 5.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1867_TMIN_2m.nc?var=tmin&latitude=38.9000&longitude=282.9600&time_start=1867-03-30T00:00:00Z&time_end=1867-03-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1867년 3월 30일, 미국 국무장관 윌리엄 H. 시워드가 러시아와 알래스카 매입 조약에 서명했다. 722만 달러에 알래스카를 넘겨받은 미국은 이후 태평양으로 뻗은 거대한 영토를 얻었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 격자는 최저 -5.2°C·최고 5.5°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1867년 3월 30일, 워싱턴의 봄 하늘 아래에서 러시아령 알래스카를 722만 달러에 넘기는 조약이 서명됐다.",
+      "significance": "미국이 태평양 세력으로 성장하는 토대가 된 영토 매입으로, 훗날 석유와 어장 등 자원의 보고가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Alaska Purchase (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "alaska",
+      "1867",
+      "usa",
+      "russia",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Alaska_Purchase_%28hi-res%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Alaska_Purchase_%28hi-res%29.jpg/1280px-Alaska_Purchase_%28hi-res%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg",
+      "title": "File:Alaska Purchase (hi-res).jpg",
+      "dateLabel": "1867-03-30 (확정)",
+      "credit": "Edouard de Stoeckl and William H. Seward / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1867년 3월 30일, 알래스카 매입 대금 722만 달러의 수표",
+      "verified": true
+    },
+    "whyThisDaySky": "1867년 3월 30일, 워싱턴에서 서명된 조약으로 알래스카가 러시아에서 미국의 땅이 됐다."
+  },
+  {
+    "id": "world-cyclone-glenda-2006",
+    "slug": "cyclone-glenda-2006",
+    "mmdd": "03-30",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 3월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 글렌다 — 호주 서북부에 상륙하다",
+    "one_liner": "2006년 3월 30일, 사이클론 글렌다가 호주 서부 온슬로 부근에 상륙하며 거센 바람을 몰고 왔습니다.",
+    "location": {
+      "name": "호주 웨스턴오스트레일리아주 온슬로",
+      "country": "호주",
+      "lat": -21.64,
+      "lng": 115.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 26.1,
+      "temp_min_c": 23.9,
+      "temp_max_c": 27.9,
+      "precip_mm": 121.3,
+      "wind_kmh_max": 77.6,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.6400&longitude=115.1100&start_date=2006-03-30&end_date=2006-03-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 3월 30일, 사이클론 글렌다가 호주 서부 온슬로 부근에 상륙했다. 상륙 전 약화되며 큰 피해는 없었지만, 당시 호주 서북부를 위협한 가장 강한 사이클론 중 하나로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 웨스턴오스트레일리아주 온슬로 격자는 폭우(WMO 65)에 최저 23.9°C·최고 27.9°C(일평균 26.1°C)였고, 강수량 121.3mm, 최대 풍속 77.6km/h였습니다. 2006년 3월 30일, 사이클론 글렌다가 호주 서북부 온슬로의 해안에 상륙하며 거센 바람을 몰고 왔다.",
+      "significance": "호주 서북부 해안의 대형 사이클론 대비와 해양 경보 체계를 시험한 사례였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cyclone Glenda (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cyclone_Glenda"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "cyclone",
+      "2006",
+      "australia",
+      "onslow",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/STC_Glenda_28_mar_2006_0200Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/STC_Glenda_28_mar_2006_0200Z.jpg/1280px-STC_Glenda_28_mar_2006_0200Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STC_Glenda_28_mar_2006_0200Z.jpg",
+      "title": "File:STC Glenda 28 mar 2006 0200Z.jpg",
+      "dateLabel": "2006-03-28 (확정)",
+      "credit": "NASA image created by Jesse Allen, Earth Observatory, using data provided courtesy of the MODIS Rapid Response team. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2006년 3월 28일, 호주 서북부 앞바다의 사이클론 글렌다 (위성 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 3월 30일, 사이클론 글렌다가 호주 서북부 온슬로의 해안에 상륙하며 거센 바람을 몰고 왔다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-spacex-reflight-2017",
+    "slug": "spacex-reflight-2017",
+    "mmdd": "03-30",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 3월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "팰컨 9 재발사 — 궤도 로켓을 다시 쏘다",
+    "one_liner": "2017년 3월 30일, 스페이스X가 이미 한 번 쓴 팰컨 9 로켓으로 궤도 발사에 성공했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.7,
+      "temp_min_c": 19.3,
+      "temp_max_c": 28.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 25.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=2017-03-30&end_date=2017-03-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 3월 30일, 스페이스X가 이미 한 번 비행한 팰컨 9 로켓 1단을 다시 사용해 위성을 궤도에 올렸다. 궤도급 로켓의 재발사는 세계 최초였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 19.3°C·최고 28.7°C(일평균 23.7°C)였고, 강수량 0.0mm, 최대 풍속 25.3km/h였습니다. 2017년 3월 30일, 케네디 우주센터의 하늘로 다시 쓰인 팰컨 9 로켓이 올랐다. 궤도급 로켓의 첫 재발사였다.",
+      "significance": "재사용 로켓의 상업 운용 가능성을 입증해, 우주 발사 비용을 낮추는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — List of Falcon 9 first-stage boosters (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_first-stage_boosters"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "spacex",
+      "2017",
+      "falcon-9",
+      "reuse",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg/1280px-SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg",
+      "title": "File:SES-10 Launch - world's first reflight of an orbital class rocket (33361035200).jpg",
+      "dateLabel": "2017-03-30 (확정)",
+      "credit": "SpaceX / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "2017년 3월 30일, SES-10 위성을 싣고 재발사된 팰컨 9",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 3월 30일, 케네디 우주센터의 하늘로 다시 쓰인 팰컨 9 로켓이 올랐다. 궤도급 로켓의 첫 재발사였다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 6시 27분 (EDT)"
+  }
+]

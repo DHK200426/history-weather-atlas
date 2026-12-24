@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-wellington-avalanche-1910",
+    "slug": "wellington-avalanche-1910",
+    "mmdd": "03-01",
+    "year": 1910,
+    "solar_year": 1910,
+    "display_date": "1910년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "웰링턴 눈사태 — 눈보라에 묻힌 열차",
+    "one_liner": "1910년 3월 1일, 미국 워싱턴주 캐스케이드산맥 웰링턴에서 아흐레째 내린 눈이 무너져 열차를 덮치고 96명이 숨졌습니다.",
+    "location": {
+      "name": "미국 워싱턴주 웰링턴 (스티븐스 패스)",
+      "country": "미국",
+      "lat": 47.746,
+      "lng": -121.086
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -7.8,
+      "temp_min_c": -12.9,
+      "temp_max_c": -2.8,
+      "precip_mm": 10.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1910_TMIN_2m.nc?var=tmin&latitude=47.7460&longitude=238.9140&time_start=1910-03-01T00:00:00Z&time_end=1910-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1910년 2월 말부터 워싱턴주 스티븐스 패스 일대에 폭설이 쏟아져 웰링턴역에 대기하던 대륙횡단열차 두 편이 고립됐다. 3월 1일 새벽, 기온이 오르며 무거워진 눈이 사면을 따라 무너져 내려 열차를 덮쳤다. 승객과 철도 직원 96명이 숨진, 미국 역사상 가장 많은 인명을 앗아간 눈사태로 남았다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴주 웰링턴 격자는 최저 -12.9°C·최고 -2.8°C, 강수량 10.8mm의 눈 · 추위 날씨로 재분석됩니다. 폭설로 산을 넘지 못한 열차는 웰링턴의 눈 속에서 여러 날을 기다렸고, 기온이 오르자 쌓였던 눈이 무너져 내렸다.",
+      "significance": "미국 역사상 최악의 눈사태로, 이후 산악 철도의 제설·방설 설비와 기상 관측이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wellington, Washington (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wellington,_Washington"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "avalanche",
+      "1910",
+      "washington",
+      "snow",
+      "railroad"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Train_wreckage_from_Wellington_WA_avalanche_cph.3b13980.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Train_wreckage_from_Wellington_WA_avalanche_cph.3b13980.jpg/1280px-Train_wreckage_from_Wellington_WA_avalanche_cph.3b13980.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Train_wreckage_from_Wellington_WA_avalanche_cph.3b13980.jpg",
+      "title": "File:Train wreckage from Wellington WA avalanche cph.3b13980.jpg",
+      "dateLabel": "1910-03-01 (확정)",
+      "credit": "E.J. Frazier, Thompson, Montana / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1910년 3월 1일, 웰링턴 눈사태로 뒤엉킨 열차 잔해",
+      "verified": true
+    },
+    "whyThisDaySky": "1910년 3월 1일, 대륙을 건너던 열차가 워싱턴주 웰링턴의 눈사태에 묻혔다. 폭설로 고립된 산길에서 쌓인 눈이 그날 새벽 무너져 96명이 숨졌다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-battle-adwa-1896",
+    "slug": "battle-adwa-1896",
+    "mmdd": "03-01",
+    "year": 1896,
+    "solar_year": 1896,
+    "display_date": "1896년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아두와 전투 — 에티오피아가 식민 침략을 꺾다",
+    "one_liner": "1896년 3월 1일, 멘넬릭 2세가 이끄는 에티오피아 군대가 아두와에서 이탈리아 침략군을 무찔러 전쟁을 끝냈습니다.",
+    "location": {
+      "name": "에티오피아 티그라이주 아두와",
+      "country": "에티오피아",
+      "lat": 14.169,
+      "lng": 38.902
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 23.4,
+      "temp_min_c": 17.2,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1896_TMIN_2m.nc?var=tmin&latitude=14.1690&longitude=38.9020&time_start=1896-03-01T00:00:00Z&time_end=1896-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1896년 3월 1일, 에티오피아 황제 멘넬릭 2세의 대군이 티그라이주 아두와 부근에서 오레스테 바라티에리 장군의 이탈리아 침략군을 격파했다. 이탈리아군은 큰 손실을 입고 후퇴했으며, 같은 해 10월 아디스아바바 조약으로 이탈리아는 에티오피아의 독립을 인정했다.",
+      "weather_context": "20CRv3 재분석에서 이날 에티오피아 티그라이주 아두와 격자는 최저 17.2°C·최고 29.7°C, 강수량 0.2mm의 더위 날씨로 재분석됩니다. 1896년 3월 1일 아침, 고원의 아두와 앞에서 에티오피아 군대가 이탈리아군을 향해 내려왔다. 전투는 오전 일찍 승부가 갈렸다.",
+      "significance": "아프리카 국가가 유럽 식민주의 침략을 무찌른 대표적 전투로, 에티오피아 독립을 지켜냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Adwa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "adwa",
+      "1896",
+      "ethiopia",
+      "italy",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ethiopian_soldiers_at_the_Battle_of_Adwa_1896.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ethiopian_soldiers_at_the_Battle_of_Adwa_1896.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ethiopian_soldiers_at_the_Battle_of_Adwa_1896.jpg",
+      "title": "File:Ethiopian soldiers at the Battle of Adwa 1896.jpg",
+      "dateLabel": "1896년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "아두와 전투에 나선 에티오피아 병사들 (1896년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1896년 3월 1일, 에티오피아 고원의 아두와 앞에서 멘넬릭 2세의 군대가 이탈리아 침략군을 무찔렀다. 아프리카가 식민 침략을 막아낸 날이었다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-venera-3-1966",
+    "slug": "venera-3-1966",
+    "mmdd": "03-01",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베네라 3호 — 다른 행성 표면에 처음 닿다",
+    "one_liner": "1966년 3월 1일, 소련의 베네라 3호가 금성 표면에 도달해 다른 행성에 처음으로 닿은 우주선이 됐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지 (발사)",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.9,
+      "temp_min_c": -3.5,
+      "temp_max_c": 9.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.4,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1966-03-01&end_date=1966-03-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 11월 바이코누르에서 발사된 소련의 베네라 3호는 1966년 3월 1일 금성 대기에 진입한 뒤 표면에 닿았다. 착륙 직후 신호가 끊겼지만, 베네라 3호는 다른 행성의 표면에 도달한 최초의 인공 물체가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -3.5°C·최고 9.0°C(일평균 2.9°C)였고, 강수량 0.0mm, 최대 풍속 20.4km/h였습니다. 1966년 3월 1일, 두꺼운 금성의 구름을 뚫고 내려간 베네라 3호가 다른 행성의 표면에 처음으로 닿았다.",
+      "significance": "최초로 다른 행성 표면에 도달한 탐사선으로, 이후 금성과 화성 탐사의 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Venera 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Venera_3"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "venera",
+      "1966",
+      "venus",
+      "space",
+      "soviet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1966년 3월 1일, 베네라 3호가 금성의 두꺼운 구름 아래로 내려가 다른 행성 표면에 처음 닿았다."
+  }
+]

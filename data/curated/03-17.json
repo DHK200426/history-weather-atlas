@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-agung-1963",
+    "slug": "agung-1963",
+    "mmdd": "03-17",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 3월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아궁 화산 대분화 — 발리를 덮은 검은 재",
+    "one_liner": "1963년 3월 17일, 발리 아궁 화산이 대분화를 일으켜 화산재와 화쇄류로 1,100명 넘게 숨졌습니다.",
+    "location": {
+      "name": "인도네시아 발리 아궁 화산",
+      "country": "인도네시아",
+      "lat": -8.34,
+      "lng": 115.51
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 8.9,
+      "temp_min_c": 7.2,
+      "temp_max_c": 12.2,
+      "precip_mm": 45.8,
+      "wind_kmh_max": 5.8,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.3400&longitude=115.5100&start_date=1963-03-17&end_date=1963-03-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1963년 3월 17일, 발리 아궁 화산이 대분화를 일으켜 화산재가 섬을 뒤덮었다. 화쇄류와 화산재로 1,100명 넘게 숨졌고, 화산재 구름은 대기권 높이까지 올라갔다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 발리 아궁 화산 격자는 폭우(WMO 65)에 최저 7.2°C·최고 12.2°C(일평균 8.9°C)였고, 강수량 45.8mm, 최대 풍속 5.8km/h였습니다. 1963년 3월 17일, 발리의 아궁 화산이 검은 재구름을 뿜어냈다. 그날 발리의 하늘은 화산재로 덮였다.",
+      "significance": "20세기 인도네시아의 대표적 화산 재해로, 화산 감시와 주민 대피 체계의 필요성을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Agung (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Agung"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "volcano",
+      "1963",
+      "bali",
+      "eruption",
+      "ash"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Gunung_Agung_1963_eruption_refugees.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gunung_Agung_1963_eruption_refugees.jpg/1280px-Gunung_Agung_1963_eruption_refugees.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Agung_1963_eruption_refugees.jpg",
+      "title": "File:Gunung Agung 1963 eruption refugees.jpg",
+      "dateLabel": "1963년",
+      "credit": "Božidar Pahor / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1963년 아궁 화산 분화로 터전을 잃은 피난민들",
+      "verified": true
+    },
+    "whyThisDaySky": "1963년 3월 17일, 발리의 아궁 화산이 검은 재구름을 뿜어냈다. 그날 발리의 하늘은 화산재로 덮였다."
+  },
+  {
+    "id": "world-vanguard-1-1958",
+    "slug": "vanguard-1-1958",
+    "mmdd": "03-17",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 3월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뱅가드 1호 — 태양전지로 우주를 도는 첫 위성",
+    "one_liner": "1958년 3월 17일, 미국의 뱅가드 1호가 발사돼 태양전지를 단 첫 위성이 됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.9,
+      "temp_min_c": 10.7,
+      "temp_max_c": 20.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1958-03-17&end_date=1958-03-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 3월 17일, 미국의 뱅가드 1호가 케이프커내버럴에서 발사됐다. 태양전지를 단 첫 위성이자 당시 가장 오래 궤도에 남은 인공위성으로, 1964년 통신이 끊긴 뒤에도 수십 년간 우주를 돌았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 10.7°C·최고 20.0°C(일평균 15.9°C)였고, 강수량 0.0mm, 최대 풍속 23.4km/h였습니다. 1958년 3월 17일, 태양전지로 스스로 힘을 얻는 첫 위성 뱅가드 1호가 플로리다의 하늘로 떠올랐다.",
+      "significance": "태양전지 전원을 처음 쓴 위성으로, 오늘날 인공위성 전원 방식의 원형이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vanguard 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vanguard_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "vanguard",
+      "1958",
+      "satellite",
+      "solar-power",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vanguard_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vanguard_1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vanguard_1.jpg",
+      "title": "File:Vanguard 1.jpg",
+      "dateLabel": "1958년",
+      "credit": "NASA photo (retouched) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "뱅가드 1호 위성",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 3월 17일, 태양전지로 스스로 힘을 얻는 첫 위성 뱅가드 1호가 플로리다의 하늘로 떠올랐다."
+  },
+  {
+    "id": "world-alvin-hbomb-1966",
+    "slug": "alvin-hbomb-1966",
+    "mmdd": "03-17",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 3월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알빈호, 바다에서 수소폭탄을 찾다",
+    "one_liner": "1966년 3월 17일, 스페인 팔로마레스 앞바다 780m 깊이에서 소형 잠수정 알빈호가 수소폭탄을 찾아냈습니다.",
+    "location": {
+      "name": "스페인 알메리아주 팔로마레스 앞바다",
+      "country": "스페인",
+      "lat": 37.24,
+      "lng": -1.78
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 11.7,
+      "temp_min_c": 6.3,
+      "temp_max_c": 16.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2400&longitude=-1.7800&start_date=1966-03-17&end_date=1966-03-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 3월 17일, 미국의 소형 잠수정 알빈(Alvin)호가 스페인 팔로마레스 앞바다 약 780m 깊이에서 수소폭탄을 찾아냈다. 석 달 전 공중 급유 중 충돌로 바다에 떨어진 폭탄이었고, 알빈호는 그해 여름 인양 작업에 나섰다.",
+      "weather_context": "ERA5 재분석에서 이날 스페인 알메리아주 팔로마레스 앞바다 격자는 맑음(WMO 0)에 최저 6.3°C·최고 16.7°C(일평균 11.7°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다. 1966년 3월 17일, 스페인 지중해의 깊은 바다 속에서 알빈호가 석 달 전 떨어진 수소폭탄을 비쳤다.",
+      "significance": "깊은 바다에서 핵무기를 찾아낸 첫 사례로, 해저 탐사 잠수정의 기술력을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1966 Palomares accident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1966_Palomares_accident"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "alvin",
+      "1966",
+      "spain",
+      "submersible",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Alvin_%28DSV-2%29_aboard_support_ship_Lulu_1966.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Alvin_%28DSV-2%29_aboard_support_ship_Lulu_1966.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alvin_(DSV-2)_aboard_support_ship_Lulu_1966.jpg",
+      "title": "File:Alvin (DSV-2) aboard support ship Lulu 1966.jpg",
+      "dateLabel": "1966년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1966년, 모선 룰루호에 실린 잠수정 알빈호",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 3월 17일, 스페인 앞바다 780m 깊이에서 알빈호가 석 달 전 떨어진 수소폭탄을 찾아냈다."
+  }
+]

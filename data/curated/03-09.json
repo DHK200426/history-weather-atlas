@@ -1,0 +1,222 @@
+[
+  {
+    "id": "kr-jinju-meteor-2014",
+    "slug": "jinju-meteor-2014",
+    "mmdd": "03-09",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 3월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "진주 운석 — 밤하늘을 가른 불덩이",
+    "one_liner": "2014년 3월 9일 저녁, 전국에서 밤하늘을 가르는 유성이 목격되고 진주에서 운석 네 점이 발견됐습니다.",
+    "location": {
+      "name": "경상남도 진주시",
+      "country": "대한민국",
+      "lat": 35.18,
+      "lng": 128.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 3.7,
+      "temp_min_c": -1.6,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.0,
+      "station_distance_km": 0.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1800&longitude=128.1100&start_date=2014-03-09&end_date=2014-03-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 3월 9일 오후 8시경, 대한민국 전역에서 밤하늘을 가르는 유성이 목격됐고 이튿날부터 경남 진주에서 운석 4점이 차례로 발견됐다. 이 '진주 운석'은 국내에서 운석이 실제로 수습된 드문 사례로, 국내외 연구자들이 진주를 찾아 분석에 나섰다.",
+      "weather_context": "ERA5 재분석에서 이날 경상남도 진주시 격자는 흐림(WMO 3)에 최저 -1.6°C·최고 10.0°C(일평균 3.7°C)였고, 강수량 0.0mm, 최대 풍속 21.0km/h였습니다. 2014년 3월 9일 저녁, 전국에서 밤하늘을 밝히는 유성이 관측됐다. 진주에서는 다음 날부터 4개의 운석 조각이 산과 들에서 발견됐다.",
+      "significance": "국내에서 운석 조각이 실제로 수습된 손꼽히는 사례로, 한국 운석 연구의 귀중한 표본이 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 진주 운석 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%A3%BC_%EC%9A%B4%EC%84%9D"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "meteor",
+      "2014",
+      "jinju",
+      "korea",
+      "night-sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2014년 3월 9일 저녁, 밤하늘을 가른 유성이 진주에 운석 네 점을 떨어뜨렸다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 8시경 (KST)"
+  },
+  {
+    "id": "world-sputnik-9-1961",
+    "slug": "sputnik-9-1961",
+    "mmdd": "03-09",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 3월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스푸트니크 9호 — 우주견과 인형을 태운 시험 비행",
+    "one_liner": "1961년 3월 9일, 우주견 체르누시카와 인형을 태운 스푸트니크 9호가 궤도에 올랐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -0.1,
+      "temp_min_c": -5.8,
+      "temp_max_c": 6.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1961-03-09&end_date=1961-03-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 3월 9일, 소련의 스푸트니크 9호가 우주견 체르누시카와 인체 모형을 태우고 궤도에 올랐다. 한 달 뒤 유리 가가린의 유인 우주 비행을 앞두고 우주선과 귀환 시스템을 점검한 시험이었다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -5.8°C·최고 6.9°C(일평균 -0.1°C)였고, 강수량 0.0mm, 최대 풍속 24.0km/h였습니다. 1961년 3월 9일, 바이코누르의 하늘로 스푸트니크 9호가 올라 우주견과 인형을 궤도에 데려갔다.",
+      "significance": "인류 첫 유인 우주 비행을 한 달 앞두고 우주선의 안전성을 확인한 시험 비행이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sputnik 9 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sputnik_9"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "sputnik",
+      "1961",
+      "space",
+      "dog",
+      "soviet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Vostok_Chernushka_144448405.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Vostok_Chernushka_144448405.jpg/1280px-Vostok_Chernushka_144448405.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vostok_Chernushka_144448405.jpg",
+      "title": "File:Vostok Chernushka 144448405.jpg",
+      "dateLabel": "2023-08-03 (확정)",
+      "credit": "Michał Derela / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1961년 스푸트니크 9호에 탑승한 우주견 체르누시카 (박물관 전시)",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 3월 9일, 우주견과 인형을 태운 스푸트니크 9호가 바이코누르의 하늘을 떠올라 유인 비행을 준비했다."
+  },
+  {
+    "id": "world-hale-bopp-eclipse-1997",
+    "slug": "hale-bopp-eclipse-1997",
+    "mmdd": "03-09",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 3월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1997년 일식 속의 핼리 혜성",
+    "one_liner": "1997년 3월 9일, 몽골과 시베리아에서 개기일식이 일어난 가운데 핼리 혜성이 낮 하늘에 모습을 드러냈습니다.",
+    "location": {
+      "name": "몽골 울란바토르",
+      "country": "몽골",
+      "lat": 47.89,
+      "lng": 106.91
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -4.6,
+      "temp_min_c": -10.2,
+      "temp_max_c": 1.4,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 15.8,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.8900&longitude=106.9100&start_date=1997-03-09&end_date=1997-03-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 3월 9일, 몽골과 중국 북부, 동시베리아에서 개기일식이 일어났다. 낮이 어두워진 하늘에서 핼리 혜성이 태양 곁을 지나며 함께 보이는 진기한 장면이 관측됐다.",
+      "weather_context": "ERA5 재분석에서 이날 몽골 울란바토르 격자는 눈(WMO 71)에 최저 -10.2°C·최고 1.4°C(일평균 -4.6°C)였고, 강수량 0.3mm, 최대 풍속 15.8km/h였습니다. 1997년 3월 9일, 몽골의 낮 하늘이 달에 가려 어두워졌다. 그 어스름한 하늘에 핼리 혜성이 나란히 모습을 보였다.",
+      "significance": "일식과 혜성이 같은 하늘에서 관측된 드문 사례로, 천문 관측 기록에 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of March 9, 1997 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_March_9,_1997"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "eclipse",
+      "1997",
+      "halley",
+      "mongolia",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/970309_HB_comet_in_Chita.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/970309_HB_comet_in_Chita.jpg/1280px-970309_HB_comet_in_Chita.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:970309_HB_comet_in_Chita.jpg",
+      "title": "File:970309 HB comet in Chita.jpg",
+      "dateLabel": "1997-03-09 (확정)",
+      "credit": "名古屋太郎 / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1997년 3월 9일, 일식 직전 러시아 치타의 하늘에 보인 핼리 혜성",
+      "verified": true
+    },
+    "whyThisDaySky": "1997년 3월 9일, 몽골의 하늘에서 일식이 낮을 어둡게 했고, 그 틈에 핼리 혜성이 모습을 드러냈다.",
+    "time_of_day": "morning"
+  }
+]

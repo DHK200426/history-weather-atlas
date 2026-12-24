@@ -1,0 +1,231 @@
+[
+  {
+    "id": "kr-3-8-minju-1960",
+    "slug": "3-8-minju-1960",
+    "mmdd": "03-08",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 3월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "3·8 민주의거 — 대전 고등학생들의 외침",
+    "one_liner": "1960년 3월 8일, 대전고등학교 학생들이 학도호국단 탄압과 부정선거에 항의하며 거리로 나섰습니다.",
+    "location": {
+      "name": "대전광역시 중구",
+      "country": "대한민국",
+      "lat": 36.33,
+      "lng": 127.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.2,
+      "temp_min_c": 3.2,
+      "temp_max_c": 14.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 5.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3300&longitude=127.4300&start_date=1960-03-08&end_date=1960-03-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 3월 8일, 대전고등학교 학생들이 학도호국단을 통한 학생 탄압과 이승만 정부의 부정선거에 항의해 가두 시위를 벌였다. 경찰의 강제 진압에도 시위는 이어졌고 3월 10일 대전상업고등학교 학생 600여 명이 다시 거리로 나섰다. 이는 충청권 최초의 민주화 운동으로 2·28 대구 학생의거, 3·15 마산 의거와 함께 4·19 혁명의 도화선이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대전광역시 중구 격자는 흐림(WMO 3)에 최저 3.2°C·최고 14.6°C(일평균 9.2°C)였고, 강수량 0.0mm, 최대 풍속 15.0km/h였습니다. 1960년 3월 8일, 이른 봄 대전의 거리에 고등학생들이 몰려나와 '학원의 자유'를 외쳤다. 3월 15일 선거를 앞두고 긴장이 짙어지던 도시였다.",
+      "significance": "충청권 최초의 학생 민주화 운동으로, 4·19 혁명으로 이어지는 1960년 봄 학생 운동의 한 축이 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 3·8 민주의거 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/3%C2%B78_%EB%AF%BC%EC%A3%BC%EC%9D%98%EA%B1%B0"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "3-8",
+      "1960",
+      "daejeon",
+      "student-movement",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/3.8_%EB%AF%BC%EC%A3%BC%EC%9D%98%EA%B1%B0_%EA%B8%B0%EB%85%90%ED%83%91.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/3.8_%EB%AF%BC%EC%A3%BC%EC%9D%98%EA%B1%B0_%EA%B8%B0%EB%85%90%ED%83%91.jpg/1280px-3.8_%EB%AF%BC%EC%A3%BC%EC%9D%98%EA%B1%B0_%EA%B8%B0%EB%85%90%ED%83%91.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:3.8_%EB%AF%BC%EC%A3%BC%EC%9D%98%EA%B1%B0_%EA%B8%B0%EB%85%90%ED%83%91.jpg",
+      "title": "File:3.8 민주의거 기념탑.jpg",
+      "dateLabel": "2019-06-08 (확정)",
+      "credit": "이강철 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "대전 3·8 민주공원의 3·8 민주의거 기념탑",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 3월 8일, 대전의 고등학생들이 봄바람 부는 거리로 나와 부정선거와 학도호국단에 맞섰다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-azure-window-2017",
+    "slug": "azure-window-2017",
+    "mmdd": "03-08",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 3월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애저 윈도 붕괴 — 폭풍이 삼킨 28m의 아치",
+    "one_liner": "2017년 3월 8일, 몰타 고조섬의 28m 석회암 아치 '애저 윈도'가 거센 폭풍 속에 무너져 내렸습니다.",
+    "location": {
+      "name": "몰타 고조섬 드웨이라 (애저 윈도)",
+      "country": "몰타",
+      "lat": 36.053,
+      "lng": 14.191
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.4,
+      "temp_min_c": 13.2,
+      "temp_max_c": 15.6,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 70.0,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.0530&longitude=14.1910&start_date=2017-03-08&end_date=2017-03-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 3월 8일, 몰타 고조섬의 명물이던 28m 높이의 석회암 아치 '애저 윈도'가 폭풍 속에 무너졌다. 오랜 세월 파도에 깎여 얇아진 아치가 거친 풍랑을 견디지 못한 것으로, 몰타는 이날을 애도의 날로 선포했다.",
+      "weather_context": "ERA5 재분석에서 이날 몰타 고조섬 드웨이라 격자는 이슬비(WMO 51)에 최저 13.2°C·최고 15.6°C(일평균 14.4°C)였고, 강수량 0.2mm, 최대 풍속 70.0km/h였습니다. 2017년 3월 8일, 몰타 고조섬 앞바다는 폭풍이 몰고 온 거친 파도로 들썩였다. 28m의 석회암 아치가 그 바람을 견디지 못하고 바다로 무너져 내렸다.",
+      "significance": "수백 년 명물이 사라진 사건으로, 지중해의 해안 암석 지형이 얼마나 빠르게 변하는지 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Azure Window (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Azure_Window"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "malta",
+      "2017",
+      "storm",
+      "erosion",
+      "landmark"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg/1280px-Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Malta_Gozo,_Azure_Window_(10264176345).jpg",
+      "title": "File:Malta Gozo, Azure Window (10264176345).jpg",
+      "dateLabel": "2013-09-20 (확정)",
+      "credit": "Berit Watkin from Redhill/Surrey, UK / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "무너지기 전의 몰타 고조섬 애저 윈도 (2013년)",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 3월 8일, 몰타 고조섬의 28m 아치 '애저 윈도'가 폭풍의 바다 앞에서 무너져 내렸다."
+  },
+  {
+    "id": "world-february-revolution-1917",
+    "slug": "february-revolution-1917",
+    "mmdd": "03-08",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 3월 8일 (율리우스력 2월 23일)",
+    "calendar_type": "julian",
+    "calendar_note": "혁명이 시작된 날은 러시아가 쓰던 율리우스력으로 2월 23일이며, 그레고리력으로는 1917년 3월 8일입니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "러시아 2월 혁명 — 거리로 나선 여성들",
+    "one_liner": "1917년 3월 8일, 페트로그라드의 여성 노동자들이 빵과 평화를 요구하며 거리로 나섰습니다.",
+    "location": {
+      "name": "러시아 페트로그라드 (상트페테르부르크)",
+      "country": "러시아 제국",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -13.9,
+      "temp_min_c": -16.8,
+      "temp_max_c": -11.1,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 7.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 7.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=59.9400&longitude=30.3100&time_start=1917-03-08T00:00:00Z&time_end=1917-03-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 3월 8일(율리우스력 2월 23일), 페트로그라드의 여성 노동자들이 국제 여성의 날에 맞춰 빵과 평화를 요구하며 거리로 나섰다. 시위는 파업과 군대의 이탈로 번져 8일 뒤 니콜라이 2세가 퇴위했고, 로마노프 왕조가 끝났다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 페트로그라드 격자는 최저 -16.8°C·최고 -11.1°C, 강수량 0.4mm의 쌀쌀함 날씨로 재분석됩니다. 1917년 3월 8일, 러시아의 겨울이 끝나가는 페트로그라드 거리를 여성 노동자들의 시위 행렬이 채웠다. 굶주림과 전쟁에 지친 도시의 봄이었다.",
+      "significance": "로마노프 왕조 304년을 무너뜨린 혁명으로, 그해 10월 혁명과 소련 수립의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — February Revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/February_Revolution"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "russia",
+      "1917",
+      "revolution",
+      "petrograd",
+      "womens-day"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/International_Women%27s_Day_-_February_Revolution_-_Petrograd.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/International_Women%27s_Day_-_February_Revolution_-_Petrograd.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:International_Women%27s_Day_-_February_Revolution_-_Petrograd.jpg",
+      "title": "File:International Women's Day - February Revolution - Petrograd.jpg",
+      "dateLabel": "1917-03-08 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 3월 8일, 페트로그라드에서 열린 국제 여성의 날 시위",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 3월 8일, 페트로그라드의 여성들이 빵과 평화를 외치며 거리로 나섰다. 이 시위는 8일 만에 300년 왕조를 무너뜨렸다."
+  }
+]

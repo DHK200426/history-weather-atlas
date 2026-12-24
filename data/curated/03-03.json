@@ -1,0 +1,235 @@
+[
+  {
+    "id": "world-bezuidenhout-bombing-1945",
+    "slug": "bezuidenhout-bombing-1945",
+    "mmdd": "03-03",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 3월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베이스덴하우트 오폭 — 짙은 구름이 부른 참사",
+    "one_liner": "1945년 3월 3일, 짙은 구름에 목표를 잘못 잡은 RAF 폭격기가 헤이그 주택가를 폭격해 500명 넘게 숨졌습니다.",
+    "location": {
+      "name": "네덜란드 헤이그 베이스덴하우트",
+      "country": "네덜란드",
+      "lat": 52.083,
+      "lng": 4.333
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 4.1,
+      "temp_min_c": 3.2,
+      "temp_max_c": 5.6,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 31.9,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.0830&longitude=4.3330&start_date=1945-03-03&end_date=1945-03-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 3월 3일 오전, 네덜란드 헤이그의 베이스덴하우트에 영국 공군 폭격기의 폭탄이 쏟아져 주민 500명 넘게 숨졌다. 본래 목표는 인근 숲의 독일군 V-2 발사대였지만, 짙은 구름 때문에 폭격기가 위치를 잘못 판단해 주택가를 덮쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 네덜란드 헤이그 베이스덴하우트 격자는 이슬비(WMO 51)에 최저 3.2°C·최고 5.6°C(일평균 4.1°C)였고, 강수량 1.5mm, 최대 풍속 31.9km/h였습니다. 1945년 3월 3일, 헤이그 상공은 짙은 구름에 가려 있었다. 목표를 제대로 보지 못한 폭격기가 폭탄을 엉뚱한 동네에 떨어뜨렸다.",
+      "significance": "전시 폭격의 허점을 보여준 참사로, 훗날 목표 확인과 민간 피해 최소화 절차가 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bombing of the Bezuidenhout (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bombing_of_the_Bezuidenhout"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "1945",
+      "the-hague",
+      "bombing",
+      "clouds",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bombardement_Bezuidenhout%2C_1945-03-03.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Bombardement_Bezuidenhout%2C_1945-03-03.jpg/1280px-Bombardement_Bezuidenhout%2C_1945-03-03.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bombardement_Bezuidenhout,_1945-03-03.jpg",
+      "title": "File:Bombardement Bezuidenhout, 1945-03-03.jpg",
+      "dateLabel": "1945-03-03 (확정)",
+      "credit": "Unknown photographer (Gemeente Den Haag, Dienst Stadsontwikkeling en Volkshuisvesting) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 3월 3일, 폭격 직후의 헤이그 베이스덴하우트",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 3월 3일, 짙은 구름에 가려 목표를 잘못 잡은 폭격기가 헤이그 주택가에 폭탄을 떨어뜨렸다. 500명 넘는 주민이 숨졌다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-apollo-9-1969",
+    "slug": "apollo-9-1969",
+    "mmdd": "03-03",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 3월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 9호 — 달 착륙선의 첫 유인 시험",
+    "one_liner": "1969년 3월 3일, 아폴로 9호가 케네디 우주센터에서 발사돼 지구 궤도에서 달 착륙선을 시험했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 16.4,
+      "temp_min_c": 13.4,
+      "temp_max_c": 19.4,
+      "precip_mm": 11.3,
+      "wind_kmh_max": 33.6,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1969-03-03&end_date=1969-03-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 3월 3일, 아폴로 9호가 케네디 우주센터에서 발사됐다. 짐 맥디비트·데이비드 스콧·러스티 슈바이카트는 지구 궤도에서 달 착륙선을 떼어내고 다시 도킹하는 시험을 해냈다. 두 달 뒤 아폴로 10호와 11호의 달 착륙을 앞둔 최종 점검이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 비(WMO 61)에 최저 13.4°C·최고 19.4°C(일평균 16.4°C)였고, 강수량 11.3mm, 최대 풍속 33.6km/h였습니다. 1969년 3월 3일, 케네디 우주센터의 하늘로 아폴로 9호가 올라 지구 궤도에서 달 착륙선을 떼어내고 도킹하는 연습을 했다.",
+      "significance": "달 착륙선의 첫 유인 비행 시험으로, 아폴로 11호 달 착륙의 기술적 토대를 확인했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 9 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_9"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "apollo-9",
+      "1969",
+      "nasa",
+      "launch",
+      "lunar-module"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/LAUNCH_-_APOLLO_9_-_CAPE_%28S69-25862%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/LAUNCH_-_APOLLO_9_-_CAPE_%28S69-25862%29.jpg/1280px-LAUNCH_-_APOLLO_9_-_CAPE_%28S69-25862%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LAUNCH_-_APOLLO_9_-_CAPE_(S69-25862).jpg",
+      "title": "File:LAUNCH - APOLLO 9 - CAPE (S69-25862).jpg",
+      "dateLabel": "1969-03-03 (확정)",
+      "credit": "NASA Johnson Space Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969년 3월 3일, 케네디 우주센터에서 발사되는 아폴로 9호",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 3월 3일, 케네디 우주센터의 하늘을 아폴로 9호가 올라 달 착륙선의 첫 유인 시험에 나섰다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 (EST)"
+  },
+  {
+    "id": "world-fossett-2005",
+    "slug": "fossett-2005",
+    "mmdd": "03-03",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 3월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포셋의 글로벌플라이어 — 단독 무급유 세계 일주",
+    "one_liner": "2005년 3월 3일, 스티브 포셋이 67시간 만에 단독·무착륙·무급유 세계 일주 비행을 마치고 살리나에 내렸습니다.",
+    "location": {
+      "name": "미국 캔자스주 살리나",
+      "country": "미국",
+      "lat": 38.84,
+      "lng": -97.61
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 7.9,
+      "temp_min_c": -0.6,
+      "temp_max_c": 18.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.9,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8400&longitude=-97.6100&start_date=2005-03-03&end_date=2005-03-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 3월 3일, 스티브 포셋이 버진 아틀란틱 글로벌플라이어호를 몰고 67시간 만에 캔자스주 살리나에 내렸다. 2월 28일 출발한 비행은 36,000km가 넘는 거리를 한 번도 멈추지 않고 돌아, 동력 비행으로는 첫 단독 무급유 세계 일주가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캔자스주 살리나 격자는 구름 조금(WMO 1)에 최저 -0.6°C·최고 18.0°C(일평균 7.9°C)였고, 강수량 0.0mm, 최대 풍속 10.9km/h였습니다. 2005년 3월 3일, 67시간을 하늘에 떠 있던 글로벌플라이어호가 캔자스의 아침 하늘로 돌아와 활주로에 내렸다.",
+      "significance": "동력 비행으로 이뤄진 첫 단독·무착륙·무급유 세계 일주로, 항공 기록사에 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Steve Fossett (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Steve_Fossett"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviator",
+      "2005",
+      "kansas",
+      "globalflyer",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Scaled_Composites_Virgin_Atlantic_Global_Flyer_%E2%80%98N277SF%E2%80%99_%2851219806695%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Scaled_Composites_Virgin_Atlantic_Global_Flyer_%E2%80%98N277SF%E2%80%99_%2851219806695%29.jpg/1280px-Scaled_Composites_Virgin_Atlantic_Global_Flyer_%E2%80%98N277SF%E2%80%99_%2851219806695%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Scaled_Composites_Virgin_Atlantic_Global_Flyer_%E2%80%98N277SF%E2%80%99_(51219806695).jpg",
+      "title": "File:Scaled Composites Virgin Atlantic Global Flyer ‘N277SF’ (51219806695).jpg",
+      "dateLabel": "2015-05-07 (확정)",
+      "credit": "Alan Wilson from Peterborough, Cambs, UK / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "박물관에 전시된 버진 아틀란틱 글로벌플라이어호 (2015년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 3월 3일, 67시간을 날아온 글로벌플라이어호가 캔자스의 아침 하늘로 돌아와 세계 일주를 마쳤다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 11분 (CST)"
+  }
+]

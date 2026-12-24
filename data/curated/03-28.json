@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-palm-sunday-tornado-1920",
+    "slug": "palm-sunday-tornado-1920",
+    "mmdd": "03-28",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 3월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1920년 종려주일 토네이도 — 부활절의 회오리",
+    "one_liner": "1920년 3월 28일 부활절, 미국 중서부와 남부에 37개가 넘는 토네이도가 일어나 150명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 오하이오주 털리도",
+      "country": "미국",
+      "lat": 41.65,
+      "lng": -83.54
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.7,
+      "temp_min_c": 6.2,
+      "temp_max_c": 15.2,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 15.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 15.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=41.6500&longitude=276.4600&time_start=1920-03-28T00:00:00Z&time_end=1920-03-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1920년 3월 28일 부활절 일요일, 미국 중서부와 남부에 최소 37개의 토네이도가 일어났다. 인디애나·오하이오·조지아 등 여러 주의 마을이 파괴돼 150명 넘게 숨졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 오하이오주 털리도 격자는 최저 6.2°C·최고 15.2°C로 재분석됐고, 강수량 자료는 이 격자에서 제공되지 않습니다. 1920년 3월 28일 부활절, 중서부와 남부의 하늘에서 37개가 넘는 토네이도가 솟았다.",
+      "significance": "초봄 대규모 토네이도 대발생의 대표 사례로, 미국 기상청의 토네이도 관측과 연구가 확대됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1920 Palm Sunday tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1920_Palm_Sunday_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tornado",
+      "1920",
+      "easter",
+      "midwest",
+      "usa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/1920_Palm_Sunday_tornado_in_Wilmette%2C_Illinois_3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1920_Palm_Sunday_tornado_in_Wilmette%2C_Illinois_3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1920_Palm_Sunday_tornado_in_Wilmette,_Illinois_3.jpg",
+      "title": "File:1920 Palm Sunday tornado in Wilmette, Illinois 3.jpg",
+      "dateLabel": "1920-03-28 (확정)",
+      "credit": "Herbert Mulford / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1920년 3월 28일, 일리노이주 윌멧을 덮친 종려주일 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "1920년 3월 28일 부활절, 중서부와 남부의 하늘에서 37개가 넘는 토네이도가 솟았다."
+  },
+  {
+    "id": "world-fabre-seaplane-1910",
+    "slug": "fabre-seaplane-1910",
+    "mmdd": "03-28",
+    "year": 1910,
+    "solar_year": 1910,
+    "display_date": "1910년 3월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파브르 수상비행기 — 물 위에서 처음 날다",
+    "one_liner": "1910년 3월 28일, 프랑스의 앙리 파브르가 수상비행기로 처음 물 위를 달려 이륙했습니다.",
+    "location": {
+      "name": "프랑스 마르티그 에탕드베르",
+      "country": "프랑스",
+      "lat": 43.45,
+      "lng": 5.05
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.1,
+      "temp_min_c": 11.0,
+      "temp_max_c": 13.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1910_TMIN_2m.nc?var=tmin&latitude=43.4500&longitude=5.0500&time_start=1910-03-28T00:00:00Z&time_end=1910-03-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1910년 3월 28일, 프랑스의 앙리 파브르가 마르티그 앞바다에서 수상비행기 파브르 수상기로 이륙해 800m를 날았다. 배에 날개를 단 '수상 비행기'로는 첫 비행이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 마르티그 에탕드베르 격자는 최저 11.0°C·최고 13.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1910년 3월 28일, 지중해의 하늘을 수상비행기가 처음으로 날아올랐다.",
+      "significance": "세계 최초의 수상 비행기 비행으로, 해상 항공과 수륙양용 항공기의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Henri Fabre (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Henri_Fabre"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1910",
+      "seaplane",
+      "france",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Hydravion_Fabre_en_vol.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Hydravion_Fabre_en_vol.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hydravion_Fabre_en_vol.png",
+      "title": "File:Hydravion Fabre en vol.png",
+      "dateLabel": "1910년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1910년, 비행 중인 앙리 파브르의 수상비행기",
+      "verified": true
+    },
+    "whyThisDaySky": "1910년 3월 28일, 지중해의 하늘을 수상비행기가 처음으로 날아올랐다."
+  },
+  {
+    "id": "world-madrid-1939",
+    "slug": "madrid-1939",
+    "mmdd": "03-28",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 3월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마드리드 함락 — 스페인 내전의 끝",
+    "one_liner": "1939년 3월 28일, 프랑코의 국민파 군대가 마드리드에 들어가며 스페인 내전이 끝났습니다.",
+    "location": {
+      "name": "스페인 마드리드",
+      "country": "스페인",
+      "lat": 40.42,
+      "lng": -3.7
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 3.8,
+      "temp_min_c": -2.9,
+      "temp_max_c": 10.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=40.4200&longitude=356.3000&time_start=1939-03-28T00:00:00Z&time_end=1939-03-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 3월 28일, 프란시스코 프랑코의 국민파 군대가 3년 가까이 버텼던 마드리드에 들어왔다. 스페인 내전은 사실상 막을 내렸고, 프랑코의 독재가 1975년까지 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 스페인 마드리드 격자는 최저 -2.9°C·최고 10.5°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1939년 3월 28일, 마드리드의 봄 하늘 아래로 내전을 이긴 국민파가 들어섰다. 스페인의 내전이 끝났다.",
+      "significance": "스페인 내전의 종결로, 프랑코 독재 36년의 시작과 유럽의 파시즘 확산을 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Spanish Civil War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Spanish_Civil_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "spain",
+      "1939",
+      "civil-war",
+      "madrid",
+      "franco"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1939년 3월 28일, 마드리드의 봄 하늘 아래로 내전을 이긴 국민파가 들어섰다. 스페인의 내전이 끝났다."
+  }
+]

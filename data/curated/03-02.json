@@ -1,0 +1,235 @@
+[
+  {
+    "id": "world-pioneer-10-1972",
+    "slug": "pioneer-10-1972",
+    "mmdd": "03-02",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 3월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파이오니어 10호 — 목성을 향해 떠나다",
+    "one_liner": "1972년 3월 2일, NASA의 파이오니어 10호가 케이프커내버럴에서 발사돼 소행성대를 통과한 첫 우주선이 됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 22.5,
+      "temp_min_c": 20.0,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.7,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1972-03-02&end_date=1972-03-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 3월 2일, NASA의 파이오니어 10호가 케이프커내버럴에서 발사됐다. 이듬해 12월 목성에 접근해 처음으로 목성의 근접 사진을 보내왔고, 1983년에는 태양계를 벗어난 첫 인공 물체가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 구름 조금(WMO 2)에 최저 20.0°C·최고 25.1°C(일평균 22.5°C)였고, 강수량 0.0mm, 최대 풍속 20.7km/h였습니다. 1972년 3월 2일 밤, 케이프커내버럴의 하늘로 파이오니어 10호를 실은 로켓이 솟구쳤다. 소행성대를 뚫고 목성 너머로 향하는 항해였다.",
+      "significance": "소행성대를 처음 통과하고 목성을 근접 관측한 탐사선으로, 이후 외행성 탐사의 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pioneer 10 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pioneer_10"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "pioneer-10",
+      "1972",
+      "jupiter",
+      "nasa",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Atlas_Centaur_27_with_Pioneer_10_on_launch_pad.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Atlas_Centaur_27_with_Pioneer_10_on_launch_pad.jpg/1280px-Atlas_Centaur_27_with_Pioneer_10_on_launch_pad.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Centaur_27_with_Pioneer_10_on_launch_pad.jpg",
+      "title": "File:Atlas Centaur 27 with Pioneer 10 on launch pad.jpg",
+      "dateLabel": "1972-02-26 (확정)",
+      "credit": "NASA/Ames Research Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "발사대에 선 파이오니어 10호와 아틀라스-센타우르 로켓 (1972년 2월)",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 3월 2일 밤, 케이프커내버럴의 하늘을 파이오니어 10호가 떠올라 목성을 향한 첫 항해를 시작했다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 8시 49분 (EST)"
+  },
+  {
+    "id": "world-tornado-outbreak-2012",
+    "slug": "tornado-outbreak-2012",
+    "mmdd": "03-02",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 3월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2012년 3월 토네이도 대발생 — 헨리빌의 비극",
+    "one_liner": "2012년 3월 2일, 미국 남부와 오하이오 계곡을 40여 개의 토네이도가 휩쓸어 41명이 숨졌습니다.",
+    "location": {
+      "name": "미국 인디애나주 헨리빌",
+      "country": "미국",
+      "lat": 38.54,
+      "lng": -85.77
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 11.4,
+      "temp_min_c": 5.3,
+      "temp_max_c": 18.5,
+      "precip_mm": 14.3,
+      "wind_kmh_max": 33.2,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5400&longitude=-85.7700&start_date=2012-03-02&end_date=2012-03-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 3월 2일과 3일, 미국 남부에서 오하이오 계곡까지 최소 40여 개의 토네이도가 일어났다. 2일 오후 인디애나주 헨리빌을 덮친 EF4 토네이도는 학교와 마을을 파괴했고, 이번 대발생으로 모두 41명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 인디애나주 헨리빌 격자는 비(WMO 63)에 최저 5.3°C·최고 18.5°C(일평균 11.4°C)였고, 강수량 14.3mm, 최대 풍속 33.2km/h였습니다. 2012년 3월 2일, 이른 봄의 따뜻한 공기와 북쪽의 찬 공기가 만나 남부와 오하이오 계곡에 거대한 토네이도들이 솟았다.",
+      "significance": "봄이 시작되던 3월 초에 대규모 토네이도가 발생한 사례로, 미 중서부의 조기 토네이도 대비와 경보 체계가 다시 점검됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of March 2–3, 2012 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_March_2%E2%80%933,_2012"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "2012",
+      "indiana",
+      "henryville",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Henryville_tornado_from_Memphis%2C_Indiana.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Henryville_tornado_from_Memphis%2C_Indiana.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Henryville_tornado_from_Memphis,_Indiana.png",
+      "title": "File:Henryville tornado from Memphis, Indiana.png",
+      "dateLabel": "2012-03-02 (확정)",
+      "credit": "predatorylizard on YouTube / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "2012년 3월 2일, 인디애나주에서 바라본 헨리빌 EF4 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 3월 2일, 이른 봄의 따뜻한 공기가 차가운 공기와 부딪혀 헨리빌에 EF4 토네이도를 불러냈다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-concorde-first-flight-1969",
+    "slug": "concorde-first-flight-1969",
+    "mmdd": "03-02",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 3월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콩코드 첫 비행 — 음속 여객기의 시작",
+    "one_liner": "1969년 3월 2일, 영국과 프랑스가 함께 만든 초음속 여객기 콩코드가 툴루즈에서 첫 비행을 마쳤습니다.",
+    "location": {
+      "name": "프랑스 툴루즈 블라냑 공항",
+      "country": "프랑스",
+      "lat": 43.629,
+      "lng": 1.368
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 8.7,
+      "temp_min_c": 4.4,
+      "temp_max_c": 13.5,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.6290&longitude=1.3680&start_date=1969-03-02&end_date=1969-03-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 3월 2일, 영국과 프랑스가 공동 개발한 초음속 여객기 콩코드가 툴루즈 블라냑 공항에서 첫 시험 비행을 마쳤다. 첫 비행은 약 27분간 이어졌고, 콩코드는 1976년부터 런던·파리와 뉴욕을 잇는 정기 노선에 취항했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 툴루즈 블라냑 공항 격자는 이슬비(WMO 51)에 최저 4.4°C·최고 13.5°C(일평균 8.7°C)였고, 강수량 0.8mm, 최대 풍속 17.6km/h였습니다. 1969년 3월 2일 오후, 툴루즈의 봄 하늘을 콩코드가 처음 가르며 초음속 여객기의 시대를 열었다.",
+      "significance": "세계 최초의 초음속 여객기로, 1976년부터 2003년까지 정기 운항하며 항공 기술의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Concorde (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Concorde"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "concorde",
+      "1969",
+      "toulouse",
+      "aviation",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Fleet_Air_Arm_Museum._RNAS_Yeovilton._Somerset_%288438784862%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Fleet_Air_Arm_Museum._RNAS_Yeovilton._Somerset_%288438784862%29.jpg/1280px-Fleet_Air_Arm_Museum._RNAS_Yeovilton._Somerset_%288438784862%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fleet_Air_Arm_Museum._RNAS_Yeovilton._Somerset_(8438784862).jpg",
+      "title": "File:Fleet Air Arm Museum. RNAS Yeovilton. Somerset (8438784862).jpg",
+      "dateLabel": "2013-02-02 (확정)",
+      "credit": "Ian Kirk from Broadstone, Dorset, UK / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "박물관에 전시된 콩코드 시험기 002 (영국 함대항공박물관)",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 3월 2일, 툴루즈의 봄 하늘을 콩코드가 처음 가르며 초음속 여객 시대를 앞당겼다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3시 38분 (CET)"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-salt-march-1930",
+    "slug": "salt-march-1930",
+    "mmdd": "03-12",
+    "year": 1930,
+    "solar_year": 1930,
+    "display_date": "1930년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "간디의 소금 행진 — 바다를 향한 385km",
+    "one_liner": "1930년 3월 12일, 간디가 78명의 동료와 소금세에 맞서는 385km의 소금 행진을 시작했습니다.",
+    "location": {
+      "name": "인도 아마다바드 사바르마티 아슈람",
+      "country": "인도",
+      "lat": 23.06,
+      "lng": 72.58
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 29.7,
+      "temp_min_c": 22.2,
+      "temp_max_c": 37.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1930_TMIN_2m.nc?var=tmin&latitude=23.0600&longitude=72.5800&time_start=1930-03-12T00:00:00Z&time_end=1930-03-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1930년 3월 12일, 간디가 영국 식민정부의 소금세에 맞서 아마다바드 사바르마티 아슈람을 떠나 해안 단디로 향하는 '소금 행진'을 시작했다. 24일 뒤 바닷물에서 소금을 만드는 이 평화적 저항은 인도 독립 운동을 전국으로 불러냈다.",
+      "weather_context": "20CRv3 재분석에서 이날 인도 아마다바드 사바르마티 아슈람 격자는 최저 22.2°C·최고 37.2°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1930년 3월 12일 아침, 간디가 78명의 동료와 아마다바드의 하늘 아래를 떠났다. 385km를 걸어 바다에서 소금을 만들기로 한 행진이었다.",
+      "significance": "비폭력 불복종 운동의 상징이 된 행진으로, 인도 독립 운동을 대중 운동으로 끌어올렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Salt March (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Salt_March"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "gandhi",
+      "1930",
+      "india",
+      "salt-march",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Marche_sel.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Marche_sel.jpg/1280px-Marche_sel.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+      "title": "File:Marche sel.jpg",
+      "dateLabel": "1930-03 (확정)",
+      "credit": "Yann ( talk ) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1930년 3월, 소금 행진에 나선 간디",
+      "verified": true
+    },
+    "whyThisDaySky": "1930년 3월 12일, 간디가 78명의 동료와 아마다바드의 아침 하늘 아래로 소금 행진을 시작했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 6시 30분 (IST)"
+  },
+  {
+    "id": "world-st-francis-dam-1928",
+    "slug": "st-francis-dam-1928",
+    "mmdd": "03-12",
+    "year": 1928,
+    "solar_year": 1928,
+    "display_date": "1928년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세인트프랜시스 댐 붕괴 — 물벽이 계곡을 내려가다",
+    "one_liner": "1928년 3월 12일 밤, 로스앤젤레스 북쪽의 세인트프랜시스 댐이 붕괴해 400명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프랜시스키토 협곡",
+      "country": "미국",
+      "lat": 34.55,
+      "lng": -118.51
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.2,
+      "temp_min_c": 4.6,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 35.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 35.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=34.5500&longitude=241.4900&time_start=1928-03-12T00:00:00Z&time_end=1928-03-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1928년 3월 12일 밤, 로스앤젤레스 북쪽 샌프랜시스키토 협곡의 세인트프랜시스 댐이 붕괴했다. 12m가 넘는 물벽이 계곡을 내려가 다음 날 아침 바다에 닿았고, 400명이 넘는 주민이 숨졌다. 이 참사는 미국 댐 안전 규제의 출발점이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 샌프랜시스키토 협곡 격자는 최저 4.6°C·최고 19.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1928년 3월 12일 밤, 세인트프랜시스 댐의 균열이 벌어지며 물벽이 캘리포니아의 계곡을 내려갔다.",
+      "significance": "미국 역사상 가장 참혹한 댐 붕괴 사고로, 캘리포니아와 미국의 댐 안전법이 만들어지는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — St. Francis Dam (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/St._Francis_Dam"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "damburst",
+      "1928",
+      "california",
+      "flood",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/St._Francis_Dam_after_the_1928_failure.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/St._Francis_Dam_after_the_1928_failure.jpg/1280px-St._Francis_Dam_after_the_1928_failure.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg",
+      "title": "File:St. Francis Dam after the 1928 failure.jpg",
+      "dateLabel": "1928-03-17 (확정)",
+      "credit": "Stearns, H.T. USGS / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1928년 3월, 붕괴 직후의 세인트프랜시스 댐",
+      "verified": true
+    },
+    "whyThisDaySky": "1928년 3월 12일 밤, 세인트프랜시스 댐이 무너져 물벽이 캘리포니아의 계곡을 삼켰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-moscow-peace-treaty-1940",
+    "slug": "moscow-peace-treaty-1940",
+    "mmdd": "03-12",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "모스크바 평화조약 — 겨울전쟁이 끝나다",
+    "one_liner": "1940년 3월 12일, 핀란드와 소련이 모스크바 평화조약에 서명하며 105일간의 겨울전쟁이 끝났습니다.",
+    "location": {
+      "name": "소련 모스크바",
+      "country": "소련",
+      "lat": 55.75,
+      "lng": 37.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -11.6,
+      "temp_min_c": -17.5,
+      "temp_max_c": -8.4,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7500&longitude=37.6200&start_date=1940-03-12&end_date=1940-03-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 3월 12일, 핀란드와 소련이 모스크바 평화조약에 서명하며 105일간의 겨울전쟁이 끝났다. 핀란드는 카렐리야 지협과 비보르를 비롯한 영토를 넘겼고, 전쟁 중 소련군은 혹한과 설원에서 큰 손실을 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 모스크바 격자는 눈(WMO 73)에 최저 -17.5°C·최고 -8.4°C(일평균 -11.6°C)였고, 강수량 1.4mm, 최대 풍속 20.9km/h였습니다. 1940년 3월 12일, 혹한의 설원에서 105일을 버틴 나라가 영토를 넘기며 평화를 받아들였다.",
+      "significance": "소련의 대규모 영토 할양으로 끝난 겨울전쟁은 핀란드의 독립을 지킨 동시에 소련군의 약점을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Moscow Peace Treaty (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Moscow_Peace_Treaty"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "winter-war",
+      "1940",
+      "finland",
+      "soviet-union",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1940년 3월 12일, 겨울전쟁이 끝났다. 혹한의 설원을 지켜낸 나라가 영토를 넘기며 평화를 받아들였다."
+  }
+]

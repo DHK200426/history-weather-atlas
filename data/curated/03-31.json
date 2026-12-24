@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-eiffel-tower-1889",
+    "slug": "eiffel-tower-1889",
+    "mmdd": "03-31",
+    "year": 1889,
+    "solar_year": 1889,
+    "display_date": "1889년 3월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에펠탑 개장 — 300m 철탑이 파리 하늘에 서다",
+    "one_liner": "1889년 3월 31일, 파리 만국박람회를 앞두고 에펠탑이 문을 열었습니다.",
+    "location": {
+      "name": "프랑스 파리 샹드마르스",
+      "country": "프랑스",
+      "lat": 48.858,
+      "lng": 2.294
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.6,
+      "temp_min_c": 5.1,
+      "temp_max_c": 10.2,
+      "precip_mm": 6.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 16.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 16.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1889_TMIN_2m.nc?var=tmin&latitude=48.8580&longitude=2.2940&time_start=1889-03-31T00:00:00Z&time_end=1889-03-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1889년 3월 31일, 파리 만국박람회를 앞두고 에펠탑이 문을 열었다. 높이 300m의 철탑은 1889년 박람회의 상징이자 당시 세계 최고층 구조물로, 구스타브 에펠의 회사가 2년 만에 세웠다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 샹드마르스 격자는 최저 5.1°C·최고 10.2°C, 강수량 6.6mm의 비 날씨로 재분석됩니다. 1889년 3월 31일, 파리 마르스 광장의 하늘 위로 300m의 철탑이 모습을 드러냈다.",
+      "significance": "세계 최초의 300m급 철탑이자 산업 시대를 상징하는 건축물로, 오늘날 파리의 얼굴이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eiffel Tower (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "eiffel",
+      "1889",
+      "paris",
+      "architecture",
+      "expo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+      "title": "File:Tour Eiffel Wikimedia Commons.jpg",
+      "dateLabel": "2009-06-01 (확정)",
+      "credit": "Benh LIEU SONG / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "에펠탑 (2009년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1889년 3월 31일, 파리 마르스 광장의 하늘 위로 300m의 철탑이 모습을 드러냈다."
+  },
+  {
+    "id": "world-luna-10-1966",
+    "slug": "luna-10-1966",
+    "mmdd": "03-31",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 3월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루나 10호 — 달의 첫 인공위성",
+    "one_liner": "1966년 3월 31일, 소련의 루나 10호가 발사돼 달의 첫 인공위성이 됐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.3,
+      "temp_min_c": 1.2,
+      "temp_max_c": 13.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 38.4,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1966-03-31&end_date=1966-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 3월 31일, 소련의 루나 10호가 바이코누르에서 발사돼 4월 3일 달 궤도에 진입했다. 달의 인공위성이 된 첫 우주선으로, 20일간 달 궤도를 돌며 라디오로 '인터내셔널'을 보내왔다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 1.2°C·최고 13.1°C(일평균 7.3°C)였고, 강수량 0.0mm, 최대 풍속 38.4km/h였습니다. 1966년 3월 31일, 루나 10호가 바이코누르의 봄 하늘을 올라 달의 첫 인공위성이 됐다.",
+      "significance": "최초로 달 궤도에 진입한 인공위성으로, 이후 달 탐사와 궤도 비행 기술의 토대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Luna 10 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Luna_10"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "luna-10",
+      "1966",
+      "moon",
+      "soviet",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Luna_10_Musee_du_Bourget_P1010504.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Luna_10_Musee_du_Bourget_P1010504.JPG/1280px-Luna_10_Musee_du_Bourget_P1010504.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Luna_10_Musee_du_Bourget_P1010504.JPG",
+      "title": "File:Luna 10 Musee du Bourget P1010504.JPG",
+      "dateLabel": "2009-02 (확정)",
+      "credit": "Pline / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "르 부르제 항공우주박물관에 전시된 루나 10호 모형",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 3월 31일, 루나 10호가 바이코누르의 봄 하늘을 올라 달의 첫 인공위성이 됐다."
+  },
+  {
+    "id": "world-tornado-outbreak-2023",
+    "slug": "tornado-outbreak-2023",
+    "mmdd": "03-31",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 3월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2023년 3월 토네이도 대발생 — 리틀록의 회오리",
+    "one_liner": "2023년 3월 31일, 대형 토네이도 대발생이 미국 중서부와 남부를 덮쳐 리틀록을 비롯한 여러 도시가 피해를 입었습니다.",
+    "location": {
+      "name": "미국 아칸소주 리틀록",
+      "country": "미국",
+      "lat": 34.75,
+      "lng": -92.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 21.3,
+      "temp_min_c": 16.5,
+      "temp_max_c": 24.2,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 32.2,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.7500&longitude=-92.2900&start_date=2023-03-31&end_date=2023-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 3월 31일, 대형 토네이도 대발생이 미국 중서부와 남부를 휩쓸었다. 아칸소주 리틀록을 포함한 여러 도시에 EF3~EF4급 토네이도가 내려앉고, 같은 폭풍이 북부에는 눈보라를 몰고 와 수십 명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아칸소주 리틀록 격자는 이슬비(WMO 53)에 최저 16.5°C·최고 24.2°C(일평균 21.3°C)였고, 강수량 1.4mm, 최대 풍속 32.2km/h였습니다. 2023년 3월 31일, 리틀록의 오후 하늘에 회오리가 내려앉았다. 봄 폭풍이 남부와 중서부를 동시에 뒤흔들었다.",
+      "significance": "기록적인 규모의 봄 토네이도 대발생으로, 토네이도 경보와 기후 변화에 따른 이상 기상 연구의 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of March 31 – April 1, 2023 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_March_31_%E2%80%93_April_1,_2023"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "2023",
+      "arkansas",
+      "little-rock",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Storm_Produces_Tornado_in_Little_Rock%2C_Arkansas_%28CIRA_2023-03-31%29.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Storm_Produces_Tornado_in_Little_Rock%2C_Arkansas_%28CIRA_2023-03-31%29.png/1280px-Storm_Produces_Tornado_in_Little_Rock%2C_Arkansas_%28CIRA_2023-03-31%29.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Storm_Produces_Tornado_in_Little_Rock,_Arkansas_(CIRA_2023-03-31).png",
+      "title": "File:Storm Produces Tornado in Little Rock, Arkansas (CIRA 2023-03-31).png",
+      "dateLabel": "2023-03-31 (확정)",
+      "credit": "GOES imagery: CSU/CIRA &amp; NOAA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2023년 3월 31일, 리틀록 상공에 내려앉은 토네이도 (위성 영상)",
+      "verified": true
+    },
+    "whyThisDaySky": "2023년 3월 31일, 리틀록의 오후 하늘에 회오리가 내려앉았다. 봄 폭풍이 남부와 중서부를 동시에 뒤흔들었다.",
+    "time_of_day": "afternoon"
+  }
+]

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-emley-moor-1969",
+    "slug": "emley-moor-1969",
+    "mmdd": "03-19",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 3월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에믈리 무어 송신탑 붕괴 — 얼음이 부른 재해",
+    "one_liner": "1969년 3월 19일, 영국 에믈리 무어의 385m 송신탑이 얼음 무게를 이기지 못하고 무너져 내렸습니다.",
+    "location": {
+      "name": "영국 웨스트요크셔주 에믈리 무어",
+      "country": "영국",
+      "lat": 53.61,
+      "lng": -1.66
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": 0.8,
+      "temp_min_c": -0.1,
+      "temp_max_c": 2.0,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 17.9,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.6100&longitude=-1.6600&start_date=1969-03-19&end_date=1969-03-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 3월 19일, 잉글랜드 요크셔의 에믈리 무어 송신탑이 얼음 과적을 견디지 못하고 무너져 내렸다. 높이 385m로 당시 영국에서 가장 높은 구조물이던 철탑이 쓰러지며 지역 TV 방송이 끊겼다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 웨스트요크셔주 에믈리 무어 격자는 눈(WMO 71)에 최저 -0.1°C·최고 2.0°C(일평균 0.8°C)였고, 강수량 0.9mm, 최대 풍속 17.9km/h였습니다. 1969년 3월 19일, 영국 에믈리 무어의 385m 철탑이 얼음 무게를 이기지 못하고 무너졌다.",
+      "significance": "영국 방송 인프라를 마비시킨 사고로, 이후 송신탑의 설계 기준과 얼음 하중 대비가 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Emley Moor transmitting station (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Emley_Moor_transmitting_station"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "emley-moor",
+      "1969",
+      "ice",
+      "broadcast",
+      "england"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Emley_Moor_Mast_Debris.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Emley_Moor_Mast_Debris.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Emley_Moor_Mast_Debris.jpg",
+      "title": "File:Emley Moor Mast Debris.jpg",
+      "dateLabel": "1969년",
+      "credit": "Gerald England / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1969년 3월 19일, 무너진 에믈리 무어 송신탑의 잔해",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 3월 19일, 영국 에믈리 무어의 385m 철탑이 얼음 무게를 이기지 못하고 무너졌다."
+  },
+  {
+    "id": "world-sydney-harbour-bridge-1932",
+    "slug": "sydney-harbour-bridge-1932",
+    "mmdd": "03-19",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 3월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시드니 하버 브리지 개통 — 만을 가로지른 아치",
+    "one_liner": "1932년 3월 19일, 호주 시드니만을 가로지르는 시드니 하버 브리지가 개통했습니다.",
+    "location": {
+      "name": "호주 시드니",
+      "country": "호주",
+      "lat": -33.85,
+      "lng": 151.21
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 21.1,
+      "temp_min_c": 19.0,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=-33.8500&longitude=151.2100&time_start=1932-03-19T00:00:00Z&time_end=1932-03-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 3월 19일, 호주 시드니만을 가로지르는 시드니 하버 브리지가 개통했다. 503m의 철제 아치교로, 대공황 시절 일자리를 만들며 8년 만에 완공됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 시드니 격자는 최저 19.0°C·최고 23.2°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1932년 3월 19일, 시드니만의 하늘을 가로지르는 거대한 철제 아치가 문을 열었다.",
+      "significance": "시드니의 상징이자 대공황기 공공사업의 대표 사례로, 호주 경기 회복에 기여했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sydney Harbour Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sydney",
+      "1932",
+      "bridge",
+      "australia",
+      "opening"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2114.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2114.jpg/1280px-Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2114.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Harbour_Bridge_--_2019_--_2114.jpg",
+      "title": "File:Sydney (AU), Harbour Bridge -- 2019 -- 2114.jpg",
+      "dateLabel": "2019-10-23 (확정)",
+      "credit": "Dietmar Rabich / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "시드니 하버 브리지 (2019년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1932년 3월 19일, 시드니만의 하늘을 가로지르는 거대한 철제 아치가 문을 열었다."
+  },
+  {
+    "id": "world-uss-franklin-1945",
+    "slug": "uss-franklin-1945",
+    "mmdd": "03-19",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 3월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "USS 프랭클린 피격 — 불바다가 된 항공모함",
+    "one_liner": "1945년 3월 19일, 일본 남쪽 해상의 미 항공모함 프랭클린호가 폭탄을 맞아 724명이 숨졌습니다.",
+    "location": {
+      "name": "일본 혼슈 남쪽 해상",
+      "country": "일본 앞바다",
+      "lat": 32.5,
+      "lng": 137.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.9,
+      "temp_min_c": 8.9,
+      "temp_max_c": 12.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 36.6,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.5000&longitude=137.0000&start_date=1945-03-19&end_date=1945-03-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 3월 19일, 일본 남쪽 해상에 있던 미 항공모함 프랭클린호가 급강하폭격기의 폭탄 2발을 맞아 큰 폭발이 일어났다. 승조원 724명이 숨졌지만 배는 기적적으로 살아남아 괌으로 돌아갔다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 혼슈 남쪽 해상 격자는 흐림(WMO 3)에 최저 8.9°C·최고 12.1°C(일평균 9.9°C)였고, 강수량 0.0mm, 최대 풍속 36.6km/h였습니다. 1945년 3월 19일, 일본 남쪽 바다 위에서 항공모함 프랭클린호가 폭탄을 맞고 불길에 휩싸였다.",
+      "significance": "미 해군 항공모함 역사상 가장 많은 인명을 앗아간 피격으로, 손상 통제와 함정 생존성 연구의 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Franklin (CV-13) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Franklin_(CV-13)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "uss-franklin",
+      "1945",
+      "wwii",
+      "carrier",
+      "pacific"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Attack_on_carrier_USS_Franklin_19_March_1945.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Attack_on_carrier_USS_Franklin_19_March_1945.jpg/1280px-Attack_on_carrier_USS_Franklin_19_March_1945.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Attack_on_carrier_USS_Franklin_19_March_1945.jpg",
+      "title": "File:Attack on carrier USS Franklin 19 March 1945.jpg",
+      "dateLabel": "1945-03-19 (확정)",
+      "credit": "Photographed by PHC Albert Bullock Uploaded by User:Dna-webmaster to Wikimedia Commons Originally uploaded by User:Stan Shebs to English Wik",
+      "license": "Public Domain",
+      "captionKo": "1945년 3월 19일, 폭탄을 맞고 불길에 휩싸인 USS 프랭클린호",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 3월 19일, 일본 남쪽 바다 위에서 항공모함 프랭클린호가 폭탄을 맞고 불길에 휩싸였다.",
+    "time_of_day": "morning"
+  }
+]
