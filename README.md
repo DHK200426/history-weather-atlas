@@ -7,6 +7,7 @@
 웹 프론트엔드와 수집 스크립트는 아직 없고, [docs/ROADMAP.md](./docs/ROADMAP.md)의 **M1**부터 이어서 만듭니다.
 
 시각 디자인 시스템은 [docs/DESIGN.md](./docs/DESIGN.md)에 고정되어 있습니다.
+사건 선정 기준(큐레이션 루브릭)은 [docs/CURATION.md](./docs/CURATION.md)에 정리되어 있습니다.
 
 ---
 
