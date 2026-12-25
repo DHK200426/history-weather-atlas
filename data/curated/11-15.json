@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-pohang-earthquake-2017",
+    "slug": "pohang-earthquake-2017",
+    "mmdd": "11-15",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 11월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "포항 지진 — 수능을 일주일 미룬 땅의 울림",
+    "one_liner": "2017년 11월 15일, 경북 포항에서 규모 5.4의 지진이 발생해 수능이 사상 처음으로 연기됐습니다.",
+    "location": {
+      "name": "경상북도 포항시 북구 흥해읍",
+      "country": "대한민국",
+      "lat": 36.12,
+      "lng": 129.37
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 6.6,
+      "temp_min_c": 2.8,
+      "temp_max_c": 10.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 27.1,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.1200&longitude=129.3700&start_date=2017-11-15&end_date=2017-11-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 11월 15일 오후 2시 29분경, 경상북도 포항시 북구 흥해읍 일대에서 규모 5.4의 지진이 발생했다. 기상청 계기 관측 이래 경주 지진에 이어 두 번째로 큰 지진이었고, 128명이 다치고 건물과 수험장이 파손됐다. 이틀 뒤 치러질 예정이던 대학수학능력시험이 사상 처음으로 일주일 연기됐고, 정부는 인근 지열발전 연구의 물 주입이 지진을 촉발했다고 결론지었다.",
+      "weather_context": "ERA5 재분석에서 이날 경상북도 포항시 북구 흥해읍 격자는 구름 조금(WMO 2)에 최저 2.8°C·최고 10.9°C(일평균 6.6°C)였고, 강수량 0.0mm, 최대 풍속 27.1km/h였습니다. 2017년 11월 15일, 포항 흥해의 하늘 아래 땅이 흔들리며 가을 수험생들의 일정을 멈춰 세웠다.",
+      "significance": "수능 연기라는 전례 없는 조치를 낳은 국내 관측 사상 두 번째 규모의 지진.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2017년 포항 지진 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2017%EB%85%84_%ED%8F%AC%ED%95%AD_%EC%A7%80%EC%A7%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2017",
+      "pohang",
+      "earthquake",
+      "csat"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/20171118_damaged_Hyundai_Grand_starex-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/20171118_damaged_Hyundai_Grand_starex-1.jpg/1280px-20171118_damaged_Hyundai_Grand_starex-1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20171118_damaged_Hyundai_Grand_starex-1.jpg",
+      "title": "File:20171118 damaged Hyundai Grand starex-1.jpg",
+      "dateLabel": "2017-11-18 (확정)",
+      "credit": "Sim1992 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2017년 11월 18일 포항 지진으로 파손된 차량",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 11월 15일, 포항 흥해의 하늘 아래 땅이 흔들리며 수능이 일주일 미뤄졌다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시 29분"
+  },
+  {
+    "id": "world-cyclone-sidr-2007",
+    "slug": "cyclone-sidr-2007",
+    "mmdd": "11-15",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 11월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 시드르 — 순다르반스를 덮친 5등급 폭풍",
+    "one_liner": "2007년 11월 15일, 사이클론 시드르가 방글라데시에 상륙해 3천 명 넘게 목숨을 잃고 순다르반스 맹그로브 숲을 파괴했습니다.",
+    "location": {
+      "name": "방글라데시 남서부 해안 (순다르반스)",
+      "country": "방글라데시",
+      "lat": 22.1,
+      "lng": 89.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 21.8,
+      "temp_min_c": 20.6,
+      "temp_max_c": 23.5,
+      "precip_mm": 91.5,
+      "wind_kmh_max": 44.2,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.1000&longitude=89.8000&start_date=2007-11-15&end_date=2007-11-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 11월 15일, 벵골만에서 최대 풍속 260km/h까지 강해진 사이클론 시드르가 방글라데시 남서부 해안에 상륙했다. 상륙 직전 대규모 대피가 이뤄졌지만 3,447명 이상이 목숨을 잃었고, 세계 최대 맹그로브 숲 순다르반스의 일부가 파괴됐다. 1970년 볼라 사이클론 이후 마련된 대피 체계가 피해를 줄였다는 평가를 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 방글라데시 남서부 해안 격자는 폭우(WMO 65)에 최저 20.6°C·최고 23.5°C(일평균 21.8°C)였고, 강수량 91.5mm, 최대 풍속 44.2km/h였습니다. 2007년 11월 15일, 사이클론 시드르가 방글라데시 남서부의 하늘을 덮치며 해일을 밀어냈다.",
+      "significance": "볼라 이후의 대피 체계가 인명 피해를 줄였다고 평가된 대형 사이클론.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cyclone Sidr (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cyclone_Sidr"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "bangladesh",
+      "2007",
+      "cyclone",
+      "sundarbans",
+      "storm-surge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sidr_2007-11-15_0650Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Sidr_2007-11-15_0650Z.jpg/1280px-Sidr_2007-11-15_0650Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sidr_2007-11-15_0650Z.jpg",
+      "title": "File:Sidr 2007-11-15 0650Z.jpg",
+      "dateLabel": "2007-11-15 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2007년 11월 15일 방글라데시에 상륙하는 사이클론 시드르 — NASA 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 11월 15일, 사이클론 시드르가 방글라데시 남서부의 하늘을 덮치며 해일을 밀어냈다."
+  },
+  {
+    "id": "world-buran-first-flight-1988",
+    "slug": "buran-first-flight-1988",
+    "mmdd": "11-15",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 11월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "부란 — 무인으로 날아올라 스스로 돌아온 우주왕복선",
+    "one_liner": "1988년 11월 15일, 소련의 우주왕복선 부란이 무인으로 첫 비행에 성공해 궤도를 돌고 자동 착륙했습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 3.0,
+      "temp_min_c": 0.4,
+      "temp_max_c": 8.0,
+      "precip_mm": 2.4,
+      "wind_kmh_max": 56.4,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1988-11-15&end_date=1988-11-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 11월 15일, 소련의 우주왕복선 부란(러시아어로 '눈보라')이 바이코누르에서 에네르기아 로켓에 실려 무인으로 발사됐다. 부란은 지구 궤도를 두 바퀴 돌고 3시간 만에 자동 조종으로 활주로에 착륙해, 무인 왕복 우주선의 첫 완전 자동 비행에 성공했다. 그러나 소련 해체 이후 프로그램은 중단됐고, 부란은 2002년 격납고 붕괴로 파괴됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 눈(WMO 73)에 최저 0.4°C·최고 8.0°C(일평균 3.0°C)였고, 강수량 2.4mm, 최대 풍속 56.4km/h였습니다. 1988년 11월 15일, 바이코누르의 흐린 하늘을 뚫고 부란이 무인으로 떠올랐다.",
+      "significance": "무인으로 발사·궤도 비행·자동 착륙을 모두 해낸 첫 우주왕복선.",
+      "sources": [
+        {
+          "title": "Wikipedia — Buran (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Buran_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "soviet-union",
+      "1988",
+      "space",
+      "buran",
+      "shuttle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Buran_on_An-225_%28Le_Bourget_1989%29_%28cropped%29.JPEG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Buran_on_An-225_%28Le_Bourget_1989%29_%28cropped%29.JPEG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Buran_on_An-225_(Le_Bourget_1989)_(cropped).JPEG",
+      "title": "File:Buran on An-225 (Le Bourget 1989) (cropped).JPEG",
+      "dateLabel": "1989-06-12 (확정)",
+      "credit": "MASTER SGT. DAVE CASEY / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1989년 르 부르제 에어쇼에서 An-225에 실려 전시된 소련 셔틀 부란 — 1988년 11월 15일 무인으로 비행했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1988년 11월 15일, 바이코누르의 하늘을 뚫고 부란이 무인으로 떠올라 스스로 돌아왔다."
+  }
+]

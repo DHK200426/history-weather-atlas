@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-dokdo-battle-1954",
+    "slug": "dokdo-battle-1954",
+    "mmdd": "11-21",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 11월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "독도 대첩 — 의용수비대가 지켜낸 동해의 섬",
+    "one_liner": "1954년 11월 21일, 독도의용수비대가 독도에 접근한 일본 해상보안청 순시선 3척과 항공기를 격퇴했습니다.",
+    "location": {
+      "name": "경상북도 울릉군 독도",
+      "country": "대한민국",
+      "lat": 37.242,
+      "lng": 131.868
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 13.1,
+      "temp_min_c": 12.7,
+      "temp_max_c": 13.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.8,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2420&longitude=131.8680&start_date=1954-11-21&end_date=1954-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1954년 11월 21일, 일본 해상보안청의 무장 순시선 3척과 항공기가 독도에 접근하며 상륙을 시도했다. 민간인 33명으로 이뤄진 독도의용수비대는 박격포 9발과 기관총, 소총으로 맞서 순시선 1척을 중파시키고 최소 16명의 사상자를 내며 퇴각시켰다. 이 전투는 '독도 대첩'으로 불리며 이후 일본의 독도 침범을 사실상 막아냈다.",
+      "weather_context": "ERA5 재분석에서 이날 경상북도 울릉군 독도 격자는 구름 조금(WMO 2)에 최저 12.7°C·최고 13.6°C(일평균 13.1°C)였고, 강수량 0.0mm, 최대 풍속 28.8km/h였습니다. 1954년 11월 21일, 독도 앞바다의 하늘 아래에서 의용수비대가 일본 순시선을 향해 포를 쐈다.",
+      "significance": "독도의용수비대가 일본 해상보안청을 격퇴하고 독도 수호를 굳힌 날.",
+      "sources": [
+        {
+          "title": "Wikipedia — 독도 대첩 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8F%85%EB%8F%84_%EB%8C%80%EC%B2%A9"
+        },
+        {
+          "title": "Wikipedia — 독도의용수비대 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8F%85%EB%8F%84%EC%9D%98%EC%9A%A9%EC%88%98%EB%B9%84%EB%8C%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1954",
+      "dokdo",
+      "volunteer-guard",
+      "maritime"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1954년 11월 21일, 독도 앞바다의 하늘 아래에서 의용수비대가 일본 순시선을 향해 포를 쐈다."
+  },
+  {
+    "id": "world-hmhs-britannic-1916",
+    "slug": "hmhs-britannic-1916",
+    "mmdd": "11-21",
+    "year": 1916,
+    "solar_year": 1916,
+    "display_date": "1916년 11월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브리타닉호 침몰 — 타이타닉의 자매선, 키아 해협에서",
+    "one_liner": "1916년 11월 21일, 병원선 브리타닉호가 에게해 키아 해협에서 기뢰에 닿아 55분 만에 침몰했습니다.",
+    "location": {
+      "name": "그리스 키아 해협 (케아섬 앞바다)",
+      "country": "그리스",
+      "lat": 37.7,
+      "lng": 24.28
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 18.8,
+      "temp_min_c": 18.6,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1916_TMIN_2m.nc?var=tmin&latitude=37.7000&longitude=24.2800&time_start=1916-11-21T00:00:00Z&time_end=1916-11-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1916년 11월 21일 오전, 1차 세계대전 당시 병원선으로 쓰이던 브리타닉호가 그리스 키아 해협에서 독일 해군의 기뢰에 닿았다. 타이타닉의 자매선인 이 배는 55분 만에 침몰했고, 1,066명 중 30명이 목숨을 잃었다. 브리타닉호는 제1차 세계대전에서 잃은 가장 큰 배로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 그리스 키아 해협 격자는 최저 18.6°C·최고 19.0°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1916년 11월 21일 오전, 에게해 키아 해협의 하늘 아래에서 기뢰가 브리타닉호의용골을 갈랐다.",
+      "significance": "제1차 세계대전 중 침몰한 최대 규모의 배로, 병원선 피격의 비극을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — HMHS Britannic (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/HMHS_Britannic"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "greece",
+      "1916",
+      "wwi",
+      "hospital-ship",
+      "britannic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/HMHS_Britannic.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/1280px-HMHS_Britannic.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMHS_Britannic.jpg",
+      "title": "File:HMHS Britannic.jpg",
+      "dateLabel": "1915~1916",
+      "credit": "Allan C. Green / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1차 세계대전 당시 병원선 HMHS 브리타닉 — 앨런 C. 그린 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1916년 11월 21일 오전, 키아 해협의 하늘 아래에서 기뢰에 닿은 브리타닉호가 55분 만에 가라앉았다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-euromaidan-2013",
+    "slug": "euromaidan-2013",
+    "mmdd": "11-21",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 11월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유로마이단 — 키이우 독립광장에 모인 사람들",
+    "one_liner": "2013년 11월 21일 밤, 우크라이나 정부의 EU 협정 중단에 반대하는 시위가 키이우 독립광장에서 시작됐습니다.",
+    "location": {
+      "name": "우크라이나 키이우 독립광장",
+      "country": "우크라이나",
+      "lat": 50.45,
+      "lng": 30.52
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 7.8,
+      "temp_min_c": 6.2,
+      "temp_max_c": 9.6,
+      "precip_mm": 1.9,
+      "wind_kmh_max": 19.7,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.4500&longitude=30.5200&start_date=2013-11-21&end_date=2013-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 11월 21일 밤, 빅토르 야누코비치 대통령이 EU 연합협정 서명을 갑자기 중단하자 키이우 독립광장(마이단)에 사람들이 모이기 시작했다. 시위는 겨울 내내 이어지며 수십만 명이 참여하는 '유로마이단' 운동으로 커졌고, 2014년 2월 정권 교체와 크림반도 사태, 우크라이나 동부 전쟁의기점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 우크라이나 키이우 독립광장 격자는 이슬비(WMO 51)에 최저 6.2°C·최고 9.6°C(일평균 7.8°C)였고, 강수량 1.9mm, 최대 풍속 19.7km/h였습니다. 2013년 11월 21일 밤, 키이우 독립광장의 차가운 하늘 아래에서 시민들이 모여들기 시작했다.",
+      "significance": "우크라이나의 2014년 정권 교체와 이후 전쟁의 출발점이 된 시민 운동.",
+      "sources": [
+        {
+          "title": "Wikipedia — Euromaidan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Euromaidan"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "ukraine",
+      "2013",
+      "kyiv",
+      "euromaidan",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Euromaidan_in_Kyiv_early_evening_2013-12-10_%28065%29.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Euromaidan_in_Kyiv_early_evening_2013-12-10_%28065%29.JPG/1280px-Euromaidan_in_Kyiv_early_evening_2013-12-10_%28065%29.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Euromaidan_in_Kyiv_early_evening_2013-12-10_(065).JPG",
+      "title": "File:Euromaidan in Kyiv early evening 2013-12-10 (065).JPG",
+      "dateLabel": "2013-12-09 (확정)",
+      "credit": "BaseSat / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2013년 12월 9일 해 질 무렵 키이우 독립광장의 유로마이단 시위대",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 11월 21일 밤, 키이우 독립광장의 차가운 하늘 아래에서 시민들이 모여들기 시작했다.",
+    "time_of_day": "night"
+  }
+]

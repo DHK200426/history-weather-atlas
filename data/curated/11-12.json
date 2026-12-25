@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-bhola-cyclone-1970",
+    "slug": "bhola-cyclone-1970",
+    "mmdd": "11-12",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 11월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "볼라 사이클론 — 기록상 가장 많은 목숨을 앗은 태풍",
+    "one_liner": "1970년 11월 12일, 볼라 사이클론이 동파키스탄 갠지스델타에 상륙해 30만 명 이상이 목숨을 잃었습니다.",
+    "location": {
+      "name": "동파키스탄(현 방글라데시) 볼라섬",
+      "country": "파키스탄",
+      "lat": 22.4,
+      "lng": 90.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.8,
+      "temp_min_c": 22.4,
+      "temp_max_c": 23.1,
+      "precip_mm": 58.3,
+      "wind_kmh_max": 28.2,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.4000&longitude=90.5000&start_date=1970-11-12&end_date=1970-11-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 11월 12일, 벵골만에서 북상한 볼라 사이클론이 동파키스탄 해안에 상륙해 갠지스델타의 저지대 섬들을 휩쓸었다. 시속 185km의 바람과 폭풍 해일이 마을과 농작물을 삼켰고, 사망자는 30만 명 이상으로 추정돼 기록상 가장 많은 목숨을 앗은 열대 사이클론이 됐다. 서파키스탄 정부의 늦은 구호는 동파키스탄의 분리 감정을 키워 방글라데시 독립 전쟁의 씨앗이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 동파키스탄 볼라섬 격자는 비(WMO 63)에 최저 22.4°C·최고 23.1°C(일평균 22.8°C)였고, 강수량 58.3mm, 최대 풍속 28.2km/h였습니다. 1970년 11월 12일, 볼라 사이클론이 갠지스델타의 하늘을 덮치며 폭풍 해일을 몰고 왔다.",
+      "significance": "기록상 최다 사망 열대 사이클론이자 방글라데시 독립의 정치적 계기.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1970 Bhola cyclone (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "bangladesh",
+      "1970",
+      "cyclone",
+      "storm-surge",
+      "bhola"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/November_1970_Bhola_Cyclone_Repair.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/November_1970_Bhola_Cyclone_Repair.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:November_1970_Bhola_Cyclone_Repair.jpg",
+      "title": "File:November 1970 Bhola Cyclone Repair.jpg",
+      "dateLabel": "1970-11-11 (확정)",
+      "credit": "Noaa / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1970년 11월 11일 벵골만에서 북상하는 볼라 사이클론 — NOAA 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 11월 12일, 볼라 사이클론이 갠지스델타의 하늘을 덮치며 폭풍 해일을 몰고 왔다."
+  },
+  {
+    "id": "world-philae-comet-landing-2014",
+    "slug": "philae-comet-landing-2014",
+    "mmdd": "11-12",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 11월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "필레 — 혜성 표면에 처음 내려앉은 탐사선",
+    "one_liner": "2014년 11월 12일, 유럽우주국의 탐사선 필레가 67P 혜성 표면에 인류 최초로 착륙했습니다.",
+    "location": {
+      "name": "독일 다름슈타트 ESA 유럽우주작전센터",
+      "country": "독일",
+      "lat": 49.87,
+      "lng": 8.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 7.0,
+      "temp_min_c": 5.5,
+      "temp_max_c": 9.0,
+      "precip_mm": 5.4,
+      "wind_kmh_max": 5.0,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.8700&longitude=8.6500&start_date=2014-11-12&end_date=2014-11-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 11월 12일, 유럽우주국의 로제타 호가 보낸 착륙선 필레가 67P/추류모프-게라시멘코 혜성의 표면에 내려앉았다. 10년 8개월의 여정 끝에 혜성 표면에 착륙한 첫 탐사선이 됐다. 작살이 발사되지 않아 두 번 튀어 올랐고, 그늘진 바위 옆에 멈춰 앉아 60시간 넘게 자료를 보내고 배터리가 소진됐다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 다름슈타트 ESA 유럽우주작전센터 격자는 이슬비(WMO 55)에 최저 5.5°C·최고 9.0°C(일평균 7.0°C)였고, 강수량 5.4mm, 최대 풍속 5.0km/h였습니다. 2014년 11월 12일, 태양계의 먼 하늘 아래 혜성 표면에 처음으로 탐사선이 내려앉았다.",
+      "significance": "인류 최초의 혜성 착륙으로, 태양계 초기 물질 연구의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Philae (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Philae_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "europe",
+      "2014",
+      "space",
+      "rosetta",
+      "comet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philae_above_the_comet%3F_%2816403050935%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philae_above_the_comet%3F_%2816403050935%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Philae_above_the_comet%3F_(16403050935).jpg",
+      "title": "File:Philae above the comet? (16403050935).jpg",
+      "dateLabel": "2014-11-12 (확정)",
+      "credit": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2014년 11월 12일 로제타의 OSIRIS 카메라가 찍은 67P 혜성과 하강 중인 필레(화살표) — ESA",
+      "verified": true
+    },
+    "whyThisDaySky": "2014년 11월 12일, 태양계의 먼 하늘 아래 혜성 표면에 처음으로 탐사선이 내려앉았다."
+  },
+  {
+    "id": "world-scott-body-found-1912",
+    "slug": "scott-body-found-1912",
+    "mmdd": "11-12",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 11월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스콧의 텐트 — 남극 빙붕에서 발견된 마지막 편지",
+    "one_liner": "1912년 11월 12일, 남극 탐험대 수색대가 로스 빙붕에서 스콧 일행의 얼어붙은 시신과 일기를 발견했습니다.",
+    "location": {
+      "name": "남극 로스 빙붕 (원투원 디포 근처)",
+      "country": "남극",
+      "lat": -79.68,
+      "lng": 169.37
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -16.4,
+      "temp_min_c": -19.1,
+      "temp_max_c": -13.6,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 3.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 3.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1912_TMIN_2m.nc?var=tmin&latitude=-79.6800&longitude=169.3700&time_start=1912-11-12T00:00:00Z&time_end=1912-11-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1912년 11월 12일, 남극 탐험대 수색대는 로스 빙붕에서 로버트 팰컨 스콧과 윌슨, 바워스의 시신이 든 텐트를 발견했다. 스콧은 같은 해 1월 17일 남극점에 올랐으나 아문센에게 선수를 빼앗겼고, 귀환길에서 영하의 한파와 폭풍으로 일행 다섯 명이 모두 목숨을 잃었다. 텐트에는 3월 29일까지 쓴 일기와 편지들이 남아 있었다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 로스 빙붕 격자는 최저 -19.1°C·최고 -13.6°C, 강수량 0.4mm의 쌀쌀함 날씨로 재분석됩니다. 1912년 11월 12일, 남극 빙붕 위 하늘 아래 눈에 덮인 텐트가 발견됐다.",
+      "significance": "남극 탐험의 영웅적 비극으로, 극지 탐험의 위험과 희생을 세상에 알린 날.",
+      "sources": [
+        {
+          "title": "Wikipedia — Robert Falcon Scott (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "1912",
+      "scott",
+      "polar",
+      "expedition"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Robert_F._Scott_at_Polheim.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Robert_F._Scott_at_Polheim.JPG/1280px-Robert_F._Scott_at_Polheim.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Robert_F._Scott_at_Polheim.JPG",
+      "title": "File:Robert F. Scott at Polheim.JPG",
+      "dateLabel": "1912-01-18 (확정)",
+      "credit": "Lawrence Oates / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1912년 1월 18일 남극점의 스콧 일행 — 이들은 귀환길에 모두 숨졌고 그해 11월 12일 텐트가 발견됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "1912년 11월 12일, 남극 빙붕 위 하늘 아래 눈에 덮인 텐트가 발견됐다."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-artemis-1-2022",
+    "slug": "artemis-1-2022",
+    "mmdd": "11-16",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 11월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아르테미스 1호 — 반세기 만에 달로 향한 새 로켓",
+    "one_liner": "2022년 11월 16일, NASA의 아르테미스 1호가 케네디 우주센터에서 새 우주발사체 SLS의 첫 비행에 올랐습니다.",
+    "location": {
+      "name": "미국 플로리다 케네디 우주센터 39B 발사대",
+      "country": "미국",
+      "lat": 28.627,
+      "lng": -80.621
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.8,
+      "temp_min_c": 20.2,
+      "temp_max_c": 25.2,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 19.6,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6270&longitude=-80.6210&start_date=2022-11-16&end_date=2022-11-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 11월 16일 오전 1시 47분(EST), NASA의 아르테미스 1호가 플로리다 케네디 우주센터 39B 발사대에서 우주발사체 SLS의 첫 비행에 올랐다. 아폴로 이후 반세기 만의 달 유인 탐사 프로그램의 첫 임무로, 오리온 우주선은 무인으로 달 궤도를 돌고 12월 11일 귀환했다. 발사는 엔진 센서와 수소 누출 등 여러 차례 연기 끝에 이뤄졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다 케네디 우주센터 39B 발사대 격자는 이슬비(WMO 51)에 최저 20.2°C·최고 25.2°C(일평균 22.8°C)였고, 강수량 1.5mm, 최대 풍속 19.6km/h였습니다. 2022년 11월 16일 이른 아침, 케네디 우주센터의 밤하늘을 아르테미스 1호가 솟구쳤다.",
+      "significance": "아폴로 이후 반세기 만에 달을 향한 NASA의 새 유인 탐사 프로그램의 첫 비행.",
+      "sources": [
+        {
+          "title": "Wikipedia — Artemis I (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Artemis_I"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "2022",
+      "artemis",
+      "sls",
+      "moon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Artemis_I_Launch_%28NHQ202211160017%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Artemis_I_Launch_%28NHQ202211160017%29.jpg/1280px-Artemis_I_Launch_%28NHQ202211160017%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_(NHQ202211160017).jpg",
+      "title": "File:Artemis I Launch (NHQ202211160017).jpg",
+      "dateLabel": "2022-11-16 (확정)",
+      "credit": "Joel Kowsky / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2022년 11월 16일 케네디 우주센터에서 발사되는 아르테미스 1호 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "2022년 11월 16일 이른 아침, 케네디 우주센터의 밤하늘을 아르테미스 1호가 솟구쳤다.",
+    "time_of_day": "dawn",
+    "local_time_label": "오전 1시 47분 (EST)"
+  },
+  {
+    "id": "world-battle-of-lutzen-1632",
+    "slug": "battle-of-lutzen-1632",
+    "mmdd": "11-16",
+    "year": 1632,
+    "solar_year": 1632,
+    "display_date": "1632년 11월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뤼첸 전투 — 아침 안개가 늦춘 공격, 그리고 구스타브의 죽음",
+    "one_liner": "1632년 11월 16일, 아침 안개가 스웨덴군의 공격을 늦춘 가운데 뤼첸에서 구스타브 아돌프가 전사했습니다.",
+    "location": {
+      "name": "독일 작센 뤼첸",
+      "country": "신성 로마 제국",
+      "lat": 51.26,
+      "lng": 12.14
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "fog",
+      "label": "아침 안개",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1632년 11월 16일 뤼첸의 아침 안개는 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The Swedish advance was hampered first by morning mist, then having to cross the Flossgraben canal",
+      "hanja_seal": "霧",
+      "source_name": "Wikipedia — Battle of Lützen (1632)",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)"
+    },
+    "editorial": {
+      "summary": "1632년 11월 16일, 30년 전쟁의 신학전투이자 뤼첸 전투에서 구스타브 아돌프의 스웨덴군이 발렌슈타인의 황제군과 맞붙었다. 아침 안개로 스웨덴군의 공격이 늦어져 정오 무렵에야 시작됐고, 스웨덴군은 간신히 승리를 거뒀지만 구스타브 아돌프가 직접 전사했다. 이 승리로 스웨덴은 독일 개신교 진영의 주도권을 이어갔지만, 구스타브의 죽음은 전쟁의 판도를 바꿔 놓았다.",
+      "weather_context": "1632년 11월 16일, 뤼첸의 아침 안개가 스웨덴군의 공격을 늦추며 전투의 운명을 흔들었다.",
+      "significance": "30년 전쟁의 최대 격전이자 스웨덴 왕 구스타브 아돌프가 전사한 날.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Lützen (1632) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "germany",
+      "1632",
+      "thirty-years-war",
+      "gustavus-adolphus",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1632년 11월 16일, 뤼첸을 덮은 아침 안개가 스웨덴군의 공격을 막아서며 하루의 전황을 늦췄다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-arecibo-message-1974",
+    "slug": "arecibo-message-1974",
+    "mmdd": "11-16",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 11월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아레시보 메시지 — 25,000광년 밖으로 보낸 지구의 편지",
+    "one_liner": "1974년 11월 16일, 푸에르토리코 아레시보 전파망원경이 인류의 정보를 담은 전파 메시지를 우주로 보냈습니다.",
+    "location": {
+      "name": "푸에르토리코 아레시보 천문대",
+      "country": "푸에르토리코",
+      "lat": 18.344,
+      "lng": -66.752
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.4,
+      "temp_min_c": 21.8,
+      "temp_max_c": 26.6,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 16.7,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.3440&longitude=-66.7520&start_date=1974-11-16&end_date=1974-11-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 11월 16일, 푸에르토리코 아레시보 천문대의 305m 전파망원경이 개조 기념식에서 우주로 전파 메시지를 쏘아 보냈다. 메시지에는 1~10의 숫자, DNA 구조, 사람의 모습, 태양계와 망원경 등이 담겼고, 지구에서 약 2만 5천 광년 떨어진 구상성단 M13을 향했다. 외계 문명과의 대화라기보다 인류의 기술을 보여주는 실험이었고, 메시지는 단 한 번 발사됐다.",
+      "weather_context": "ERA5 재분석에서 이날 푸에르토리코 아레시보 천문대 격자는 이슬비(WMO 51)에 최저 21.8°C·최고 26.6°C(일평균 23.4°C)였고, 강수량 0.9mm, 최대 풍속 16.7km/h였습니다. 1974년 11월 16일, 아레시보의 거대 안테나가 25,000광년 밖 별무리를 향해 전파의 편지를 보냈다.",
+      "significance": "인류가 우주로 보낸 대표적인 소식으로, 전파 천문학의 상징이 된 사건.",
+      "sources": [
+        {
+          "title": "Wikipedia — Arecibo message (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Arecibo_message"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "puerto-rico",
+      "1974",
+      "arecibo",
+      "seti",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Arecibo_message_monochrome_transparent.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Arecibo_message_monochrome_transparent.png/1280px-Arecibo_message_monochrome_transparent.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Arecibo_message_monochrome_transparent.png",
+      "title": "File:Arecibo message monochrome transparent.png",
+      "dateLabel": "2021 (도해)",
+      "credit": "Pablo Carlos Budassi / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1974년 11월 16일 아레시보 전파망원경이 우주로 보낸 메시지를 도해로 옮긴 그림 — 1,679비트",
+      "verified": true
+    },
+    "whyThisDaySky": "1974년 11월 16일, 아레시보의 하늘 아래 거대 안테나가 25,000광년 밖으로 전파 메시지를 쏘아 보냈다."
+  }
+]

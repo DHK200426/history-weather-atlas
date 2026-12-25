@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-battle-of-quiberon-bay-1759",
+    "slug": "battle-of-quiberon-bay-1759",
+    "mmdd": "11-20",
+    "year": 1759,
+    "solar_year": 1759,
+    "display_date": "1759년 11월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "키브롱 만 해전 — 폭풍 속에서 벌어진 영국 해군의 대승",
+    "one_liner": "1759년 11월 20일, 거센 서풍이 부는 키브롱 만에서 영국 함대가 프랑스 함대를 격파했습니다.",
+    "location": {
+      "name": "프랑스 브르타뉴 키브롱 만",
+      "country": "프랑스",
+      "lat": 47.52,
+      "lng": -3.0
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "거센 서북서풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1759년 11월 20일 키브롱 만의 바람 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "De Brienne was faced with a choice, to fight in his current disadvantageous position in high seas and a \"very violent\" WNW wind, or take up a defensive position in Quiberon Bay",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Battle of Quiberon Bay",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Quiberon_Bay"
+    },
+    "editorial": {
+      "summary": "1759년 11월 20일, 에드워드 호크 제독의 영국 함대가 브르타뉴 키브롱 만에서 프랑스 함대를 공격했다. 높은 파도와 거센 서북서풍이 몰아치는 가운데 영국 함대는 암초투성이의 만 안으로 추격해 들어갔고, 프랑스 함선들은 침몰·좌초하거나 도망쳤다. 이 승리로 프랑스의 영국 침공 계획이 무산되며 영국 해군의 우위가 굳어졌다.",
+      "weather_context": "1759년 11월 20일, 거센 서북서풍과 높은 파도가 부는 키브롱 만에서 두 함대가 맞붙었다.",
+      "significance": "프랑스의 영국 침공 계획을 무산시킨 7년 전쟁 최대의 해전.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Quiberon Bay (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Quiberon_Bay"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1759",
+      "seven-years-war",
+      "naval",
+      "quiberon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1759년 11월 20일, 거센 서북서풍이 부는 키브롱 만의 하늘 아래에서 영국 함대가 프랑스 함대를 꺾었다."
+  },
+  {
+    "id": "world-zarya-iss-module-1998",
+    "slug": "zarya-iss-module-1998",
+    "mmdd": "11-20",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 11월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자랴 — 국제우주정거장의 첫 모듈이 궤도에 오르다",
+    "one_liner": "1998년 11월 20일, 국제우주정거장의 첫 모듈 자랴가 바이코누르에서 발사됐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "카자흐스탄",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 3.0,
+      "temp_min_c": -2.5,
+      "temp_max_c": 6.0,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 29.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1998-11-20&end_date=1998-11-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 11월 20일, 국제우주정거장(ISS)의 첫 모듈 자랴가 카자흐스탄 바이코누르에서 프로톤-K 로켓에 실려 발사됐다. 러시아어로 '새벽'을 뜻하는 자랴는 ISS의 전원과 추진을 담당하는 기초 블록이었다. 이 모듈에 미국의 유니티 모듈이 결합하면서 ISS 건설이 시작됐고, 2000년 11월 첫 상주 승무원이 들어갔다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 이슬비(WMO 51)에 최저 -2.5°C·최고 6.0°C(일평균 3.0°C)였고, 강수량 0.8mm, 최대 풍속 29.0km/h였습니다. 1998년 11월 20일, 바이코누르의 하늘을 뚫고 국제우주정거장의 첫 모듈 자랴가 궤도로 올랐다.",
+      "significance": "국제우주정거장 건설의 출발점이 된 첫 모듈.",
+      "sources": [
+        {
+          "title": "Wikipedia — Zarya (ISS module) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Zarya_(ISS_module)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "iss",
+      "1998",
+      "space",
+      "zarya",
+      "baikonur"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Rendezvous_with_Zarya_-_GPN-2000-001043.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Rendezvous_with_Zarya_-_GPN-2000-001043.jpg/1280px-Rendezvous_with_Zarya_-_GPN-2000-001043.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rendezvous_with_Zarya_-_GPN-2000-001043.jpg",
+      "title": "File:Rendezvous with Zarya - GPN-2000-001043.jpg",
+      "dateLabel": "1998-12-06 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1998년 12월 6일 STS-88의 우주왕복선 엔데버가 접근하는 자랴 모듈 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "1998년 11월 20일, 바이코누르의 하늘을 뚫고 국제우주정거장의 첫 모듈 자랴가 궤도로 올랐다."
+  },
+  {
+    "id": "world-essex-whaleship-1820",
+    "slug": "essex-whaleship-1820",
+    "mmdd": "11-20",
+    "year": 1820,
+    "solar_year": 1820,
+    "display_date": "1820년 11월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에섹스호 — 향유고래가 들이받은 포경선",
+    "one_liner": "1820년 11월 20일, 남태평양에서 향유고래가 포경선 에섹스호를 들이받아 침몰시켰습니다.",
+    "location": {
+      "name": "남태평양 (적도 남쪽 2,000해리)",
+      "country": "미국",
+      "lat": -0.68,
+      "lng": -118.0
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "남태평양의 바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1820년 11월 남태평양의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "On November 20, 1820, while at sea in the southern Pacific Ocean under the command of Captain George Pollard Jr., the ship was attacked and sunk by a sperm whale.",
+      "hanja_seal": "鯨",
+      "source_name": "Wikipedia — Essex (whaleship)",
+      "source_url": "https://en.wikipedia.org/wiki/Essex_(whaleship)"
+    },
+    "editorial": {
+      "summary": "1820년 11월 20일, 낸터킷의 포경선 에섹스호가 남태평양에서 거대한 향유고래의 공격을 받아 침몰했다. 선원 21명은 작은 보트로 탈출해 90일 넘게 표류했고, 8명만 살아남았다. 이 비극의 이야기는 허먼 멜빌에게 전해져 소설 『모비 딕』의 바탕이 됐다.",
+      "weather_context": "1820년 11월 20일, 남태평양 한가운데 하늘 아래에서 향유고래가 포경선 에섹스호를 들이받았다.",
+      "significance": "소설 『모비 딕』의 실제 모델이 된 포경선 침몰 사건.",
+      "sources": [
+        {
+          "title": "Wikipedia — Essex (whaleship) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Essex_(whaleship)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "pacific",
+      "1820",
+      "whaling",
+      "essex",
+      "moby-dick"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1820년 11월 20일, 남태평양 한가운데 하늘 아래에서 향유고래가 포경선 에섹스호를 들이받았다."
+  }
+]

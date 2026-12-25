@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-chongchon-river-battle-1950",
+    "slug": "chongchon-river-battle-1950",
+    "mmdd": "11-25",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 11월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "청천강 전투 — 중국군 총반격이 시작된 밤",
+    "one_liner": "1950년 11월 25일, 중국인민지원군이 청천강 계곡을 따라 대규모 반격을 개시해 유엔군을 남쪽으로 밀어냈습니다.",
+    "location": {
+      "name": "평안북도 정주·영원 청천강 계곡",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.66,
+      "lng": 125.59
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -5.7,
+      "temp_min_c": -7.9,
+      "temp_max_c": -2.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.2,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6600&longitude=125.5900&start_date=1950-11-25&end_date=1950-11-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 11월 25일, 중국인민지원군 제13군이 청천강 계곡을 따라 대규모 반격을 시작해 유엔군 제8군의 우익을 무너뜨렸다. 중국군은 11월 26일부터 12월 2일까지 청천강 일대에서 공세를 이어갔고, 유엔군은 포위를 피해 남쪽으로 후퇴해야 했다. 이 반격으로 한국전쟁은 다시 중국군 개입 단계로 들어섰고, 평양 수복 이후의 북진은 멈췄다.",
+      "weather_context": "ERA5 재분석에서 이날 평안북도 정주·영원 청천강 계곡 격자는 맑음(WMO 0)에 최저 -7.9°C·최고 -2.5°C(일평균 -5.7°C)였고, 강수량 0.0mm, 최대 풍속 19.2km/h였습니다. 1950년 11월 25일, 청천강 계곡을 덮은 겨울 하늘 아래에서 중국군의 총반격이 시작됐다.",
+      "significance": "한국전쟁에서 중국군 개입이 판세를 뒤집은 제2차 전역의 시작.",
+      "sources": [
+        {
+          "title": "Wikipedia — 청천강 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EC%B2%9C%EA%B0%95_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "chongchon",
+      "chinese-offensive"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fighting_with_the_2nd_Infantry_Division_north_of_the_Chongchon_River%2C_Sergeant_First_Class_Major_Cleveland%2C_weapons..._-_NARA_-_531389.tif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fighting_with_the_2nd_Infantry_Division_north_of_the_Chongchon_River%2C_Sergeant_First_Class_Major_Cleveland%2C_weapons..._-_NARA_-_531389.tif/1280px-Fighting_with_the_2nd_Infantry_Division_north_of_the_Chongchon_River%2C_Sergeant_First_Class_Major_Cleveland%2C_weapons..._-_NARA_-_531389.tif",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fighting_with_the_2nd_Infantry_Division_north_of_the_Chongchon_River,_Sergeant_First_Class_Major_Cleveland,_weapons..._-_NARA_-_531389.tif",
+      "title": "File:Fighting with the 2nd Infantry Division north of the Chongchon River, Sergeant First Class Major Cleveland, weapons... - NARA - 531389.tif",
+      "dateLabel": "1950-11-20 (확정)",
+      "credit": "Unknown author or not provided / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 11월 청천강 북쪽에서 중공군과 교전 중인 미 제2사단 병사들 — 미 국립문서기록관리청",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 11월 25일, 청천강 계곡을 덮은 겨울 하늘 아래에서 중국군의 총반격이 시작됐다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-great-appalachian-storm-1950",
+    "slug": "great-appalachian-storm-1950",
+    "mmdd": "11-25",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 11월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1950년 애팔래치아 대폭풍 — 산맥을 가른 눈과 바람",
+    "one_liner": "1950년 11월 25일, 미국 동부를 덮친 대폭풍이 22개 주에서 383명의 목숨을 앗아갔습니다.",
+    "location": {
+      "name": "미국 애팔래치아 산맥 일대",
+      "country": "미국",
+      "lat": 40.44,
+      "lng": -80.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -7.8,
+      "temp_min_c": -11.8,
+      "temp_max_c": -3.6,
+      "precip_mm": 44.0,
+      "wind_kmh_max": 21.3,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4400&longitude=-80.0000&start_date=1950-11-25&end_date=1950-11-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 11월 24~30일 미국 동부를 휩쓴 애팔래치아 대폭풍은 거대한 온대 저기압이었다. 애팔래치아 서쪽에는 눈보라가, 동쪽에는 허리케인급 강풍과 폭우가 쏟아졌으며 뉴햄프셔 콩코드에서는 시속 180km, 뉴잉글랜드 고지에서는 260km의 바람이 불었다. 22개 주에서 383명이 목숨을 잃고 100만 가구가 정전됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 애팔래치아 산맥 일대 격자는 눈(WMO 75)에 최저 -11.8°C·최고 -3.6°C(일평균 -7.8°C)였고, 강수량 44.0mm, 최대 풍속 21.3km/h였습니다. 1950년 11월 25일, 애팔래치아 산맥의 하늘을 뒤덮은 대폭풍이 눈보라와 허리케인급 바람을 몰고 왔다.",
+      "significance": "미국 기상사에 남은 대형 온대 저기압으로, 산맥 양쪽의 날씨가 극단적으로 갈렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Appalachian Storm of 1950 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Appalachian_Storm_of_1950"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "usa",
+      "1950",
+      "storm",
+      "blizzard",
+      "appalachian"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 11월 25일, 애팔래치아 산맥의 하늘을 뒤덮은 대폭풍이 눈보라와 허리케인급 바람을 몰고 왔다."
+  },
+  {
+    "id": "world-white-ship-disaster-1120",
+    "slug": "white-ship-disaster-1120",
+    "mmdd": "11-25",
+    "year": 1120,
+    "solar_year": 1120,
+    "display_date": "1120년 11월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "화이트십 — 잉글랜드 왕위 계승자가 사라진 밤바다",
+    "one_liner": "1120년 11월 25일, 영국 왕세자 윌리엄이 탄 화이트십이 노르망디 앞바다에서 침몰해 300명 중 한 명만 살아남았습니다.",
+    "location": {
+      "name": "프랑스 노르망디 바르플뢰르 앞바다",
+      "country": "잉글랜드 왕국",
+      "lat": 49.67,
+      "lng": -1.25
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "11월의 영국 해협",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1120년 11월 영국 해협의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "Out of approximately 300 people aboard, only one – a butcher from Rouen – survived.",
+      "hanja_seal": "船",
+      "source_name": "Wikipedia — White Ship disaster",
+      "source_url": "https://en.wikipedia.org/wiki/White_Ship_disaster"
+    },
+    "editorial": {
+      "summary": "1120년 11월 25일 밤, 앙리 1세의 왕세자 윌리엄 아들린을 태운 화이트십이 노르망디의 바르플뢰르를 떠나 잉글랜드로 향하다 암초에 부딪혀 침몰했다. 배에는 귀족과 궁정 사람들 약 300명이 탔지만 유일하게 살아남은 사람은 루앙 출신의 백정이었다. 왕세자의 죽음으로 잉글랜드의 왕위 계승이 불투명해져 이후 왕위 다툼과 내전의 씨앗이 됐다.",
+      "weather_context": "1120년 11월 25일 밤, 영국 해협의 어두운 하늘 아래에서 왕세자를 태운 화이트십이 암초에 부딪혔다.",
+      "significance": "왕세자 윌리엄의 죽음으로 잉글랜드 왕위 계승 위기와 내전의 길을 연 해난.",
+      "sources": [
+        {
+          "title": "Wikipedia — White Ship disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/White_Ship_disaster"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "england",
+      "1120",
+      "shipwreck",
+      "normandy",
+      "succession"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1120년 11월 25일 밤, 영국 해협의 어두운 하늘 아래에서 왕세자를 태운 화이트십이 암초에 부딪혀 가라앉았다.",
+    "time_of_day": "night"
+  }
+]

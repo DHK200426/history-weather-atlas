@@ -1,0 +1,216 @@
+[
+  {
+    "id": "kr-naju-tenant-struggle-1925",
+    "slug": "naju-tenant-struggle-1925",
+    "mmdd": "11-26",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 11월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "나주 소작인 항쟁 — 1만 명이 무장경찰과 맞서다",
+    "one_liner": "1925년 11월 26일, 전남 나주에서 동양척식회사 소작인 1만여 명이 소작료 불납을 결의하고 무장경찰과 충돌했습니다.",
+    "location": {
+      "name": "전라남도 나주",
+      "country": "일제강점기 조선",
+      "lat": 35.02,
+      "lng": 126.71
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.8,
+      "temp_min_c": 9.6,
+      "temp_max_c": 12.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=35.0200&longitude=126.7100&time_start=1925-11-26T00:00:00Z&time_end=1925-11-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 11월 26일, 전라남도 나주의 동양척식주식회사 소작인 1만여 명이 소작료 불납을 결의한 뒤 무장경찰대와 충돌했다. 소작인들은 땅을 빼앗긴 데 반발해 무상 반환과 소작료 인하를 요구했고, 이 항쟁은 1920년대 전국 소작쟁의의 대표적 사례로 남았다. 앞서 11월 19일 도초면 소작쟁의가 폭동으로 번지는 등 전남 일대의 소작인 운동이 거세게 일었다.",
+      "weather_context": "20CRv3 재분석에서 이날 전라남도 나주 격자는 최저 9.6°C·최고 12.1°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1925년 11월 26일, 나주 들판의 하늘 아래에서 소작인 1만여 명이 소작료 불납을 외치며 경찰과 맞섰다.",
+      "significance": "일제하 동양척식회사에 맞선 1920년대 대표적 소작인 항쟁.",
+      "sources": [
+        {
+          "title": "한국사데이터베이스 — 한민족독립운동사 (1925년 11월 26일)",
+          "url": "https://db.history.go.kr/id/hdsr_013_0630"
+        },
+        {
+          "title": "위키백과 — 1925년 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1925%EB%85%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1925",
+      "naju",
+      "tenant-farmers",
+      "dongyang-cheoksik"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1925년 11월 26일, 나주 들판의 하늘 아래에서 소작인 1만여 명이 소작료 불납을 외치며 경찰과 맞섰다."
+  },
+  {
+    "id": "world-curiosity-launch-2011",
+    "slug": "curiosity-launch-2011",
+    "mmdd": "11-26",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 11월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "큐리오시티 — 화성의 생명 흔적을 찾아 떠나다",
+    "one_liner": "2011년 11월 26일, NASA의 핵원소 화성 탐사차 큐리오시티를 실은 마스 사이언스 래버러토리가 케이프커내버럴을 떠났습니다.",
+    "location": {
+      "name": "미국 플로리다 케이프커내버럴 공군기지",
+      "country": "미국",
+      "lat": 28.48,
+      "lng": -80.56
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 23.1,
+      "temp_min_c": 22.5,
+      "temp_max_c": 23.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.2,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4800&longitude=-80.5600&start_date=2011-11-26&end_date=2011-11-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 11월 26일, NASA의 마스 사이언스 래버러토리(MSL)가 플로리다 케이프커내버럴 공군기지에서 아틀라스 V 로켓에 실려 발사됐다. 소형 핵전원으로 움직이는 탐사차 큐리오시티는 2012년 8월 6일 화성 게일 크레이터에 착륙해 암석과 토양을 분석하고 화성의 생명 가능성을 탐구했다. 임무는 원래 1년 남짓이었지만 10년 넘게 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다 케이프커내버럴 공군기지 격자는 구름 조금(WMO 2)에 최저 22.5°C·최고 23.9°C(일평균 23.1°C)였고, 강수량 0.0mm, 최대 풍속 26.2km/h였습니다. 2011년 11월 26일, 케이프커내버럴의 하늘을 뚫고 큐리오시티를 실은 로켓이 화성으로 향했다.",
+      "significance": "화성의 고대 환경과 생명 가능성을 밝힌 대표적 탐사차 임무.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars Science Laboratory (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_Science_Laboratory"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2011",
+      "space",
+      "mars",
+      "curiosity"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Mars_%27Curiosity%27_Rover%2C_Spacecraft_Assembly_Facility%2C_Pasadena%2C_California_%282011%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Mars_%27Curiosity%27_Rover%2C_Spacecraft_Assembly_Facility%2C_Pasadena%2C_California_%282011%29.jpg/1280px-Mars_%27Curiosity%27_Rover%2C_Spacecraft_Assembly_Facility%2C_Pasadena%2C_California_%282011%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mars_%27Curiosity%27_Rover,_Spacecraft_Assembly_Facility,_Pasadena,_California_(2011).jpg",
+      "title": "File:Mars 'Curiosity' Rover, Spacecraft Assembly Facility, Pasadena, California (2011).jpg",
+      "dateLabel": "2011-05-26 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2011년 5월 패서디나 조립 시설의 큐리오시티 — 그해 11월 26일 발사됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 11월 26일, 케이프커내버럴의 하늘을 뚫고 큐리오시티를 실은 로켓이 화성으로 향했다."
+  },
+  {
+    "id": "world-basse-terre-rain-record-1970",
+    "slug": "basse-terre-rain-record-1970",
+    "mmdd": "11-26",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 11월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1분에 38mm — 과들루프에 기록된 세계 최대 강우",
+    "one_liner": "1970년 11월 26일, 카리브해 과들루프의 바로에서 1분 동안 38mm의 비가 내린 기록이 관측됐습니다.",
+    "location": {
+      "name": "카리브해 과들루프 바스테르 (바로)",
+      "country": "프랑스령 과들루프",
+      "lat": 16.25,
+      "lng": -61.45
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.4,
+      "temp_min_c": 24.1,
+      "temp_max_c": 26.9,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.2500&longitude=-61.4500&start_date=1970-11-26&end_date=1970-11-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 11월 26일, 카리브해 과들루프의 바스테르 부근 바로(Barot)에서 1분 동안 38mm의 비가 내린 것으로 기록됐다. 이는 미국 국립기상청 기상개발연구소(HDSC)의 세계 기록 목록에 오른 1분 최대 강우량이다. 다만 관측 신뢰도 논란 때문에 세계기상기구(WMO)가 공식 인정한 1분 기록은 1956년 미국 메릴랜드주 유니언빌의 31.2mm로 남아 있다.",
+      "weather_context": "ERA5 재분석에서 이날 카리브해 과들루프 바스테르 격자는 이슬비(WMO 51)에 최저 24.1°C·최고 26.9°C(일평균 25.4°C)였고, 강수량 0.7mm, 최대 풍속 14.8km/h였습니다. 1970년 11월 26일, 과들루프 바로의 하늘에서 1분 만에 38mm의 폭우가 쏟아졌다.",
+      "significance": "1분 최대 강우 세계 기록으로 남은 값으로, 극단적 집중호우의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "NOAA HDSC — World Record Point Precipitation Measurements",
+          "url": "https://www.weather.gov/owp/hdsc_world_record"
+        },
+        {
+          "title": "Wikipedia — Basse-Terre (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Basse-Terre"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "guadeloupe",
+      "1970",
+      "rainfall-record",
+      "weather-record",
+      "caribbean"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1970년 11월 26일, 과들루프 바로의 하늘에서 1분 만에 38mm의 폭우가 쏟아졌다."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "kr-jeon-tae-il-1970",
+    "slug": "jeon-tae-il-1970",
+    "mmdd": "11-13",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 11월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "전태일의 분신 — 평화시장 앞의 외침",
+    "one_liner": "1970년 11월 13일, 청계천 평화시장의 재단사 전태일이 근로기준법을 불태우고 분신해 세상을 떠났습니다.",
+    "location": {
+      "name": "서울 청계천 평화시장 입구",
+      "country": "대한민국",
+      "lat": 37.569,
+      "lng": 126.997
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 10.7,
+      "temp_min_c": 4.9,
+      "temp_max_c": 15.2,
+      "precip_mm": 8.2,
+      "wind_kmh_max": 21.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5690&longitude=126.9970&start_date=1970-11-13&end_date=1970-11-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 11월 13일, 청계천 평화시장의 재단사 전태일이 '근로기준법을 준수하라'고 외치며 근로기준법 책을 불태우고 몸에 불을 붙였다. 그는 평화시장의 열악한 노동 현실을 고발했지만 제대로 치료받지 못한 채 그날 밤 스물두 살에 숨졌다. 그의 죽음은 청계피복노동조합 결성(11월 27일)으로 이어졌고, 전태일은 한국 노동운동의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 청계천 평화시장 입구 격자는 비(WMO 61)에 최저 4.9°C·최고 15.2°C(일평균 10.7°C)였고, 강수량 8.2mm, 최대 풍속 21.6km/h였습니다. 1970년 11월 13일, 청계천 평화시장 입구의 하늘 아래에서 전태일이 몸에 불을 붙이며 외쳤다.",
+      "significance": "한국 노동운동의 출발점으로 기억되는 분신 항의.",
+      "sources": [
+        {
+          "title": "Wikipedia — 전태일 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%ED%83%9C%EC%9D%BC"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1970",
+      "labor",
+      "jeon-tae-il",
+      "cheonggyecheon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg/1280px-%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg",
+      "title": "File:전태일 흉상.jpg",
+      "dateLabel": "2008-03-01 (확정)",
+      "credit": "Dalgial / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "서울 청계천 전태일다리의 전태일 흉상(2008년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 11월 13일, 청계천 평화시장 입구의 하늘 아래에서 전태일의 외침이 울렸다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-nevado-del-ruiz-1985",
+    "slug": "nevado-del-ruiz-1985",
+    "mmdd": "11-13",
+    "year": 1985,
+    "solar_year": 1985,
+    "display_date": "1985년 11월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아르메로 참사 — 네바도 델 루이스 화산 이류",
+    "one_liner": "1985년 11월 13일, 콜롬비아 네바도 델 루이스산의 작은 분화가 거대한 화산 이류를 일으켜 아르메로를 덮쳤습니다.",
+    "location": {
+      "name": "콜롬비아 톨리마주 네바도 델 루이스산",
+      "country": "콜롬비아",
+      "lat": 4.89,
+      "lng": -75.32
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": -1.2,
+      "temp_min_c": -1.9,
+      "temp_max_c": 0.3,
+      "precip_mm": 19.8,
+      "wind_kmh_max": 3.8,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=4.8900&longitude=-75.3200&start_date=1985-11-13&end_date=1985-11-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1985년 11월 13일, 콜롬비아 안데스의 네바도 델 루이스산이 작은 분화를 일으켰다. 화산의 만년설이 녹아 형성된 거대한 화산 이류(라하르)가 밤사이 계곡을 따라 내려와 아르메로 마을을 통째로 덮었다. 이 재난으로 약 2만 5천 명이 목숨을 잃어 기록상 최악의 화산 이류 참사가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 콜롬비아 톨리마주 네바도 델 루이스산 격자는 비(WMO 61)에 최저 -1.9°C·최고 0.3°C(일평균 -1.2°C)였고, 강수량 19.8mm, 최대 풍속 3.8km/h였습니다. 1985년 11월 13일, 네바도 델 루이스산의 눈이 녹아 만들어진 화산 이류가 아르메로를 덮쳤다.",
+      "significance": "화산 이류의 위험성과 조기 경보 부재를 드러낸 최악의 라하르 참사.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nevado del Ruiz (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nevado_del_Ruiz"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "colombia",
+      "1985",
+      "volcano",
+      "lahar",
+      "armero"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Armero_Mudflow_and_ruins.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Armero_Mudflow_and_ruins.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Armero_Mudflow_and_ruins.jpg",
+      "title": "File:Armero Mudflow and ruins.jpg",
+      "dateLabel": "1985-12-18 (확정)",
+      "credit": "N. Banks ( w:United States Geological Survey ) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1985년 12월 네바도 델 루이스 화산 이류로 폐허가 된 아르메로 — 미 지질조사국 항공 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1985년 11월 13일, 네바도 델 루이스산의 눈이 녹아 만들어진 화산 이류가 아르메로를 덮쳤다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-leonids-meteor-storm-1833",
+    "slug": "leonids-meteor-storm-1833",
+    "mmdd": "11-13",
+    "year": 1833,
+    "solar_year": 1833,
+    "display_date": "1833년 11월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1833년 레오니드 유성폭풍 — 하늘에서 쏟아진 별",
+    "one_liner": "1833년 11월 13일 새벽, 레오니드 유성우가 시간당 수만 개의 별똥별을 쏟아내며 근대 천문학을 바꿔 놓았습니다.",
+    "location": {
+      "name": "미국 동북부 (뉴헤이븐)",
+      "country": "미국",
+      "lat": 41.31,
+      "lng": -72.92
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "쏟아진 별의 밤하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1833년 11월 북아메리카의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "it was the meteor storm of 12–13 November 1833 that broke into people's modern-day awareness. One estimate of the peak rate is over one hundred thousand meteors an hour",
+      "hanja_seal": "星",
+      "source_name": "Wikipedia — Leonids",
+      "source_url": "https://en.wikipedia.org/wiki/Leonids"
+    },
+    "editorial": {
+      "summary": "1833년 11월 12~13일 밤, 레오니드 유성우가 폭풍처럼 쏟아져 시간당 10만 개가 넘는 별똥별이 북아메리카 밤하늘을 채웠다. 사람들은 별들이 하늘에서 쏟아진다고 공포에 질렸고, 이 사건은 유성이 대기 현상이라는 과학적 이해를 앞당겼다. 1833년의 '별의 소나기'는 근대 유성 천문학의 출발점으로 기억된다.",
+      "weather_context": "1833년 11월 13일 새벽, 레오니드 유성우의 별똥별이 북아메리카 밤하늘을 눈처럼 쏟아졌다.",
+      "significance": "과학적 유성 연구의 출발점이 된 역사상 가장 거대한 유성폭풍.",
+      "sources": [
+        {
+          "title": "Wikipedia — Leonids (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Leonids"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1833",
+      "leonids",
+      "meteor-storm",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1833년 11월 13일 새벽, 레오니드 유성우의 별똥별이 북아메리카 밤하늘을 눈처럼 쏟아졌다.",
+    "time_of_day": "dawn"
+  }
+]

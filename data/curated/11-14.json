@@ -1,0 +1,211 @@
+[
+  {
+    "id": "world-apollo-12-launch-1969",
+    "slug": "apollo-12-launch-1969",
+    "mmdd": "11-14",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 11월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 12호 — 번개를 두 번 맞고 달로",
+    "one_liner": "1969년 11월 14일, 아폴로 12호가 비 내리는 케네디 우주센터를 떠오르며 발사 직후 번개를 두 번 맞았습니다.",
+    "location": {
+      "name": "미국 플로리다 케네디 우주센터 39A 발사대",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 19.2,
+      "temp_min_c": 13.4,
+      "temp_max_c": 20.7,
+      "precip_mm": 5.1,
+      "wind_kmh_max": 36.4,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1969-11-14&end_date=1969-11-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 11월 14일, 아폴로 12호가 비 내리는 플로리다 케네디 우주센터 39A 발사대에서 발사됐다. 상승 중 로켓이 번개를 두 번 맞아 계기판이 꺼졌지만, 승무원이 보조 전원으로 전환해 문제를 해결했다. 아폴로 12호는 11월 19일 달의 폭풍의 대양에 착륙해 콘래드와 빈이 달 표면에서 활약했고, 11월 24일 무사히 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다 케네디 우주센터 39A 발사대 격자는 비(WMO 61)에 최저 13.4°C·최고 20.7°C(일평균 19.2°C)였고, 강수량 5.1mm, 최대 풍속 36.4km/h였습니다. 1969년 11월 14일, 비 내리는 케네디 우주센터의 하늘을 아폴로 12호가 뚫고 올랐다.",
+      "significance": "폭우와 번개를 뚫고 발사된 두 번째 유인 달 착륙 임무.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 12 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_12"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1969",
+      "apollo",
+      "lightning",
+      "moon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Apollo_12_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Apollo_12_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_12_launch.jpg",
+      "title": "File:Apollo 12 launch.jpg",
+      "dateLabel": "1969-11-14 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969년 11월 14일 비 내리는 케네디 우주센터에서 발사되는 아폴로 12호 — 발사 직후 번개를 두 번 맞았다",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 11월 14일, 비 내리는 케네디 우주센터의 하늘을 뚫고 아폴로 12호가 번개를 맞으며 달로 향했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 22분 (EST)"
+  },
+  {
+    "id": "world-athens-polytechnic-uprising-1973",
+    "slug": "athens-polytechnic-uprising-1973",
+    "mmdd": "11-14",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 11월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아테네 공대 봉기 — 군사정권에 맞선 학생들",
+    "one_liner": "1973년 11월 14일, 그리스 아테네 국립공과대학 학생들이 군사정권에 반대하는 봉기를 시작했습니다.",
+    "location": {
+      "name": "그리스 아테네 국립공과대학",
+      "country": "그리스",
+      "lat": 37.99,
+      "lng": 23.73
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 13.6,
+      "temp_min_c": 9.8,
+      "temp_max_c": 16.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.5,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9900&longitude=23.7300&start_date=1973-11-14&end_date=1973-11-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 11월 14일, 그리스 아테네 국립공과대학 학생들이 군사정권에 반대하는 점거 시위를 시작했다. 시위는 며칠 만에 시민들의 지지를 얻어 반정부 봉기로 번졌지만, 11월 17일 새벽 군대가 탱크로 대학 정문을 부수고 진압해 20명 넘게 목숨을 잃었다. 이 봉기는 그리스 군사정권을 흔들어 이듬해 민주화의 길을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 그리스 아테네 국립공과대학 격자는 구름 조금(WMO 2)에 최저 9.8°C·최고 16.9°C(일평균 13.6°C)였고, 강수량 0.0mm, 최대 풍속 10.5km/h였습니다. 1973년 11월 14일, 아테네 국립공과대학의 하늘 아래에서 학생들이 군사정권에 맞서 점거를 시작했다.",
+      "significance": "그리스 군사정권 붕괴의 계기가 된 대표적 민주화 운동.",
+      "sources": [
+        {
+          "title": "Wikipedia — Athens Polytechnic uprising (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Athens_Polytechnic_uprising"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "greece",
+      "1973",
+      "athens",
+      "student-uprising",
+      "junta"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1973년 11월 14일, 아테네 국립공과대학의 하늘 아래에서 학생들이 군사정권에 맞선 봉기를 시작했다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-vietnam-airlines-flight-474-1992",
+    "slug": "vietnam-airlines-flight-474-1992",
+    "mmdd": "11-14",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 11월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 포레스트 — 냐짱 상공에서 사라진 여객기",
+    "one_liner": "1992년 11월 14일, 사이클론 포레스트의 악천후 속에서 냐짱 공항에 접근하던 베트남항공 474편이 추락했습니다.",
+    "location": {
+      "name": "베트남 냐짱 공항 접근로 (Ô Kha 산)",
+      "country": "베트남",
+      "lat": 12.06,
+      "lng": 108.99
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 17.0,
+      "temp_min_c": 15.8,
+      "temp_max_c": 19.2,
+      "precip_mm": 17.9,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=12.0600&longitude=108.9900&start_date=1992-11-14&end_date=1992-11-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 11월 14일, 호찌민에서 냐짱으로 향하던 베트남항공 474편(야크-40)이 사이클론 포레스트의 악천후 속에서 공항 접근 중 안전 고도를 이탈해 Ô Kha 산 능선에 부딪혔다. 탑승객 24명과 승무원 6명이 목숨을 잃었고, 한 승객만 기적적으로 살아남았다. 구조대가 잔해를 찾는 데에만 8일이 걸렸다.",
+      "weather_context": "ERA5 재분석에서 이날 베트남 냐짱 공항 접근로 격자는 비(WMO 61)에 최저 15.8°C·최고 19.2°C(일평균 17.0°C)였고, 강수량 17.9mm, 최대 풍속 8.7km/h였습니다. 1992년 11월 14일, 사이클론 포레스트의 폭우와 낮은 구름이 냐짱 공항 접근로를 덮쳤다.",
+      "significance": "열대 사이클론의 악천후가 비행 안전과 직결된다는 것을 보여준 참사.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnam Airlines Flight 474 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vietnam_Airlines_Flight_474"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "vietnam",
+      "1992",
+      "aviation",
+      "cyclone",
+      "nha-trang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1992년 11월 14일, 사이클론 포레스트의 폭우와 낮은 구름이 냐짱 상공의 하늘을 가로막았다."
+  }
+]

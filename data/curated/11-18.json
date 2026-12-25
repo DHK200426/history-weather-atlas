@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-st-elizabeths-flood-1421",
+    "slug": "st-elizabeths-flood-1421",
+    "mmdd": "11-18",
+    "year": 1421,
+    "solar_year": 1421,
+    "display_date": "1421년 11월 18일 (11월 18~19일 밤)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "성 엘리자베스 홍수 — 밤사이 무너진 네덜란드의 둑",
+    "one_liner": "1421년 11월 18~19일 밤, 북해의 폭풍이 네덜란드 둑을 무너뜨려 수십 개 마을이 물에 잠겼습니다.",
+    "location": {
+      "name": "네덜란드 도르트레흐트 (그로테 홀란드세 바르트)",
+      "country": "부르고뉴령 네덜란드",
+      "lat": 51.81,
+      "lng": 4.66
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍 해일",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1421년 네덜란드 해안의 폭풍 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "During the night of 18–19 November 1421 a heavy storm near the North Sea coast caused the dikes to break in a number of places and the lower-lying polder land was flooded.",
+      "hanja_seal": "潮",
+      "source_name": "Wikipedia — St. Elizabeth's flood (1421)",
+      "source_url": "https://en.wikipedia.org/wiki/St._Elizabeth%27s_flood_(1421)"
+    },
+    "editorial": {
+      "summary": "1421년 11월 18~19일 밤, 북해 연안의 거센 폭풍이 네덜란드의 둑을 여러 곳에서 무너뜨렸다. 그로테 홀란드세 바르트의 낮은 간척지가 물에 잠기며 20여 개 마을이 사라졌고, 희생자는 2,000~1만 명으로 추정된다. 이 홍수로 도르트레흐트와 헤르트라위덴베르흐 사이가 물에 갈라져 두 도시의 지형과 교통이 크게 바뀌었다.",
+      "weather_context": "1421년 11월 18일 밤, 북해의 폭풍이 네덜란드의 둑을 무너뜨리며 간척지의 마을들을 삼켰다.",
+      "significance": "네덜란드 간척지 역사를 바꾼 대표적인 성 엘리자베스 성일 홍수.",
+      "sources": [
+        {
+          "title": "Wikipedia — St. Elizabeth's flood (1421) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/St._Elizabeth%27s_flood_(1421)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "netherlands",
+      "1421",
+      "storm-surge",
+      "flood",
+      "dike"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1421년 11월 18일 밤, 북해의 폭풍 해일이 네덜란드의 둑을 넘어 마을들을 삼켰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-battle-of-the-somme-ends-1916",
+    "slug": "battle-of-the-somme-ends-1916",
+    "mmdd": "11-18",
+    "year": 1916,
+    "solar_year": 1916,
+    "display_date": "1916년 11월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "솜 전투의 끝 — 진흙 속 네 달 반의 기록",
+    "one_liner": "1916년 11월 18일, 서부전선 솜강에서 넉 달 반 만에 제1차 세계대전 최대의 소모전이 막을 내렸습니다.",
+    "location": {
+      "name": "프랑스 솜강 상류 전선",
+      "country": "프랑스",
+      "lat": 50.02,
+      "lng": 2.7
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 3.0,
+      "temp_min_c": -1.1,
+      "temp_max_c": 7.1,
+      "precip_mm": 17.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1916_TMIN_2m.nc?var=tmin&latitude=50.0200&longitude=2.7000&time_start=1916-11-18T00:00:00Z&time_end=1916-11-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1916년 11월 18일, 7월 1일부터 이어진 솜 전투가 넉 달 반 만에 끝났다. 영국·프랑스군은 독일군의 진지를 밀어냈지만 전선은 10km 남짓 움직이는 데 그쳤고, 양측 100만 명 넘게 죽거나 다쳤다. 폭우로 들판이 진흙탕이 된 가운데 벌어진 이 전투는 제1차 세계대전의 참상을 상징하는 소모전이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 솜강 상류 전선 격자는 최저 -1.1°C·최고 7.1°C, 강수량 17.3mm의 강한 비 날씨로 재분석됩니다. 1916년 11월 18일, 비와 진흙에 잠긴 솜강 하늘 아래에서 제1차 세계대전 최대의 소모전이 끝났다.",
+      "significance": "100만 명 넘는 사상자를 낸 제1차 세계대전 최대의 소모전.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Somme (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "france",
+      "1916",
+      "wwi",
+      "somme",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cheshire_Regiment_trench_Somme_1916.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Cheshire_Regiment_trench_Somme_1916.jpg/1280px-Cheshire_Regiment_trench_Somme_1916.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg",
+      "title": "File:Cheshire Regiment trench Somme 1916.jpg",
+      "dateLabel": "1916-07 (확정)",
+      "credit": "John Warwick Brooke / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1916년 7월 솜 전선의 참호에 있는 영국군 병사들 — 존 워릭 브룩 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1916년 11월 18일, 비와 진흙에 잠긴 솜강 하늘 아래에서 넉 달 반의 전투가 끝났다."
+  },
+  {
+    "id": "world-north-american-cold-wave-2014",
+    "slug": "north-american-cold-wave-2014",
+    "mmdd": "11-18",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 11월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2014년 11월 대륙 한파 — 50개 주가 어는 새벽",
+    "one_liner": "2014년 11월 18일, 북미를 덮친 한파로 미국 50개 주 모두에서 영하가 기록되고 미시간과 뉴욕에 기록적 폭설이 내렸습니다.",
+    "location": {
+      "name": "미국 뉴욕주 버펄로",
+      "country": "미국",
+      "lat": 42.89,
+      "lng": -78.87
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -5.4,
+      "temp_min_c": -6.7,
+      "temp_max_c": -3.6,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 35.1,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.8900&longitude=-78.8700&start_date=2014-11-18&end_date=2014-11-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 11월 중순, 북극 한기가 제트기류를 타고 북미 깊숙이 남하하며 2억 명이 넘는 사람이 평년보다 크게 낮은 기온에 시달렸다. 11월 18일은 1976년 이후 가장 추운 11월 아침으로, 미국 50개 주 모두에서 영하가 기록됐다. 오대호와 이리호 주변에는 호수 효과 폭설이 쏟아져 버펄로 일대가 기록적인 눈에 묻혔고, 그해 겨울은 북미에서 유난히 추운 겨울로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕주 버펄로 격자는 눈(WMO 71)에 최저 -6.7°C·최고 -3.6°C(일평균 -5.4°C)였고, 강수량 1.5mm, 최대 풍속 35.1km/h였습니다. 2014년 11월 18일, 북극 한기가 북미를 덮치며 50개 주 모두가 영하로 얼어붙었다.",
+      "significance": "북미 전역을 덮친 이른 대륙 한파로, 호수 효과 폭설과 함께 기록으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — November 2014 North American cold wave (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/November_2014_North_American_cold_wave"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "usa",
+      "2014",
+      "cold-wave",
+      "lake-effect-snow",
+      "buffalo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Historic_Lake_Effect_Snow_Hits_Buffalo_New_York_Area_%2815668722309%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Historic_Lake_Effect_Snow_Hits_Buffalo_New_York_Area_%2815668722309%29.jpg/1280px-Historic_Lake_Effect_Snow_Hits_Buffalo_New_York_Area_%2815668722309%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_Lake_Effect_Snow_Hits_Buffalo_New_York_Area_(15668722309).jpg",
+      "title": "File:Historic Lake Effect Snow Hits Buffalo New York Area (15668722309).jpg",
+      "dateLabel": "2014-11-19 (확정)",
+      "credit": "Anthony Quintano from Honolulu, HI, United States / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2014년 11월 19일 눈보라가 몰아치는 뉴욕주 버펄로 — 앤서니 퀸타노 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2014년 11월 18일, 북극 한기가 북미를 덮치며 50개 주 모두의 새벽 하늘이 얼어붙었다.",
+    "time_of_day": "dawn"
+  }
+]

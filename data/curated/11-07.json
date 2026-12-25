@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-october-revolution-1917",
+    "slug": "october-revolution-1917",
+    "mmdd": "11-07",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 11월 7일 (율리우스력 10월 25일)",
+    "calendar_type": "julian",
+    "calendar_note": "러시아가 쓰던 율리우스력으로는 10월 25일이며, 그레고리력으로는 1917년 11월 7일입니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "10월 혁명 — 겨울궁전을 향한 페트로그라드의 밤",
+    "one_liner": "1917년 11월 7일(율리우스력 10월 25일), 볼셰비키가 페트로그라드 겨울궁전을 장악하고 혁명을 일으켰습니다.",
+    "location": {
+      "name": "러시아 페트로그라드 겨울궁전",
+      "country": "러시아 공화국",
+      "lat": 59.94,
+      "lng": 30.31
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 0.6,
+      "temp_min_c": -0.5,
+      "temp_max_c": 1.6,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 7.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 7.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=59.9400&longitude=30.3100&time_start=1917-11-07T00:00:00Z&time_end=1917-11-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 11월 7일(율리우스력 10월 25일), 레닌이 이끄는 볼셰비키가 페트로그라드에서 무장 봉기를 일으켜 임시정부를 전복했다. 적위대와 수병들이 밤사이 주요 시설을 장악하고 겨울궁전을 공격했으며, 이날 제2차 전러시아 소비에트 대회에서 소비에트 권력 수립이 선포됐다. 10월 혁명은 러시아 제국을 소련으로 이끄는 출발점이자 20세기 세계 질서를 뒤흔든 사건이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 페트로그라드 겨울궁전 격자는 최저 -0.5°C·최고 1.6°C, 강수량 0.5mm의 쌀쌀함 날씨로 재분석됩니다. 1917년 11월 7일(율리우스력 10월 25일), 페트로그라드의 어두운 저녁 하늘 아래로 봉기가 시작됐다.",
+      "significance": "러시아 임시정부를 무너뜨리고 세계 최초의 사회주의 국가를 세운 혁명.",
+      "sources": [
+        {
+          "title": "Wikipedia — October Revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/October_Revolution"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "russia",
+      "1917",
+      "october-revolution",
+      "petrograd",
+      "lenin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/After_the_capture_of_the_Winter_Palace_26_October_1917.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/After_the_capture_of_the_Winter_Palace_26_October_1917.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:After_the_capture_of_the_Winter_Palace_26_October_1917.jpg",
+      "title": "File:After the capture of the Winter Palace 26 October 1917.jpg",
+      "dateLabel": "1917-11-07 (확정)",
+      "credit": "Pyotr Novitsky / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 11월 7일 겨울궁전 함락 뒤 페트로그라드의 군중 — P. 노비츠키 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 11월 7일, 페트로그라드의 저녁 하늘 아래에서 볼셰비키가 겨울궁전을 향해 움직였다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-tacoma-narrows-bridge-1940",
+    "slug": "tacoma-narrows-bridge-1940",
+    "mmdd": "11-07",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 11월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갤러핑 거티 — 바람이 무너뜨린 타코마 내로즈 다리",
+    "one_liner": "1940년 11월 7일, 시속 64km의 바람을 받은 타코마 내로즈 현수교가 뒤틀리다 통째로 무너졌습니다.",
+    "location": {
+      "name": "미국 워싱턴주 타코마 내로즈 해협",
+      "country": "미국",
+      "lat": 47.2667,
+      "lng": -122.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 8.6,
+      "temp_min_c": 6.8,
+      "temp_max_c": 11.2,
+      "precip_mm": 18.1,
+      "wind_kmh_max": 30.4,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.2667&longitude=-122.5500&start_date=1940-11-07&end_date=1940-11-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 11월 7일 오전, 미국 워싱턴주 타코마 내로즈 해협의 현수교가 시속 약 64km의 바람 속에서 뒤틀리다 무너져 내렸다. 개통한 지 넉 달 만이었고, 차량 위에서 비틀거리는 모습 때문에 '갤러핑 거티'라 불렸다. 다리의 붕괴는 장대 현수교의 공력 탄성 문제를 드러내며 구조 공학과 바람 공학을 바꿔 놓았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 타코마 내로즈 해협 격자는 비(WMO 61)에 최저 6.8°C·최고 11.2°C(일평균 8.6°C)였고, 강수량 18.1mm, 최대 풍속 30.4km/h였습니다. 1940년 11월 7일, 타코마 내로즈 해협의 강한 바람이 현수교를 비틀어 무너뜨렸다.",
+      "significance": "장대 현수교의 공력 불안정을 드러내 구조 공학의 기준을 바꾼 붕괴.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tacoma Narrows Bridge (1940) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1940",
+      "bridge",
+      "wind",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Tacoma_Narrows_still.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Tacoma_Narrows_still.png/1280px-Tacoma_Narrows_still.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_still.png",
+      "title": "File:Tacoma Narrows still.png",
+      "dateLabel": "1940-11-07 (확정)",
+      "credit": "Barney Elliot / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 11월 7일 비틀리며 무너지는 타코마 내로즈 다리 — 바니 엘리엇이 찍은 필름",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 11월 7일, 타코마 내로즈 해협의 강한 바람이 현수교를 비틀어 무너뜨렸다."
+  },
+  {
+    "id": "world-mars-global-surveyor-1996",
+    "slug": "mars-global-surveyor-1996",
+    "mmdd": "11-07",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 11월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스 글로벌 서베이어 — 화성 지도를 그리러 떠나다",
+    "one_liner": "1996년 11월 7일, NASA의 화성 궤도선 마스 글로벌 서베이어가 케이프커내버럴에서 발사됐습니다.",
+    "location": {
+      "name": "미국 플로리다 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.56,
+      "lng": -80.577
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 24.8,
+      "temp_min_c": 23.8,
+      "temp_max_c": 26.2,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 21.4,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5600&longitude=-80.5770&start_date=1996-11-07&end_date=1996-11-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 11월 7일, NASA 제트추진연구소가 개발한 화성 궤도선 마스 글로벌 서베이어(MGS)가 플로리다 케이프커내버럴에서 발사됐다. 1997년부터 화성 궤도를 돌며 전 지구 지형 지도와 대기·지각 자료를 보내 2001년 임무를 마쳤고, 이후에도 세 차례 연장 임무를 수행했다. 2006년 11월 교신이 끊겨 임무가 끝났지만, 그 자료는 화성 탐사 지도의 기준이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 23.8°C·최고 26.2°C(일평균 24.8°C)였고, 강수량 1.4mm, 최대 풍속 21.4km/h였습니다. 1996년 11월 7일, 케이프커내버럴의 하늘을 뚫고 마스 글로벌 서베이어가 화성으로 향했다.",
+      "significance": "화성 전역을 정밀 지도화해 이후 모든 화성 탐사의 토대를 놓은 임무.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars Global Surveyor (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_Global_Surveyor"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1996",
+      "space",
+      "mars",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mars_Global_Surveyor_before_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Mars_Global_Surveyor_before_launch.jpg/1280px-Mars_Global_Surveyor_before_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mars_Global_Surveyor_before_launch.jpg",
+      "title": "File:Mars Global Surveyor before launch.jpg",
+      "dateLabel": "1996-10-21 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1996년 10월 발사 준비 중인 화성 궤도선 마스 글로벌 서베이어 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "1996년 11월 7일, 케이프커내버럴의 하늘을 뚫고 마스 글로벌 서베이어가 화성으로 향했다."
+  }
+]

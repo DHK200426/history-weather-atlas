@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-ywca-wedding-protest-1979",
+    "slug": "ywca-wedding-protest-1979",
+    "mmdd": "11-24",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 11월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "YWCA 위장결혼식 — 결혼식을 가장한 민주화의 외침",
+    "one_liner": "1979년 11월 24일, 서울 YWCA 회관에서 결혼식을 가장한 대통령 직선제 요구 시위가 열렸습니다.",
+    "location": {
+      "name": "서울 명동 YWCA 회관",
+      "country": "대한민국",
+      "lat": 37.564,
+      "lng": 126.985
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -0.0,
+      "temp_min_c": -4.4,
+      "temp_max_c": 5.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5640&longitude=126.9850&start_date=1979-11-24&end_date=1979-11-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 11월 24일, 윤보선·함석헌·백기완 등 재야 인사들이 서울 명동 YWCA 회관에서 대통령 직선제와 유신헌법 폐지를 요구하는 집회를 열었다. 계엄군의 주의를 피하려고 결혼식을 가장해 신혼부부 입장에 맞춰 선언문을 낭독했지만, 경찰이 난입해 행사는 강제 해산됐다. 이날 140명이 입건되고 주동자들이 고문을 당했으며, 이 사건은 '서울의 봄'의 대표적 장면으로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 명동 YWCA 회관 격자는 구름 조금(WMO 2)에 최저 -4.4°C·최고 5.5°C(일평균 -0.0°C)였고, 강수량 0.0mm, 최대 풍속 9.7km/h였습니다. 1979년 11월 24일, 서울 명동의 하늘 아래에서 결혼식을 가장한 민주화 시위가 열렸다.",
+      "significance": "10·26 이후 신군부독재를 앞둔 시점에 직선제를 요구한 대표적 민주화 시위.",
+      "sources": [
+        {
+          "title": "Wikipedia — YWCA 위장결혼식 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/YWCA_%EC%9C%84%EC%9E%A5%EA%B2%B0%ED%98%BC%EC%8B%9D_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korea",
+      "1979",
+      "seoul-spring",
+      "ywca",
+      "democratization"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1979년 11월 24일, 서울 명동의 하늘 아래에서 결혼식을 가장한 민주화 시위가 열렸다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-battle-of-lookout-mountain-1863",
+    "slug": "battle-of-lookout-mountain-1863",
+    "mmdd": "11-24",
+    "year": 1863,
+    "solar_year": 1863,
+    "display_date": "1863년 11월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "구름 위의 전투 — 룩아웃 산을 오른 북군",
+    "one_liner": "1863년 11월 24일, 미국 남북전쟁 중 북군이 테네시 룩아웃 산을 공격해 '구름 위의 전투'로 불린 승리를 거뒀습니다.",
+    "location": {
+      "name": "미국 테네시주 룩아웃 산",
+      "country": "미국",
+      "lat": 35.01,
+      "lng": -85.34
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 11.3,
+      "temp_min_c": 8.2,
+      "temp_max_c": 14.4,
+      "precip_mm": 5.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1863_TMIN_2m.nc?var=tmin&latitude=35.0100&longitude=274.6600&time_start=1863-11-24T00:00:00Z&time_end=1863-11-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1863년 11월 24일, 미국 남북전쟁 채터누가 전역에서 북군 조지프 후커 소장이 테네시의 룩아웃 산을 공격했다. 계곡을 덮은 구름과 안개 위로 병사들이 올라가 벌어진 전투라 '구름 위의 전투'로 불렸다. 북군은 남군을 밀어내고 이튿날 미션어리 능선 전투로 이어지는 승리의 발판을 마련했다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 테네시주 룩아웃 산 격자는 최저 8.2°C·최고 14.4°C, 강수량 5.9mm의 비 날씨로 재분석됩니다. 1863년 11월 24일, 계곡을 덮은 구름 위 룩아웃 산의 하늘 아래에서 북군이 남군을 밀어냈다.",
+      "significance": "채터누가 전역의 전환점이 된 '구름 위의 전투'.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Lookout Mountain (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Lookout_Mountain"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1863",
+      "civil-war",
+      "lookout-mountain",
+      "chattanooga"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Battle_of_Lookout_Mountain_by_James_Walker_%28first_version%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Battle_of_Lookout_Mountain_by_James_Walker_%28first_version%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Lookout_Mountain_by_James_Walker_(first_version).jpg",
+      "title": "File:The Battle of Lookout Mountain by James Walker (first version).jpg",
+      "dateLabel": "1863~1864 (재현 그림)",
+      "credit": "James Walker / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "제임스 워커가 그린 '룩아웃산 전투'(1863~1864년) — 재현 그림",
+      "verified": true
+    },
+    "whyThisDaySky": "1863년 11월 24일, 계곡을 덮은 구름 위 룩아웃 산의 하늘 아래에서 북군이 남군을 밀어냈다."
+  },
+  {
+    "id": "world-mont-granier-landslide-1248",
+    "slug": "mont-granier-landslide-1248",
+    "mmdd": "11-24",
+    "year": 1248,
+    "solar_year": 1248,
+    "display_date": "1248년 11월 24일 (11월 24~25일 밤)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "몽그라니에 산사태 — 유럽 최악의 산사태가 마을을 덮다",
+    "one_liner": "1248년 11월 24~25일 밤, 프랑스 몽그라니에 산의 거대한 바위가 무너져 여러 마을이 묻혔습니다.",
+    "location": {
+      "name": "프랑스 사부아 몽그라니에산",
+      "country": "사부아 백국",
+      "lat": 45.46,
+      "lng": 5.93
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "겨울 초입의 산",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1248년 11월 몽그라니에 산의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "In the year 1248, between November 24–25, a mass of limestone resting on marls slid into the valley, causing a massive landslide that destroyed many villages and caused over a thousand casualties",
+      "hanja_seal": "崩",
+      "source_name": "Wikipedia — Mont Granier",
+      "source_url": "https://en.wikipedia.org/wiki/Mont_Granier"
+    },
+    "editorial": {
+      "summary": "1248년 11월 24~25일 밤, 프랑스 사부아의 몽그라니에산에서 회암 덩어리가 아래쪽 점토층 위로 미끄러져 거대한 산사태가 일어났다. 무너진 바위가 계곡의 여러 마을을 덮치며 1,000명 넘게 목숨을 잃은 것으로 추정된다. 산사태로 산 북쪽에 700m의 거대한 급경사면이 드러났고, 이는 유럽 역사상 가장 큰 산사태 중 하나로 꼽힌다.",
+      "weather_context": "1248년 11월 24일 밤, 몽그라니에산의 거대한 바위가 무너져 계곡의 마을들을 묻었다.",
+      "significance": "유럽 역사상 가장 크고 치명적인 산사태 중 하나.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mont Granier (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mont_Granier"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1248",
+      "landslide",
+      "alps",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1248년 11월 24일 밤, 몽그라니에산의 거대한 바위가 무너져 계곡의 마을들을 묻었다.",
+    "time_of_day": "night"
+  }
+]

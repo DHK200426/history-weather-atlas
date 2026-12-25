@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-kelly-barnes-dam-failure-1977",
+    "slug": "kelly-barnes-dam-failure-1977",
+    "mmdd": "11-06",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 11월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "켈리 반스 댐 붕괴 — 폭우가 삼킨 토코아폴스",
+    "one_liner": "1977년 11월 6일, 폭우로 켈리 반스 댐이 무너져 조지아주 토코아폴스 대학을 덮쳐 39명이 숨졌습니다.",
+    "location": {
+      "name": "미국 조지아주 토코아폴스",
+      "country": "미국",
+      "lat": 34.6006,
+      "lng": -83.3631
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 16.8,
+      "temp_min_c": 14.2,
+      "temp_max_c": 19.3,
+      "precip_mm": 18.3,
+      "wind_kmh_max": 13.8,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6006&longitude=-83.3631&start_date=1977-11-06&end_date=1977-11-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 11월 6일 새벽, 며칠간 내린 폭우로 조지아주 스티븐스카운티의 켈리 반스 흙댐이 무너졌다. 물벽은 토코아폴스 대학 캠퍼스를 덮쳐 기숙사와 교사에 있던 39명이 목숨을 잃었다. 댐은 다시 세워지지 않았고, 마을은 희생자를 기리는 기념비를 세웠다. 사고는 소규모 댐의 안전 관리 허점을 드러낸 사례로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 토코아폴스 격자는 비(WMO 63)에 최저 14.2°C·최고 19.3°C(일평균 16.8°C)였고, 강수량 18.3mm, 최대 풍속 13.8km/h였습니다. 1977년 11월 6일, 폭우로 불어난 물이 켈리 반스 댐을 무너뜨려 토코아폴스 대학 캠퍼스를 덮쳤다.",
+      "significance": "작은 댐의 붕괴가 캠퍼스를 덮친 재난으로, 댐 안전 점검 강화의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kelly Barnes Dam (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kelly_Barnes_Dam"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1977",
+      "dam-failure",
+      "flood",
+      "georgia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1977년 11월 6일, 폭우로 불어난 물이 켈리 반스 댐을 무너뜨려 토코아폴스 대학 캠퍼스를 덮쳤다."
+  },
+  {
+    "id": "world-battle-of-kyiv-1943",
+    "slug": "battle-of-kyiv-1943",
+    "mmdd": "11-06",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 11월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "키이우 탈환 — 드네프르강 서안의 11월",
+    "one_liner": "1943년 11월 6일, 소련군이 드네프르강을 건너 키이우를 탈환했습니다.",
+    "location": {
+      "name": "우크라이나 키이우",
+      "country": "소련",
+      "lat": 50.4,
+      "lng": 30.54
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -0.1,
+      "temp_min_c": -2.5,
+      "temp_max_c": 2.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.4000&longitude=30.5400&start_date=1943-11-06&end_date=1943-11-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 11월 6일, 소련군 제1우크라이나 전선이 드네프르강 교두보에서 공세를 펼쳐 독일군이 점령한 키이우를 탈환했다. 키이우 전투는 드네프르강 도하 작전의 일부로, 소련군은 가을의 진흙과 초겨울 추위 속에서 교량 없이 강을 건너야 했다. 키이우 탈환은 우크라이나에서 독일군 방어선을 무너뜨리고 소련군이 대규모 반격에 나서는 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 우크라이나 키이우 격자는 흐림(WMO 3)에 최저 -2.5°C·최고 2.8°C(일평균 -0.1°C)였고, 강수량 0.0mm, 최대 풍속 17.6km/h였습니다. 1943년 11월 6일, 드네프르강 서안의 하늘 아래에서 소련군이 키이우에 들어섰다.",
+      "significance": "제2차 세계대전 동부전선에서 소련군 반격이 전환점을 맞은 하루.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Kiev (1943) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1943)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "ukraine",
+      "1943",
+      "wwii",
+      "kyiv",
+      "dnieper"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1943년 11월 6일, 드네프르강 서안의 하늘 아래에서 소련군이 키이우에 들어섰다."
+  },
+  {
+    "id": "world-cannikin-test-1971",
+    "slug": "cannikin-test-1971",
+    "mmdd": "11-06",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 11월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "캐니킨 — 암치트카섬 아래 5메가톤",
+    "one_liner": "1971년 11월 6일, 미국이 알래스카 암치트카섬 지하에서 최대 규모의 지하 핵실험 캐니킨을 감행했습니다.",
+    "location": {
+      "name": "미국 알래스카 암치트카섬",
+      "country": "미국",
+      "lat": 51.47,
+      "lng": 179.1031
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 4.4,
+      "temp_min_c": 3.8,
+      "temp_max_c": 6.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 70.6,
+      "station_distance_km": 7.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=179.1031&start_date=1971-11-06&end_date=1971-11-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 11월 6일, 미국 원자력위원회는 알래스카 알류샨 열도의 암치트카섬 지하에서 핵실험 '캐니킨'을 실시했다. 위력은 TNT 5메가톤에 가까워 미국이 실시한 최대 규모의 지하 핵실험이었고, Spartan 미사일용 W71 탄두를 시험했다. 시험 반대 운동은 그린피스가 창설되는 계기가 됐으며, 섬 일대는 1980년대에 야생동물 보호구역으로 지정됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 알래스카 암치트카섬 격자는 이슬비(WMO 51)에 최저 3.8°C·최고 6.0°C(일평균 4.4°C)였고, 강수량 0.2mm, 최대 풍속 70.6km/h였습니다. 1971년 11월 6일, 알류샨 암치트카섬의 하늘 아래 땅 밑에서 5메가톤의 핵폭발이 흔들렸다.",
+      "significance": "미국 최대 지하 핵실험이자 현대 환경 운동이 태어난 계기.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cannikin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cannikin"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1971",
+      "nuclear-test",
+      "amchitka",
+      "aleutians"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Cannikin_test_stills.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Cannikin_test_stills.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cannikin_test_stills.jpg",
+      "title": "File:Cannikin test stills.jpg",
+      "dateLabel": "1971-11 (확정)",
+      "credit": "United States Department of Energy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1971년 11월 6일 캐니킨 지하 핵실험 당시 지표가 흔들리는 모습 — 시험 필름 스틸",
+      "verified": true
+    },
+    "whyThisDaySky": "1971년 11월 6일, 알류샨 암치트카섬의 하늘 아래 땅 밑에서 5메가톤의 핵폭발이 흔들렸다."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-tropical-storm-thelma-1991",
+    "slug": "tropical-storm-thelma-1991",
+    "mmdd": "11-05",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 11월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "열대폭풍 델마 — 오르모크를 덮친 돌발 홍수",
+    "one_liner": "1991년 11월 5일, 약한 열대폭풍 델마가 필리핀 오르모크에 폭우를 쏟아내 5천 명 넘게 목숨을 잃었습니다.",
+    "location": {
+      "name": "필리핀 레이테섬 오르모크",
+      "country": "필리핀",
+      "lat": 11.0,
+      "lng": 124.61
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.5,
+      "temp_min_c": 24.9,
+      "temp_max_c": 26.1,
+      "precip_mm": 43.2,
+      "wind_kmh_max": 21.4,
+      "station_distance_km": 6.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0000&longitude=124.6100&start_date=1991-11-05&end_date=1991-11-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 11월 5일, 필리핀을 가로지른 열대폭풍 델마(필리핀명 우링)가 레이테섬 오르모크 일대에 집중호우를 쏟아냈다. 최대 풍속이 75km/h에 불과한 약한 폭풍이었지만 산지에서 쏟아진 물이 순식간에 계곡을 채워 도시를 덮쳤다. 사망자는 5,000명을 넘어 필리핀 역사상 최악의 재난 중 하나가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 필리핀 레이테섬 오르모크 격자는 비(WMO 63)에 최저 24.9°C·최고 26.1°C(일평균 25.5°C)였고, 강수량 43.2mm, 최대 풍속 21.4km/h였습니다. 1991년 11월 5일, 열대폭풍 델마의 폭우가 레이테섬 오르모크의 계곡을 순식간에 채웠다.",
+      "significance": "약한 태풍도 돌발 홍수로 막대한 인명 피해를 낼 수 있음을 보여준 재난.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tropical Storm Thelma (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Thelma"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "philippines",
+      "1991",
+      "tropical-storm",
+      "flash-flood",
+      "ormoc"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1991년 11월 5일, 열대폭풍 델마의 폭우가 레이테섬 오르모크의 계곡을 순식간에 채웠다."
+  },
+  {
+    "id": "world-parihaka-invasion-1881",
+    "slug": "parihaka-invasion-1881",
+    "mmdd": "11-05",
+    "year": 1881,
+    "solar_year": 1881,
+    "display_date": "1881년 11월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파리하카 — 노래로 맞선 마오리 마을의 하루",
+    "one_liner": "1881년 11월 5일, 무장대가 비폭력 저항의 마오리 공동체 파리하카를 점령하고 마을을 불태웠습니다.",
+    "location": {
+      "name": "뉴질랜드 타라나키 파리하카",
+      "country": "뉴질랜드",
+      "lat": -39.29,
+      "lng": 173.84
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.5,
+      "temp_min_c": 14.0,
+      "temp_max_c": 17.0,
+      "precip_mm": 3.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1881_TMIN_2m.nc?var=tmin&latitude=-39.2900&longitude=173.8400&time_start=1881-11-05T00:00:00Z&time_end=1881-11-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1881년 11월 5일, 뉴질랜드 정부의 지시를 받은 무장 자원대와 경찰 1,600명이 마오리 비폭력 저항 운동의 중심지 파리하카에 진입했다. 주민 2,000여 명은 무기를 들지 않고 앉아 노래로 맞섰고, 지도자 테 와이티와 티토코와루는 체포됐다. 정부군은 마을을 파괴하고 주민들을 고향에서 몰아냈으며, 파리하카는 이후 비폭력 저항의 상징이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 뉴질랜드 타라나키 파리하카 격자는 최저 14.0°C·최고 17.0°C, 강수량 3.2mm의 비 날씨로 재분석됩니다. 1881년 11월 5일, 파리하카의 하늘 아래에서 주민들이 노래로 무장대를 맞았다.",
+      "significance": "마오리 비폭력 저항의 대표적 사건으로, 뉴질랜드 식민사에서 기억되는 날.",
+      "sources": [
+        {
+          "title": "Wikipedia — Parihaka (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Parihaka"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "new-zealand",
+      "1881",
+      "parihaka",
+      "maori",
+      "nonviolence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/NZ_Armed_Constabulary_officers_at_Parihaka%2C_November_1881.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/NZ_Armed_Constabulary_officers_at_Parihaka%2C_November_1881.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NZ_Armed_Constabulary_officers_at_Parihaka,_November_1881.jpg",
+      "title": "File:NZ Armed Constabulary officers at Parihaka, November 1881.jpg",
+      "dateLabel": "1881-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1881년 11월 파리하카에 진입한 뉴질랜드 무장경찰대 장교들 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1881년 11월 5일, 파리하카의 하늘 아래에서 주민들이 노래로 무장대를 맞섰다."
+  },
+  {
+    "id": "world-mars-orbiter-mission-2013",
+    "slug": "mars-orbiter-mission-2013",
+    "mmdd": "11-05",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 11월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "망갈리안 — 인도의 첫 화성 탐사선이 떠오르다",
+    "one_liner": "2013년 11월 5일, 인도 우주개발기구가 첫 행성 간 탐사선 망갈리안을 쏘아 올렸습니다.",
+    "location": {
+      "name": "인도 안드라프라데시 스리하리코타 우주센터",
+      "country": "인도",
+      "lat": 13.72,
+      "lng": 80.23
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.0,
+      "temp_min_c": 25.8,
+      "temp_max_c": 28.2,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 25.3,
+      "station_distance_km": 7.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7200&longitude=80.2300&start_date=2013-11-05&end_date=2013-11-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 11월 5일, 인도 우주개발기구(ISRO)가 안드라프라데시의 사티시 다완 우주센터에서 화성 궤도선 망갈리안(화성 궤도 임무, MOM)을 발사했다. 78억 루피(약 7,400만 달러)의 저비용 임무였지만 2014년 9월 화성 궤도에 진입해 성공했다. 인도는 첫 시도로 화성에 도달한 세계 첫 나라가 됐고, 소련·미국·유럽에 이어 네 번째 화성 궤도선 보유국이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 안드라프라데시 스리하리코타 우주센터 격자는 이슬비(WMO 51)에 최저 25.8°C·최고 28.2°C(일평균 27.0°C)였고, 강수량 0.2mm, 최대 풍속 25.3km/h였습니다. 2013년 11월 5일, 인도 동해안의 하늘을 뚫고 망갈리안이 화성으로 향했다.",
+      "significance": "첫 시도로 성공한 저비용 화성 탐사로, 인도를 행성 탐사국 대열에 올렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars Orbiter Mission (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "india",
+      "2013",
+      "space",
+      "mars",
+      "isro"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mars_Orbiter_Mission_-_India_-_ArtistsConcept.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mars_Orbiter_Mission_-_India_-_ArtistsConcept.jpg/1280px-Mars_Orbiter_Mission_-_India_-_ArtistsConcept.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mars_Orbiter_Mission_-_India_-_ArtistsConcept.jpg",
+      "title": "File:Mars Orbiter Mission - India - ArtistsConcept.jpg",
+      "dateLabel": "2013 (상상도)",
+      "credit": "Nesnad / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "인도 화성 궤도선 망갈리안의 상상도 — 2013년 11월 5일 발사됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 11월 5일, 인도 동해안의 하늘을 뚫고 망갈리안이 화성으로 향했다."
+  }
+]

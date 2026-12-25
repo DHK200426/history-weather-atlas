@@ -1,0 +1,231 @@
+[
+  {
+    "id": "kr-eulsa-protectorate-treaty-1905",
+    "slug": "eulsa-protectorate-treaty-1905",
+    "mmdd": "11-17",
+    "year": 1905,
+    "solar_year": 1905,
+    "display_date": "1905년 11월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "을사늑약 — 외교권을 빼앗긴 한성의 늦가을",
+    "one_liner": "1905년 11월 17일, 일본이 군대를 동원해 대한제국의 외교권을 박탈하는 을사늑약을 강제로 맺었습니다.",
+    "location": {
+      "name": "한성 (현 서울) 일본공사관",
+      "country": "대한제국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 5.4,
+      "temp_min_c": 2.8,
+      "temp_max_c": 8.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1905_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1905-11-17T00:00:00Z&time_end=1905-11-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1905년 11월 17일, 일본 제국은 군대를 동원해 대한제국 외부대신 박제순과 주한 일본공사 하야시 곤스케 사이에 이른바 을사늑약을 맺게 했다. 조약은 대한제국의 외교권을 박탈하고 일본에 통감부를 두도록 했으며, 고종과 대신들의 반대를 무시한 강압이었다. 을사늑약은 대한제국의 주권을 사실상 빼앗은 불평등 조약으로, 매국 5신과 민영환의 자결 등 격렬한 반발을 불렀다.",
+      "weather_context": "20CRv3 재분석에서 이날 한성 일본공사관 격자는 최저 2.8°C·최고 8.0°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1905년 11월 17일, 한성의 늦가을 하늘 아래에서 대한제국의 외교권이 일본에 넘어갔다.",
+      "significance": "대한제국의 외교권을 박탈하고 일제 통감 정치의 길을 연 강제 조약.",
+      "sources": [
+        {
+          "title": "Wikipedia — 을사조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%84%EC%82%AC%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1905",
+      "eulsa",
+      "japanese-empire",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Eulsa_retraction.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Eulsa_retraction.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Eulsa_retraction.jpg",
+      "title": "File:Eulsa retraction.jpg",
+      "dateLabel": "1905년 이후 (추정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "고종이 을사늑약의 무효를 알리기 위해 영국 국왕에게 보낸 문서(1905년) — 당시 문서",
+      "verified": true
+    },
+    "whyThisDaySky": "1905년 11월 17일, 한성의 하늘 아래에서 대한제국의 외교권이 강제로 빼앗겼다."
+  },
+  {
+    "id": "world-suez-canal-opens-1869",
+    "slug": "suez-canal-opens-1869",
+    "mmdd": "11-17",
+    "year": 1869,
+    "solar_year": 1869,
+    "display_date": "1869년 11월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "수에즈 운하 개통 — 두 바다를 잇는 164km",
+    "one_liner": "1869년 11월 17일, 지중해와 홍해를 잇는 수에즈 운하가 개통했습니다.",
+    "location": {
+      "name": "이집트 수에즈 운하 포트사이드",
+      "country": "이집트",
+      "lat": 31.26,
+      "lng": 32.3
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 20.4,
+      "temp_min_c": 18.9,
+      "temp_max_c": 22.0,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 5.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 5.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1869_TMIN_2m.nc?var=tmin&latitude=31.2600&longitude=32.3000&time_start=1869-11-17T00:00:00Z&time_end=1869-11-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1869년 11월 17일, 지중해와 홍해를 잇는 164km의 수에즈 운하가 개통됐다. 프랑스의 페르디낭 드 레셉스가 이끄는 회사가 10년간 공사를 진행했고, 갑문이 없는 해수면 운하로 설계됐다. 유럽과 아시아 사이의 항로가 크게 줄면서 세계 무역과 제국주의의 지형이 바뀌었고, 운하는 오늘날까지 세계 해운의 핵심 길목으로 남았다.",
+      "weather_context": "20CRv3 재분석에서 이날 이집트 수에즈 운하 포트사이드 격자는 최저 18.9°C·최고 22.0°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1869년 11월 17일, 포트사이드의 하늘 아래에서 수에즈 운하의 물길이 열렸다.",
+      "significance": "유럽과 아시아를 잇는 항로를 바꾼 세계 해운의 대전환점.",
+      "sources": [
+        {
+          "title": "Wikipedia — Suez Canal (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "egypt",
+      "1869",
+      "suez-canal",
+      "shipping",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Opening_of_the_Suez_Canal%2C_Port_Said%2C_1869.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Opening_of_the_Suez_Canal%2C_Port_Said%2C_1869.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Suez_Canal,_Port_Said,_1869.jpg",
+      "title": "File:Opening of the Suez Canal, Port Said, 1869.jpg",
+      "dateLabel": "1869-11-17 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1869년 11월 17일 포트사이드에서 열린 수에즈 운하 개통식 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1869년 11월 17일, 포트사이드의 하늘 아래에서 지중해와 홍해를 잇는 물길이 열렸다."
+  },
+  {
+    "id": "world-lunokhod-1-1970",
+    "slug": "lunokhod-1-1970",
+    "mmdd": "11-17",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 11월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루노호트 1호 — 달에 내려간 첫 로봇 탐사차",
+    "one_liner": "1970년 11월 17일, 소련의 달 탐사선 루나 17호가 루노호트 1호를 달 비의 바다에 내려보냈습니다.",
+    "location": {
+      "name": "달 비의 바다 (루나 17호 착륙지)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.1,
+      "temp_min_c": -2.0,
+      "temp_max_c": 6.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.9,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1970-11-17&end_date=1970-11-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 11월 17일, 소련의 루나 17호가 달의 비의 바다 서쪽에 착륙해 로봇 탐사차 루노호트 1호를 내려보냈다. 루노호트 1호는 지구 밖 천체의 표면을 스스로 달린 첫 탐사차로, 10개월 가까이 달 표면 10km를 넘게 누비며 사진과 토양 자료를 보내왔다. 태양광으로 움직이고 낮 동안만 활동하는 이 탐사차는 뒤에 루노호트 2호로 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 달 비의 바다 격자는 흐림(WMO 3)에 최저 -2.0°C·최고 6.9°C(일평균 2.1°C)였고, 강수량 0.0mm, 최대 풍속 24.9km/h였습니다. 1970년 11월 17일, 달의 비의 바다 하늘 아래로 루노호트 1호가 내려와 첫 바퀴 자국을 남겼다.",
+      "significance": "지구 밖 천체에서 움직인 최초의 로봇 탐사차.",
+      "sources": [
+        {
+          "title": "Wikipedia — Lunokhod 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Lunokhod_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "soviet-union",
+      "1970",
+      "space",
+      "moon",
+      "rover"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Luna_and_Lunokhod.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Luna_and_Lunokhod.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Luna_and_Lunokhod.png",
+      "title": "File:Luna and Lunokhod.png",
+      "dateLabel": "1971-03-16 (도해) (확정)",
+      "credit": "Post of Soviet Union Derivative of original CPA 3986 stamp uploaded 8 August 2008 by user Butko . / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "달에 착륙한 루나 17호와 루노호트 1호를 그린 소련 도해(1971년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 11월 17일, 달의 비의 바다 하늘 아래로 루노호트 1호가 내려와 첫 바퀴 자국을 남겼다.",
+    "time_of_day": "dawn"
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-typhoon-haiyan-2013",
+    "slug": "typhoon-haiyan-2013",
+    "mmdd": "11-08",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 11월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "슈퍼태풍 하이옌 — 필리핀을 덮친 순간 최강의 바람",
+    "one_liner": "2013년 11월 8일, 슈퍼태풍 하이옌(욜란다)이 필리핀 중부를 덮쳐 6천 명 넘게 목숨을 잃었습니다.",
+    "location": {
+      "name": "필리핀 레이테섬 기우안~타클로반",
+      "country": "필리핀",
+      "lat": 11.24,
+      "lng": 125.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.7,
+      "temp_min_c": 25.0,
+      "temp_max_c": 26.7,
+      "precip_mm": 101.5,
+      "wind_kmh_max": 54.3,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2400&longitude=125.0000&start_date=2013-11-08&end_date=2013-11-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 11월 8일, 관측 사상 최강급 태풍 중 하나인 하이옌(필리핀명 욜란다)이 필리핀 중부 비사야스를 덮쳤다. 상륙 당시 최대 풍속이 시속 300km를 넘었고, 5~7m의 폭풍 해일이 해안 마을을 휩쓸었다. 필리핀에서만 6,300명 이상이 목숨을 잃었고 타클로반 등이 초토화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 필리핀 레이테섬 기우안~타클로반 격자는 폭우(WMO 65)에 최저 25.0°C·최고 26.7°C(일평균 25.7°C)였고, 강수량 101.5mm, 최대 풍속 54.3km/h였습니다. 2013년 11월 8일, 슈퍼태풍 하이옌이 필리핀 중부의 하늘을 덮으며 해일과 폭풍을 몰고 왔다.",
+      "significance": "관측 사상 가장 강력한 상륙 태풍 중 하나로, 해안 도시의 재난 대비를 바꾼 재해.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Haiyan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Haiyan"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "philippines",
+      "2013",
+      "typhoon",
+      "haiyan",
+      "storm-surge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Haiyan_2013-11-08_0510Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Haiyan_2013-11-08_0510Z.jpg/1280px-Haiyan_2013-11-08_0510Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Haiyan_2013-11-08_0510Z.jpg",
+      "title": "File:Haiyan 2013-11-08 0510Z.jpg",
+      "dateLabel": "2013-11-08 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2013년 11월 8일 필리핀 파나이섬 상공의 슈퍼태풍 하이옌 — NASA 테라 위성",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 11월 8일, 슈퍼태풍 하이옌이 필리핀 중부의 하늘을 덮으며 해일과 폭풍을 몰고 왔다."
+  },
+  {
+    "id": "world-operation-torch-1942",
+    "slug": "operation-torch-1942",
+    "mmdd": "11-08",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 11월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "횃불 작전 — 북아프리카에 상륙한 연합군",
+    "one_liner": "1942년 11월 8일, 미·영 연합군이 모로코와 알제리에 대규모 상륙 작전을 시작했습니다.",
+    "location": {
+      "name": "알제리 알제 연안",
+      "country": "프랑스령 북아프리카",
+      "lat": 36.75,
+      "lng": 3.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.9,
+      "temp_min_c": 16.8,
+      "temp_max_c": 22.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.0,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.7500&longitude=3.0600&start_date=1942-11-08&end_date=1942-11-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 11월 8일, 드와이트 아이젠하워가 지휘하는 미·영 연합군이 모로코 카사블랑카와 알제리 오랑·알제 연안에 거의 동시에 상륙했다. 서부 특수부대는 예상 밖의 저항과 악천후에 부딪혔지만 카사블랑카를 비롯한 거점을 장악했다. 횃불 작전으로 연합군은 독일·이탈리아군을 동쪽에서 압박할 서부 전선을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 알제리 알제 연안 격자는 흐림(WMO 3)에 최저 16.8°C·최고 22.0°C(일평균 18.9°C)였고, 강수량 0.0mm, 최대 풍속 16.0km/h였습니다. 1942년 11월 8일, 북아프리카 알제의 하늘 아래로 연합군 수송선과 상륙정이 밀려들었다.",
+      "significance": "제2차 세계대전 북아프리카 전역을 연합군 쪽으로 돌린 대규모 상륙 작전.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Torch (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Torch"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "north-africa",
+      "1942",
+      "wwii",
+      "amphibious",
+      "operation-torch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/American_troops_on_board_a_landing_craft_heading_for_the_beaches_at_Oran_in_Algeria_during_Operation_%27Torch%27%2C_November_1942._A12661.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/American_troops_on_board_a_landing_craft_heading_for_the_beaches_at_Oran_in_Algeria_during_Operation_%27Torch%27%2C_November_1942._A12661.jpg/1280px-American_troops_on_board_a_landing_craft_heading_for_the_beaches_at_Oran_in_Algeria_during_Operation_%27Torch%27%2C_November_1942._A12661.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:American_troops_on_board_a_landing_craft_heading_for_the_beaches_at_Oran_in_Algeria_during_Operation_%27Torch%27,_November_1942._A12661.jpg",
+      "title": "File:American troops on board a landing craft heading for the beaches at Oran in Algeria during Operation 'Torch', November 1942. A12661.jpg",
+      "dateLabel": "1942-11 (확정)",
+      "credit": "Hudson, F A (Lt), Royal Navy official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 11월 알제리 오랑 해변으로 향하는 상륙정 위의 미군 — 횃불 작전",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 11월 8일, 알제의 새벽 하늘 아래로 연합군 상륙정이 밀려들었다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-battle-of-white-mountain-1620",
+    "slug": "battle-of-white-mountain-1620",
+    "mmdd": "11-08",
+    "year": 1620,
+    "solar_year": 1620,
+    "display_date": "1620년 11월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "백산 전투 — 두 시간 만에 갈린 보헤미아의 운명",
+    "one_liner": "1620년 11월 8일, 프라하 서쪽 백산에서 황제군이 반란군을 무찌르고 보헤미아의 운명을 갈랐습니다.",
+    "location": {
+      "name": "체코 프라하 서쪽 비예호르산",
+      "country": "보헤미아 왕국",
+      "lat": 50.078,
+      "lng": 14.319
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "11월의 보헤미아 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1620년 11월 8일 프라하 서쪽의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The Battle of White Mountain was fought on 8 November 1620 outside Prague in the early stages of the Thirty Years' War.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of White Mountain",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_White_Mountain"
+    },
+    "editorial": {
+      "summary": "1620년 11월 8일, 프라하 서쪽 백산에서 페르디난트 2세의 황제군이 프리드리히 5세를 지지하는 보헤미아 반란군을 무찔렀다. 전투는 두 시간 남짓 만에 끝났고, 이튿날 황제군이 프라하에 들어오자 프리드리히는 도망쳤다. 이 승리로 보헤미아의 개신교 반란은 꺾였고 30년 전쟁의 초기 판세가 황제 쪽으로 기울었다.",
+      "weather_context": "1620년 11월 8일, 프라하 서쪽 백산의 하늘 아래에서 두 시간 만에 전세가 갈렸다.",
+      "significance": "보헤미아 반란을 꺾고 30년 전쟁 초기 판세를 황제 쪽으로 기울인 전투.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of White Mountain (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_White_Mountain"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "bohemia",
+      "1620",
+      "thirty-years-war",
+      "prague",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1620년 11월 8일, 프라하 서쪽 백산의 하늘 아래에서 두 시간 만에 전세가 갈렸다."
+  }
+]

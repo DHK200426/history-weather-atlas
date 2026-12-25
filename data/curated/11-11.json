@@ -1,0 +1,200 @@
+[
+  {
+    "id": "world-armistice-wwi-1918",
+    "slug": "armistice-wwi-1918",
+    "mmdd": "11-11",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 11월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "컴피엔 정전 — 제1차 세계대전이 멈춘 11시",
+    "one_liner": "1918년 11월 11일 오전 11시, 컴피엔 숲에서 서명된 정전협정으로 제1차 세계대전의 총성이 멎었습니다.",
+    "location": {
+      "name": "프랑스 컴피엔 숲 리토주",
+      "country": "프랑스",
+      "lat": 49.427,
+      "lng": 2.906
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.8,
+      "temp_min_c": 5.5,
+      "temp_max_c": 10.2,
+      "precip_mm": 1.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 8.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 8.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1918_TMIN_2m.nc?var=tmin&latitude=49.4270&longitude=2.9060&time_start=1918-11-11T00:00:00Z&time_end=1918-11-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1918년 11월 11일 오전 5시, 독일 대표단이 프랑스 컴피엔 숲의 철도 차량에서 연합군과 정전협정에 서명했다. 협정은 같은 날 오전 11시에 발효돼 서부전선의 전투가 멎었다. 4년여의 대전으로 수백만 명이 목숨을 잃었고, 이날은 지금까지 세계 여러 나라의 전몰자 기념일로 남아 있다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 컴피엔 숲 리토주 격자는 최저 5.5°C·최고 10.2°C, 강수량 1.7mm의 비 날씨로 재분석됩니다. 1918년 11월 11일 오전 11시, 컴피엔 숲의 하늘 아래에서 포성이 멎었다.",
+      "significance": "제1차 세계대전을 끝낸 정전 협정이 발효된 날.",
+      "sources": [
+        {
+          "title": "Wikipedia — Armistice of 11 November 1918 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "france",
+      "1918",
+      "wwi",
+      "armistice",
+      "compiegne"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1918년 11월 11일 오전 11시, 컴피엔 숲의 하늘 아래에서 제1차 세계대전의 포성이 멎었다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 (발효)"
+  },
+  {
+    "id": "world-great-blue-norther-1911",
+    "slug": "great-blue-norther-1911",
+    "mmdd": "11-11",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 11월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그레이트 블루 노더 — 하루 만에 여름이 겨울로",
+    "one_liner": "1911년 11월 11일, 미국 중부에서 오후에는 27도를 넘다 밤에는 영하로 떨어지는 기록적 한파가 몰려왔습니다.",
+    "location": {
+      "name": "미국 미주리주 캔자스시티",
+      "country": "미국",
+      "lat": 39.1,
+      "lng": -94.58
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 14.6,
+      "temp_min_c": 7.0,
+      "temp_max_c": 22.2,
+      "precip_mm": 2.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=39.1000&longitude=265.4200&time_start=1911-11-11T00:00:00Z&time_end=1911-11-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 11월 11일, 거대한 한랭전선이 미국 중부를 덮쳐 많은 도시가 같은 날 최고기온과 최저기온 기록을 함께 갈아치웠다. 오후에는 화씨 70~80도(섭씨 21~27도)까지 오르던 기온이 해 질 무렵 화씨 10도대(영하)로 떨어졌다. 이날 토네이도 13개가 발생하고 오하이오에는 눈보라가 쳤으며, 오클라호마에서는 먼지 폭풍까지 일었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 미주리주 캔자스시티 격자는 최저 7.0°C·최고 22.2°C, 강수량 2.2mm의 비 날씨로 재분석됩니다. 1911년 11월 11일, 한낮의 봄 같은 하늘이 저녁에는 눈보라와 영하의 바람으로 바뀌었다.",
+      "significance": "같은 날 최고·최저 기록을 함께 갈아치운 기상 역사상 손꼽히는 급격한 한랭전선.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Blue Norther of November 11, 1911 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Blue_Norther_of_November_11,_1911"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1911",
+      "cold-front",
+      "weather-record",
+      "blizzard"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1911년 11월 11일, 한낮의 봄 같은 하늘이 저녁에는 눈보라와 영하의 바람으로 바뀌었다."
+  },
+  {
+    "id": "world-tycho-supernova-1572",
+    "slug": "tycho-supernova-1572",
+    "mmdd": "11-11",
+    "year": 1572,
+    "solar_year": 1572,
+    "display_date": "1572년 11월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "티코의 별 — 카시오페이아 하늘에 솟은 '새 별'",
+    "one_liner": "1572년 11월 11일, 덴마크 천문학자 튀코 브라헤가 카시오페이아자리에서 맨눈으로 보이는 새 별을 관측했습니다.",
+    "location": {
+      "name": "덴마크 베네섬 우라니보르크",
+      "country": "덴마크",
+      "lat": 55.99,
+      "lng": 12.75
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑은 밤하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1572년 11월 덴마크 밤하늘의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The more reliable contemporary reports state that the new star itself burst forth soon after November 2, 1572 and by November 11 it was already brighter than Jupiter.",
+      "hanja_seal": "星",
+      "source_name": "Wikipedia — SN 1572",
+      "source_url": "https://en.wikipedia.org/wiki/SN_1572"
+    },
+    "editorial": {
+      "summary": "1572년 11월, 카시오페이아자리 밤하늘에 맨눈으로 보이는 밝은 별이 나타났다. 튀코 브라헤는 11월 11일 무렵 이 별을 관측하고 『새 별에 관하여』를 써서, 하늘이 변하지 않는다는 아리스토텔레스의 믿음을 깨뜨렸다. 이 초신성(SN 1572)은 '티코의 별'로 불리며 근대 천문학의 출발점 중 하나가 됐다.",
+      "weather_context": "1572년 11월 11일, 카시오페이아자리 밤하늘에 목성보다 밝은 '새 별'이 솟아올랐다.",
+      "significance": "하늘이 불변한다는 고대 우주관을 흔든 초신성 관측.",
+      "sources": [
+        {
+          "title": "Wikipedia — SN 1572 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SN_1572"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "denmark",
+      "1572",
+      "supernova",
+      "astronomy",
+      "tycho-brahe"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1572년 11월 11일, 카시오페이아자리 밤하늘에 목성보다 밝은 '새 별'이 솟아올랐다.",
+    "time_of_day": "night"
+  }
+]

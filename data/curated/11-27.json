@@ -1,0 +1,212 @@
+[
+  {
+    "id": "world-council-of-clermont-1095",
+    "slug": "council-of-clermont-1095",
+    "mmdd": "11-27",
+    "year": 1095,
+    "solar_year": 1095,
+    "display_date": "1095년 11월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "클레르몽 공의회 — 교황이 외친 '신을 위하여'",
+    "one_liner": "1095년 11월 27일, 교황 우르바누스 2세가 클레르몽 공의회 마지막 날 연설에서 제1차 십자군 원정을 촉구했습니다.",
+    "location": {
+      "name": "프랑스 오베르뉴 클레르몽",
+      "country": "아키텐 공국",
+      "lat": 45.78,
+      "lng": 3.08
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "11월의 오베르뉴 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1095년 11월 클레르몽의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "While the council is known today primarily for the speech Pope Urban gave on the final day, it was primarily a synod focused on implementing the Cluniac reforms, enacting decrees and settling local and regional issues.",
+      "hanja_seal": "會",
+      "source_name": "Wikipedia — Council of Clermont",
+      "source_url": "https://en.wikipedia.org/wiki/Council_of_Clermont"
+    },
+    "editorial": {
+      "summary": "1095년 11월 27일, 교황 우르바누스 2세가 프랑스 중부 클레르몽에서 열린 공의회 마지막 날 대중 연설을 통해 동방 기독교도를 돕고 예루살렘을 회복할 원정을 촉구했다. 연설이 끝나자 군중은 '신을 위하여(Deus vult)'를 외치며 원정을 자원했고, 이는 1096년 시작된 제1차 십자군의 출발점이 됐다. 공의회 자체는 클뤼니 개혁을 다루는 교회 회의였지만, 마지막 날의 연설로 역사에 남았다.",
+      "weather_context": "1095년 11월 27일, 클레르몽의 하늘 아래에서 교황의 연설이 제1차 십자군을 불러냈다.",
+      "significance": "제1차 십자군 원정과 2세기 넘는 십자군 시대의 출발점이 된 연설.",
+      "sources": [
+        {
+          "title": "Wikipedia — Council of Clermont (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Council_of_Clermont"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1095",
+      "crusades",
+      "clermont",
+      "urban-ii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1095년 11월 27일, 클레르몽의 하늘 아래에서 교황의 연설이 제1차 십자군을 불러냈다."
+  },
+  {
+    "id": "world-mars-2-impact-1971",
+    "slug": "mars-2-impact-1971",
+    "mmdd": "11-27",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 11월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스 2호 — 화성 표면에 닿은 첫 인류의 물체",
+    "one_liner": "1971년 11월 27일, 소련의 마스 2호 착륙선이 화성 표면에 추락하며 인류 최초로 화성에 닿은 물체가 됐습니다.",
+    "location": {
+      "name": "화성 (남위 45°, 동경 47° 부근)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.4,
+      "temp_min_c": 4.6,
+      "temp_max_c": 6.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.6,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1971-11-27&end_date=1971-11-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 11월 27일, 소련의 마스 2호가 화성 궤도에 들어가던 중 분리된 착륙선이 대기권에 들어갔다. 그러나 진입 각도가 너무 가파랐던 탓인지 낙하산이 펼쳐지지 않아 착륙선은 화성 표면에 추락했다. 착륙에는 실패했지만 마스 2호의 착륙선은 인류가 만든 물체 가운데 처음으로 화성 표면에 닿은 물체가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 화성 격자는 흐림(WMO 3)에 최저 4.6°C·최고 6.2°C(일평균 5.4°C)였고, 강수량 0.0mm, 최대 풍속 21.6km/h였습니다. 1971년 11월 27일, 화성의 먼지 폭풍이 부는 하늘 아래로 마스 2호의 착륙선이 떨어졌다.",
+      "significance": "인류 최초로 화성 표면에 도달한 물체를 보낸 임무.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars 2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_2"
+        },
+        {
+          "title": "ESA — On this day: Mars 2 and 3 arrive (2004)",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/19-may"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "soviet-union",
+      "1971",
+      "space",
+      "mars",
+      "mars-2"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1971년 11월 27일, 화성의 먼지 폭풍이 부는 하늘 아래로 마스 2호의 착륙선이 떨어졌다."
+  },
+  {
+    "id": "world-battle-of-cape-spartivento-1940",
+    "slug": "battle-of-cape-spartivento-1940",
+    "mmdd": "11-27",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 11월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스파르티벤토 곶 해전 — 지중해의 짧은 포격전",
+    "one_liner": "1940년 11월 27일, 사르데냐 남쪽 스파르티벤토 곶 앞바다에서 영국과 이탈리아 함대가 맞붙었습니다.",
+    "location": {
+      "name": "지중해 사르데냐 남쪽 스파르티벤토 곶",
+      "country": "이탈리아",
+      "lat": 38.43,
+      "lng": 8.87
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.2,
+      "temp_min_c": 12.6,
+      "temp_max_c": 13.8,
+      "precip_mm": 1.6,
+      "wind_kmh_max": 22.7,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.4300&longitude=8.8700&start_date=1940-11-27&end_date=1940-11-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 11월 27일, 지중해 사르데냐 남쪽 스파르티벤토 곶 앞바다에서 제임스 소머빌 제독의 영국 함대와 이니고 캄피오니 제독의 이탈리아 함대가 약 한 시간가량 교전했다. 양측은 큰 타격 없이 물러났고 전술적 승패는 분명하지 않았지만, 이 해전은 타란토 공습 이후 지중해 해상 수송을 둘러싼 영국과 이탈리아의 긴장을 드러냈다.",
+      "weather_context": "ERA5 재분석에서 이날 지중해 사르데냐 남쪽 스파르티벤토 곶 격자는 이슬비(WMO 51)에 최저 12.6°C·최고 13.8°C(일평균 13.2°C)였고, 강수량 1.6mm, 최대 풍속 22.7km/h였습니다. 1940년 11월 27일, 지중해 사르데냐 남쪽 바다의 하늘 아래에서 두 함대가 포격을 주고받았다.",
+      "significance": "타란토 공습 직후 지중해 패권을 둘러싸고 벌어진 영국·이탈리아 해전.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Cape Spartivento (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Spartivento"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "italy",
+      "1940",
+      "wwii",
+      "mediterranean",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/HMS_Southampton_attack.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/HMS_Southampton_attack.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_Southampton_attack.jpg",
+      "title": "File:HMS Southampton attack.jpg",
+      "dateLabel": "1940-11-27 (확정)",
+      "credit": "Priest, L C (Lt), Royal Navy official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 11월 27일 사르데냐 앞바다에서 포격하는 영국 순양함 HMS 사우샘프턴 — L.C. 프리스트 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 11월 27일, 지중해 사르데냐 남쪽 바다의 하늘 아래에서 두 함대가 포격을 주고받았다."
+  }
+]

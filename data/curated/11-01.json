@@ -1,0 +1,224 @@
+[
+  {
+    "id": "world-all-saints-flood-1570",
+    "slug": "all-saints-flood-1570",
+    "mmdd": "11-01",
+    "year": 1570,
+    "solar_year": 1570,
+    "display_date": "1570년 11월 1일 (11월 1~2일 밤)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "만성절 대홍수 — 1570년 북해가 삼킨 둑",
+    "one_liner": "1570년 11월 1~2일, 만성절 밤의 폭풍 해일이 스페인령 네덜란드 해안을 덮쳐 둑을 넘었습니다.",
+    "location": {
+      "name": "스페인령 네덜란드 베르헌오프줌~동프리슬란트 해안",
+      "country": "스페인령 네덜란드",
+      "lat": 51.49,
+      "lng": 4.3
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍 해일",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1570년 북해 연안의 해일 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "With a level of more than four meters above the mean high water, the flood was well above the height of the dikes existing at the time",
+      "hanja_seal": "潮",
+      "source_name": "Wikipedia — All Saints' Flood (1570)",
+      "source_url": "https://en.wikipedia.org/wiki/All_Saints%27_Flood_(1570)"
+    },
+    "editorial": {
+      "summary": "1570년 11월 1~2일 밤, 만성절 연휴에 북해 연안을 거대한 폭풍 해일이 덮쳤다. 해수면은 평균 고수면보다 4m 이상 높아 당시의 낡은 둑을 넘었고, 네덜란드와 동프리슬란트 해안이 광범위하게 침수됐다. 사망자는 대략 2만 5천 명으로 추정되며 20세기 이전 북해 최악의 홍수로 꼽힌다. 베르헌오프줌 당국은 역사상 처음으로 해일 경보를 냈지만 대부분의 주민에게는 닿지 못했다.",
+      "weather_context": "만성절 밤, 북해의 폭풍 해일이 당시 둑보다 4m나 높이 치솟아 네덜란드 해안을 삼켰다.",
+      "significance": "근대 이전 북해 최악의 해일 재해이자, 역사상 처음으로 해일 경보가 발령된 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — All Saints' Flood (1570) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/All_Saints%27_Flood_(1570)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "netherlands",
+      "1570",
+      "storm-surge",
+      "flood",
+      "north-sea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1570년 11월 1일 밤, 만성절의 북해 폭풍 해일이 4m 높이로 둑을 넘어 해안을 삼켰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-gavotti-first-aerial-bomb-1911",
+    "slug": "gavotti-first-aerial-bomb-1911",
+    "mmdd": "11-01",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 11월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "하늘에서 떨어진 첫 폭탄 — 1911년 아이인 자라",
+    "one_liner": "1911년 11월 1일, 이탈리아 조종사 줄리오 가보티가 비행기에서 세계 최초로 폭탄을 떨어뜨렸습니다.",
+    "location": {
+      "name": "오스만령 리비아 아이인 자라·타주라 오아시스",
+      "country": "오스만 제국",
+      "lat": 32.85,
+      "lng": 13.15
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 22.4,
+      "temp_min_c": 18.8,
+      "temp_max_c": 25.9,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=32.8500&longitude=13.1500&time_start=1911-11-01T00:00:00Z&time_end=1911-11-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 11월 1일, 이탈리아-튀르크 전쟁 중 이탈리아군 중위 줄리오 가보티가 에트리히 타우베 단엽기를 몰아 리비아의 아이인 자라와 타주라 상공을 날았다. 그는 약 180m 상공에서 자몽 크기의 수류탄 네 발의 신관을 돌려 떨어뜨렸고, 이것이 비행기에서 투하된 최초의 기록된 공중 폭격이 됐다. 오스만 제국은 항의했고, 이탈리아는 1899년 헤이그 협약의 폭탄 투하 금지가 경비행기에는 적용되지 않는다고 주장했다.",
+      "weather_context": "20CRv3 재분석에서 이날 오스만령 리비아 아이인 자라·타주라 오아시스 격자는 최저 18.8°C·최고 25.9°C, 강수량 0.9mm의 비 없음 날씨로 재분석됩니다. 1911년 11월 1일, 리비아 아이인 자라 상공의 하늘 아래에서 비행기가 처음으로 폭탄을 떨어뜨렸다.",
+      "significance": "항공기가 전쟁의 무대가 된 첫 순간으로, 20세기 공중전의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Giulio Gavotti (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Giulio_Gavotti"
+        },
+        {
+          "title": "Wikipedia — Italo-Turkish War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "libya",
+      "1911",
+      "aviation",
+      "italo-turkish-war",
+      "airstrike"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Giulio_Gavotti.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Giulio_Gavotti.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Giulio_Gavotti.jpg",
+      "title": "File:Giulio Gavotti.jpg",
+      "dateLabel": "1910",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1910년 로마에서 파르망 복엽기에 탄 이탈리아군 중위 줄리오 가보티 — 이듬해 11월 리비아 상공에서 첫 공중 폭격을 했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1911년 11월 1일, 리비아의 하늘을 날던 비행기에서 처음으로 폭탄이 떨어졌다."
+  },
+  {
+    "id": "world-ivy-mike-1952",
+    "slug": "ivy-mike-1952",
+    "mmdd": "11-01",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 11월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아이비 마이크 — 에니웨톡 환초의 첫 수소폭탄",
+    "one_liner": "1952년 11월 1일, 미국이 태평양 에니웨톡 환초에서 첫 수소폭탄 실험 '아이비 마이크'를 터뜨렸습니다.",
+    "location": {
+      "name": "마셜 제도 에니웨톡 환초 엘루겔랩섬",
+      "country": "마셜 제도",
+      "lat": 11.6667,
+      "lng": 162.1869
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 26.5,
+      "temp_min_c": 25.1,
+      "temp_max_c": 28.0,
+      "precip_mm": 9.8,
+      "wind_kmh_max": 32.4,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.6667&longitude=162.1869&start_date=1952-11-01&end_date=1952-11-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1952년 11월 1일, 미국은 태평양 에니웨톡 환초의 엘루겔랩섬에서 최초의 완전한 위력 다단열핵무기 실험 '아이비 마이크'를 실시했다. 텔러-울람 설계를 적용한 이 폭발의 위력은 TNT 10.4메가톤으로, 이전 최대 시험인 그린하우스 조지(25만 톤)를 훨씬 넘어섰다. 폭발로 엘루겔랩섬은 사라졌고 냉전 핵 경쟁은 수소폭탄 단계로 들어섰다.",
+      "weather_context": "ERA5 재분석에서 이날 마셜 제도 에니웨톡 환초 엘루겔랩섬 격자는 비(WMO 61)에 최저 25.1°C·최고 28.0°C(일평균 26.5°C)였고, 강수량 9.8mm, 최대 풍속 32.4km/h였습니다. 1952년 11월 1일, 에니웨톡 환초의 하늘 아래에서 첫 수소폭탄이 터졌다.",
+      "significance": "인류 최초의 수소폭탄 실험이자 냉전 핵 개발 경쟁의 분기점.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ivy Mike (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ivy_Mike"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "marshall-islands",
+      "1952",
+      "nuclear",
+      "hydrogen-bomb",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/IvyMike2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/IvyMike2.jpg/1280px-IvyMike2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:IvyMike2.jpg",
+      "title": "File:IvyMike2.jpg",
+      "dateLabel": "1952-11-01 (확정)",
+      "credit": "Photo courtesy of National Nuclear Security Administration / Nevada Site Office / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1952년 11월 1일 에니웨톡 환초에서 터진 첫 수소폭탄 실험 '아이비 마이크' — 10.4메가톤의 버섯구름",
+      "verified": true
+    },
+    "whyThisDaySky": "1952년 11월 1일, 에니웨톡 환초의 하늘 아래에서 첫 수소폭탄이 1,040만 톤의 불덩이로 터졌다."
+  }
+]

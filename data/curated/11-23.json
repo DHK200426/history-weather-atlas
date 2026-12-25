@@ -1,0 +1,211 @@
+[
+  {
+    "id": "kr-yeonpyeong-bombardment-2010",
+    "slug": "yeonpyeong-bombardment-2010",
+    "mmdd": "11-23",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 11월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "연평도 포격 — 대연평도에 떨어진 포탄",
+    "one_liner": "2010년 11월 23일, 북한이 대연평도에 포격을 퍼부어 해병대원과 민간인 4명이 목숨을 잃었습니다.",
+    "location": {
+      "name": "인천광역시 옹진군 대연평도",
+      "country": "대한민국",
+      "lat": 37.66,
+      "lng": 125.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 4.8,
+      "temp_min_c": 2.8,
+      "temp_max_c": 7.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.2,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6600&longitude=125.7000&start_date=2010-11-23&end_date=2010-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 11월 23일 오후 2시 30분경, 북한이 남북장성급 군사회담 통지문을 보낸 뒤 대연평도에 포탄을 퍼부었다. 대한민국 해병대는 즉시 대응사격에 나섰고 서해 5도에 '진돗개 하나'가 발령됐다. 이 포격으로 해병대원 2명과 민간인 2명이 목숨을 잃고 19명이 다쳤으며, 연평도 주민들이 대피하는 등 남북 관계가 다시 긴장에 휩싸였다.",
+      "weather_context": "ERA5 재분석에서 이날 인천광역시 옹진군 대연평도 격자는 흐림(WMO 3)에 최저 2.8°C·최고 7.2°C(일평균 4.8°C)였고, 강수량 0.0mm, 최대 풍속 28.2km/h였습니다. 2010년 11월 23일, 대연평도의 맑은 오후 하늘 아래로 포탄이 떨어지며 섬이 연기로 덮였다.",
+      "significance": "서해 5도에서 민간 피해까지 낸 무력 도발로, 남북 군사적 긴장의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 연평도 포격전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%8F%89%EB%8F%84_%ED%8F%AC%EA%B2%A9%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2010",
+      "yeonpyeong",
+      "north-korea",
+      "shelling"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_%287445571570%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_%287445571570%29.jpg/1280px-2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_%287445571570%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_(7445571570).jpg",
+      "title": "File:2010.11.23 북한 해안포 발사로 불타는 연평도 (7445571570).jpg",
+      "dateLabel": "2010-11-23 (확정)",
+      "credit": "대한민국 국군 Republic of Korea Armed Forces / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "2010년 11월 23일 북한 해안포 발사로 불타는 연평도 — 대한민국 국군",
+      "verified": true
+    },
+    "whyThisDaySky": "2010년 11월 23일, 대연평도의 오후 하늘 아래로 포탄이 떨어지며 섬이 연기로 덮였다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시 30분"
+  },
+  {
+    "id": "world-irpinia-earthquake-1980",
+    "slug": "irpinia-earthquake-1980",
+    "mmdd": "11-23",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 11월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이르피니아 지진 — 이탈리아 남부를 흔든 90초",
+    "one_liner": "1980년 11월 23일, 이탈리아 남부 이르피니아에서 규모 6.9의 지진이 발생해 2천 명 넘게 목숨을 잃었습니다.",
+    "location": {
+      "name": "이탈리아 캄파니아주 산탄젤로 데이 롬바르디",
+      "country": "이탈리아",
+      "lat": 40.84,
+      "lng": 15.28
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.0,
+      "temp_min_c": 3.9,
+      "temp_max_c": 14.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 4.6,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.8400&longitude=15.2800&start_date=1980-11-23&end_date=1980-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 11월 23일 저녁, 이탈리아 남부 캄파니아와 바실리카타를 규모 6.9의 지진이 덮쳤다. 산탄젤로 데이 롬바르디 일대가 거의 전파됐고 2,483명 이상이 목숨을 잃었으며 25만 명이 집을 잃었다. 느린 구조와 허술한 구호가 이탈리아 정부에 대한 큰 비판을 불러일으켰다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 캄파니아주 산탄젤로 데이 롬바르디 격자는 흐림(WMO 3)에 최저 3.9°C·최고 14.5°C(일평균 9.0°C)였고, 강수량 0.0mm, 최대 풍속 4.6km/h였습니다. 1980년 11월 23일 저녁, 이탈리아 남부 이르피니아의 하늘 아래 땅이 크게 흔들렸다.",
+      "significance": "이탈리아 현대사에서 가장 큰 피해를 남긴 지진 중 하나.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1980 Irpinia earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1980_Irpinia_earthquake"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1980",
+      "earthquake",
+      "irpinia",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1980년 11월 23일 저녁, 이탈리아 남부 이르피니아의 하늘 아래 땅이 크게 흔들렸다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-new-shepard-first-landing-2015",
+    "slug": "new-shepard-first-landing-2015",
+    "mmdd": "11-23",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 11월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴 셰퍼드 — 우주에 갔다가 스스로 착륙한 첫 로켓",
+    "one_liner": "2015년 11월 23일, 블루 오리진이 준궤도 로켓 뉴 셰퍼드를 우주에 보낸 뒤 수직으로 착륙시키는 데 성공했습니다.",
+    "location": {
+      "name": "미국 텍사스주 밴혼 (블루오리진 발사장)",
+      "country": "미국",
+      "lat": 31.42,
+      "lng": -104.76
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.1,
+      "temp_min_c": 6.8,
+      "temp_max_c": 16.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.4,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.4200&longitude=-104.7600&start_date=2015-11-23&end_date=2015-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 11월 23일, 제프 베이조스의 블루 오리진은 텍사스 서부 발사장에서 준궤도 로켓 뉴 셰퍼드를 발사했다. 로켓은 우주 경계를 넘었다가 다시 내려와 발사대에서 몇 km 떨어진 곳에 수직으로 착륙했다. 우주에 올라간 로켓을 통째로 회수하는 데 성공한 첫 사례였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 밴혼 격자는 흐림(WMO 3)에 최저 6.8°C·최고 16.4°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 10.4km/h였습니다. 2015년 11월 23일, 텍사스 서부 하늘을 뚫고 올라간 뉴 셰퍼드가 같은 하늘 아래 수직으로 돌아와 섰다.",
+      "significance": "우주까지 올라간 로켓을 재사용 가능한 형태로 수직 착륙시킨 첫 성공.",
+      "sources": [
+        {
+          "title": "Wikipedia — New Shepard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/New_Shepard"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2015",
+      "space",
+      "blue-origin",
+      "reusable-rocket"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2015년 11월 23일, 텍사스 서부 하늘을 뚫고 올라간 뉴 셰퍼드가 같은 하늘 아래 수직으로 돌아와 섰다."
+  }
+]

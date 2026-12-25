@@ -1,0 +1,234 @@
+[
+  {
+    "id": "kr-min-yeonghwan-1905",
+    "slug": "min-yeonghwan-1905",
+    "mmdd": "11-30",
+    "year": 1905,
+    "solar_year": 1905,
+    "display_date": "1905년 11월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "민영환의 자결 — '죽기를 각오하는 자 삶을 얻으리'",
+    "one_liner": "1905년 11월 30일, 대한제국 시종무관장 민영환이 을사늑약에 항의하며 유서를 남기고 자결했습니다.",
+    "location": {
+      "name": "한성 (현 서울)",
+      "country": "대한제국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 4.8,
+      "temp_min_c": 1.9,
+      "temp_max_c": 7.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1905_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1905-11-30T00:00:00Z&time_end=1905-11-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1905년 11월 30일, 대한제국 시종무관장 민영환은 을사늑약 체결을 개탄하며 '마지막으로 우리 대한제국 이천만 동포에게 고함'이라는 유서를 남기고 스스로 목숨을 끊었다. 그는 요즘 말로 '살기를 바라는 자는 반드시 죽고, 죽기를 각오하는 자는 삶을 얻을 것'이라는 문구를 남겼다. 그의 죽음은 을사늑약에 반대하는 전국적 의병 운동의 불씨가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 한성 격자는 최저 1.9°C·최고 7.7°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1905년 11월 30일, 한성의 늦가을 하늘 아래에서 민영환의 유서가 동포들에게 전해졌다.",
+      "significance": "을사늑약에 맞선 지식인·관료의 최초 항거로, 의병운동을 불러낸 자결.",
+      "sources": [
+        {
+          "title": "Wikipedia — 민영환 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%98%81%ED%99%98"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1905",
+      "eulsa",
+      "min-yeonghwan",
+      "martyr"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Min_Yeong-hwan_Portrait.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Min_Yeong-hwan_Portrait.jpg/1280px-Min_Yeong-hwan_Portrait.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Min_Yeong-hwan_Portrait.jpg",
+      "title": "File:Min Yeong-hwan Portrait.jpg",
+      "dateLabel": "1900년경 (추정)",
+      "credit": "The_passing_of_Korea.djvu : Homer Hulbert . Original uploader was Ryuch at en.wikisource derivative work: — billinghurst sDrewth / Wikimedia",
+      "license": "Public Domain",
+      "captionKo": "1900년 무렵 민영환 초상 — 1905년 11월 30일 을사늑약에 항의해 자결했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1905년 11월 30일, 한성의 늦가을 하늘 아래에서 민영환이 을사늑약을 규탄하며 유서를 남겼다."
+  },
+  {
+    "id": "world-winter-war-begins-1939",
+    "slug": "winter-war-begins-1939",
+    "mmdd": "11-30",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 11월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "겨울전쟁 — 영하 40도의 핀란드에 들어간 소련군",
+    "one_liner": "1939년 11월 30일, 소련이 핀란드를 침공하며 겨울전쟁이 시작돼 소련군은 혹한 속에서 막대한 타격을 입었습니다.",
+    "location": {
+      "name": "핀란드 만 카렐리야 지협 (마이닐라)",
+      "country": "핀란드",
+      "lat": 60.25,
+      "lng": 29.85
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -0.8,
+      "temp_min_c": -1.3,
+      "temp_max_c": -0.2,
+      "precip_mm": 1.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=60.2500&longitude=29.8500&time_start=1939-11-30T00:00:00Z&time_end=1939-11-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 11월 30일, 소련은 마이닐라 포격 사건을 구실로 핀란드를 침공하며 겨울전쟁을 시작했다. 소련군은 병력과 장비에서 압도적이었지만 핀란드군의 유격전과 혹독한 추위에 막혀 3개월 반 넘게 고전했고, 혹한은 소련군에게 막대한 손실을 안겼다. 전쟁은 1940년 3월 모스크바 평화조약으로 끝났지만, 소련의 국제적 위신은 크게 떨어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 핀란드 만 카렐리야 지협 격자는 최저 -1.3°C·최고 -0.2°C, 강수량 1.3mm의 쌀쌀함 날씨로 재분석됩니다. 1939년 11월 30일, 핀란드 카렐리야 지협의 하늘 아래로 소련군이 국경을 넘어왔다.",
+      "significance": "소련의 핀란드 침공으로, 혹한과 게릴라전이 강대국을 꺾을 수 있음을 보여준 전쟁.",
+      "sources": [
+        {
+          "title": "Wikipedia — Winter War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Winter_War"
+        },
+        {
+          "title": "Wikipedia — Shelling of Mainila (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Shelling_of_Mainila"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "finland",
+      "1939",
+      "wwii",
+      "winter-war",
+      "soviet-union"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Finnish_soldiers_marching.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Finnish_soldiers_marching.jpg/1280px-Finnish_soldiers_marching.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Finnish_soldiers_marching.jpg",
+      "title": "File:Finnish soldiers marching.jpg",
+      "dateLabel": "1939~1940",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "겨울전쟁 당시 눈 속을 행군하는 핀란드군 — 1939~1940년",
+      "verified": true
+    },
+    "whyThisDaySky": "1939년 11월 30일, 핀란드 카렐리야 지협의 하늘 아래로 소련군이 국경을 넘어왔다."
+  },
+  {
+    "id": "world-sylacauga-meteorite-1954",
+    "slug": "sylacauga-meteorite-1954",
+    "mmdd": "11-30",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 11월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "운석에 맞은 여인 — 앨라배마 하늘에서 떨어진 돌",
+    "one_liner": "1954년 11월 30일, 앨라배마주 실라코가에서 운석 한 조각이 지붕을 뚫고 들어와 소파에 누운 여성을 맞혔습니다.",
+    "location": {
+      "name": "미국 앨라배마주 오크그로브 (실라코가)",
+      "country": "미국",
+      "lat": 33.19,
+      "lng": -86.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.1,
+      "temp_min_c": 2.9,
+      "temp_max_c": 15.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.1900&longitude=-86.2900&start_date=1954-11-30&end_date=1954-11-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1954년 11월 30일 정오 무렵, 앨라배마주 실라코가 부근 오크그로브의 하늘에 불덩이가 보였다. 운석은 세 조각으로 나뉘었고 그중 한 조각이 지붕을 뚫고 거실 소파에서 낮잠을 자던 앤 호지스의 몸을 맞혔다. 호지스는 팔과 엉덩이에 멍이 들었을 뿐 살아남았고, 문서로 기록된 운석에 맞은 첫 사람이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 앨라배마주 오크그로브 격자는 흐림(WMO 3)에 최저 2.9°C·최고 15.4°C(일평균 8.1°C)였고, 강수량 0.0mm, 최대 풍속 12.7km/h였습니다. 1954년 11월 30일, 앨라배마 오크그로브의 하늘에서 떨어진 운석 한 조각이 지붕을 뚫고 여성을 맞혔다.",
+      "significance": "문서로 확인된 최초의 '운석에 맞은 사람' 사건.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sylacauga (meteorite) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sylacauga_(meteorite)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1954",
+      "meteorite",
+      "alabama",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/2024-10-21_-_Tuscaloosa%2C_AL%2C_USA_-_Hodges_%28Sylacauga%29_Meteorite.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/2024-10-21_-_Tuscaloosa%2C_AL%2C_USA_-_Hodges_%28Sylacauga%29_Meteorite.jpg/1280px-2024-10-21_-_Tuscaloosa%2C_AL%2C_USA_-_Hodges_%28Sylacauga%29_Meteorite.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024-10-21_-_Tuscaloosa,_AL,_USA_-_Hodges_(Sylacauga)_Meteorite.jpg",
+      "title": "File:2024-10-21 - Tuscaloosa, AL, USA - Hodges (Sylacauga) Meteorite.jpg",
+      "dateLabel": "2024-10-21 (확정)",
+      "credit": "Kai NeSmith / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "앨라배마 자연사박물관에 전시된 호지스(실라코가) 운석 — 1954년 11월 30일 여성을 맞힌 조각",
+      "verified": true
+    },
+    "whyThisDaySky": "1954년 11월 30일, 앨라배마 오크그로브의 하늘에서 떨어진 운석 한 조각이 지붕을 뚫고 여성을 맞혔다."
+  }
+]

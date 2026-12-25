@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-first-gagyanal-1926",
+    "slug": "first-gagyanal-1926",
+    "mmdd": "11-04",
+    "year": 1926,
+    "solar_year": 1926,
+    "display_date": "1926년 11월 4일 (음력 9월 29일)",
+    "calendar_type": "lunar",
+    "calendar_note": "조선어연구회와 신민사가 훈민정음 반포 480주년을 기념해 음력 9월 29일에 연 제1회 가갸날 행사를 양력으로 환산하면 1926년 11월 4일입니다.",
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "제1회 가갸날 — 훈민정음 반포 여덟 회갑에",
+    "one_liner": "1926년 11월 4일(음력 9월 29일), 조선어연구회가 훈민정음 반포 480주년을 기념해 첫 가갸날 행사를 열었습니다.",
+    "location": {
+      "name": "서울 (조선어연구회)",
+      "country": "일제강점기 조선",
+      "lat": 37.57,
+      "lng": 126.99
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 9.1,
+      "temp_min_c": 6.1,
+      "temp_max_c": 12.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1926_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9900&time_start=1926-11-04T00:00:00Z&time_end=1926-11-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1926년 11월 4일(음력 9월 29일), 조선어연구회와 신민사는 세종이 훈민정음을 반포한 지 여덟 회갑(480년)이 되는 날을 기념해 제1회 '가갸날' 행사를 열었다. 당시 한글을 '가갸글'이라고 부른 데서 이름이 붙었고, 이 날이 오늘날 한글날의 기원이 됐다. 뒤에 주시경이 제안한 '한글'이라는 이름이 널리 쓰이며 가갸날은 한글날로 바뀌었다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 격자는 최저 6.1°C·최고 12.1°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1926년 11월 4일, 훈민정음 반포 480년을 맞은 서울의 하늘 아래에서 첫 가갸날이 열렸다.",
+      "significance": "오늘날 한글날의 기원이 된 첫 기념 행사.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한글날 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80%EB%82%A0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1926",
+      "hangul",
+      "gagyanal",
+      "joseoneohakhoe"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1926년 11월 4일, 훈민정음 반포 480년을 맞은 서울의 하늘 아래에서 첫 가갸날이 열렸다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-florence-flood-1333",
+    "slug": "florence-flood-1333",
+    "mmdd": "11-04",
+    "year": 1333,
+    "solar_year": 1333,
+    "display_date": "1333년 11월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "1333년 아르노강 대홍수 — 빌라니가 적은 피렌체의 나흘",
+    "one_liner": "1333년 11월 4일, 나흘간 쏟아진 비로 아르노강이 불어나 피렌체를 덮치고 다리가 무너졌습니다.",
+    "location": {
+      "name": "이탈리아 피렌체 아르노강",
+      "country": "피렌체 공화국",
+      "lat": 43.77,
+      "lng": 11.25
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "heavy-rain",
+      "label": "나흘 장대비",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1333년 11월 피렌체의 폭우 기록은 계측 수치가 아니라 연대기 서술로만 전함",
+      "raw_text": "dal 1º novembre si ebbe un gran diluvio d'acqua, che si rovesciò su Firenze e su tutta la Toscana per quattro giorni e quattro notti",
+      "hanja_seal": "雨",
+      "source_name": "Wikipedia (it) — Alluvione di Firenze del 1333",
+      "source_url": "https://it.wikipedia.org/wiki/Alluvione_di_Firenze_del_1333"
+    },
+    "editorial": {
+      "summary": "1333년 11월 4일, 11월 1일부터 나흘 밤낮 쏟아진 비로 아르노강이 불어나 피렌체를 덮쳤다. 연대기작가 조반니 빌라니는 강물이 산살비 평야를 덮고 밤에는 성벽을 뚫어 시내를 채웠으며, 세례당의 기둥 절반까지 물이 찼다고 적었다. 폰테 베키오를 비롯한 다리들이 무너졌고, 피렌체는 오늘날까지 이 날을 기리는 수위 표지를 남겼다.",
+      "weather_context": "1333년 11월 4일, 나흘째 쏟아진 비로 아르노강이 불어나 피렌체의 다리와 골목을 삼켰다.",
+      "significance": "빌라니의 『새 연대기』가 증언한 피렌체 최초의 대홍수 기록.",
+      "sources": [
+        {
+          "title": "Wikipedia (it) — Alluvione di Firenze del 1333 (CC BY-SA 4.0)",
+          "url": "https://it.wikipedia.org/wiki/Alluvione_di_Firenze_del_1333"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "italy",
+      "1333",
+      "florence",
+      "arno",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1333년 11월 4일, 나흘째 쏟아진 비가 아르노강을 불려 피렌체의 다리와 골목을 삼켰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-florence-flood-1966",
+    "slug": "florence-flood-1966",
+    "mmdd": "11-04",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 11월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1966년 피렌체 대홍수 — 아르노강이 미술관을 덮다",
+    "one_liner": "1966년 11월 4일, 아르노강이 범람해 피렌체를 덮치고 수백만 점의 예술품과 책이 훼손됐습니다.",
+    "location": {
+      "name": "이탈리아 피렌체",
+      "country": "이탈리아",
+      "lat": 43.77,
+      "lng": 11.25
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 13.2,
+      "temp_min_c": 8.1,
+      "temp_max_c": 15.7,
+      "precip_mm": 140.7,
+      "wind_kmh_max": 24.6,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.7700&longitude=11.2500&start_date=1966-11-04&end_date=1966-11-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 11월 4일 새벽, 며칠간의 폭우로 아르노강이 범람해 피렌체 중심가가 최대 6.7m 깊이의 물에 잠겼다. 35명이 목숨을 잃었고 우피치 미술관 등에 보관된 수백만 점의 예술품과 희귀 도서가 훼손됐다. 전 세계에서 모인 자원봉사자들은 '진흙 천사들'로 불리며 작품을 구출했고, 이 재난은 문화재 보존의 새 방법을 낳았다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 피렌체 격자는 폭우(WMO 65)에 최저 8.1°C·최고 15.7°C(일평균 13.2°C)였고, 강수량 140.7mm, 최대 풍속 24.6km/h였습니다. 1966년 11월 4일, 폭우로 불어난 아르노강이 피렌체의 골목과 미술관을 진흙물로 덮쳤다.",
+      "significance": "문화유산 재해의 상징으로, 근대 문화재 보존 제도를 바꾼 홍수.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1966 flood of the Arno (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1966_flood_of_the_Arno"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "italy",
+      "1966",
+      "florence",
+      "flood",
+      "heritage"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Santa_Maria_a_Ripa_1966.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Santa_Maria_a_Ripa_1966.jpg/1280px-Santa_Maria_a_Ripa_1966.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_a_Ripa_1966.jpg",
+      "title": "File:Santa Maria a Ripa 1966.jpg",
+      "dateLabel": "1966-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1966년 피렌체 대홍수 당시 물에 잠긴 산타 마리아 아 리파 교회 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 11월 4일, 폭우로 불어난 아르노강이 피렌체의 골목과 미술관을 진흙물로 덮쳤다."
+  }
+]

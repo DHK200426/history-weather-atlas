@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-zagreb-earthquake-1880",
+    "slug": "zagreb-earthquake-1880",
+    "mmdd": "11-09",
+    "year": 1880,
+    "solar_year": 1880,
+    "display_date": "1880년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자그레브 대지진 — 대성당의 첨탑이 무너진 날",
+    "one_liner": "1880년 11월 9일, 크로아티아 자그레브를 규모 6.3의 지진이 덮쳐 많은 건물이 무너졌습니다.",
+    "location": {
+      "name": "크로아티아 자그레브",
+      "country": "오스트리아-헝가리",
+      "lat": 45.81,
+      "lng": 15.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 5.0,
+      "temp_min_c": 2.4,
+      "temp_max_c": 7.6,
+      "precip_mm": 4.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1880_TMIN_2m.nc?var=tmin&latitude=45.8100&longitude=15.9800&time_start=1880-11-09T00:00:00Z&time_end=1880-11-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1880년 11월 9일, 크로아티아 자그레브와 메드베드니차산 일대를 규모 6.3의 지진이 덮쳤다. 사망자는 1명에 그쳤지만 자그레브 대성당의 첨탑과 시내 건물 상당수가 무너지거나 심하게 손상됐다. 이 지진을 계기로 도시는 근대적 도시 계획과 내진 건축으로 재건됐고, 자그레브의 도시 경관이 크게 바뀌었다.",
+      "weather_context": "20CRv3 재분석에서 이날 크로아티아 자그레브 격자는 최저 2.4°C·최고 7.6°C, 강수량 4.9mm의 비 날씨로 재분석됩니다. 1880년 11월 9일, 자그레브의 하늘 아래 땅이 흔들리며 대성당의 첨탑이 무너졌다.",
+      "significance": "자그레브를 근대 도시로 재건하게 만든 대지진.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1880 Zagreb earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1880_Zagreb_earthquake"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "croatia",
+      "1880",
+      "earthquake",
+      "zagreb",
+      "rebuilding"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Zagreb_Cathedral_interior_1880.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Zagreb_Cathedral_interior_1880.jpg/1280px-Zagreb_Cathedral_interior_1880.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Zagreb_Cathedral_interior_1880.jpg",
+      "title": "File:Zagreb Cathedral interior 1880.jpg",
+      "dateLabel": "1880",
+      "credit": "Ivan Standl / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1880년 자그레브 대지진으로 무너진 대성당 내부 — 이반 슈탄들 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1880년 11월 9일, 자그레브의 하늘 아래 땅이 흔들리며 대성당의 첨탑이 무너졌다."
+  },
+  {
+    "id": "world-great-lakes-storm-1913",
+    "slug": "great-lakes-storm-1913",
+    "mmdd": "11-09",
+    "year": 1913,
+    "solar_year": 1913,
+    "display_date": "1913년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "화이트 허리케인 — 1913년 오대호 대폭풍",
+    "one_liner": "1913년 11월 9일, 오대호를 덮친 눈보라 폭풍이 배 19척을 침몰시키고 250명 넘게 목숨을 앗아갔습니다.",
+    "location": {
+      "name": "미국·캐나다 오대호 휴런호",
+      "country": "미국·캐나다",
+      "lat": 43.8,
+      "lng": -82.4
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 4.2,
+      "temp_min_c": 0.9,
+      "temp_max_c": 7.6,
+      "precip_mm": 12.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1913_TMIN_2m.nc?var=tmin&latitude=43.8000&longitude=277.6000&time_start=1913-11-09T00:00:00Z&time_end=1913-11-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1913년 11월 7~10일 오대호 일대를 덮친 폭풍은 '화이트 허리케인'이라 불렸다. 두 전선이 따뜻한 호수 위에서 합쳐지며 허리케인급 강풍과 폭설을 몰고 왔고, 11월 9일 가장 거셌다. 배 19척이 침몰하거나 좌초했고 250명 넘게 목숨을 잃어 오대호 역사상 최악의 자연재해가 됐다. 클리블랜드에는 56cm의 눈이 내렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국·캐나다 오대호 휴런호 격자는 최저 0.9°C·최고 7.6°C, 강수량 12.0mm의 비 날씨로 재분석됩니다. 1913년 11월 9일, 오대호를 덮친 눈보라 폭풍이 11m의 파도와 함께 배들을 삼켰다.",
+      "significance": "오대호 역사상 최악의 자연재해로, 호수 폭풍의 위력을 각인시킨 날.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Lakes Storm of 1913 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Lakes_Storm_of_1913"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "great-lakes",
+      "1913",
+      "blizzard",
+      "storm",
+      "shipwreck"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/LC_Waldo_aground%2C_1913_Great_Lakes_storm.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/LC_Waldo_aground%2C_1913_Great_Lakes_storm.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LC_Waldo_aground,_1913_Great_Lakes_storm.png",
+      "title": "File:LC Waldo aground, 1913 Great Lakes storm.png",
+      "dateLabel": "1913-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1913년 오대호 대폭풍으로 슈피리어호 키위노반도 앞바다에 좌초한 L.C. 월도호 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1913년 11월 9일, 오대호를 덮친 눈보라 폭풍이 파도와 함께 배들을 삼켰다."
+  },
+  {
+    "id": "world-apollo-4-1967",
+    "slug": "apollo-4-1967",
+    "mmdd": "11-09",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 11월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 4호 — 새턴 V 로켓의 첫 비행",
+    "one_liner": "1967년 11월 9일, 아폴로 4호가 케네디 우주센터에서 새턴 V 로켓의 첫 시험 비행에 나섰습니다.",
+    "location": {
+      "name": "미국 플로리다 케네디 우주센터 39A 발사대",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 18.9,
+      "temp_min_c": 18.0,
+      "temp_max_c": 20.2,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 29.1,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1967-11-09&end_date=1967-11-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 11월 9일, 무인 우주선 아폴로 4호가 플로리다 케네디 우주센터 39A 발사대에서 새턴 V 로켓의 첫 시험 비행에 올랐다. 달 유인 비행을 위한 대형 로켓과 사령선의 재돌입·회수 체계를 한 번에 검증하는 임무였다. 발사는 성공적이었고, 아폴로 4호는 새턴 V와 아폴로 우주선을 달로 가는 길에 올려놓은 시험대가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다 케네디 우주센터 39A 발사대 격자는 이슬비(WMO 51)에 최저 18.0°C·최고 20.2°C(일평균 18.9°C)였고, 강수량 0.2mm, 최대 풍속 29.1km/h였습니다. 1967년 11월 9일, 케네디 우주센터의 하늘을 새턴 V 로켓이 처음으로 가르며 아폴로 4호가 떠올랐다.",
+      "significance": "새턴 V 로켓과 아폴로 우주선을 처음으로 함께 시험한 무인 비행.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_4"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1967",
+      "apollo",
+      "saturn-v",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Apollo_4_Launch_-_GPN-2000-000044.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Apollo_4_Launch_-_GPN-2000-000044.jpg/1280px-Apollo_4_Launch_-_GPN-2000-000044.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_4_Launch_-_GPN-2000-000044.jpg",
+      "title": "File:Apollo 4 Launch - GPN-2000-000044.jpg",
+      "dateLabel": "1967-11-09 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1967년 11월 9일 케네디 우주센터에서 발사되는 아폴로 4호 — 새턴 V의 첫 비행",
+      "verified": true
+    },
+    "whyThisDaySky": "1967년 11월 9일, 케네디 우주센터의 하늘을 새턴 V 로켓이 처음으로 가르며 아폴로 4호가 떠올랐다."
+  }
+]

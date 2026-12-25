@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-gwangju-student-movement-1929",
+    "slug": "gwangju-student-movement-1929",
+    "mmdd": "11-03",
+    "year": 1929,
+    "solar_year": 1929,
+    "display_date": "1929년 11월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "광주 학생 항일 운동 — 11·3의 함성이 전국으로",
+    "one_liner": "1929년 11월 3일, 광주에서 시작된 학생 항일 운동이 거세게 번져 전국으로 확산됐습니다.",
+    "location": {
+      "name": "전라남도 광주",
+      "country": "대한민국",
+      "lat": 35.16,
+      "lng": 126.85
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 9.6,
+      "temp_min_c": 7.1,
+      "temp_max_c": 12.0,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=35.1600&longitude=126.8500&time_start=1929-11-03T00:00:00Z&time_end=1929-11-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1929년 11월 3일, 전라남도 광주에서 일본인 학교 학생들이 한국인 여학생을 희롱한 일을 계기로 한국 학생과 일본 학생이 충돌했다. 11월 12일 광주 지역 학생들의 대시위로 번졌고, 운동은 호남과 서울을 거쳐 전국으로 확산됐다. 11·3 광주 학생 항일 운동은 1929년 말부터 이듬해까지 이어지며 3·1 운동 이후 최대 규모의 학생 민족운동이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 전라남도 광주 격자는 최저 7.1°C·최고 12.0°C로 재분석됐고, 강수량 자료는 이 격자에서 제공되지 않습니다. 1929년 11월 3일, 광주 거리의 하늘 아래에서 학생들의 외침이 터져 나왔다.",
+      "significance": "3·1 운동 이후 전국적으로 확산된 대표적인 학생 항일 운동.",
+      "sources": [
+        {
+          "title": "Wikipedia — 광주 학생 항일 운동 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC_%ED%95%99%EC%83%9D_%ED%95%AD%EC%9D%BC_%EC%9A%B4%EB%8F%99"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1929",
+      "gwangju",
+      "student-movement",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%EA%B4%91%EC%A3%BC%ED%95%99%EC%83%9D%EC%9A%B4%EB%8F%99_%EC%82%AC%EA%B1%B41.PNG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%EA%B4%91%EC%A3%BC%ED%95%99%EC%83%9D%EC%9A%B4%EB%8F%99_%EC%82%AC%EA%B1%B41.PNG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%EC%A3%BC%ED%95%99%EC%83%9D%EC%9A%B4%EB%8F%99_%EC%82%AC%EA%B1%B41.PNG",
+      "title": "File:광주학생운동 사건1.PNG",
+      "dateLabel": "1929-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1929년 11월 광주 학생 항일 운동 당시의 학생들 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1929년 11월 3일, 광주 거리의 하늘 아래에서 학생들의 항일 함성이 터져 나왔다."
+  },
+  {
+    "id": "world-sputnik-2-laika-1957",
+    "slug": "sputnik-2-laika-1957",
+    "mmdd": "11-03",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 11월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스푸트니크 2호 — 개 라이카가 궤도에 오르다",
+    "one_liner": "1957년 11월 3일, 소련이 개 라이카를 태운 스푸트니크 2호를 발사해 궤도에 오른 첫 동물을 만들었습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.6,
+      "temp_min_c": 3.0,
+      "temp_max_c": 12.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.9,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1957-11-03&end_date=1957-11-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 11월 3일, 소련은 스푸트니크 1호 성공 한 달 만에 스푸트니크 2호를 바이코누르에서 발사했다. 밀폐된 객실에 탄 개 라이카는 지구 궤도에 오른 첫 동물이 됐다. 그러나 생명 유지 장치는 허술해 발사 후 수 시간 만에 과열로 죽은 것으로 알려졌고, 이 비행은 우주 경쟁에 동물 윤리라는 숙제도 남겼다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 3.0°C·최고 12.0°C(일평균 6.6°C)였고, 강수량 0.0mm, 최대 풍속 15.9km/h였습니다. 1957년 11월 3일, 스푸트니크 2호가 바이코누르의 하늘을 뚫고 개 라이카와 함께 궤도로 올랐다.",
+      "significance": "지구 궤도에 동물을 보낸 첫 비행으로, 유인 우주 비행을 위한 시험대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sputnik 2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sputnik_2"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "soviet-union",
+      "1957",
+      "space",
+      "sputnik",
+      "laika"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Replica_of_Sputnik-2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Replica_of_Sputnik-2.jpg/1280px-Replica_of_Sputnik-2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_Sputnik-2.jpg",
+      "title": "File:Replica of Sputnik-2.jpg",
+      "dateLabel": "복제 모형 · 2022년 촬영",
+      "credit": "Stolbovsky / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "스푸트니크 2호의 1대1 복제 모형(2022년 모스크바 전시) — 1957년 11월 3일 개 라이카를 태우고 궤도에 올랐다",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 11월 3일, 스푸트니크 2호가 바이코누르의 하늘을 뚫고 개 라이카와 함께 궤도에 올랐다."
+  },
+  {
+    "id": "world-panama-independence-1903",
+    "slug": "panama-independence-1903",
+    "mmdd": "11-03",
+    "year": 1903,
+    "solar_year": 1903,
+    "display_date": "1903년 11월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파나마 독립 — 콜롬비아에서 갈라져 나온 하루",
+    "one_liner": "1903년 11월 3일, 파나마가 콜롬비아에서 분리해 독립을 선포하고 미국과 운하 조약의 길을 열었습니다.",
+    "location": {
+      "name": "파나마 파나마시티",
+      "country": "파나마",
+      "lat": 8.98,
+      "lng": -79.52
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 25.9,
+      "temp_min_c": 25.2,
+      "temp_max_c": 26.7,
+      "precip_mm": 20.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1903_TMIN_2m.nc?var=tmin&latitude=8.9800&longitude=280.4800&time_start=1903-11-03T00:00:00Z&time_end=1903-11-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1903년 11월 3일, 파나마가 콜롬비아에서 분리해 독립 공화국을 세웠다. 미국은 운하 건설을 막던 콜롬비아에 맞서 파나마의 분리를 지원했고, 독립은 사실상 하루 만에 이뤄졌다. 얼마 뒤 파나마는 미국에 운하 지대를 넘겨주는 헤이-뷔노 바리야 조약을 맺었고, 1914년 파나마 운하가 열리며 세계 해운의 지형이 바뀌었다.",
+      "weather_context": "20CRv3 재분석에서 이날 파나마 파나마시티 격자는 최저 25.2°C·최고 26.7°C, 강수량 20.4mm의 강한 비 날씨로 재분석됩니다. 1903년 11월 3일, 파나마시티의 하늘 아래에서 콜롬비아로부터의 독립이 선포됐다.",
+      "significance": "파나마 운하를 낳은 분리 독립으로, 중미와 세계 해운사에 큰 영향을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Secession of Panama from Colombia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Secession_of_Panama_from_Colombia"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "panama",
+      "1903",
+      "independence",
+      "colombia",
+      "canal"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1903년 11월 3일, 파나마시티의 하늘 아래에서 콜롬비아로부터의 독립이 선포됐다."
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "world-scilly-naval-disaster-1707",
+    "slug": "scilly-naval-disaster-1707",
+    "mmdd": "11-02",
+    "year": 1707,
+    "solar_year": 1707,
+    "display_date": "1707년 11월 2일 (율리우스력 10월 22일)",
+    "calendar_type": "julian",
+    "calendar_note": "잉글랜드가 율리우스력을 쓰던 시기로, 원기록 10월 22일(율리우스력)을 그레고리력 1707년 11월 2일로 환산했습니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시리 참사 — 폭풍과 측위 오차가 삼킨 영국 함대",
+    "one_liner": "1707년 11월 2일(율리우스력 10월 22일), 시리 제도 앞바다의 폭풍 속에서 영국 전함 네 척이 암초에 걸려 침몰했습니다.",
+    "location": {
+      "name": "영국 시리 제도 앞바다",
+      "country": "그레이트브리튼 왕국",
+      "lat": 49.8656,
+      "lng": -6.3972
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1707년 시리 제도 해역의 폭풍 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The passage was marked by extremely bad weather and constant squalls and westerly gales.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Scilly naval disaster of 1707",
+      "source_url": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707"
+    },
+    "editorial": {
+      "summary": "1707년 11월 2일(율리우스력 10월 22일), 지중해 원정을 마치고 귀환하던 클라우즐리 쇼벨 제독의 영국 함대가 시리 제도 앞바다에서 암초에 걸려 전함 네 척을 잃었다. 선원 1,400~2,000명이 목숨을 잃어 영국 해군사 최악의 해난 중 하나가 됐다. 사고는 폭풍과 함께 경도 측정의 부정확, 해도 오류, 나침반 문제가 겹친 결과로 분석됐고, 이는 훗날 경도법 제정의 계기가 됐다.",
+      "weather_context": "1707년 11월 2일(율리우스력 10월 22일), 짙은 안개와 폭풍이 시리 제도 앞바다의 영국 함대를 암초로 몰아넣었다.",
+      "significance": "해상 경도 측정의 필요성을 드러내 영국 경도법(1714)으로 이어진 재해.",
+      "sources": [
+        {
+          "title": "Wikipedia — Scilly naval disaster of 1707 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "england",
+      "1707",
+      "naval-disaster",
+      "storm",
+      "scilly"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1707년 11월 2일, 폭풍과 안개가 시리 제도 앞바다를 덮치며 영국 함대를 암초에 부딪히게 했다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-tropical-storm-linda-1997",
+    "slug": "tropical-storm-linda-1997",
+    "mmdd": "11-02",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 11월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "태풍 린다 — 메콩델타를 덮친 100년 만의 폭풍",
+    "one_liner": "1997년 11월 2일, 열대폭풍 린다가 베트남 남부에 상륙해 수천 명의 목숨을 앗아갔습니다.",
+    "location": {
+      "name": "베트남 남부 까마우반도",
+      "country": "베트남",
+      "lat": 9.18,
+      "lng": 105.15
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 23.9,
+      "temp_min_c": 22.9,
+      "temp_max_c": 25.2,
+      "precip_mm": 55.8,
+      "wind_kmh_max": 32.8,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=9.1800&longitude=105.1500&start_date=1997-11-02&end_date=1997-11-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 11월 2일, 남중국해에서 서진한 열대폭풍 린다가 베트남 최남단 까마우반도 일대에 상륙했다. 최대 풍속 약 105km/h의 바람과 폭우가 남부 베트남을 덮쳐, 최소 100년 만의 남부 최악 태풍으로 기록됐다. 사망자는 3,000명을 넘었고 수십만 명이 터전을 잃었다. 린다는 말레이반도를 넘어 벵골만으로 들어간 뒤 인도양에서 다시 세력을 키웠다.",
+      "weather_context": "ERA5 재분석에서 이날 베트남 남부 까마우반도 격자는 폭우(WMO 65)에 최저 22.9°C·최고 25.2°C(일평균 23.9°C)였고, 강수량 55.8mm, 최대 풍속 32.8km/h였습니다. 1997년 11월 2일, 열대폭풍 린다가 메콩델타의 하늘을 덮치며 남부 베트남을 침수시켰다.",
+      "significance": "베트남 남부에 기록적 피해를 남긴 태풍으로, 기상 재해 대응의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tropical Storm Linda (1997) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Linda_(1997)"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "vietnam",
+      "1997",
+      "tropical-storm",
+      "mekong-delta",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1997년 11월 2일, 열대폭풍 린다가 메콩델타의 하늘을 덮치며 남부 베트남을 삼켰다."
+  },
+  {
+    "id": "world-hughes-h4-hercules-1947",
+    "slug": "hughes-h4-hercules-1947",
+    "mmdd": "11-02",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 11월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스프루스 구스 — 거대 목제 비행정의 단 한 번의 비행",
+    "one_liner": "1947년 11월 2일, 하워드 휴스가 세계 최대 비행정 H-4 허큘리스로 캘리포니아 롱비치항 수면 위를 처음이자 마지막으로 날았습니다.",
+    "location": {
+      "name": "미국 캘리포니아 롱비치항",
+      "country": "미국",
+      "lat": 33.75,
+      "lng": -118.19
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.1,
+      "temp_min_c": 12.8,
+      "temp_max_c": 20.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.9,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.7500&longitude=-118.1900&start_date=1947-11-02&end_date=1947-11-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 11월 2일, 하워드 휴스가 조종하는 거대 목제 비행정 H-4 허큘리스(스프루스 구스)가 캘리포니아 롱비치항 수면에서 이륙했다. 알루미늄 절약을 위해 자작나무 합판으로 만든 이 항공기는 날개폭 97m로 당시 세계 최대였다. 비행은 약 21m 높이로 1.6km를 나는 '짧은 도약'에 그쳤고, 이듬해 상원 청문회에서 휴스를 옹호한 뒤 결코 다시 날지 않았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 롱비치항 격자는 맑음(WMO 0)에 최저 12.8°C·최고 20.0°C(일평균 16.1°C)였고, 강수량 0.0mm, 최대 풍속 26.9km/h였습니다. 1947년 11월 2일, 롱비치항의 하늘 아래로 길이 67m의 목제 비행정이 처음 떠올랐다.",
+      "significance": "세계 최대 비행정의 첫이자 마지막 비행으로, 거대 항공기 시대의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hughes H-4 Hercules (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1947",
+      "aviation",
+      "seaplane",
+      "hughes"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/H-4_Hercules_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/H-4_Hercules_2.jpg/1280px-H-4_Hercules_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg",
+      "title": "File:H-4 Hercules 2.jpg",
+      "dateLabel": "1947년경 (추정)",
+      "credit": "SDASM Archives / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1947년 무렵 캘리포니아 해면에 떠 있는 목제 비행정 H-4 허큘리스(스프루스 구스) — 같은 해 11월 2일 단 한 번 비행했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 11월 2일, 롱비치항의 잔잔한 수면 위 하늘로 스프루스 구스가 처음 떠올랐다."
+  }
+]

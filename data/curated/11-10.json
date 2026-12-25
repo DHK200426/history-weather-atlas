@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-daecheong-naval-clash-2009",
+    "slug": "daecheong-naval-clash-2009",
+    "mmdd": "11-10",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 11월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "kr_only",
+    "title": "대청해전 — 서해 NLL에서 맞부딪힌 두 해군",
+    "one_liner": "2009년 11월 10일, 대청도 동쪽 서해 북방한계선 부근에서 남북 해군 경비정이 교전했습니다.",
+    "location": {
+      "name": "서해 대청도 동쪽 해상",
+      "country": "대한민국",
+      "lat": 37.82,
+      "lng": 124.85
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 12.1,
+      "temp_min_c": 8.9,
+      "temp_max_c": 14.0,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 38.6,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.8200&longitude=124.8500&start_date=2009-11-10&end_date=2009-11-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 11월 10일 오전 11시 27분경, 대청도 동쪽 북방한계선(NLL)을 월선한 북한 경비정에 대해 대한민국 해군이 경고방송과 경고사격을 한 뒤 교전에 들어갔다. 교전으로 대한민국 해군 함정은 외벽이 일부 파손됐고, 북한 경비정은 반파돼 북상했으며 북한군 8명이 숨진 것으로 알려졌다. 이 교전은 11월 17일 합동참모본부가 '대청해전'으로 공식 명명했다.",
+      "weather_context": "ERA5 재분석에서 이날 서해 대청도 동쪽 해상 격자는 이슬비(WMO 53)에 최저 8.9°C·최고 14.0°C(일평균 12.1°C)였고, 강수량 2.2mm, 최대 풍속 38.6km/h였습니다. 2009년 11월 10일, 서해 대청도 동쪽 바다의 하늘 아래에서 남북 경비정이 총성을 냈다.",
+      "significance": "2000년대 들어 서해 NLL에서 벌어진 첫 남북 해상 교전.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대청해전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%AD%ED%95%B4%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "2009",
+      "nll",
+      "naval",
+      "daecheong"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2009년 11월 10일, 서해 대청도 동쪽 바다의 하늘 아래에서 남북 경비정이 총성을 냈다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 27분"
+  },
+  {
+    "id": "world-edmund-fitzgerald-1975",
+    "slug": "edmund-fitzgerald-1975",
+    "mmdd": "11-10",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 11월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에드먼드 피츠제럴드 — 슈피리어호의 폭풍 속으로",
+    "one_liner": "1975년 11월 10일, 화물선 에드먼드 피츠제럴드가 슈피리어호의 폭풍에서 선원 29명과 함께 침몰했습니다.",
+    "location": {
+      "name": "미국 슈피리어호 화이트피시만",
+      "country": "미국",
+      "lat": 46.99,
+      "lng": -85.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 8.7,
+      "temp_min_c": 4.5,
+      "temp_max_c": 12.0,
+      "precip_mm": 11.8,
+      "wind_kmh_max": 80.2,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.9900&longitude=-85.1100&start_date=1975-11-10&end_date=1975-11-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 11월 10일, 오대호 최대 화물선 에드먼드 피츠제럴드가 슈피리어호 화이트피시만에서 폭풍을 만나 침몰했다. 선원 29명 전원이 목숨을 잃었고, 밤사이 선체가 둘로 끊어져 가라앉은 것으로 알려졌다. 마지막 교신은 '우리는 파도를 타고 있다'는 말이었으며, 이날은 고든 라이트풋의 노래로도 널리 알려졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 슈피리어호 화이트피시만 격자는 비(WMO 63)에 최저 4.5°C·최고 12.0°C(일평균 8.7°C)였고, 강수량 11.8mm, 최대 풍속 80.2km/h였습니다. 1975년 11월 10일, 슈피리어호의 폭풍이 에드먼드 피츠제럴드를 29명과 함께 삼켰다.",
+      "significance": "오대호 운항사의 상징적인 침몰로, 호수 기상 예보와 항해 안전에 영향을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS Edmund Fitzgerald (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1975",
+      "great-lakes",
+      "shipwreck",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Edmund_Fitzgerald-USACE.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Edmund_Fitzgerald-USACE.jpg/1280px-Edmund_Fitzgerald-USACE.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Edmund_Fitzgerald-USACE.jpg",
+      "title": "File:Edmund Fitzgerald-USACE.jpg",
+      "dateLabel": "촬영일 미상 (추정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "항해 중인 화물선 에드먼드 피츠제럴드 — 미 육군 공병대 사진, 촬영 연도 미상",
+      "verified": true
+    },
+    "whyThisDaySky": "1975년 11월 10일, 슈피리어호의 폭풍이 에드먼드 피츠제럴드를 29명과 함께 삼켰다."
+  },
+  {
+    "id": "world-stanley-livingstone-1871",
+    "slug": "stanley-livingstone-1871",
+    "mmdd": "11-10",
+    "year": 1871,
+    "solar_year": 1871,
+    "display_date": "1871년 11월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "'리빙스턴 박사님?' — 우지지 호숫가의 만남",
+    "one_liner": "1871년 11월 10일, 헨리 모턴 스탠리가 탕가니카호 동쪽 우지지에서 실종된 리빙스턴을 찾아냈습니다.",
+    "location": {
+      "name": "탕가니카호 동쪽 우지지 (현 탄자니아)",
+      "country": "탄자니아",
+      "lat": -4.81,
+      "lng": 29.66
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 22.0,
+      "temp_min_c": 20.8,
+      "temp_max_c": 23.1,
+      "precip_mm": 3.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1871_TMIN_2m.nc?var=tmin&latitude=-4.8100&longitude=29.6600&time_start=1871-11-10T00:00:00Z&time_end=1871-11-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1871년 11월 10일, 탐험가이자 기자였던 헨리 모턴 스탠리가 탕가니카호 동쪽 우지지에서 실종된 선교사 데이비드 리빙스턴을 만났다. 세계는 6년 넘게 소식이 끊긴 리빙스턴을 찾아 나섰고, 스탠리는 '리빙스턴 박사님이시겠습니까'라는 말로 그를 확인했다. 두 사람은 함께 탕가니카호 북쪽을 답사한 뒤 헤어졌고, 리빙스턴은 2년 뒤 그곳에서 병사했다.",
+      "weather_context": "20CRv3 재분석에서 이날 탕가니카호 동쪽 우지지 격자는 최저 20.8°C·최고 23.1°C, 강수량 3.1mm의 비 날씨로 재분석됩니다. 1871년 11월 10일, 탕가니카호 기슭 우지지의 하늘 아래에서 스탠리가 리빙스턴을 만났다.",
+      "significance": "6년간 실종됐던 탐험가 리빙스턴을 찾아낸 순간으로, 아프리카 탐사의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — David Livingstone (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/David_Livingstone"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "africa",
+      "1871",
+      "exploration",
+      "livingstone",
+      "tanganyika"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dr._Livingstone%2C_I_Presume.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Dr._Livingstone%2C_I_Presume.png/1280px-Dr._Livingstone%2C_I_Presume.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dr._Livingstone,_I_Presume.png",
+      "title": "File:Dr. Livingstone, I Presume.png",
+      "dateLabel": "1872 (재현 그림)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1871년 11월 10일 우지지에서 스탠리와 리빙스턴이 만난 장면을 그린 삽화(1872년) — 재현 그림",
+      "verified": true
+    },
+    "whyThisDaySky": "1871년 11월 10일, 탕가니카호 기슭 우지지의 하늘 아래에서 스탠리가 리빙스턴을 만났다."
+  }
+]
