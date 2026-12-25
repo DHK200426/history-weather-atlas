@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-brooklyn-bridge-1883",
+    "slug": "brooklyn-bridge-1883",
+    "mmdd": "05-24",
+    "year": 1883,
+    "solar_year": 1883,
+    "display_date": "1883년 5월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브루클린 브리지 개통 — 이스트강을 건넌 486m",
+    "one_liner": "1883년 5월 24일, 맨해튼과 브루클린을 잇는 브루클린 브리지가 개통하며 당시 세계 최장 현수교가 이스트강 위에 걸렸습니다.",
+    "location": {
+      "name": "미국 뉴욕 브루클린 브리지",
+      "country": "미국",
+      "lat": 40.7057,
+      "lng": -73.9964
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 13.0,
+      "temp_min_c": 7.0,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 41.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 41.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1883_TMIN_2m.nc?var=tmin&latitude=40.7057&longitude=286.0036&time_start=1883-05-24T00:00:00Z&time_end=1883-05-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1883년 5월 24일, 뉴욕의 이스트강을 사이에 두고 맨해튼과 브루클린을 잇는 브루클린 브리지가 개통했다. 주경간 486m로 당시 세계에서 가장 긴 현수교였고, 14년 공사 끝에 완성됐다. 개통일에는 수많은 시민이 다리를 걸어 건넜다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 브루클린 브리지 격자는 최저 7.0°C·최고 19.0°C, 강수량 0.5mm의 비 없음 날씨로 재분석됩니다. 1883년 5월 24일, 이스트강 위로 486m의 현수교가 걸리며 뉴욕의 두 도시가 하늘 아래로 이어졌다.",
+      "significance": "19세기 토목 공학의 상징으로, 뉴욕의 지형과 도시 성장을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Brooklyn Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "brooklyn-bridge",
+      "1883",
+      "new-york",
+      "suspension-bridge",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_grand_opening_march_over_the_Brooklyn_Bridge_-_F._Opper._LCCN2012645476.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/The_grand_opening_march_over_the_Brooklyn_Bridge_-_F._Opper._LCCN2012645476.jpg/1280px-The_grand_opening_march_over_the_Brooklyn_Bridge_-_F._Opper._LCCN2012645476.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_grand_opening_march_over_the_Brooklyn_Bridge_-_F._Opper._LCCN2012645476.jpg",
+      "title": "File:The grand opening march over the Brooklyn Bridge - F. Opper. LCCN2012645476.jpg",
+      "dateLabel": "1883년",
+      "credit": "Opper, Frederick Burr, 1857-1937, artist / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1883년, 개통식 행진이 브루클린 브리지를 건너는 모습 (당대 판화)",
+      "verified": true
+    },
+    "whyThisDaySky": "1883년 5월 24일, 이스트강의 하늘 아래로 486m의 다리가 걸리며 뉴욕의 두 도시가 이어졌다."
+  },
+  {
+    "id": "world-amy-johnson-darwin-1930",
+    "slug": "amy-johnson-darwin-1930",
+    "mmdd": "05-24",
+    "year": 1930,
+    "solar_year": 1930,
+    "display_date": "1930년 5월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에이미 존슨, 다윈에 닿다 — 여성 최초의 영국–호주 단독 비행",
+    "one_liner": "1930년 5월 24일, 영국의 에이미 존슨이 19일간 혼자 날아 호주 다윈에 도착하며 여성 최초의 영국–호주 단독 비행에 성공했습니다.",
+    "location": {
+      "name": "호주 노던테리토리 다윈",
+      "country": "호주",
+      "lat": -12.46,
+      "lng": 130.84
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 26.4,
+      "temp_min_c": 24.2,
+      "temp_max_c": 28.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1930_TMIN_2m.nc?var=tmin&latitude=-12.4600&longitude=130.8400&time_start=1930-05-24T00:00:00Z&time_end=1930-05-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1930년 5월 24일, 영국의 에이미 존슨이 단발 비행기로 런던에서 호주 다윈까지 19일간 혼자 날아 여성 최초의 영국–호주 단독 비행을 해냈다. 약 1만 7천km의 비행이었고, 그녀는 이후에도 여러 장거리 비행 기록을 세웠다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 노던테리토리 다윈 격자는 최저 24.2°C·최고 28.5°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1930년 5월 24일, 19일간 하늘을 날아온 작은 비행기가 다윈의 열대 하늘 아래에 내려앉았다.",
+      "significance": "여성 최초의 영국–호주 단독 비행으로, 1930년대 항공 기록 행진의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amy Johnson (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amy_Johnson"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "amy-johnson",
+      "1930",
+      "aviation",
+      "australia",
+      "darwin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Amy_Johnson_jason_india.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Amy_Johnson_jason_india.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amy_Johnson_jason_india.jpg",
+      "title": "File:Amy Johnson jason india.jpg",
+      "dateLabel": "1930년",
+      "credit": "User Dabbler on en.wikipedia / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1930년, 인도 잔시에 도착한 에이미 존슨과 그녀의 비행기 제이슨호",
+      "verified": true
+    },
+    "whyThisDaySky": "1930년 5월 24일, 19일간 하늘을 날아온 에이미 존슨의 비행기가 다윈의 하늘 아래에 내려앉았다."
+  },
+  {
+    "id": "world-scott-carpenter-1962",
+    "slug": "scott-carpenter-1962",
+    "mmdd": "05-24",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 5월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스콧 카펜터의 오로라 7호 — 미국 두 번째 궤도 비행",
+    "one_liner": "1962년 5월 24일, 스콧 카펜터가 머큐리-아틀라스 7호를 타고 지구를 세 바퀴 돌고 귀환하며 미국의 두 번째 궤도 비행을 마쳤습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.9,
+      "temp_min_c": 23.1,
+      "temp_max_c": 29.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 18.5,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1962-05-24&end_date=1962-05-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 5월 24일, 스콧 카펜터가 머큐리-아틀라스 7호(오로라 7호)를 타고 지구를 세 바퀴 돌고 귀환했다. 존 글렌에 이어 미국인 두 번째 궤도 비행이었고, 임무 중 수동 조작으로 자세를 회복한 기록과 연료를 아낀 귀환으로 주목받았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 23.1°C·최고 29.2°C(일평균 25.9°C)였고, 강수량 0.1mm, 최대 풍속 18.5km/h였습니다. 1962년 5월 24일, 오로라 7호가 플로리다의 하늘을 가르며 미국의 두 번째 궤도 비행에 올랐다.",
+      "significance": "머큐리 계획의 마지막 궤도 비행으로, 미국 유인 우주 비행의 경험을 쌓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Scott Carpenter (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Scott_Carpenter"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "mercury",
+      "1962",
+      "carpenter",
+      "aurora-7",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/CARPENTER%2C_M_SCOTT_ASTRONAUT_-_MERCURY-ATLAS_%28MA%29-7_-_AURORA_7_-_INSERTION_%28s62-04018%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CARPENTER%2C_M_SCOTT_ASTRONAUT_-_MERCURY-ATLAS_%28MA%29-7_-_AURORA_7_-_INSERTION_%28s62-04018%29.jpg/1280px-CARPENTER%2C_M_SCOTT_ASTRONAUT_-_MERCURY-ATLAS_%28MA%29-7_-_AURORA_7_-_INSERTION_%28s62-04018%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CARPENTER,_M_SCOTT_ASTRONAUT_-_MERCURY-ATLAS_(MA)-7_-_AURORA_7_-_INSERTION_(s62-04018).jpg",
+      "title": "File:CARPENTER, M SCOTT ASTRONAUT - MERCURY-ATLAS (MA)-7 - AURORA 7 - INSERTION (s62-04018).jpg",
+      "dateLabel": "1962-05-24 (확정)",
+      "credit": "NASA Johnson Space Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1962년 5월 24일, 머큐리-아틀라스 7호를 타기 전의 스콧 카펜터",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 5월 24일, 오로라 7호가 플로리다의 하늘을 가르며 미국의 두 번째 궤도 비행에 올랐다."
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-battle-of-sedan-1940",
+    "slug": "battle-of-sedan-1940",
+    "mmdd": "05-13",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 5월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세당 돌파 — 뫼즈강을 건넌 독일군",
+    "one_liner": "1940년 5월 13일, 독일군이 프랑스 세당 부근의 뫼즈강을 도하해 방어선을 뚫고 연합군을 해협으로 몰아넣는 돌파구를 열었습니다.",
+    "location": {
+      "name": "프랑스 세당",
+      "country": "프랑스",
+      "lat": 49.7025,
+      "lng": 4.9425
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.1,
+      "temp_min_c": 3.0,
+      "temp_max_c": 14.3,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 13.3,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.7025&longitude=4.9425&start_date=1940-05-13&end_date=1940-05-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 5월 13일, 에르빈 롬멜의 제7기갑사단 등 독일군이 프랑스 세당 부근의 뫼즈강을 도하해 프랑스 방어선을 뚫었다. 독일군은 급강하폭격기의 지원 속에 다음 날 교두보를 확대하고 서쪽으로 진격을 시작했으며, 이 돌파가 연합군을 벨기에에서 해협으로 몰아넣었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 세당 격자는 이슬비(WMO 51)에 최저 3.0°C·최고 14.3°C(일평균 9.1°C)였고, 강수량 0.1mm, 최대 풍속 13.3km/h였습니다. 1940년 5월 13일, 세당의 뫼즈강 위로 급강하폭격기가 쏟아지며 독일군이 강을 건넜다.",
+      "significance": "낫질 작전의 핵심 돌파로, 프랑스 전역과 덩케르크 철수의 도화선이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Sedan (1940) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Sedan_(1940)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "sedan",
+      "1940",
+      "ww2",
+      "meuse",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bundesarchiv_Bild_146-1978-062-24%2C_Floing%2C_Pontonbr%C3%BCcke_%C3%BCber_die_Maas.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bundesarchiv_Bild_146-1978-062-24%2C_Floing%2C_Pontonbr%C3%BCcke_%C3%BCber_die_Maas.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-062-24,_Floing,_Pontonbr%C3%BCcke_%C3%BCber_die_Maas.jpg",
+      "title": "File:Bundesarchiv Bild 146-1978-062-24, Floing, Pontonbrücke über die Maas.jpg",
+      "dateLabel": "1940-05-14 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1940년 5월 14일, 플루앙 부근 뫼즈강을 건너는 독일군 전차 (연방기록원)",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 5월 13일, 세당의 뫼즈강 하늘에서 급강하폭격기가 내리꽂히며 전선이 무너졌다."
+  },
+  {
+    "id": "world-kalamazoo-tornado-1980",
+    "slug": "kalamazoo-tornado-1980",
+    "mmdd": "05-13",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 5월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "캘러머주 토네이도 — 도심을 가른 27분",
+    "one_liner": "1980년 5월 13일 오후, 미시간주 캘러머주 도심을 F3 토네이도가 지나가며 5명이 숨지고 79명이 다쳤습니다.",
+    "location": {
+      "name": "미국 미시간주 캘러머주",
+      "country": "미국",
+      "lat": 42.29,
+      "lng": -85.59
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 13.3,
+      "temp_min_c": 8.1,
+      "temp_max_c": 20.6,
+      "precip_mm": 28.0,
+      "wind_kmh_max": 21.4,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2900&longitude=-85.5900&start_date=1980-05-13&end_date=1980-05-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 5월 13일 오후, 미시간주 캘러머주 도심을 F3 토네이도가 지나갔다. 토네이도는 약 11마일(18km)을 27분가량 이동하며 5명을 숨지게 하고 79명을 다치게 했으며, 시내 건물과 차량이 크게 부서졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미시간주 캘러머주 격자는 비(WMO 63)에 최저 8.1°C·최고 20.6°C(일평균 13.3°C)였고, 강수량 28.0mm, 최대 풍속 21.4km/h였습니다. 1980년 5월 13일 오후, 미시간의 봄 하늘에서 내려온 회오리가 캘러머주 도심을 27분간 휩쓸었다.",
+      "significance": "미국 도심에 직접 떨어진 도시형 토네이도로, 지역 경보 체계 개선을 촉구했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1980 Kalamazoo tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1980_Kalamazoo_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1980",
+      "michigan",
+      "kalamazoo",
+      "f3"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kalamazoo_Twister.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Kalamazoo_Twister.jpg/1280px-Kalamazoo_Twister.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalamazoo_Twister.jpg",
+      "title": "File:Kalamazoo Twister.jpg",
+      "dateLabel": "1980-05-13 (확정)",
+      "credit": "David Flamm / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1980년 5월, 캘러머주 도심으로 접근하는 F3 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 5월 13일 오후, 캘러머주의 봄 하늘에서 내려온 회오리가 도심을 가로지르며 27분간 휩쓸었다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-great-comet-1861",
+    "slug": "great-comet-1861",
+    "mmdd": "05-13",
+    "year": 1861,
+    "solar_year": 1861,
+    "display_date": "1861년 5월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1861년 대혜성 — 남반구 하늘에 나타난 불꽃",
+    "one_liner": "1861년 5월 13일, 호주 윈저의 존 테벗이 밝은 혜성(C/1861 J1)을 발견해 석 달 동안 맨눈으로 보이는 19세기 대혜성 중 하나가 됐습니다.",
+    "location": {
+      "name": "호주 뉴사우스웨일스 윈저",
+      "country": "호주",
+      "lat": -33.61,
+      "lng": 150.81
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.7,
+      "temp_min_c": 5.7,
+      "temp_max_c": 15.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 44.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 44.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1861_TMIN_2m.nc?var=tmin&latitude=-33.6100&longitude=150.8100&time_start=1861-05-13T00:00:00Z&time_end=1861-05-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1861년 5월 13일, 호주 윈저의 존 테벗이 밝은 혜성(C/1861 J1)을 발견했다. 혜성은 6월 말 북반구에서도 눈으로 보일 만큼 밝아졌고, 길고 밝은 꼬리가 한 달 이상 하늘을 가로질러 19세기 가장 밝은 혜성 중 하나로 기록됐다. 남북전쟁이 시작된 해여서 많은 사람이 이를 전조로 여겼다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 뉴사우스웨일스 윈저 격자는 최저 5.7°C·최고 15.6°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1861년 5월 13일, 호주의 밤하늘에 새로운 혜성이 나타나 석 달 동안 맨눈으로 보였다.",
+      "significance": "19세기 8대 대혜성 중 하나로, 맨눈 천문 관측의 역사에 남은 대상이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — C/1861 J1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/C/1861_J1_(Tebbutt)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "comet",
+      "1861",
+      "astronomy",
+      "australia",
+      "night-sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Great_Comet_1861.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Great_Comet_1861.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Comet_1861.jpg",
+      "title": "File:Great Comet 1861.jpg",
+      "dateLabel": "1888년",
+      "credit": "E. Weiß / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1861년 대혜성(C/1861 J1)을 그린 그림 (1888년 간행)",
+      "verified": true
+    },
+    "whyThisDaySky": "1861년 5월 13일, 호주의 밤하늘에 대혜성이 나타나 석 달간 꼬리를 늘어뜨렸다.",
+    "time_of_day": "night"
+  }
+]

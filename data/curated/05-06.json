@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-hindenburg-1937",
+    "slug": "hindenburg-1937",
+    "mmdd": "05-06",
+    "year": 1937,
+    "solar_year": 1937,
+    "display_date": "1937년 5월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "힌덴부르크 참사 — 하늘의 거인이 불타 내리다",
+    "one_liner": "1937년 5월 6일, 대형 비행선 힌덴부르크호가 뉴저지 레이크허스트에 도킹하던 중 불타 35명이 숨졌습니다.",
+    "location": {
+      "name": "미국 뉴저지주 레이크허스트",
+      "country": "미국",
+      "lat": 40.03,
+      "lng": -74.326
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 17.6,
+      "temp_min_c": 14.5,
+      "temp_max_c": 20.7,
+      "precip_mm": 14.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1937_TMIN_2m.nc?var=tmin&latitude=40.0300&longitude=285.6740&time_start=1937-05-06T00:00:00Z&time_end=1937-05-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1937년 5월 6일 저녁, 독일의 대형 경식 비행선 LZ 129 힌덴부르크호가 뉴저지주 레이크허스트 해군 비행장의 정박탑에 접근하던 중 불길에 휩싸였다. 97명 가운데 35명과 지상 근무자 1명이 숨졌고, 수소로 채워진 선체는 1분도 안 돼 불덩이가 됐다. 사고는 뉴스릴과 라디오 중계로 전해지며 비행선 시대의 종막을 알렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴저지주 레이크허스트 격자는 최저 14.5°C·최고 20.7°C, 강수량 14.5mm의 비 날씨로 재분석됩니다. 1937년 5월 6일 저녁, 레이크허스트의 하늘에서 힌덴부르크호가 불길에 휩싸여 1분도 안 돼 타 버렸다.",
+      "significance": "비행선을 대중교통으로 삼으려던 꿈이 꺾인 사고로, 이후 대형 비행선 운항은 사실상 끝났다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hindenburg disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "hindenburg",
+      "1937",
+      "airship",
+      "lakehurst",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hindenburg_disaster.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hindenburg_disaster.jpg/1280px-Hindenburg_disaster.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+      "title": "File:Hindenburg disaster.jpg",
+      "dateLabel": "1937-05-06 (확정)",
+      "credit": "Sam Shere / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1937년 5월 6일, 레이크허스트에서 불타는 힌덴부르크호",
+      "verified": true
+    },
+    "whyThisDaySky": "1937년 5월 6일, 대서양을 건너온 힌덴부르크호가 레이크허스트의 하늘에서 불덩이로 변했다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-aurora-drift-1915",
+    "slug": "aurora-drift-1915",
+    "mmdd": "05-06",
+    "year": 1915,
+    "solar_year": 1915,
+    "display_date": "1915년 5월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오로라호 표류 시작 — 폭풍이 앗아간 남극의 배",
+    "one_liner": "1915년 5월 6일 밤, 맥머도 해협의 폭풍이 섀클턴 원정대의 배 오로라호를 정박지에서 떼어내며 312일의 표류가 시작됐습니다.",
+    "location": {
+      "name": "남극 맥머도 해협 케이프에번스",
+      "country": "남극",
+      "lat": -77.635,
+      "lng": 166.42
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -26.0,
+      "temp_min_c": -27.5,
+      "temp_max_c": -24.5,
+      "precip_mm": 0.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1915_TMIN_2m.nc?var=tmin&latitude=-77.6350&longitude=166.4200&time_start=1915-05-06T00:00:00Z&time_end=1915-05-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1915년 5월 6일 밤, 남극 맥머도 해협 케이프에번스에 얼어붙어 있던 배 오로라호가 거센 폭풍 속에 정박 밧줄이 끊어지며 얼음덩이째 떠내려갔다. 배에는 18명이, 해안에는 10명이 남았다. 오로라호는 312일 동안 남극 해역을 표류하다 뉴질랜드로 돌아왔고, 해안에 남은 대원들은 부족한 식량으로 식량 창고를 놓는 임무를 이어 갔다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 맥머도 해협 케이프에번스 격자는 최저 -27.5°C·최고 -24.5°C, 강수량 0.7mm의 쌀쌀함 날씨로 재분석됩니다. 1915년 5월 6일 밤, 남극의 폭풍이 맥머도 해협의 얼음을 깨뜨리며 오로라호를 바다로 떼어 갔다.",
+      "significance": "남극 탐험사에서 가장 긴 표류 중 하나로, 섀클턴 원정대의 극적인 생존기를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SY Aurora's drift (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SY_Aurora%27s_drift"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "antarctica",
+      "1915",
+      "aurora",
+      "gale",
+      "shackleton"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/H112_The_Aurora%2C_ice_encased_Frank_Hurley.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/H112_The_Aurora%2C_ice_encased_Frank_Hurley.jpg/1280px-H112_The_Aurora%2C_ice_encased_Frank_Hurley.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:H112_The_Aurora,_ice_encased_Frank_Hurley.jpg",
+      "title": "File:H112 The Aurora, ice encased Frank Hurley.jpg",
+      "dateLabel": "1912년",
+      "credit": "Frank Hurley / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1912년, 얼음에 갇힌 섀클턴 원정대의 배 오로라호 (프랭크 헐리 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1915년 5월 6일 밤, 남극의 폭풍이 오로라호를 빙판에서 떼어내며 312일의 표류를 시작하게 했다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-corregidor-1942",
+    "slug": "corregidor-1942",
+    "mmdd": "05-06",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 5월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "코레히도르 함락 — 마닐라만의 섬 요새가 무너지다",
+    "one_liner": "1942년 5월 6일, 필리핀 코레히도르섬의 미군 수비대가 일본군에 항복하며 루손섬 전투가 끝났습니다.",
+    "location": {
+      "name": "필리핀 코레히도르섬",
+      "country": "필리핀",
+      "lat": 14.6667,
+      "lng": 120.417
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 24.7,
+      "temp_min_c": 22.9,
+      "temp_max_c": 27.0,
+      "precip_mm": 1.7,
+      "wind_kmh_max": 15.9,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6667&longitude=120.4170&start_date=1942-05-06&end_date=1942-05-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 5월 5일 밤 일본군이 필리핀 코레히도르섬에 상륙했고, 이틀에 걸친 전투 끝에 5월 6일 미군 수비대가 항복했다. 바탄반도 함락 후에도 마닐라만 입구를 지키던 이 섬 요새가 무너지면서 일본군은 마닐라 항을 자유롭게 쓸 수 있게 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 필리핀 코레히도르섬 격자는 이슬비(WMO 53)에 최저 22.9°C·최고 27.0°C(일평균 24.7°C)였고, 강수량 1.7mm, 최대 풍속 15.9km/h였습니다. 1942년 5월 6일, 마닐라만 입구의 코레히도르섬 위로 포연이 걷히며 항복의 깃발이 올랐다.",
+      "significance": "미국 극동 육군의 항복을 끝낸 전투로, 태평양 전쟁 초반 일본의 남진을 굳히는 사건이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Corregidor (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Corregidor"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "corregidor",
+      "1942",
+      "philippines",
+      "ww2",
+      "surrender"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Japanese_bombers_over_Corregidor.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Japanese_bombers_over_Corregidor.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_bombers_over_Corregidor.jpg",
+      "title": "File:Japanese bombers over Corregidor.jpg",
+      "dateLabel": "1942년",
+      "credit": "Japanese military personnel / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년, 코레히도르 상공을 나는 일본군 폭격기",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 5월 6일, 마닐라만의 섬 하늘 아래에서 코레히도르 수비대가 무기를 내려놓았다."
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-may-16-coup-1961",
+    "slug": "may-16-coup-1961",
+    "mmdd": "05-16",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 5월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "5·16 군사정변 — 새벽 서울을 움직인 공수부대",
+    "one_liner": "1961년 5월 16일 새벽, 박정희 소장을 중심으로 한 군부 세력이 공수부대와 해병대를 동원해 서울 등 주요 도시를 장악했습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.1,
+      "temp_min_c": 11.9,
+      "temp_max_c": 23.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-05-16&end_date=1961-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 5월 16일 새벽, 박정희 소장을 중심으로 한 군부 세력이 공수특전단과 해병대 등을 동원해 서울·부산·대전 등 주요 도시의 요지를 장악했다. 장면 정권은 무너졌고 국가재건최고회의가 군정을 시작했다. 이 정변은 1979년까지 이어진 박정희 정권의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 11.9°C·최고 23.7°C(일평균 17.1°C)였고, 강수량 0.0mm, 최대 풍속 12.5km/h였습니다. 1961년 5월 16일 새벽, 서울의 어스름한 하늘 아래로 공수부대가 내려와 도심의 요지를 장악했다.",
+      "significance": "제2공화국을 무너뜨리고 장기 군사정권을 연 사건으로, 현대 한국 정치사의 분기점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 5·16 군사정변 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/5%C2%B716_%EA%B5%B0%EC%82%AC%EC%A0%95%EB%B3%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1961",
+      "coup",
+      "park-chung-hee",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/5.16_Coup_Park_Chung-hee.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/5.16_Coup_Park_Chung-hee.jpg/1280px-5.16_Coup_Park_Chung-hee.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:5.16_Coup_Park_Chung-hee.jpg",
+      "title": "File:5.16 Coup Park Chung-hee.jpg",
+      "dateLabel": "1961-05-16 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 5월 16일, 5·16 군사정변 당시의 박정희",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 5월 16일 새벽, 서울의 하늘 아래로 공수부대가 내려와 대한민국의 정치가 뒤집혔다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-operation-chastise-1943",
+    "slug": "operation-chastise-1943",
+    "mmdd": "05-16",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 5월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "댐버스터즈 공습 — 달빛 아래 튀어 오른 폭탄",
+    "one_liner": "1943년 5월 16~17일 밤, 영국 공군 제617비행대가 '튀어 오르는 폭탄'으로 독일 루르 지방의 댐을 공격해 뫼네댐과 에더댐을 무너뜨렸습니다.",
+    "location": {
+      "name": "독일 뫼네댐",
+      "country": "독일",
+      "lat": 51.49,
+      "lng": 8.06
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.7,
+      "temp_min_c": 3.9,
+      "temp_max_c": 15.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.4,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4900&longitude=8.0600&start_date=1943-05-16&end_date=1943-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 5월 16~17일 밤, 영국 공군 제617비행대의 랭커스터 폭격기 19대가 독일 루르 지방의 댐을 공격했다. 배럭 월리스가 개발한 '튀어 오르는 폭탄'으로 뫼네댐과 에더댐이 무너져 루르 계곡과 에더 계곡이 물에 잠겼다. 폭격기 8대가 돌아오지 못했고, 홍수로 1,600명 가까이가 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 뫼네댐 격자는 흐림(WMO 3)에 최저 3.9°C·최고 15.6°C(일평균 9.7°C)였고, 강수량 0.0mm, 최대 풍속 17.4km/h였습니다. 1943년 5월 16일 밤, 보름달이 비친 하늘 아래 랭커스터 폭격기들이 댐 위 낮게 날아 폭탄을 떨어뜨렸다.",
+      "significance": "정밀 폭격과 새로운 무기의 가능성을 보여 준 공습으로, 독일의 수력 발전과 전쟁 산업에 타격을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Chastise (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Chastise"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "dambusters",
+      "1943",
+      "raf",
+      "ww2",
+      "ruhr"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Operation_Chastise_%28the_Dambusters%27_Raid%29_16_-_17_May_1943_CH9924_%28crop%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Operation_Chastise_%28the_Dambusters%27_Raid%29_16_-_17_May_1943_CH9924_%28crop%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Operation_Chastise_(the_Dambusters%27_Raid)_16_-_17_May_1943_CH9924_(crop).jpg",
+      "title": "File:Operation Chastise (the Dambusters' Raid) 16 - 17 May 1943 CH9924 (crop).jpg",
+      "dateLabel": "1943-05 (확정)",
+      "credit": "Hensser (F/O), Royal Air Force official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1943년 5월 16~17일, 댐버스터즈 공습 당시의 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1943년 5월 16일 밤, 달빛이 비친 독일 서부의 하늘 아래로 랭커스터 폭격기들이 댐을 무너뜨릴 폭탄을 싣고 날아갔다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-junko-tabei-everest-1975",
+    "slug": "junko-tabei-everest-1975",
+    "mmdd": "05-16",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 5월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "다베이 준코 — 에베레스트에 오른 첫 여성",
+    "one_liner": "1975년 5월 16일, 일본의 다베이 준코가 셰르파 앙 체링과 함께 에베레스트 정상에 올라 여성으로서는 처음으로 세계 최고봉을 밟았습니다.",
+    "location": {
+      "name": "네팔 에베레스트산",
+      "country": "네팔",
+      "lat": 27.9881,
+      "lng": 86.925
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -21.7,
+      "temp_min_c": -25.3,
+      "temp_max_c": -18.1,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 4.0,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1975-05-16&end_date=1975-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 5월 16일, 일본의 다베이 준코가 셰르파 앙 체링과 함께 에베레스트 정상에 올라 여성으로서는 처음으로 세계 최고봉을 밟았다. 이 등정은 여성의 고산 등반을 가로막던 관념을 깨뜨렸고, 그녀는 훗날 세계 7대륙 최고봉을 모두 오른 첫 여성이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 네팔 에베레스트산 격자는 눈(WMO 73)에 최저 -25.3°C·최고 -18.1°C(일평균 -21.7°C)였고, 강수량 1.8mm, 최대 풍속 4.0km/h였습니다. 1975년 5월 16일, 에베레스트 정상의 하늘 아래에 여성으로서는 처음으로 다베이 준코가 섰다.",
+      "significance": "여성 최초의 에베레스트 등정으로, 등반사와 여성 스포츠의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Junko Tabei (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Junko_Tabei"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "everest",
+      "1975",
+      "tabei",
+      "climbing",
+      "first-woman"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Junko_Tabei.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Junko_Tabei.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Junko_Tabei.jpg",
+      "title": "File:Junko Tabei.jpg",
+      "dateLabel": "1985년",
+      "credit": "Jaan Künnap / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1985년, 파미르 공산주의봉에서의 다베이 준코",
+      "verified": true
+    },
+    "whyThisDaySky": "1975년 5월 16일, 다베이 준코가 에베레스트 정상의 하늘 아래에 서며 여성 최초의 기록을 세웠다."
+  }
+]

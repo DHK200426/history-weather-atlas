@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-golden-gate-bridge-1937",
+    "slug": "golden-gate-bridge-1937",
+    "mmdd": "05-27",
+    "year": 1937,
+    "solar_year": 1937,
+    "display_date": "1937년 5월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "골든게이트 브리지 개통 — 안개 해협을 이은 현수교",
+    "one_liner": "1937년 5월 27일, 샌프란시스코 골든게이트 해협에 주경간 1,280m의 골든게이트 브리지가 개통하며 당시 세계 최장 현수교가 됐습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코 골든게이트",
+      "country": "미국",
+      "lat": 37.8197,
+      "lng": -122.4786
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.9,
+      "temp_min_c": 11.4,
+      "temp_max_c": 20.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1937_TMIN_2m.nc?var=tmin&latitude=37.8197&longitude=237.5214&time_start=1937-05-27T00:00:00Z&time_end=1937-05-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1937년 5월 27일, 샌프란시스코와 마린군 사이 골든게이트 해협에 걸린 골든게이트 브리지가 개통했다. 주경간 1,280m로 당시 세계 최장 현수교였고, 개통일에는 시민 20만 명이 걸어서 다리를 건넜다. 붉은 국제주황색으로 칠해진 이 다리는 안개 낀 해협을 건너는 상징이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 샌프란시스코 골든게이트 격자는 최저 11.4°C·최고 20.4°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1937년 5월 27일, 골든게이트 해협의 하늘 아래로 1,280m의 붉은 다리가 걸렸다.",
+      "significance": "20세기 토목 공학의 상징으로, 샌프란시스코의 경관과 교통을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Golden Gate Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "golden-gate",
+      "1937",
+      "san-francisco",
+      "bridge",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Golden_Gate_Bridge_at_sunset_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Golden_Gate_Bridge_at_sunset_1.jpg/1280px-Golden_Gate_Bridge_at_sunset_1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_at_sunset_1.jpg",
+      "title": "File:Golden Gate Bridge at sunset 1.jpg",
+      "dateLabel": "2009-10-15 (확정)",
+      "credit": "Brocken Inaglory / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "해 질 무렵 안개에 싸인 골든게이트 브리지 (현대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1937년 5월 27일, 골든게이트 해협의 하늘 아래로 1,280m의 붉은 다리가 걸리며 서해안이 이어졌다."
+  },
+  {
+    "id": "world-bismarck-sunk-1941",
+    "slug": "bismarck-sunk-1941",
+    "mmdd": "05-27",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 5월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비스마르크 침몰 — 추격 끝에 바다로",
+    "one_liner": "1941년 5월 27일, 독일 전함 비스마르크가 영국 해군의 추격 끝에 북대서양에서 침몰하며 승조원 2,200여 명 중 100여 명만 구조됐습니다.",
+    "location": {
+      "name": "북대서양 (브레스트 서쪽)",
+      "country": "대서양",
+      "lat": 48.1667,
+      "lng": -16.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 12.0,
+      "temp_min_c": 11.2,
+      "temp_max_c": 12.7,
+      "precip_mm": 2.6,
+      "wind_kmh_max": 49.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1667&longitude=-16.2000&start_date=1941-05-27&end_date=1941-05-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 5월 27일, 독일 전함 비스마르크가 대서양에서 영국 해군에 쫓긴 지 사흘 만에 침몰했다. 5월 24일 후드호를 격침한 비스마르크는 항적을 드러낸 뒤 영국 항공모함의 어뢰 공격으로 키를 잃고 항로를 이탈했고, 최종적으로 영국 전함들의 포격을 받아 가라앉았다. 승조원 2,200여 명 가운데 100여 명만 구조됐다.",
+      "weather_context": "ERA5 재분석에서 이날 북대서양 격자는 이슬비(WMO 53)에 최저 11.2°C·최고 12.7°C(일평균 12.0°C)였고, 강수량 2.6mm, 최대 풍속 49.6km/h였습니다. 1941년 5월 27일, 북대서양의 회색 하늘 아래에서 독일 전함 비스마르크가 마지막 포격을 받았다.",
+      "significance": "독일 해군의 대서양 작전을 좌절시킨 해전으로, 전함 시대 해전의 상징적 끝을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German battleship Bismarck (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_battleship_Bismarck"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "bismarck",
+      "1941",
+      "ww2",
+      "atlantic",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Battleship_Bismarck_burning_and_sinking_1941.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Battleship_Bismarck_burning_and_sinking_1941.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Battleship_Bismarck_burning_and_sinking_1941.jpg",
+      "title": "File:Battleship Bismarck burning and sinking 1941.jpg",
+      "dateLabel": "1941-05-27 (확정)",
+      "credit": "Lt. J.H. Smith, Royal Navy official photographer. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1941년 5월 27일, 불타며 침몰하는 비스마르크호",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 5월 27일, 북대서양의 하늘 아래에서 독일 전함 비스마르크가 영국 함대의 포격 속에 가라앉았다."
+  },
+  {
+    "id": "world-battle-of-tsushima-1905",
+    "slug": "battle-of-tsushima-1905",
+    "mmdd": "05-27",
+    "year": 1905,
+    "solar_year": 1905,
+    "display_date": "1905년 5월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쓰시마 해전 — 안개 속에서 드러난 발트 함대",
+    "one_liner": "1905년 5월 27일, 쓰시마 해협에서 일본 연합함대가 7개월을 항해한 러시아 발트 함대를 거의 전멸시키며 러일전쟁의 승패를 갈랐습니다.",
+    "location": {
+      "name": "대한해협 쓰시마 해협",
+      "country": "대한제국 (조선)",
+      "lat": 34.45,
+      "lng": 130.15
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 18.1,
+      "temp_min_c": 17.2,
+      "temp_max_c": 19.1,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1905_TMIN_2m.nc?var=tmin&latitude=34.4500&longitude=130.1500&time_start=1905-05-27T00:00:00Z&time_end=1905-05-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1905년 5월 27일, 동해 쓰시마 해협에서 일본 연합함대와 러시아 발트 함대가 격돌했다. 발트해에서 7개월을 항해한 러시아 함대는 오전 옅은 안개 속에서 모습을 드러냈고, 도고 헤이하치로의 연합함대에 하루 만에 주력함 대부분을 잃었다. 이 해전으로 러일전쟁의 승패가 사실상 갈렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한해협 쓰시마 해협 격자는 최저 17.2°C·최고 19.1°C, 강수량 0.8mm의 비 없음 날씨로 재분석됩니다. 1905년 5월 27일, 쓰시마 해협의 옅은 안개가 걷히며 7개월을 항해한 러시아 함대가 모습을 드러냈다.",
+      "significance": "근대 철갑선 함대끼리의 결정적 해전으로, 러일전쟁을 일본의 승리로 굳히고 동아시아 정세를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Tsushima (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tsushima",
+      "1905",
+      "russo-japanese-war",
+      "naval",
+      "korea-strait"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Battle_of_Tsushima%2C_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Battle_of_Tsushima%2C_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Tsushima,_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg",
+      "title": "File:Battle of Tsushima, 1905 by Tōjō Shōtarō.jpg",
+      "dateLabel": "1905년",
+      "credit": "Tōjō Shōtarō / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "동조 쇼타로가 그린 쓰시마 해전 (1905년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1905년 5월 27일, 쓰시마 해협의 안개가 걷히며 7개월을 항해한 러시아 함대가 모습을 드러냈다."
+  }
+]

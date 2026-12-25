@@ -1,0 +1,238 @@
+[
+  {
+    "id": "kr-rhee-exile-1960",
+    "slug": "rhee-exile-1960",
+    "mmdd": "05-29",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "이승만, 하와이로 — 김포공항의 조용한 이별",
+    "one_liner": "1960년 5월 29일, 4·19 혁명으로 물러난 이승만 전 대통령이 김포공항에서 전세기를 타고 하와이로 떠났습니다.",
+    "location": {
+      "name": "대한민국 김포국제공항",
+      "country": "대한민국",
+      "lat": 37.5586,
+      "lng": 126.7906
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.1,
+      "temp_min_c": 12.7,
+      "temp_max_c": 20.2,
+      "precip_mm": 1.7,
+      "wind_kmh_max": 18.0,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-05-29&end_date=1960-05-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 5월 29일 오전 8시 45분, 4·19 혁명으로 물러난 이승만 전 대통령과 프란체스카 여사가 김포공항에서 전세기를 타고 하와이로 떠났다. 배웅한 사람은 허정 과도정부 수반과 외무차관, 경호원 등 몇 사람뿐이었다. 전세기 조종사는 이날 기상과 비행 조건이 아주 좋다고 말했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 김포국제공항 격자는 이슬비(WMO 51)에 최저 12.7°C·최고 20.2°C(일평균 16.1°C)였고, 강수량 1.7mm, 최대 풍속 18.0km/h였습니다. 1960년 5월 29일 아침, 김포공항의 하늘은 비행하기 좋은 날이었고, 이승만은 조용히 전세기를 타고 떠났다.",
+      "significance": "4·19 혁명의 결과로 12년 집권이 끝난 뒤 맞은 출국으로, 제2공화국의 출발을 알렸다.",
+      "sources": [
+        {
+          "title": "국사편찬위원회 — 사료로 본 한국사: 이승만 대통령 하야 성명",
+          "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_149_0040"
+        },
+        {
+          "title": "Wikipedia — 이승만 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%8A%B9%EB%A7%8C"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1960",
+      "rhee",
+      "exile",
+      "gimpo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rhee_Syng-Man_in_1948.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rhee_Syng-Man_in_1948.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rhee_Syng-Man_in_1948.jpg",
+      "title": "File:Rhee Syng-Man in 1948.jpg",
+      "dateLabel": "1948-08-15 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년 공식 초상 사진의 이승만",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 5월 29일 아침, 김포공항의 하늘은 비행하기 좋은 날이었고 이승만은 조용히 하와이로 떠났다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 45분"
+  },
+  {
+    "id": "world-empress-of-ireland-1914",
+    "slug": "empress-of-ireland-1914",
+    "mmdd": "05-29",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엠프리스 오브 아일랜드 침몰 — 짙은 안개 속 충돌",
+    "one_liner": "1914년 5월 29일 새벽, 세인트로렌스강 하구의 짙은 안개 속에서 여객선 엠프리스 오브 아일랜드호가 화물선과 충돌해 14분 만에 가라앉았습니다.",
+    "location": {
+      "name": "캐나다 세인트로렌스강 하구",
+      "country": "캐나다",
+      "lat": 48.625,
+      "lng": -68.408
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 5.2,
+      "temp_min_c": 0.6,
+      "temp_max_c": 9.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=48.6250&longitude=291.5920&time_start=1914-05-29T00:00:00Z&time_end=1914-05-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 5월 29일 새벽, 세인트로렌스강 하구에 짙은 안개가 깔린 가운데 캐나다 퍼시픽 여객선 엠프리스 오브 아일랜드호가 석탄 화물선 스토르스타드호와 충돌했다. 배는 14분 만에 가라앉아 탑승자 1,477명 가운데 1,012명이 숨졌다. 캐나다 평화시 해난 사상 최악의 참사였다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 세인트로렌스강 하구 격자는 최저 0.6°C·최고 9.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1914년 5월 29일 새벽, 세인트로렌스강 하구의 짙은 안개가 두 배를 서로 마주 보게 했다.",
+      "significance": "타이타닉호 참사 2년 뒤 또다시 큰 여객선 참사가 나며 해상 안전과 안개 항해 규정이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — RMS Empress of Ireland (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/RMS_Empress_of_Ireland"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "empress-of-ireland",
+      "1914",
+      "shipwreck",
+      "fog",
+      "canada"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Illustration_-_Sinking_of_the_Empress_of_Ireland%2C_1914.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Illustration_-_Sinking_of_the_Empress_of_Ireland%2C_1914.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Illustration_-_Sinking_of_the_Empress_of_Ireland,_1914.jpg",
+      "title": "File:Illustration - Sinking of the Empress of Ireland, 1914.jpg",
+      "dateLabel": "1914-05 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년, 침몰하는 엠프리스 오브 아일랜드호를 그린 당대 삽화",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 5월 29일 새벽, 세인트로렌스강 하구의 짙은 안개가 두 배를 부딪히게 하며 1,000명 넘는 목숨을 앗았다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-louth-flood-1920",
+    "slug": "louth-flood-1920",
+    "mmdd": "05-29",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라우스 돌발홍수 — 5월 폭우가 마을을 덮치다",
+    "one_liner": "1920년 5월 29일 오후, 영국 링컨셔주 라우스에 짧은 시간에 폭우가 쏟아져 개울이 범람하며 23명이 숨졌습니다.",
+    "location": {
+      "name": "영국 링컨셔주 라우스",
+      "country": "영국",
+      "lat": 53.366,
+      "lng": -0.006
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.0,
+      "temp_min_c": 12.4,
+      "temp_max_c": 13.6,
+      "precip_mm": 6.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 35.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 35.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=53.3660&longitude=0.0000&time_start=1920-05-29T00:00:00Z&time_end=1920-05-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1920년 5월 29일 오후, 영국 링컨셔주 라우스에 짧은 시간에 폭우가 쏟아지며 급류가 마을을 덮쳤다. 20여 분 사이에 개울이 범람해 23명이 숨지고 수십 채의 집이 무너졌다. 5월 말 짧은 시간에 쏟아진 집중호우가 만든 돌발홍수였다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 링컨셔주 라우스 격자는 최저 12.4°C·최고 13.6°C, 강수량 6.8mm의 비 날씨로 재분석됩니다. 1920년 5월 29일 오후, 라우스의 좁은 개울 위로 짧은 폭우가 쏟아져 마을이 물에 잠겼다.",
+      "significance": "영국에서 드문 돌발홍수 참사로, 도시 하천과 배수 시설 정비의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Louth flood of 1920 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Louth_flood_of_1920"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "flood",
+      "1920",
+      "uk",
+      "louth",
+      "flash-flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Louth-flood.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Louth-flood.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Louth-flood.jpg",
+      "title": "File:Louth-flood.jpg",
+      "dateLabel": "2010년대 (추정)",
+      "credit": "Rjm at sleepers ( talk ) / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "라우스 홍수 당시 물이 차올랐던 높이를 보여 주는 표시 (현대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1920년 5월 29일 오후, 라우스에 쏟아진 짧은 폭우가 마을을 덮치는 돌발홍수가 됐다.",
+    "time_of_day": "afternoon"
+  }
+]

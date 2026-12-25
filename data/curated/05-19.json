@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-rain-gauge-1441",
+    "slug": "rain-gauge-1441",
+    "mmdd": "05-19",
+    "year": 1441,
+    "solar_year": 1441,
+    "display_date": "1441년 5월 19일 (음력 4월 29일)",
+    "calendar_type": "lunar",
+    "calendar_note": "세종실록 23년 4월 29일 을미 기사를 양력 1441년 5월 19일로 환산.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "측우기 — 세자가 만든 비를 재는 그릇",
+    "one_liner": "1441년 5월 19일(음력 4월 29일), 세종실록에 궁중의 구리 그릇에 고인 빗물의 깊이를 재게 했다는 기록이 남아 있습니다. 그것이 측우기입니다.",
+    "location": {
+      "name": "조선 한양 경복궁",
+      "country": "조선",
+      "lat": 37.5796,
+      "lng": 126.977
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "빗물 측정 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "조선왕조실록 기사 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "近年以來 世子憂旱 每當雨後 入土分數 掘地見之 然未可的知分數 故鑄銅爲器 置於宮中 以驗雨水盛器分數",
+      "hanja_seal": "雨",
+      "source_name": "조선왕조실록 — 세종실록 92권, 세종 23년 4월 29일 을미",
+      "source_url": "https://sillok.history.go.kr/id/kda_12304029_001"
+    },
+    "editorial": {
+      "summary": "1441년 5월 19일(음력 4월 29일), 세종실록에는 세자가 가뭄을 근심해 비가 올 때마다 땅을 파서 빗물이 스민 깊이를 쟀으나 정확하지 않아 구리 그릇을 만들어 궁중에 두고 고인 물의 깊이를 재게 했다는 기록이 남아 있다. 이 그릇이 측우기로, 조선은 이듬해 전국 관청에 같은 규격의 측우기와 자를 두고 강우량을 보고하게 했다.",
+      "weather_context": "1441년 5월 19일, 세종실록은 때아닌 '누런 비' 소동 속에 궁중의 구리 그릇으로 빗물의 깊이를 재려 한 세자의 시도를 적고 있습니다. 사료에 기온·강수 수치는 없습니다.",
+      "significance": "세계에서 가장 이른 표준화된 강우량계로, 조선의 과학적 기상 관측 제도의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "조선왕조실록 — 세종실록 92권, 세종 23년 4월 29일 을미",
+          "url": "https://sillok.history.go.kr/id/kda_12304029_001"
+        },
+        {
+          "title": "Wikipedia — 측우기 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%9A%B0%EA%B8%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korea",
+      "1441",
+      "rain-gauge",
+      "sejong",
+      "sillok"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1441년 5월 19일, 세종실록에 궁중의 구리 그릇으로 빗물의 깊이를 재려 한 기록이 남았다. 그것이 세계에서 이른 측우기였다."
+  },
+  {
+    "id": "world-new-england-dark-day-1780",
+    "slug": "new-england-dark-day-1780",
+    "mmdd": "05-19",
+    "year": 1780,
+    "solar_year": 1780,
+    "display_date": "1780년 5월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴잉글랜드의 어두운 날 — 정오에 촛불을 켠 하늘",
+    "one_liner": "1780년 5월 19일, 뉴잉글랜드와 캐나다 동부에서 대낮 하늘이 이상하게 어두워져 정오 무렵부터 촛불을 켜야 했습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.36,
+      "lng": -71.058
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "overcast",
+      "label": "대낮의 어둠",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "역사 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "New England's Dark Day occurred on May 19, 1780, when an unusual darkening of the daytime sky was observed over the New England states and parts of eastern Canada. The darkness was so complete that candles were required from noon on.",
+      "hanja_seal": "霧",
+      "source_name": "역사 기록 (Wikipedia — New England's Dark Day)",
+      "source_url": "https://en.wikipedia.org/wiki/New_England%27s_Dark_Day"
+    },
+    "editorial": {
+      "summary": "1780년 5월 19일, 매사추세츠를 비롯한 뉴잉글랜드와 캐나다 동부에서 대낮 하늘이 이상하게 어두워졌다. 정오 무렵부터 촛불을 켜야 할 정도였고, 어둠은 이튿날 한밤중까지 걷히지 않았다. 오늘날에는 캐나다 산불의 연기와 짙은 안개, 구름이 겹친 현상으로 설명된다.",
+      "weather_context": "1780년 5월 19일, 뉴잉글랜드의 한낮 하늘이 어두워져 사람들이 촛불을 켰고, 어둠은 이튿날 밤중까지 이어졌습니다.",
+      "significance": "미국 독립전쟁 중 일어난 기이한 하늘 현상으로, 산불 연기와 안개가 하늘을 덮은 대표 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — New England's Dark Day (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/New_England%27s_Dark_Day"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "dark-day",
+      "1780",
+      "new-england",
+      "wildfire-smoke",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1780년 5월 19일, 뉴잉글랜드의 한낮 하늘이 어두워져 정오에 촛불을 켰고, 어둠은 다음 날 밤까지 이어졌다."
+  },
+  {
+    "id": "world-franklin-expedition-1845",
+    "slug": "franklin-expedition-1845",
+    "mmdd": "05-19",
+    "year": 1845,
+    "solar_year": 1845,
+    "display_date": "1845년 5월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프랭클린 원정대 출항 — 돌아오지 못한 129명",
+    "one_liner": "1845년 5월 19일, 존 프랭클린의 북서항로 탐사대가 에러버스호와 테러호를 타고 출항했지만 129명은 모두 북극 얼음에서 돌아오지 못했습니다.",
+    "location": {
+      "name": "영국 켄트주 그린하이스",
+      "country": "영국",
+      "lat": 51.449,
+      "lng": 0.28
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.3,
+      "temp_min_c": 2.2,
+      "temp_max_c": 10.4,
+      "precip_mm": 2.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1845_TMIN_2m.nc?var=tmin&latitude=51.4490&longitude=0.2800&time_start=1845-05-19T00:00:00Z&time_end=1845-05-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1845년 5월 19일, 존 프랭클린 경이 이끄는 영국 원정대가 에러버스호와 테러호를 타고 북서항로 탐사를 떠났다. 129명의 대원은 모두 북극의 얼음에 갇혀 숨졌고, 이후 수십 년간 탐사대와 유해를 찾는 원정이 이어졌다. 2014년과 2016년 두 배의 난파선이 바다 밑에서 발견됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 켄트주 그린하이스 격자는 최저 2.2°C·최고 10.4°C, 강수량 2.3mm의 비 날씨로 재분석됩니다. 1845년 5월 19일, 템스강 하구의 하늘 아래에서 두 범선이 북서항로를 향해 천천히 돛을 올렸다.",
+      "significance": "북서항로 탐사의 대표적 비극으로, 북극 탐험사와 영국 해군에 깊은 흔적을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Franklin's lost expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "franklin",
+      "1845",
+      "arctic",
+      "northwest-passage",
+      "expedition"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg/1280px-Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg",
+      "title": "File:Franklin Expedition 1845 - HMS Terror - Erebus.jpg",
+      "dateLabel": "1845-05-24 (확정)",
+      "credit": "Illustrated London News - Getty / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1845년, 북서항로로 출항하는 에러버스호와 테러호 (당대 삽화)",
+      "verified": true
+    },
+    "whyThisDaySky": "1845년 5월 19일, 두 범선이 영국의 하늘 아래에서 돛을 올리고 북극의 얼음 속으로 떠났다. 아무도 돌아오지 못했다."
+  }
+]

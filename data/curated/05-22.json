@@ -1,0 +1,233 @@
+[
+  {
+    "id": "kr-joseon-us-treaty-1882",
+    "slug": "joseon-us-treaty-1882",
+    "mmdd": "05-22",
+    "year": 1882,
+    "solar_year": 1882,
+    "display_date": "1882년 5월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "조미수호통상조약 — 제물포의 하늘에 열린 서쪽 문",
+    "one_liner": "1882년 5월 22일(음력 4월 6일), 조선과 미국이 제물포에서 수호 통상 조약을 체결하며 조선이 서양과 맺은 첫 조약이 이뤄졌습니다.",
+    "location": {
+      "name": "조선 경기도 제물포",
+      "country": "조선",
+      "lat": 37.456,
+      "lng": 126.638
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.7,
+      "temp_min_c": 13.7,
+      "temp_max_c": 17.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1882_TMIN_2m.nc?var=tmin&latitude=37.4560&longitude=126.6380&time_start=1882-05-22T00:00:00Z&time_end=1882-05-22T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1882년 5월 22일(음력 4월 6일), 조선의 전권위원 신헌·김홍집과 미국의 슈펠트가 제물포에서 조미수호통상조약을 체결했다. 조선이 서양 국가와 맺은 첫 수호 통상 조약으로, 이후 다른 서양 나라와의 조약들도 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 경기도 제물포 격자는 최저 13.7°C·최고 17.6°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1882년 5월 22일, 제물포의 바다와 하늘 사이에서 조선이 서양 나라와 처음으로 수호 통상 조약을 맺었다.",
+      "significance": "조선이 서양과 맺은 첫 조약으로, 이후 개항과 조약 체결의 물꼬가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 조미 수호 통상 조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EB%AF%B8_%EC%88%98%ED%98%B8_%ED%86%B5%EC%83%81_%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1882",
+      "treaty",
+      "jemulpo",
+      "usa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/ChemulpoTreaty6E.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/ChemulpoTreaty6E.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:ChemulpoTreaty6E.jpg",
+      "title": "File:ChemulpoTreaty6E.jpg",
+      "dateLabel": "1882년",
+      "credit": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:WaffenSS / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "조미수호통상조약 서명면 (1882년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1882년 5월 22일, 제물포의 하늘 아래에서 조선이 미국과 첫 수호 통상 조약을 맺었다."
+  },
+  {
+    "id": "world-valdivia-earthquake-1960",
+    "slug": "valdivia-earthquake-1960",
+    "mmdd": "05-22",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 5월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "발디비아 대지진 — 기록된 가장 강한 지진",
+    "one_liner": "1960년 5월 22일, 칠레 남부 발디비아 앞바다에서 모멘트 규모 9.4~9.6의 지진이 약 10분간 이어지며 쓰나미가 태평양을 건너갔습니다.",
+    "location": {
+      "name": "칠레 발디비아",
+      "country": "칠레",
+      "lat": -39.814,
+      "lng": -73.245
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 7.9,
+      "temp_min_c": 5.0,
+      "temp_max_c": 12.0,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 15.6,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-39.8140&longitude=-73.2450&start_date=1960-05-22&end_date=1960-05-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 5월 22일 오후 3시 11분, 칠레 남부 발디비아 앞바다에서 모멘트 규모 9.4~9.6의 지진이 발생했다. 약 10분간 흔들림이 이어졌고, 지진과 함께 발생한 쓰나미가 칠레 해안을 넘어 하와이와 일본, 필리핀까지 건너갔다. 현대 계측 사상 가장 강한 지진으로 기록된다.",
+      "weather_context": "ERA5 재분석에서 이날 칠레 발디비아 격자는 이슬비(WMO 51)에 최저 5.0°C·최고 12.0°C(일평균 7.9°C)였고, 강수량 0.1mm, 최대 풍속 15.6km/h였습니다. 1960년 5월 22일 오후, 칠레 남부 해안의 하늘 아래 땅이 10분간 흔들리며 바다가 들썩였다.",
+      "significance": "계측 사상 최강의 지진으로, 태평양 전역의 쓰나미 경보 체계를 만드는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1960 Valdivia earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "earthquake",
+      "1960",
+      "chile",
+      "valdivia",
+      "tsunami"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Valdivia_after_earthquake%2C_1960.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Valdivia_after_earthquake%2C_1960.jpg/1280px-Valdivia_after_earthquake%2C_1960.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Valdivia_after_earthquake,_1960.jpg",
+      "title": "File:Valdivia after earthquake, 1960.jpg",
+      "dateLabel": "1960년",
+      "credit": "Pierre St. Amand / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1960년, 발디비아 대지진으로 파괴된 목조 주택",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 5월 22일, 칠레 남부의 땅이 10분간 흔들리며 계측 사상 가장 강한 지진이 바다를 뒤집었다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-joplin-tornado-2011",
+    "slug": "joplin-tornado-2011",
+    "mmdd": "05-22",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 5월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "조플린 토네이도 — 저녁 도시를 덮친 EF5",
+    "one_liner": "2011년 5월 22일 오후 5시 34분, 미주리주 조플린을 EF5 토네이도가 덮쳐 161명이 숨지고 4,000채 넘는 집이 무너졌습니다.",
+    "location": {
+      "name": "미국 미주리주 조플린",
+      "country": "미국",
+      "lat": 37.06,
+      "lng": -94.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 23.1,
+      "temp_min_c": 19.7,
+      "temp_max_c": 25.9,
+      "precip_mm": 1.0,
+      "wind_kmh_max": 28.9,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.0600&longitude=-94.5300&start_date=2011-05-22&end_date=2011-05-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 5월 22일 오후 5시 34분, 미주리주 조플린 서쪽에서 발생한 EF5 토네이도가 38분간 도심을 지나며 161명을 숨지게 했다. 폭은 최대 1.6km에 이르렀고, 지역 병원과 4,000채 넘는 주택이 파괴됐다. 미국 기록상 가장 많은 목숨을 앗은 토네이도 중 하나다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미주리주 조플린 격자는 이슬비(WMO 53)에 최저 19.7°C·최고 25.9°C(일평균 23.1°C)였고, 강수량 1.0mm, 최대 풍속 28.9km/h였습니다. 2011년 5월 22일 초저녁, 미주리주 조플린의 하늘에서 EF5 토네이도가 도심을 덮쳤다.",
+      "significance": "현대 미국에서 가장 치명적인 토네이도 중 하나로, 병원과 도시 기반 시설의 방재 설계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Joplin tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Joplin_tornado"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "2011",
+      "missouri",
+      "joplin",
+      "ef5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Joplin_2011_tornado_damage.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Joplin_2011_tornado_damage.jpg/1280px-Joplin_2011_tornado_damage.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Joplin_2011_tornado_damage.jpg",
+      "title": "File:Joplin 2011 tornado damage.jpg",
+      "dateLabel": "2011-06-01 (확정)",
+      "credit": "Bob Webster from Pryor, usa / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2011년 6월, 토네이도가 지나간 직후의 조플린",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 5월 22일 초저녁, 조플린의 하늘에서 내려온 EF5 토네이도가 도시를 덮쳤다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 5시 34분"
+  }
+]

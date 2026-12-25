@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-papal-visit-1984",
+    "slug": "papal-visit-1984",
+    "mmdd": "05-03",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 5월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "교황 요한 바오로 2세 첫 방한 — 김포의 봄 하늘",
+    "one_liner": "1984년 5월 3일, 교황 요한 바오로 2세가 김포공항에 내려 대한민국을 처음 방문하고 4박 5일 일정을 시작했습니다.",
+    "location": {
+      "name": "대한민국 김포국제공항",
+      "country": "대한민국",
+      "lat": 37.5586,
+      "lng": 126.7906
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.9,
+      "temp_min_c": 7.0,
+      "temp_max_c": 16.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1984-05-03&end_date=1984-05-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 5월 3일 오후, 교황 요한 바오로 2세가 김포공항에 도착해 한국 천주교 200주년 기념 일정을 시작했다. 교황으로서는 첫 한국 방문이었다. 광주·대구·부산에서 옥외 미사를 집전한 뒤 5월 6일 서울 여의도광장에서 103위 순교 복자를 시성했고, 이 시성식에는 약 100만 명이 모였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 김포국제공항 격자는 흐림(WMO 3)에 최저 7.0°C·최고 16.3°C(일평균 11.9°C)였고, 강수량 0.0mm, 최대 풍속 11.5km/h였습니다. 1984년 5월 3일, 교황 요한 바오로 2세가 김포의 봄 하늘 아래에 내려와 첫 발을 디뎠다.",
+      "significance": "교황의 첫 한국 방문으로, 103위 순교자 시성은 한국 천주교회 200년 역사의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 교황 요한 바오로 2세 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%90%ED%99%A9_%EC%9A%94%ED%95%9C_%EB%B0%94%EC%98%A4%EB%A1%9C_2%EC%84%B8"
+        },
+        {
+          "title": "천주교 주교회의 — 103위 성인 연표",
+          "url": "https://www.cbck.or.kr/koreanmartyrs/103-Saints/Timeline/3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1984",
+      "pope",
+      "catholic",
+      "visit"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1984년 5월 3일, 교황이 김포의 하늘에 내려 대한민국에 첫 발을 디뎠다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-oklahoma-tornado-1999",
+    "slug": "oklahoma-tornado-1999",
+    "mmdd": "05-03",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 5월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1999 브리지크리크·무어 토네이도 — 도플러가 잰 517km/h",
+    "one_liner": "1999년 5월 3일 저녁, 오클라호마시티 남쪽을 F5 토네이도가 휩쓸어 36명이 숨졌고, 이동식 도플러 레이더에 시속 517km의 바람이 기록됐습니다.",
+    "location": {
+      "name": "미국 오클라호마주 브리지크리크·무어",
+      "country": "미국",
+      "lat": 35.22,
+      "lng": -97.73
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 20.5,
+      "temp_min_c": 16.3,
+      "temp_max_c": 25.0,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 35.7,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.2200&longitude=-97.7300&start_date=1999-05-03&end_date=1999-05-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 5월 3일 초저녁, 오클라호마주 브리지크리크에서 발생한 F5 토네이도가 무어 남부를 지나 61km를 이동하며 수천 채의 집을 파괴했다. 직접 사망자는 36명이었다. 이동식 도플러 레이더(DoW)는 이 토네이도에서 지상 근처 시속 321마일(약 517km)을 관측해 당시 기록을 세웠고, 미 국립기상청은 사상 처음으로 '토네이도 비상'을 발령했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오클라호마주 브리지크리크·무어 격자는 이슬비(WMO 55)에 최저 16.3°C·최고 25.0°C(일평균 20.5°C)였고, 강수량 1.8mm, 최대 풍속 35.7km/h였습니다. 1999년 5월 3일 초저녁, 오클라호마시티 하늘에서 내려온 F5 토네이도가 무어의 동네를 갈아엎었다.",
+      "significance": "관측 사상 최강급 토네이도로, 도플러 레이더와 토네이도 비상 체계가 본격 도입되는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1999 Bridge Creek–Moore tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1999_Bridge_Creek%E2%80%93Moore_tornado"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "1999",
+      "oklahoma",
+      "f5",
+      "doppler"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/May_3%2C_1999_Moore_F5_tornado.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/May_3%2C_1999_Moore_F5_tornado.jpg/1280px-May_3%2C_1999_Moore_F5_tornado.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:May_3,_1999_Moore_F5_tornado.jpg",
+      "title": "File:May 3, 1999 Moore F5 tornado.jpg",
+      "dateLabel": "1999-05-03 (확정)",
+      "credit": "Mike Eilts, National Severe Storms Laboratory / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1999년 5월 3일, 오클라호마주 무어를 지나던 F5 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 5월 3일, 불안정한 저녁 하늘에서 태어난 F5 토네이도가 무어를 덮치며 517km/h의 바람을 남겼다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-fort-mcmurray-wildfire-2016",
+    "slug": "fort-mcmurray-wildfire-2016",
+    "mmdd": "05-03",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 5월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포트맥머리 산불 — 8만 8천 명의 탈출",
+    "one_liner": "2016년 5월 3일, 캐나다 앨버타주 포트맥머리를 산불이 덮쳐 8만 8천여 명이 집을 떠나는 앨버타 역사상 최대 대피가 이뤄졌습니다.",
+    "location": {
+      "name": "캐나다 앨버타주 포트맥머리",
+      "country": "캐나다",
+      "lat": 56.665,
+      "lng": -111.383
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.6,
+      "temp_min_c": 11.3,
+      "temp_max_c": 29.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.6650&longitude=-111.3830&start_date=2016-05-03&end_date=2016-05-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 5월 1일 포트맥머리 남서쪽에서 시작된 산불은 건조하고 더운 날씨 속에 빠르게 번졌다. 5월 3일 불길이 도시를 덮치며 주민 8만 8천여 명이 한꺼번에 대피했고, 주택과 건물 약 2,400동이 파괴됐다. 앨버타 역사상 최대 규모의 산불 대피였으며, 불은 이후 몇 주간 북부 앨버타와 서스캐처원으로 확산됐다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 앨버타주 포트맥머리 격자는 흐림(WMO 3)에 최저 11.3°C·최고 29.9°C(일평균 20.6°C)였고, 강수량 0.0mm, 최대 풍속 15.0km/h였습니다. 2016년 5월 3일, 뜨겁고 건조한 바람이 부는 하늘 아래 포트맥머리의 도로가 불길에서 달아나는 차로 가득 찼다.",
+      "significance": "기후 변화와 북부 산림의 건조화가 대도시급 산불 대피를 낳은 사례로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2016 Fort McMurray wildfire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2016_Fort_McMurray_wildfire"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wildfire",
+      "2016",
+      "canada",
+      "alberta",
+      "evacuation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/FortMacFire01.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/FortMacFire01.jpg/1280px-FortMacFire01.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:FortMacFire01.jpg",
+      "title": "File:FortMacFire01.jpg",
+      "dateLabel": "2016-05-04 (확정)",
+      "credit": "Aboluay / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2016년 5월, 포트맥머리 산불 속에서 도시를 빠져나가는 차량들",
+      "verified": true
+    },
+    "whyThisDaySky": "2016년 5월 3일, 뜨겁고 건조한 봄 하늘 아래 불길이 포트맥머리로 들어와 8만 8천 명이 도시를 버리고 떠났다."
+  }
+]

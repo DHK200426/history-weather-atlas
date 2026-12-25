@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-may-18-gwangju-1980",
+    "slug": "may-18-gwangju-1980",
+    "mmdd": "05-18",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 5월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "5·18 광주 민주화 운동 — 전남대 앞의 첫 함성",
+    "one_liner": "1980년 5월 18일, 휴교령에 항의해 전남대 앞에 모인 학생들을 공수부대가 진압하자 시민들이 합세해 열흘간의 민주화 운동이 시작됐습니다.",
+    "location": {
+      "name": "대한민국 광주",
+      "country": "대한민국",
+      "lat": 35.1595,
+      "lng": 126.8526
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.8,
+      "temp_min_c": 5.5,
+      "temp_max_c": 22.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1595&longitude=126.8526&start_date=1980-05-18&end_date=1980-05-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 5월 18일, 휴교령에 항의해 전남대학교 앞에 모인 학생들을 공수부대가 폭력적으로 진압하자 시민들이 시위에 합세했다. 시위는 열흘간 이어지며 5월 27일 계엄군의 진압으로 끝났다. 정부 조사위원회는 2024년 민간인 사망자 166명, 부상 2,617명, 행방불명 178명으로 추정했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 광주 격자는 흐림(WMO 3)에 최저 5.5°C·최고 22.2°C(일평균 14.8°C)였고, 강수량 0.0mm, 최대 풍속 9.8km/h였습니다. 1980년 5월 18일, 광주의 봄 하늘 아래 전남대 앞에 모인 학생들과 시민들이 계엄 철폐를 외쳤다.",
+      "significance": "군사정권에 맞선 시민들의 민주화 운동으로, 대한민국 민주주의의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 5·18 광주 민주화 운동 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1980",
+      "gwangju",
+      "democracy",
+      "uprising"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Korea-Gwangju-The_former_South_Jeolla_provincial_office_building-01A.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Korea-Gwangju-The_former_South_Jeolla_provincial_office_building-01A.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Korea-Gwangju-The_former_South_Jeolla_provincial_office_building-01A.jpg",
+      "title": "File:Korea-Gwangju-The former South Jeolla provincial office building-01A.jpg",
+      "dateLabel": "2010년대 촬영",
+      "credit": "Korea-Gwangju-The_former_South_Jeolla_provincial_office_building-01.jpg : by kayakorea (Brandon Butler) derivative work: Caspian blue / Wiki",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "눈 내린 광주 구 전라남도청사 — 5·18 당시 시민군의 마지막 거점",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 5월 18일, 광주의 하늘 아래에서 학생과 시민들이 계엄에 맞서 민주주의를 외쳤다."
+  },
+  {
+    "id": "world-mount-st-helens-1980",
+    "slug": "mount-st-helens-1980",
+    "mmdd": "05-18",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 5월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세인트헬렌스 분화 — 북쪽 산면이 무너져 내리다",
+    "one_liner": "1980년 5월 18일 오전 8시 32분, 워싱턴주 세인트헬렌스산의 북쪽 산면이 지진으로 무너지며 대분화가 시작돼 57명이 숨졌습니다.",
+    "location": {
+      "name": "미국 워싱턴주 세인트헬렌스산",
+      "country": "미국",
+      "lat": 46.2,
+      "lng": -122.187
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 4.5,
+      "temp_min_c": -2.7,
+      "temp_max_c": 11.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.2,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2000&longitude=-122.1870&start_date=1980-05-18&end_date=1980-05-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 5월 18일 오전 8시 32분, 워싱턴주 세인트헬렌스산의 북쪽 산면이 지진으로 무너져 내리며 대분화가 시작됐다. 화산재가 24km 상공까지 치솟아 주변을 덮었고 57명이 숨졌다. 이 분화는 미국 본토에서 1915년 라센산 이후 가장 큰 분화였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 세인트헬렌스산 격자는 흐림(WMO 3)에 최저 -2.7°C·최고 11.0°C(일평균 4.5°C)였고, 강수량 0.0mm, 최대 풍속 9.2km/h였습니다. 1980년 5월 18일 아침, 세인트헬렌스산의 북쪽 면이 무너지며 회색 화산재가 하늘을 뒤덮었다.",
+      "significance": "미국 현대 화산학과 재난 경보 체계를 바꾼 분화로, 화산 옆에서 관측하던 사람들의 목숨도 앗아갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1980 eruption of Mount St. Helens (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "st-helens",
+      "1980",
+      "volcano",
+      "washington",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg/1280px-MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg",
+      "title": "File:MSH80 eruption mount st helens 05-18-80-dramatic-edit.jpg",
+      "dateLabel": "1980-05-18 (확정)",
+      "credit": "Austin Post / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1980년 5월 18일, 세인트헬렌스산의 대분화",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 5월 18일 아침, 세인트헬렌스산의 북쪽 면이 무너지며 화산재 구름이 하늘을 덮었다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 32분"
+  },
+  {
+    "id": "world-apollo-10-1969",
+    "slug": "apollo-10-1969",
+    "mmdd": "05-18",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 5월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 10호 — 달 착륙 전 마지막 리허설",
+    "one_liner": "1969년 5월 18일, 아폴로 10호가 발사돼 달 궤도에서 달 착륙선을 표면 15km까지 내려 보내며 착륙 직전까지의 모든 절차를 시험했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 24.7,
+      "temp_min_c": 22.8,
+      "temp_max_c": 26.2,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 27.1,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1969-05-18&end_date=1969-05-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 5월 18일, 아폴로 10호가 케네디 우주센터에서 발사돼 달 궤도로 향했다. 스태퍼드와 서넌이 탄 달 착륙선은 달 표면 약 15km까지 내려가 착륙 직전까지의 모든 절차를 시험했고, 사령선은 달을 31바퀴 돌고 5월 26일 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 22.8°C·최고 26.2°C(일평균 24.7°C)였고, 강수량 1.8mm, 최대 풍속 27.1km/h였습니다. 1969년 5월 18일, 아폴로 10호가 플로리다의 하늘을 가르며 두 달 뒤 달 착륙을 앞둔 마지막 연습을 시작했다.",
+      "significance": "아폴로 11호의 달 착륙을 앞두고 모든 과정을 점검한 비행으로, '달 착륙의 예행연습'이라 불렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 10 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_10"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "apollo-10",
+      "1969",
+      "nasa",
+      "moon",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Launch_of_the_Apollo_10_mission.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Launch_of_the_Apollo_10_mission.jpg/1280px-Launch_of_the_Apollo_10_mission.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_the_Apollo_10_mission.jpg",
+      "title": "File:Launch of the Apollo 10 mission.jpg",
+      "dateLabel": "1969-05-18 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969년 5월 18일, 아폴로 10호를 실은 새턴 V 발사",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 5월 18일, 아폴로 10호가 플로리다의 하늘을 가르며 두 달 뒤 달 착륙의 예행연습에 올랐다."
+  }
+]

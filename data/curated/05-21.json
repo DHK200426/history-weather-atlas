@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-earhart-derry-landing-1932",
+    "slug": "earhart-derry-landing-1932",
+    "mmdd": "05-21",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 5월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에어하트, 악천후 속 아일랜드 목초지에 내리다",
+    "one_liner": "1932년 5월 21일, 아멜리아 에어하트가 악천후로 방향을 틀어 아일랜드 데리의 목초지에 불시착하며 여성 최초의 대서양 단독 무착륙 비행에 성공했습니다.",
+    "location": {
+      "name": "영국령 북아일랜드 데리",
+      "country": "영국",
+      "lat": 55.0,
+      "lng": -7.32
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 11.2,
+      "temp_min_c": 7.2,
+      "temp_max_c": 15.2,
+      "precip_mm": 3.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=55.0000&longitude=352.6800&time_start=1932-05-21T00:00:00Z&time_end=1932-05-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 5월 20일 캐나다 뉴펀들랜드에서 이륙한 아멜리아 에어하트가 14시간 56분 만에 아일랜드 북부 데리의 목초지에 불시착해 여성 최초의 대서양 단독 무착륙 비행에 성공했다. 원래 프랑스 파리를 목표로 했지만 강한 바람과 악천후로 기수를 남쪽으로 돌렸고, 목초지에 내린 뒤 '파리행인가요?'라고 물었다는 일화가 남아 있다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국령 북아일랜드 데리 격자는 최저 7.2°C·최고 15.2°C, 강수량 3.2mm의 비 날씨로 재분석됩니다. 1932년 5월 21일, 악천후에 밀려 아일랜드에 내려앉은 에어하트의 비행기가 데리의 목초지 하늘 아래 멈췄다.",
+      "significance": "여성 최초의 대서양 단독 무착륙 비행으로, 여성 항공의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amelia Earhart (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "earhart",
+      "1932",
+      "transatlantic",
+      "aviation",
+      "ireland"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lockheed_Vega_5B%2C_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_%28page_12%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lockheed_Vega_5B%2C_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_%28page_12%29.jpg/1280px-Lockheed_Vega_5B%2C_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_%28page_12%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_12).jpg",
+      "title": "File:Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page 12).jpg",
+      "dateLabel": "현대 촬영",
+      "credit": "Amelia Earhart, Lockheed Aircraft Company / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "에어하트가 1932년 대서양 단독 횡단에 사용한 록히드 베가 5B (박물관 전시)",
+      "verified": true
+    },
+    "whyThisDaySky": "1932년 5월 21일, 악천후가 에어하트의 비행기를 아일랜드의 목초지로 밀어내며 여성 최초의 대서양 단독 비행이 끝났다."
+  },
+  {
+    "id": "world-north-pole-1-1937",
+    "slug": "north-pole-1-1937",
+    "mmdd": "05-21",
+    "year": 1937,
+    "solar_year": 1937,
+    "display_date": "1937년 5월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "북극점-1 — 얼음 위에 세운 첫 과학기지",
+    "one_liner": "1937년 5월 21일, 소련 탐험대가 북극점에서 20km 떨어진 유빙 위에 '북극점-1' 기지를 세우고 9개월간 2,850km를 표류하며 관측했습니다.",
+    "location": {
+      "name": "북극점 부근 유빙 (북극점-1)",
+      "country": "소비에트 연방",
+      "lat": 89.8,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -8.0,
+      "temp_min_c": -9.2,
+      "temp_max_c": -6.8,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1937_TMIN_2m.nc?var=tmin&latitude=89.8000&longitude=0.0000&time_start=1937-05-21T00:00:00Z&time_end=1937-05-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1937년 5월 21일, 소련의 극지 탐험대가 북극점에서 20km 떨어진 유빙 위에 '북극점-1' 기지를 세웠다. 비행기로 4명의 대원과 장비를 내려놓은 이 기지는 9개월 동안 얼음과 함께 2,850km를 표류하며 기상·해양 관측을 이어 갔다. 사람이 북극 해역에 직접 기지를 세운 첫 사례였다.",
+      "weather_context": "20CRv3 재분석에서 이날 북극점 부근 유빙 격자는 최저 -9.2°C·최고 -6.8°C, 강수량 1.0mm의 쌀쌀함 날씨로 재분석됩니다. 1937년 5월 21일, 북극점 가까운 유빙 위 하늘 아래에서 소련 탐험대가 첫 얼음 기지를 열었다.",
+      "significance": "북극 유빙 위 첫 유인 관측 기지로, 이후 극지 기상 관측과 표류 연구의 모델이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — North Pole-1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/North_Pole-1"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "north-pole",
+      "1937",
+      "ice-station",
+      "soviet",
+      "arctic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Expedition_North_Pole_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Expedition_North_Pole_1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Expedition_North_Pole_1.jpg",
+      "title": "File:Expedition North Pole 1.jpg",
+      "dateLabel": "1937년",
+      "credit": "К. Сабельников (Союзфото) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1937년, 북극점-1 탐험대원들 (암데르마에서)",
+      "verified": true
+    },
+    "whyThisDaySky": "1937년 5월 21일, 북극점 가까운 유빙 위에 사람이 기지를 세워 하늘과 얼음을 관측하기 시작했다."
+  },
+  {
+    "id": "world-great-atlanta-fire-1917",
+    "slug": "great-atlanta-fire-1917",
+    "mmdd": "05-21",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 5월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애틀랜타 대화재 — 더위와 강풍이 밀어 준 불길",
+    "one_liner": "1917년 5월 21일 정오 무렵, 더위와 강한 남풍을 탄 불길이 애틀랜타를 휩쓸어 건물 1,900동을 태우고 1만 명 넘는 사람이 집을 잃었습니다.",
+    "location": {
+      "name": "미국 조지아주 애틀랜타",
+      "country": "미국",
+      "lat": 33.749,
+      "lng": -84.388
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 22.1,
+      "temp_min_c": 14.0,
+      "temp_max_c": 30.2,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=33.7490&longitude=275.6120&time_start=1917-05-21T00:00:00Z&time_end=1917-05-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 5월 21일 정오 무렵, 애틀랜타 올드포스워드 지구에서 시작된 불이 더위와 남쪽에서 부는 강한 바람을 타고 번졌다. 불은 약 10시간 동안 번져 300에이커와 건물 1,900동을 태웠고 1만 명 넘는 사람이 집을 잃었다. 사망자는 1명으로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 조지아주 애틀랜타 격자는 최저 14.0°C·최고 30.2°C, 강수량 0.2mm의 더위 날씨로 재분석됩니다. 1917년 5월 21일, 맑고 더운 애틀랜타의 하늘 아래 남풍이 불길을 밀어 도시의 넓은 구역을 태웠다.",
+      "significance": "미국 남부 도시 재해로, 이후 방화 예방과 소방 체계의 중요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Atlanta fire of 1917 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Atlanta_fire_of_1917"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "atlanta",
+      "1917",
+      "fire",
+      "georgia",
+      "wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Great_Atlanta_Fire%2C_1917.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Great_Atlanta_Fire%2C_1917.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Atlanta_Fire,_1917.JPG",
+      "title": "File:The Great Atlanta Fire, 1917.JPG",
+      "dateLabel": "1917-05-21 (확정)",
+      "credit": "Kenneth Rogers / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 5월 21일, 불타는 애틀랜타",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 5월 21일, 맑고 더운 애틀랜타의 하늘 아래 남풍을 탄 불길이 열 시간 만에 도시를 태웠다.",
+    "time_of_day": "afternoon"
+  }
+]

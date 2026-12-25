@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-cyclone-nargis-2008",
+    "slug": "cyclone-nargis-2008",
+    "mmdd": "05-02",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 5월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 나르기스 — 이라와디 삼각주를 덮친 해일",
+    "one_liner": "2008년 5월 2일, 사이클론 나르기스가 미얀마 이라와디 삼각주에 상륙해 40km 안쪽까지 폭풍 해일을 밀어 넣으며 13만 명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미얀마 이라와디 삼각주 라부타",
+      "country": "미얀마",
+      "lat": 16.15,
+      "lng": 94.76
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.4,
+      "temp_min_c": 24.8,
+      "temp_max_c": 26.1,
+      "precip_mm": 117.7,
+      "wind_kmh_max": 52.3,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.1500&longitude=94.7600&start_date=2008-05-02&end_date=2008-05-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 5월 2일, 매우 강한 사이클론 나르기스가 미얀마 남부 이라와디 삼각주에 상륙했다. 폭풍 해일이 인구 밀집 지역을 40km 안쪽까지 밀어 올려 라부타 등 마을들이 파괴됐다. 기록상 미얀마 최악의 자연재해로 최소 13만 8천 명이 숨지고 5만 5천여 명이 실종됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미얀마 이라와디 삼각주 라부타 격자는 폭우(WMO 65)에 최저 24.8°C·최고 26.1°C(일평균 25.4°C)였고, 강수량 117.7mm, 최대 풍속 52.3km/h였습니다. 2008년 5월 2일, 사이클론 나르기스가 이라와디 삼각주로 들어오며 바닷물을 40km 안쪽까지 밀어 올렸다.",
+      "significance": "미얀마 역사상 최악의 자연재해로, 연안 국가의 사이클론 경보와 재난 대응 체계의 중요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cyclone Nargis (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cyclone_Nargis"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "cyclone",
+      "nargis",
+      "2008",
+      "myanmar",
+      "storm-surge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cyclone_Nargis_%2810690891493%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Cyclone_Nargis_%2810690891493%29.jpg/1280px-Cyclone_Nargis_%2810690891493%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690891493).jpg",
+      "title": "File:Cyclone Nargis (10690891493).jpg",
+      "dateLabel": "2008-06-20 (확정)",
+      "credit": "Neryl Lewis, RRT / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2008년 6월, 사이클론 나르기스 피해 지역에 구호 물자를 나르는 세계식량계획(WFP) 헬기들",
+      "verified": true
+    },
+    "whyThisDaySky": "2008년 5월 2일, 나르기스가 시속 강풍과 함께 밀어 올린 바닷물이 미얀마 이라와디 삼각주를 삼켰다."
+  },
+  {
+    "id": "world-fall-of-berlin-1945",
+    "slug": "fall-of-berlin-1945",
+    "mmdd": "05-02",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 5월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베를린 함락 — 연기 걷힌 도시의 항복",
+    "one_liner": "1945년 5월 2일, 소련군이 베를린을 장악하고 수비대가 항복해 유럽전쟁의 마지막 대도시 전투가 막을 내렸습니다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.5186,
+      "lng": 13.376
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 5.6,
+      "temp_min_c": 2.2,
+      "temp_max_c": 7.7,
+      "precip_mm": 10.0,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5186&longitude=13.3760&start_date=1945-05-02&end_date=1945-05-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 4월 16일 시작된 소련군의 베를린 공세는 4월 30일 제국 의사당에 붉은 깃발이 오르고 히틀러가 스스로 목숨을 끊은 뒤에도 이어졌다. 5월 2일 베를린 수비대 사령관 바이틀링이 항복을 선언하며 도시의 전투가 끝났고, 소련군은 베를린을 장악했다. 유럽전쟁은 며칠 뒤 독일의 전면 항복으로 막을 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 베를린 격자는 비(WMO 61)에 최저 2.2°C·최고 7.7°C(일평균 5.6°C)였고, 강수량 10.0mm, 최대 풍속 17.6km/h였습니다. 1945년 5월 2일, 폐허가 된 베를린의 하늘 아래에서 마지막 수비대가 항복을 선언했다.",
+      "significance": "유럽전쟁의 마지막 대도시 전투를 끝낸 사건으로, 냉전 유럽의 분단 구도를 예고했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Berlin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "berlin",
+      "1945",
+      "ww2",
+      "soviet",
+      "surrender"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg/1280px-Ruins_of_the_Reichstag_in_Berlin%2C_3_June_1945._BU8573.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Reichstag_in_Berlin,_3_June_1945._BU8573.jpg",
+      "title": "File:Ruins of the Reichstag in Berlin, 3 June 1945. BU8573.jpg",
+      "dateLabel": "1945-06-03 (확정)",
+      "credit": "No 5 Army Film &amp; Photographic Unit, Hewitt (Sgt) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 6월, 폐허가 된 베를린 제국 의사당",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 5월 2일, 연기로 덮인 베를린의 하늘 아래에서 수비대가 무기를 내려놓았다."
+  },
+  {
+    "id": "world-comet-first-jet-service-1952",
+    "slug": "comet-first-jet-service-1952",
+    "mmdd": "05-02",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 5월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "코메트 첫 정기편 — 제트 여객기 시대의 개막",
+    "one_liner": "1952년 5월 2일, 세계 최초의 제트 여객기 드 해빌랜드 코메트가 런던에서 요하네스버그로 첫 정기 유료 운항을 시작했습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.47,
+      "lng": -0.454
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 14.3,
+      "temp_min_c": 11.2,
+      "temp_max_c": 17.9,
+      "precip_mm": 3.6,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=-0.4540&start_date=1952-05-02&end_date=1952-05-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1952년 5월 2일, 세계 최초의 제트 여객기인 드 해빌랜드 코메트 1호가 런던을 떠나 로마·카이로 등을 거쳐 요하네스버그로 향하는 첫 정기 유료 항공편에 올랐다. 프로펠러 여객기보다 훨씬 빠르고 조용한 고고도 비행으로 주목받았지만, 취항 1년 만에 구조 결함에 따른 추락 사고들이 이어지며 운항이 중단됐다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 비(WMO 61)에 최저 11.2°C·최고 17.9°C(일평균 14.3°C)였고, 강수량 3.6mm, 최대 풍속 17.7km/h였습니다. 1952년 5월 2일, 코메트가 런던의 구름을 뚫고 처음으로 유료 승객을 태운 제트 정기편에 올랐다.",
+      "significance": "민간 항공의 제트 시대를 연 기체로, 이후 보잉 707과 항공 여행의 대중화로 이어지는 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — de Havilland Comet (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/De_Havilland_Comet"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "comet",
+      "1952",
+      "jet-age",
+      "aviation",
+      "london"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/BOAC_Comet_1952.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/BOAC_Comet_1952.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:BOAC_Comet_1952.jpg",
+      "title": "File:BOAC Comet 1952.jpg",
+      "dateLabel": "1952년",
+      "credit": "Ministry of Information official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1952년, 운항 중인 BOAC 드 해빌랜드 코메트 여객기",
+      "verified": true
+    },
+    "whyThisDaySky": "1952년 5월 2일, 코메트가 처음으로 승객을 태우고 하늘로 올라 제트 여객기 시대를 열었다."
+  }
+]

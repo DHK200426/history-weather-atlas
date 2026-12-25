@@ -1,0 +1,235 @@
+[
+  {
+    "id": "kr-twin-dragon-1975",
+    "slug": "twin-dragon-1975",
+    "mmdd": "05-23",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 5월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "쌍용호 부산 입항 — 남중국해에서 구조된 215명",
+    "one_liner": "1975년 5월 23일, 베트남 난민 215명을 구조한 화물선 쌍용호가 22일간의 항해 끝에 부산항에 도착했습니다.",
+    "location": {
+      "name": "대한민국 부산항",
+      "country": "대한민국",
+      "lat": 35.1,
+      "lng": 129.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.3,
+      "temp_min_c": 13.1,
+      "temp_max_c": 20.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.9,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1000&longitude=129.0400&start_date=1975-05-23&end_date=1975-05-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 5월 23일, 베트남 난민 215명을 구조한 화물선 쌍용호(트윈드래곤호)가 부산항에 도착했다. 쌍용호는 5월 2일 베트남 까마우 해상에서 표류하던 난민선을 발견해 구조했지만 태국·필리핀 등지에서 입항을 거절당한 뒤 정부의 배려로 부산으로 향했다. 민간 화물선이 베트남 보트피플을 대한민국으로 실어 온 첫 사례였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 부산항 격자는 흐림(WMO 3)에 최저 13.1°C·최고 20.7°C(일평균 17.3°C)였고, 강수량 0.0mm, 최대 풍속 15.9km/h였습니다. 1975년 5월 23일, 남중국해의 거친 하늘 아래 22일을 표류한 난민 215명을 태운 쌍용호가 부산항에 닿았다.",
+      "significance": "베트남전 종전 직후 인도적 구조와 난민 수용을 보여 준 사례로, 대한민국의 보트피플 수용의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 보트피플 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%ED%8A%B8%ED%94%BC%ED%94%8C"
+        },
+        {
+          "title": "국가기록원 — 오늘의 기록: 베트남 난민 215명 트윈드래곤호로 부산 입항",
+          "url": "https://theme.archives.go.kr/next/daily/viewMain.do?selectDay=20130523"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1975",
+      "refugees",
+      "busan",
+      "boat-people"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Vietnamese_refugees_on_USS_Denver.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Vietnamese_refugees_on_USS_Denver.jpg/1280px-Vietnamese_refugees_on_USS_Denver.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_refugees_on_USS_Denver.jpg",
+      "title": "File:Vietnamese refugees on USS Denver.jpg",
+      "dateLabel": "1975-05-04 (확정)",
+      "credit": "PH1 J.R. Sheppard / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1975년 5월, 베트남 난민들을 태운 미 해군 덴버함 (당시 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1975년 5월 23일, 22일간 바다를 떠돌던 베트남 난민 215명을 태운 쌍용호가 부산항의 하늘 아래 닿았다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-uss-squalus-1939",
+    "slug": "uss-squalus-1939",
+    "mmdd": "05-23",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 5월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "USS 스쿠알러스 침몰과 구조 — 첫 구조 챔버",
+    "one_liner": "1939년 5월 23일, 미 해군 잠수함 스쿠알러스가 침몰했지만 구조함이 처음 쓴 구조 챔버로 33명이 바다 밑에서 살아 나왔습니다.",
+    "location": {
+      "name": "미국 뉴햄프셔주 포츠머스 앞바다",
+      "country": "미국",
+      "lat": 43.0,
+      "lng": -70.6
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 10.6,
+      "temp_min_c": 9.6,
+      "temp_max_c": 11.6,
+      "precip_mm": 4.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=43.0000&longitude=289.4000&time_start=1939-05-23T00:00:00Z&time_end=1939-05-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 5월 23일, 미 해군 잠수함 스쿠알러스가 뉴햄프셔 해안 시험 잠항 중 침몰했다. 59명 가운데 26명이 숨졌지만, 구조함 팔콘호가 처음 사용한 매캔 구조 챔버로 33명이 24일까지 구조됐다. 잠수함 승조원을 바다 밑에서 구출한 첫 구조 작전이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴햄프셔주 포츠머스 앞바다 격자는 최저 9.6°C·최고 11.6°C, 강수량 4.1mm의 비 날씨로 재분석됩니다. 1939년 5월 23일, 뉴햄프셔 앞바다의 하늘 아래에서 잠수함 스쿠알러스가 바다 밑에 가라앉았다.",
+      "significance": "심해 잠수함 구조의 가능성을 증명한 첫 구조 작전으로, 이후 잠수함 구난 기술의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Sailfish (SS-192) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Sailfish_(SS-192)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "squalus",
+      "1939",
+      "submarine",
+      "rescue",
+      "new-hampshire"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/USS_Falcon_%28ASR-2%29_in_the_summer_of_1939.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/USS_Falcon_%28ASR-2%29_in_the_summer_of_1939.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Falcon_(ASR-2)_in_the_summer_of_1939.jpg",
+      "title": "File:USS Falcon (ASR-2) in the summer of 1939.jpg",
+      "dateLabel": "1939년 여름",
+      "credit": "USN / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1939년 여름, 잠수함 구조함 USS 팔콘호",
+      "verified": true
+    },
+    "whyThisDaySky": "1939년 5월 23일, 뉴햄프셔 앞바다의 하늘 아래에서 잠수함이 가라앉았고, 33명이 바다 밑에서 구출됐다."
+  },
+  {
+    "id": "world-mount-cleveland-2006",
+    "slug": "mount-cleveland-2006",
+    "mmdd": "05-23",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 5월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "클리블랜드 화산 분화 — 알류샨 하늘의 재구름",
+    "one_liner": "2006년 5월 23일, 알래스카 알류샨 열도의 클리블랜드 화산이 분화해 화산재를 상공으로 뿜어 올렸습니다.",
+    "location": {
+      "name": "미국 알래스카주 클리블랜드 화산",
+      "country": "미국",
+      "lat": 52.8222,
+      "lng": -169.945
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -6.9,
+      "temp_min_c": -7.6,
+      "temp_max_c": -6.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 34.7,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.8222&longitude=-169.9450&start_date=2006-05-23&end_date=2006-05-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 5월 23일, 알래스카 알류샨 열도의 클리블랜드 화산이 분화해 화산재가 상공으로 치솟았다. 이 화산은 알류샨 아크에서 가장 활발한 화산 중 하나로, 1994년 이후 여러 차례 분화해 태평양 북부 항공로의 위협으로 여겨져 왔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 알래스카주 클리블랜드 화산 격자는 흐림(WMO 3)에 최저 -7.6°C·최고 -6.2°C(일평균 -6.9°C)였고, 강수량 0.0mm, 최대 풍속 34.7km/h였습니다. 2006년 5월 23일, 알류샨 열도의 외딴 섬에서 클리블랜드 화산이 재구름을 뿜어 올렸다.",
+      "significance": "태평양 북부 항공로와 맞닿은 활발한 화산으로, 화산재 감시의 중요성을 보여 준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Cleveland (Alaska) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Cleveland_(Alaska)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "volcano",
+      "2006",
+      "alaska",
+      "aleutians",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/MtCleveland_ISS013-E-24184.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/MtCleveland_ISS013-E-24184.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MtCleveland_ISS013-E-24184.jpg",
+      "title": "File:MtCleveland ISS013-E-24184.jpg",
+      "dateLabel": "2006-05-23 (확정)",
+      "credit": "ISS Crew Earth Observations experiment and the Image Science &amp; Analysis Group, Johnson Space Center. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2006년 5월 23일, 우주정거장에서 촬영한 클리블랜드 화산의 화산재 구름",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 5월 23일, 알류샨 열도의 클리블랜드 화산이 하늘로 화산재를 뿜어 올렸다."
+  }
+]

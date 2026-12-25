@@ -1,0 +1,234 @@
+[
+  {
+    "id": "kr-donghak-jeonju-1894",
+    "slug": "donghak-jeonju-1894",
+    "mmdd": "05-31",
+    "year": 1894,
+    "solar_year": 1894,
+    "display_date": "1894년 5월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "동학농민군 전주성 점령 — 호남의 성문이 열리다",
+    "one_liner": "1894년 5월 31일(음력 4월 27일), 황룡촌에서 승리한 전봉준의 동학농민군이 전주성에 들어가 호남의 중심 도시를 장악했습니다.",
+    "location": {
+      "name": "조선 전라도 전주성",
+      "country": "조선",
+      "lat": 35.815,
+      "lng": 127.153
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.2,
+      "temp_min_c": 12.8,
+      "temp_max_c": 25.6,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1894_TMIN_2m.nc?var=tmin&latitude=35.8150&longitude=127.1530&time_start=1894-05-31T00:00:00Z&time_end=1894-05-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1894년 5월 31일(음력 4월 27일), 황룡촌 전투에서 승리한 전봉준의 동학농민군이 전주성에 들어갔다. 농민군은 전주성을 장악하고 폐정 개혁을 요구했고, 정부는 청국군을 끌어들이는 한편 농민군과 전주화약을 맺었다. 이 과정에서 조선에 들어온 일본군이 이후 청일전쟁의 도화선이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 전라도 전주성 격자는 최저 12.8°C·최고 25.6°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1894년 5월 31일, 전주성의 성문이 열리고 동학농민군이 호남의 중심 도시로 들어섰다.",
+      "significance": "동학 농민 혁명의 절정으로, 전주화약과 청·일 양군의 개입을 불러왔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 동학 농민 혁명 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%ED%95%99_%EB%86%8D%EB%AF%BC_%ED%98%81%EB%AA%85"
+        },
+        {
+          "title": "동학농민혁명 참여자 명예회복 심의위원회 — 주요 활동일지",
+          "url": "https://cdpr.go.kr/commit/?menu=223"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1894",
+      "donghak",
+      "jeonju",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Jeonju_Pungnam-mun.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jeonju_Pungnam-mun.jpg/1280px-Jeonju_Pungnam-mun.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeonju_Pungnam-mun.jpg",
+      "title": "File:Jeonju Pungnam-mun.jpg",
+      "dateLabel": "2010년대 (추정)",
+      "credit": "No machine-readable author provided. IGEL assumed (based on copyright claims). / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "전주성의 남문이었던 풍남문 (현대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1894년 5월 31일, 동학농민군이 전주성에 들어서며 호남의 하늘 아래에 새로운 바람을 일으켰다."
+  },
+  {
+    "id": "world-johnstown-flood-1889",
+    "slug": "johnstown-flood-1889",
+    "mmdd": "05-31",
+    "year": 1889,
+    "solar_year": 1889,
+    "display_date": "1889년 5월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존스타운 홍수 — 며칠간의 폭우가 댐을 무너뜨리다",
+    "one_liner": "1889년 5월 31일, 며칠간의 폭우로 불어난 사우스포크댐이 무너지며 1,455만 m³의 물이 존스타운을 덮쳐 2,208명이 숨졌습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 존스타운",
+      "country": "미국",
+      "lat": 40.349,
+      "lng": -78.775
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 17.6,
+      "temp_min_c": 16.1,
+      "temp_max_c": 19.0,
+      "precip_mm": 52.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 2.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 2.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1889_TMIN_2m.nc?var=tmin&latitude=40.3490&longitude=281.2250&time_start=1889-05-31T00:00:00Z&time_end=1889-05-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1889년 5월 31일, 며칠간의 폭우로 불어난 물을 이기지 못한 사우스포크댐이 무너지며 1,455만 m³의 물이 존스타운으로 쏟아졌다. 홍수로 2,208명이 숨지고 도시 대부분이 파괴됐다. 클라라 바턴의 적십자와 미국 전역, 18개국이 구호에 나섰다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 펜실베이니아주 존스타운 격자는 최저 16.1°C·최고 19.0°C, 강수량 52.4mm의 강한 비 날씨로 재분석됩니다. 1889년 5월 31일, 며칠간 내린 폭우로 가득 찬 댐이 무너지며 거대한 물벽이 존스타운을 덮쳤다.",
+      "significance": "미국 역사상 가장 치명적인 돌발홍수로, 민간 구호 조직과 댐 안전 관리의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Johnstown Flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Johnstown_Flood"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "flood",
+      "1889",
+      "pennsylvania",
+      "johnstown",
+      "dam"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/After_the_Flood_at_Johnstown_--_Main_Street.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/After_the_Flood_at_Johnstown_--_Main_Street.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:After_the_Flood_at_Johnstown_--_Main_Street.jpg",
+      "title": "File:After the Flood at Johnstown -- Main Street.jpg",
+      "dateLabel": "1889-06 (확정)",
+      "credit": "Francis Schell and Thomas Hogan / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1889년, 홍수 직후의 존스타운 메인 스트리트",
+      "verified": true
+    },
+    "whyThisDaySky": "1889년 5월 31일, 며칠간의 폭우가 댐을 무너뜨리며 존스타운의 하늘 아래로 물벽이 쏟아졌다."
+  },
+  {
+    "id": "world-battle-of-jutland-1916",
+    "slug": "battle-of-jutland-1916",
+    "mmdd": "05-31",
+    "year": 1916,
+    "solar_year": 1916,
+    "display_date": "1916년 5월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유틀란드 해전 — 안개와 어둠 속의 전함 함대",
+    "one_liner": "1916년 5월 31일, 영국 대함대와 독일 공해함대가 덴마크 유틀란드 앞 북해에서 충돌한 세계대전 최대의 해전이 시작됐습니다.",
+    "location": {
+      "name": "북해 유틀란드반도 앞바다",
+      "country": "덴마크",
+      "lat": 56.7,
+      "lng": 5.9
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 11.1,
+      "temp_min_c": 10.7,
+      "temp_max_c": 11.4,
+      "precip_mm": 1.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 28.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 28.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1916_TMIN_2m.nc?var=tmin&latitude=56.7000&longitude=5.9000&time_start=1916-05-31T00:00:00Z&time_end=1916-05-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1916년 5월 31일부터 6월 1일까지, 영국 대함대와 독일 공해함대가 덴마크 유틀란드반도 앞 북해에서 충돌했다. 세계대전 최대의 해전이자 전함 함대끼리의 마지막 전면전이었고, 양측 합계 25만 명이 넘는 병력이 싸웠다. 짙은 안개와 어둠이 양측의 포격을 어렵게 만들며 영국이 전략적 우위를 지켰다.",
+      "weather_context": "20CRv3 재분석에서 이날 북해 유틀란드반도 앞바다 격자는 최저 10.7°C·최고 11.4°C, 강수량 1.3mm의 비 없음 날씨로 재분석됩니다. 1916년 5월 31일 오후, 북해의 안개와 낮게 깔린 구름 속에서 두 전함 함대가 서로를 향해 포를 열었다.",
+      "significance": "대포와 전함이 주인공이던 해전의 정점으로, 이후 잠수함과 항공기가 바다 전쟁을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Jutland (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Jutland"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "jutland",
+      "1916",
+      "ww1",
+      "north-sea",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Battle_of_Jutland_31_May_1916_SP1704.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/The_Battle_of_Jutland_31_May_1916_SP1704.jpg/1280px-The_Battle_of_Jutland_31_May_1916_SP1704.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Jutland_31_May_1916_SP1704.jpg",
+      "title": "File:The Battle of Jutland 31 May 1916 SP1704.jpg",
+      "dateLabel": "1916-05-31 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1916년 5월 31일, 유틀란드 해전의 지평선에 선 영국 순양전함 라이언호",
+      "verified": true
+    },
+    "whyThisDaySky": "1916년 5월 31일, 북해의 안개와 구름 아래에서 양대 전함 함대가 마주 포를 열었다."
+  }
+]

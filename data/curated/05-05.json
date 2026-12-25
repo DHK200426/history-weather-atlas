@@ -1,0 +1,233 @@
+[
+  {
+    "id": "kr-caac-296-chuncheon-1983",
+    "slug": "caac-296-chuncheon-1983",
+    "mmdd": "05-05",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 5월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "중국민항 296편 춘천 불시착 — 납치된 여객기가 내린 곳",
+    "one_liner": "1983년 5월 5일, 중국 민항 여객기가 무장 납치범에게 장악돼 강원도 춘천의 미군 비행장 캠프 페이지에 불시착했습니다.",
+    "location": {
+      "name": "대한민국 강원도 춘천 캠프 페이지",
+      "country": "대한민국",
+      "lat": 37.883,
+      "lng": 127.735
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.2,
+      "temp_min_c": 6.9,
+      "temp_max_c": 21.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.3,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.8830&longitude=127.7350&start_date=1983-05-05&end_date=1983-05-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 5월 5일, 선양을 떠나 상하이로 가던 중국민용항공국 296편 여객기가 무장 납치범 6명에게 장악돼 강원도 춘천의 주한미군 헬기 비행장 캠프 페이지에 불시착했다. 승객 96명과 승무원 9명이 타고 있었고, 중국 본토를 떠난 민항기가 대한민국에 내려앉은 것은 1949년 이후 처음이었다. 이 사건은 미수교 상태이던 한·중 간 첫 공식 접촉의 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 강원도 춘천 캠프 페이지 격자는 흐림(WMO 3)에 최저 6.9°C·최고 21.1°C(일평균 14.2°C)였고, 강수량 0.0mm, 최대 풍속 20.3km/h였습니다. 1983년 5월 5일 오후, 춘천의 하늘에 낯선 중국 여객기가 내려앉아 한·중 관계의 문을 열었다.",
+      "significance": "한·중 정부의 첫 공식 교섭을 이끌어낸 사건으로, 이후 수교로 가는 길목이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 중국민항 296편 불시착 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EA%B5%AD%EB%AF%BC%ED%95%AD_296%ED%8E%B8_%EB%B6%88%EC%8B%9C%EC%B0%A9_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1983",
+      "hijacking",
+      "chuncheon",
+      "china"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CAAC_Trident_S%C3%B6derstr%C3%B6m.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/CAAC_Trident_S%C3%B6derstr%C3%B6m.jpg/1280px-CAAC_Trident_S%C3%B6derstr%C3%B6m.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CAAC_Trident_S%C3%B6derstr%C3%B6m.jpg",
+      "title": "File:CAAC Trident Söderström.jpg",
+      "dateLabel": "1979-05 (확정)",
+      "credit": "Lars Söderström / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1979년, 중국민용항공국(CAAC)의 호커 시들리 트라이던트 2E (같은 기종)",
+      "verified": true
+    },
+    "whyThisDaySky": "1983년 5월 5일, 납치된 중국 여객기가 춘천의 하늘에 불시착하며 냉전의 벽에 작은 구멍을 냈다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시"
+  },
+  {
+    "id": "world-mercury-redstone-3-1961",
+    "slug": "mercury-redstone-3-1961",
+    "mmdd": "05-05",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 5월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "앨런 셰퍼드의 프리덤 7호 — 미국인의 첫 우주 비행",
+    "one_liner": "1961년 5월 5일, 앨런 셰퍼드가 머큐리-레드스톤 3호를 타고 15분짜리 준궤도 비행에 성공하며 미국인 최초로 우주에 올랐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.392,
+      "lng": -80.608
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.8,
+      "temp_min_c": 22.0,
+      "temp_max_c": 25.7,
+      "precip_mm": 1.6,
+      "wind_kmh_max": 22.8,
+      "station_distance_km": 9.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=1961-05-05&end_date=1961-05-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 5월 5일, 앨런 셰퍼드가 머큐리-레드스톤 3호(프리덤 7호)로 약 15분간의 준궤도 비행에 나섰다. 고도 약 187km에 이른 뒤 대서양에 무사히 내려왔고, 미국인으로서는 첫 유인 우주 비행이었다. 3주 전 소련 가가린의 궤도 비행에 뒤진 뒤 미국이 내놓은 첫 대답이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 22.0°C·최고 25.7°C(일평균 23.8°C)였고, 강수량 1.6mm, 최대 풍속 22.8km/h였습니다. 1961년 5월 5일 아침, 프리덤 7호가 케이프커내버럴의 푸른 하늘을 뚫고 미국인을 처음으로 우주로 데려갔다.",
+      "significance": "미국 유인 우주 비행의 출발점으로, 케네디의 달 착륙 공약으로 이어지는 머큐리 계획의 첫 유인 비행이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mercury-Redstone 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mercury-Redstone_3"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "mercury",
+      "1961",
+      "shepard",
+      "nasa",
+      "spaceflight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Launch_of_Freedom_7_-_GPN-2000-000859.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Launch_of_Freedom_7_-_GPN-2000-000859.jpg/1280px-Launch_of_Freedom_7_-_GPN-2000-000859.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_Freedom_7_-_GPN-2000-000859.jpg",
+      "title": "File:Launch of Freedom 7 - GPN-2000-000859.jpg",
+      "dateLabel": "1961-05-05 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 5월 5일, 프리덤 7호를 실은 머큐리-레드스톤 로켓 발사",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 5월 5일, 프리덤 7호가 플로리다의 하늘을 가르며 미국인을 처음으로 우주에 올려놓았다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-fugo-balloon-bomb-1945",
+    "slug": "fugo-balloon-bomb-1945",
+    "mmdd": "05-05",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 5월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "푸고 풍선폭탄 — 제트기류가 오리건에 데려온 폭탄",
+    "one_liner": "1945년 5월 5일, 일본이 띄운 풍선폭탄이 제트기류를 타고 미국 오리건주까지 건너와 소풍 나온 6명이 숨졌습니다.",
+    "location": {
+      "name": "미국 오리건주 블라이",
+      "country": "미국",
+      "lat": 42.397,
+      "lng": -121.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 11.4,
+      "temp_min_c": 5.3,
+      "temp_max_c": 18.1,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3970&longitude=-121.0400&start_date=1945-05-05&end_date=1945-05-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 5월 5일, 오리건주 블라이 인근에서 소풍 나온 일행 6명이 풍선폭탄이 터지며 숨졌다. 일본군은 1944년 11월부터 1945년 4월까지 약 9,300개의 풍선폭탄(푸고)을 띄워 제트기류를 타고 북미 대륙에 닿게 했다. 이 날의 폭발은 제2차 세계대전 중 적의 공격으로 미국 본토에서 민간인이 숨진 유일한 사례로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오리건주 블라이 격자는 이슬비(WMO 53)에 최저 5.3°C·최고 18.1°C(일평균 11.4°C)였고, 강수량 1.5mm, 최대 풍속 9.4km/h였습니다. 1945년 5월 5일, 태평양을 건넌 제트기류가 종이 풍선에 매달린 폭탄을 오리건의 숲속 소풍 자리까지 실어 왔다.",
+      "significance": "제트기류의 힘을 전쟁에 이용하려 한 시도이자, 미국 본토에서 민간인 사망이 나온 유일한 전시 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fu-Go balloon bomb (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fu-Go_balloon_bomb"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "fugo",
+      "1945",
+      "oregon",
+      "jet-stream",
+      "ww2"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Japanese_fire_balloon_Moffett.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Japanese_fire_balloon_Moffett.jpg/1280px-Japanese_fire_balloon_Moffett.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_fire_balloon_Moffett.jpg",
+      "title": "File:Japanese fire balloon Moffett.jpg",
+      "dateLabel": "1945-01-10 (확정)",
+      "credit": "U.S. Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년, 재팽창한 일본군 풍선폭탄 (미 해군 무페트 비행장)",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 5월 5일, 제트기류를 타고 태평양을 건넌 풍선폭탄이 오리건의 숲속 하늘에서 터졌다."
+  }
+]

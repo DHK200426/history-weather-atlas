@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-gloster-e28-first-flight-1941",
+    "slug": "gloster-e28-first-flight-1941",
+    "mmdd": "05-15",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 5월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "글로스터 E.28/39 첫 비행 — 영국 첫 제트기",
+    "one_liner": "1941년 5월 15일, 프랭크 휘틀의 제트 엔진을 단 글로스터 E.28/39가 링컨셔 크랜웰에서 첫 비행에 성공했습니다.",
+    "location": {
+      "name": "영국 링컨셔 크랜웰",
+      "country": "영국",
+      "lat": 53.03,
+      "lng": -0.58
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 5.6,
+      "temp_min_c": 2.3,
+      "temp_max_c": 8.7,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 20.5,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.0300&longitude=-0.5800&start_date=1941-05-15&end_date=1941-05-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 5월 15일, 프랭크 휘틀의 제트 엔진 W.1을 단 글로스터 E.28/39가 영국 링컨셔 크랜웰에서 첫 비행에 성공했다. 영국과 연합국의 첫 제트 항공기였고, 이 비행은 제2차 세계대전 뒤 제트 여객기와 현대 제트 전투기의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 링컨셔 크랜웰 격자는 이슬비(WMO 51)에 최저 2.3°C·최고 8.7°C(일평균 5.6°C)였고, 강수량 1.2mm, 최대 풍속 20.5km/h였습니다. 1941년 5월 15일, 프로펠러 없이 제트 분사만으로 나는 작은 비행기가 영국의 하늘을 처음 가로질렀다.",
+      "significance": "연합국 최초의 제트 항공기 비행으로, 이후 제트 시대의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gloster E.28/39 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gloster_E.28/39"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "jet",
+      "1941",
+      "gloster",
+      "whittle",
+      "aviation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/IWM-CH14832A_Gloster_E28-39_205210674.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/IWM-CH14832A_Gloster_E28-39_205210674.jpg/1280px-IWM-CH14832A_Gloster_E28-39_205210674.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:IWM-CH14832A_Gloster_E28-39_205210674.jpg",
+      "title": "File:IWM-CH14832A Gloster E28-39 205210674.jpg",
+      "dateLabel": "1941년",
+      "credit": "Devon SA, Royal Air Force official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1941년경, 판버러에 전시된 글로스터 E.28/39",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 5월 15일, 프로펠러 없이 나는 글로스터 E.28/39가 영국 하늘을 처음으로 가로질렀다."
+  },
+  {
+    "id": "world-bailys-beads-1836",
+    "slug": "bailys-beads-1836",
+    "mmdd": "05-15",
+    "year": 1836,
+    "solar_year": 1836,
+    "display_date": "1836년 5월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베일리의 진주알 — 1836년 일식이 보여 준 달의 가장자리",
+    "one_liner": "1836년 5월 15일, 스코틀랜드 제드버러의 금환일식에서 프랜시스 베일리가 달 가장자리로 햇빛이 점처럼 빛나는 현상을 관찰하고 설명했습니다.",
+    "location": {
+      "name": "영국 스코틀랜드 제드버러",
+      "country": "영국",
+      "lat": 55.477,
+      "lng": -2.555
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.2,
+      "temp_min_c": 6.2,
+      "temp_max_c": 14.2,
+      "precip_mm": 1.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1836_TMIN_2m.nc?var=tmin&latitude=55.4770&longitude=357.4450&time_start=1836-05-15T00:00:00Z&time_end=1836-05-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1836년 5월 15일, 영국 스코틀랜드 제드버러에서 관측된 금환일식에서 천문학자 프랜시스 베일리가 달 가장자리로 햇빛이 점처럼 빛나는 현상을 관찰하고 설명했다. 이후 이 현상은 그의 이름을 따 '베일리의 진주알'로 불리며, 달 표면의 요철을 알아내는 단서가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 스코틀랜드 제드버러 격자는 최저 6.2°C·최고 14.2°C, 강수량 1.1mm의 비 없음 날씨로 재분석됩니다. 1836년 5월 15일, 금환일식이 진행된 스코틀랜드의 하늘에서 달 가장자리를 따라 햇빛의 점들이 줄지어 빛났다.",
+      "significance": "일식 관측으로 달 표면의 요철을 읽어내는 계기가 된 현상에 그의 이름이 붙었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Baily's beads (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Baily%27s_beads"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "eclipse",
+      "1836",
+      "baily",
+      "astronomy",
+      "scotland"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1836년 5월 15일, 일식 중 달 가장자리를 따라 빛의 점들이 줄지어 빛나며 달의 울퉁불퉁한 면이 드러났다."
+  },
+  {
+    "id": "world-soviet-afghan-withdrawal-1988",
+    "slug": "soviet-afghan-withdrawal-1988",
+    "mmdd": "05-15",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 5월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "소련군 아프가니스탄 철수 개시 — 8년 전쟁의 끝",
+    "one_liner": "1988년 5월 15일, 소련군이 8년 넘게 이어온 아프가니스탄 주둔을 끝내고 제네바 협정에 따라 철수를 시작했습니다.",
+    "location": {
+      "name": "아프가니스탄 카불",
+      "country": "아프가니스탄",
+      "lat": 34.555,
+      "lng": 69.207
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.2,
+      "temp_min_c": 15.3,
+      "temp_max_c": 28.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5550&longitude=69.2070&start_date=1988-05-15&end_date=1988-05-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 5월 15일, 소련군이 8년 넘게 이어온 아프가니스탄 주둔을 끝내고 철수를 시작했다. 제네바 협정에 따른 철수는 1989년 2월까지 이어졌고, 소련은 10만 명 가까운 병력을 잃은 전쟁에서 물러났다. 이후 아프가니스탄 내전이 격화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 아프가니스탄 카불 격자는 흐림(WMO 3)에 최저 15.3°C·최고 28.9°C(일평균 22.2°C)였고, 강수량 0.0mm, 최대 풍속 9.7km/h였습니다. 1988년 5월 15일, 카불의 먼지 낀 하늘 아래에서 소련군의 차량 행렬이 국경을 향해 움직이기 시작했다.",
+      "significance": "냉전 후반 소련의 군사적 한계를 드러낸 철수로, 아프가니스탄 내전과 이후의 혼란을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Soviet–Afghan War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "afghanistan",
+      "1988",
+      "soviet",
+      "withdrawal",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/RIAN_archive_642790_Soviet_troop_withdrawal_from_Afghanistan.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/RIAN_archive_642790_Soviet_troop_withdrawal_from_Afghanistan.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_642790_Soviet_troop_withdrawal_from_Afghanistan.jpg",
+      "title": "File:RIAN archive 642790 Soviet troop withdrawal from Afghanistan.jpg",
+      "dateLabel": "1988년",
+      "credit": "V. Kiselev / В. Киселев / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1988년, 아프가니스탄에서 철수하는 소련군",
+      "verified": true
+    },
+    "whyThisDaySky": "1988년 5월 15일, 카불의 하늘 아래에서 소련군의 8년 전쟁이 철수와 함께 끝나기 시작했다."
+  }
+]

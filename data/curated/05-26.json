@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-panmunjom-summit-2018",
+    "slug": "panmunjom-summit-2018",
+    "mmdd": "05-26",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 5월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2018년 제2차 남북정상회담 — 판문점 통일각의 재회",
+    "one_liner": "2018년 5월 26일, 문재인 대통령과 김정은 위원장이 판문점 북측 통일각에서 비공개 정상회담을 열었습니다.",
+    "location": {
+      "name": "판문점 통일각",
+      "country": "대한민국",
+      "lat": 37.9558,
+      "lng": 126.6769
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.8,
+      "temp_min_c": 11.5,
+      "temp_max_c": 26.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9558&longitude=126.6769&start_date=2018-05-26&end_date=2018-05-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 5월 26일, 문재인 대통령과 김정은 위원장이 판문점 북측 통일각에서 비공개 정상회담을 열었다. 한 달 전 4·27 회담을 거쳐 전격 성사된 만남이었고, 두 정상은 판문점 선언 이행과 비핵화 방안을 논의한 뒤 공동 기자회견 없이 회담을 마쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 판문점 통일각 격자는 흐림(WMO 3)에 최저 11.5°C·최고 26.0°C(일평균 18.8°C)였고, 강수량 0.0mm, 최대 풍속 15.0km/h였습니다. 2018년 5월 26일, 판문점의 하늘 아래에서 남북 정상이 한 달 만에 다시 마주 앉았다.",
+      "significance": "판문점 선언 이후 남북 관계의 후속 조율을 위한 만남으로, 2018년 남북·북미 외교의 흐름을 이어 갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2018년 남북정상회담 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2018%EB%85%84_%EB%82%A8%EB%B6%81%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2018",
+      "inter-korean-summit",
+      "panmunjom",
+      "diplomacy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2018년 5월 26일, 판문점의 하늘 아래에서 남북 정상이 다시 만나 대화를 이어 갔다."
+  },
+  {
+    "id": "world-dunkirk-evacuation-1940",
+    "slug": "dunkirk-evacuation-1940",
+    "mmdd": "05-26",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 5월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "덩케르크 철수 개시 — 33만 8천 명의 기적",
+    "one_liner": "1940년 5월 26일, 영국 해군이 덩케르크 해안에서 연합군 철수 작전을 시작해 33만 8천 명 이상이 영국으로 빠져나갔습니다.",
+    "location": {
+      "name": "프랑스 덩케르크",
+      "country": "프랑스",
+      "lat": 51.0575,
+      "lng": 2.3575
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 18.8,
+      "temp_min_c": 12.4,
+      "temp_max_c": 23.9,
+      "precip_mm": 4.2,
+      "wind_kmh_max": 16.5,
+      "station_distance_km": 7.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.0575&longitude=2.3575&start_date=1940-05-26&end_date=1940-05-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 5월 26일, 영국 해군이 덩케르크 해안에서 연합군 철수 작전(다이너모 작전)을 시작했다. 민간 선박까지 동원된 9일간의 철수로 영국·프랑스군 33만 8천 명 이상이 영국으로 빠져나갔다. 독일군의 공격이 잠시 멈춘 것과 잔잔한 바다·안개가 작전을 도왔다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 덩케르크 격자는 비(WMO 61)에 최저 12.4°C·최고 23.9°C(일평균 18.8°C)였고, 강수량 4.2mm, 최대 풍속 16.5km/h였습니다. 1940년 5월 26일, 덩케르크 해변의 하늘 아래에서 철수 작전이 시작돼 33만 8천 명이 영국으로 건너갔다.",
+      "significance": "프랑스 전역의 패배 속에서 영국이 전력을 보존해 전쟁을 계속할 수 있게 한 철수였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dunkirk evacuation (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dunkirk_evacuation"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "dunkirk",
+      "1940",
+      "ww2",
+      "evacuation",
+      "operation-dynamo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Dunkirk_1940_HU1137.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dunkirk_1940_HU1137.jpg/1280px-Dunkirk_1940_HU1137.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dunkirk_1940_HU1137.jpg",
+      "title": "File:Dunkirk 1940 HU1137.jpg",
+      "dateLabel": "1940-05 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 5월, 덩케르크에서 영국으로 귀환한 제2왕립얼스터소총연대 병사들",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 5월 26일, 덩케르크 해변의 하늘 아래에서 33만 8천 명을 구한 철수가 시작됐다."
+  },
+  {
+    "id": "world-sea-of-japan-earthquake-1983",
+    "slug": "sea-of-japan-earthquake-1983",
+    "mmdd": "05-26",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 5월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1983년 동해 지진 — 10m 쓰나미가 덮친 해안",
+    "one_liner": "1983년 5월 26일 정오, 일본 노시로 앞바다에서 규모 7.8의 지진이 일어나 10분 뒤 해안을 덮친 쓰나미로 104명이 숨졌습니다.",
+    "location": {
+      "name": "일본 아키타현 노시로 앞바다",
+      "country": "일본",
+      "lat": 40.462,
+      "lng": 139.102
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.8,
+      "temp_min_c": 10.1,
+      "temp_max_c": 11.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4620&longitude=139.1020&start_date=1983-05-26&end_date=1983-05-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 5월 26일 정오 무렵, 일본 서해안 노시로 앞바다에서 규모 7.8의 지진이 일어났다. 10분 뒤 해안을 덮친 쓰나미는 10m를 넘는 곳도 있었고, 아오모리·아키타와 노토반도에서 104명이 숨졌다. 쓰나미는 동해 건너 한국 동해안에도 닿아 3명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 아키타현 노시로 앞바다 격자는 흐림(WMO 3)에 최저 10.1°C·최고 11.6°C(일평균 10.8°C)였고, 강수량 0.0mm, 최대 풍속 23.4km/h였습니다. 1983년 5월 26일 정오, 동해 남서부 해역의 지진이 10분 뒤 해안 마을을 삼킨 쓰나미로 이어졌다.",
+      "significance": "동해 연안 쓰나미의 위험을 보여 준 재해로, 일본과 한국의 쓰나미 경보 체계를 다시 점검하게 했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1983 Sea of Japan earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1983_Sea_of_Japan_earthquake"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "earthquake",
+      "1983",
+      "japan-sea",
+      "tsunami",
+      "japan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%B8%AD%E9%83%A8%E5%9C%B0%E9%9C%87%281%29.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%B8%AD%E9%83%A8%E5%9C%B0%E9%9C%87%281%29.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%B8%AD%E9%83%A8%E5%9C%B0%E9%9C%87(1).png",
+      "title": "File:日本海中部地震(1).png",
+      "dateLabel": "1983-05-27 (확정)",
+      "credit": "秋田地方気象台 / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1983년 5월, 쓰나미로 노시로 항에 밀려온 어선",
+      "verified": true
+    },
+    "whyThisDaySky": "1983년 5월 26일 정오, 동해의 지진이 10분 뒤 해안을 덮친 쓰나미로 번지며 104명이 숨졌다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "정오 무렵"
+  }
+]

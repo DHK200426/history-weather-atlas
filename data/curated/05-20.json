@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-lindbergh-takeoff-1927",
+    "slug": "lindbergh-takeoff-1927",
+    "mmdd": "05-20",
+    "year": 1927,
+    "solar_year": 1927,
+    "display_date": "1927년 5월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "린드버그, 뉴욕을 떠나다 — 33시간의 단독 비행",
+    "one_liner": "1927년 5월 20일, 찰스 린드버그가 단발 비행기로 뉴욕을 떠나 33시간 넘게 혼자 대서양을 건너는 첫 단독 무착륙 비행에 나섰습니다.",
+    "location": {
+      "name": "미국 뉴욕주 루스벨트 필드",
+      "country": "미국",
+      "lat": 40.729,
+      "lng": -73.597
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.4,
+      "temp_min_c": 9.5,
+      "temp_max_c": 21.4,
+      "precip_mm": 2.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1927_TMIN_2m.nc?var=tmin&latitude=40.7290&longitude=286.4030&time_start=1927-05-20T00:00:00Z&time_end=1927-05-20T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1927년 5월 20일 오전 7시 52분, 찰스 린드버그가 단발 비행기 스피릿 오브 세인트루이스호로 뉴욕 롱아일랜드의 루스벨트 필드를 이륙했다. 그는 약 5,800km를 33시간 반 넘게 혼자 날아 다음 날 밤 파리 르부르제 비행장에 내렸다. 최초의 대서양 단독 무착륙 비행이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕주 루스벨트 필드 격자는 최저 9.5°C·최고 21.4°C, 강수량 2.8mm의 비 날씨로 재분석됩니다. 1927년 5월 20일 아침, 스피릿 오브 세인트루이스호가 뉴욕의 하늘을 가르며 대서양 너머로 향했다.",
+      "significance": "최초의 대서양 단독 무착륙 비행으로, 항공 시대를 대중에게 각인시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Charles Lindbergh (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "lindbergh",
+      "1927",
+      "transatlantic",
+      "aviation",
+      "new-york"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_%28Crisco_restoration%2C_with_wings%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_%28Crisco_restoration%2C_with_wings%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_(Crisco_restoration,_with_wings).jpg",
+      "title": "File:Charles Lindbergh and the Spirit of Saint Louis (Crisco restoration, with wings).jpg",
+      "dateLabel": "1927-05 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1927년, 스피릿 오브 세인트루이스호와 찰스 린드버그",
+      "verified": true
+    },
+    "whyThisDaySky": "1927년 5월 20일 아침, 린드버그의 작은 비행기가 뉴욕의 하늘을 가르며 33시간의 대서양 단독 비행을 시작했다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-battle-of-crete-1941",
+    "slug": "battle-of-crete-1941",
+    "mmdd": "05-20",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 5월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "크레타 상륙 — 하늘에서 내려온 낙하산 병력",
+    "one_liner": "1941년 5월 20일 아침, 독일군이 크레타섬에 대규모 공수부대를 투입하며 역사상 최초의 대규모 공수 작전 중 하나가 시작됐습니다.",
+    "location": {
+      "name": "그리스 크레타섬",
+      "country": "그리스",
+      "lat": 35.5,
+      "lng": 24.061
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 24.9,
+      "temp_min_c": 24.0,
+      "temp_max_c": 26.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.2,
+      "station_distance_km": 8.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.5000&longitude=24.0610&start_date=1941-05-20&end_date=1941-05-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 5월 20일 아침, 독일군이 크레타섬에 대규모 공수부대를 투입하며 전투가 시작됐다. 첫날 독일군은 큰 손실을 입었고 연합군은 방어에 자신감을 보였지만, 통신 실패와 말레메 비행장의 상실로 나흘 뒤 섬은 함락됐다. 이는 역사상 최초의 대규모 공수 작전 중 하나였다.",
+      "weather_context": "ERA5 재분석에서 이날 그리스 크레타섬 격자는 구름 조금(WMO 2)에 최저 24.0°C·최고 26.0°C(일평균 24.9°C)였고, 강수량 0.0mm, 최대 풍속 20.2km/h였습니다. 1941년 5월 20일 아침, 크레타의 지중해 하늘에서 독일군 수송기와 낙하산이 쏟아져 내렸다.",
+      "significance": "대규모 공수 작전의 가능성과 취약성을 동시에 보여 준 전투로, 이후 공수 부대 운용에 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Crete (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Crete"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "crete",
+      "1941",
+      "ww2",
+      "paratroopers",
+      "greece"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/German_paratroopers_jumping_From_Ju_52s_over_Crete.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/German_paratroopers_jumping_From_Ju_52s_over_Crete.jpg/1280px-German_paratroopers_jumping_From_Ju_52s_over_Crete.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:German_paratroopers_jumping_From_Ju_52s_over_Crete.jpg",
+      "title": "File:German paratroopers jumping From Ju 52s over Crete.jpg",
+      "dateLabel": "1941-05 (확정)",
+      "credit": "New Zealand Official / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1941년 5월, 크레타 상공에서 Ju 52 수송기에서 뛰어내리는 독일군 낙하산병",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 5월 20일 아침, 크레타의 하늘에서 수송기와 낙하산이 쏟아지며 섬의 전투가 시작됐다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-moore-tornado-2013",
+    "slug": "moore-tornado-2013",
+    "mmdd": "05-20",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 5월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2013 무어 토네이도 — 초등학교를 덮친 EF5",
+    "one_liner": "2013년 5월 20일 오후, 오클라호마주 무어를 EF5 토네이도가 덮쳐 24명이 숨지고 212명이 다쳤으며 초등학교 두 곳이 직접 피해를 입었습니다.",
+    "location": {
+      "name": "미국 오클라호마주 무어",
+      "country": "미국",
+      "lat": 35.284,
+      "lng": -97.628
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 24.6,
+      "temp_min_c": 18.7,
+      "temp_max_c": 31.2,
+      "precip_mm": 11.7,
+      "wind_kmh_max": 25.5,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.2840&longitude=-97.6280&start_date=2013-05-20&end_date=2013-05-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 5월 20일 오후 2시 56분, 오클라호마주 무어 남서쪽에서 발생한 EF5 토네이도가 39분간 22km를 이동하며 도시를 덮쳤다. 최대 풍속은 약 320~340km로 추정됐고, 24명이 숨지고 212명이 다쳤다. 두 초등학교가 직접 피해를 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오클라호마주 무어 격자는 비(WMO 63)에 최저 18.7°C·최고 31.2°C(일평균 24.6°C)였고, 강수량 11.7mm, 최대 풍속 25.5km/h였습니다. 2013년 5월 20일 오후, 오클라호마의 하늘에서 내려온 EF5 토네이도가 무어의 학교와 동네를 덮쳤다.",
+      "significance": "미국에서 EF5 등급으로 기록된 대표적 도시 토네이도로, 학교 대피 규정과 토네이도 경보의 개선을 촉구했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2013 Moore tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2013_Moore_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "2013",
+      "oklahoma",
+      "moore",
+      "ef5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/May_20%2C_2013_Moore%2C_Oklahoma_tornado.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/May_20%2C_2013_Moore%2C_Oklahoma_tornado.JPG/1280px-May_20%2C_2013_Moore%2C_Oklahoma_tornado.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:May_20,_2013_Moore,_Oklahoma_tornado.JPG",
+      "title": "File:May 20, 2013 Moore, Oklahoma tornado.JPG",
+      "dateLabel": "2013-05-20 (확정)",
+      "credit": "Ks0stm / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2013년 5월 20일, 오클라호마주 무어를 지나던 EF5 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 5월 20일 오후, 무어의 하늘에서 EF5 토네이도가 내려와 학교와 동네를 덮쳤다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시 56분"
+  }
+]

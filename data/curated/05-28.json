@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-mathias-rust-red-square-1987",
+    "slug": "mathias-rust-red-square-1987",
+    "mmdd": "05-28",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 5월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마티아스 루스트, 붉은광장 옆 다리에 내리다",
+    "one_liner": "1987년 5월 28일, 19세 서독 조종사 마티아스 루스트가 경비행기로 소련 영공을 가로질러 모스크바 붉은광장 옆 다리에 착륙했습니다.",
+    "location": {
+      "name": "소비에트 연방 모스크바",
+      "country": "소비에트 연방",
+      "lat": 55.753,
+      "lng": 37.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.3,
+      "temp_min_c": -0.4,
+      "temp_max_c": 9.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.1,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7530&longitude=37.6200&start_date=1987-05-28&end_date=1987-05-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 5월 28일, 서독의 19세 아마추어 조종사 마티아스 루스트가 헬싱키에서 경비행기를 몰고 소련 영공을 가로질러 모스크바에 도착해 크렘린 옆 볼쇼이 모스크바레츠키 다리에 착륙했다. 소련 방공망이 내내 그를 추적했지만 요격 명령은 없었다. 루스트는 4년형을 선고받고 1년여 만에 석방됐다.",
+      "weather_context": "ERA5 재분석에서 이날 소비에트 연방 모스크바 격자는 흐림(WMO 3)에 최저 -0.4°C·최고 9.1°C(일평균 5.3°C)였고, 강수량 0.0mm, 최대 풍속 19.1km/h였습니다. 1987년 5월 28일, 모스크바의 봄 하늘을 낯선 서독 경비행기가 가로지르며 붉은광장 옆에 내려앉았다.",
+      "significance": "소련 방공망의 허점을 드러낸 사건으로, 고르바초프의 군 지도부 개편을 불러왔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mathias Rust (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mathias_Rust"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "rust",
+      "1987",
+      "cold-war",
+      "moscow",
+      "aviation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Mathias_Rust_Cessna_172_%2833792333050%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Mathias_Rust_Cessna_172_%2833792333050%29.jpg/1280px-Mathias_Rust_Cessna_172_%2833792333050%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mathias_Rust_Cessna_172_(33792333050).jpg",
+      "title": "File:Mathias Rust Cessna 172 (33792333050).jpg",
+      "dateLabel": "2017-04-18 (확정)",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "마티아스 루스트가 모스크바에 착륙했던 세스나 172 (2017년 박물관 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1987년 5월 28일, 모스크바의 하늘을 가로지른 작은 비행기가 붉은광장 옆에 내려앉아 냉전의 허점을 드러냈다."
+  },
+  {
+    "id": "world-belgium-surrender-1940",
+    "slug": "belgium-surrender-1940",
+    "mmdd": "05-28",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 5월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "벨기에 항복 — 덩케르크의 문이 닫히다",
+    "one_liner": "1940년 5월 28일, 레오폴 3세의 벨기에군이 독일군에 항복하며 18일간의 전투가 끝나고 덩케르크 철수가 더 급박해졌습니다.",
+    "location": {
+      "name": "벨기에 브뤼셀",
+      "country": "벨기에",
+      "lat": 50.85,
+      "lng": 4.35
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 15.5,
+      "temp_min_c": 12.5,
+      "temp_max_c": 21.1,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 16.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8500&longitude=4.3500&start_date=1940-05-28&end_date=1940-05-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 5월 28일, 레오폴 3세 국왕이 이끄는 벨기에군이 독일군에 항복했다. 18일간의 전투 끝에 벨기에 전역이 함락됐고, 벨기에군의 항복으로 덩케르크 해안의 영국·프랑스군 측면이 무너져 철수는 더 급박해졌다. 연합군은 이틀 뒤 덩케르크 철수를 마쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 벨기에 브뤼셀 격자는 이슬비(WMO 51)에 최저 12.5°C·최고 21.1°C(일평균 15.5°C)였고, 강수량 1.3mm, 최대 풍속 16.7km/h였습니다. 1940년 5월 28일, 벨기에의 하늘 아래에서 18일간의 전투가 항복으로 끝났다.",
+      "significance": "서부전선의 붕괴를 굳힌 항복으로, 덩케르크 철수와 프랑스 패배로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German invasion of Belgium (1940) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_invasion_of_Belgium_(1940)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "belgium",
+      "1940",
+      "ww2",
+      "surrender",
+      "dunkirk"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_British_Army_in_France_and_Belgium_1940_F4344.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_British_Army_in_France_and_Belgium_1940_F4344.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_France_and_Belgium_1940_F4344.jpg",
+      "title": "File:The British Army in France and Belgium 1940 F4344.jpg",
+      "dateLabel": "1940-05-10 (확정)",
+      "credit": "Kessell (Lt), Malindine E G (Lt), War Office official photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 5월, 영국군 오토바이에 꽃을 건네는 벨기에 소녀들",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 5월 28일, 벨기에의 하늘 아래에서 18일간의 전투가 항복으로 끝나며 전선이 무너졌다."
+  },
+  {
+    "id": "world-afsluitdijk-closed-1932",
+    "slug": "afsluitdijk-closed-1932",
+    "mmdd": "05-28",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 5월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아프슬라위트다이크 폐쇄 — 바다를 막은 32km 제방",
+    "one_liner": "1932년 5월 28일 썰물 때, 네덜란드가 32km 제방의 마지막 물길을 막아 줄더제 만을 바다에서 떼어내고 에이설호를 만들었습니다.",
+    "location": {
+      "name": "네덜란드 아프슬라위트다이크",
+      "country": "네덜란드",
+      "lat": 53.0,
+      "lng": 5.1667
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.1,
+      "temp_min_c": 11.1,
+      "temp_max_c": 13.0,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 16.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 16.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=53.0000&longitude=5.1667&time_start=1932-05-28T00:00:00Z&time_end=1932-05-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 5월 28일 오후 1시 30분, 네덜란드가 32km 길이의 아프슬라위트다이크 마지막 물길 블리터를 막아 줄더제 만을 바다에서 떼어냈다. 조수와 파도의 힘을 계산해 썰물 때를 골라 막은 이 제방으로 소금물 만은 민물 호수 에이설호로 변했고, 1953년 북해 대홍수 이후 높이가 더해졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 네덜란드 아프슬라위트다이크 격자는 최저 11.1°C·최고 13.0°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1932년 5월 28일 썰물 때, 마지막 물길이 막히며 줄더제의 하늘이 민물 호수의 하늘로 바뀌었다.",
+      "significance": "네덜란드의 대홍수 방어와 국토 개발을 이끈 대공사로, 에이설호의 탄생을 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Afsluitdijk (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Afsluitdijk"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "afsluitdijk",
+      "1932",
+      "netherlands",
+      "zuiderzee",
+      "dam"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Afsluitdijk_De_Vlieter_Zuiderzee_1932.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Afsluitdijk_De_Vlieter_Zuiderzee_1932.jpg/1280px-Afsluitdijk_De_Vlieter_Zuiderzee_1932.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Afsluitdijk_De_Vlieter_Zuiderzee_1932.jpg",
+      "title": "File:Afsluitdijk De Vlieter Zuiderzee 1932.jpg",
+      "dateLabel": "1932-05-28 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1932년 5월 28일, 마지막 물길 블리터를 막는 아프슬라위트다이크 공사",
+      "verified": true
+    },
+    "whyThisDaySky": "1932년 5월 28일 썰물 때, 32km 제방의 마지막 물길이 막히며 줄더제가 바다에서 떨어져 나갔다.",
+    "time_of_day": "afternoon"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-ve-day-1945",
+    "slug": "ve-day-1945",
+    "mmdd": "05-08",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 5월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "V-E 데이 — 유럽의 하늘에 울린 승리의 종",
+    "one_liner": "1945년 5월 8일, 연합국이 나치 독일의 무조건 항복을 공식 수락하며 유럽의 제2차 세계대전이 끝났습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.507,
+      "lng": -0.128
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.6,
+      "temp_min_c": 12.9,
+      "temp_max_c": 24.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.6,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5070&longitude=-0.1280&start_date=1945-05-08&end_date=1945-05-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 5월 8일, 연합국이 나치 독일의 무조건 항복을 공식 수락하며 유럽의 제2차 세계대전이 끝났다. 5월 7일 랭스에서 서명된 항복 문서가 8일 발효됐고, 런던·뉴욕·파리·모스크바의 거리에는 수십만 명이 쏟아져 나와 승리를 축하했다. 독일 항복이 모스크바 시각으로는 9일 0시 1분에 발효돼 소련과 러시아는 5월 9일을 승전기념일로 기린다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 흐림(WMO 3)에 최저 12.9°C·최고 24.0°C(일평균 18.6°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다. 1945년 5월 8일, 런던의 거리와 광장마다 승리의 깃발이 하늘 높이 휘날렸다.",
+      "significance": "유럽전쟁을 공식적으로 끝낸 날로, 전후 유엔과 냉전 질서의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Victory in Europe Day (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Victory_in_Europe_Day"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ve-day",
+      "1945",
+      "ww2",
+      "london",
+      "surrender"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Winston_Churchill_waves_to_crowds_in_Whitehall_in_London_as_they_celebrate_VE_Day%2C_8_May_1945._H41849.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Winston_Churchill_waves_to_crowds_in_Whitehall_in_London_as_they_celebrate_VE_Day%2C_8_May_1945._H41849.jpg/1280px-Winston_Churchill_waves_to_crowds_in_Whitehall_in_London_as_they_celebrate_VE_Day%2C_8_May_1945._H41849.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_waves_to_crowds_in_Whitehall_in_London_as_they_celebrate_VE_Day,_8_May_1945._H41849.jpg",
+      "title": "File:Winston Churchill waves to crowds in Whitehall in London as they celebrate VE Day, 8 May 1945. H41849.jpg",
+      "dateLabel": "1945-05-08 (확정)",
+      "credit": "War Office official photographer, Major W. G. Horton / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 5월 8일, 런던 화이트홀에서 군중에게 손을 흔드는 윈스턴 처칠",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 5월 8일, 6년 가까이 이어진 유럽의 전쟁이 끝나고 도시마다 사람들이 하늘 아래로 쏟아져 나왔다."
+  },
+  {
+    "id": "world-mount-pelee-1902",
+    "slug": "mount-pelee-1902",
+    "mmdd": "05-08",
+    "year": 1902,
+    "solar_year": 1902,
+    "display_date": "1902년 5월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "펠레산 대분화 — 생피에르를 삼킨 화산재",
+    "one_liner": "1902년 5월 8일, 카리브해 마르티니크의 펠레산이 대분화해 항구도시 생피에르가 화산쇄설류에 덮여 3만 명 가까이 숨졌습니다.",
+    "location": {
+      "name": "마르티니크 생피에르 (펠레산)",
+      "country": "프랑스령 마르티니크",
+      "lat": 14.74,
+      "lng": -61.18
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 27.0,
+      "temp_min_c": 26.9,
+      "temp_max_c": 27.2,
+      "precip_mm": 6.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1902_TMIN_2m.nc?var=tmin&latitude=14.7400&longitude=298.8200&time_start=1902-05-08T00:00:00Z&time_end=1902-05-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1902년 5월 8일, 카리브해 마르티니크섬의 펠레산이 대분화했다. 화산쇄설류가 순식간에 항구도시 생피에르를 덮쳐 주민 2만 9천~3만 명이 숨졌고, 도시에서 살아남은 사람은 세 명뿐이었다. 감옥에 갇혀 있던 뤼제르 실바리스 등 소수만이 살아남아 20세기 최악의 화산재해로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 마르티니크 생피에르 격자는 최저 26.9°C·최고 27.2°C, 강수량 6.2mm의 비 날씨로 재분석됩니다. 1902년 5월 8일, 펠레산에서 검은 화산재 구름이 쏟아져 내려 생피에르의 하늘과 도시를 한꺼번에 덮었다.",
+      "significance": "근대 화산학이 화산쇄설류의 위력을 깨닫게 한 재해로, 20세기 최악의 화산재해다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Pelée (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Pel%C3%A9e"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "pelee",
+      "1902",
+      "volcano",
+      "martinique",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Saint-Pierre%2C_vue_de_la_place_Bertin_le_10_mai_1902.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Saint-Pierre%2C_vue_de_la_place_Bertin_le_10_mai_1902.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Saint-Pierre,_vue_de_la_place_Bertin_le_10_mai_1902.jpg",
+      "title": "File:Saint-Pierre, vue de la place Bertin le 10 mai 1902.jpg",
+      "dateLabel": "1902-05-10 (확정)",
+      "credit": "Henry Cunge / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1902년 5월 10일, 베르탱 광장 부근 폐허를 담은 당시 엽서",
+      "verified": true
+    },
+    "whyThisDaySky": "1902년 5월 8일, 펠레산의 화산재 구름이 생피에르의 하늘을 삼키며 도시를 몇 분 만에 지웠다."
+  },
+  {
+    "id": "world-everest-no-oxygen-1978",
+    "slug": "everest-no-oxygen-1978",
+    "mmdd": "05-08",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 5월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "메스너·하벨러 — 산소통 없이 에베레스트에 서다",
+    "one_liner": "1978년 5월 8일, 라인홀트 메스너와 페터 하벨러가 보충 산소 없이 에베레스트 정상에 오르며 8,000m 이상 등반의 상식을 뒤집었습니다.",
+    "location": {
+      "name": "네팔 에베레스트산",
+      "country": "네팔",
+      "lat": 27.9881,
+      "lng": 86.925
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -24.1,
+      "temp_min_c": -27.9,
+      "temp_max_c": -22.1,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 3.8,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1978-05-08&end_date=1978-05-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 5월 8일, 이탈리아의 라인홀트 메스너와 오스트리아의 페터 하벨러가 보충 산소 없이 에베레스트 정상에 올랐다. 당시에는 8,000m 이상에서 산소통 없이 오를 수 없다는 것이 상식이었고, 이 등정은 마지막 800m를 산소 없이 오를 수 있음을 보여 줬다.",
+      "weather_context": "ERA5 재분석에서 이날 네팔 에베레스트산 격자는 눈(WMO 73)에 최저 -27.9°C·최고 -22.1°C(일평균 -24.1°C)였고, 강수량 2.5mm, 최대 풍속 3.8km/h였습니다. 1978년 5월 8일, 희박한 공기와 바람만 남은 에베레스트 정상의 하늘 아래 두 사람이 산소통 없이 섰다.",
+      "significance": "고산 등반의 한계를 다시 쓴 등정으로, 이후 알파인 스타일 극한 등반의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Reinhold Messner (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Reinhold_Messner"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "everest",
+      "1978",
+      "messner",
+      "habeler",
+      "climbing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Reinhold_Messner_5.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Reinhold_Messner_5.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Reinhold_Messner_5.jpg",
+      "title": "File:Reinhold Messner 5.jpg",
+      "dateLabel": "1985년",
+      "credit": "Jaan Künnap / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1985년, 파미르 산맥에서 촬영된 라인홀트 메스너",
+      "verified": true
+    },
+    "whyThisDaySky": "1978년 5월 8일, 메스너와 하벨러가 산소통 없이 에베레스트 정상의 하늘 아래에 섰다."
+  }
+]

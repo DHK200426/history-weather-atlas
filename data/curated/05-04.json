@@ -1,0 +1,231 @@
+[
+  {
+    "id": "kr-sungnyemun-reopening-2013",
+    "slug": "sungnyemun-reopening-2013",
+    "mmdd": "05-04",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 5월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "숭례문 복구 완료 — 불탄 성문이 다시 하늘을 받다",
+    "one_liner": "2013년 5월 4일, 방화로 불탄 지 5년 만에 숭례문 복구 공사가 끝나 완공식이 열리고 시민에게 다시 개방됐습니다.",
+    "location": {
+      "name": "대한민국 서울 숭례문",
+      "country": "대한민국",
+      "lat": 37.5597,
+      "lng": 126.9753
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.5,
+      "temp_min_c": 6.1,
+      "temp_max_c": 17.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.3,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5597&longitude=126.9753&start_date=2013-05-04&end_date=2013-05-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 2월 10일 방화로 2층 누각이 무너진 국보 숭례문은 2013년 4월 29일 복구 공사를 마치고, 5월 4일 완공식을 열어 다시 시민에게 모습을 드러냈다. 조선 태조 때 세워진 서울 도성의 남쪽 대문이 5년 만에 원래 자리에 돌아온 것이다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 숭례문 격자는 흐림(WMO 3)에 최저 6.1°C·최고 17.9°C(일평균 11.5°C)였고, 강수량 0.0mm, 최대 풍속 14.3km/h였습니다. 2013년 5월 4일, 5년 세월을 새 나무로 이어 붙인 숭례문의 처마가 서울의 봄 하늘을 다시 받았다.",
+      "significance": "국보 화재와 복원을 둘러싼 논의를 남긴 사건이자, 문화재 복원의 기준을 세운 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 숭례문 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%88%AD%EB%A1%80%EB%AC%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2013",
+      "sungnyemun",
+      "heritage",
+      "restoration"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Sungnyemun_Gate%2C_front%2C_2013.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sungnyemun_Gate%2C_front%2C_2013.jpg/1280px-Sungnyemun_Gate%2C_front%2C_2013.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sungnyemun_Gate,_front,_2013.jpg",
+      "title": "File:Sungnyemun Gate, front, 2013.jpg",
+      "dateLabel": "2013-10-04 (확정)",
+      "credit": "DoulosCore / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2013년 10월, 복구된 숭례문의 정면",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 5월 4일, 불에 무너졌던 숭례문이 다시 서서 서울의 하늘을 받았다."
+  },
+  {
+    "id": "world-greensburg-tornado-2007",
+    "slug": "greensburg-tornado-2007",
+    "mmdd": "05-04",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 5월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그린즈버그 토네이도 — 2.7km 폭 EF5",
+    "one_liner": "2007년 5월 4일 밤, 캔자스주 그린즈버그를 폭 2.7km의 EF5 토네이도가 덮쳐 마을의 대부분이 파괴됐습니다.",
+    "location": {
+      "name": "미국 캔자스주 그린즈버그",
+      "country": "미국",
+      "lat": 37.6,
+      "lng": -99.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.8,
+      "temp_min_c": 13.8,
+      "temp_max_c": 29.3,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 26.0,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6000&longitude=-99.2900&start_date=2007-05-04&end_date=2007-05-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 5월 4일 밤 9시 3분경, 캔자스주 남서부에서 발생한 토네이도가 그린즈버그 시내를 덮쳤다. 최대 폭 2.7km(1.7마일)에 이른 이 토네이도는 새 강화 후지타 등급(EF)이 도입된 뒤 미국에서 처음 기록된 EF5였다. 10~13명이 숨지고 63명이 다쳤으며, 마을 건물 대부분이 무너졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캔자스주 그린즈버그 격자는 이슬비(WMO 51)에 최저 13.8°C·최고 29.3°C(일평균 20.8°C)였고, 강수량 0.2mm, 최대 풍속 26.0km/h였습니다. 2007년 5월 4일 밤, 캔자스 평원의 검은 하늘에서 내려온 EF5 토네이도가 그린즈버그를 지도에서 지웠다.",
+      "significance": "새 EF 등급의 첫 EF5로, 소형 마을의 재난 경보와 재건 방식을 다시 묻는 사건이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Greensburg tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Greensburg_tornado"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "2007",
+      "kansas",
+      "ef5",
+      "greensburg"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Greensburg_kansas_tornado.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Greensburg_kansas_tornado.jpg/1280px-Greensburg_kansas_tornado.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Greensburg_kansas_tornado.jpg",
+      "title": "File:Greensburg kansas tornado.jpg",
+      "dateLabel": "2007-05-16 (확정)",
+      "credit": "Greg Henshall/FEMA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2007년 5월, EF5 토네이도가 지나간 뒤 그린즈버그 시내 중심가",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 5월 4일 밤, 폭 2.7km의 EF5 토네이도가 캔자스 하늘에서 내려와 그린즈버그를 덮쳤다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-may-fourth-movement-1919",
+    "slug": "may-fourth-movement-1919",
+    "mmdd": "05-04",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 5월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "5·4 운동 — 톈안먼에 모인 베이징의 학생들",
+    "one_liner": "1919년 5월 4일, 베이징 대학생들이 톈안먼에 모여 파리 강화회의의 산둥 조항에 항의하며 중국 근대사의 전환점을 열었습니다.",
+    "location": {
+      "name": "중국 베이징 톈안먼",
+      "country": "중국",
+      "lat": 39.905,
+      "lng": 116.397
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.2,
+      "temp_min_c": 10.8,
+      "temp_max_c": 27.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=39.9050&longitude=116.3970&time_start=1919-05-04T00:00:00Z&time_end=1919-05-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 5월 4일, 베이징의 학생들이 톈안먼 앞에 모여 제1차 세계대전 종전 후 열린 파리 강화회의가 독일의 산둥 권익을 일본에 넘기려는 것에 항의했다. 시위는 전국으로 번져 상인과 노동자들의 파업·불매운동으로 이어졌고, 중국 사회에 반제국주의와 신문화 운동의 물결을 일으켰다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 베이징 톈안먼 격자는 최저 10.8°C·최고 27.6°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1919년 5월 4일, 베이징의 봄 하늘 아래 톈안먼에 모인 학생들의 함성이 도시로 퍼졌다.",
+      "significance": "중국 근대사의 전환점으로, 민족주의 대중운동과 중국 공산당 창당의 토대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — May Fourth Movement (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/May_Fourth_Movement"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "china",
+      "1919",
+      "may-fourth",
+      "beijing",
+      "student-movement"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chinese_protestors_march_against_the_Treaty_of_Versailles_%28May_4%2C_1919%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chinese_protestors_march_against_the_Treaty_of_Versailles_%28May_4%2C_1919%29.jpg/1280px-Chinese_protestors_march_against_the_Treaty_of_Versailles_%28May_4%2C_1919%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chinese_protestors_march_against_the_Treaty_of_Versailles_(May_4,_1919).jpg",
+      "title": "File:Chinese protestors march against the Treaty of Versailles (May 4, 1919).jpg",
+      "dateLabel": "1919-05-04 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1919년 5월 4일, 톈안먼에 모인 학생들",
+      "verified": true
+    },
+    "whyThisDaySky": "1919년 5월 4일, 톈안먼의 하늘 아래 수천 학생이 모여 중국을 바꿀 함성을 질렀다."
+  }
+]

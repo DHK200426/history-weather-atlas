@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-goseong-wildfire-2020",
+    "slug": "goseong-wildfire-2020",
+    "mmdd": "05-01",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2020 고성 산불 — 양간지풍 타고 번진 밤",
+    "one_liner": "2020년 5월 1일 밤, 강원도 고성군 토성면의 주택에서 시작된 불이 양간지풍을 타고 야산으로 번져 산림 85ha가 탔습니다.",
+    "location": {
+      "name": "대한민국 강원도 고성군 토성면",
+      "country": "대한민국",
+      "lat": 38.33,
+      "lng": 128.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.3,
+      "temp_min_c": 14.2,
+      "temp_max_c": 26.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 38.6,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.3300&longitude=128.4300&start_date=2020-05-01&end_date=2020-05-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 5월 1일 오후 8시 21분경 강원도 고성군 토성면 도원리의 한 주택에서 불이 나 강풍을 타고 인근 야산으로 옮겨붙었다. 동해안의 양간지풍이 몰아치는 가운데 불은 밤사이 번졌고, 주민과 군 장병 등이 운동장과 학교로 대피했다. 인명 피해는 없었으나 주택과 시설 6동이 전소되고 산림 약 85ha가 소실됐으며, 이튿날 오전 8시경 진화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 강원도 고성군 토성면 격자는 흐림(WMO 3)에 최저 14.2°C·최고 26.1°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 38.6km/h였습니다. 2020년 5월 1일 밤, 동해안의 양간지풍이 몰아치는 고성의 야산에 불이 옮겨붙어 주민들이 운동장으로 피했다.",
+      "significance": "2019년 강원도 산불 지역에서 불과 4km 떨어진 곳에서 다시 큰 불이 나, 건조한 봄철 동해안 강풍과 산불 위험을 다시 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2020년 고성 산불 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2020%EB%85%84_%EA%B3%A0%EC%84%B1_%EC%82%B0%EB%B6%88"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2020",
+      "wildfire",
+      "gangwon",
+      "yangganji-wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2020년 5월 1일 밤, 동해안의 양간지풍이 고성의 불길을 밀어 올리며 85ha의 산림을 태웠다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-u2-incident-1960",
+    "slug": "u2-incident-1960",
+    "mmdd": "05-01",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "U-2기 격추 — '날씨 관측기'라던 하늘의 비행기",
+    "one_liner": "1960년 5월 1일, 파워스가 몰던 미국 U-2 정찰기가 소련 스베르들롭스크 상공에서 격추됐고, 미국은 처음에 기상 관측기라고 발표했습니다.",
+    "location": {
+      "name": "소비에트 연방 스베르들롭스크 (현 러시아 예카테린부르크)",
+      "country": "소비에트 연방",
+      "lat": 56.726,
+      "lng": 60.986
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 2.1,
+      "temp_min_c": -3.9,
+      "temp_max_c": 8.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.3,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.7260&longitude=60.9860&start_date=1960-05-01&end_date=1960-05-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 5월 1일, 파키스탄 페샤와르를 떠난 미국 중앙정보국(CIA)의 U-2 정찰기가 스베르들롭스크 상공에서 소련 방공군의 지대공 미사일에 맞았다. 조종사 프랜시스 게리 파워스는 낙하산으로 탈출해 포로가 됐다. 미국은 처음 이 비행기가 NASA가 운용하는 민간 기상 연구 항공기의 사고라고 주장했지만, 소련이 생포된 조종사와 정찰 장비·사진을 공개하자 며칠 만에 정찰 임무임을 시인했다.",
+      "weather_context": "ERA5 재분석에서 이날 소비에트 연방 스베르들롭스크 격자는 맑음(WMO 0)에 최저 -3.9°C·최고 8.0°C(일평균 2.1°C)였고, 강수량 0.0mm, 최대 풍속 10.3km/h였습니다. 1960년 5월 1일, '기상 관측기'라 불렸던 U-2 정찰기가 스베르들롭스크 상공의 구름 위에서 소련 방공망에 걸려 떨어졌다.",
+      "significance": "미·소 정상회담이 취소되는 등 냉전 긴장을 다시 끌어올렸고, 고고도 정찰 비행의 위험을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1960 U-2 incident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "u2",
+      "1960",
+      "cold-war",
+      "sverdlovsk",
+      "reconnaissance"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Francis_Gary_Powers_at_Senate_Armed_Services_hearing.tiff",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Francis_Gary_Powers_at_Senate_Armed_Services_hearing.tiff/1280px-Francis_Gary_Powers_at_Senate_Armed_Services_hearing.tiff",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Francis_Gary_Powers_at_Senate_Armed_Services_hearing.tiff",
+      "title": "File:Francis Gary Powers at Senate Armed Services hearing.tiff",
+      "dateLabel": "1962-03-06 (확정)",
+      "credit": "Warren K. Leffler / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1962년 미 상원 군사위원회 청문회에 출석한 프랜시스 게리 파워스 (U-2 모형을 들고 있다)",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 5월 1일, 상공에서 날씨를 관측한다던 U-2가 스베르들롭스크 하늘에서 미사일에 맞았다. 그 한 대가 냉전의 정상회담을 무너뜨렸다."
+  },
+  {
+    "id": "world-empire-state-building-1931",
+    "slug": "empire-state-building-1931",
+    "mmdd": "05-01",
+    "year": 1931,
+    "solar_year": 1931,
+    "display_date": "1931년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엠파이어 스테이트 빌딩 개장 — 102층의 하늘",
+    "one_liner": "1931년 5월 1일, 뉴욕 맨해튼에 381m 102층 엠파이어 스테이트 빌딩이 문을 열며 세계에서 가장 높은 건물이 됐습니다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼",
+      "country": "미국",
+      "lat": 40.7483,
+      "lng": -73.9856
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 6.4,
+      "temp_min_c": -0.8,
+      "temp_max_c": 13.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1931_TMIN_2m.nc?var=tmin&latitude=40.7483&longitude=286.0144&time_start=1931-05-01T00:00:00Z&time_end=1931-05-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1931년 5월 1일, 뉴욕 맨해튼 미드타운에 세워진 102층 엠파이어 스테이트 빌딩이 문을 열었다. 높이 381m(안테나 포함 443m)로 당시 세계 최고층 건물이었으며, 1930년 3월 착공해 13개월 만에 골조를 올린 초고층 공사의 상징이 됐다. 개장은 대공황 한복판이었지만, 이 빌딩은 이후 수십 년간 뉴욕의 하늘을 대표하는 건축물로 남았다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 맨해튼 격자는 최저 -0.8°C·최고 13.6°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1931년 5월 1일, 맨해튼 한복판에 381m의 엠파이어 스테이트 빌딩이 모습을 드러내 도시의 하늘을 다시 그렸다.",
+      "significance": "초고층 건축 시대를 연 상징적 마천루로, 뉴욕의 스카이라인과 도시 이미지를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Empire State Building (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Empire_State_Building"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "empire-state",
+      "1931",
+      "new-york",
+      "skyscraper",
+      "architecture"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Empire_State_Building_%281%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Empire_State_Building_%281%29.jpg/1280px-The_Empire_State_Building_%281%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Empire_State_Building_(1).jpg",
+      "title": "File:The Empire State Building (1).jpg",
+      "dateLabel": "2010년대 촬영",
+      "credit": "PortableNYCTours / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "맨해튼 스카이라인 한가운데 선 엠파이어 스테이트 빌딩 (현대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1931년 5월 1일, 102층 타워가 맨해튼의 하늘에 떠오르며 세계에서 가장 높은 건물이 됐다."
+  }
+]

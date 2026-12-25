@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-udall-tornado-1955",
+    "slug": "udall-tornado-1955",
+    "mmdd": "05-25",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 5월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "어돌 토네이도 — 밤의 캔자스 마을을 지운 F5",
+    "one_liner": "1955년 5월 25일 밤 10시 30분경, 캔자스주 어돌을 F5 토네이도가 덮쳐 80명이 숨지며 캔자스 역사상 최악의 토네이도가 됐습니다.",
+    "location": {
+      "name": "미국 캔자스주 어돌",
+      "country": "미국",
+      "lat": 37.13,
+      "lng": -97.12
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.4,
+      "temp_min_c": 18.7,
+      "temp_max_c": 28.3,
+      "precip_mm": 3.7,
+      "wind_kmh_max": 31.4,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.1300&longitude=-97.1200&start_date=1955-05-25&end_date=1955-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 5월 25일 밤 10시 30분경, 같은 슈퍼셀이 블랙웰(오클라호마)에 이어 캔자스주 어돌을 F5 토네이도로 덮쳤다. 500명 규모의 마을 대부분이 파괴됐고 75~77명의 주민이 숨져 모두 80명의 사망자를 낸 캔자스 역사상 최악의 토네이도가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캔자스주 어돌 격자는 비(WMO 63)에 최저 18.7°C·최고 28.3°C(일평균 22.4°C)였고, 강수량 3.7mm, 최대 풍속 31.4km/h였습니다. 1955년 5월 25일 밤, 캔자스의 검은 하늘에서 내려온 F5 토네이도가 자고 있던 어돌 마을을 덮쳤다.",
+      "significance": "캔자스 역사상 가장 많은 목숨을 앗은 토네이도로, 야간 토네이도 예보의 취약성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1955 Udall tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1955_Udall_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1955",
+      "kansas",
+      "udall",
+      "f5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Tornado_damage._Udall%2C_Kansas_-_NARA_-_283885.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Tornado_damage._Udall%2C_Kansas_-_NARA_-_283885.jpg/1280px-Tornado_damage._Udall%2C_Kansas_-_NARA_-_283885.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tornado_damage._Udall,_Kansas_-_NARA_-_283885.jpg",
+      "title": "File:Tornado damage. Udall, Kansas - NARA - 283885.jpg",
+      "dateLabel": "1955-05-25 (확정)",
+      "credit": "Unknown author or not provided / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1955년 5월, F5 토네이도가 지나간 뒤의 캔자스주 어돌",
+      "verified": true
+    },
+    "whyThisDaySky": "1955년 5월 25일 밤, 캔자스의 검은 하늘에서 내려온 F5 토네이도가 어돌 마을을 지웠다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 10시 30분"
+  },
+  {
+    "id": "world-kangchenjunga-first-ascent-1955",
+    "slug": "kangchenjunga-first-ascent-1955",
+    "mmdd": "05-25",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 5월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "칸첸중가 첫 등정 — 세계 3위 봉우리",
+    "one_liner": "1955년 5월 25일, 찰스 에반스의 영국 원정대가 해발 8,586m 칸첸중가에 처음 올라 세계 3위 봉우리의 첫 등정에 성공했습니다.",
+    "location": {
+      "name": "네팔·인도 시킴 칸첸중가",
+      "country": "네팔·인도",
+      "lat": 27.7025,
+      "lng": 88.147
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -20.3,
+      "temp_min_c": -22.0,
+      "temp_max_c": -18.6,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 6.8,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.7025&longitude=88.1470&start_date=1955-05-25&end_date=1955-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 5월 25일, 찰스 에반스가 이끄는 영국 원정대의 조지 밴드와 조 브라운이 해발 8,586m의 칸첸중가 정상에 올랐다. 세계에서 세 번째로 높은 봉우리의 첫 등정이었고, 이들은 시킴 사람들의 신앙을 존중해 실제 최고점 대신 정상 바로 아래에서 멈췄다.",
+      "weather_context": "ERA5 재분석에서 이날 네팔·인도 시킴 칸첸중가 격자는 눈(WMO 73)에 최저 -22.0°C·최고 -18.6°C(일평균 -20.3°C)였고, 강수량 2.2mm, 최대 풍속 6.8km/h였습니다. 1955년 5월 25일, 8,586m 칸첸중가의 하늘 아래에 사람이 처음으로 서게 됐다.",
+      "significance": "세계 3위 봉우리의 첫 등정으로, 히말라야 8,000m 봉우리 등반의 초기 기록을 이어 갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kangchenjunga (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kangchenjunga"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "kangchenjunga",
+      "1955",
+      "himalaya",
+      "first-ascent",
+      "climbing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kangchenjunga,_India.jpg",
+      "title": "File:Kangchenjunga, India.jpg",
+      "dateLabel": "2009-12-09 (확정)",
+      "credit": "My Discovery / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "시킴 펠링에서 바라본 칸첸중가 (현대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1955년 5월 25일, 세계에서 세 번째로 높은 칸첸중가의 하늘 아래에 사람이 처음으로 섰다."
+  },
+  {
+    "id": "world-gateway-arch-dedication-1968",
+    "slug": "gateway-arch-dedication-1968",
+    "mmdd": "05-25",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 5월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "게이트웨이 아치 헌정 — 서쪽을 향한 192m의 문",
+    "one_liner": "1968년 5월 25일, 세인트루이스의 높이 192m 강철 아치 게이트웨이 아치가 공식 헌정식을 열며 미국 서부 개척을 기렸습니다.",
+    "location": {
+      "name": "미국 미주리주 세인트루이스",
+      "country": "미국",
+      "lat": 38.6246,
+      "lng": -90.185
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 20.1,
+      "temp_min_c": 15.1,
+      "temp_max_c": 25.8,
+      "precip_mm": 9.9,
+      "wind_kmh_max": 16.8,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6246&longitude=-90.1850&start_date=1968-05-25&end_date=1968-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 5월 25일, 세인트루이스의 게이트웨이 아치가 공식 헌정식을 열었다. 높이 192m로 서반구에서 가장 높은 기념물로 불리는 이 아치는 미국의 서부 개척을 기리기 위해 세워졌고, 1963년 착공해 1965년 10월 완공됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미주리주 세인트루이스 격자는 비(WMO 63)에 최저 15.1°C·최고 25.8°C(일평균 20.1°C)였고, 강수량 9.9mm, 최대 풍속 16.8km/h였습니다. 1968년 5월 25일, 미시시피강변의 하늘을 향해 솟은 192m의 강철 아치 앞에 사람들이 모였다.",
+      "significance": "미국 서부 개척의 상징인 거대 기념물로, 세인트루이스의 경관을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gateway Arch (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gateway_Arch"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "gateway-arch",
+      "1968",
+      "st-louis",
+      "monument",
+      "architecture"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Gateway_Arch%2C_St._Louis.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Gateway_Arch%2C_St._Louis.jpg/1280px-Gateway_Arch%2C_St._Louis.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gateway_Arch,_St._Louis.jpg",
+      "title": "File:Gateway Arch, St. Louis.jpg",
+      "dateLabel": "2016-06-22 (확정)",
+      "credit": "Lewis Hulbert / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "세인트루이스의 게이트웨이 아치 (현대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1968년 5월 25일, 192m의 강철 아치가 미시시피강변의 하늘을 향해 서며 서부 개척을 기렸다."
+  }
+]

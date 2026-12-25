@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-hwangtohyeon-battle-1894",
+    "slug": "hwangtohyeon-battle-1894",
+    "mmdd": "05-11",
+    "year": 1894,
+    "solar_year": 1894,
+    "display_date": "1894년 5월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "황토현 전투 — 동학농민군의 첫 대승",
+    "one_liner": "1894년 5월 11일(음력 4월 7일) 새벽, 전봉준이 이끄는 동학농민군이 전북 정읍 황토현에서 관군을 기습해 첫 큰 승리를 거뒀습니다.",
+    "location": {
+      "name": "조선 전라도 정읍 황토현",
+      "country": "조선",
+      "lat": 35.57,
+      "lng": 126.89
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 16.6,
+      "temp_min_c": 14.6,
+      "temp_max_c": 18.7,
+      "precip_mm": 10.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1894_TMIN_2m.nc?var=tmin&latitude=35.5700&longitude=126.8900&time_start=1894-05-11T00:00:00Z&time_end=1894-05-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1894년 5월 11일(음력 4월 7일) 새벽, 전봉준이 이끄는 동학농민군이 전라북도 정읍 황토현에서 관군을 기습해 무찔렀다. 농민군은 화포를 쏘아 관군을 혼란에 빠뜨린 뒤 추격해 첫 큰 승리를 거뒀고, 이 승리로 전주로 진격할 기세를 얻었다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 전라도 정읍 황토현 격자는 최저 14.6°C·최고 18.7°C, 강수량 10.5mm의 비 날씨로 재분석됩니다. 1894년 5월 11일 새벽, 황토현의 어스름한 하늘 아래에서 농민군의 화포가 관군을 흩어 놓았다.",
+      "significance": "동학 농민 혁명의 전환점이 된 첫 승리로, 농민군이 전주성으로 나아가는 발판이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 황토현 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%99%A9%ED%86%A0%ED%98%84_%EC%A0%84%ED%88%AC"
+        },
+        {
+          "title": "Wikipedia — 동학 농민 혁명 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%ED%95%99_%EB%86%8D%EB%AF%BC_%ED%98%81%EB%AA%85"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1894",
+      "donghak",
+      "jeongeup",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Jeon_Bong-jun_under_arrest_%2827_February_1895%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Jeon_Bong-jun_under_arrest_%2827_February_1895%29.jpg/1280px-Jeon_Bong-jun_under_arrest_%2827_February_1895%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeon_Bong-jun_under_arrest_(27_February_1895).jpg",
+      "title": "File:Jeon Bong-jun under arrest (27 February 1895).jpg",
+      "dateLabel": "1895년",
+      "credit": "Murakami Tenshin (村上天眞) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1895년 체포된 동학농민군 지도자 전봉준",
+      "verified": true
+    },
+    "whyThisDaySky": "1894년 5월 11일 새벽, 황토현의 하늘 아래에서 동학농민군이 관군을 물리치고 첫 승리를 거뒀다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-pokhran-ii-1998",
+    "slug": "pokhran-ii-1998",
+    "mmdd": "05-11",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 5월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포크란-II — 라자스탄 사막의 다섯 번의 핵폭발",
+    "one_liner": "1998년 5월 11일, 인도가 라자스탄주 포크란 시험장에서 핵폭발 세 건을 동시에 실시하고 이틀 뒤 두 건을 더 터뜨렸습니다.",
+    "location": {
+      "name": "인도 라자스탄주 포크란",
+      "country": "인도",
+      "lat": 27.079,
+      "lng": 71.722
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 31.7,
+      "temp_min_c": 22.0,
+      "temp_max_c": 38.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.0790&longitude=71.7220&start_date=1998-05-11&end_date=1998-05-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 5월 11일, 인도가 라자스탄주 포크란 시험장에서 핵폭발 세 건을 동시에 실시하고 이틀 뒤 두 건을 더 터뜨렸다. 인도 정부는 수소폭탄 1건과 핵분열탄 4건이라고 밝혔으며, 이른바 포크란-II(작전명 샥티)는 1974년 첫 핵실험 이후 국제사회의 제재 속에 이뤄진 것이다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 라자스탄주 포크란 격자는 맑음(WMO 0)에 최저 22.0°C·최고 38.7°C(일평균 31.7°C)였고, 강수량 0.0mm, 최대 풍속 13.0km/h였습니다. 1998년 5월 11일, 라자스탄 사막의 하늘 아래에서 인도의 핵폭발이 잇따라 울렸다.",
+      "significance": "남아시아 핵 경쟁을 격화시키고, 인도가 사실상의 핵보유국으로 나아가는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pokhran-II (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pokhran-II"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "india",
+      "1998",
+      "nuclear-test",
+      "pokhran",
+      "rajasthan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1998년 5월 11일, 라자스탄 사막의 하늘 아래에서 인도의 핵폭발이 울려 남아시아의 군비 경쟁을 바꿨다."
+  },
+  {
+    "id": "world-sts-125-hubble-2009",
+    "slug": "sts-125-hubble-2009",
+    "mmdd": "05-11",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 5월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-125 — 허블을 마지막으로 손보다",
+    "one_liner": "2009년 5월 11일, 아틀란티스호가 STS-125 임무로 발사돼 허블 우주망원경을 수리하는 마지막 우주왕복선 비행에 올랐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.1,
+      "temp_min_c": 23.0,
+      "temp_max_c": 27.8,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 18.3,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2009-05-11&end_date=2009-05-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 5월 11일, 아틀란티스호가 STS-125 임무로 발사돼 허블 우주망원경을 향했다. 승무원들은 다섯 차례 우주유영으로 새 관측 장비인 COS와 WFC3를 설치하고 자이로스코프와 배터리를 교체했다. 허블을 수리한 마지막 우주왕복선 임무였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 23.0°C·최고 27.8°C(일평균 25.1°C)였고, 강수량 0.4mm, 최대 풍속 18.3km/h였습니다. 2009년 5월 11일 오후, 아틀란티스호가 플로리다의 하늘을 가르며 허블을 만나러 떠났다.",
+      "significance": "허블의 수명을 수년 더 늘린 임무로, 이후 우주의 나이와 외계행성 연구에 큰 성과를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-125 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-125"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "sts-125",
+      "2009",
+      "hubble",
+      "atlantis",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/STS-125_Atlantis_Liftoff_02.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/STS-125_Atlantis_Liftoff_02.jpg/1280px-STS-125_Atlantis_Liftoff_02.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-125_Atlantis_Liftoff_02.jpg",
+      "title": "File:STS-125 Atlantis Liftoff 02.jpg",
+      "dateLabel": "2009-05-11 (확정)",
+      "credit": "Scott Andrews, Canon / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2009년 5월 11일, STS-125 임무로 발사되는 아틀란티스호",
+      "verified": true
+    },
+    "whyThisDaySky": "2009년 5월 11일, 아틀란티스호가 플로리다의 하늘을 가르며 허블의 마지막 수리 여정에 올랐다.",
+    "time_of_day": "afternoon"
+  }
+]

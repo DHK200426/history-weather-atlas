@@ -1,0 +1,230 @@
+[
+  {
+    "id": "kr-first-general-election-1948",
+    "slug": "first-general-election-1948",
+    "mmdd": "05-10",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 5월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "5·10 총선 — 대한민국 첫 민주 선거",
+    "one_liner": "1948년 5월 10일, 대한민국 정부 수립을 앞두고 제헌 국회를 뽑는 첫 총선거가 실시됐습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 14.9,
+      "temp_min_c": 12.3,
+      "temp_max_c": 17.7,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1948-05-10&end_date=1948-05-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 5월 10일, 제헌 국회의원을 뽑는 대한민국 최초의 민주적 선거인 5·10 총선거가 실시됐다. 미군정과 유엔 임시한국위원단의 감시 아래 남한 전역에서 투표가 이뤄졌고, 그해 5월 31일 제헌 국회가 문을 열었다. 이 선거로 이어진 제헌 헌법 제정과 정부 수립이 대한민국의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 55)에 최저 12.3°C·최고 17.7°C(일평균 14.9°C)였고, 강수량 2.2mm, 최대 풍속 12.3km/h였습니다. 1948년 5월 10일, 해방의 혼란 속에서도 대한민국의 첫 민주 선거가 실시되어 국민들이 투표소로 향했다.",
+      "significance": "대한민국 최초의 민주적 선거로, 제헌 헌법과 정부 수립의 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대한민국 제헌 국회의원 선거 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C%ED%97%8C_%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90_%EC%84%A0%EA%B1%B0"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1948",
+      "election",
+      "constitution",
+      "national-assembly"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/South_Korean_general_election_1948.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/South_Korean_general_election_1948.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:South_Korean_general_election_1948.JPG",
+      "title": "File:South Korean general election 1948.JPG",
+      "dateLabel": "1948-05-10 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년 5월 10일, 제헌 국회의원 선거 투표 장면",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 5월 10일, 대한민국 첫 민주 선거가 치러지고 국민들이 직접 제헌 국회를 뽑았다."
+  },
+  {
+    "id": "world-mandela-inauguration-1994",
+    "slug": "mandela-inauguration-1994",
+    "mmdd": "05-10",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 5월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "만델라 대통령 취임 — 프리토리아의 새 하늘",
+    "one_liner": "1994년 5월 10일, 넬슨 만델라가 남아프리카 공화국 최초의 흑인 대통령으로 취임하며 아파르트헤이트의 시대가 끝났습니다.",
+    "location": {
+      "name": "남아프리카 공화국 프리토리아",
+      "country": "남아프리카 공화국",
+      "lat": -25.746,
+      "lng": 28.188
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.2,
+      "temp_min_c": 8.9,
+      "temp_max_c": 24.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.3,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25.7460&longitude=28.1880&start_date=1994-05-10&end_date=1994-05-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 5월 10일, 넬슨 만델라가 남아프리카 공화국 최초의 흑인 대통령으로 취임했다. 프리토리아 유니언 빌딩 야외 취임식에는 각국 정상들과 수많은 시민이 모였고, 27년간 감옥에 있던 만델라는 아파르트헤이트를 끝낸 나라의 지도자로 서게 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 남아프리카 공화국 프리토리아 격자는 흐림(WMO 3)에 최저 8.9°C·최고 24.8°C(일평균 17.2°C)였고, 강수량 0.0mm, 최대 풍속 9.3km/h였습니다. 1994년 5월 10일, 프리토리아 유니언 빌딩 앞마당의 하늘 아래에서 만델라가 대통령 선서를 했다.",
+      "significance": "아파르트헤이트의 종언과 남아프리카 공화국의 민주화를 상징하는 취임식이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nelson Mandela (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "mandela",
+      "1994",
+      "south-africa",
+      "inauguration",
+      "apartheid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Inauguration_of_President_Nelson_Mandela%2C_Pretoria%2C_1994._60_F.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Inauguration_of_President_Nelson_Mandela%2C_Pretoria%2C_1994._60_F.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Inauguration_of_President_Nelson_Mandela,_Pretoria,_1994._60_F.jpg",
+      "title": "File:Inauguration of President Nelson Mandela, Pretoria, 1994. 60 F.jpg",
+      "dateLabel": "1994-05-10 (확정)",
+      "credit": "Paul Weinberg / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1994년 5월 10일, 프리토리아 취임식 현장 울타리 곁에 앉은 아이 (폴 바인버그 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1994년 5월 10일, 27년 감옥 생활을 끝낸 만델라가 프리토리아의 하늘 아래 남아프리카의 첫 흑인 대통령이 됐다."
+  },
+  {
+    "id": "world-first-transcontinental-railroad-1869",
+    "slug": "first-transcontinental-railroad-1869",
+    "mmdd": "05-10",
+    "year": 1869,
+    "solar_year": 1869,
+    "display_date": "1869년 5월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "대륙횡단철도 연결 — 프로몬토리에서 만난 두 철길",
+    "one_liner": "1869년 5월 10일, 유타주 프로몬토리 서밋에서 동서에서 온 두 철길이 만나 3,075km 대륙횡단철도가 완성됐습니다.",
+    "location": {
+      "name": "미국 유타주 프로몬토리 서밋",
+      "country": "미국",
+      "lat": 41.62,
+      "lng": -112.547
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.0,
+      "temp_min_c": 7.2,
+      "temp_max_c": 20.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 15.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 15.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1869_TMIN_2m.nc?var=tmin&latitude=41.6200&longitude=247.4530&time_start=1869-05-10T00:00:00Z&time_end=1869-05-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1869년 5월 10일, 유타주 프로몬토리 서밋에서 동쪽에서 온 유니언 퍼시픽과 서쪽에서 온 센트럴 퍼시픽의 철길이 만났다. 황금 못이 박히며 3,075km의 대륙횡단철도가 완성됐고, 태평양과 대서양 사이의 이동 시간이 몇 달에서 일주일로 줄었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 유타주 프로몬토리 서밋 격자는 최저 7.2°C·최고 20.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1869년 5월 10일, 유타의 건조한 하늘 아래 두 철길이 마주 보며 대륙을 하나로 이었다.",
+      "significance": "미국 서부 개발과 경제를 바꾼 사건으로, 철도 시대 대륙 연결의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First transcontinental railroad (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_transcontinental_railroad"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "railroad",
+      "1869",
+      "utah",
+      "promontory",
+      "usa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg/1280px-East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+      "title": "File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg",
+      "dateLabel": "1869-05-10 (확정)",
+      "credit": "Andrew J. Russell / Adam Cuerden / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1869년 5월 10일, 프로몬토리 서밋에서 마지막 레일을 놓는 기념 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1869년 5월 10일, 유타의 하늘 아래에서 동서의 두 철길이 만나 대륙이 하나로 이어졌다."
+  }
+]

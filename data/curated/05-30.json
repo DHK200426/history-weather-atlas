@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-second-general-election-1950",
+    "slug": "second-general-election-1950",
+    "mmdd": "05-30",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 5월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "5·30 총선 — 한국전쟁 직전의 91.9% 투표율",
+    "one_liner": "1950년 5월 30일, 제2대 국회의원 선거가 치러져 투표율 91.9%를 기록했고, 한 달여 뒤 한국전쟁이 발발했습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.8,
+      "temp_min_c": 15.2,
+      "temp_max_c": 27.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.4,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1950-05-30&end_date=1950-05-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 5월 30일, 제2대 국회의원을 뽑는 총선거가 치러졌다. 210석에 2,209명이 출마해 평균 10.5대 1의 역대 최고 경쟁률을 기록했고, 투표율은 91.9%에 이르렀다. 무소속 후보가 126석을 차지한 이 선거는 한 달여 뒤 한국전쟁이 발발한 직전의 마지막 전국 선거가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 15.2°C·최고 27.4°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 8.4km/h였습니다. 1950년 5월 30일, 한반도의 늦봄 하늘 아래에서 유권자 10명 중 9명이 투표소를 찾았다.",
+      "significance": "한국전쟁 직전 마지막 전국 선거로, 무소속의 약진과 여소야대 국회를 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대한민국 제2대 국회의원 선거 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C2%EB%8C%80_%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90_%EC%84%A0%EA%B1%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1950",
+      "election",
+      "national-assembly",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 5월 30일, 유권자 10명 중 9명이 투표소로 나와 한 달 뒤 전운이 감도는 한반도의 하늘 아래에서 대표를 골랐다."
+  },
+  {
+    "id": "world-vanport-flood-1948",
+    "slug": "vanport-flood-1948",
+    "mmdd": "05-30",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 5월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "밴포트 홍수 — 메모리얼 데이의 제방 붕괴",
+    "one_liner": "1948년 5월 30일 오후, 컬럼비아강의 불어난 물을 막던 제방이 무너지며 18,500명이 살던 밴포트가 하루도 안 돼 물에 잠겼습니다.",
+    "location": {
+      "name": "미국 오리건주 밴포트",
+      "country": "미국",
+      "lat": 45.602,
+      "lng": -122.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 17.3,
+      "temp_min_c": 8.4,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 10.0,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.6020&longitude=-122.7000&start_date=1948-05-30&end_date=1948-05-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 5월 30일 오후 4시 17분, 컬럼비아강의 불어난 물을 막던 밴포트 서쪽 철도 제방이 무너졌다. 겨울의 많은 눈과 5월의 폭우, 갑작스러운 기온 상승으로 강물이 범람한 상태였고, 18,500명이 살던 밴포트는 하루도 안 돼 물에 잠겼다. 최소 15명이 숨지고 18,000여 명이 집을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오리건주 밴포트 격자는 이슬비(WMO 51)에 최저 8.4°C·최고 25.1°C(일평균 17.3°C)였고, 강수량 0.2mm, 최대 풍속 10.0km/h였습니다. 1948년 5월 30일 오후, 컬럼비아강의 불어난 물이 제방을 뚫고 밴포트의 하늘을 물빛으로 덮었다.",
+      "significance": "미국 최대의 전시 공공주택 도시가 하루 만에 사라진 재해로, 컬럼비아강 홍수 관리의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vanport, Oregon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vanport,_Oregon"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "flood",
+      "1948",
+      "oregon",
+      "columbia-river",
+      "vanport"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/1948_Vanport_flood.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/1948_Vanport_flood.jpg/1280px-1948_Vanport_flood.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1948_Vanport_flood.jpg",
+      "title": "File:1948 Vanport flood.jpg",
+      "dateLabel": "1948-06 (확정)",
+      "credit": "Unknown photographer; published by Camera Art Studio (Portland, Or.) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년 6월, 홍수로 물에 잠긴 밴포트의 항공 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 5월 30일 오후, 컬럼비아강의 불어난 물이 제방을 뚫고 밴포트의 하늘을 물빛으로 덮었다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시 17분"
+  },
+  {
+    "id": "world-crew-dragon-demo-2-2020",
+    "slug": "crew-dragon-demo-2-2020",
+    "mmdd": "05-30",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 5월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "크루 드래건 데모-2 — 민간 우주선의 첫 유인 비행",
+    "one_liner": "2020년 5월 30일, 스페이스X의 크루 드래건이 NASA 우주비행사 두 명을 태우고 발사돼 국제우주정거장으로 향했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.7,
+      "temp_min_c": 23.0,
+      "temp_max_c": 27.8,
+      "precip_mm": 11.4,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2020-05-30&end_date=2020-05-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 5월 30일, 스페이스X의 크루 드래건이 팰컨 9 로켓에 실려 케네디 우주센터에서 발사돼 NASA 우주비행사 더글러스 헐리와 밥 벤켄을 국제우주정거장으로 실어 갔다. 민간 기업이 운용하는 우주선으로는 첫 유인 궤도 비행이었고, 2011년 우주왕복선 퇴역 뒤 미국에서 처음 이뤄진 유인 발사였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 비(WMO 63)에 최저 23.0°C·최고 27.8°C(일평균 25.7°C)였고, 강수량 11.4mm, 최대 풍속 13.0km/h였습니다. 2020년 5월 30일, 크루 드래건이 플로리다의 하늘을 가르며 민간 우주선의 첫 유인 비행에 올랐다.",
+      "significance": "민간 우주 비행 시대의 출발점으로, 미국의 유인 우주 발사 능력을 되살렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Crew Dragon Demo-2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Crew_Dragon_Demo-2"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "spacex",
+      "2020",
+      "crew-dragon",
+      "nasa",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/45_SW_Supports_Successful_Crew_Dragon_Demo-2_Launch_%286232456%29.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/45_SW_Supports_Successful_Crew_Dragon_Demo-2_Launch_%286232456%29.jpeg/1280px-45_SW_Supports_Successful_Crew_Dragon_Demo-2_Launch_%286232456%29.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:45_SW_Supports_Successful_Crew_Dragon_Demo-2_Launch_(6232456).jpeg",
+      "title": "File:45 SW Supports Successful Crew Dragon Demo-2 Launch (6232456).jpeg",
+      "dateLabel": "2020-05-30 (확정)",
+      "credit": "U.S. Air Force photo by [null Courtesy] / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2020년 5월 30일, 플로리다 하늘을 가르며 상승하는 팰컨 9 로켓",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 5월 30일, 민간 우주선 크루 드래건이 플로리다의 하늘을 가르며 사람을 태우고 궤도로 향했다."
+  }
+]

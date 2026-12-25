@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-israel-independence-1948",
+    "slug": "israel-independence-1948",
+    "mmdd": "05-14",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 5월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이스라엘 독립 선언 — 텔아비브의 하루",
+    "one_liner": "1948년 5월 14일, 다비드 벤구리온이 텔아비브에서 이스라엘 건국을 선언했고 이튿날 중동전쟁이 시작됐습니다.",
+    "location": {
+      "name": "이스라엘 텔아비브",
+      "country": "이스라엘",
+      "lat": 32.085,
+      "lng": 34.78
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 19.8,
+      "temp_min_c": 16.7,
+      "temp_max_c": 23.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.6,
+      "station_distance_km": 0.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.0850&longitude=34.7800&start_date=1948-05-14&end_date=1948-05-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 5월 14일, 다비드 벤구리온이 텔아비브 박물관에서 이스라엘 건국을 선언했다. 영국 팔레스타인 위임통치가 끝나는 자정(5월 15일 0시)을 앞두고 발표된 선언이었고, 이튿날 이집트·요르단·시리아 등 아랍 연맹군이 침공하며 제1차 중동전쟁이 시작됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이스라엘 텔아비브 격자는 구름 조금(WMO 1)에 최저 16.7°C·최고 23.8°C(일평균 19.8°C)였고, 강수량 0.0mm, 최대 풍속 22.6km/h였습니다. 1948년 5월 14일, 텔아비브의 늦은 오후 하늘 아래에서 한 나라의 건국이 선언됐다.",
+      "significance": "이스라엘 국가의 출발점이자, 팔레스타인 문제와 중동 분쟁의 새 국면을 연 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Israeli Declaration of Independence (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "israel",
+      "1948",
+      "independence",
+      "tel-aviv",
+      "middle-east"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Israel_-Independence_May_14%2C_1948.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Israel_-Independence_May_14%2C_1948.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Israel_-Independence_May_14,_1948.jpg",
+      "title": "File:Israel -Independence May 14, 1948.jpg",
+      "dateLabel": "1948-05-14 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년 5월 14일, 텔아비브에서 독립 선언을 축하하는 군중",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 5월 14일, 텔아비브의 하늘 아래에서 이스라엘 건국이 선언되고 중동의 지도가 바뀌었다."
+  },
+  {
+    "id": "world-skylab-launch-1973",
+    "slug": "skylab-launch-1973",
+    "mmdd": "05-14",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 5월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스카이랩 발사 — 미국 첫 우주정거장",
+    "one_liner": "1973년 5월 14일, NASA가 미국 첫 우주정거장 스카이랩을 발사해 24주 가까이 사람이 머무는 궤도 실험실을 열었습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 24.7,
+      "temp_min_c": 23.1,
+      "temp_max_c": 26.9,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 20.6,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1973-05-14&end_date=1973-05-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 5월 14일, NASA가 우주정거장 스카이랩을 발사했다. 개조된 새턴 V 로켓 위로 올려진 스카이랩은 발사 중 외부 패널 손상을 입었지만, 이후 세 차례 승무원들이 수리를 마치고 24주 가까이 머물며 태양 관측과 지구 관측, 우주 적응 실험을 수행했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 23.1°C·최고 26.9°C(일평균 24.7°C)였고, 강수량 0.2mm, 최대 풍속 20.6km/h였습니다. 1973년 5월 14일, 케이프커내버럴의 하늘을 타고 미국 첫 우주정거장 스카이랩이 궤도로 올랐다.",
+      "significance": "미국의 첫 우주정거장으로, 장기 우주 체류와 우주 수리 기술의 토대를 놓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Skylab (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Skylab"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "skylab",
+      "1973",
+      "nasa",
+      "space-station",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Skylab_launch_on_Saturn_V.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Skylab_launch_on_Saturn_V.jpg/1280px-Skylab_launch_on_Saturn_V.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Skylab_launch_on_Saturn_V.jpg",
+      "title": "File:Skylab launch on Saturn V.jpg",
+      "dateLabel": "1973-05-14 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1973년 5월 14일, 새턴 V 로켓에 실려 발사되는 스카이랩",
+      "verified": true
+    },
+    "whyThisDaySky": "1973년 5월 14일, 스카이랩이 플로리다의 하늘을 가르며 미국 첫 우주정거장으로 궤도에 올랐다."
+  },
+  {
+    "id": "world-rotterdam-blitz-1940",
+    "slug": "rotterdam-blitz-1940",
+    "mmdd": "05-14",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 5월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로테르담 폭격 — 항구 도시의 하늘이 무너지다",
+    "one_liner": "1940년 5월 14일, 독일 공군이 로테르담을 대규모로 폭격해 옛 도심이 불탔고 같은 날 네덜란드가 항복했습니다.",
+    "location": {
+      "name": "네덜란드 로테르담",
+      "country": "네덜란드",
+      "lat": 51.9644,
+      "lng": 4.4512
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.7,
+      "temp_min_c": 8.5,
+      "temp_max_c": 19.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.1,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.9644&longitude=4.4512&start_date=1940-05-14&end_date=1940-05-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 5월 14일, 독일 공군이 로테르담을 대규모 폭격해 도시의 옛 중심지가 불탔다. 같은 날 네덜란드군이 항복하면서 네덜란드 본토의 전투가 끝났다. 2022년 공식 집계로 이날 폭격만 711명이 숨진 것으로 나타났다.",
+      "weather_context": "ERA5 재분석에서 이날 네덜란드 로테르담 격자는 흐림(WMO 3)에 최저 8.5°C·최고 19.6°C(일평균 14.7°C)였고, 강수량 0.0mm, 최대 풍속 17.1km/h였습니다. 1940년 5월 14일, 로테르담의 오후 하늘이 폭격기의 그림자와 검은 연기로 덮였다.",
+      "significance": "네덜란드 항복을 이끌어낸 폭격으로, 전쟁 초기 도시 폭격의 참상을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German bombing of Rotterdam (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_bombing_of_Rotterdam"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "rotterdam",
+      "1940",
+      "ww2",
+      "bombing",
+      "netherlands"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bundesarchiv_Bild_141-1114%2C_Rotterdam%2C_Luftaufnahme_von_Br%C3%A4nden.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bundesarchiv_Bild_141-1114%2C_Rotterdam%2C_Luftaufnahme_von_Br%C3%A4nden.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-1114,_Rotterdam,_Luftaufnahme_von_Br%C3%A4nden.jpg",
+      "title": "File:Bundesarchiv Bild 141-1114, Rotterdam, Luftaufnahme von Bränden.jpg",
+      "dateLabel": "1940-05 (확정)",
+      "credit": "Unknown Unknown / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1940년 5월, 공습으로 불타는 로테르담의 항공 사진 (연방기록원)",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 5월 14일, 로테르담의 하늘이 폭격과 검은 연기로 덮이며 네덜란드의 항복이 이어졌다.",
+    "time_of_day": "afternoon"
+  }
+]

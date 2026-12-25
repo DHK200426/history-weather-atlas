@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-lusitania-1915",
+    "slug": "lusitania-1915",
+    "mmdd": "05-07",
+    "year": 1915,
+    "solar_year": 1915,
+    "display_date": "1915년 5월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루시타니아 침몰 — 18분 만에 바다로",
+    "one_liner": "1915년 5월 7일, 독일 잠수함 U-20이 여객선 루시타니아를 어뢰로 침몰시켜 1,197명이 숨졌습니다.",
+    "location": {
+      "name": "아일랜드 킨세일 옛머리 앞바다",
+      "country": "아일랜드",
+      "lat": 51.4125,
+      "lng": -8.5478
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 11.3,
+      "temp_min_c": 9.1,
+      "temp_max_c": 13.5,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1915_TMIN_2m.nc?var=tmin&latitude=51.4125&longitude=351.4522&time_start=1915-05-07T00:00:00Z&time_end=1915-05-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1915년 5월 7일 오후, 리버풀을 향하던 영국 여객선 루시타니아호가 아일랜드 남부 앞바다에서 독일 잠수함 U-20의 어뢰를 맞았다. 배는 18분 만에 가라앉았고 탑승자 1,960명 가운데 1,197명이 숨졌다. 승객에는 미국인 128명이 포함돼 있었고, 미국 여론이 크게 흔들렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 아일랜드 킨세일 옛머리 앞바다 격자는 최저 9.1°C·최고 13.5°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1915년 5월 7일 오후, 아일랜드 앞바다의 하늘 아래에서 루시타니아호가 18분 만에 물속으로 사라졌다.",
+      "significance": "미국 여론을 독일 쪽으로 격분시켜, 2년 뒤 미국의 1차 세계대전 참전에 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — RMS Lusitania (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "lusitania",
+      "1915",
+      "submarine",
+      "ww1",
+      "sinking"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sinking_of_the_Lusitania_London_Illus_News.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sinking_of_the_Lusitania_London_Illus_News.jpg/1280px-Sinking_of_the_Lusitania_London_Illus_News.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sinking_of_the_Lusitania_London_Illus_News.jpg",
+      "title": "File:Sinking of the Lusitania London Illus News.jpg",
+      "dateLabel": "1915-05-15 (확정)",
+      "credit": "Norman Wilkinson / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1915년 5월, 런던 일러스트레이티드 뉴스에 실린 루시타니아호 침몰 삽화 (노먼 윌킨슨 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1915년 5월 7일, 아일랜드 앞바다의 봄 하늘 아래에서 루시타니아호가 18분 만에 가라앉았다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-scream-recovered-1994",
+    "slug": "scream-recovered-1994",
+    "mmdd": "05-07",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 5월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뭉크의 《절규》가 돌아오다 — 도난 3개월 만의 귀환",
+    "one_liner": "1994년 5월 7일, 릴레함메르 동계올림픽 개막일에 노르웨이 국립미술관에서 도난당했던 에드바르 뭉크의 《절규》가 온전한 상태로 회수됐습니다.",
+    "location": {
+      "name": "노르웨이 오슬로 국립미술관",
+      "country": "노르웨이",
+      "lat": 59.916,
+      "lng": 10.737
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.3,
+      "temp_min_c": 6.8,
+      "temp_max_c": 9.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.2,
+      "station_distance_km": 7.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.9160&longitude=10.7370&start_date=1994-05-07&end_date=1994-05-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 5월 7일, 노르웨이 국립미술관에서 도난당했던 에드바르 뭉크의 《절규》가 온전한 상태로 회수됐다. 그림은 릴레함메르 동계올림픽 개막일인 2월 12일 두 남성에게 도난당했고, 미술관이 몸값 요구를 거절하자 노르웨이 경찰이 영국 경찰과 게티 미술관의 도움을 받은 함정 수사 끝에 되찾았다.",
+      "weather_context": "ERA5 재분석에서 이날 노르웨이 오슬로 국립미술관 격자는 흐림(WMO 3)에 최저 6.8°C·최고 9.3°C(일평균 8.3°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다. 1994년 5월 7일, 소용돌이치는 붉은 하늘을 그린 《절규》가 도난 3개월 만에 오슬로로 돌아왔다.",
+      "significance": "국제 공조 수사로 문화재를 되찾은 사례로, 세계 미술품 도난 대응의 관심을 높였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Scream (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Scream"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "munch",
+      "1994",
+      "scream",
+      "oslo",
+      "art"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg/1280px-Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+      "title": "File:Edvard Munch - The Scream - NG.M.00939 - National Museum of Art, Architecture and Design.jpg",
+      "dateLabel": "1893년",
+      "credit": "Edvard Munch / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "에드바르 뭉크의 《절규》(1893년, 노르웨이 국립미술관 소장본) — 1994년에 도난당했다가 회수된 작품",
+      "verified": true
+    },
+    "whyThisDaySky": "1994년 5월 7일, 붉게 소용돌이치는 하늘을 그린 뭉크의 《절규》가 도난 3개월 만에 오슬로로 돌아왔다."
+  },
+  {
+    "id": "world-natchez-tornado-1840",
+    "slug": "natchez-tornado-1840",
+    "mmdd": "05-07",
+    "year": 1840,
+    "solar_year": 1840,
+    "display_date": "1840년 5월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "내처즈 대토네이도 — 미시시피강에 내려온 회오리",
+    "one_liner": "1840년 5월 7일, 미시시피주 내처즈를 토네이도가 덮쳐 최소 317명이 숨지며 미국 역사상 두 번째로 많은 희생을 냈습니다.",
+    "location": {
+      "name": "미국 미시시피주 내처즈",
+      "country": "미국",
+      "lat": 31.56,
+      "lng": -91.4
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 20.7,
+      "temp_min_c": 14.8,
+      "temp_max_c": 26.6,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1840_TMIN_2m.nc?var=tmin&latitude=31.5600&longitude=268.6000&time_start=1840-05-07T00:00:00Z&time_end=1840-05-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1840년 5월 7일, 미시시피주 내처즈와 루이지애나 강변 농장을 토네이도가 휩쓸었다. 56km에 걸친 경로의 폭은 약 900m였고, 최소 317명이 숨지고 109명이 다쳤다. 노예로 일하던 흑인들의 희생이 수백 명에 이르렀을 것으로 추정되며, 기록이 온전하지 않아 정확한 수는 지금도 논쟁이다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 미시시피주 내처즈 격자는 최저 14.8°C·최고 26.6°C, 강수량 1.8mm의 비 날씨로 재분석됩니다. 1840년 5월 7일, 미시시피강변의 하늘에서 내려온 토네이도가 내처즈의 배와 집을 강물로 날려 보냈다.",
+      "significance": "미국 역사상 두 번째로 많은 목숨을 앗은 토네이도로, 19세기 남부의 기록과 인명 파악의 한계를 보여 준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Natchez Tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Natchez_Tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1840",
+      "mississippi",
+      "natchez",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1840_Natchez_Tornado_depiction.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1840_Natchez_Tornado_depiction.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1840_Natchez_Tornado_depiction.jpg",
+      "title": "File:1840 Natchez Tornado depiction.jpg",
+      "dateLabel": "1856년",
+      "credit": "James T. Lloyd / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1840년 내처즈 토네이도를 그린 1856년 그림 (재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1840년 5월 7일, 미시시피강의 항구 마을 내처즈가 회오리 속에서 수백 명을 잃었다."
+  }
+]

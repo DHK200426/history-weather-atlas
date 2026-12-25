@@ -1,0 +1,235 @@
+[
+  {
+    "id": "world-byrd-north-pole-1926",
+    "slug": "byrd-north-pole-1926",
+    "mmdd": "05-09",
+    "year": 1926,
+    "solar_year": 1926,
+    "display_date": "1926년 5월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "버드와 베넷, 북극점 상공을 날다",
+    "one_liner": "1926년 5월 9일, 미국의 리처드 버드와 조종사 플로이드 베넷이 비행기로 북극점 상공에 닿았다고 발표하며 극지 항공시대를 열었습니다.",
+    "location": {
+      "name": "북극점 상공",
+      "country": "북극점",
+      "lat": 90.0,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -11.6,
+      "temp_min_c": -12.4,
+      "temp_max_c": -10.8,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 55.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 55.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1926_TMIN_2m.nc?var=tmin&latitude=89.5000&longitude=0.0000&time_start=1926-05-09T00:00:00Z&time_end=1926-05-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1926년 5월 9일, 미국 해군의 리처드 버드와 조종사 플로이드 베넷이 3발 엔진 항공기 포커호를 몰고 노르웨이 스발바르에서 북극점 상공에 도달했다고 발표했다. 비행은 약 15시간 30분이 걸렸다. 다만 실제로 북극점에 닿았는지는 항속 거리 문제로 지금도 논쟁이며, 학계는 사흘 뒤 비행선 노르웨이호가 북극점 상공을 통과한 것을 첫 확인된 비행으로 본다.",
+      "weather_context": "20CRv3 재분석에서 이날 북극점 상공 격자는 최저 -12.4°C·최고 -10.8°C, 강수량 0.4mm의 쌀쌀함 날씨로 재분석됩니다. 1926년 5월 9일, 버드와 베넷의 포커호가 북극의 흰 하늘 위로 날아가 북극점 상공 도달을 알렸다.",
+      "significance": "극지 항공시대의 도래를 알린 비행으로, 북극점을 향한 각국 경쟁을 불붙였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Richard E. Byrd (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Richard_E._Byrd"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "byrd",
+      "1926",
+      "north-pole",
+      "aviation",
+      "arctic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Fokker_F.VII_plane_of_Byrd-Bennett_in_flight_in_1926.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Fokker_F.VII_plane_of_Byrd-Bennett_in_flight_in_1926.jpg/1280px-Fokker_F.VII_plane_of_Byrd-Bennett_in_flight_in_1926.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fokker_F.VII_plane_of_Byrd-Bennett_in_flight_in_1926.jpg",
+      "title": "File:Fokker F.VII plane of Byrd-Bennett in flight in 1926.jpg",
+      "dateLabel": "1926년",
+      "credit": "USN / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1926년, 비행 중인 버드·베넷의 포커 F.VII '조세핀 포드'",
+      "verified": true
+    },
+    "whyThisDaySky": "1926년 5월 9일, 버드와 베넷의 포커호가 북극점의 하늘 위로 날아 세상의 관심을 북극으로 끌어올렸다."
+  },
+  {
+    "id": "world-sunshine-skyway-collapse-1980",
+    "slug": "sunshine-skyway-collapse-1980",
+    "mmdd": "05-09",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 5월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "선샤인 스카이웨이 붕괴 — 뇌우가 부른 35명의 희생",
+    "one_liner": "1980년 5월 9일 아침, 탬파베이의 뇌우 속에서 화물선이 선샤인 스카이웨이 다리 교각을 들이받아 35명이 숨졌습니다.",
+    "location": {
+      "name": "미국 플로리다주 탬파베이 선샤인 스카이웨이",
+      "country": "미국",
+      "lat": 27.625,
+      "lng": -82.659
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.6,
+      "temp_min_c": 18.7,
+      "temp_max_c": 25.1,
+      "precip_mm": 17.2,
+      "wind_kmh_max": 35.8,
+      "station_distance_km": 12.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 12.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.6250&longitude=-82.6590&start_date=1980-05-09&end_date=1980-05-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 5월 9일 오전 7시 34분, 탬파베이의 선샤인 스카이웨이 다리 아래를 지나던 화물선 서밋 벤처호가 강한 뇌우(시속 약 60노트) 속에 시야를 잃고 교각을 들이받았다. 다리 상판 400m 가까이가 45m 아래 바다로 무너져 버스와 승용차들이 떨어졌고 35명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 탬파베이 선샤인 스카이웨이 격자는 비(WMO 63)에 최저 18.7°C·최고 25.1°C(일평균 22.6°C)였고, 강수량 17.2mm, 최대 풍속 35.8km/h였습니다. 1980년 5월 9일 아침, 탬파베이의 뇌우가 시야를 지운 사이 화물선이 교각을 들이받아 다리 상판이 바다로 내려앉았다.",
+      "significance": "기상 경보의 공백과 교각 방호 시설의 부재가 함께 지적되며, 미국 항만·교량 안전 기준을 바꾼 재해다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sunshine Skyway Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sunshine_Skyway_Bridge"
+        },
+        {
+          "title": "NTSB — Marine Accident Report MAR-81-03",
+          "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR8103.pdf"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "skyway",
+      "1980",
+      "florida",
+      "thunderstorm",
+      "bridge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sunshine_Skyway_Bridge_Disaster_Aerial_View.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sunshine_Skyway_Bridge_Disaster_Aerial_View.jpg/1280px-Sunshine_Skyway_Bridge_Disaster_Aerial_View.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunshine_Skyway_Bridge_Disaster_Aerial_View.jpg",
+      "title": "File:Sunshine Skyway Bridge Disaster Aerial View.jpg",
+      "dateLabel": "1980-05-09 (확정)",
+      "credit": "Weaver Tripp Jr. (-1994) [1] / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1980년 5월 9일, 무너진 선샤인 스카이웨이 다리의 항공 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 5월 9일 아침, 뇌우가 탬파베이의 시야를 지우자 화물선이 교각을 들이받아 35명이 바다로 떨어졌다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-channel-islands-liberation-1945",
+    "slug": "channel-islands-liberation-1945",
+    "mmdd": "05-09",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 5월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "채널제도 해방 — 유럽 마지막 나치 점령지",
+    "one_liner": "1945년 5월 9일, 영국 군함이 저지섬과 건지섬에 도착하며 5년 가까이 이어진 나치 점령이 채널제도에서 끝났습니다.",
+    "location": {
+      "name": "저지섬 세인트헬리어",
+      "country": "채널제도 (영국령)",
+      "lat": 49.183,
+      "lng": -2.107
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 12.9,
+      "temp_min_c": 12.0,
+      "temp_max_c": 13.5,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 17.0,
+      "station_distance_km": 7.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.1830&longitude=-2.1070&start_date=1945-05-09&end_date=1945-05-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 5월 9일, 영국 해군 함정이 저지섬과 건지섬에 도착하며 5년 가까이 나치 독일의 점령 아래 있던 채널제도가 해방됐다. 독일군은 8일 항복 문서에 서명하고 9일 영국군이 상륙했다. 전시 내내 식량이 부족해 주민과 점령군 모두 굶주렸던 섬에는 환호하는 군중이 모였다.",
+      "weather_context": "ERA5 재분석에서 이날 저지섬 세인트헬리어 격자는 이슬비(WMO 53)에 최저 12.0°C·최고 13.5°C(일평균 12.9°C)였고, 강수량 1.5mm, 최대 풍속 17.0km/h였습니다. 1945년 5월 9일, 해협의 섬 부두에 영국 군함이 들어오며 5년 만에 주민들이 하늘 아래로 쏟아져 나왔다.",
+      "significance": "유럽에서 나치 점령이 끝난 마지막 지역 중 하나로, 해방의 날을 섬 주민들이 아직 기린다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German occupation of the Channel Islands (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "channel-islands",
+      "1945",
+      "ww2",
+      "liberation",
+      "jersey"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Channel_Islands_Liberated-_the_End_of_German_Occupation%2C_Channel_Islands%2C_UK%2C_1945_D24601.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Channel_Islands_Liberated-_the_End_of_German_Occupation%2C_Channel_Islands%2C_UK%2C_1945_D24601.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Channel_Islands_Liberated-_the_End_of_German_Occupation,_Channel_Islands,_UK,_1945_D24601.jpg",
+      "title": "File:Channel Islands Liberated- the End of German Occupation, Channel Islands, UK, 1945 D24601.jpg",
+      "dateLabel": "1945년",
+      "credit": "Ministry of Information Photo Division Photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 5월, 해방 당시 채널제도의 기록 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 5월 9일, 해협의 섬 주민들이 영국 군함을 맞으며 5년 만에 자유의 하늘 아래로 나왔다."
+  }
+]
