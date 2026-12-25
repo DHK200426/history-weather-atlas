@@ -1,0 +1,208 @@
+[
+  {
+    "id": "kr-stsat-1-launch-2003",
+    "slug": "stsat-1-launch-2003",
+    "mmdd": "09-27",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 9월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "과학기술위성 1호 발사 — 플레세츠크의 가을 하늘",
+    "one_liner": "2003년 9월 27일, 한국과학기술원이 만든 과학기술위성 1호가 러시아 플레세츠크에서 발사됐습니다.",
+    "location": {
+      "name": "러시아 플레세츠크 우주센터",
+      "country": "러시아",
+      "lat": 62.93,
+      "lng": 40.58
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 9.9,
+      "temp_min_c": 4.8,
+      "temp_max_c": 13.4,
+      "precip_mm": 1.7,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=62.9300&longitude=40.5800&start_date=2003-09-27&end_date=2003-09-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 9월 27일 오후 3시 11분(한국시각), KAIST 인공위성연구센터가 개발한 과학기술위성 1호가 러시아 플레세츠크 우주센터에서 코스모스 3M 로켓으로 발사됐다. 우리별 4호로도 불리는 이 소형 위성은 원자외선 천체 관측과 오로라 연구를 수행했다.",
+      "weather_context": "ERA5 재분석에서 이날 러시아 플레세츠크 우주센터 격자는 이슬비(WMO 53)에 최저 4.8°C·최고 13.4°C(일평균 9.9°C)였고, 강수량 1.7mm, 최대 풍속 18.9km/h였습니다. 2003년 9월 27일, 플레세츠크의 이슬비 내리는 하늘을 코스모스 3M 로켓이 올랐다.",
+      "significance": "KAIST가 독자 개발한 소형 과학위성으로, 한국의 우주과학 연구 기반을 넓혔다.",
+      "sources": [
+        {
+          "title": "위키백과 — 과학기술위성 1호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9C%84%EC%84%B1_1%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "2003",
+      "satellite",
+      "kaist",
+      "plesetsk"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2003년 9월 27일, 플레세츠크의 하늘을 뚫고 과학기술위성 1호가 궤도로 향했다."
+  },
+  {
+    "id": "world-stockton-darlington-railway-1825",
+    "slug": "stockton-darlington-railway-1825",
+    "mmdd": "09-27",
+    "year": 1825,
+    "solar_year": 1825,
+    "display_date": "1825년 9월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스톡턴-달링턴 철도 개통 — 증기기관차의 첫 공공 운행",
+    "one_liner": "1825년 9월 27일, 세계 첫 공공 증기기관차 철도가 개통해 '로코모션 1호'가 객차와 화차를 끌었습니다.",
+    "location": {
+      "name": "잉글랜드 더럼주 달링턴",
+      "country": "영국",
+      "lat": 54.52,
+      "lng": -1.55
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "더럼의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1825년 9월 27일 달링턴의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The world's first public railway to use steam locomotives, its first line connected collieries near Shildon with Darlington and Stockton in County Durham, and was officially opened on 27 September 1825.",
+      "hanja_seal": "鐵",
+      "source_name": "Wikipedia — Stockton and Darlington Railway",
+      "source_url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+    },
+    "editorial": {
+      "summary": "1825년 9월 27일, 잉글랜드 북동부의 스톡턴-달링턴 철도가 공식 개통했다. 증기기관차 '로코모션 1호'가 석탄과 승객을 태우고 실던에서 달링턴과 스톡턴까지 달렸다. 세계 최초의 공공 증기기관차 철도로 철도 시대의 문을 열었다.",
+      "weather_context": "1825년 9월 27일, 더럼주 벌판의 하늘 아래로 증기기관차가 첫 공공 운행에 나섰다.",
+      "significance": "세계 최초의 공공 증기기관차 철도로, 산업혁명과 교통 혁명을 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Stockton and Darlington Railway (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "uk",
+      "1825",
+      "railway",
+      "steam",
+      "darlington"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1825년 9월 27일, 달링턴의 하늘 아래에서 증기기관차가 첫 승객을 태우고 달렸다."
+  },
+  {
+    "id": "world-dawn-launch-2007",
+    "slug": "dawn-launch-2007",
+    "mmdd": "09-27",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 9월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "돈 우주선 발사 — 소행성 벨트로 향한 여정",
+    "one_liner": "2007년 9월 27일, NASA의 돈 우주선이 발사되어 소행성 베스타와 세레스로 향했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.47,
+      "lng": -80.56
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.9,
+      "temp_min_c": 23.5,
+      "temp_max_c": 27.5,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=2007-09-27&end_date=2007-09-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 9월 27일, NASA는 델타 II 로켓으로 돈 우주선을 발사했다. 돈은 소행성 벨트의 원시 행성 베스타와 왜소행성 세레스를 탐사하기 위해 떠났다. 2011년 베스타에, 2015년 세레스에 도착해 태양계 초기의 비밀을 밝혔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 23.5°C·최고 27.5°C(일평균 25.9°C)였고, 강수량 0.8mm, 최대 풍속 15.0km/h였습니다. 2007년 9월 27일, 이슬비 내리는 케이프커내버럴의 하늘을 돈 우주선이 갈랐다.",
+      "significance": "소행성 벨트의 두 천체를 탐사한 NASA의 첫 임무로, 태양계 형성 연구에 기여했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dawn (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dawn_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "2007",
+      "dawn",
+      "nasa",
+      "asteroid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dawn_at_Launch_Pad.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Dawn_at_Launch_Pad.jpg/1280px-Dawn_at_Launch_Pad.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dawn_at_Launch_Pad.jpg",
+      "title": "File:Dawn at Launch Pad.jpg",
+      "dateLabel": "2007-07-01 (확정)",
+      "credit": "NASA/Amanda Diller / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2007년 케이프커내버럴 17-B 발사대에서 페어링에 싣기 위해 대기 중인 NASA 돈 우주선",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 9월 27일, 케이프커내버럴의 하늘을 갈라 돈 우주선이 소행성으로의 여정을 시작했다."
+  }
+]

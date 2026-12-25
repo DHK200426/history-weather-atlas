@@ -1,0 +1,230 @@
+[
+  {
+    "id": "kr-typhoon-sarah-1959",
+    "slug": "typhoon-sarah-1959",
+    "mmdd": "09-17",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "태풍 사라 — 부산을 덮친 1959년의 대풍",
+    "one_liner": "1959년 9월 17일, 태풍 사라가 부산 서쪽에 상륙해 당시 최강의 바람과 폭우로 남부를 할퀴었습니다.",
+    "location": {
+      "name": "대한민국 부산",
+      "country": "대한민국",
+      "lat": 34.95,
+      "lng": 128.75
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.7,
+      "temp_min_c": 23.0,
+      "temp_max_c": 25.7,
+      "precip_mm": 131.6,
+      "wind_kmh_max": 79.0,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9500&longitude=128.7500&start_date=1959-09-17&end_date=1959-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 9월 17일, 태풍 사라가 부산 서쪽에 상륙했다. 상륙 당시 풍속은 시속 185km로 당시 한국에 상륙한 태풍 가운데 가장 강한 세력이었다. 사라는 전국에서 849명이 숨지고 2,500여 명이 다치는 피해를 냈다. 2003년 태풍 매미까지 최강의 상륙 태풍으로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 부산 격자는 폭우(WMO 65)에 최저 23.0°C·최고 25.7°C(일평균 24.7°C)였고, 강수량 131.6mm, 최대 풍속 79.0km/h였습니다. 1959년 9월 17일, 태풍 사라가 부산 앞바다의 하늘을 폭우로 채우며 상륙했다.",
+      "significance": "1959년 한반도를 강타한 대형 태풍으로, 2003년 태풍 매미 전까지 최강의 상륙 태풍이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Sarah (1959) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Sarah_(1959)"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "1959",
+      "typhoon",
+      "busan",
+      "landfall"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/330-ps-9742-428-gx-usn-710577_15232009120_o.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/330-ps-9742-428-gx-usn-710577_15232009120_o.jpg/1280px-330-ps-9742-428-gx-usn-710577_15232009120_o.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:330-ps-9742-428-gx-usn-710577_15232009120_o.jpg",
+      "title": "File:330-ps-9742-428-gx-usn-710577 15232009120 o.jpg",
+      "dateLabel": "1959-09 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1959년 9월 태풍 사라로 진해항에 좌초한 함정을 끌어내는 한미 해군 합동 인양 작업 — 미 해군 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1959년 9월 17일, 태풍 사라가 부산 서쪽의 하늘에 상륙해 남부를 할퀴었다."
+  },
+  {
+    "id": "world-okeechobee-hurricane-1928",
+    "slug": "okeechobee-hurricane-1928",
+    "mmdd": "09-17",
+    "year": 1928,
+    "solar_year": 1928,
+    "display_date": "1928년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오키초비 허리케인 — 플로리다의 잊힌 폭풍",
+    "one_liner": "1928년 9월 17일, 허리케인이 플로리다 오키초비호를 넘치게 해 2,500명 이상이 숨졌습니다.",
+    "location": {
+      "name": "미국 플로리다주 오키초비호",
+      "country": "미국",
+      "lat": 26.7,
+      "lng": -80.7
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 25.3,
+      "temp_min_c": 24.2,
+      "temp_max_c": 26.4,
+      "precip_mm": 60.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=26.7000&longitude=279.3000&time_start=1928-09-17T00:00:00Z&time_end=1928-09-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1928년 9월 17일, 허리케인이 플로리다 남부를 지나며 오키초비호의 제방을 무너뜨렸다. 호수 물이 주변 농촌 마을을 덮쳐 2,500명 이상이 숨졌다. 미국 역사에서 가장 많은 인명을 앗아간 허리케인 중 하나다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 플로리다주 오키초비호 격자는 최저 24.2°C·최고 26.4°C, 강수량 60.3mm의 강한 비 날씨로 재분석됩니다. 1928년 9월 17일, 오키초비호의 하늘에서 쏟아진 폭우가 제방을 무너뜨렸다.",
+      "significance": "플로리다 역사상 최악의 재난으로, 허리케인 대비와 홍수 통제에 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1928 Okeechobee hurricane (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1928_Okeechobee_hurricane"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1928",
+      "hurricane",
+      "florida",
+      "okeechobee"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/1928_Okeechobee_hurricane_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/1928_Okeechobee_hurricane_2.jpg/1280px-1928_Okeechobee_hurricane_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1928_Okeechobee_hurricane_2.jpg",
+      "title": "File:1928 Okeechobee hurricane 2.jpg",
+      "dateLabel": "1928년",
+      "credit": "Roy Senff (1890-1963) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1928년 오키초비 허리케인이 지나간 뒤 플로리다의 피해 현장 — 로이 센프 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1928년 9월 17일, 오키초비호의 제방이 허리케인의 비를 이기지 못하고 무너졌다."
+  },
+  {
+    "id": "world-market-garden-1944",
+    "slug": "operation-market-garden-1944",
+    "mmdd": "09-17",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마켓가든 작전 — 아른험의 다리 너머",
+    "one_liner": "1944년 9월 17일, 연합군 공수부대가 네덜란드에 낙하하며 대규모 공정 작전이 시작됐습니다.",
+    "location": {
+      "name": "네덜란드 아른험",
+      "country": "네덜란드",
+      "lat": 51.98,
+      "lng": 5.91
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.4,
+      "temp_min_c": 11.7,
+      "temp_max_c": 16.5,
+      "precip_mm": 2.1,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.9800&longitude=5.9100&start_date=1944-09-17&end_date=1944-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 9월 17일, 연합군은 네덜란드의 다리들을 확보하려는 마켓가든 작전을 시작했다. 미·영·폴란드 공수부대가 낙하하고 영국 제30군단이 지상에서 진격했다. 아른험의 다리는 끝내 확보되지 못했고, 작전은 큰 손실 속에 끝났다.",
+      "weather_context": "ERA5 재분석에서 이날 네덜란드 아른험 격자는 이슬비(WMO 51)에 최저 11.7°C·최고 16.5°C(일평균 14.4°C)였고, 강수량 2.1mm, 최대 풍속 12.7km/h였습니다. 1944년 9월 17일, 이슬비 내리는 네덜란드의 하늘에서 수천 개의 낙하산이 열렸다.",
+      "significance": "제2차 세계대전 서부 전선의 최대 공정 작전으로, 실패가 연합군의 전선 계산을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Market Garden (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Market_Garden"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "netherlands",
+      "1944",
+      "wwii",
+      "market-garden",
+      "arnhem"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/British_paratroopers_in_Oosterbeek.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/British_paratroopers_in_Oosterbeek.jpg/1280px-British_paratroopers_in_Oosterbeek.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:British_paratroopers_in_Oosterbeek.jpg",
+      "title": "File:British paratroopers in Oosterbeek.jpg",
+      "dateLabel": "1944-09-23 (확정)",
+      "credit": "Army Film and Photographic Unit : Smith D M (Sgt) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 9월 23일 아른험에서 밀려난 뒤 오스테르베이크의 파손된 집을 지나가는 영국 공수부대원들",
+      "verified": true
+    },
+    "whyThisDaySky": "1944년 9월 17일, 아른험의 하늘 아래로 수천 개의 낙하산이 내려왔다."
+  }
+]

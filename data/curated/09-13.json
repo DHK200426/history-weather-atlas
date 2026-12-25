@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-oslo-accords-1993",
+    "slug": "oslo-accords-1993",
+    "mmdd": "09-13",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 9월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오슬로 협정 서명 — 백악관 잔디밭의 악수",
+    "one_liner": "1993년 9월 13일, 라빈과 아라파트가 백악관 남쪽 잔디밭에서 악수하며 오슬로 협정에 서명했습니다.",
+    "location": {
+      "name": "미국 워싱턴 DC 백악관",
+      "country": "미국",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 22.2,
+      "temp_min_c": 16.0,
+      "temp_max_c": 29.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9000&longitude=-77.0400&start_date=1993-09-13&end_date=1993-09-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 9월 13일, 이스라엘 라빈 총리와 PLO 아라파트 의장이 백악관 남쪽 잔디밭에서 오슬로 협정에 서명했다. 클린턴의 중재로 이뤄진 이 악수는 이스라엘과 PLO의 상호 승인을 담았다. 팔레스타인 자치의 길을 열었지만 이행은 순탄치 않았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 DC 백악관 격자는 구름 조금(WMO 2)에 최저 16.0°C·최고 29.0°C(일평균 22.2°C)였고, 강수량 0.0mm, 최대 풍속 13.0km/h였습니다. 1993년 9월 13일, 구름 조금 낀 백악관 잔디밭의 하늘 아래에서 두 지도자가 악수했다.",
+      "significance": "이스라엘-팔레스타인 평화 프로세스의 출발점이 된 합의다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Oslo Accords (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Oslo_Accords"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1993",
+      "oslo-accords",
+      "israel",
+      "plo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg/1280px-Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg",
+      "title": "File:Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg",
+      "dateLabel": "1993-09-13 (확정)",
+      "credit": "Vince Musi / The White House / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1993년 9월 13일 백악관에서 오슬로 협정 서명 뒤 악수하는 라빈, 클린턴, 아라파트",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 9월 13일, 백악관 잔디밭의 하늘 아래에서 두 지도자의 손이 맞잡혔다."
+  },
+  {
+    "id": "world-battle-plains-abraham-1759",
+    "slug": "battle-plains-abraham-1759",
+    "mmdd": "09-13",
+    "year": 1759,
+    "solar_year": 1759,
+    "display_date": "1759년 9월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아브라함 평원 전투 — 15분의 결전",
+    "one_liner": "1759년 9월 13일, 영국군이 퀘벡 앞 아브라함 평원에서 프랑스군을 꺾고 캐나다의 향방을 정했습니다.",
+    "location": {
+      "name": "캐나다 퀘벡 아브라함 평원",
+      "country": "뉴프랑스",
+      "lat": 46.8015,
+      "lng": -71.2201
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "평원의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1759년 9월 13일 아브라함 평원의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The battle, which took place on 13 September 1759, was fought by the British Army and Royal Navy against the French Army on the Promontory of Quebec, a plateau just outside the walls of Quebec City.",
+      "hanja_seal": "野",
+      "source_name": "Wikipedia — Battle of the Plains of Abraham",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+    },
+    "editorial": {
+      "summary": "1759년 9월 13일, 제임스 울프의 영국군이 퀘벡 성벽 밖 아브라함 평원에서 몽칼름의 프랑스군과 맞붙어 승리했다. 양군 사령관이 모두 전사한 치열한 전투였다. 이 승리로 영국은 퀘벡을 차지하고 캐나다 장악의 발판을 마련했다.",
+      "weather_context": "1759년 9월 13일, 아브라함 평원의 하늘 아래에서 양군 사령관이 모두 쓰러졌다.",
+      "significance": "7년 전쟁의 북미 전선을 가른 전투로, 프랑스령 캐나다가 영국의 손에 넘어가는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Plains of Abraham (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "canada",
+      "1759",
+      "seven-years-war",
+      "quebec",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1759년 9월 13일, 퀘벡 앞 평원의 하늘 아래에서 캐나다의 운명이 갈렸다."
+  },
+  {
+    "id": "world-mlk-west-berlin-1964",
+    "slug": "mlk-west-berlin-1964",
+    "mmdd": "09-13",
+    "year": 1964,
+    "solar_year": 1964,
+    "display_date": "1964년 9월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마틴 루서 킹, 서베를린 연설 — 장벽 너머의 목소리",
+    "one_liner": "1964년 9월 13일, 마틴 루서 킹 목사가 서베를린의 야외무대에서 2만 명 앞에 섰습니다.",
+    "location": {
+      "name": "서독 베를린 발트뷔네",
+      "country": "서독",
+      "lat": 52.5158,
+      "lng": 13.2289
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.1,
+      "temp_min_c": 7.5,
+      "temp_max_c": 14.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.1,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5158&longitude=13.2289&start_date=1964-09-13&end_date=1964-09-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1964년 9월 13일, 마틴 루서 킹 목사가 서베를린의 야외극장 발트뷔네에서 2만여 시민에게 연설했다. 그는 동베를린을 가르는 장벽을 언급하며 자유와 평등을 호소했다. 이 연설은 미국 민권운동과 독일의 분단이 만난 장면이었다.",
+      "weather_context": "ERA5 재분석에서 이날 서독 베를린 발트뷔네 격자는 흐림(WMO 3)에 최저 7.5°C·최고 14.5°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 19.1km/h였습니다. 1964년 9월 13일, 흐린 하늘 아래 서베를린 발트뷔네의 야외무대에 2만 명이 모였다.",
+      "significance": "미국 민권운동의 목소리가 냉전의 분단 도시 베를린에 울린 연설이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Martin Luther King Jr. (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "germany",
+      "1964",
+      "mlk",
+      "berlin",
+      "civil-rights"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1964년 9월 13일, 발트뷔네의 하늘 아래에서 킹 목사가 장벽 너머의 자유를 외쳤다."
+  }
+]

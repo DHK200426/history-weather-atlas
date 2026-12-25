@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-great-fire-london-1666",
+    "slug": "great-fire-london-1666",
+    "mmdd": "09-02",
+    "year": 1666,
+    "solar_year": 1666,
+    "display_date": "1666년 9월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "런던 대화재 — 푸딩 레인의 작은 불씨",
+    "one_liner": "1666년 9월 2일 새벽, 런던 푸딩 레인의 빵집에서 난 불이 강한 동풍을 타고 번져 도시를 삼켰습니다.",
+    "location": {
+      "name": "잉글랜드 런던 푸딩 레인",
+      "country": "잉글랜드 왕국",
+      "lat": 51.51,
+      "lng": -0.09
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "강한 동풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1666년 9월 2일 런던의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The battle to put out the fire is considered to have been won by two key factors: the strong east wind dropped, and the Tower of London garrison used gunpowder to create effective firebreaks, halting further spread eastward.",
+      "hanja_seal": "火",
+      "source_name": "Wikipedia — Great Fire of London",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+    },
+    "editorial": {
+      "summary": "1666년 9월 2일 새벽, 런던 푸딩 레인의 왕실 빵집에서 불이 나 순식간에 시가지로 번졌다. 강한 동풍이 불길을 몰아 4일 만에 중세 도시의 대부분이 재가 됐다. 이 대화재로 옛 성 바오로 대성당을 비롯한 1만여 채의 건물이 무너졌고, 런던은 이후 석조 도시로 재건됐다.",
+      "weather_context": "1666년 9월 2일, 강한 동풍이 푸딩 레인의 불씨를 런던의 하늘 아래로 퍼뜨렸다.",
+      "significance": "런던을 재건하는 계기가 됐고, 근대적 소방과 도시 계획이 시작되는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Fire of London (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "uk",
+      "1666",
+      "fire",
+      "london",
+      "wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1666년 9월 2일, 강한 동풍을 탄 불길이 런던의 밤하늘을 붉게 태웠다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 1시 무렵"
+  },
+  {
+    "id": "world-japanese-instrument-surrender-1945",
+    "slug": "japanese-instrument-surrender-1945",
+    "mmdd": "09-02",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 9월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "일본 항복 문서 조인 — 도쿄만의 미주리호 갑판",
+    "one_liner": "1945년 9월 2일 오전, 도쿄만에 정박한 전함 USS 미주리 갑판에서 일본의 항복 문서가 조인됐습니다.",
+    "location": {
+      "name": "일본 도쿄만 USS 미주리",
+      "country": "일본",
+      "lat": 35.3547,
+      "lng": 139.76
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 22.7,
+      "temp_min_c": 21.4,
+      "temp_max_c": 24.4,
+      "precip_mm": 24.0,
+      "wind_kmh_max": 16.8,
+      "station_distance_km": 7.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3547&longitude=139.7600&start_date=1945-09-02&end_date=1945-09-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 9월 2일 오전 9시 무렵, 도쿄만의 USS 미주리 갑판에서 일본과 연합국 대표들이 항복 문서에 서명했다. 맥아더를 비롯한 연합국 대표와 일본 외무대신 시게미쓰 마모루 등이 참석했다. 이로써 제2차 세계대전의 교전이 공식적으로 끝났다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄만 USS 미주리 격자는 비(WMO 61)에 최저 21.4°C·최고 24.4°C(일평균 22.7°C)였고, 강수량 24.0mm, 최대 풍속 16.8km/h였습니다. 1945년 9월 2일 오전, 가을비 내리는 도쿄만의 하늘 아래에서 항복 문서에 서명이 이뤄졌다.",
+      "significance": "제2차 세계대전의 공식 종결을 알린 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Japanese Instrument of Surrender (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "japan",
+      "1945",
+      "wwii",
+      "surrender",
+      "tokyo-bay"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg/1280px-Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg",
+      "title": "File:Mamoru Shigemitsu signs the Instrument of Surrender, officially ending the Second World War.jpg",
+      "dateLabel": "1945-09-02 (확정)",
+      "credit": "Army Signal Corps photographer LT. Stephen E. Korpanty; restored by Adam Cuerden / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 9월 2일 도쿄만 USS 미주리 갑판에서 항복 문서에 서명하는 일본 외무대신 시게미쓰 마모루",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 9월 2일 오전, 가을비 내리는 도쿄만의 하늘 아래에서 전쟁이 공식 막을 내렸다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시"
+  },
+  {
+    "id": "world-vietnam-independence-1945",
+    "slug": "vietnam-independence-1945",
+    "mmdd": "09-02",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 9월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베트남 독립 선언 — 바딘 광장의 가을 아침",
+    "one_liner": "1945년 9월 2일, 호찌민이 하노이 바딘 광장에서 베트남 민주공화국의 독립을 선언했습니다.",
+    "location": {
+      "name": "베트남 하노이 바딘 광장",
+      "country": "베트남",
+      "lat": 21.03,
+      "lng": 105.85
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 27.3,
+      "temp_min_c": 23.8,
+      "temp_max_c": 31.2,
+      "precip_mm": 2.3,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0300&longitude=105.8500&start_date=1945-09-02&end_date=1945-09-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 9월 2일, 호찌민은 하노이 바딘 광장에 모인 수십만 군중 앞에서 베트남 민주공화국의 독립을 선언했다. 연설은 미국 독립선언의 문구를 인용하며 시작됐다. 같은 날 사이공에서는 연합군을 위한 일본군 항복식이 열렸고, 베트남은 이후 제1차 인도차이나 전쟁으로 향했다.",
+      "weather_context": "ERA5 재분석에서 이날 베트남 하노이 바딘 광장 격자는 이슬비(WMO 55)에 최저 23.8°C·최고 31.2°C(일평균 27.3°C)였고, 강수량 2.3mm, 최대 풍속 8.7km/h였습니다. 1945년 9월 2일, 이슬비 내리는 하노이 바딘 광장의 하늘 아래에서 독립 선언이 낭독됐다.",
+      "significance": "베트남 민주공화국 수립을 알린 선언으로, 베트남 현대사의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ho Chi Minh (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ho_Chi_Minh"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "vietnam",
+      "1945",
+      "ho-chi-minh",
+      "independence",
+      "hanoi"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ba_Dinh_Square_September_2nd%2C_1945.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Ba_Dinh_Square_September_2nd%2C_1945.jpg/1280px-Ba_Dinh_Square_September_2nd%2C_1945.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square_September_2nd,_1945.jpg",
+      "title": "File:Ba Dinh Square September 2nd, 1945.jpg",
+      "dateLabel": "1945-09-02 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 9월 2일 하노이 바딘 광장에서 독립 선언문을 낭독하는 호찌민과 군중 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 9월 2일, 이슬비 내리는 하노이 바딘 광장의 하늘 아래에서 호찌민이 독립을 선언했다."
+  }
+]

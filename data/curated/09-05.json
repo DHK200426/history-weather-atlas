@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-voyager-1-launch-1977",
+    "slug": "voyager-1-launch-1977",
+    "mmdd": "09-05",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 9월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보이저 1호 발사 — 외행성으로 향한 여정",
+    "one_liner": "1977년 9월 5일, NASA가 보이저 1호를 발사해 인류는 태양계 바깥으로 눈을 돌렸습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.47,
+      "lng": -80.56
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 25.8,
+      "temp_min_c": 24.2,
+      "temp_max_c": 27.5,
+      "precip_mm": 2.7,
+      "wind_kmh_max": 15.8,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=1977-09-05&end_date=1977-09-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 9월 5일, NASA는 타이탄 IIIE-센타우르 로켓으로 보이저 1호를 발사했다. 보이저 1호는 목성과 토성을 근접 촬영하고 2012년 성간 공간에 들어선 첫 인류 물체가 됐다. 발사는 16일 먼저 떠난 쌍둥이 보이저 2호에 이어진 것이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 55)에 최저 24.2°C·최고 27.5°C(일평균 25.8°C)였고, 강수량 2.7mm, 최대 풍속 15.8km/h였습니다. 1977년 9월 5일, 케이프커내버럴의 흐린 하늘을 보이저 1호가 뚫고 올랐다.",
+      "significance": "태양계 외행성 탐사와 성간 공간 진입의 시작으로, 인류의 우주 탐사 범위를 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Voyager 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Voyager_1"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1977",
+      "voyager",
+      "nasa",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Titan_IIIE_Centaur_1977.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Titan_IIIE_Centaur_1977.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Titan_IIIE_Centaur_1977.jpg",
+      "title": "File:Titan IIIE Centaur 1977.jpg",
+      "dateLabel": "1977-09-05 (확정)",
+      "credit": "United States Air Force / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1977년 9월 5일 타이탄 IIIE-센타우르 로켓에 실려 케이프커내버럴에서 발사되는 보이저 1호",
+      "verified": true
+    },
+    "whyThisDaySky": "1977년 9월 5일, 케이프커내버럴의 하늘을 갈라 보이저 1호가 성간 공간으로의 긴 여행을 시작했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 56분"
+  },
+  {
+    "id": "world-hurricane-fran-1996",
+    "slug": "hurricane-fran-1996",
+    "mmdd": "09-05",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 9월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 프랜 — 케이프 피어를 덮친 밤",
+    "one_liner": "1996년 9월 5일 저녁, 허리케인 프랜이 노스캐롤라이나 케이프 피어 부근에 상륙해 큰 피해를 냈습니다.",
+    "location": {
+      "name": "미국 노스캐롤라이나주 케이프 피어",
+      "country": "미국",
+      "lat": 33.85,
+      "lng": -77.96
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.8,
+      "temp_min_c": 24.1,
+      "temp_max_c": 25.7,
+      "precip_mm": 96.7,
+      "wind_kmh_max": 98.8,
+      "station_distance_km": 15.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 15.4km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.8500&longitude=-77.9600&start_date=1996-09-05&end_date=1996-09-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 9월 5일 저녁, 3등급 허리케인 프랜이 노스캐롤라이나주 케이프 피어 부근에 상륙했다. 상륙 당시 최대풍속은 시속 195km에 달했고, 폭우와 해일이 해안을 덮쳤다. 프랜은 이후 북상하며 버지니아와 메릴랜드까지 피해를 남겼다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 노스캐롤라이나주 케이프 피어 격자는 폭우(WMO 65)에 최저 24.1°C·최고 25.7°C(일평균 24.8°C)였고, 강수량 96.7mm, 최대 풍속 98.8km/h였습니다. 1996년 9월 5일 저녁, 케이프 피어의 하늘에서 폭풍이 바다를 밀어 올렸다.",
+      "significance": "1990년대 미국 동부를 강타한 대형 허리케인으로, 노스캐롤라이나 해안에 큰 피해를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Fran (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Fran"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1996",
+      "hurricane",
+      "north-carolina",
+      "landfall"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fran_1996-09-04_1715Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Fran_1996-09-04_1715Z.jpg/1280px-Fran_1996-09-04_1715Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fran_1996-09-04_1715Z.jpg",
+      "title": "File:Fran 1996-09-04 1715Z.jpg",
+      "dateLabel": "1996-09-04 (확정)",
+      "credit": "NOAA / National Climatic Data Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1996년 9월 4일 최성기 때의 허리케인 프랜 — NOAA 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1996년 9월 5일 저녁, 허리케인 프랜이 케이프 피어의 하늘과 바다를 뒤흔들었다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-first-battle-marne-1914",
+    "slug": "first-battle-marne-1914",
+    "mmdd": "09-05",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 9월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마른 전투 — 택시가 실어 나른 반격",
+    "one_liner": "1914년 9월 5일, 프랑스군이 마른강에서 독일군의 진격을 멈추고 반격에 나섰습니다.",
+    "location": {
+      "name": "프랑스 마른강 일대",
+      "country": "프랑스",
+      "lat": 48.96,
+      "lng": 2.88
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 20.7,
+      "temp_min_c": 16.2,
+      "temp_max_c": 25.2,
+      "precip_mm": 1.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=48.9600&longitude=2.8800&time_start=1914-09-05T00:00:00Z&time_end=1914-09-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 9월 5일, 프랑스군이 마른강 일대에서 독일 제1군의 측면을 공격하며 제1차 마른 전투가 시작됐다. 파리 수비군은 택시로 병력을 급히 실어 날랐고, 일주일 만에 독일군은 퐁드마른 이남에서 후퇴하기 시작했다. 이로써 독일의 서부 전선 속전속결 전략은 좌절됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 마른강 일대 격자는 최저 16.2°C·최고 25.2°C, 강수량 1.4mm의 비 없음 날씨로 재분석됩니다. 1914년 9월 5일, 마른강 일대의 하늘 아래에서 프랑스군의 반격이 시작됐다.",
+      "significance": "참호전으로 이어지는 서부 전선의 판도를 바꾼 전투로, '마른의 기적'이라 불린다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First Battle of the Marne (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "france",
+      "1914",
+      "wwi",
+      "marne",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_battle_of_Meaux_September_1914.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/The_battle_of_Meaux_September_1914.jpg/1280px-The_battle_of_Meaux_September_1914.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_battle_of_Meaux_September_1914.jpg",
+      "title": "File:The battle of Meaux September 1914.jpg",
+      "dateLabel": "1919년 간행",
+      "credit": "No attribution / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년 9월 뫼(Meaux) 일대의 마른 전투를 그린 삽화 — 1919년 간행 《전쟁 1914-19》 수록",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 9월 5일, 마른강의 하늘 아래에서 파리 함락을 막은 반격이 시작됐다."
+  }
+]

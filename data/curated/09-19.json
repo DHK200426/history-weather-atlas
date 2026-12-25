@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-battle-poitiers-1356",
+    "slug": "battle-poitiers-1356",
+    "mmdd": "09-19",
+    "year": 1356,
+    "solar_year": 1356,
+    "display_date": "1356년 9월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "푸아티에 전투 — 검은 왕자의 역전",
+    "one_liner": "1356년 9월 19일, 흑태자 에드워드가 푸아티에에서 프랑스군을 꺾고 왕을 사로잡았습니다.",
+    "location": {
+      "name": "프랑스 푸아티에",
+      "country": "프랑스 왕국",
+      "lat": 46.5222,
+      "lng": 0.4033
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "벌판의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1356년 9월 19일 푸아티에의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Poitiers was fought on 19 September 1356, during the Hundred Years' War, between a French army commanded by King John II and an Anglo-Gascon force under Edward, the Black Prince.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Poitiers",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers"
+    },
+    "editorial": {
+      "summary": "1356년 9월 19일, 백년전쟁 중 에드워드 흑태자가 이끄는 잉글랜드·가스코뉴군이 푸아티에 남쪽에서 두 배가 넘는 프랑스군을 꺾었다. 장 2세 프랑스 국왕이 포로로 잡혔다. 이 승리로 잉글랜드는 프랑스 내 영지를 넓혔다.",
+      "weather_context": "1356년 9월 19일, 푸아티에 남쪽 벌판의 하늘 아래에서 프랑스군이 무너졌다.",
+      "significance": "백년전쟁의 흐름을 바꾼 승리로, 프랑스 왕이 포로가 되는 이변이 일어났다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Poitiers (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "france",
+      "1356",
+      "hundred-years-war",
+      "poitiers",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1356년 9월 19일, 푸아티에 벌판의 하늘 아래에서 흑태자가 프랑스군을 꺾었다."
+  },
+  {
+    "id": "world-otzi-discovery-1991",
+    "slug": "otzi-discovery-1991",
+    "mmdd": "09-19",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 9월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "외치 미라 발견 — 알프스 빙하가 녹아 드러낸 5천 년",
+    "one_liner": "1991년 9월 19일, 알프스 외츠탈 빙하에서 5,300년 전 남성의 얼어붙은 유해가 발견됐습니다.",
+    "location": {
+      "name": "이탈리아·오스트리아 국경 외츠탈 알프스",
+      "country": "이탈리아",
+      "lat": 46.78,
+      "lng": 10.84
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 3.9,
+      "temp_min_c": -2.6,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.6,
+      "station_distance_km": 9.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.7800&longitude=10.8400&start_date=1991-09-19&end_date=1991-09-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 9월 19일, 하이커들이 알프스 외츠탈 산맥의 빙하에서 사람의 유해를 발견했다. 훗날 '외치'로 불린 이 미라는 약 5,300년 전 구리시대 남성으로, 유럽에서 가장 오래된 자연 미라였다. 사인은 등에 박힌 화살이었다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아·오스트리아 국경 외츠탈 알프스 격자는 구름 조금(WMO 1)에 최저 -2.6°C·최고 10.0°C(일평균 3.9°C)였고, 강수량 0.0mm, 최대 풍속 6.6km/h였습니다. 1991년 9월 19일, 구름 낀 알프스 빙하의 하늘 아래에서 5천 년 전의 미라가 모습을 드러냈다.",
+      "significance": "유럽 최고(最古)의 자연 미라로, 구리시대 생활과 사인을 생생하게 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ötzi (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/%C3%96tzi"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1991",
+      "otzi",
+      "glacier",
+      "archaeology"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Fundstelle_%C3%96tzi.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Fundstelle_%C3%96tzi.jpg/1280px-Fundstelle_%C3%96tzi.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg",
+      "title": "File:Fundstelle Ötzi.jpg",
+      "dateLabel": "2015-08-29 (확정)",
+      "credit": "Mai-Sachme / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1991년 외치 미라가 발견된 외츠탈 알프스 티센요흐의 발견 지점(2015년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1991년 9월 19일, 알프스 빙하가 5천 년 동안 감춰 두었던 사람을 드러냈다."
+  },
+  {
+    "id": "world-siege-paris-1870",
+    "slug": "siege-paris-1870",
+    "mmdd": "09-19",
+    "year": 1870,
+    "solar_year": 1870,
+    "display_date": "1870년 9월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파리 포위전 — 프로이센군이 도시를 에우다",
+    "one_liner": "1870년 9월 19일, 프로이센군이 파리를 에워싸며 4개월 넘는 포위전이 시작됐습니다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3518
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 13.2,
+      "temp_min_c": 8.0,
+      "temp_max_c": 18.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1870_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3518&time_start=1870-09-19T00:00:00Z&time_end=1870-09-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1870년 9월 19일, 보불전쟁 중 프로이센군이 파리를 에워싸기 시작했다. 파리는 4개월 넘게 포위됐고, 식량과 연료가 떨어지며 시민들은 굶주림과 추위에 시달렸다. 이듬해 1월 항복으로 포위전이 끝났다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 격자는 최저 8.0°C·최고 18.5°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1870년 9월 19일, 구름 낀 파리 상공을 프로이센군의 포격이 덮기 시작했다.",
+      "significance": "보불전쟁의 종착점이자 파리 코뮌으로 이어지는 계기로, 파리 시민이 겨울을 포위 속에 보냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siege of Paris (1870–1871) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870%E2%80%931871)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "france",
+      "1870",
+      "franco-prussian-war",
+      "paris",
+      "siege"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Defence-of-Paris.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Defence-of-Paris.png/1280px-Defence-of-Paris.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Defence-of-Paris.png",
+      "title": "File:Defence-of-Paris.png",
+      "dateLabel": "1870-10-01 (확정)",
+      "credit": "Fred Barnard / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1870년 10월 파리 방어전 — 바리케이드를 쌓으러 가는 학생들을 그린 《일러스트레이티드 런던 뉴스》 삽화",
+      "verified": true
+    },
+    "whyThisDaySky": "1870년 9월 19일, 프로이센군이 파리를 둘러싸며 도시의 긴 겨울이 시작됐다."
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-sts-26-1988",
+    "slug": "sts-26-1988",
+    "mmdd": "09-29",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 9월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "디스커버리 STS-26 — 챌린저 이후의 귀환",
+    "one_liner": "1988년 9월 29일, 우주왕복선 디스커버리호가 STS-26 임무로 발사되어 2년 8개월 만에 우주왕복선이 다시 날았습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.61,
+      "lng": -80.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 25.5,
+      "temp_min_c": 23.1,
+      "temp_max_c": 27.5,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 22.6,
+      "station_distance_km": 7.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6100&longitude=-80.6000&start_date=1988-09-29&end_date=1988-09-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 9월 29일, 우주왕복선 디스커버리호가 플로리다 케네디 우주센터에서 STS-26 임무로 발사됐다. 1986년 챌린저호 참사 이후 2년 8개월 만의 우주왕복선 비행이었다. 임무는 지구 궤도에 통신위성을 올리는 것이었고, 4일 뒤 안전하게 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 53)에 최저 23.1°C·최고 27.5°C(일평균 25.5°C)였고, 강수량 1.8mm, 최대 풍속 22.6km/h였습니다. 1988년 9월 29일, 케네디 우주센터의 하늘을 디스커버리호가 다시 갈랐다.",
+      "significance": "챌린저 참사 이후 재개된 우주왕복선 비행으로, 미국 우주 프로그램의 복귀를 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-26 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-26"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1988",
+      "sts-26",
+      "discovery",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/STS-26_Return_to_Flight_Launch_-_GPN-2000-001870.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/STS-26_Return_to_Flight_Launch_-_GPN-2000-001870.jpg/1280px-STS-26_Return_to_Flight_Launch_-_GPN-2000-001870.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-26_Return_to_Flight_Launch_-_GPN-2000-001870.jpg",
+      "title": "File:STS-26 Return to Flight Launch - GPN-2000-001870.jpg",
+      "dateLabel": "1988-09-29 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1988년 9월 29일 케네디 우주센터 39B 발사대에서 이륙하는 우주왕복선 디스커버리 — 챌린저 참사 이후 첫 비행",
+      "verified": true
+    },
+    "whyThisDaySky": "1988년 9월 29일, 케네디 우주센터의 하늘을 디스커버리호가 2년 8개월 만에 다시 갈랐다."
+  },
+  {
+    "id": "kr-seoul-olympic-stadium-1984",
+    "slug": "seoul-olympic-stadium-1984",
+    "mmdd": "09-29",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 9월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울올림픽주경기장 준공 — 잠실 벌판의 거대한 그릇",
+    "one_liner": "1984년 9월 29일, 잠실 벌판에 서울올림픽주경기장이 문을 열며 88 서울올림픽의 무대가 마련됐습니다.",
+    "location": {
+      "name": "대한민국 서울 잠실 서울올림픽주경기장",
+      "country": "대한민국",
+      "lat": 37.5159,
+      "lng": 127.0728
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 18.7,
+      "temp_min_c": 16.1,
+      "temp_max_c": 21.9,
+      "precip_mm": 20.7,
+      "wind_kmh_max": 23.3,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5159&longitude=127.0728&start_date=1984-09-29&end_date=1984-09-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 9월 29일, 서울 송파구 잠실 벌판에 지은 서울올림픽주경기장이 준공됐다. 7만 명을 수용하는 국내 최대 규모의 경기장으로, 1986년 아시안게임과 1988년 서울올림픽의 개·폐회식이 이곳에서 열렸다. 잠실 종합운동장의 중심으로 서울 동부의 지형을 바꿨다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 잠실 서울올림픽주경기장 격자는 비(WMO 63)에 최저 16.1°C·최고 21.9°C(일평균 18.7°C)였고, 강수량 20.7mm, 최대 풍속 23.3km/h였습니다. 1984년 9월 29일, 비 내리는 잠실의 하늘 아래로 서울올림픽주경기장이 문을 열었다.",
+      "significance": "1986 아시안게임과 1988 서울올림픽의 주경기장으로, 서울의 스포츠 인프라를 대표하는 시설이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 서울올림픽주경기장 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%98%AC%EB%A6%BC%ED%94%BD%EC%A3%BC%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1984",
+      "seoul",
+      "olympic-stadium",
+      "jamsil"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Seoul_Sports_Complex.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Seoul_Sports_Complex.jpg/1280px-Seoul_Sports_Complex.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Seoul_Sports_Complex.jpg",
+      "title": "File:Seoul Sports Complex.jpg",
+      "dateLabel": "2020-06-11 (확정)",
+      "credit": "Seoul Institute / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "서울올림픽주경기장이 있는 잠실 서울종합운동장 전경 — 서울연구원, 2020년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1984년 9월 29일, 잠실의 하늘 아래로 88 서울올림픽의 무대가 문을 열었다."
+  },
+  {
+    "id": "world-hindenburg-line-1918",
+    "slug": "hindenburg-line-1918",
+    "mmdd": "09-29",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 9월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "힌덴부르크선 돌파 — 제1차 세계대전의 종막",
+    "one_liner": "1918년 9월 29일, 연합군이 독일의 최후 방어선 힌덴부르크선을 돌파해 전쟁의 끝을 재촉했습니다.",
+    "location": {
+      "name": "프랑스 북부 캉브레",
+      "country": "프랑스",
+      "lat": 49.95,
+      "lng": 3.2
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 10.2,
+      "temp_min_c": 7.2,
+      "temp_max_c": 13.2,
+      "precip_mm": 12.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1918_TMIN_2m.nc?var=tmin&latitude=49.9500&longitude=3.2000&time_start=1918-09-29T00:00:00Z&time_end=1918-09-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1918년 9월 29일, 연합군이 프랑스 북부의 힌덴부르크선을 돌파했다. 독일군의 마지막 방어선이 무너지자 독일 최고사령부는 곧 휴전 협상을 시작했다. 이 돌파는 제1차 세계대전의 사실상 종결을 앞당겼다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 북부 캉브레 격자는 최저 7.2°C·최고 13.2°C, 강수량 12.7mm의 비 날씨로 재분석됩니다. 1918년 9월 29일, 비 내리는 캉브레 앞 하늘 아래에서 힌덴부르크선이 무너졌다.",
+      "significance": "독일의 최후 방어선이 무너진 날로, 제1차 세계대전의 휴전으로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hindenburg Line (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hindenburg_Line"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "france",
+      "1918",
+      "wwi",
+      "hindenburg-line",
+      "cambrai"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/NY_National_Guard_Soldiers_broke_Hindenburg_Line_in_1918_%284781073%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/NY_National_Guard_Soldiers_broke_Hindenburg_Line_in_1918_%284781073%29.jpg/1280px-NY_National_Guard_Soldiers_broke_Hindenburg_Line_in_1918_%284781073%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NY_National_Guard_Soldiers_broke_Hindenburg_Line_in_1918_(4781073).jpg",
+      "title": "File:NY National Guard Soldiers broke Hindenburg Line in 1918 (4781073).jpg",
+      "dateLabel": "1918-09 (확정)",
+      "credit": "[null Courtesy] / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1918년 9월 힌덴부르크선 공격을 앞두고 영국제 기관총 장착 전차와 함께 훈련하는 미 뉴욕주 방위군 107연대 병사들",
+      "verified": true
+    },
+    "whyThisDaySky": "1918년 9월 29일, 캉브레의 비 내리는 하늘 아래에서 힌덴부르크선이 무너졌다."
+  }
+]

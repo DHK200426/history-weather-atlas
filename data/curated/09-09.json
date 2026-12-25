@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-vasco-da-gama-returns-1499",
+    "slug": "vasco-da-gama-returns-1499",
+    "mmdd": "09-09",
+    "year": 1499,
+    "solar_year": 1499,
+    "display_date": "1499년 9월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "바스쿠 다 가마 귀환 — 인도 항로를 연 항해",
+    "one_liner": "1499년 9월 9일, 바스쿠 다 가마의 함대가 리스본에 돌아와 아프리카를 도는 인도 항로를 열었습니다.",
+    "location": {
+      "name": "포르투갈 리스본",
+      "country": "포르투갈 왕국",
+      "lat": 38.7,
+      "lng": -9.2
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "리스본의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1499년 9월 9일 리스본의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Da Gama's first voyage (1497–1499) was the first to link Europe and Asia using an ocean route that rounded the southern tip of Africa, although he was not the first Portuguese mariner to round the Cape.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Vasco da Gama",
+      "source_url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    },
+    "editorial": {
+      "summary": "1499년 9월 9일, 바스쿠 다 가마의 함대가 리스본에 돌아왔다. 1497년 출항한 함대는 아프리카 남단 희망봉을 돌아 인도 캘리컷에 닿았고, 귀환길에 올랐다. 유럽과 아시아를 바닷길로 처음 이은 항해였다.",
+      "weather_context": "1499년 9월 9일, 리스본의 하늘 아래로 인도양을 건너온 돛배가 들어왔다.",
+      "significance": "유럽과 아시아를 바닷길로 연결한 항해로, 대항해 시대와 유럽의 동방 무역을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vasco da Gama (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "portugal",
+      "1499",
+      "vasco-da-gama",
+      "india-route",
+      "exploration"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1499년 9월 9일, 리스본의 하늘 아래로 아프리카를 돌아온 바스쿠 다 가마의 배가 들어왔다."
+  },
+  {
+    "id": "kr-joseon-government-surrender-1945",
+    "slug": "joseon-government-surrender-1945",
+    "mmdd": "09-09",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 9월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "조선총독부 항복 — 경복궁 뜰의 서명",
+    "one_liner": "1945년 9월 9일, 조선총독부가 미군에 항복 문서에 서명하며 35년 식민 통치가 끝났습니다.",
+    "location": {
+      "name": "서울 경복궁 조선총독부",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 21.8,
+      "temp_min_c": 18.8,
+      "temp_max_c": 24.8,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 14.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1945-09-09&end_date=1945-09-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 9월 9일, 아베 노부유키 조선총독이 서울의 총독부에서 하지 중장이 이끄는 미군에 항복 문서에 서명했다. 38선 이남의 일본군과 조선총독부의 통치가 공식 종료되는 순간이었다. 같은 달 미군정이 행정권을 이어받았다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 경복궁 조선총독부 격자는 이슬비(WMO 51)에 최저 18.8°C·최고 24.8°C(일평균 21.8°C)였고, 강수량 0.2mm, 최대 풍속 14.9km/h였습니다. 1945년 9월 9일, 이슬비 내리는 서울의 하늘 아래에서 조선총독부의 항복 서명이 이뤄졌다.",
+      "significance": "한반도 남부에서 35년에 걸친 일본 식민 통치의 공식 종료를 알린 날이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 조선총독부 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EC%B4%9D%EB%8F%85%EB%B6%80"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1945",
+      "surrender",
+      "seoul",
+      "colonial"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Surrender_of_Japanese_Forces_in_Southern_Korea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Surrender_of_Japanese_Forces_in_Southern_Korea.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Surrender_of_Japanese_Forces_in_Southern_Korea.jpg",
+      "title": "File:Surrender of Japanese Forces in Southern Korea.jpg",
+      "dateLabel": "1945-09-09 (확정)",
+      "credit": "USS San Francisco (CA-38) photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 9월 9일 서울 조선총독부 청사에서 열린 항복식 — 일본 국기를 내리는 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 9월 9일, 서울의 하늘 아래에서 조선총독부가 미군에 항복 서명을 했다."
+  },
+  {
+    "id": "world-salerno-landings-1943",
+    "slug": "salerno-landings-1943",
+    "mmdd": "09-09",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 9월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "살레르노 상륙 — 이탈리아 항복 다음 날의 상륙",
+    "one_liner": "1943년 9월 9일, 연합군이 이탈리아 살레르노 해안에 상륙해 독일군과 맞섰습니다.",
+    "location": {
+      "name": "이탈리아 살레르노",
+      "country": "이탈리아",
+      "lat": 40.42,
+      "lng": 15.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 23.9,
+      "temp_min_c": 20.6,
+      "temp_max_c": 27.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.1,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4200&longitude=15.0000&start_date=1943-09-09&end_date=1943-09-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 9월 9일, 이탈리아 항복이 발표된 다음 날 연합군이 살레르노 해안에 상륙했다. 아발란체 작전이라 불린 이 상륙은 독일군의 거센 반격 속에 격전으로 이어졌다. 연합군은 교두보를 지켜내며 이탈리아 중부로 진격할 발판을 만들었다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 살레르노 격자는 구름 조금(WMO 2)에 최저 20.6°C·최고 27.3°C(일평균 23.9°C)였고, 강수량 0.0mm, 최대 풍속 9.1km/h였습니다. 1943년 9월 9일, 구름 사이로 햇빛이 든 살레르노 바다에서 상륙정이 밀려왔다.",
+      "significance": "이탈리아 본토 장악의 발판이 된 상륙 작전으로, 독일군과의 격전이 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Allied invasion of Italy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Allied_invasion_of_Italy"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1943",
+      "wwii",
+      "salerno",
+      "landing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/ItalySalernoInvasion1943.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/ItalySalernoInvasion1943.jpg/1280px-ItalySalernoInvasion1943.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:ItalySalernoInvasion1943.jpg",
+      "title": "File:ItalySalernoInvasion1943.jpg",
+      "dateLabel": "1943-09 (확정)",
+      "credit": "US Navy, uploaded by Dna-webmaster / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1943년 9월 이탈리아 살레르노 상륙 작전 중 해변으로 포를 내리던 미군",
+      "verified": true
+    },
+    "whyThisDaySky": "1943년 9월 9일, 살레르노 해안의 하늘 아래에서 연합군의 두 번째 상륙이 시작됐다."
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "world-neptune-discovery-1846",
+    "slug": "neptune-discovery-1846",
+    "mmdd": "09-23",
+    "year": 1846,
+    "solar_year": 1846,
+    "display_date": "1846년 9월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "해왕성 발견 — 계산으로 먼저 찾아낸 행성",
+    "one_liner": "1846년 9월 23일 밤, 베를린 천문대가 르베리에의 계산을 따라 해왕성을 처음 관측했습니다.",
+    "location": {
+      "name": "독일 베를린 천문대",
+      "country": "프로이센",
+      "lat": 52.5,
+      "lng": 13.4
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.7,
+      "temp_min_c": 5.6,
+      "temp_max_c": 15.8,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1846_TMIN_2m.nc?var=tmin&latitude=52.5000&longitude=13.4000&time_start=1846-09-23T00:00:00Z&time_end=1846-09-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1846년 9월 23~24일 밤, 베를린 천문대의 요한 갈레가 르베리에의 계산대로 망원경을 돌려 해왕성을 찾아냈다. 천왕성 궤도의 흔들림에서 행성의 위치를 예측한 것이었다. 해왕성은 계산으로 위치를 먼저 알아내 발견한 첫 행성이다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 천문대 격자는 최저 5.6°C·최고 15.8°C, 강수량 0.5mm의 비 없음 날씨로 재분석됩니다. 1846년 9월 23일 밤, 베를린 천문대의 망원경이 구름 사이 별하늘에서 새로운 행성을 잡았다.",
+      "significance": "수학적 예측으로 발견한 첫 행성으로, 천체역학의 승리를 보여준 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Discovery of Neptune (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Discovery_of_Neptune"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "germany",
+      "1846",
+      "neptune",
+      "astronomy",
+      "discovery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg",
+      "title": "File:Deutsches Museum München - 15803973590.jpg",
+      "dateLabel": "2014-12-05 (확정)",
+      "credit": "tm-md / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1846년 베를린 천문대에서 요한 갈레가 해왕성 발견에 사용한 9인치 굴절망원경 — 뮌헨 도이체스 박물관 전시(2014년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1846년 9월 23~24일 밤, 계산으로 예측한 해왕성이 베를린의 밤하늘에 모습을 드러냈다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "kr-battle-geumsan-1592",
+    "slug": "battle-geumsan-1592",
+    "mmdd": "09-23",
+    "year": 1592,
+    "solar_year": 1592,
+    "display_date": "1592년 9월 23일 (음력 8월 18일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1592년 8월 18일을 그레고리력으로 환산한 9월 23일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "제2차 금산 전투 — 의병 700이 성을 오르다",
+    "one_liner": "1592년 9월 23일(음력 8월 18일), 조헌의 의병 700명이 금산성에 올라 일본군과 결전을 벌였습니다.",
+    "location": {
+      "name": "조선 충청도 금산",
+      "country": "조선",
+      "lat": 36.1,
+      "lng": 127.49
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "성 아래 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1592년 음력 8월 18일 금산의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "금산 전투는 임진왜란 당시 음력 7월 9일~음력 7월 10일, 음력 8월 18일 1, 2차에 걸쳐 금산에서 일본군과 조선군이 싸운 전투로 대표적인 혈전으로 꼽힌다.",
+      "hanja_seal": "戰",
+      "source_name": "위키백과 — 금산 전투",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%EC%82%B0_%EC%A0%84%ED%88%AC"
+    },
+    "editorial": {
+      "summary": "1592년 9월 23일(음력 8월 18일), 임진왜란 중 조헌이 이끄는 의병 700명이 전라도로 가는 길목인 충청도 금산에서 고바야카와 다카카게의 일본군과 싸웠다. 조헌은 전투 전 아들 조수를 보내 부식을 베어 오게 해 결사 태세를 보였다. 의병은 격렬히 싸웠으나 대부분 전사했다.",
+      "weather_context": "1592년 9월 23일, 금산성의 하늘 아래에서 조헌의 의병 700명이 최후의 결전을 벌였다.",
+      "significance": "임진왜란 의병 전투 가운데 가장 치열한 전투로, 의병의 의기를 남긴 사건이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 금산 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B8%88%EC%82%B0_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1592",
+      "imjin-war",
+      "geumsan",
+      "militia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1592년 9월 23일, 금산성의 하늘 아래에서 조헌의 의병 700명이 최후까지 싸웠다."
+  },
+  {
+    "id": "world-lake-michigan-squall-1967",
+    "slug": "lake-michigan-squall-1967",
+    "mmdd": "09-23",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 9월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미시간호 돌풍 — 낚시 축제의 배들이 뒤집히다",
+    "one_liner": "1967년 9월 23일, 미시간호를 덮친 돌풍에 낚시 보트 150척이 뒤집히며 7명이 숨졌습니다.",
+    "location": {
+      "name": "미국 일리노이주 시카고 미시간호",
+      "country": "미국",
+      "lat": 41.88,
+      "lng": -87.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
+      "temp_min_c": 10.0,
+      "temp_max_c": 19.7,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 27.1,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.8800&longitude=-87.6000&start_date=1967-09-23&end_date=1967-09-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 9월 23일, 시카고 연안 미시간호에서 열린 연어 낚시 시즌 첫날에 갑작스러운 돌풍이 몰아쳤다. 150척이 넘는 보트가 뒤집히고 7명이 숨졌다. 맑던 가을날 오후에 찾아온 돌풍이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 시카고 미시간호 격자는 이슬비(WMO 51)에 최저 10.0°C·최고 19.7°C(일평균 14.9°C)였고, 강수량 1.3mm, 최대 풍속 27.1km/h였습니다. 1967년 9월 23일, 미시간호의 하늘에서 몰아친 돌풍이 낚시 보트들을 뒤집었다.",
+      "significance": "돌풍이 배를 덮친 사고로, 미시간호 수상 안전과 기상 경보의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1967 Coho salmon fishing disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1967_Coho_salmon_fishing_disaster"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1967",
+      "squall",
+      "lake-michigan",
+      "chicago"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1967년 9월 23일, 미시간호의 하늘에서 몰아친 돌풍이 낚시 보트들을 삼켰다."
+  }
+]

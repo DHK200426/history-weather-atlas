@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-battle-ain-jalut-1260",
+    "slug": "battle-ain-jalut-1260",
+    "mmdd": "09-03",
+    "year": 1260,
+    "solar_year": 1260,
+    "display_date": "1260년 9월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "아인잘루트 전투 — 몽골의 진격을 멈춘 계곡",
+    "one_liner": "1260년 9월 3일, 맘루크 군이 갈릴리 계곡 아인잘루트에서 몽골군을 꺾고 진격을 멈춰 세웠습니다.",
+    "location": {
+      "name": "팔레스타인 갈릴리 아인잘루트",
+      "country": "맘루크 술탄국",
+      "lat": 32.5506,
+      "lng": 35.3569
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "계곡의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1260년 9월 3일 아인잘루트의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Ain Jalut was fought between the Bahri Mamluks of Egypt and the Ilkhanate on 3 September 1260 near the spring of Ain Jalut in southeastern Galilee in the Jezreel Valley.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Ain Jalut",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+    },
+    "editorial": {
+      "summary": "1260년 9월 3일, 이집트 맘루크의 쿠투즈와 바이바르스가 이끄는 군대가 갈릴리 계곡 아인잘루트 샘터에서 몽골 일한국의 군대를 격파했다. 몽골의 서진이 처음으로 결정적으로 막힌 전투였다. 맘루크는 이 승리를 발판으로 시리아로 세력을 되찾았다.",
+      "weather_context": "1260년 9월 3일, 갈릴리 계곡의 하늘 아래에서 맘루크 기병이 몽골의 진격을 꺾었다.",
+      "significance": "몽골 제국의 확장이 멈춘 전환점으로, 중동의 정치 지형이 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Ain Jalut (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "israel",
+      "1260",
+      "mongol",
+      "mamluk",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1260년 9월 3일, 아인잘루트 샘터의 하늘 아래에서 맘루크가 몽골군을 꺾었다."
+  },
+  {
+    "id": "world-operation-baytown-1943",
+    "slug": "operation-baytown-1943",
+    "mmdd": "09-03",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 9월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이탈리아 본토 상륙 — 칼라브리아 해안의 새벽",
+    "one_liner": "1943년 9월 3일, 영국 제8군이 이탈리아 칼라브리아 해안에 상륙해 본토 침공의 첫발을 내디뎠습니다.",
+    "location": {
+      "name": "이탈리아 칼라브리아 레조",
+      "country": "이탈리아",
+      "lat": 38.11,
+      "lng": 15.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.1,
+      "temp_min_c": 21.7,
+      "temp_max_c": 26.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.1,
+      "station_distance_km": 11.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 11.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.1100&longitude=15.6500&start_date=1943-09-03&end_date=1943-09-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 9월 3일, 몽고메리의 영국 제8군이 칼라브리아 레조 일대 해안에 상륙했다. 연합군의 이탈리아 본토 상륙 작전인 베이타운 작전이었다. 닷새 뒤 이탈리아의 항복이 발표되면서 독일군이 이탈리아 중부를 장악했다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 칼라브리아 레조 격자는 흐림(WMO 3)에 최저 21.7°C·최고 26.8°C(일평균 24.1°C)였고, 강수량 0.0mm, 최대 풍속 22.1km/h였습니다. 1943년 9월 3일, 흐린 하늘 아래 이탈리아 본토 해안으로 연합군이 상륙했다.",
+      "significance": "이탈리아 본토 침공의 시작으로, 추축국 이탈리아의 항복으로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Baytown (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Baytown"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1943",
+      "wwii",
+      "landing",
+      "calabria"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
+      "title": "File:Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
+      "dateLabel": "1943-09-03 (확정)",
+      "credit": "Unknown photographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1943년 9월 3일 연합군의 레조칼라브리아 상륙 직후, 이탈리아 병사들과 이야기하는 영국 공군 조종사들",
+      "verified": true
+    },
+    "whyThisDaySky": "1943년 9월 3일, 칼라브리아 해안의 흐린 하늘 아래로 연합군이 첫 발을 디뎠다."
+  },
+  {
+    "id": "world-uss-shenandoah-squall-1925",
+    "slug": "uss-shenandoah-squall-1925",
+    "mmdd": "09-03",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 9월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "USS 셰넌도어 침몰 — 돌풍선이 부순 비행선",
+    "one_liner": "1925년 9월 3일, 미 해군의 경식 비행선 USS 셰넌도어가 오하이오 상공의 돌풍선을 만나 추락했습니다.",
+    "location": {
+      "name": "미국 오하이오주 노블 카운티",
+      "country": "미국",
+      "lat": 39.8392,
+      "lng": -81.5394
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 23.7,
+      "temp_min_c": 15.7,
+      "temp_max_c": 31.7,
+      "precip_mm": 3.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=39.8392&longitude=278.4606&time_start=1925-09-03T00:00:00Z&time_end=1925-09-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 9월 3일 새벽, 미 해군의 첫 경식 비행선 USS 셰넌도어가 오하이오주 상공에서 돌풍선을 만나 두 동강이 났다. 승무원 42명 가운데 14명이 숨졌다. 이 비행선은 1923년 취역해 비행선으로는 처음 북아메리카를 횡단한 배였다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 오하이오주 노블 카운티 격자는 최저 15.7°C·최고 31.7°C, 강수량 3.5mm의 비 날씨로 재분석됩니다. 1925년 9월 3일, 오하이오 상공의 하늘에 솟은 돌풍선이 비행선을 산산조각 냈다.",
+      "significance": "미국 경식 비행선 시대의 위험을 드러낸 사고로, 비행선 운용 논의를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Shenandoah (ZR-1) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Shenandoah_(ZR-1)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1925",
+      "airship",
+      "storm",
+      "ohio"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/USS_Shenandoah%2C_a_U.S._Navy_airship%2C_in_flight._%22ZR-1%22_on_side._%289ea1a965-dc6a-411d-a82a-ea76f10bf3af%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/USS_Shenandoah%2C_a_U.S._Navy_airship%2C_in_flight._%22ZR-1%22_on_side._%289ea1a965-dc6a-411d-a82a-ea76f10bf3af%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Shenandoah,_a_U.S._Navy_airship,_in_flight._%22ZR-1%22_on_side._(9ea1a965-dc6a-411d-a82a-ea76f10bf3af).jpg",
+      "title": "File:USS Shenandoah, a U.S. Navy airship, in flight. \"ZR-1\" on side. (9ea1a965-dc6a-411d-a82a-ea76f10bf3af).jpg",
+      "dateLabel": "1923~1925년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "비행 중인 미 해군 경식 비행선 USS 셰넌도어 — 1923~1925년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1925년 9월 3일, 오하이오 상공의 돌풍선이 비행선 셰넌도어를 두 동강 냈다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 5시 무렵"
+  }
+]

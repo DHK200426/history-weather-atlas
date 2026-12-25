@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-provisional-government-integration-1919",
+    "slug": "provisional-government-integration-1919",
+    "mmdd": "09-11",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 9월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대한민국 임시정부 통합 — 상하이의 새 헌법",
+    "one_liner": "1919년 9월 11일, 국내외 임시정부들이 상하이에서 통합되어 대한민국 임시정부로 거듭났습니다.",
+    "location": {
+      "name": "중국 상하이 대한민국 임시정부",
+      "country": "중화민국",
+      "lat": 31.23,
+      "lng": 121.47
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 22.5,
+      "temp_min_c": 21.1,
+      "temp_max_c": 23.9,
+      "precip_mm": 8.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 16.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 16.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=31.2300&longitude=121.4700&time_start=1919-09-11T00:00:00Z&time_end=1919-09-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 9월 11일, 상하이를 거점으로 대한국민의회와 상해 임시정부, 한성정부 등 국내외 7개 임시정부가 통합해 대한민국 임시정부로 개편됐다. 이날 대한민국 임시헌법을 제정해 국호를 '대한민국', 체제를 '민주공화국'으로 정했다. 대통령제를 도입한 이 임시정부는 1948년까지 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 상하이 대한민국 임시정부 격자는 최저 21.1°C·최고 23.9°C, 강수량 8.6mm의 비 날씨로 재분석됩니다. 1919년 9월 11일, 비 내리는 상하이의 하늘 아래에서 임시정부가 하나로 통합됐다.",
+      "significance": "국내외로 흩어져 있던 임시정부가 통합되어 대한민국 임시헌법을 세운 날이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 대한민국 임시정부 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%9E%84%EC%8B%9C%EC%A0%95%EB%B6%80"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1919",
+      "provisional-government",
+      "shanghai",
+      "constitution"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/After_First_New-year_Commemoration_of_Provisional_Government_of_the_Republic_of_Korea_%281st_January_1920%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/After_First_New-year_Commemoration_of_Provisional_Government_of_the_Republic_of_Korea_%281st_January_1920%29.jpg/1280px-After_First_New-year_Commemoration_of_Provisional_Government_of_the_Republic_of_Korea_%281st_January_1920%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:After_First_New-year_Commemoration_of_Provisional_Government_of_the_Republic_of_Korea_(1st_January_1920).jpg",
+      "title": "File:After First New-year Commemoration of Provisional Government of the Republic of Korea (1st January 1920).jpg",
+      "dateLabel": "1920-01-01 (확정)",
+      "credit": "독립기념관 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1920년 1월 1일 대한민국 임시정부 첫 신년 축하식 뒤 기념사진 — 통합된 임시정부 요인들",
+      "verified": true
+    },
+    "whyThisDaySky": "1919년 9월 11일, 상하이의 하늘 아래에서 7개 임시정부가 하나로 합쳐졌다."
+  },
+  {
+    "id": "world-battle-stirling-bridge-1297",
+    "slug": "battle-stirling-bridge-1297",
+    "mmdd": "09-11",
+    "year": 1297,
+    "solar_year": 1297,
+    "display_date": "1297년 9월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "스털링 다리 전투 — 윌리엄 월리스의 첫 대승",
+    "one_liner": "1297년 9월 11일, 윌리엄 월리스가 스털링의 좁은 다리에서 잉글랜드군을 무찔렀습니다.",
+    "location": {
+      "name": "스코틀랜드 스털링",
+      "country": "스코틀랜드",
+      "lat": 56.13,
+      "lng": -3.935
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "강가의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1297년 9월 11일 스털링의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "On 11 September 1297, the forces of Andrew Moray and William Wallace defeated the combined English forces of John de Warenne, 6th Earl of Surrey, and Hugh de Cressingham near Stirling, on the River Forth.",
+      "hanja_seal": "橋",
+      "source_name": "Wikipedia — Battle of Stirling Bridge",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+    },
+    "editorial": {
+      "summary": "1297년 9월 11일, 윌리엄 월리스와 앤드루 모레이가 스털링의 포스강 다리에서 잉글랜드군을 격파했다. 좁은 다리를 반쯤 건넌 잉글랜드군을 덮친 전술이 통했다. 이 승리로 월리스는 스코틀랜드 독립전쟁의 지도자로 떠올랐다.",
+      "weather_context": "1297년 9월 11일, 포스강다리의 하늘 아래에서 스코틀랜드군이 잉글랜드군을 덮쳤다.",
+      "significance": "스코틀랜드 독립전쟁의 초기 대승으로, 윌리엄 월리스를 전설로 만든 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Stirling Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "scotland",
+      "1297",
+      "wallace",
+      "battle",
+      "stirling"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1297년 9월 11일, 스털링 다리의 하늘 아래에서 윌리엄 월리스가 잉글랜드군을 꺾었다."
+  },
+  {
+    "id": "world-hurricane-iniki-1992",
+    "slug": "hurricane-iniki-1992",
+    "mmdd": "09-11",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 9월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 이니키 — 카우아이섬을 덮친 4등급",
+    "one_liner": "1992년 9월 11일, 허리케인 이니키가 하와이 카우아이섬을 강타해 큰 피해를 냈습니다.",
+    "location": {
+      "name": "미국 하와이주 카우아이섬",
+      "country": "미국",
+      "lat": 22.05,
+      "lng": -159.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 18.8,
+      "temp_min_c": 17.8,
+      "temp_max_c": 19.5,
+      "precip_mm": 97.5,
+      "wind_kmh_max": 56.9,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.0500&longitude=-159.5000&start_date=1992-09-11&end_date=1992-09-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 9월 11일, 4등급 허리케인 이니키가 하와이의 카우아이섬을 덮쳤다. 상륙 직전 급격히 세력을 키운 이니키는 섬 전역에 정전과 주택 붕괴를 일으켰다. 하와이를 강타한 대표적 허리케인으로 꼽힌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 하와이주 카우아이섬 격자는 폭우(WMO 65)에 최저 17.8°C·최고 19.5°C(일평균 18.8°C)였고, 강수량 97.5mm, 최대 풍속 56.9km/h였습니다. 1992년 9월 11일, 카우아이섬의 하늘을 뒤덮은 허리케인 이니키가 폭우를 쏟았다.",
+      "significance": "하와이 카우아이섬을 강타한 대형 허리케인으로, 섬의 경제와 생활 기반에 큰 타격을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Iniki (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Iniki"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1992",
+      "hurricane",
+      "hawaii",
+      "kauai"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Iniki_1992-09-11_1931Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Iniki_1992-09-11_1931Z.jpg/1280px-Iniki_1992-09-11_1931Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Iniki_1992-09-11_1931Z.jpg",
+      "title": "File:Iniki 1992-09-11 1931Z.jpg",
+      "dateLabel": "1992-09-11 (확정)",
+      "credit": "NOAA (GOES-7), NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1992년 9월 11일 카우아이섬에 접근하는 최성기의 허리케인 이니키 — GOES-7 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1992년 9월 11일, 허리케인 이니키가 카우아이섬의 하늘과 바다를 뒤흔들었다."
+  }
+]

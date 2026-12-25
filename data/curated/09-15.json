@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-battle-britain-day-1940",
+    "slug": "battle-of-britain-day-1940",
+    "mmdd": "09-15",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 9월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영국 본토 항공전의 날 — 런던 상공의 대공전",
+    "one_liner": "1940년 9월 15일, 독일 공군이 런던에 최대 규모의 공습을 감행했지만 영국 공군이 막아냈습니다.",
+    "location": {
+      "name": "잉글랜드 런던",
+      "country": "영국",
+      "lat": 51.5,
+      "lng": -0.12
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 11.6,
+      "temp_min_c": 7.7,
+      "temp_max_c": 15.6,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 21.3,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5000&longitude=-0.1200&start_date=1940-09-15&end_date=1940-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 9월 15일, 독일 공군은 런던을 향해 전쟁 중 가장 큰 규모의 집중 공격을 퍼부었다. 약 1,500대의 항공기가 맞붙은 이날 영국 공군은 독일군에 큰 손실을 입혔다. 이날 이후 히틀러의 영국 침공 작전은 연기됐고, 9월 15일은 영국 본토 항공전의 날로 기려진다.",
+      "weather_context": "ERA5 재분석에서 이날 잉글랜드 런던 격자는 이슬비(WMO 51)에 최저 7.7°C·최고 15.6°C(일평균 11.6°C)였고, 강수량 0.2mm, 최대 풍속 21.3km/h였습니다. 1940년 9월 15일, 이슬비 내리는 런던 상공에서 약 1,500대의 항공기가 맞붙었다.",
+      "significance": "영국 본토 항공전의 전환점으로, 독일의 영국 침공 계획을 좌절시킨 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Britain Day (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Britain_Day"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "uk",
+      "1940",
+      "wwii",
+      "battle-of-britain",
+      "raf"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg",
+      "title": "File:Spitfire and He 111 during Battle of Britain 1940.jpg",
+      "dateLabel": "1940년",
+      "credit": "Australian armed forces / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 영국 본토 항공전 당시 독일 폭격기의 공격을 받는 영국 공군 스핏파이어 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 9월 15일, 런던 상공의 하늘에서 영국 공군이 독일 공군의 최대 공세를 막아냈다."
+  },
+  {
+    "id": "world-darwin-galapagos-1835",
+    "slug": "darwin-galapagos-1835",
+    "mmdd": "09-15",
+    "year": 1835,
+    "solar_year": 1835,
+    "display_date": "1835년 9월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비글호, 갈라파고스에 닿다 — 진화론의 불씨",
+    "one_liner": "1835년 9월 15일, 찰스 다윈을 태운 비글호가 갈라파고스 제도에 닿아 섬마다 다른 생물을 관찰했습니다.",
+    "location": {
+      "name": "에콰도르 갈라파고스 산크리스토발섬",
+      "country": "에콰도르",
+      "lat": -0.9,
+      "lng": -89.61
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "적도 바다의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1835년 9월 15일 갈라파고스의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The second survey expedition of HMS Beagle took place from 27 December 1831 to 2 October 1836. Robert FitzRoy ... sought a naturalist to accompany them as a supernumerary. At the age of 22, the graduate Charles Darwin ... accepted the opportunity.",
+      "hanja_seal": "島",
+      "source_name": "Wikipedia — Second voyage of HMS Beagle",
+      "source_url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+    },
+    "editorial": {
+      "summary": "1835년 9월 15일, 찰스 다윈을 태운 HMS 비글호가 갈라파고스 제도의 산크리스토발섬에 닿았다. 다윈은 섬마다 약간씩 다른 핀치새와 거북 등을 관찰하며 기록했다. 이 관찰은 훗날 자연선택에 의한 진화론을 정리하는 단초가 됐다.",
+      "weather_context": "1835년 9월 15일, 갈라파고스의 하늘 아래에 비글호의 돛이 나타났다.",
+      "significance": "다윈이 종의 변화를 고민하게 된 관찰의 현장으로, 진화론에 이르는 항해의 핵심 기착지다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Second voyage of HMS Beagle (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "ecuador",
+      "1835",
+      "darwin",
+      "galapagos",
+      "beagle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1835년 9월 15일, 갈라파고스의 하늘 아래에 다윈을 태운 비글호가 닻을 내렸다."
+  },
+  {
+    "id": "kr-battle-pyongyang-1894",
+    "slug": "battle-pyongyang-1894",
+    "mmdd": "09-15",
+    "year": 1894,
+    "solar_year": 1894,
+    "display_date": "1894년 9월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "평양 전투 — 청일전쟁의 승부를 가른 성",
+    "one_liner": "1894년 9월 15일, 일본군이 평양을 공격해 청군을 몰아내며 한반도 장악의 발판을 마련했습니다.",
+    "location": {
+      "name": "조선 평양",
+      "country": "조선",
+      "lat": 39.03,
+      "lng": 125.75
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.0,
+      "temp_min_c": 14.2,
+      "temp_max_c": 23.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 13.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 13.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1894_TMIN_2m.nc?var=tmin&latitude=39.0300&longitude=125.7500&time_start=1894-09-15T00:00:00Z&time_end=1894-09-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1894년 9월 15일, 메이지 일본군이 평양성을 공격해 청군을 물리쳤다. 청일전쟁의 두 번째 대규모 지상전으로, 청군은 압록강 너머로 후퇴했다. 이 승리로 일본군은 한반도에서의 주도권을 굳혔다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 평양 격자는 최저 14.2°C·최고 23.8°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1894년 9월 15일, 평양성의 하늘 아래에서 일본군과 청군이 격돌했다.",
+      "significance": "청일전쟁의 전환점으로, 일본의 한반도 지배가 굳어지는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Pyongyang (1894) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Pyongyang_(1894)"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1894",
+      "sino-japanese-war",
+      "pyongyang",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Great_Victory_of_Pyongyang_and_Capture_of_Chinese_Qing_Generals_by_Migita_Toshihide_1894.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Great_Victory_of_Pyongyang_and_Capture_of_Chinese_Qing_Generals_by_Migita_Toshihide_1894.jpg/1280px-Great_Victory_of_Pyongyang_and_Capture_of_Chinese_Qing_Generals_by_Migita_Toshihide_1894.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Victory_of_Pyongyang_and_Capture_of_Chinese_Qing_Generals_by_Migita_Toshihide_1894.jpg",
+      "title": "File:Great Victory of Pyongyang and Capture of Chinese Qing Generals by Migita Toshihide 1894.jpg",
+      "dateLabel": "1894년",
+      "credit": "Migita Toshihide / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1894년 평양 전투에서 청군 장수들을 사로잡는 일본군을 그린 목판화 — 미기타 도시히데, 1894년 10월(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1894년 9월 15일, 평양성의 하늘 아래에서 청일전쟁의 향방이 갈렸다."
+  }
+]

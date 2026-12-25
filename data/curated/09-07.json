@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-brazil-independence-1822",
+    "slug": "brazil-independence-1822",
+    "mmdd": "09-07",
+    "year": 1822,
+    "solar_year": 1822,
+    "display_date": "1822년 9월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브라질 독립 선언 — 이피랑가 개울가의 외침",
+    "one_liner": "1822년 9월 7일, 페드루 왕자가 상파울루 이피랑가 개울가에서 포르투갈로부터의 독립을 선언했습니다.",
+    "location": {
+      "name": "브라질 상파울루 이피랑가",
+      "country": "브라질",
+      "lat": -23.58,
+      "lng": -46.61
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "개울가의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1822년 9월 7일 이피랑가의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Officially, the date celebrated for Brazil's independence is 7 September 1822, when the event known as the Cry of Ipiranga took place on the banks of the Ipiranga brook in the city of São Paulo.",
+      "hanja_seal": "川",
+      "source_name": "Wikipedia — Independence of Brazil",
+      "source_url": "https://en.wikipedia.org/wiki/Independence_of_Brazil"
+    },
+    "editorial": {
+      "summary": "1822년 9월 7일, 포르투갈 왕세자 페드루가 상파울루의 이피랑가 개울가에서 독립을 선언했다. '독립이냐 죽음이냐'라는 말로 전해지는 이피랑가의 외침이었다. 브라질은 1825년 포르투갈의 승인을 받아 제국으로 출발했다.",
+      "weather_context": "1822년 9월 7일, 상파울루 이피랑가 개울가의 하늘 아래에서 독립이 선언됐다.",
+      "significance": "포르투갈 식민지 브라질이 독립 제국으로 출발한 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Independence of Brazil (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Independence_of_Brazil"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "brazil",
+      "1822",
+      "independence",
+      "pedro",
+      "sao-paulo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1822년 9월 7일, 이피랑가 개울가의 하늘 아래에서 브라질이 포르투갈로부터 독립을 외쳤다."
+  },
+  {
+    "id": "world-blitz-begins-1940",
+    "slug": "blitz-begins-1940",
+    "mmdd": "09-07",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 9월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "런던 대공습 개시 — 57일 밤의 시작",
+    "one_liner": "1940년 9월 7일 해질녘, 독일 공군의 폭격기가 런던 동부를 덮치며 대공습이 시작됐습니다.",
+    "location": {
+      "name": "잉글랜드 런던",
+      "country": "영국",
+      "lat": 51.51,
+      "lng": -0.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 18.4,
+      "temp_min_c": 13.2,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 20.3,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5100&longitude=-0.0900&start_date=1940-09-07&end_date=1940-09-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 9월 7일 해질녘, 300여 대의 독일 폭격기가 런던 동부의 도크랜드를 비롯한 항구를 공습했다. 이날부터 런던은 57일 중 56일 밤 동안 폭격을 받는 '블리츠'에 들어갔다. 전투기보다 폭격기를 노린 공세로 영국 본토 항공전의 국면이 바뀌었다.",
+      "weather_context": "ERA5 재분석에서 이날 잉글랜드 런던 격자는 이슬비(WMO 51)에 최저 13.2°C·최고 23.2°C(일평균 18.4°C)였고, 강수량 0.1mm, 최대 풍속 20.3km/h였습니다. 1940년 9월 7일 해질녘, 이슬비 흩날리는 런던의 하늘을 폭격기 무리가 덮쳤다.",
+      "significance": "런던 대공습의 시작으로, 제2차 세계대전 영국 전선의 민간인 피해가 커진 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Blitz (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Blitz"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "uk",
+      "1940",
+      "wwii",
+      "blitz",
+      "london"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/London_Blitz_9_September_1940.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/London_Blitz_9_September_1940.jpg/1280px-London_Blitz_9_September_1940.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:London_Blitz_9_September_1940.jpg",
+      "title": "File:London Blitz 9 September 1940.jpg",
+      "dateLabel": "1940-09-09 (확정)",
+      "credit": "H. F. Davis / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 9월 9일 런던 해링턴 스퀘어 — 대공습 초기 폭격으로 무너진 건물 옆에 기댄 버스",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 9월 7일 해질녘, 런던의 어두운 하늘을 독일 폭격기 무리가 갈랐다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 5시 무렵"
+  },
+  {
+    "id": "world-kuru-lake-disaster-1929",
+    "slug": "kuru-lake-disaster-1929",
+    "mmdd": "09-07",
+    "year": 1929,
+    "solar_year": 1929,
+    "display_date": "1929년 9월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쿠루호 침몰 — 나시예르비 호수의 돌풍",
+    "one_liner": "1929년 9월 7일, 핀란드 탐페레의 나시예르비 호수에서 증기선 쿠루호가 강풍에 뒤집혀 136명이 숨졌습니다.",
+    "location": {
+      "name": "핀란드 탐페레 나시예르비 호수",
+      "country": "핀란드",
+      "lat": 61.7,
+      "lng": 23.75
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.5,
+      "temp_min_c": 4.5,
+      "temp_max_c": 8.6,
+      "precip_mm": 11.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=61.7000&longitude=23.7500&time_start=1929-09-07T00:00:00Z&time_end=1929-09-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1929년 9월 7일, 핀란드 탐페레의 나시예르비 호수를 건너던 증기선 쿠루호가 거센 바람을 만나 뒤집혔다. 승객과 승무원 136명이 숨져 핀란드 내수면 최악의 해난이 됐다. 희생자에는 핀란드 의원도 있었다.",
+      "weather_context": "20CRv3 재분석에서 이날 핀란드 탐페레 나시예르비 호수 격자는 최저 4.5°C·최고 8.6°C, 강수량 11.3mm의 비 날씨로 재분석됩니다. 1929년 9월 7일, 나시예르비 호수의 하늘에서 몰아친 돌풍이 쿠루호를 뒤집었다.",
+      "significance": "핀란드 내수면 최악의 해난으로, 호수 여객선 안전 규정에 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS Kuru (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_Kuru"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "finland",
+      "1929",
+      "shipwreck",
+      "tampere",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kuru-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Kuru-1.jpg/1280px-Kuru-1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kuru-1.jpg",
+      "title": "File:Kuru-1.jpg",
+      "dateLabel": "2010-09-26 (확정)",
+      "credit": "Ataman62 / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1929년 9월 나시예르비 호수에서 침몰한 증기선 쿠루호의 잔해(2010년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1929년 9월 7일, 나시예르비 호수를 덮친 돌풍이 증기선 쿠루호를 뒤집었다."
+  }
+]

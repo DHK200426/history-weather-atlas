@@ -1,0 +1,198 @@
+[
+  {
+    "id": "world-fire-of-moscow-1812",
+    "slug": "fire-of-moscow-1812",
+    "mmdd": "09-14",
+    "year": 1812,
+    "solar_year": 1812,
+    "display_date": "1812년 9월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "모스크바 대화재 — 나폴레옹이 얻은 빈 도시",
+    "one_liner": "1812년 9월 14일, 나폴레옹의 군대가 모스크바에 들어선 날 도시 곳곳에 불길이 솟았습니다.",
+    "location": {
+      "name": "러시아 모스크바",
+      "country": "러시아 제국",
+      "lat": 55.75,
+      "lng": 37.62
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "불길과 연기",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1812년 9월 14일 모스크바의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "During the French occupation of Moscow, a fire persisted from 14 to 18 September 1812 and destroyed the city.",
+      "hanja_seal": "火",
+      "source_name": "Wikipedia — Fire of Moscow (1812)",
+      "source_url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)"
+    },
+    "editorial": {
+      "summary": "1812년 9월 14일, 나폴레옹의 대군이 보로디노 전투를 거쳐 모스크바에 들어섰다. 같은 날 시작된 대화재는 18일까지 이어지며 도시를 태웠다. 식량과 숙소를 잃은 프랑스군은 추위가 닥치기 전에 후퇴할 수밖에 없었다.",
+      "weather_context": "1812년 9월 14일, 모스크바의 하늘을 검은 연기와 불길이 뒤덮었다.",
+      "significance": "초토화 작전의 대표 사례로, 나폴레옹의 러시아 원정이 무너지는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fire of Moscow (1812) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "russia",
+      "1812",
+      "moscow",
+      "fire",
+      "napoleon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1812년 9월 14일, 나폴레옹이 들어선 모스크바의 하늘에 불길이 솟았다."
+  },
+  {
+    "id": "world-fort-mchenry-1814",
+    "slug": "fort-mchenry-1814",
+    "mmdd": "09-14",
+    "year": 1814,
+    "solar_year": 1814,
+    "display_date": "1814년 9월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포트 맥헨리 포격 — '별이 빛나는 깃발'의 밤",
+    "one_liner": "1814년 9월 14일 새벽, 포격이 멎은 포트 맥헨리 위로 성조기가 올라갔고 이 모습이 미국 국가의 가사가 됐습니다.",
+    "location": {
+      "name": "미국 메릴랜드주 볼티모어 포트 맥헨리",
+      "country": "미국",
+      "lat": 39.2633,
+      "lng": -76.58
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "새벽 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1814년 9월 14일 볼티모어의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "It is best known for its role in the War of 1812, when it successfully defended Baltimore Harbor from an attack by the British Royal Navy from the Chesapeake Bay on September 13–14, 1814.",
+      "hanja_seal": "旗",
+      "source_name": "Wikipedia — Fort McHenry",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_McHenry"
+    },
+    "editorial": {
+      "summary": "1814년 9월 13일, 영국 함대가 볼티모어 항의 포트 맥헨리를 25시간 동안 포격했으나 요새는 버텼다. 14일 새벽 포격이 멎자 큰 성조기가 올라갔고, 포로로 억류돼 있던 프랜시스 스콧 키가 이 장면을 보고 시를 지었다. '별이 빛나는 깃발'은 훗날 미국 국가가 됐다.",
+      "weather_context": "1814년 9월 14일 새벽, 포격이 걷힌 볼티모어 항의 하늘 위로 성조기가 올라갔다.",
+      "significance": "미국 국가의 가사가 탄생한 순간으로, 미영 전쟁의 전환점이 된 요새 방어전이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fort McHenry (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fort_McHenry"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1814",
+      "war-of-1812",
+      "baltimore",
+      "anthem"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1814년 9월 14일 새벽, 포격이 걷힌 하늘에 성조기가 떠올라 미국 국가가 태어났다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-ligo-gw150914-2015",
+    "slug": "ligo-gw150914-2015",
+    "mmdd": "09-14",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 9월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "중력파 첫 검출 — 13억 광년의 물결",
+    "one_liner": "2015년 9월 14일, LIGO 관측소가 두 블랙홀이 합쳐지며 보낸 중력파를 인류 최초로 감지했습니다.",
+    "location": {
+      "name": "미국 루이지애나주 리빙스턴 LIGO",
+      "country": "미국",
+      "lat": 30.56,
+      "lng": -90.77
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.6,
+      "temp_min_c": 14.2,
+      "temp_max_c": 28.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.4,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5600&longitude=-90.7700&start_date=2015-09-14&end_date=2015-09-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 9월 14일, 미국 워싱턴주와 루이지애나주의 LIGO 관측소가 거의 동시에 미세한 시공간의 떨림을 포착했다. 36태양질량과 29태양질량의 블랙홀이 합쳐지며 보낸 중력파였다. 이 관측은 2016년 2월 발표되어 일반상대성이론의 예측을 직접 확인했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 루이지애나주 리빙스턴 LIGO 격자는 흐림(WMO 3)에 최저 14.2°C·최고 28.5°C(일평균 21.6°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 2015년 9월 14일, 흐린 하늘 아래의 관측소가 13억 광년 너머의 시공간 물결을 받아냈다.",
+      "significance": "중력파의 첫 직접 검출로, 우주를 관측하는 새로운 창이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First observation of gravitational waves (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2015",
+      "ligo",
+      "gravitational-waves",
+      "physics"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2015년 9월 14일, 두 블랙홀이 보낸 시공간의 물결이 지구의 하늘 아래에서 처음으로 잡혔다."
+  }
+]

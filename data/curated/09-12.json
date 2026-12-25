@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-battle-vienna-1683",
+    "slug": "battle-vienna-1683",
+    "mmdd": "09-12",
+    "year": 1683,
+    "solar_year": 1683,
+    "display_date": "1683년 9월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "빈 전투 — 폴란드 날개 기병의 구원",
+    "one_liner": "1683년 9월 12일, 폴란드 왕 얀 3세 소비에스키가 이끄는 연합군이 빈을 포위한 오스만군을 꺾었습니다.",
+    "location": {
+      "name": "오스트리아 빈 카렌베르크",
+      "country": "합스부르크 오스트리아",
+      "lat": 48.235,
+      "lng": 16.335
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "언덕의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1683년 9월 12일 빈의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Vienna took place at Kahlenberg Mountain near Vienna on 12 September 1683 after the city had been besieged by the Ottoman Empire for two months.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Vienna",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+    },
+    "editorial": {
+      "summary": "1683년 9월 12일, 얀 3세 소비에스키가 이끄는 폴란드·제국 연합군이 두 달간 빈을 포위하던 오스만군을 카렌베르크에서 격파했다. 날개 달린 후사르의 돌격이 결정적이었다. 이 승리로 오스만 제국의 중부 유럽 진출이 막혔다.",
+      "weather_context": "1683년 9월 12일, 카렌베르크의 하늘 아래로 폴란드 후사르의 돌격이 이어졌다.",
+      "significance": "오스만 제국의 유럽 확장을 막아낸 전투로, 유럽 세력 지형이 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Vienna (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "austria",
+      "1683",
+      "ottoman",
+      "vienna",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1683년 9월 12일, 빈을 포위한 오스만군이 카렌베르크의 하늘 아래에서 무너졌다."
+  },
+  {
+    "id": "world-we-choose-moon-1962",
+    "slug": "we-choose-to-go-to-the-moon-1962",
+    "mmdd": "09-12",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 9월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "달로 가겠습니다 — 라이스 경기장의 선언",
+    "one_liner": "1962년 9월 12일, 케네디가 휴스턴 라이스 경기장에서 10년 안에 달에 사람을 보내겠다고 선언했습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴 라이스 경기장",
+      "country": "미국",
+      "lat": 29.72,
+      "lng": -95.4
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.9,
+      "temp_min_c": 23.7,
+      "temp_max_c": 31.6,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.7200&longitude=-95.4000&start_date=1962-09-12&end_date=1962-09-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 9월 12일, 존 F. 케네디는 휴스턴 라이스 대학 경기장에서 달 탐사 계획을 지지해 달라는 연설을 했다. '우리는 달로 가기로 택했다'는 이 연설은 아폴로 계획의 추진력을 모은 전환점이 됐다. 7년 뒤 닐 암스트롱이 달에 발을 디뎠다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 라이스 경기장 격자는 이슬비(WMO 51)에 최저 23.7°C·최고 31.6°C(일평균 27.9°C)였고, 강수량 0.2mm, 최대 풍속 9.8km/h였습니다. 1962년 9월 12일, 이슬비 내리는 휴스턴 경기장의 하늘 아래에서 달 탐사 선언이 울려 퍼졌다.",
+      "significance": "아폴로 계획을 국가적 목표로 못 박은 연설로, 1960년대 우주 경쟁을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — We choose to go to the Moon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/We_choose_to_go_to_the_Moon"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1962",
+      "kennedy",
+      "moon",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Kennedy_at_Rice_University_-_GPN-2000-001618.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Kennedy_at_Rice_University_-_GPN-2000-001618.jpg/1280px-Kennedy_at_Rice_University_-_GPN-2000-001618.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kennedy_at_Rice_University_-_GPN-2000-001618.jpg",
+      "title": "File:Kennedy at Rice University - GPN-2000-001618.jpg",
+      "dateLabel": "1962-09-12 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1962년 9월 12일 휴스턴 라이스 대학 경기장에서 달 탐사 연설을 하는 존 F. 케네디",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 9월 12일, 라이스 경기장의 하늘 아래에서 케네디가 달로 가겠다고 선언했다."
+  },
+  {
+    "id": "world-ss-central-america-1857",
+    "slug": "ss-central-america-1857",
+    "mmdd": "09-12",
+    "year": 1857,
+    "solar_year": 1857,
+    "display_date": "1857년 9월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "센트럴 아메리카호 침몰 — 금을 싣고 허리케인 속으로",
+    "one_liner": "1857년 9월 12일, 금 13.6톤을 실은 증기선 센트럴 아메리카호가 허리케인 속에서 침몰해 425명이 숨졌습니다.",
+    "location": {
+      "name": "미국 노스캐롤라이나 앞바다 케이프 해터러스",
+      "country": "미국",
+      "lat": 31.5833,
+      "lng": -77.0333
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 26.7,
+      "temp_min_c": 26.0,
+      "temp_max_c": 27.4,
+      "precip_mm": 81.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 48.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 48.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1857_TMIN_2m.nc?var=tmin&latitude=31.5833&longitude=282.9667&time_start=1857-09-12T00:00:00Z&time_end=1857-09-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1857년 9월 12일, 캘리포니아의 금 13.6톤을 싣고 뉴욕으로 가던 증기선 센트럴 아메리카호가 허리케인 속에서 침몰했다. 425명이 목숨을 잃었고, 이 해난은 은행 위기와 1857년 공황을 부채질했다. 배는 '황금의 배'로 불린다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 노스캐롤라이나 앞바다 케이프 해터러스 격자는 최저 26.0°C·최고 27.4°C, 강수량 81.5mm의 강한 비 날씨로 재분석됩니다. 1857년 9월 12일, 케이프 해터러스 앞바다의 하늘에서 허리케인이 증기선을 삼켰다.",
+      "significance": "대규모 사상자와 금화물 손실로 1857년 공황을 촉발한 해난이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS Central America (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_Central_America"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1857",
+      "shipwreck",
+      "hurricane",
+      "gold"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/SSCentralAmerica.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/SSCentralAmerica.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SSCentralAmerica.jpg",
+      "title": "File:SSCentralAmerica.jpg",
+      "dateLabel": "1857년",
+      "credit": "Frank Leslie's Illustrated Newspaper / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1857년 허리케인 속에서 침몰하는 증기선 센트럴 아메리카호 — 1857년 《프랭크 레슬리 일러스트레이티드 뉴스》 삽화",
+      "verified": true
+    },
+    "whyThisDaySky": "1857년 9월 12일, 케이프 해터러스 앞바다의 허리케인이 황금을 실은 증기선을 침몰시켰다."
+  }
+]

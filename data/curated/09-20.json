@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-hurricane-maria-2017",
+    "slug": "hurricane-maria-2017",
+    "mmdd": "09-20",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 9월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 마리아 — 푸에르토리코를 덮친 5등급",
+    "one_liner": "2017년 9월 20일, 허리케인 마리아가 푸에르토리코를 강타해 섬을 마비시키고 3천 명 가까이 숨졌습니다.",
+    "location": {
+      "name": "푸에르토리코 야부코아",
+      "country": "푸에르토리코",
+      "lat": 18.05,
+      "lng": -65.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.2,
+      "temp_min_c": 24.0,
+      "temp_max_c": 26.4,
+      "precip_mm": 249.2,
+      "wind_kmh_max": 117.8,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.0500&longitude=-65.8800&start_date=2017-09-20&end_date=2017-09-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 9월 20일, 허리케인 마리아가 푸에르토리코 남동부를 강타했다. 이틀 전 5등급으로 최성기를 맞은 마리아는 섬의 전력망과 통신을 무너뜨렸다. 이후 집계된 사망자는 약 3천 명에 달했다.",
+      "weather_context": "ERA5 재분석에서 이날 푸에르토리코 야부코아 격자는 폭우(WMO 65)에 최저 24.0°C·최고 26.4°C(일평균 25.2°C)였고, 강수량 249.2mm, 최대 풍속 117.8km/h였습니다. 2017년 9월 20일, 야부코아의 하늘을 허리케인 마리아가 덮치며 폭우를 쏟았다.",
+      "significance": "푸에르토리코 역사상 최악의 허리케인으로, 전력망 복구에 수개월이 걸렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Maria (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Maria"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "puerto-rico",
+      "2017",
+      "hurricane",
+      "caribbean",
+      "landfall"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Landslide_in_Utuado%2C_Puerto_Rico_caused_by_Hurricane_Maria_%282017%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Landslide_in_Utuado%2C_Puerto_Rico_caused_by_Hurricane_Maria_%282017%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Landslide_in_Utuado,_Puerto_Rico_caused_by_Hurricane_Maria_(2017).jpg",
+      "title": "File:Landslide in Utuado, Puerto Rico caused by Hurricane Maria (2017).jpg",
+      "dateLabel": "2017-09-21 (확정)",
+      "credit": "National Oceanic and Atmospheric Administration / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2017년 9월 21일 허리케인 마리아로 우투아도에 생긴 산사태 — NOAA 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 9월 20일, 허리케인 마리아가 푸에르토리코의 하늘과 바다를 뒤흔들었다."
+  },
+  {
+    "id": "kr-unyo-ho-incident-1875",
+    "slug": "unyo-ho-incident-1875",
+    "mmdd": "09-20",
+    "year": 1875,
+    "solar_year": 1875,
+    "display_date": "1875년 9월 20일 (음력 8월 21일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1875년 8월 21일을 그레고리력으로 환산한 9월 20일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "운요호 사건 — 강화도 앞바다의 포성이 연 문",
+    "one_liner": "1875년 9월 20일(음력 8월 21일), 일본 군함 운요호가 강화도에서 조선 수비대와 교전을 벌였습니다.",
+    "location": {
+      "name": "조선 강화도",
+      "country": "조선",
+      "lat": 37.71,
+      "lng": 126.49
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "강화도 앞바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1875년 음력 8월 21일 강화도의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "운요호 사건(雲揚號事件, 1875년 9월 20일(고종 12년, 음력 8월 21일)) 또는 강화도 사건은 통상조약 체결을 위해 일본 군함 운요호가 불법으로 강화도에 들어와 측량을 구실로 조선 수비대와 전투를 벌인 사건이다.",
+      "hanja_seal": "戰",
+      "source_name": "위키백과 — 운요호 사건",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9A%B4%EC%9A%94%ED%98%B8_%EC%82%AC%EA%B1%B4"
+    },
+    "editorial": {
+      "summary": "1875년 9월 20일(음력 8월 21일), 일본 군함 운요호가 강화도 해안에 들어와 측량을 구실로 조선 수비대를 자극했다. 양측이 포격을 주고받으며 교전이 벌어졌다. 일본은 이 사건을 구실로 이듬해 강화도 조약을 맺어 조선의 문을 열게 했다.",
+      "weather_context": "1875년 9월 20일, 강화도 앞바다의 하늘 아래로 포성이 울렸다.",
+      "significance": "일본의 조선 침투를 본격화한 사건으로, 이듬해 강화도 조약과 조선의 개항으로 이어졌다.",
+      "sources": [
+        {
+          "title": "위키백과 — 운요호 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9A%B4%EC%9A%94%ED%98%B8_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1875",
+      "unyo-ho",
+      "ganghwa",
+      "joseon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1875년 9월 20일, 강화도 앞바다의 하늘 아래에서 운요호의 포성이 울렸다."
+  },
+  {
+    "id": "world-capture-rome-1870",
+    "slug": "capture-rome-1870",
+    "mmdd": "09-20",
+    "year": 1870,
+    "solar_year": 1870,
+    "display_date": "1870년 9월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로마 점령 — 이탈리아 통일의 마지막 조각",
+    "one_liner": "1870년 9월 20일, 이탈리아군이 로마에 입성해 교황령을 끝내고 통일을 완성했습니다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "교황령",
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.0,
+      "temp_min_c": 13.8,
+      "temp_max_c": 24.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1870_TMIN_2m.nc?var=tmin&latitude=41.9000&longitude=12.5000&time_start=1870-09-20T00:00:00Z&time_end=1870-09-20T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1870년 9월 20일, 이탈리아 왕국군이 로마 성벽을 뚫고 시내에 들어왔다. 이로써 교황의 세속 통치가 천 년 넘게 이어온 교황령이 끝났다. 로마는 이듬해 이탈리아의 수도가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 이탈리아 로마 격자는 최저 13.8°C·최고 24.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1870년 9월 20일, 로마 성벽 앞 하늘에 이탈리아군의 포성이 울렸다.",
+      "significance": "이탈리아 통일(Risorgimento)의 완성과 교황령의 종결을 이룬 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Capture of Rome (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1870",
+      "rome",
+      "papal-states",
+      "unification"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Porta_Pia_il_20_settembre_1870.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Porta_Pia_il_20_settembre_1870.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porta_Pia_il_20_settembre_1870.jpg",
+      "title": "File:Porta Pia il 20 settembre 1870.jpg",
+      "dateLabel": "1870-09-20 (확정)",
+      "credit": "Giovanni Costa / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1870년 9월 20일 피아 문(Porta Pia) 돌파를 그린 조반니 코스타의 그림(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1870년 9월 20일, 로마 성벽의 하늘 아래에서 교황령의 천 년 역사가 막을 내렸다."
+  }
+]

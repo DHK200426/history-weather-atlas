@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-fall-western-rome-476",
+    "slug": "fall-western-rome-476",
+    "mmdd": "09-04",
+    "year": 476,
+    "solar_year": 476,
+    "display_date": "476년 9월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-ancient",
+    "region": "world",
+    "scope": "global",
+    "title": "서로마 제국 멸망 — 라벤나에서 폐위된 소년 황제",
+    "one_liner": "476년 9월 4일, 오도아케르가 서로마 황제 로물루스 아우구스툴루스를 폐위하며 서로마 제국이 막을 내렸습니다.",
+    "location": {
+      "name": "이탈리아 라벤나",
+      "country": "서로마 제국",
+      "lat": 44.42,
+      "lng": 12.2
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "성벽의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "476년 9월 4일 라벤나의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Romulus Augustus ... was the last Roman emperor of the West from 31 October 475 until 4 September 476.",
+      "hanja_seal": "城",
+      "source_name": "Wikipedia — Romulus Augustulus",
+      "source_url": "https://en.wikipedia.org/wiki/Romulus_Augustulus"
+    },
+    "editorial": {
+      "summary": "476년 9월 4일, 게르만 출신 장군 오도아케르가 라벤나에서 서로마의 마지막 황제 로물루스 아우구스툴루스를 폐위했다. 열 살 남짓한 소년 황제는 왕위에서 물러났고, 오도아케르는 스스로 이탈리아의 왕을 칭했다. 서로마 제국은 이로써 정치적 실체가 사라졌다.",
+      "weather_context": "476년 9월 4일, 라벤나의 하늘 아래에서 서로마 제국의 마지막 황제가 왕좌에서 내려왔다.",
+      "significance": "서로마 제국의 종결로, 고대 지중해 세계가 게르만 왕국들의 시대로 넘어가는 상징적 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Romulus Augustulus (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Romulus_Augustulus"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "italy",
+      "476",
+      "rome",
+      "fall",
+      "odoacer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "476년 9월 4일, 라벤나의 하늘 아래에서 서로마 제국의 마지막 황제가 물러났다."
+  },
+  {
+    "id": "world-leipzig-demonstrations-1989",
+    "slug": "leipzig-monday-demonstrations-1989",
+    "mmdd": "09-04",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 9월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라이프치히 월요 시위 — 촛불이 시작된 가을 저녁",
+    "one_liner": "1989년 9월 4일, 동독 라이프치히에서 월요일 저녁 시위가 시작되어 평화혁명의 불씨가 됐습니다.",
+    "location": {
+      "name": "동독 라이프치히",
+      "country": "동독",
+      "lat": 51.34,
+      "lng": 12.37
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.4,
+      "temp_min_c": 10.7,
+      "temp_max_c": 18.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.2,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3400&longitude=12.3700&start_date=1989-09-04&end_date=1989-09-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 9월 4일, 동독 라이프치히의 니콜라이 교회에서 열린 기도 모임 뒤에 수백 명이 거리로 나와 월요 시위가 시작됐다. 시민들은 촛불을 들고 자유와 개혁을 외쳤다. 이 시위는 몇 주 만에 수만 명으로 불어나 베를린 장벽 붕괴의 물꼬를 텄다.",
+      "weather_context": "ERA5 재분석에서 이날 동독 라이프치히 격자는 흐림(WMO 3)에 최저 10.7°C·최고 18.0°C(일평균 14.4°C)였고, 강수량 0.0mm, 최대 풍속 15.2km/h였습니다. 1989년 9월 4일 저녁, 흐린 라이프치히의 하늘 아래에 촛불이 모이기 시작했다.",
+      "significance": "동독 평화혁명의 출발점으로, 베를린 장벽 붕괴와 독일 통일로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Monday demonstrations in East Germany (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Monday_demonstrations_in_East_Germany"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "germany",
+      "1989",
+      "leipzig",
+      "protest",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bundesarchiv_Bild_183-1989-1023-022%2C_Leipzig%2C_Montagsdemonstration.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bundesarchiv_Bild_183-1989-1023-022%2C_Leipzig%2C_Montagsdemonstration.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1023-022,_Leipzig,_Montagsdemonstration.jpg",
+      "title": "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
+      "dateLabel": "1989-10-23 (확정)",
+      "credit": "Friedrich Gahlbeck / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1989년 10월 23일 동독 라이프치히 월요 시위 — 9월 4일 시작된 시위에 수십만 명이 모인 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 9월 4일 저녁, 라이프치히의 흐린 하늘 아래에 첫 촛불이 켜졌다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "kr-mugunghwa-3-launch-1999",
+    "slug": "mugunghwa-3-1999",
+    "mmdd": "09-04",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 9월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "무궁화 3호 발사 — 적도 우주센터의 새벽",
+    "one_liner": "1999년 9월 4일, 프랑스령 기아나 쿠루 우주센터에서 아리안 4호 로켓이 무궁화 3호를 실어 올랐습니다.",
+    "location": {
+      "name": "프랑스령 기아나 쿠루 우주센터",
+      "country": "프랑스령 기아나",
+      "lat": 5.24,
+      "lng": -52.77
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.4,
+      "temp_min_c": 24.3,
+      "temp_max_c": 29.4,
+      "precip_mm": 3.2,
+      "wind_kmh_max": 16.4,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.2400&longitude=-52.7700&start_date=1999-09-04&end_date=1999-09-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 9월 4일, 대한민국의 통신·방송위성 무궁화 3호가 프랑스령 기아나 쿠루 우주센터에서 아리안 4호 로켓에 실려 발사됐다. 수명이 끝나던 무궁화 1호를 대신해 방송과 통신 서비스를 맡았고, 동남아시아까지 서비스 범위를 넓혔다. 발사 질량 2,800kg의 대형 위성이었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스령 기아나 쿠루 우주센터 격자는 이슬비(WMO 53)에 최저 24.3°C·최고 29.4°C(일평균 26.4°C)였고, 강수량 3.2mm, 최대 풍속 16.4km/h였습니다. 1999년 9월 4일, 적도 우주센터의 하늘을 아리안 4호가 무궁화 3호를 싣고 갈랐다.",
+      "significance": "대한민국 통신·방송 위성의 세대교체를 이룬 발사로, 위성 서비스의 동남아 확대를 열었다.",
+      "sources": [
+        {
+          "title": "위키백과 — 무궁화 3호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AC%B4%EA%B6%81%ED%99%94_3%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1999",
+      "satellite",
+      "ariane",
+      "kourou"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/CSG_Ariane_4_Launch_Site.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/CSG_Ariane_4_Launch_Site.JPG/1280px-CSG_Ariane_4_Launch_Site.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CSG_Ariane_4_Launch_Site.JPG",
+      "title": "File:CSG Ariane 4 Launch Site.JPG",
+      "dateLabel": "2007-09-20 (확정)",
+      "credit": "Jef-Infojef / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "무궁화 3호를 쏘아 올린 프랑스령 기아나 쿠루의 아리안 4호 발사대(2007년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 9월 4일, 쿠루의 하늘을 뚫고 무궁화 3호가 궤도로 향했다."
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-hurricane-irma-2017",
+    "slug": "hurricane-irma-2017",
+    "mmdd": "09-10",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 9월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 어마 — 플로리다키스를 덮친 5등급",
+    "one_liner": "2017년 9월 10일, 허리케인 어마가 플로리다 쿠조키에 상륙해 미국 남동부를 강타했습니다.",
+    "location": {
+      "name": "미국 플로리다주 쿠조키",
+      "country": "미국",
+      "lat": 24.66,
+      "lng": -81.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 28.6,
+      "temp_min_c": 27.3,
+      "temp_max_c": 29.9,
+      "precip_mm": 141.2,
+      "wind_kmh_max": 128.7,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.6600&longitude=-81.5000&start_date=2017-09-10&end_date=2017-09-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 9월 10일, 허리케인 어마가 플로리다키스의 쿠조키에 상륙했다. 어마는 카리브해를 휩쓸며 파괴적인 위력을 과시했고, 이날 플로리다 전역에 정전과 홍수를 일으켰다. 미국 남동부에 큰 피해를 남기고 북상했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 쿠조키 격자는 폭우(WMO 65)에 최저 27.3°C·최고 29.9°C(일평균 28.6°C)였고, 강수량 141.2mm, 최대 풍속 128.7km/h였습니다. 2017년 9월 10일, 쿠조키의 하늘에서 쏟아진 폭우와 강풍이 섬을 뒤흔들었다.",
+      "significance": "2017년 카리브해와 미국 남동부를 강타한 대형 허리케인으로, 대규모 대피와 정전을 불렀다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Irma (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Irma"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2017",
+      "hurricane",
+      "florida",
+      "landfall"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Hurricane_Irma_2017_-_Miami_Beach_-_South_Beach_Damage_07.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hurricane_Irma_2017_-_Miami_Beach_-_South_Beach_Damage_07.jpg/1280px-Hurricane_Irma_2017_-_Miami_Beach_-_South_Beach_Damage_07.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Irma_2017_-_Miami_Beach_-_South_Beach_Damage_07.jpg",
+      "title": "File:Hurricane Irma 2017 - Miami Beach - South Beach Damage 07.jpg",
+      "dateLabel": "2017-09-11 (확정)",
+      "credit": "Daniel Di Palma / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2017년 9월 11일 허리케인 어마가 지나간 뒤 마이애미비치 해변에 쌓인 모래와 쓰러진 나무",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 9월 10일, 허리케인 어마가 플로리다키스의 하늘과 바다를 뒤흔들며 상륙했다."
+  },
+  {
+    "id": "world-battle-lake-erie-1813",
+    "slug": "battle-lake-erie-1813",
+    "mmdd": "09-10",
+    "year": 1813,
+    "solar_year": 1813,
+    "display_date": "1813년 9월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이리호 해전 — 페리가 거둔 '우리의 것'",
+    "one_liner": "1813년 9월 10일, 페리의 미 해군이 이리호에서 영국 함대를 꺾고 호수의 제해권을 잡았습니다.",
+    "location": {
+      "name": "미국 오하이오주 이리호 풋인베이",
+      "country": "미국",
+      "lat": 41.6622,
+      "lng": -82.825
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "호수의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1813년 9월 10일 이리호의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Lake Erie, also known as the Battle of Put-in-Bay, was fought on 10 September 1813, on Lake Erie off the shores of Ohio during the War of 1812.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Battle of Lake Erie",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Lake_Erie"
+    },
+    "editorial": {
+      "summary": "1813년 9월 10일, 올리버 해저드 페리가 지휘하는 미 해군 함대가 이리호 풋인베이 앞바다에서 영국 함대를 격파했다. 깃발을 높이 올린 뒤 쓴 편지의 '우리는 적을 만났고 그들은 우리 것이다'라는 문구로 유명하다. 이 승리로 미국은 호수의 제해권을 확보했다.",
+      "weather_context": "1813년 9월 10일, 이리호의 하늘 아래에서 페리의 함대가 영국 함대와 맞붙었다.",
+      "significance": "미국이 이리호의 제해권을 확보해 디트로이트와 서부 전선의 전세를 뒤집은 해전이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Lake Erie (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Lake_Erie"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "usa",
+      "1813",
+      "war-of-1812",
+      "naval",
+      "lake-erie"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1813년 9월 10일, 이리호의 하늘 아래에서 페리의 함대가 영국 함대를 꺾었다."
+  },
+  {
+    "id": "world-battle-pinkie-1547",
+    "slug": "battle-pinkie-1547",
+    "mmdd": "09-10",
+    "year": 1547,
+    "solar_year": 1547,
+    "display_date": "1547년 9월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "핑키 전투 — 스코틀랜드의 '검은 토요일'",
+    "one_liner": "1547년 9월 10일, 잉글랜드군이 머슬버러에서 스코틀랜드군을 대파한 마지막 대규모 전투입니다.",
+    "location": {
+      "name": "스코틀랜드 이스트로디언 머슬버러",
+      "country": "스코틀랜드",
+      "lat": 55.9304,
+      "lng": -3.0211
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "강가의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1547년 9월 10일 에스크강가의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Pinkie, also known as the Battle of Pinkie Cleugh, took place on 10 September 1547 on the banks of the River Esk near Musselburgh, Scotland.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Pinkie",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Pinkie"
+    },
+    "editorial": {
+      "summary": "1547년 9월 10일, 잉글랜드군이 머슬버러의 에스크강가에서 스코틀랜드군을 크게 무찔렀다. '핑키 클루 전투'로 불리며 스코틀랜드에서는 '검은 토요일'로 남았다. 이 전투는 잉글랜드와 스코틀랜드 사이의 마지막 대규모 야전이었다.",
+      "weather_context": "1547년 9월 10일, 에스크강가의 하늘 아래에서 스코틀랜드군이 무너졌다.",
+      "significance": "두 왕국 사이 마지막 대규모 야전으로, 잉글랜드의 우위를 굳힌 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Pinkie (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Pinkie"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "scotland",
+      "1547",
+      "england",
+      "battle",
+      "pinkie"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1547년 9월 10일, 에스크강의 하늘 아래에서 잉글랜드군이 스코틀랜드군을 꺾었다."
+  }
+]

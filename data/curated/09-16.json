@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-mexico-independence-1810",
+    "slug": "mexico-independence-1810",
+    "mmdd": "09-16",
+    "year": 1810,
+    "solar_year": 1810,
+    "display_date": "1810년 9월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "돌로레스의 외침 — 멕시코 독립의 종",
+    "one_liner": "1810년 9월 16일 새벽, 이달고 신부가 교회 종을 울리며 멕시코 독립 투쟁의 불을 지폈습니다.",
+    "location": {
+      "name": "멕시코 과나후아토주 돌로레스 이달고",
+      "country": "누에바에스파냐",
+      "lat": 21.16,
+      "lng": -100.93
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "새벽 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1810년 9월 16일 돌로레스의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Around 2:30 am on 16 September 1810, Hidalgo ordered the church bells to be rung and gathered his congregation.",
+      "hanja_seal": "鐘",
+      "source_name": "Wikipedia — Cry of Dolores",
+      "source_url": "https://en.wikipedia.org/wiki/Cry_of_Dolores"
+    },
+    "editorial": {
+      "summary": "1810년 9월 16일 새벽, 미겔 이달고 이 코스티야 신부가 돌로레스의 교회 종을 울리고 주민들을 모아 봉기를 호소했다. 그는 연설에서 부당한 통치에 맞서 일어나자고 외쳤다. 이 '돌로레스의 외침'이 멕시코 독립 전쟁의 시작이었다.",
+      "weather_context": "1810년 9월 16일 새벽, 돌로레스의 교회 종소리가 하늘 아래 마을을 깨웠다.",
+      "significance": "멕시코 독립 전쟁의 신호탄으로, 9월 16일은 멕시코 독립기념일이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cry of Dolores (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cry_of_Dolores"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "mexico",
+      "1810",
+      "independence",
+      "hidalgo",
+      "dolores"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1810년 9월 16일 새벽, 돌로레스의 종소리가 멕시코 독립의 시작을 알렸다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 2시 30분 무렵"
+  },
+  {
+    "id": "world-east-germany-balloon-1979",
+    "slug": "east-germany-balloon-escape-1979",
+    "mmdd": "09-16",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 9월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "동독 열기구 탈출 — 옷감으로 만든 자유행",
+    "one_liner": "1979년 9월 16일 밤, 동독의 두 가족 8명이 손수 만든 열기구를 타고 서독으로 넘어갔습니다.",
+    "location": {
+      "name": "독일 동독-서독 국경 부근",
+      "country": "동독",
+      "lat": 50.3313,
+      "lng": 11.6703
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.5,
+      "temp_min_c": 2.8,
+      "temp_max_c": 10.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.5,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.3313&longitude=11.6703&start_date=1979-09-16&end_date=1979-09-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 9월 16일 밤, 동독의 두 가족 8명이 손수 만든 열기구를 타고 국경을 넘어 서독에 내렸다. 1년 반 넘게 세 대의 열기구를 만들며 준비한 탈출이었다. 이듬해에도 비슷한 탈출이 이어져 1980년대 동독의 탈출 열풍을 키웠다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 동독-서독 국경 부근 격자는 흐림(WMO 3)에 최저 2.8°C·최고 10.3°C(일평균 6.5°C)였고, 강수량 0.0mm, 최대 풍속 13.5km/h였습니다. 1979년 9월 16일 밤, 구름 낀 하늘 아래로 손수 만든 열기구가 국경을 넘었다.",
+      "significance": "동독 주민들이 스스로 만든 탈출 수단으로 국경을 넘은 사례로, 분단의 현장을 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — East German balloon escape (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/East_German_balloon_escape"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "germany",
+      "1979",
+      "cold-war",
+      "balloon",
+      "escape"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Guenter_Wetzel%2C_Doris_Strelzyk_and_Peter_Strelzyk.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Guenter_Wetzel%2C_Doris_Strelzyk_and_Peter_Strelzyk.jpg/1280px-Guenter_Wetzel%2C_Doris_Strelzyk_and_Peter_Strelzyk.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Guenter_Wetzel,_Doris_Strelzyk_and_Peter_Strelzyk.jpg",
+      "title": "File:Guenter Wetzel, Doris Strelzyk and Peter Strelzyk.jpg",
+      "dateLabel": "1979-11-28 (확정)",
+      "credit": "Ken Hively, Los Angeles Times / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1979년 11월 28일 열기구로 동독을 탈출한 귄터 베첼(왼쪽), 도리스 슈트렐치크, 페터 슈트렐치크",
+      "verified": true
+    },
+    "whyThisDaySky": "1979년 9월 16일 밤, 옷감으로 만든 열기구가 동독의 하늘을 가로질러 자유로 향했다.",
+    "time_of_day": "night",
+    "local_time_label": "밤"
+  },
+  {
+    "id": "world-typhoon-nancy-1961",
+    "slug": "typhoon-nancy-1961",
+    "mmdd": "09-16",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 9월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제2무로토 태풍 — 오사카를 덮친 최강의 바람",
+    "one_liner": "1961년 9월 16일, 태풍 낸시(제2무로토 태풍)가 오사카에 상륙해 관측 사상 최강의 바람을 기록했습니다.",
+    "location": {
+      "name": "일본 오사카",
+      "country": "일본",
+      "lat": 34.69,
+      "lng": 135.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.2,
+      "temp_min_c": 19.6,
+      "temp_max_c": 28.5,
+      "precip_mm": 42.7,
+      "wind_kmh_max": 58.6,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6900&longitude=135.5000&start_date=1961-09-16&end_date=1961-09-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 9월 16일, 제2무로토 태풍으로 불린 태풍 낸시가 오사카에 상륙했다. 낸시는 관측 사상 가장 강한 바람을 동반한 태풍으로 기록됐고, 간사이 지역에 큰 피해를 냈다. 일본에 상륙한 태풍 가운데 가장 강력한 축에 드는 폭풍이었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 오사카 격자는 폭우(WMO 65)에 최저 19.6°C·최고 28.5°C(일평균 25.2°C)였고, 강수량 42.7mm, 최대 풍속 58.6km/h였습니다. 1961년 9월 16일, 오사카의 하늘을 태풍 낸시가 덮치며 역사적인 강풍이 불었다.",
+      "significance": "관측 사상 최강 풍속을 기록한 태풍으로, 일본의 태풍 대비를 바꾼 재해다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Nancy (1961) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Nancy_(1961)"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "japan",
+      "1961",
+      "typhoon",
+      "osaka",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Super_Typhoon_Nancy_61.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Super_Typhoon_Nancy_61.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Super_Typhoon_Nancy_61.JPG",
+      "title": "File:Super Typhoon Nancy 61.JPG",
+      "dateLabel": "1961년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 제2무로토 태풍(낸시)의 위성 사진 — 당시 기상 위성 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 9월 16일, 태풍 낸시가 오사카의 하늘에 관측 사상 최강의 바람을 불러왔다."
+  }
+]

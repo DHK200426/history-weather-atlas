@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-hma-no1-airship-1911",
+    "slug": "hma-no1-airship-1911",
+    "mmdd": "09-24",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 9월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "HMA 1호 — 첫 경식 비행선, 강풍에 꺾이다",
+    "one_liner": "1911년 9월 24일, 영국 첫 경식 비행선 HMA 1호가 첫 비행 전 강풍에 부서져 '5월의 파리'가 됐습니다.",
+    "location": {
+      "name": "잉글랜드 컴브리아주 배로인퍼니스",
+      "country": "영국",
+      "lat": 54.11,
+      "lng": -3.22
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.6,
+      "temp_min_c": 12.6,
+      "temp_max_c": 14.7,
+      "precip_mm": 1.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=54.1100&longitude=356.7800&time_start=1911-09-24T00:00:00Z&time_end=1911-09-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 9월 24일, 영국의 첫 경식 비행선 HMA 1호가 캐번디시 독 선착장에서 시운전을 위해 나오다 강풍에 두 동강 났다. 첫 비행조차 하지 못한 채 부서진 이 비행선은 '5월에 나온 파리(Mayfly)'라는 별명을 얻었다. 공식 준공도 되지 못한 비행선이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 잉글랜드 컴브리아주 배로인퍼니스 격자는 최저 12.6°C·최고 14.7°C, 강수량 1.9mm의 비 날씨로 재분석됩니다. 1911년 9월 24일, 비 내리는 배로인퍼니스의 하늘에서 강풍이 비행선을 꺾었다.",
+      "significance": "영국 경식 비행선 개발의 첫 시도가 좌절된 사건으로, 비행선 설계의 위험을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — HMA No. 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/HMA_No._1"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "uk",
+      "1911",
+      "airship",
+      "wind",
+      "barrow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/HMA_1_%22Mayfly%22_wreck_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HMA_1_%22Mayfly%22_wreck_1.jpg/1280px-HMA_1_%22Mayfly%22_wreck_1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMA_1_%22Mayfly%22_wreck_1.jpg",
+      "title": "File:HMA 1 \"Mayfly\" wreck 1.jpg",
+      "dateLabel": "1911-09-24 (확정)",
+      "credit": "Edward Sankey / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1911년 9월 24일 강풍에 부러진 영국 첫 경식 비행선 HMA 1호 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1911년 9월 24일, 배로인퍼니스의 강풍이 영국 첫 경식 비행선을 첫 비행 전에 꺾었다."
+  },
+  {
+    "id": "world-everest-southwest-face-1975",
+    "slug": "everest-southwest-face-1975",
+    "mmdd": "09-24",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 9월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에베레스트 남서벽 첫 등정 — 능선이 아닌 벽으로",
+    "one_liner": "1975년 9월 24일, 영국 브리튼 원정대가 에베레스트 남서벽을 타고 처음 정상에 올랐습니다.",
+    "location": {
+      "name": "네팔 에베레스트 남서벽",
+      "country": "네팔",
+      "lat": 27.98,
+      "lng": 86.91
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -9.3,
+      "temp_min_c": -11.4,
+      "temp_max_c": -6.7,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 6.5,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9800&longitude=86.9100&start_date=1975-09-24&end_date=1975-09-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 9월 24일, 크리스 보닝턴이 이끄는 영국 원정대의 더그 스콧과 더걸 해스턴이 에베레스트 남서벽을 타고 정상에 섰다. 에베레스트를 능선이 아닌 벽면으로 오른 첫 사례였다. 몬순이 지난 뒤의 도전이었다.",
+      "weather_context": "ERA5 재분석에서 이날 네팔 에베레스트 남서벽 격자는 눈(WMO 71)에 최저 -11.4°C·최고 -6.7°C(일평균 -9.3°C)였고, 강수량 1.4mm, 최대 풍속 6.5km/h였습니다. 1975년 9월 24일, 눈 내리는 에베레스트 남서벽의 하늘 아래에서 두 사람이 정상에 섰다.",
+      "significance": "에베레스트 등반의 새 역사를 쓴 첫 벽면 등정으로, 현대 알파인 등반의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1975 British Mount Everest Southwest Face expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1975_British_Mount_Everest_Southwest_Face_expedition"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "nepal",
+      "1975",
+      "everest",
+      "climbing",
+      "expedition"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mount_Everest_Southwest_Face%2C_November_2012.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mount_Everest_Southwest_Face%2C_November_2012.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Everest_Southwest_Face,_November_2012.jpg",
+      "title": "File:Mount Everest Southwest Face, November 2012.jpg",
+      "dateLabel": "2012-11-05 (확정)",
+      "credit": "Rdevany / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "남서벽이 보이는 에베레스트 — 네팔 고쿄리에서 2012년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1975년 9월 24일, 눈 내리는 에베레스트 남서벽의 하늘 아래에서 첫 벽면 등정이 이뤄졌다."
+  },
+  {
+    "id": "world-hurricane-rita-2005",
+    "slug": "hurricane-rita-2005",
+    "mmdd": "09-24",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 9월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 리타 — 걸프만을 뒤덮은 5등급",
+    "one_liner": "2005년 9월 24일, 허리케인 리타가 텍사스와 루이지애나 국경 부근에 상륙해 해안을 삼켰습니다.",
+    "location": {
+      "name": "미국 텍사스·루이지애나주 경계 사빈패스",
+      "country": "미국",
+      "lat": 29.73,
+      "lng": -93.87
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 27.0,
+      "temp_min_c": 25.2,
+      "temp_max_c": 29.4,
+      "precip_mm": 125.2,
+      "wind_kmh_max": 103.7,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.7300&longitude=-93.8700&start_date=2005-09-24&end_date=2005-09-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 9월 24일, 허리케인 리타가 텍사스와 루이지애나 해안에 상륙했다. 리타는 며칠 전 허리케인 카트리나로 초토화된 뉴올리언스를 향해 북상하며 대규모 대피를 불렀다. 상륙 후 쇠약해졌지만 해안 마을에 큰 침수 피해를 남겼다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스·루이지애나주 경계 사빈패스 격자는 폭우(WMO 65)에 최저 25.2°C·최고 29.4°C(일평균 27.0°C)였고, 강수량 125.2mm, 최대 풍속 103.7km/h였습니다. 2005년 9월 24일, 사빈패스의 하늘에서 쏟아진 폭우와 해일이 해안을 덮쳤다.",
+      "significance": "카트리나 직후 같은 해 걸프만을 강타한 대형 허리케인으로, 대피와 재난 대비가 시험대에 올랐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Rita (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Rita"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2005",
+      "hurricane",
+      "texas",
+      "louisiana"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Rita_2005-09-22_1655Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Rita_2005-09-22_1655Z.jpg/1280px-Rita_2005-09-22_1655Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rita_2005-09-22_1655Z.jpg",
+      "title": "File:Rita 2005-09-22 1655Z.jpg",
+      "dateLabel": "2005-09-22 (확정)",
+      "credit": "NASA image courtesy of Jeff Schmaltz, MODIS Rapid Response Team at NASA GSFC. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2005년 9월 22일 5등급으로 최성기인 허리케인 리타 — MODIS 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 9월 24일, 허리케인 리타가 사빈패스의 하늘과 바다를 뒤흔들며 상륙했다."
+  }
+]

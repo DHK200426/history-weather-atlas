@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-new-england-hurricane-1938",
+    "slug": "new-england-hurricane-1938",
+    "mmdd": "09-21",
+    "year": 1938,
+    "solar_year": 1938,
+    "display_date": "1938년 9월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1938년 뉴잉글랜드 허리케인 — 롱아일랜드를 덮친 폭풍",
+    "one_liner": "1938년 9월 21일, 허리케인이 롱아일랜드와 뉴잉글랜드를 강타해 600명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 뉴욕주 롱아일랜드",
+      "country": "미국",
+      "lat": 40.75,
+      "lng": -72.95
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 17.9,
+      "temp_min_c": 13.0,
+      "temp_max_c": 22.7,
+      "precip_mm": 67.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1938_TMIN_2m.nc?var=tmin&latitude=40.7500&longitude=287.0500&time_start=1938-09-21T00:00:00Z&time_end=1938-09-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1938년 9월 21일, 3등급 허리케인이 롱아일랜드에 상륙해 뉴잉글랜드 전역을 휩쓸었다. 예고 없이 빠르게 북상한 이 폭풍은 682명을 숨지게 하고 5만 7천여 채의 집을 무너뜨렸다. '롱아일랜드 익스프레스'로 불린 이 허리케인은 뉴잉글랜드 최악의 자연재해로 남았다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕주 롱아일랜드 격자는 최저 13.0°C·최고 22.7°C, 강수량 67.1mm의 강한 비 날씨로 재분석됩니다. 1938년 9월 21일, 롱아일랜드의 하늘을 허리케인이 덮치며 폭우와 해일이 몰아쳤다.",
+      "significance": "뉴잉글랜드 역사상 최악의 허리케인으로, 미국의 기상 예보와 재난 대응 체계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1938 New England hurricane (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1938_New_England_hurricane"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1938",
+      "hurricane",
+      "long-island",
+      "new-england"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1938년 9월 21일, 롱아일랜드의 하늘을 덮친 허리케인이 뉴잉글랜드를 휩쓸었다."
+  },
+  {
+    "id": "world-b29-first-flight-1942",
+    "slug": "b29-first-flight-1942",
+    "mmdd": "09-21",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 9월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "B-29 초도비행 — 에버렛의 거대한 폭격기",
+    "one_liner": "1942년 9월 21일, 보잉 B-29 슈퍼포트리스가 시애틀에서 첫 비행을 마쳤습니다.",
+    "location": {
+      "name": "미국 워싱턴주 시애틀 보잉 필드",
+      "country": "미국",
+      "lat": 47.53,
+      "lng": -122.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.8,
+      "temp_min_c": 12.1,
+      "temp_max_c": 24.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5300&longitude=-122.3000&start_date=1942-09-21&end_date=1942-09-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 9월 21일, 보잉이 개발한 B-29 슈퍼포트리스 초호기가 시애틀 보잉 필드에서 첫 비행을 했다. 4발 프로펠러의 이 폭격기는 압축식 캐빈과 먼 항속거리를 갖춰 태평양 전선에서 활약했다. 전쟁 뒤에는 여객기로도 쓰였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 시애틀 보잉 필드 격자는 흐림(WMO 3)에 최저 12.1°C·최고 24.7°C(일평균 17.8°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1942년 9월 21일, 흐린 시애틀의 하늘을 신형 폭격기 B-29가 처음 갈랐다.",
+      "significance": "제2차 세계대전 태평양 전선의 주력 폭격기로, 전후 대형 항공기 개발에 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boeing B-29 Superfortress (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1942",
+      "b29",
+      "aviation",
+      "boeing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/B29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/B29.jpg/1280px-B29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:B29.jpg",
+      "title": "File:B29.jpg",
+      "dateLabel": "1940년대 (추정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년대 하늘을 나는 미 육군항공대 B-29 슈퍼포트리스 — 위티타 공장에서 갓 만들어진 기체",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 9월 21일, 시애틀의 하늘을 갈라 B-29 슈퍼포트리스가 처음 날았다."
+  },
+  {
+    "id": "world-armenia-independence-referendum-1991",
+    "slug": "armenia-independence-referendum-1991",
+    "mmdd": "09-21",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 9월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아르메니아 독립 국민투표 — 소련 붕괴의 종소리",
+    "one_liner": "1991년 9월 21일, 아르메니아가 독립 국민투표를 치러 99%의 찬성으로 소련에서의 독립을 확인했습니다.",
+    "location": {
+      "name": "아르메니아 예레반",
+      "country": "아르메니아",
+      "lat": 40.18,
+      "lng": 44.51
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 17.4,
+      "temp_min_c": 13.5,
+      "temp_max_c": 21.0,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 8.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1800&longitude=44.5100&start_date=1991-09-21&end_date=1991-09-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 9월 21일, 아르메니아 전역에서 소련으로부터의 독립을 묻는 국민투표가 치러졌다. 유권자의 99%가 찬성했고, 아르메니아 의회는 곧 독립을 선언했다. 1991년 말 소련이 해체되며 아르메니아는 독립국이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 아르메니아 예레반 격자는 이슬비(WMO 53)에 최저 13.5°C·최고 21.0°C(일평균 17.4°C)였고, 강수량 1.3mm, 최대 풍속 13.0km/h였습니다. 1991년 9월 21일, 이슬비 내리는 예레반의 하늘 아래에서 독립 투표가 이뤄졌다.",
+      "significance": "소련 해체기의 독립 열기를 보여주는 국민투표로, 아르메니아 독립국의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1991 Armenian independence referendum (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1991_Armenian_independence_referendum"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "armenia",
+      "1991",
+      "independence",
+      "referendum",
+      "ussr"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Armenia_Independence_Referendum%2C_1991.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Armenia_Independence_Referendum%2C_1991.jpg/1280px-Armenia_Independence_Referendum%2C_1991.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Armenia_Independence_Referendum,_1991.jpg",
+      "title": "File:Armenia Independence Referendum, 1991.jpg",
+      "dateLabel": "1991-09-21 (확정)",
+      "credit": "Armenian Museum of Photo and Video Materials / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1991년 9월 21일 아르메니아 독립 국민투표 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1991년 9월 21일, 예레반의 하늘 아래에서 99%의 찬성표가 소련으로부터의 독립을 확인했다."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-galveston-hurricane-1900",
+    "slug": "galveston-hurricane-1900",
+    "mmdd": "09-08",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 9월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갤버스턴 허리케인 — 미국 최악의 자연재해",
+    "one_liner": "1900년 9월 8일, 허리케인이 텍사스 갤버스턴을 덮쳐 8천 명 안팎이 목숨을 잃었습니다.",
+    "location": {
+      "name": "미국 텍사스주 갤버스턴",
+      "country": "미국",
+      "lat": 29.3,
+      "lng": -94.8
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 28.5,
+      "temp_min_c": 26.0,
+      "temp_max_c": 31.0,
+      "precip_mm": 93.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=29.3000&longitude=265.2000&time_start=1900-09-08T00:00:00Z&time_end=1900-09-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 9월 8일, 허리케인이 텍사스주 갤버스턴섬을 덮쳤다. 폭풍 해일이 해발 2.4m 남짓인 섬마을을 삼키며 6천~1만 2천 명, 공식 집계로는 약 8천 명이 숨졌다. 미국 역사상 최악의 자연재해로 꼽힌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 텍사스주 갤버스턴 격자는 최저 26.0°C·최고 31.0°C, 강수량 93.7mm의 강한 비 날씨로 재분석됩니다. 1900년 9월 8일, 갤버스턴의 하늘에서 쏟아진 폭우와 해일이 섬을 삼켰다.",
+      "significance": "미국 역사상 가장 많은 인명을 앗아간 자연재해로, 방재와 기상 예보 체계의 중요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1900 Galveston hurricane (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1900",
+      "hurricane",
+      "texas",
+      "galveston"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lucas_Terrace%2C_50_deaths%2C_Galveston_hurricane%2C_1900.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lucas_Terrace%2C_50_deaths%2C_Galveston_hurricane%2C_1900.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Terrace,_50_deaths,_Galveston_hurricane,_1900.jpg",
+      "title": "File:Lucas Terrace, 50 deaths, Galveston hurricane, 1900.jpg",
+      "dateLabel": "1900년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1900년 갤버스턴 허리케인으로 무너진 루커스 테라스 — 이 건물에서만 50명이 숨졌다",
+      "verified": true
+    },
+    "whyThisDaySky": "1900년 9월 8일, 허리케인이 갤버스턴의 하늘과 바다를 들이받아 섬을 삼켰다."
+  },
+  {
+    "id": "world-michelangelo-david-1504",
+    "slug": "michelangelo-david-1504",
+    "mmdd": "09-08",
+    "year": 1504,
+    "solar_year": 1504,
+    "display_date": "1504년 9월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "다비드상 공개 — 피렌체 광장의 대리석 거인",
+    "one_liner": "1504년 9월 8일, 미켈란젤로의 다비드상이 피렌체 시뇨리아 광장의 하늘 아래 모습을 드러냈습니다.",
+    "location": {
+      "name": "이탈리아 피렌체 시뇨리아 광장",
+      "country": "피렌체 공화국",
+      "lat": 43.7767,
+      "lng": 11.2594
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "광장의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1504년 9월 8일 피렌체의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "David was originally commissioned as one of a series of statues of twelve prophets to be positioned along the roofline of the east end of Florence Cathedral, but was instead placed in the public square in front of the Piazza della Signoria, the seat of civic government in Florence, where it was unveiled.",
+      "hanja_seal": "石",
+      "source_name": "Wikipedia — David (Michelangelo)",
+      "source_url": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+    },
+    "editorial": {
+      "summary": "1504년 9월 8일, 미켈란젤로가 3년여에 걸쳐 깎은 대리석 조각 다비드상이 피렌체 시뇨리아 광장 앞에 세워졌다. 높이 5.17m의 이 상은 고대 이후 처음 만들어진 거대한 나체 조각이었다. 원래 두오모 성당 지붕을 장식할 예정이었으나 시민 광장에 자리를 잡았다.",
+      "weather_context": "1504년 9월 8일, 피렌체 시뇨리아 광장의 하늘 아래로 거대한 대리석 다비드상이 모습을 드러냈다.",
+      "significance": "르네상스 조각의 걸작이자 피렌체 공화국의 상징으로, 공개된 날부터 도시의 광장을 지켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — David (Michelangelo) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "italy",
+      "1504",
+      "michelangelo",
+      "sculpture",
+      "florence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1504년 9월 8일, 피렌체 광장의 하늘 아래로 미켈란젤로의 다비드가 서기 시작했다."
+  },
+  {
+    "id": "kr-us-troops-incheon-1945",
+    "slug": "us-troops-incheon-1945",
+    "mmdd": "09-08",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 9월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "미군 인천 상륙 — 38선 이남 군정의 시작",
+    "one_liner": "1945년 9월 8일, 미 제24군단이 인천에 상륙해 서울로 들어가며 남한 군정이 시작됐습니다.",
+    "location": {
+      "name": "대한민국 인천",
+      "country": "대한민국",
+      "lat": 37.47,
+      "lng": 126.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 23.8,
+      "temp_min_c": 22.3,
+      "temp_max_c": 25.7,
+      "precip_mm": 4.7,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4700&longitude=126.6200&start_date=1945-09-08&end_date=1945-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 9월 8일, 존 하지 중장이 이끄는 미 제24군단이 인천에 상륙했다. 이튿날 서울에 들어간 미군은 조선총독부로부터 행정권을 넘겨받아 38선 이남에 군정을 세웠다. 남북 분단이 제도화되는 출발점이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 인천 격자는 이슬비(WMO 55)에 최저 22.3°C·최고 25.7°C(일평균 23.8°C)였고, 강수량 4.7mm, 최대 풍속 18.4km/h였습니다. 1945년 9월 8일, 이슬비 내리는 인천항의 하늘 아래로 미군이 상륙했다.",
+      "significance": "38선 이남의 미군정이 시작된 날로, 남북 분단의 제도화가 본격화했다.",
+      "sources": [
+        {
+          "title": "위키백과 — 재조선 미국 육군사령부 군정청 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%AC%EC%A1%B0%EC%84%A0_%EB%AF%B8%EA%B5%AD_%EC%9C%A1%EA%B5%B0%EC%82%AC%EB%A0%B9%EB%B6%80_%EA%B5%B0%EC%A0%95%EC%B2%AD"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1945",
+      "incheon",
+      "us-army",
+      "division"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Incheon_1945.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Incheon_1945.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Incheon_1945.jpg",
+      "title": "File:Incheon 1945.jpg",
+      "dateLabel": "1945-09-08 (확정)",
+      "credit": "Official U.S. Navy Photograph, / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 9월 8일 미 항공모함 인트레피드호 함재기에서 내려다본 인천항 — 연합군이 상륙하는 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 9월 8일, 인천항의 하늘 아래로 미 제24군단이 상륙해 남한 군정이 시작됐다."
+  }
+]

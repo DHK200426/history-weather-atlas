@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-hong-kong-typhoon-1906",
+    "slug": "hong-kong-typhoon-1906",
+    "mmdd": "09-18",
+    "year": 1906,
+    "solar_year": 1906,
+    "display_date": "1906년 9월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1906년 홍콩 태풍 — 하루 만에 1만 5천 명",
+    "one_liner": "1906년 9월 18일, 대형 태풍이 홍콩을 강타해 배들이 부서지고 약 1만 5천 명이 숨졌습니다.",
+    "location": {
+      "name": "홍콩 빅토리아항",
+      "country": "영국령 홍콩",
+      "lat": 22.28,
+      "lng": 114.16
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 27.2,
+      "temp_min_c": 26.8,
+      "temp_max_c": 27.7,
+      "precip_mm": 34.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1906_TMIN_2m.nc?var=tmin&latitude=22.2800&longitude=114.1600&time_start=1906-09-18T00:00:00Z&time_end=1906-09-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1906년 9월 18일, 대형 태풍이 홍콩을 덮쳐 빅토리아항의 선박들이 대거 침몰·파손됐다. 피해액은 100만 파운드를 넘었고, 약 1만 5천 명이 목숨을 잃은 것으로 추정된다. 영국령 홍콩의 항만과 무역을 마비시킨 재해였다.",
+      "weather_context": "20CRv3 재분석에서 이날 홍콩 빅토리아항 격자는 최저 26.8°C·최고 27.7°C, 강수량 34.2mm의 강한 비 날씨로 재분석됩니다. 1906년 9월 18일, 홍콩의 하늘을 덮친 태풍이 빅토리아항의 배들을 삼켰다.",
+      "significance": "홍콩 역사상 가장 많은 인명을 앗아간 태풍으로, 항만과 무역에 막대한 타격을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1906 Hong Kong typhoon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1906_Hong_Kong_typhoon"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "hong-kong",
+      "1906",
+      "typhoon",
+      "disaster",
+      "victoria-harbour"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/1906_Hong_Kong_typhoon_damage.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/1906_Hong_Kong_typhoon_damage.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1906_Hong_Kong_typhoon_damage.jpg",
+      "title": "File:1906 Hong Kong typhoon damage.jpg",
+      "dateLabel": "1906년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1906년 9월 18일 태풍이 지나간 뒤의 홍콩 피해 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1906년 9월 18일, 태풍이 홍콩의 하늘을 뒤덮고 빅토리아항을 휩쓸었다."
+  },
+  {
+    "id": "world-chile-independence-1810",
+    "slug": "chile-independence-1810",
+    "mmdd": "09-18",
+    "year": 1810,
+    "solar_year": 1810,
+    "display_date": "1810년 9월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "산티아고의 첫 정부 위원회 — 칠레 독립의 첫걸음",
+    "one_liner": "1810년 9월 18일, 산티아고의 양반들이 최초의 자치 정부 위원회를 세워 칠레 독립의 길을 열었습니다.",
+    "location": {
+      "name": "칠레 산티아고",
+      "country": "칠레",
+      "lat": -33.45,
+      "lng": -70.67
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "안데스의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1810년 9월 18일 산티아고의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The First Government Junta of Chile ... was the organization established to rule post-colonial Chile following the deposition and imprisonment of King Ferdinand VII of Spain by Napoleon Bonaparte.",
+      "hanja_seal": "國",
+      "source_name": "Wikipedia — Government Junta of Chile (1810)",
+      "source_url": "https://en.wikipedia.org/wiki/Government_Junta_of_Chile_(1810)"
+    },
+    "editorial": {
+      "summary": "1810년 9월 18일, 산티아고 시민들이 페르난도 7세의 이름으로 나라를 다스릴 첫 정부 위원회를 구성했다. 스페인 본토가 나폴레옹에게 점령된 틈에 자치를 시작한 것이었다. 이날은 칠레의 독립기념일이 됐다.",
+      "weather_context": "1810년 9월 18일, 산티아고의 하늘 아래에서 칠레 최초의 자치 정부가 출범했다.",
+      "significance": "칠레 독립 전쟁의 출발점으로, 9월 18일은 칠레 국경일이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Government Junta of Chile (1810) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Government_Junta_of_Chile_(1810)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "chile",
+      "1810",
+      "independence",
+      "junta",
+      "santiago"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1810년 9월 18일, 산티아고의 하늘 아래에서 칠레가 스스로를 다스리기 시작했다."
+  },
+  {
+    "id": "world-saffron-revolution-2007",
+    "slug": "saffron-revolution-2007",
+    "mmdd": "09-18",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 9월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "샤프란 혁명 — 미얀마 승려들의 가을 행진",
+    "one_liner": "2007년 9월 18일, 미얀마의 승려들이 반정부 시위에 합류하며 '샤프란 혁명'이 번졌습니다.",
+    "location": {
+      "name": "미얀마 양곤",
+      "country": "미얀마",
+      "lat": 16.78,
+      "lng": 96.16
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.0,
+      "temp_min_c": 24.7,
+      "temp_max_c": 28.2,
+      "precip_mm": 15.9,
+      "wind_kmh_max": 11.2,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7800&longitude=96.1600&start_date=2007-09-18&end_date=2007-09-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 9월 18일, 미얀마 양곤에서 승려들이 연료 가격 인상에 항의하는 시위에 합류했다. 승려들이 입은 샤프란 색 가사의 이름을 따 이 시위는 '샤프란 혁명'으로 불렸다. 시위는 수십만 명으로 늘었지만 같은 달 말 군부의 진압으로 멈췄다.",
+      "weather_context": "ERA5 재분석에서 이날 미얀마 양곤 격자는 비(WMO 63)에 최저 24.7°C·최고 28.2°C(일평균 26.0°C)였고, 강수량 15.9mm, 최대 풍속 11.2km/h였습니다. 2007년 9월 18일, 비 내리는 양곤의 거리로 샤프란 가사를 입은 승려들이 행진했다.",
+      "significance": "미얀마 군부 독재에 맞선 평화적 시위로, 국제사회의 미얀마 민주화 논의를 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Saffron Revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Saffron_Revolution"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "myanmar",
+      "2007",
+      "protest",
+      "monks",
+      "yangon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2007_Myanmar_protests_7.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/2007_Myanmar_protests_7.jpg/1280px-2007_Myanmar_protests_7.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2007_Myanmar_protests_7.jpg",
+      "title": "File:2007 Myanmar protests 7.jpg",
+      "dateLabel": "2007-09-24 (확정)",
+      "credit": "racoles / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2007년 9월 24일 양곤 슈웨다곤 사원 부근을 행진하는 미얀마 승려들 — 샤프란 혁명 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 9월 18일, 양곤의 비 내리는 거리를 스님들의 샤프란 행진이 채웠다."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-urisat-2-1993",
+    "slug": "urisat-2-1993",
+    "mmdd": "09-26",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 9월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "우리별 2호 발사 — 카이스트가 만든 두 번째 위성",
+    "one_liner": "1993년 9월 26일, 대한민국이 독자 제작한 우리별 2호가 프랑스령 기아나에서 발사됐습니다.",
+    "location": {
+      "name": "프랑스령 기아나 쿠루 우주센터",
+      "country": "프랑스령 기아나",
+      "lat": 5.24,
+      "lng": -52.77
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 26.3,
+      "temp_min_c": 24.5,
+      "temp_max_c": 29.4,
+      "precip_mm": 2.3,
+      "wind_kmh_max": 19.7,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.2400&longitude=-52.7700&start_date=1993-09-26&end_date=1993-09-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 9월 26일, 한국과학기술원(KAIST) 인공위성연구센터가 만든 우리별 2호가 프랑스령 기아나 쿠루 우주센터에서 아리안 로켓으로 발사됐다. 영국에서 제작된 우리별 1호와 달리 국내에서 설계·제작한 두 번째 인공위성이었다. 지구관측과 우주플라즈마 측정 임무를 수행했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스령 기아나 쿠루 우주센터 격자는 비(WMO 61)에 최저 24.5°C·최고 29.4°C(일평균 26.3°C)였고, 강수량 2.3mm, 최대 풍속 19.7km/h였습니다. 1993년 9월 26일, 비 내리는 쿠루의 하늘을 아리안 로켓이 우리별 2호를 싣고 올랐다.",
+      "significance": "국내에서 제작한 인공위성으로, 한국의 위성 개발 역량을 쌓은 발사다.",
+      "sources": [
+        {
+          "title": "위키백과 — 우리별 2호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A6%AC%EB%B3%84_2%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1993",
+      "satellite",
+      "kaist",
+      "kourou"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ariane42P_rocket.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ariane42P_rocket.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ariane42P_rocket.png",
+      "title": "File:Ariane42P rocket.png",
+      "dateLabel": "1992-08-10 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1992년 8월 10일 쿠루에서 발사되는 아리안 42P 로켓 — 우리별 2호를 쏘아 올린 아리안 4호 계열 로켓(NASA)",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 9월 26일, 쿠루의 하늘을 뚫고 우리별 2호가 궤도로 올랐다."
+  },
+  {
+    "id": "world-typhoon-vera-1959",
+    "slug": "typhoon-vera-1959",
+    "mmdd": "09-26",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 9월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이세완 태풍 — 일본을 덮친 사상 최악의 태풍",
+    "one_liner": "1959년 9월 26일, 태풍 베라(이세완 태풍)가 이세만에 상륙해 4,500명 넘게 숨졌습니다.",
+    "location": {
+      "name": "일본 아이치현 이세만",
+      "country": "일본",
+      "lat": 35.18,
+      "lng": 136.9
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.8,
+      "temp_min_c": 21.5,
+      "temp_max_c": 29.1,
+      "precip_mm": 96.2,
+      "wind_kmh_max": 96.5,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1800&longitude=136.9000&start_date=1959-09-26&end_date=1959-09-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 9월 26일, 태풍 베라가 이세만 일대에 상륙했다. '이세완 태풍'으로 불린 이 태풍은 일본에 상륙한 태풍 가운데 가장 강하고 인명 피해가 큰 태풍으로 기록됐다. 4,500명이 넘게 숨지고 160만 명이 집을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 아이치현 이세만 격자는 폭우(WMO 65)에 최저 21.5°C·최고 29.1°C(일평균 24.8°C)였고, 강수량 96.2mm, 최대 풍속 96.5km/h였습니다. 1959년 9월 26일, 이세만의 하늘을 태풍 베라가 덮치며 해일을 밀어 올렸다.",
+      "significance": "일본 방재 역사를 바꾼 초대형 태풍으로, 이세완 태풍으로 불린다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Vera (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Vera"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "japan",
+      "1959",
+      "typhoon",
+      "ise-bay",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/1959_Typhoon_Vera_flood_02.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/1959_Typhoon_Vera_flood_02.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1959_Typhoon_Vera_flood_02.jpg",
+      "title": "File:1959 Typhoon Vera flood 02.jpg",
+      "dateLabel": "1959-09 (확정)",
+      "credit": "陸上自衛隊第１０師団 / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1959년 9월 이세완 태풍으로 물에 잠긴 거리 — 육상자위대 제10사단 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1959년 9월 26일, 태풍 베라가 이세만의 하늘을 덮치며 일본을 삼켰다."
+  },
+  {
+    "id": "world-drake-circumnavigation-1580",
+    "slug": "drake-circumnavigation-1580",
+    "mmdd": "09-26",
+    "year": 1580,
+    "solar_year": 1580,
+    "display_date": "1580년 9월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "드레이크 귀환 — 세계 일주를 마친 골든 힌드호",
+    "one_liner": "1580년 9월 26일, 프랜시스 드레이크가 골든 힌드호를 타고 플리머스에 돌아와 세계 일주를 마쳤습니다.",
+    "location": {
+      "name": "잉글랜드 플리머스",
+      "country": "잉글랜드 왕국",
+      "lat": 50.37,
+      "lng": -4.14
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "항구의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1580년 9월 26일 플리머스의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "He arrived back in England on 26 September 1580.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Francis Drake",
+      "source_url": "https://en.wikipedia.org/wiki/Francis_Drake"
+    },
+    "editorial": {
+      "summary": "1580년 9월 26일, 프랜시스 드레이크가 골든 힌드호를 몰고 플리머스에 돌아왔다. 1577년 출항한 항해는 마젤란에 이어 두 번째, 잉글랜드인으로는 첫 세계 일주였다. 드레이크는 스페인 선박과 식민지를 습격하며 막대한 전리품을 싣고 돌아왔다.",
+      "weather_context": "1580년 9월 26일, 플리머스 항의 가을 하늘 아래로 세 해를 항해한 골든 힌드호가 들어왔다.",
+      "significance": "영국인 최초의 세계 일주로, 영국의 해상 진출과 스페인 견제의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Francis Drake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Francis_Drake"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "england",
+      "1580",
+      "drake",
+      "circumnavigation",
+      "plymouth"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1580년 9월 26일, 플리머스의 하늘 아래로 세계를 한 바퀴 돈 골든 힌드호가 돌아왔다."
+  }
+]

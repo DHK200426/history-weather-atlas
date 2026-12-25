@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-battle-salamis-480bc",
+    "slug": "battle-salamis-480bc",
+    "mmdd": "09-22",
+    "year": -480,
+    "solar_year": -480,
+    "display_date": "기원전 480년 9월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-ancient",
+    "region": "world",
+    "scope": "global",
+    "title": "살라미스 해전 — 좁은 해협의 반전",
+    "one_liner": "기원전 480년 9월 22일, 테미스토클레스의 그리스 연합 함대가 살라미스 해협에서 페르시아 함대를 격파했습니다.",
+    "location": {
+      "name": "그리스 살라미스 해협",
+      "country": "그리스 도시국가",
+      "lat": 37.95,
+      "lng": 23.57
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "해협의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "기원전 480년 9월 22일 살라미스의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Salamis was a naval battle fought in 480 BC, between an alliance of Greek city-states under Themistocles, and the Achaemenid Empire under King Xerxes.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Battle of Salamis",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Salamis"
+    },
+    "editorial": {
+      "summary": "기원전 480년 9월 22일, 그리스 연합 함대가 살라미스 섬과 아테네 사이 좁은 해협에서 크세르크세스 1세의 페르시아 함대를 격파했다. 지형을 살린 테미스토클레스의 계책으로 수가 많은 페르시아 함대가 좁은 바다에 갇혔다. 이 전투로 페르시아의 두 번째 그리스 원정은 전환점을 맞았다.",
+      "weather_context": "기원전 480년 9월 22일, 살라미스 해협의 하늘 아래에서 그리스 함대가 페르시아 함대를 꺾었다.",
+      "significance": "고대 세계 최대의 해전으로, 페르시아의 그리스 정복 야욕이 꺾인 전환점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Salamis (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Salamis"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "greece",
+      "480bc",
+      "salamis",
+      "persia",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "기원전 480년 9월 22일, 살라미스 해협의 하늘 아래에서 그리스가 페르시아 함대를 꺾었다."
+  },
+  {
+    "id": "world-berlin-candy-bomber-1948",
+    "slug": "berlin-candy-bomber-1948",
+    "mmdd": "09-22",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 9월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베를린 '건포도 폭격기' — 하늘에서 내려온 사탕",
+    "one_liner": "1948년 9월 22일, 미군 조종사 게일 핼버슨이 서베를린 아이들에게 낙하산 사탕을 던지기 시작했습니다.",
+    "location": {
+      "name": "독일 베를린 템펠호프 공항",
+      "country": "독일",
+      "lat": 52.47,
+      "lng": 13.4
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 8.8,
+      "temp_min_c": 6.5,
+      "temp_max_c": 11.7,
+      "precip_mm": 1.6,
+      "wind_kmh_max": 26.5,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4700&longitude=13.4000&start_date=1948-09-22&end_date=1948-09-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 9월 22일, 베를린 공수 작전에 참가한 미군 조종사 게일 핼버슨이 템펠호프 공항 부근의 아이들에게 손수건 낙하산에 매단 사탕을 던졌다. 이 '리틀 비트' 작전은 23톤이 넘는 사탕과 껌을 베를린 아이들에게 전했다. 봉쇄 속 도시를 달랜 일화로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 베를린 템펠호프 공항 격자는 이슬비(WMO 51)에 최저 6.5°C·최고 11.7°C(일평균 8.8°C)였고, 강수량 1.6mm, 최대 풍속 26.5km/h였습니다. 1948년 9월 22일, 이슬비 내리는 베를린의 하늘에서 손수건 낙하산에 담긴 사탕이 내려왔다.",
+      "significance": "소련의 베를린 봉쇄 속에서 공수 작전의 의미를 보여준 일화로, '건포도 폭격기'로 불렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gail Halvorsen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gail_Halvorsen"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "germany",
+      "1948",
+      "berlin-airlift",
+      "candy",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gail_Halvorsen_verteilt_S%C3%BC%C3%9Figkeiten_an_Kinder_und_Jugendliche%2C_2016.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gail_Halvorsen_verteilt_S%C3%BC%C3%9Figkeiten_an_Kinder_und_Jugendliche%2C_2016.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gail_Halvorsen_verteilt_S%C3%BC%C3%9Figkeiten_an_Kinder_und_Jugendliche,_2016.jpg",
+      "title": "File:Gail Halvorsen verteilt Süßigkeiten an Kinder und Jugendliche, 2016.jpg",
+      "dateLabel": "2016-11-22 (확정)",
+      "credit": "U.S. Consulate General Frankfurt / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2016년 프랑크푸르트 공항에서 아이들에게 사탕을 나눠주는 게일 핼버슨 — 1948년 '건포도 폭격기'를 재현한 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 9월 22일, 베를린의 하늘에서 손수건 낙하산을 단 사탕이 아이들에게 내려왔다."
+  },
+  {
+    "id": "kr-typhoon-tapah-2019",
+    "slug": "typhoon-tapah-2019",
+    "mmdd": "09-22",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 9월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "태풍 타파 — 제주 남쪽 바다의 폭우",
+    "one_liner": "2019년 9월 22일, 태풍 타파가 제주 남쪽 해상을 지나며 거제에 하루 262.5mm의 비를 쏟았습니다.",
+    "location": {
+      "name": "대한민국 경상남도 거제",
+      "country": "대한민국",
+      "lat": 34.88,
+      "lng": 128.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 18.0,
+      "temp_min_c": 17.0,
+      "temp_max_c": 18.9,
+      "precip_mm": 133.1,
+      "wind_kmh_max": 44.3,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8800&longitude=128.6200&start_date=2019-09-22&end_date=2019-09-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 9월 22일, 제17호 태풍 타파가 제주 서귀포 남쪽 해상을 지나 북상했다. 한반도에 직접 상륙하지는 않았지만 큰 덩치로 남해안을 덮쳐 거제에 하루 262.5mm의 비가 내렸고, 여수에서는 순간 최대 풍속 42.2m/s가 관측됐다. 남부 지방에 피해가 잇따랐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 경상남도 거제 격자는 폭우(WMO 65)에 최저 17.0°C·최고 18.9°C(일평균 18.0°C)였고, 강수량 133.1mm, 최대 풍속 44.3km/h였습니다. 2019년 9월 22일, 제주 남쪽 바다를 지난 태풍 타파가 거제의 하늘에 폭우를 쏟았다.",
+      "significance": "상륙 없이도 남해안에 기록적인 호우를 뿌린 태풍으로, 큰 태풍의 간접 영향을 보여줬다.",
+      "sources": [
+        {
+          "title": "위키백과 — 태풍 타파 (2019년) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%92%8D_%ED%83%80%ED%8C%8C_(2019%EB%85%84)"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "2019",
+      "typhoon",
+      "geoje",
+      "heavy-rain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Tapah_2019-09-21_0440Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Tapah_2019-09-21_0440Z.jpg/1280px-Tapah_2019-09-21_0440Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tapah_2019-09-21_0440Z.jpg",
+      "title": "File:Tapah 2019-09-21 0440Z.jpg",
+      "dateLabel": "2019-09-21 (확정)",
+      "credit": "NOAA, VIIRS on NOAA-20 satellite / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2019년 9월 21일 최성기 때 동중국해 상공의 태풍 타파 — NOAA-20 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2019년 9월 22일, 제주 남쪽 해상의 태풍 타파가 거제에 262.5mm의 비를 쏟았다."
+  }
+]

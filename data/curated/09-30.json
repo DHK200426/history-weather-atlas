@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-munich-agreement-1938",
+    "slug": "munich-agreement-1938",
+    "mmdd": "09-30",
+    "year": 1938,
+    "solar_year": 1938,
+    "display_date": "1938년 9월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뮌헨 협정 — '우리 시대의 평화'와 유화의 대가",
+    "one_liner": "1938년 9월 30일, 영국·프랑스·독일·이탈리아가 체코슬로바키아의 수데텐란트를 독일에 넘기는 협정에 서명했습니다.",
+    "location": {
+      "name": "독일 뮌헨",
+      "country": "독일",
+      "lat": 48.14,
+      "lng": 11.58
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.1,
+      "temp_min_c": 12.2,
+      "temp_max_c": 18.0,
+      "precip_mm": 9.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1938_TMIN_2m.nc?var=tmin&latitude=48.1400&longitude=11.5800&time_start=1938-09-30T00:00:00Z&time_end=1938-09-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1938년 9월 30일, 체임벌린 영국 총리, 달라디에 프랑스 총리, 히틀러와 무솔리니가 뮌헨에서 수데텐란트 할양에 합의했다. 체코슬로바키아는 협상에서 빠져 있었다. 체임벌린은 '우리 시대의 평화'를 말하며 귀국했지만, 이듬해 독일은 체코 전역을 점령했다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 뮌헨 격자는 최저 12.2°C·최고 18.0°C, 강수량 9.5mm의 비 날씨로 재분석됩니다. 1938년 9월 30일, 비 내리는 뮌헨의 하늘 아래에서 수데텐란트의 운명이 정해졌다.",
+      "significance": "유화 정책의 대표 사례로, 제2차 세계대전 직전 유럽의 팽창을 막지 못한 협정이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Munich Agreement (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Munich_Agreement"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "germany",
+      "1938",
+      "munich-agreement",
+      "czechoslovakia",
+      "appeasement"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bundesarchiv_Bild_183-R69173%2C_M%C3%BCnchener_Abkommen%2C_Staatschefs.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bundesarchiv_Bild_183-R69173%2C_M%C3%BCnchener_Abkommen%2C_Staatschefs.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69173,_M%C3%BCnchener_Abkommen,_Staatschefs.jpg",
+      "title": "File:Bundesarchiv Bild 183-R69173, Münchener Abkommen, Staatschefs.jpg",
+      "dateLabel": "1938-09-30 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1938년 9월 뮌헨 협정 — 왼쪽부터 체임벌린, 달라디에, 히틀러, 무솔리니, 치아노",
+      "verified": true
+    },
+    "whyThisDaySky": "1938년 9월 30일, 뮌헨의 비 내리는 하늘 아래에서 체코슬로바키아의 운명이 정해졌다."
+  },
+  {
+    "id": "world-boeing-747-rollout-1968",
+    "slug": "boeing-747-rollout-1968",
+    "mmdd": "09-30",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 9월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보잉 747 공개 — 에버렛에서 나온 점보 제트",
+    "one_liner": "1968년 9월 30일, 워싱턴주 에버렛 공장에서 첫 보잉 747이 모습을 드러냈습니다.",
+    "location": {
+      "name": "미국 워싱턴주 에버렛",
+      "country": "미국",
+      "lat": 47.92,
+      "lng": -122.28
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.8,
+      "temp_min_c": 8.5,
+      "temp_max_c": 17.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.9200&longitude=-122.2800&start_date=1968-09-30&end_date=1968-09-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 9월 30일, 보잉은 워싱턴주 에버렛의 새 공장에서 첫 747을 공개했다. 4발의 넓은 동체 항공기 '점보 제트'는 1970년 첫 상업 운항을 시작했다. 세계를 훨씬 싸고 많은 사람이 오가게 한 항공기의 탄생이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 에버렛 격자는 흐림(WMO 3)에 최저 8.5°C·최고 17.9°C(일평균 12.8°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다. 1968년 9월 30일, 흐린 에버렛의 하늘 아래로 거대한 747의 동체가 모습을 드러냈다.",
+      "significance": "대중 항공 여행 시대를 연 대형 여객기로, 국제 항공의 규모를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boeing 747 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boeing_747"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1968",
+      "boeing-747",
+      "aviation",
+      "everett"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sabena_Boeing_747-100_Marmet.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sabena_Boeing_747-100_Marmet.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sabena_Boeing_747-100_Marmet.jpg",
+      "title": "File:Sabena Boeing 747-100 Marmet.jpg",
+      "dateLabel": "1976-08 (확정)",
+      "credit": "Eduard Marmet / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "보잉 747-100 — 1968년 첫 747과 같은 기종(1976년 사베나 항공 기체)",
+      "verified": true
+    },
+    "whyThisDaySky": "1968년 9월 30일, 에버렛의 하늘 아래에서 거대한 보잉 747이 처음 모습을 드러냈다."
+  },
+  {
+    "id": "world-hurricane-matthew-2016",
+    "slug": "hurricane-matthew-2016",
+    "mmdd": "09-30",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 9월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 매튜 — 카리브해의 5등급",
+    "one_liner": "2016년 9월 30일, 허리케인 매튜가 5등급으로 발달해 카리브해를 뒤흔들었습니다.",
+    "location": {
+      "name": "카리브해 남부 해상",
+      "country": "카리브해",
+      "lat": 13.5,
+      "lng": -72.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 27.7,
+      "temp_min_c": 26.7,
+      "temp_max_c": 28.3,
+      "precip_mm": 96.1,
+      "wind_kmh_max": 88.7,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.5000&longitude=-72.0000&start_date=2016-09-30&end_date=2016-09-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 9월 30일, 허리케인 매튜가 5등급으로 세력을 키워 카리브해 남부를 지나갔다. 매튜는 이어 아이티와 쿠바, 바하마를 강타하며 큰 인명 피해를 냈고, 미국 남동부 해안까지 위협했다. 2007년 이후 첫 5등급 허리케인이었다.",
+      "weather_context": "ERA5 재분석에서 이날 카리브해 남부 해상 격자는 폭우(WMO 65)에 최저 26.7°C·최고 28.3°C(일평균 27.7°C)였고, 강수량 96.1mm, 최대 풍속 88.7km/h였습니다. 2016년 9월 30일, 카리브해 남부의 하늘 아래로 허리케인 매튜가 5등급으로 커졌다.",
+      "significance": "2016년 카리브해와 미국 남동부를 위협한 대형 허리케인으로, 아이티에 큰 피해를 냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Matthew (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Matthew"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "caribbean",
+      "2016",
+      "hurricane",
+      "cat5",
+      "matthew"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hurricane_Matthew_2016-10-07_%2829539997943%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Hurricane_Matthew_2016-10-07_%2829539997943%29.jpg/1280px-Hurricane_Matthew_2016-10-07_%2829539997943%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Matthew_2016-10-07_(29539997943).jpg",
+      "title": "File:Hurricane Matthew 2016-10-07 (29539997943).jpg",
+      "dateLabel": "2016-10-07 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2016년 10월 7일 플로리다 해안으로 다가오는 허리케인 매튜 — NOAA GOES-동부 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2016년 9월 30일, 카리브해의 하늘 아래에서 허리케인 매튜가 5등급으로 발달했다."
+  }
+]

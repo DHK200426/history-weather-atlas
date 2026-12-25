@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-balboa-pacific-1513",
+    "slug": "balboa-pacific-1513",
+    "mmdd": "09-25",
+    "year": 1513,
+    "solar_year": 1513,
+    "display_date": "1513년 9월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "발보아, 태평양을 보다 — 다리엔 지협의 정상",
+    "one_liner": "1513년 9월 25일, 스페인 탐험가 발보아가 파나마 지협을 넘어 처음으로 동태평양을 바라봤습니다.",
+    "location": {
+      "name": "파나마 다리엔 지협",
+      "country": "스페인 제국",
+      "lat": 8.8,
+      "lng": -77.6
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "정글의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1513년 9월 25일 다리엔 지협의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "He is best known for being the first European to discover the Pacific Ocean while crossing the Isthmus of Panama in 1513.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Vasco Núñez de Balboa",
+      "source_url": "https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa"
+    },
+    "editorial": {
+      "summary": "1513년 9월 25일, 바스코 누녜스 데 발보아가 파나마 지협의 밀림을 가로질러 산등성이에 올라 남쪽 바다를 바라봤다. 유럽인이 태평양을 본 첫 순간이었다. 그는 이 바다를 '남해'라 불렀고, 스페인의 태평양 탐험이 시작됐다.",
+      "weather_context": "1513년 9월 25일, 다리엔 지협의 정상에서 발보아가 끝없는 바다를 마주했다.",
+      "significance": "유럽인이 태평양을 처음 확인한 순간으로, 스페인의 태평양 탐험의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vasco Núñez de Balboa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "panama",
+      "1513",
+      "balboa",
+      "pacific",
+      "exploration"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1513년 9월 25일, 파나마 지협의 정상에서 발보아가 처음으로 태평양을 바라봤다."
+  },
+  {
+    "id": "world-battle-stamford-bridge-1066",
+    "slug": "battle-stamford-bridge-1066",
+    "mmdd": "09-25",
+    "year": 1066,
+    "solar_year": 1066,
+    "display_date": "1066년 9월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "스탬퍼드 브리지 전투 — 노르웨이 왕의 마지막 전투",
+    "one_liner": "1066년 9월 25일, 잉글랜드 왕 해럴드 2세가 스탬퍼드 브리지에서 노르웨이군을 격파했습니다.",
+    "location": {
+      "name": "잉글랜드 요크셔 스탬퍼드 브리지",
+      "country": "잉글랜드 왕국",
+      "lat": 53.9925,
+      "lng": -0.9125
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "요크셔의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1066년 9월 25일 스탬퍼드 브리지의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Stamford Bridge took place at the village of Stamford Bridge, East Riding of Yorkshire, in England, on 25 September 1066, between an English army under King Harold Godwinson and an invading Norwegian force led by King Harald Hardrada and the English king's brother Tostig Godwinson.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Stamford Bridge",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge"
+    },
+    "editorial": {
+      "summary": "1066년 9월 25일, 해럴드 2세의 잉글랜드군이 요크셔 스탬퍼드 브리지에서 노르웨이 왕 하랄드 하드라다와 토스티그의 침공군을 격파했다. 하드라다는 전사했고 노르웨이군은 대부분 무너졌다. 다만 해럴드의 군대는 다시 남쪽으로 이동해야 했고, 곧 노르만의 침공을 맞았다.",
+      "weather_context": "1066년 9월 25일, 스탬퍼드 브리지의 하늘 아래에서 노르웨이 왕 하드라다가 쓰러졌다.",
+      "significance": "바이킹 시대의 종말을 알린 전투로, 이어지는 노르만 정복의 무대를 예비했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Stamford Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "england",
+      "1066",
+      "viking",
+      "battle",
+      "stamford-bridge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1066년 9월 25일, 스탬퍼드 브리지의 하늘 아래에서 잉글랜드가 바이킹 침공을 꺾었다."
+  },
+  {
+    "id": "world-little-rock-crisis-1957",
+    "slug": "little-rock-crisis-1957",
+    "mmdd": "09-25",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 9월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리틀록 9인 — 군대의 호위 속에 교문을 지나다",
+    "one_liner": "1957년 9월 25일, 아칸소주 리틀록에서 흑인 학생 9명이 연방군의 호위를 받으며 백인 학교에 들어갔습니다.",
+    "location": {
+      "name": "미국 아칸소주 리틀록 센트럴 고등학교",
+      "country": "미국",
+      "lat": 34.74,
+      "lng": -92.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.3,
+      "temp_min_c": 16.8,
+      "temp_max_c": 25.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.3,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.7400&longitude=-92.2900&start_date=1957-09-25&end_date=1957-09-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 9월 25일, 아칸소주 리틀록 센트럴 고등학교에 흑인 학생 9명이 입학했다. 주지사의 저지로 막혔던 이들은 아이젠하워 대통령이 파견한 연방군의 호위를 받으며 교문을 통과했다. 이 장면은 미국 민권운동의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아칸소주 리틀록 센트럴 고등학교 격자는 흐림(WMO 3)에 최저 16.8°C·최고 25.9°C(일평균 21.3°C)였고, 강수량 0.0mm, 최대 풍속 7.3km/h였습니다. 1957년 9월 25일, 흐린 리틀록의 하늘 아래에 연방군의 호위를 받은 학생들이 교문을 지났다.",
+      "significance": "연방의 권한으로 인종 분리 철폐를 밀어붙인 사례로, 미국 민권운동의 상징적 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Little Rock Nine (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Little_Rock_Nine"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1957",
+      "civil-rights",
+      "little-rock",
+      "school"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Operation_Arkansas%2C_Little_Rock_Nine.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Operation_Arkansas%2C_Little_Rock_Nine.jpg/1280px-Operation_Arkansas%2C_Little_Rock_Nine.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Operation_Arkansas,_Little_Rock_Nine.jpg",
+      "title": "File:Operation Arkansas, Little Rock Nine.jpg",
+      "dateLabel": "1957-09 (확정)",
+      "credit": "The U.S. Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1957년 9월 미 101공수사단의 호위를 받으며 센트럴 고등학교로 향하는 리틀록 9인 — 미 육군 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 9월 25일, 리틀록의 하늘 아래에서 흑인 학생 9명이 연방군의 호위로 교문을 지났다."
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-typhoon-hinnamnor-2022",
+    "slug": "typhoon-hinnamnor-2022",
+    "mmdd": "09-06",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 9월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "태풍 힌남노 — 거제에 상륙한 대형 태풍",
+    "one_liner": "2022년 9월 6일, 태풍 힌남노가 거제 남동쪽에 상륙해 남해안에 폭우와 강풍을 몰고 왔습니다.",
+    "location": {
+      "name": "대한민국 경상남도 거제",
+      "country": "대한민국",
+      "lat": 34.88,
+      "lng": 128.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.4,
+      "temp_min_c": 20.2,
+      "temp_max_c": 27.3,
+      "precip_mm": 73.4,
+      "wind_kmh_max": 58.3,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8800&longitude=128.6200&start_date=2022-09-06&end_date=2022-09-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 9월 6일 새벽, 제11호 태풍 힌남노가 거제 남동쪽 해안에 상륙했다. 힌남노는 남해안에 강한 바람과 많은 비를 뿌려 정전과 침수를 일으켰다. 포항에서는 도로가 침수되고 대형 화재가 번지는 등 큰 피해가 났다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 경상남도 거제 격자는 폭우(WMO 65)에 최저 20.2°C·최고 27.3°C(일평균 24.4°C)였고, 강수량 73.4mm, 최대 풍속 58.3km/h였습니다. 2022년 9월 6일, 거제의 하늘을 뒤덮은 태풍 힌남노가 해안을 삼켰다.",
+      "significance": "2022년 한반도를 강타한 대형 태풍으로, 남해안과 동해안에 큰 피해를 냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Hinnamnor (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Hinnamnor"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "2022",
+      "typhoon",
+      "geoje",
+      "landfall"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Sunrise_on_Super_Typhoon_Hinnamnor_%28CIRA_2022-08-30%29.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Sunrise_on_Super_Typhoon_Hinnamnor_%28CIRA_2022-08-30%29.png/1280px-Sunrise_on_Super_Typhoon_Hinnamnor_%28CIRA_2022-08-30%29.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_on_Super_Typhoon_Hinnamnor_(CIRA_2022-08-30).png",
+      "title": "File:Sunrise on Super Typhoon Hinnamnor (CIRA 2022-08-30).png",
+      "dateLabel": "2022-08-30 (확정)",
+      "credit": "Himawari imagery: CSU/CIRA & JMA/JAXA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2022년 8월 30일 일출 무렵 눈이 드러난 슈퍼태풍 힌남노 — 히마와리 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2022년 9월 6일 새벽, 태풍 힌남노가 거제의 하늘과 바다를 뒤흔들며 상륙했다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 4~5시 무렵"
+  },
+  {
+    "id": "world-magellan-victoria-return-1522",
+    "slug": "magellan-victoria-return-1522",
+    "mmdd": "09-06",
+    "year": 1522,
+    "solar_year": 1522,
+    "display_date": "1522년 9월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "빅토리아호 귀환 — 세계 일주를 마친 한 척의 배",
+    "one_liner": "1522년 9월 6일, 마젤란 함대의 배 빅토리아호가 산루카르에 돌아와 최초의 세계 일주를 마쳤습니다.",
+    "location": {
+      "name": "스페인 산루카르 데 바라메다",
+      "country": "스페인",
+      "lat": 36.78,
+      "lng": -6.35
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "항구의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1522년 9월 6일 산루카르의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "She returned to Sanlúcar on 6 September 1522.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Victoria (ship)",
+      "source_url": "https://en.wikipedia.org/wiki/Victoria_(ship)"
+    },
+    "editorial": {
+      "summary": "1522년 9월 6일, 엘카노의 지휘 아래 마젤란 함대에 속했던 빅토리아호가 스페인 산루카르 데 바라메다항에 닻을 내렸다. 1519년 다섯 척으로 출항한 함대 가운데 돌아온 배는 이 한 척뿐이었다. 마젤란은 항해 도중 필리핀에서 숨졌고, 빅토리아호는 최초의 세계 일주를 완수했다.",
+      "weather_context": "1522년 9월 6일, 산루카르 항의 하늘 아래로 세 해를 항해한 빅토리아호가 미끄러져 들어왔다.",
+      "significance": "최초의 세계 일주로, 지구가 하나의 바다로 연결되어 있음을 증명한 항해다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Victoria (ship) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Victoria_(ship)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "spain",
+      "1522",
+      "magellan",
+      "circumnavigation",
+      "victoria"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1522년 9월 6일, 산루카르의 하늘 아래로 최초로 세계를 한 바퀴 돈 배가 돌아왔다."
+  },
+  {
+    "id": "world-atocha-galleon-1622",
+    "slug": "atocha-galleon-1622",
+    "mmdd": "09-06",
+    "year": 1622,
+    "solar_year": 1622,
+    "display_date": "1622년 9월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아토차호 침몰 — 허리케인이 삼킨 보물선",
+    "one_liner": "1622년 9월 6일, 스페인 보물선 아토차호가 플로리다 해협의 허리케인 속에 가라앉았습니다.",
+    "location": {
+      "name": "미국 플로리다 해협",
+      "country": "스페인 제국",
+      "lat": 24.55,
+      "lng": -81.78
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "허리케인",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1622년 9월 6일 플로리다 해협의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "In the second day of its voyage from Havana, the convoy was overtaken by a hurricane in the Florida Straits.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Nuestra Señora de Atocha",
+      "source_url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha"
+    },
+    "editorial": {
+      "summary": "1622년 9월 6일, 쿠바 아바나를 떠난 지 이틀 만에 스페인 보물선 아토차호가 플로리다 해협에서 허리케인을 만났다. 배는 부서져 은화물과 함께 바다에 가라앉았다. 1985년에 은괴를 인양한 것으로 유명한 난파선이다.",
+      "weather_context": "1622년 9월 6일, 플로리다 해협의 하늘에서 부는 허리케인 바람이 보물선을 삼켰다.",
+      "significance": "스페인 무역선단의 재난으로, 대서양 항로의 위험과 해난 구조의 중요성을 보여주는 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nuestra Señora de Atocha (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "usa",
+      "1622",
+      "galleon",
+      "hurricane",
+      "florida"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1622년 9월 6일, 플로리다 해협을 지나던 보물선이 허리케인의 하늘 아래로 가라앉았다."
+  }
+]
