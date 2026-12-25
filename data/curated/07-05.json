@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-battle-osan-1950",
+    "slug": "battle-osan-1950",
+    "mmdd": "07-05",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 7월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "오산 전투 — 미군과 북한군의 첫 맞대결",
+    "one_liner": "1950년 7월 5일, 스미스 부대가 오산 죽미령에서 북한군 선두 부대와 처음 맞붙었지만 중과부적으로 물러났습니다.",
+    "location": {
+      "name": "대한민국 경기도 오산시 죽미령",
+      "country": "대한민국",
+      "lat": 37.15,
+      "lng": 127.07
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.9,
+      "temp_min_c": 18.6,
+      "temp_max_c": 26.7,
+      "precip_mm": 15.9,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.1500&longitude=127.0700&start_date=1950-07-05&end_date=1950-07-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 7월 5일 오전, 스미스 특수임무부대 540명은 오산 북쪽 죽미령에서 북한군 제105기갑사단의 선봉을 맞았다. 미군은 T-34 전차에 포탄을 퍼부었지만 관통하지 못했고, 측면을 돌린 북한군에 밀려 큰 손실을 입고 후퇴했다. 미군 지상 병력과 북한군의 첫 전투였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 경기도 오산시 죽미령 격자는 비(WMO 63)에 최저 18.6°C·최고 26.7°C(일평균 22.9°C)였고, 강수량 15.9mm, 최대 풍속 23.4km/h였습니다. 1950년 7월 5일, 비가 내리는 오산 죽미령의 하늘 아래에서 미군과 북한군이 처음 맞붙었다.",
+      "significance": "한국 전쟁에서 미군과 북한군의 첫 지상전으로, 미군의 전력 공백을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 오산 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%82%B0_%EC%A0%84%ED%88%AC"
+        },
+        {
+          "title": "Wikipedia — Battle of Osan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Osan"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "osan",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Task_Force_Smith%2C_USAF_photo_081009-F-9999S-0001.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Task_Force_Smith%2C_USAF_photo_081009-F-9999S-0001.jpg/1280px-Task_Force_Smith%2C_USAF_photo_081009-F-9999S-0001.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Task_Force_Smith,_USAF_photo_081009-F-9999S-0001.jpg",
+      "title": "File:Task Force Smith, USAF photo 081009-F-9999S-0001.jpg",
+      "dateLabel": "2008-08-03 (확정)",
+      "credit": "U.S. Air Force photo/Master Sgt. Matt Summers / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "오산 죽미령에 세워진 스미스 부대 기념비 — 2008년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 7월 5일, 비 내리는 오산 죽미령에서 미군과 북한군이 처음 총성을 맞댔다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시경"
+  },
+  {
+    "id": "world-juno-jupiter-2016",
+    "slug": "juno-jupiter-2016",
+    "mmdd": "07-05",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 7월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "주노 도착 — 목성의 극을 향해",
+    "one_liner": "2016년 7월 5일, NASA 주노 탐사선이 5년의 항해 끝에 목성 궤도에 진입했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 21.9,
+      "temp_min_c": 15.4,
+      "temp_max_c": 29.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.9,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1980&longitude=-118.1720&start_date=2016-07-05&end_date=2016-07-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 7월 5일, NASA의 주노 탐사선이 목성 궤도에 진입했다. 2011년 발사된 주노는 5년 가까이 날아 목성에 도착한 뒤 극궤도로 바꾸기 위해 주엔진을 35분간 분사했다. 주노는 목성의 자기장과 대기, 내부 구조를 관측해 행성 형성 연구에 새 자료를 보탰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 구름 조금(WMO 1)에 최저 15.4°C·최고 29.4°C(일평균 21.9°C)였고, 강수량 0.0mm, 최대 풍속 12.9km/h였습니다. 2016년 7월 5일(UTC), 패서디나의 저녁 하늘 아래에서 '목성 궤도 진입' 신호가 도착했다.",
+      "significance": "목성 물리와 자기권을 가까이에서 연구한 탐사로, 2016년 이후 목성 과학을 크게 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Juno (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "2016",
+      "nasa",
+      "juno",
+      "jupiter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%28PIA20707%29_Juno%27s_Post-arrival_View.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%28PIA20707%29_Juno%27s_Post-arrival_View.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:(PIA20707)_Juno%27s_Post-arrival_View.jpg",
+      "title": "File:(PIA20707) Juno's Post-arrival View.jpg",
+      "dateLabel": "2016-07-12 (확정)",
+      "credit": "National Aeronautics and Space Administration / Jet Propulsion Laboratory / Malin Space Science Systems / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2016년 7월 12일 목성 궤도 진입 뒤 주노가 촬영한 목성 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "2016년 7월 5일, 목성에 도착한 주노가 5년의 항해를 마치고 궤도에 올랐다."
+  },
+  {
+    "id": "world-algeria-independence-1962",
+    "slug": "algeria-independence-1962",
+    "mmdd": "07-05",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 7월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알제리 독립 — 132년 프랑스 통치의 끝",
+    "one_liner": "1962년 7월 5일, 알제리가 프랑스로부터 독립하며 132년 식민 통치가 끝났습니다.",
+    "location": {
+      "name": "알제리 알제",
+      "country": "알제리",
+      "lat": 36.7538,
+      "lng": 3.0588
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.4,
+      "temp_min_c": 19.2,
+      "temp_max_c": 29.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.7538&longitude=3.0588&start_date=1962-07-05&end_date=1962-07-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 7월 5일, 알제리 임시정부가 프랑스로부터 독립을 선언했다. 1954년 시작된 알제리 전쟁은 7년 넘게 이어졌고, 1962년 3월 에비앙 협정과 7월 국민투표를 거쳐 독립이 확정됐다. 프랑스가 알제를 점령한 1830년 이후 132년 만이었고, 7월 5일은 알제리의 국경일이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 알제리 알제 격자는 맑음(WMO 0)에 최저 19.2°C·최고 29.5°C(일평균 24.4°C)였고, 강수량 0.0mm, 최대 풍속 17.7km/h였습니다. 1962년 7월 5일, 알제의 맑은 여름 하늘 아래에서 알제리 국기가 다시 올랐다.",
+      "significance": "아프리카 탈식민지화의 상징적 사건으로, 100만 명 이상의 피해를 낳은 독립 전쟁의 결론이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Independence Day (Algeria) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Independence_Day_(Algeria)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "algeria",
+      "1962",
+      "independence",
+      "france",
+      "africa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1962년 7월 5일, 알제의 하늘 아래에서 알제리가 132년 만에 스스로의 주권을 선언했다."
+  }
+]

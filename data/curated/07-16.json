@@ -1,0 +1,236 @@
+[
+  {
+    "id": "kr-battle-taejon-1950",
+    "slug": "battle-taejon-1950",
+    "mmdd": "07-16",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 7월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대전 전투 — 지연전의 마지막 버팀목",
+    "one_liner": "1950년 7월 16일, 미 제24보병사단이 대전에서 북한군의 남진을 막기 위해 나흘간의 방어전을 시작했습니다.",
+    "location": {
+      "name": "대한민국 대전광역시",
+      "country": "대한민국",
+      "lat": 36.35,
+      "lng": 127.38
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.5,
+      "temp_min_c": 21.3,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3500&longitude=127.3800&start_date=1950-07-16&end_date=1950-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 7월 16일, 미 제24보병사단은 대전 시내와 북쪽 진지에서 북한군 제3사단의 공격을 맞았다. 윌리엄 딘 소장이 지휘하는 사단은 나흘 동안 대전을 지키며 낙동강 방어선을 구축할 시간을 벌었고, 딘 소장은 7월 20일 부상 후 행방불명됐다. 7월 20일 대전은 북한군에 넘어갔다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 대전광역시 격자는 이슬비(WMO 51)에 최저 21.3°C·최고 29.7°C(일평균 25.5°C)였고, 강수량 0.5mm, 최대 풍속 13.4km/h였습니다. 1950년 7월 16일, 이슬비가 흩뿌리는 대전의 하늘 아래에서 미 제24보병사단의 방어전이 시작됐다.",
+      "significance": "낙동강 방어선을 세울 시간을 벌어준 지연전으로, 미군 사단장이 실종된 전투로도 유명하다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대전 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84_%EC%A0%84%ED%88%AC"
+        },
+        {
+          "title": "Wikipedia — Battle of Taejon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Taejon"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "taejon",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/General_Dean%27s_Kill%21.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/General_Dean%27s_Kill%21.jpg/1280px-General_Dean%27s_Kill%21.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:General_Dean%27s_Kill!.jpg",
+      "title": "File:General Dean's Kill!.jpg",
+      "dateLabel": "1950-07-20 (확정)",
+      "credit": "USAMHI / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 7월 20일 대전에서 파괴된 북한군 T-34 전차",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 7월 16일, 비가 흩뿌리는 대전의 하늘 아래에서 나흘간의 방어전이 시작됐다."
+  },
+  {
+    "id": "world-trinity-test-1945",
+    "slug": "trinity-test-1945",
+    "mmdd": "07-16",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 7월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "트리니티 — 뉴멕시코 사막의 새벽",
+    "one_liner": "1945년 7월 16일 새벽 5시 29분, 미국이 뉴멕시코 사막에서 인류 첫 핵폭발 실험 '트리니티'를 실시했습니다.",
+    "location": {
+      "name": "미국 뉴멕시코주 화이트샌즈 미사일 시험장",
+      "country": "미국",
+      "lat": 33.677,
+      "lng": -106.475
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 25.3,
+      "temp_min_c": 20.6,
+      "temp_max_c": 31.5,
+      "precip_mm": 2.8,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 6.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6770&longitude=-106.4750&start_date=1945-07-16&end_date=1945-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 7월 16일 새벽 5시 29분, 미국 맨해튼 계획 팀은 뉴멕시코주 사막의 트리니티 실험장에서 플루토늄 폭탄 '가젯'을 터뜨렸다. 폭발 위력은 TNT 2만1천 톤급이었고, 섭씨 수천 도의 불덩이가 사막을 밝히며 충격파가 수십 km 밖까지 전해졌다. 한 달 뒤 히로시마와 나가사키에 같은 설계의 폭탄이 투하됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 화이트샌즈 미사일 시험장 격자는 이슬비(WMO 55)에 최저 20.6°C·최고 31.5°C(일평균 25.3°C)였고, 강수량 2.8mm, 최대 풍속 16.6km/h였습니다. 1945년 7월 16일 새벽, 비가 흩뿌리는 뉴멕시코 사막의 어두운 하늘에 첫 핵폭발의 불빛이 번쩍였다.",
+      "significance": "인류가 핵무기를 실제로 실험한 첫 순간으로, 핵 시대와 냉전 군비경쟁의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Trinity (nuclear test) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "nuclear",
+      "1945",
+      "trinity",
+      "manhattan-project",
+      "new-mexico"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Trinity_Test_Mushroom_Cloud_12s.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Trinity_Test_Mushroom_Cloud_12s.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Mushroom_Cloud_12s.jpg",
+      "title": "File:Trinity Test Mushroom Cloud 12s.jpg",
+      "dateLabel": "1945-07-16 (확정)",
+      "credit": "Federal government of the United States / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 7월 16일 트리니티 실험 폭발 12초 뒤의 버섯구름",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 7월 16일 새벽, 뉴멕시코 사막의 하늘에 인류 첫 핵폭발의 불빛이 번쩍였다.",
+    "time_of_day": "dawn",
+    "local_time_label": "오전 5시 29분"
+  },
+  {
+    "id": "world-shoemaker-levy-1994",
+    "slug": "shoemaker-levy-1994",
+    "mmdd": "07-16",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 7월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "슈메이커-레비 9 혜성 — 목성에 부딪히다",
+    "one_liner": "1994년 7월 16일부터 22일까지, 슈메이커-레비 9 혜성의 조각들이 목성에 잇달아 충돌해 거대한 충돌 흔적을 남겼습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 25.8,
+      "temp_min_c": 23.1,
+      "temp_max_c": 29.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.3300&longitude=-76.6200&start_date=1994-07-16&end_date=1994-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 7월 16일부터 22일까지 슈메이커-레비 9 혜성의 조각들이 초속 60km로 목성 남반구에 잇달아 충돌했다. 20여 개의 조각은 지구 전체를 덮을 만한 크기의 검은 충돌 자국을 남겼고, 이 흔적은 목성 대적점보다 크게 보이며 수개월간 남았다. 태양계 천체가 다른 행성에 충돌하는 장면을 처음 직접 관측한 사건이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 흐림(WMO 3)에 최저 23.1°C·최고 29.1°C(일평균 25.8°C)였고, 강수량 0.0mm, 최대 풍속 13.9km/h였습니다. 1994년 7월 16일, 패서디나의 흐린 하늘 아래 제트추진연구소가 목성 충돌의 첫 영상을 받아들였다.",
+      "significance": "태양계 충돌과 우주 위험을 연구하는 첫 직접 관측으로, 천문학 교과서에 남는 사건이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Comet Shoemaker–Levy 9 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "1994",
+      "comet",
+      "jupiter",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Comet_Shoemaker-Levy_9_Leaves_Impact_Sites_on_Jupiter_%281994-31-175%29.tiff",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Comet_Shoemaker-Levy_9_Leaves_Impact_Sites_on_Jupiter_%281994-31-175%29.tiff",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_Leaves_Impact_Sites_on_Jupiter_(1994-31-175).tiff",
+      "title": "File:Comet Shoemaker-Levy 9 Leaves Impact Sites on Jupiter (1994-31-175).tiff",
+      "dateLabel": "1994-07-18 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1994년 7월 18일 슈메이커-레비 9 혜성 충돌로 생긴 목성의 검은 자국 — 허블",
+      "verified": true
+    },
+    "whyThisDaySky": "1994년 7월 16일, 슈메이커-레비 9 혜성의 조각이 목성의 하늘에 처음 부딪혔다."
+  }
+]

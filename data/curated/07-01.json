@@ -1,0 +1,226 @@
+[
+  {
+    "id": "kr-task-force-smith-busan-1950",
+    "slug": "task-force-smith-busan-1950",
+    "mmdd": "07-01",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 7월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "스미스 부대 부산 상륙 — 미군 첫 지상 병력",
+    "one_liner": "1950년 7월 1일, 미 제24보병사단의 스미스 부대가 일본에서 부산으로 공수되어 한국 전쟁에 첫 미 지상 병력으로 들어왔습니다.",
+    "location": {
+      "name": "대한민국 부산 수영비행장",
+      "country": "대한민국",
+      "lat": 35.172,
+      "lng": 129.128
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 20.4,
+      "temp_min_c": 17.1,
+      "temp_max_c": 23.0,
+      "precip_mm": 103.1,
+      "wind_kmh_max": 31.1,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1720&longitude=129.1280&start_date=1950-07-01&end_date=1950-07-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 7월 1일, 미 제24보병사단의 스미스 특수임무부대가 일본 이타즈케 기지에서 부산 비행장으로 공수됐다. 540명 규모의 선발대는 북한군의 남진을 늦추기 위해 오산 쪽으로 이동했고, 나흘 뒤 오산에서 첫 교전을 치렀다. 이날 부산에는 장마비가 쏟아져 활주로와 도로가 젖어 있었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 부산 수영비행장 격자는 폭우(WMO 65)에 최저 17.1°C·최고 23.0°C(일평균 20.4°C)였고, 강수량 103.1mm, 최대 풍속 31.1km/h였습니다. 1950년 7월 1일, 폭우가 쏟아지는 부산 비행장에 미군 수송기가 내려와 첫 지상 병력을 풀었다.",
+      "significance": "한국 전쟁에 미군 지상 부대가 처음 들어온 날로, 이후 유엔군 참전의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 오산 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%82%B0_%EC%A0%84%ED%88%AC"
+        },
+        {
+          "title": "Wikipedia — 24th Infantry Division (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/24th_Infantry_Division_(United_States)"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "busan",
+      "task-force-smith"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Task_Force_Smith.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Task_Force_Smith.jpg/1280px-Task_Force_Smith.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Task_Force_Smith.jpg",
+      "title": "File:Task Force Smith.jpg",
+      "dateLabel": "1950년 7월 (확정)",
+      "credit": "US Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 7월, 한국에 상륙한 미 제24보병사단 스미스 부대의 첫 부대 — 미 육군 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 7월 1일, 장마 폭우가 쏟아지는 부산의 하늘에서 미군 수송기가 첫 지상 병력을 내려놓았다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-crossroads-able-1946",
+    "slug": "crossroads-able-1946",
+    "mmdd": "07-01",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 7월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "크로스로즈 에이블 — 비키니 환초의 첫 핵실험",
+    "one_liner": "1946년 7월 1일, 미국이 비키니 환초 상공에서 '에이블' 핵폭탄을 터뜨리며 원자탄의 함대 파괴력을 시험했습니다.",
+    "location": {
+      "name": "마셜 제도 비키니 환초",
+      "country": "마셜 제도",
+      "lat": 11.583,
+      "lng": 165.383
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 26.1,
+      "temp_min_c": 25.5,
+      "temp_max_c": 27.1,
+      "precip_mm": 14.7,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5830&longitude=165.3830&start_date=1946-07-01&end_date=1946-07-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 7월 1일, 미국은 마셜 제도 비키니 환초 상공 158m에서 B-29 '데이브스 드림'이 투하한 2만3천 톤급 '에이블' 핵폭탄을 터뜨렸다. 표적 함대 95척이 환초를 둘러싼 가운데 실시된 전후 첫 공개 핵실험이었고, 폭발은 목표에서 650m가량 벗어나 기대보다 피해가 작았다. 이어 7월 25일에는 수중 핵실험 '베이커'가 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 마셜 제도 비키니 환초 격자는 비(WMO 61)에 최저 25.5°C·최고 27.1°C(일평균 26.1°C)였고, 강수량 14.7mm, 최대 풍속 23.4km/h였습니다. 1946년 7월 1일, 비키니 환초의 맑은 하늘 아래에서 거대한 핵버섯구름이 피어올랐다.",
+      "significance": "전후 핵실험 경쟁과 핵무기의 해상 전력을 보여준 첫 평화시 핵실험이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Crossroads (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Crossroads"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "nuclear",
+      "1946",
+      "bikini",
+      "crossroads",
+      "pacific"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Operation_Crossroads_Test_Able_explosion_1946.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Operation_Crossroads_Test_Able_explosion_1946.jpg/1280px-Operation_Crossroads_Test_Able_explosion_1946.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Operation_Crossroads_Test_Able_explosion_1946.jpg",
+      "title": "File:Operation Crossroads Test Able explosion 1946.jpg",
+      "dateLabel": "1946-07-01 (확정)",
+      "credit": "USAAF / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1946년 7월 1일 비키니 환초에서 터진 '에이블' 핵폭탄의 버섯구름 — 표적 함대가 아래에 보인다",
+      "verified": true
+    },
+    "whyThisDaySky": "1946년 7월 1일, 비키니 환초의 하늘에서 첫 전후 핵실험의 버섯구름이 솟았다."
+  },
+  {
+    "id": "world-hong-kong-handover-1997",
+    "slug": "hong-kong-handover-1997",
+    "mmdd": "07-01",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 7월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "홍콩 반환 — 자정에 끝난 156년",
+    "one_liner": "1997년 7월 1일 자정, 홍콩이 영국에서 중국으로 반환되며 156년 영국 통치가 막을 내렸습니다.",
+    "location": {
+      "name": "중국 홍콩 컨벤션 센터",
+      "country": "중국",
+      "lat": 22.2819,
+      "lng": 114.158
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.8,
+      "temp_min_c": 25.6,
+      "temp_max_c": 28.3,
+      "precip_mm": 19.7,
+      "wind_kmh_max": 13.9,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.2819&longitude=114.1580&start_date=1997-07-01&end_date=1997-07-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 7월 1일 자정, 홍콩 컨벤션 센터에서 열린 반환식에서 영국 국기가 내려가고 중국 국기가 올라갔다. 1841년 제1차 아편전쟁 때 홍콩섬을 점령한 뒤 156년 만이었고, 중국은 '일국양제' 아래 50년간 홍콩의 자치를 약속했다. 비가 내리는 밤이었지만 전 세계가 지켜보는 가운데 주권 이양이 이뤄졌다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 홍콩 컨벤션 센터 격자는 비(WMO 63)에 최저 25.6°C·최고 28.3°C(일평균 26.8°C)였고, 강수량 19.7mm, 최대 풍속 13.9km/h였습니다. 1997년 6월 30일 밤부터 7월 1일 자정 무렵까지 비가 내리는 홍콩의 하늘 아래에서 깃발이 바뀌었다.",
+      "significance": "아시아의 대표적 식민 도시가 주권을 돌려받은 사건으로, '일국양제'의 시험대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Handover of Hong Kong (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "hong-kong",
+      "1997",
+      "china",
+      "handover",
+      "history"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1997년 7월 1일 자정, 비 내리는 홍콩의 하늘 아래에서 156년 영국 통치가 끝났다.",
+    "time_of_day": "night",
+    "local_time_label": "자정"
+  }
+]

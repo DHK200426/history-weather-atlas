@@ -1,0 +1,202 @@
+[
+  {
+    "id": "world-armada-sighted-1588",
+    "slug": "armada-sighted-1588",
+    "mmdd": "07-29",
+    "year": 1588,
+    "solar_year": 1588,
+    "display_date": "1588년 7월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": "스페인은 그레고리력을, 잉글랜드는 율리우스력을 써서 같은 사건이 잉글랜드 기록에는 7월 19일로 적혀 있습니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무적함대 목격 — 리저드곶의 봉화",
+    "one_liner": "1588년 7월 29일, 스페인 무적함대가 잉글랜드 남서부 리저드곶 앞바다에 나타나자 해안에 봉화가 이어졌습니다.",
+    "location": {
+      "name": "영국 콘월주 리저드곶 앞바다",
+      "country": "영국",
+      "lat": 50.03,
+      "lng": -5.2
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "서풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "16세기 스페인 측 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "July 19. Friday the 29th, the wind was West. . . This same day the coast of England was seen, and was said to be the Lizard.",
+      "hanja_seal": "風",
+      "source_name": "Historic England — First Action of the Armada off the Eddystone, 1588",
+      "source_url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/1583135"
+    },
+    "editorial": {
+      "summary": "1588년 7월 29일, 스페인 무적함대가 잉글랜드 남서부 리저드곶 앞바다에 나타났다. 서풍이 부는 가운데 경계선이 포착되자 콘월 해안에 봉화가 이어졌고, 플리머스의 영국 함대는 밤새 항구를 빠져나가기 시작했다. 함대는 이틀 뒤 에디스톤 앞바다에서 첫 교전을 벌였다.",
+      "weather_context": "1588년 7월 29일, 서풍이 부는 리저드곶 앞바다에 무적함대가 모습을 드러내자 해안에 봉화가 이어졌다.",
+      "significance": "스페인 무적함대 원정의 막이 오른 날로, 이후 잉글랜드 해협 전투가 시작됐다.",
+      "sources": [
+        {
+          "title": "Historic England — First Action of the Armada off the Eddystone, 1588",
+          "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/1583135"
+        },
+        {
+          "title": "Royal Museums Greenwich — The Spanish Armada",
+          "url": "https://www.rmg.co.uk/stories/royal-history/elizabeth-i-spanish-armada"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "england",
+      "spain",
+      "1588",
+      "armada",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1588년 7월 29일, 서풍이 부는 리저드곶 앞바다에 무적함대가 모습을 드러내자 해안에 봉화가 이어졌다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-nasa-established-1958",
+    "slug": "nasa-established-1958",
+    "mmdd": "07-29",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 7월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "NASA 창설 — 미국 우주 시대의 출발",
+    "one_liner": "1958년 7월 29일, 아이젠하워 대통령이 국가항공우주법에 서명하며 NASA가 공식 출범했습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 백악관",
+      "country": "미국",
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 26.5,
+      "temp_min_c": 21.5,
+      "temp_max_c": 30.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.1,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9000&longitude=-77.0400&start_date=1958-07-29&end_date=1958-07-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 7월 29일, 드와이트 아이젠하워 대통령이 국가항공우주법에 서명해 미국 항공우주국(NASA)이 법적으로 창설됐다. 1915년 세워진 국가항공자문위원회(NACA)의 조직과 인력을 흡수해 10월 1일 본격 업무를 시작했다. 소련의 스푸트니크 1호 발사에 자극받은 결정이었고, 이후 아폴로 달 착륙까지 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 백악관 격자는 흐림(WMO 3)에 최저 21.5°C·최고 30.9°C(일평균 26.5°C)였고, 강수량 0.0mm, 최대 풍속 16.1km/h였습니다. 1958년 7월 29일, 흐린 워싱턴의 하늘 아래 백악관에서 NASA를 세우는 법안에 서명이 이뤄졌다.",
+      "significance": "민간 우주 개발을 담당할 NASA의 탄생으로, 미국의 우주 경쟁과 달 탐사의 제도적 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — NASA (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/NASA"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "1958",
+      "nasa",
+      "usa",
+      "space-race"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1958년 7월 29일, 워싱턴의 하늘 아래에서 NASA가 법적으로 탄생했다."
+  },
+  {
+    "id": "world-eris-announced-2005",
+    "slug": "eris-announced-2005",
+    "mmdd": "07-29",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 7월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에리스 발견 발표 — 명왕성의 자리를 흔들다",
+    "one_liner": "2005년 7월 29일, 마이크 브라운 팀이 명왕성보다 큰 왜소행성 에리스의 발견을 발표했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 팔로마 천문대",
+      "country": "미국",
+      "lat": 33.36,
+      "lng": -116.86
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 20.3,
+      "temp_min_c": 15.0,
+      "temp_max_c": 27.2,
+      "precip_mm": 1.9,
+      "wind_kmh_max": 9.0,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3600&longitude=-116.8600&start_date=2005-07-29&end_date=2005-07-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 7월 29일, 마이크 브라운과 채드 트루히요, 데이비드 라비노위츠가 팔로마 천문대에서 발견한 해왕성 밖 천체 '에리스'의 발견을 발표했다. 에리스는 당시 명왕성보다 큰 것으로 보였고, 태양계 열 번째 행성으로 불리기도 했다. 이 발견은 2006년 국제천문연맹이 명왕성을 왜소행성으로 재분류하는 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 팔로마 천문대 격자는 이슬비(WMO 55)에 최저 15.0°C·최고 27.2°C(일평균 20.3°C)였고, 강수량 1.9mm, 최대 풍속 9.0km/h였습니다. 2005년 7월 29일, 이슬비가 내리는 팔로마산의 하늘 아래에서 에리스 발견 발표가 이뤄졌다.",
+      "significance": "태양계 행성 정의를 바꾼 발견으로, 명왕성의 왜소행성 재분류를 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eris (dwarf planet) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eris_(dwarf_planet)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "astronomy",
+      "2005",
+      "eris",
+      "palomar",
+      "dwarf-planet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2005년 7월 29일, 팔로마산의 하늘 아래에서 명왕성보다 큰 천체 에리스의 발견이 세상에 알려졌다."
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-solar-eclipse-2009",
+    "slug": "solar-eclipse-2009",
+    "mmdd": "07-22",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 7월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2009년 개기일식 — 21세기 가장 긴 6분",
+    "one_liner": "2009년 7월 22일, 인도·중국·태평양을 가로지른 개기일식이 21세기 가장 긴 6분 39초간 이어졌습니다.",
+    "location": {
+      "name": "중국 상하이",
+      "country": "중국",
+      "lat": 31.23,
+      "lng": 121.47
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 25.3,
+      "temp_min_c": 22.8,
+      "temp_max_c": 28.9,
+      "precip_mm": 9.3,
+      "wind_kmh_max": 19.5,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.2300&longitude=121.4700&start_date=2009-07-22&end_date=2009-07-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 7월 22일, 달의 그림자가 인도와 중국을 지나 태평양으로 이어지며 개기일식이 일어났다. 개기 지속 시간은 최대 6분 38초로 21세기에 가장 길었고, 중국 상하이에서도 오전 9시 36분경 개기가 시작됐다. 상하이는 구름과 비로 개기 장면을 보지 못한 사람이 많았지만, 구름 사이로 어두워진 하늘을 지켜본 시민들도 있었다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 상하이 격자는 이슬비(WMO 55)에 최저 22.8°C·최고 28.9°C(일평균 25.3°C)였고, 강수량 9.3mm, 최대 풍속 19.5km/h였습니다. 2009년 7월 22일, 상하이의 비구름이 개기일식의 태양을 가렸지만 도시는 한낮의 어둠을 경험했다.",
+      "significance": "21세기 최장 개기일식으로, 동아시아 수억 명이 한낮의 밤하늘을 함께 경험했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of July 22, 2009 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_July_22,_2009"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "eclipse",
+      "2009",
+      "china",
+      "shanghai",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Solar_eclipse_22_July_2009_%283891655801%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Solar_eclipse_22_July_2009_%283891655801%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_22_July_2009_(3891655801).jpg",
+      "title": "File:Solar eclipse 22 July 2009 (3891655801).jpg",
+      "dateLabel": "2009-07-22 (확정)",
+      "credit": "Hugh / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "2009년 7월 22일, 구름과 비 사이로 드러난 일식 — 상하이 남쪽에서 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2009년 7월 22일, 상하이의 비구름 아래에서 달의 그림자가 태양을 가리며 낮이 어두워졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 36분경"
+  },
+  {
+    "id": "world-great-flood-1993",
+    "slug": "great-flood-1993",
+    "mmdd": "07-22",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 7월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카스카스키아 제방 붕괴 — 미시시피 대홍수",
+    "one_liner": "1993년 7월 22일, 미시시피강 대홍수로 일리노이주 카스카스키아섬의 제방이 무너져 섬 전체가 물에 잠겼습니다.",
+    "location": {
+      "name": "미국 일리노이주 카스카스키아섬",
+      "country": "미국",
+      "lat": 37.92,
+      "lng": -89.91
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.1,
+      "temp_min_c": 22.7,
+      "temp_max_c": 28.5,
+      "precip_mm": 13.5,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9200&longitude=-89.9100&start_date=1993-07-22&end_date=1993-07-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 7월 22일 오전 9시 48분, 미시시피강 대홍수로 일리노이주 카스카스키아섬을 지키던 16m 높이의 제방이 무너졌다. 주민들은 바지선으로 급히 대피했고, 섬은 하루 만에 6m가 넘는 물에 잠겼다. 1993년 대홍수는 4월부터 10월까지 이어져 50명 가까이 숨지고 수십억 달러의 피해를 냈다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 카스카스키아섬 격자는 비(WMO 63)에 최저 22.7°C·최고 28.5°C(일평균 25.1°C)였고, 강수량 13.5mm, 최대 풍속 11.5km/h였습니다. 1993년 7월 22일, 비가 내리는 미시시피강 유역의 하늘 아래에서 카스카스키아 제방이 무너졌다.",
+      "significance": "미국 현대사 최악의 내륙 홍수 중 하나로, 미시시피·미주리강 유역의 재난 대응을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Flood of 1993 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1993"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1993",
+      "mississippi",
+      "flood",
+      "levee"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Kaskaskia_Island_1993_flooding.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Kaskaskia_Island_1993_flooding.jpg/1280px-Kaskaskia_Island_1993_flooding.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kaskaskia_Island_1993_flooding.jpg",
+      "title": "File:Kaskaskia Island 1993 flooding.jpg",
+      "dateLabel": "1993-08-02 (확정)",
+      "credit": "SSgt Paul Griffin / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1993년 8월, 미시시피강 대홍수로 물에 잠긴 카스카스키아섬의 성당 — 미 국방부",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 7월 22일, 미시시피강의 불어난 물이 카스카스키아의 제방을 넘어섰다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 48분"
+  },
+  {
+    "id": "world-wiley-post-1933",
+    "slug": "wiley-post-1933",
+    "mmdd": "07-22",
+    "year": 1933,
+    "solar_year": 1933,
+    "display_date": "1933년 7월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "윌리 포스트 — 세계 일주 첫 단독 비행",
+    "one_liner": "1933년 7월 22일, 윌리 포스트가 7일 18시간 만에 세계 일주 단독 비행을 마치고 뉴욕에 돌아왔습니다.",
+    "location": {
+      "name": "미국 뉴욕주 플로이드 베넷 공항",
+      "country": "미국",
+      "lat": 40.59,
+      "lng": -73.89
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 22.7,
+      "temp_min_c": 21.2,
+      "temp_max_c": 24.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=40.5900&longitude=286.1100&time_start=1933-07-22T00:00:00Z&time_end=1933-07-22T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1933년 7월 22일, 윌리 포스트가 개조한 록히드 베가 비행기 '위니 메이'를 몰고 뉴욕 플로이드 베넷 공항에 착륙했다. 7월 15일 출발해 7일 18시간 49분 동안 25,000km 가까이 날아 세계 일주 단독 비행을 처음 해냈다. 앞서 1931년에도 동료와 함께 세계 일주를 한 그는 이 비행으로 밤과 악천후 속 단독 항법의 가능성을 보여줬다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕주 플로이드 베넷 공항 격자는 최저 21.2°C·최고 24.2°C, 강수량 0.3mm의 비 없음 날씨로 재분석됩니다. 1933년 7월 22일, 구름 조금 낀 뉴욕의 하늘로 윌리 포스트의 베가가 세계 일주를 마치고 내려왔다.",
+      "significance": "세계 일주 단독 비행의 첫 성공으로, 장거리 항공과 기상 항법의 발전을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wiley Post (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wiley_Post"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1933",
+      "wiley-post",
+      "round-the-world",
+      "new-york"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Winnie_Mae_July_20th_1933.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Winnie_Mae_July_20th_1933.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Winnie_Mae_July_20th_1933.jpg",
+      "title": "File:Winnie Mae July 20th 1933.jpg",
+      "dateLabel": "1933-07-20 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1933년 7월 20일 착륙한 윌리 포스트의 위니 메이",
+      "verified": true
+    },
+    "whyThisDaySky": "1933년 7월 22일, 뉴욕의 하늘로 7일 만에 세계를 돌아온 윌리 포스트의 비행기가 내려왔다."
+  }
+]

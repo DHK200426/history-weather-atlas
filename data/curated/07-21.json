@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-pyongyang-falls-1592",
+    "slug": "pyongyang-falls-1592",
+    "mmdd": "07-21",
+    "year": 1592,
+    "solar_year": 1592,
+    "display_date": "1592년 7월 21일 (음력 6월 13일)",
+    "calendar_type": "lunar",
+    "calendar_note": "1592년 음력 6월 13일을 양력 7월 21일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "평양 함락 — 대동강 너머로 들어온 일본군",
+    "one_liner": "1592년 7월 21일(음력 6월 13일), 고니시 유키나가의 일본군이 평양성을 함락하고 선조는 의주로 피난했습니다.",
+    "location": {
+      "name": "조선 평안도 평양성 (현 북한 평양)",
+      "country": "조선",
+      "lat": 39.04,
+      "lng": 125.76
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "함락 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1592년 함락 당일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "고니시군은 6월 13일 평양성을 점령하였고, 선조는 다시 의주로 피난하였다.",
+      "hanja_seal": "城",
+      "source_name": "동북아역사넷 — 임진왜란",
+      "source_url": "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0010_0040_0020"
+    },
+    "editorial": {
+      "summary": "1592년 7월 21일(음력 6월 13일), 고니시 유키나가의 일본군이 평양성을 함락했다. 선조는 열흘 전 평양을 떠나 의주로 피난했고, 조선군은 대동강에서 기습했지만 일본군의 반격에 밀렸다. 평양이 넘어가며 일본군은 압록강을 눈앞에 두게 됐고, 조선 조정은 명에 원군을 청했다.",
+      "weather_context": "1592년 7월 21일, 대동강 너머 평양성의 하늘 아래로 일본군이 들어섰다. 선조는 이미 의주로 향하고 있었다.",
+      "significance": "임진왜란 초기 일본군의 북진이 최고조에 이른 사건으로, 명군 참전의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 임진왜란 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%A7%84%EC%99%9C%EB%9E%80"
+        },
+        {
+          "title": "동북아역사넷 — 임진왜란",
+          "url": "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0010_0040_0020"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1592",
+      "imjin-war",
+      "pyongyang",
+      "joseon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1592년 7월 21일, 대동강 너머 평양의 하늘 아래로 일본군이 들어섰다."
+  },
+  {
+    "id": "world-atlantis-landing-2011",
+    "slug": "atlantis-landing-2011",
+    "mmdd": "07-21",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 7월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애틀랜티스 착륙 — 셔틀 시대의 마침표",
+    "one_liner": "2011년 7월 21일, NASA 우주왕복선 애틀랜티스가 마지막 임무를 마치고 착륙하며 30년 셔틀 시대가 막을 내렸습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.9,
+      "temp_min_c": 25.8,
+      "temp_max_c": 30.2,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2011-07-21&end_date=2011-07-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 7월 21일 오전 5시 57분(미 동부시간), NASA 우주왕복선 애틀랜티스가 케네디 우주센터 활주로에 착륙했다. 7월 8일 발사된 STS-135 임무는 13일간 국제우주정거장에 물자와 장비를 보내고 돌아왔다. 애틀랜티스는 33번째이자 마지막 비행을 마치고 30년 우주왕복선 시대를 닫았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 25.8°C·최고 30.2°C(일평균 27.9°C)였고, 강수량 0.4mm, 최대 풍속 14.5km/h였습니다. 2011년 7월 21일 새벽, 이슬비가 흩뿌리는 케네디 우주센터의 하늘로 애틀랜티스가 마지막 착륙을 마쳤다.",
+      "significance": "우주왕복선 계획의 종료를 알린 임무로, 이후 미국은 민간 우주선과 ISS 협력에 의존하게 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Space Shuttle Atlantis (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Atlantis"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "2011",
+      "nasa",
+      "atlantis",
+      "space-shuttle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/NASA_shuttle_Atlantis_STS-135_final_landing.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/NASA_shuttle_Atlantis_STS-135_final_landing.jpg/1280px-NASA_shuttle_Atlantis_STS-135_final_landing.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NASA_shuttle_Atlantis_STS-135_final_landing.jpg",
+      "title": "File:NASA shuttle Atlantis STS-135 final landing.jpg",
+      "dateLabel": "2011-07-21 (확정)",
+      "credit": "Kim Shiflett / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2011년 7월 21일 케네디 우주센터에 마지막 착륙하는 애틀랜티스 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 7월 21일 새벽, 케네디 우주센터의 하늘로 애틀랜티스가 마지막 착륙을 마쳤다.",
+    "time_of_day": "dawn",
+    "local_time_label": "오전 5시 57분(EDT)"
+  },
+  {
+    "id": "world-bull-run-1861",
+    "slug": "bull-run-1861",
+    "mmdd": "07-21",
+    "year": 1861,
+    "solar_year": 1861,
+    "display_date": "1861년 7월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "불런 전투 — 남북전쟁의 첫 대규모 전투",
+    "one_liner": "1861년 7월 21일, 버지니아주 불런에서 북군과 남군이 남북전쟁 첫 대규모 전투를 벌였지만 북군이 패퇴했습니다.",
+    "location": {
+      "name": "미국 버지니아주 프린스윌리엄 카운티",
+      "country": "미국",
+      "lat": 38.75,
+      "lng": -77.47
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 20.3,
+      "temp_min_c": 11.4,
+      "temp_max_c": 29.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1861_TMIN_2m.nc?var=tmin&latitude=38.7500&longitude=282.5300&time_start=1861-07-21T00:00:00Z&time_end=1861-07-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1861년 7월 21일, 버지니아주 불런 일대에서 연합군(북군)과 남군이 남북전쟁의 첫 대규모 전투를 벌였다. 북군은 초반 우세를 잡았지만 남군의 반격에 무너져 워싱턴으로 허둥지둥 후퇴했고, 수천 명의 사상자가 나왔다. 이 전투는 전쟁이 길어질 것이라는 사실을 양측에 알렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 버지니아주 프린스윌리엄 카운티 격자는 최저 11.4°C·최고 29.2°C, 강수량 0.1mm의 더위 날씨로 재분석됩니다. 1861년 7월 21일, 무더운 버지니아의 하늘 아래에서 남북전쟁의 첫 대규모 전투가 벌어졌다.",
+      "significance": "남북전쟁의 장기화를 예고한 첫 대회전으로, 남군의 사기가 크게 높아졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First Battle of Bull Run (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1861",
+      "civil-war",
+      "bull-run",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bridge_during_the_Retreat_from_Manassas%2C_First_Battle_of_Bull_Run_%28First_Manassas%29%2C_Virginia_1861.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bridge_during_the_Retreat_from_Manassas%2C_First_Battle_of_Bull_Run_%28First_Manassas%29%2C_Virginia_1861.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bridge_during_the_Retreat_from_Manassas,_First_Battle_of_Bull_Run_(First_Manassas),_Virginia_1861.jpg",
+      "title": "File:Bridge during the Retreat from Manassas, First Battle of Bull Run (First Manassas), Virginia 1861.jpg",
+      "dateLabel": "1861년",
+      "credit": "William Ridgway after Felix Octavius Carr Darley / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1861년 7월 21일 불런 전투 후 북군의 후퇴 — 그림",
+      "verified": true
+    },
+    "whyThisDaySky": "1861년 7월 21일, 버지니아의 무더운 하늘 아래에서 남북전쟁 첫 대규모 전투가 벌어졌다."
+  }
+]

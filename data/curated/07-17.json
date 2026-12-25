@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-vega-photo-1850",
+    "slug": "vega-photo-1850",
+    "mmdd": "07-17",
+    "year": 1850,
+    "solar_year": 1850,
+    "display_date": "1850년 7월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베가 — 다른 별을 처음 사진에 담다",
+    "one_liner": "1850년 7월 16일 밤에서 17일 사이, 하버드대 천문대의 존 애덤스 위플과 윌리엄 본드가 별 베가를 인류 최초로 사진에 담았습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 케임브리지 (하버드대 천문대)",
+      "country": "미국",
+      "lat": 42.37,
+      "lng": -71.11
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 23.3,
+      "temp_min_c": 19.1,
+      "temp_max_c": 27.5,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1850_TMIN_2m.nc?var=tmin&latitude=42.3700&longitude=288.8900&time_start=1850-07-17T00:00:00Z&time_end=1850-07-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1850년 7월 16일 밤에서 17일 사이, 하버드대 천문대의 윌리엄 크랜치 본드와 사진가 존 애덤스 위플이 15인치 굴절망원경으로 별 베가를 90초간 노출해 다게레오타입으로 찍었다. 태양을 제외한 다른 별을 사진으로 남긴 첫 사례였다. 이들은 이듬해 달 사진으로도 기술력을 인정받아 1851년 런던 만국박람회에서 상을 받았다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠주 케임브리지 격자는 최저 19.1°C·최고 27.5°C, 강수량 0.5mm의 비 없음 날씨로 재분석됩니다. 1850년 7월 16일에서 17일 사이 밤, 하버드대 천문대의 하늘에서 베가의 빛이 감광판에 처음 새겨졌다.",
+      "significance": "천체 사진술의 출발점으로, 이후 별과 은하의 관측을 눈이 아닌 사진으로 남기는 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vega (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vega"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "astronomy",
+      "1850",
+      "vega",
+      "harvard",
+      "photography"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/The_first_image_of_Vega.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/The_first_image_of_Vega.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_first_image_of_Vega.jpg",
+      "title": "File:The first image of Vega.jpg",
+      "dateLabel": "1850-07-17 (확정)",
+      "credit": "Adams Whipple John Adams Whipple / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1850년 7월 16~17일 하버드대 천문대에서 촬영한 베가의 첫 사진 — 다게레오타입",
+      "verified": true
+    },
+    "whyThisDaySky": "1850년 7월 17일, 하버드대 천문대의 밤하늘에서 별 베가가 인류 최초로 사진에 담겼다.",
+    "time_of_day": "night",
+    "local_time_label": "7월 16일 밤~17일"
+  },
+  {
+    "id": "world-apollo-soyuz-1975",
+    "slug": "apollo-soyuz-1975",
+    "mmdd": "07-17",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 7월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로-소유즈 — 우주에서의 악수",
+    "one_liner": "1975년 7월 17일, 미국 아폴로와 소련 소유즈 우주선이 궤도에서 도킹해 냉전 한가운데 우주에서 처음 손을 맞잡았습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴 (존슨우주센터)",
+      "country": "미국",
+      "lat": 29.55,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.9,
+      "temp_min_c": 23.6,
+      "temp_max_c": 30.5,
+      "precip_mm": 3.1,
+      "wind_kmh_max": 18.1,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5500&longitude=-95.0900&start_date=1975-07-17&end_date=1975-07-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 7월 17일, 미국의 아폴로와 소련의 소유즈 우주선이 지구 궤도에서 도킹했다. 7월 15일 각각 발사된 두 우주선은 16일 만나 하루 뒤 도킹했고, 톰 스태포드와 알렉세이 레오노프가 해치를 열고 포옹했다. 냉전 속 우주 경쟁의 긴장을 녹인 첫 국제 유인 우주 임무였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 이슬비(WMO 53)에 최저 23.6°C·최고 30.5°C(일평균 26.9°C)였고, 강수량 3.1mm, 최대 풍속 18.1km/h였습니다. 1975년 7월 17일, 이슬비가 흩뿌리는 휴스턴의 하늘 아래에서 아폴로-소유즈 도킹 신호가 도착했다.",
+      "significance": "미국과 소련의 첫 공동 우주 비행으로, 국제 우주정거장으로 이어지는 협력의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo–Soyuz (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo%E2%80%93Soyuz"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "1975",
+      "apollo-soyuz",
+      "usa",
+      "ussr"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Portrait_of_ASTP_crews_-_restoration.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Portrait_of_ASTP_crews_-_restoration.jpg/1280px-Portrait_of_ASTP_crews_-_restoration.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_ASTP_crews_-_restoration.jpg",
+      "title": "File:Portrait of ASTP crews - restoration.jpg",
+      "dateLabel": "1975년 3월 (확정)",
+      "credit": "Adam Cuerden / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1975년 아폴로-소유즈 시험 비행 승무원 5명 — 1975년 3월",
+      "verified": true
+    },
+    "whyThisDaySky": "1975년 7월 17일, 궤도 위에서 아폴로와 소유즈가 도킹하며 우주에서 첫 악수가 이뤄졌다."
+  },
+  {
+    "id": "world-pangandaran-tsunami-2006",
+    "slug": "pangandaran-tsunami-2006",
+    "mmdd": "07-17",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 7월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "팡안다란 쓰나미 — 자바 남해안을 덮친 파도",
+    "one_liner": "2006년 7월 17일, 인도네시아 자바섬 남쪽에서 규모 7.7 지진이 일어나 쓰나미가 해안을 덮치며 668명이 숨졌습니다.",
+    "location": {
+      "name": "인도네시아 자바섬 팡안다란 해변",
+      "country": "인도네시아",
+      "lat": -7.68,
+      "lng": 108.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.1,
+      "temp_min_c": 20.8,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 6.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.6800&longitude=108.6500&start_date=2006-07-17&end_date=2006-07-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 7월 17일 오후 3시 19분, 인도네시아 자바섬 남쪽 인도양에서 규모 7.7 지진이 발생해 쓰나미가 해안 300km를 덮쳤다. 높이 2m 안팎의 파도가 반다란 해변과 팡안다란을 강타해 668명이 숨지고 9천 명 넘게 다쳤다. 2004년 쓰나미가 닿지 않았던 자바 남해안을 덮친 첫 대형 쓰나미였다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 자바섬 팡안다란 해변 격자는 흐림(WMO 3)에 최저 20.8°C·최고 25.1°C(일평균 23.1°C)였고, 강수량 0.0mm, 최대 풍속 12.0km/h였습니다. 2006년 7월 17일 오후, 흐린 자바 남해안의 하늘 아래에서 갑자기 물이 빠졌다가 쓰나미가 덮쳐 왔다.",
+      "significance": "2004년 이후 인도양 쓰나미 경보 체계의 한계를 드러낸 사건으로, 지역 경보와 대피 교육이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2006 Pangandaran earthquake and tsunami (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2006_Pangandaran_earthquake_and_tsunami"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "indonesia",
+      "2006",
+      "earthquake",
+      "tsunami",
+      "java"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Schade_Zeebeving_Java_Juli_2006.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Schade_Zeebeving_Java_Juli_2006.jpg/1280px-Schade_Zeebeving_Java_Juli_2006.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Schade_Zeebeving_Java_Juli_2006.jpg",
+      "title": "File:Schade Zeebeving Java Juli 2006.jpg",
+      "dateLabel": "2006-07-19 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2006년 7월 17일 쓰나미 뒤 자바 팡안다란 해변의 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 7월 17일, 자바 남해안의 하늘 아래에서 쓰나미가 밀려와 해변을 삼켰다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3시 19분"
+  }
+]

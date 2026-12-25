@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-deep-impact-2005",
+    "slug": "deep-impact-2005",
+    "mmdd": "07-04",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 7월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "딥 임팩트 — 템펠 1 혜성에 탐사선을 쏘다",
+    "one_liner": "2005년 7월 4일, NASA의 딥 임팩트 탐사선이 혜성 템펠 1 핵에 충돌체를 보내 혜성 내부 물질을 드러냈습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.5,
+      "temp_min_c": 16.7,
+      "temp_max_c": 30.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.4,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1980&longitude=-118.1720&start_date=2005-07-04&end_date=2005-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 7월 4일 05:52 UTC, NASA 딥 임팩트의 372kg 충돌체가 혜성 템펠 1의 핵에 부딪혔다. 충돌로 뿜어져 나온 먼지와 얼음 구름을 본체가 촬영하며 혜성 내부 성분을 처음으로 들여다봤다. 예고한 우주 충돌 실험이었고, 독립기념일 미국 하늘에서는 불꽃놀이처럼 화제가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 맑음(WMO 0)에 최저 16.7°C·최고 30.6°C(일평균 23.5°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 2005년 7월 4일, 미 항공우주국 제트추진연구소의 맑고 뜨거운 하늘 아래에서 혜성 충돌 실험이 성공했다.",
+      "significance": "혜성 내부를 직접 관측한 첫 충돌 실험으로, 태양계 형성 연구의 자료가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Deep Impact (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "2005",
+      "nasa",
+      "comet",
+      "deep-impact"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Deep_Impact_Space_Probe_Collides_With_Comet_%282005-17-1710%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Deep_Impact_Space_Probe_Collides_With_Comet_%282005-17-1710%29.jpg/1280px-Deep_Impact_Space_Probe_Collides_With_Comet_%282005-17-1710%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Deep_Impact_Space_Probe_Collides_With_Comet_(2005-17-1710).jpg",
+      "title": "File:Deep Impact Space Probe Collides With Comet (2005-17-1710).jpg",
+      "dateLabel": "2005-07-04 (확정)",
+      "credit": "NASA, ESA, P. Feldman (Johns Hopkins University), and H. Weaver (Johns Hopkins University Applied Physics Lab) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2005년 7월 4일 딥 임팩트 충돌 직후 허블우주망원경이 찍은 템펠 1 혜성의 충돌 구름",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 7월 4일, 미국의 독립기념일 하늘 아래에서 NASA 탐사선이 혜성에 인공 충돌체를 꽂았다."
+  },
+  {
+    "id": "world-mars-pathfinder-1997",
+    "slug": "mars-pathfinder-1997",
+    "mmdd": "07-04",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 7월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스 패스파인더 — 화성에 내려선 첫 로버",
+    "one_liner": "1997년 7월 4일, NASA의 마스 패스파인더가 화성 아레스 계곡에 착륙해 로버 소저너를 내보냈습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 28.7,
+      "temp_min_c": 19.7,
+      "temp_max_c": 36.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1980&longitude=-118.1720&start_date=1997-07-04&end_date=1997-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 7월 4일, NASA 마스 패스파인더가 화성 아레스 계곡에 착륙했다. 에어백으로 튀어 오르는 방식의 착륙이 성공했고, 소형 로버 '소저너'가 화성 표면을 돌며 암석을 분석했다. 1976년 바이킹 이후 21년 만의 화성 착륙이자 다른 행성에서 달린 첫 로버였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 맑음(WMO 0)에 최저 19.7°C·최고 36.7°C(일평균 28.7°C)였고, 강수량 0.0mm, 최대 풍속 13.0km/h였습니다. 1997년 7월 4일, 패서디나의 맑은 아침 하늘 아래에서 화성 착륙 신호가 도착했다.",
+      "significance": "저비용 화성 탐사의 새 시대를 연 착륙으로, 소저너는 다른 행성에서 움직인 첫 로버가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars Pathfinder (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_Pathfinder"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "1997",
+      "nasa",
+      "mars",
+      "rover"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sojourner_on_Mars_PIA01122.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sojourner_on_Mars_PIA01122.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sojourner_on_Mars_PIA01122.jpg",
+      "title": "File:Sojourner on Mars PIA01122.jpg",
+      "dateLabel": "1997년 7월 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1997년 7월 4일 화성에 착륙한 마스 패스파인더의 로버 소저너 — 탐사 현장의 바위 곁에서",
+      "verified": true
+    },
+    "whyThisDaySky": "1997년 7월 4일, NASA 제트추진연구소의 하늘 아래에서 화성 로버의 첫 신호가 울렸다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-heatwave-1911",
+    "slug": "heatwave-1911",
+    "mmdd": "07-04",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 7월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1911년 동북부 폭염 — 열하루의 더위",
+    "one_liner": "1911년 7월 4일, 북미 동부를 덮친 폭염이 시작되어 열하루 동안 380명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 뉴욕주 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 29.0,
+      "temp_min_c": 22.2,
+      "temp_max_c": 35.7,
+      "precip_mm": 2.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=40.7128&longitude=285.9940&time_start=1911-07-04T00:00:00Z&time_end=1911-07-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 7월 4일, 북미 동부에 폭염이 시작돼 7월 14일까지 이어졌다. 뉴욕에서는 열흘 넘게 최고기온이 32도를 웃돌았고, 7월 6일에는 41도 가까이 치솟았다. 이 기간 뉴욕에서만 158명, 지역 전체에서 380명 넘게 숨진 것으로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕주 뉴욕 격자는 최저 22.2°C·최고 35.7°C, 강수량 2.1mm의 비 날씨로 재분석됩니다. 1911년 7월 4일, 뉴욕의 여름 하늘은 열하루를 이어갈 폭염으로 달아오르기 시작했다.",
+      "significance": "도시의 더위가 대규모 사망으로 이어진 초기 폭염 재해로, 냉방 없는 도시의 취약성을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1911 Eastern North America heat wave (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1911_Eastern_North_America_heat_wave"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "heatwave",
+      "1911",
+      "new-york",
+      "weather",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hot_day-watering_horses_LCCN2014689803.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Hot_day-watering_horses_LCCN2014689803.jpg/1280px-Hot_day-watering_horses_LCCN2014689803.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hot_day-watering_horses_LCCN2014689803.jpg",
+      "title": "File:Hot day-watering horses LCCN2014689803.jpg",
+      "dateLabel": "1911년",
+      "credit": "Bain News Service, publisher / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1911년 폭염 속 거리에서 말에게 물을 먹이는 장면 — 미국 의회도서관 소장",
+      "verified": true
+    },
+    "whyThisDaySky": "1911년 7월 4일, 북미 동부의 하늘이 달아오르며 열하루 동안 380명 넘는 목숨을 앗아간 폭염이 시작됐다."
+  }
+]

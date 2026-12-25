@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-new-horizons-2015",
+    "slug": "new-horizons-2015",
+    "mmdd": "07-14",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 7월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴 호라이즌스 — 명왕성 곁을 스쳐 지나가다",
+    "one_liner": "2015년 7월 14일, NASA 뉴 호라이즌스 탐사선이 명왕성 상공 12,500km를 스쳐 지나가며 첫 근접 사진을 보내왔습니다.",
+    "location": {
+      "name": "미국 메릴랜드주 로럴 (존스홉킨스 응용물리연구소)",
+      "country": "미국",
+      "lat": 39.165,
+      "lng": -76.849
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 24.7,
+      "temp_min_c": 21.3,
+      "temp_max_c": 28.9,
+      "precip_mm": 6.4,
+      "wind_kmh_max": 12.8,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.1650&longitude=-76.8490&start_date=2015-07-14&end_date=2015-07-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 7월 14일 11시 49분(UTC), NASA의 뉴 호라이즌스 탐사선이 명왕성 상공 12,500km를 스쳐 지나갔다. 2006년 발사된 탐사선은 9년 반 동안 50억 km를 날아 명왕성과 카론을 가까이서 촬영한 첫 우주선이 됐다. 이날 보내온 사진은 얼음 평원과 산맥이 있는 명왕성의 모습을 처음 드러냈다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 메릴랜드주 로럴 격자는 비(WMO 63)에 최저 21.3°C·최고 28.9°C(일평균 24.7°C)였고, 강수량 6.4mm, 최대 풍속 12.8km/h였습니다. 2015년 7월 14일, 비가 내리는 메릴랜드주의 하늘 아래에서 뉴 호라이즌스의 교신 신호가 도착했다.",
+      "significance": "명왕성계를 처음으로 가까이 탐사해 태양계 외곽에 대한 이해를 바꾼 임무였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — New Horizons (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/New_Horizons"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "2015",
+      "nasa",
+      "pluto",
+      "new-horizons"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg/1280px-Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+      "title": "File:Pluto-01 Stern 03 Pluto Color TXT.jpg",
+      "dateLabel": "2015-07-14 (확정)",
+      "credit": "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2015년 7월 14일 뉴 호라이즌스가 촬영한 명왕성 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "2015년 7월 14일, 50억 km를 날아온 뉴 호라이즌스가 명왕성의 하늘 곁을 지나갔다."
+  },
+  {
+    "id": "world-mariner-4-1965",
+    "slug": "mariner-4-1965",
+    "mmdd": "07-14",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 7월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "매리너 4호 — 다른 행성의 첫 클로즈업",
+    "one_liner": "1965년 7월 14일, NASA 매리너 4호가 화성을 스쳐 지나가며 다른 행성 표면을 찍은 첫 근접 사진을 보내왔습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 24.1,
+      "temp_min_c": 18.1,
+      "temp_max_c": 30.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.1,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1980&longitude=-118.1720&start_date=1965-07-14&end_date=1965-07-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 7월 14일 오후 8시(미 동부시간), NASA 매리너 4호가 화성 상공 9,846km를 스쳐 지나갔다. 탐사선은 25분 동안 21장의 사진을 찍어 지구로 보내왔고, 사진에는 분화구투성이의 건조한 화성 표면이 담겼다. 다른 행성의 표면을 가까이서 촬영한 인류 첫 사진이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 구름 조금(WMO 1)에 최저 18.1°C·최고 30.7°C(일평균 24.1°C)였고, 강수량 0.0mm, 최대 풍속 11.1km/h였습니다. 1965년 7월 14일, 패서디나의 구름 조금 낀 하늘 아래에서 화성의 첫 근접 사진 데이터가 도착했다.",
+      "significance": "화성에 대한 공상 속 운하와 생명체 기대를 깨고, 행성 탐사 시대를 연 사진들이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mariner 4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mariner_4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "1965",
+      "nasa",
+      "mars",
+      "mariner"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/First_close_up_image_of_another_planet_-_Mars_by_Mariner_4.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/First_close_up_image_of_another_planet_-_Mars_by_Mariner_4.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_close_up_image_of_another_planet_-_Mars_by_Mariner_4.jpg",
+      "title": "File:First close up image of another planet - Mars by Mariner 4.jpg",
+      "dateLabel": "1965-07-14 (확정)",
+      "credit": "NASA/JPL / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 7월 14일 매리너 4호가 보내온 다른 행성 최초의 근접 사진 — 화성",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 7월 14일, 매리너 4호가 화성 곁을 지나며 다른 행성의 표면을 처음 사진으로 담았다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 8시(EDT)"
+  },
+  {
+    "id": "world-matterhorn-1865",
+    "slug": "matterhorn-1865",
+    "mmdd": "07-14",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 7월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마터호른 첫 등정 — 정상과 비극",
+    "one_liner": "1865년 7월 14일, 에드워드 위므퍼 일행이 마터호른 정상에 처음 올랐지만 하산 중 네 명이 추락해 숨졌습니다.",
+    "location": {
+      "name": "스위스·이탈리아 국경 마터호른",
+      "country": "스위스",
+      "lat": 45.98,
+      "lng": 7.66
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.6,
+      "temp_min_c": 5.4,
+      "temp_max_c": 19.7,
+      "precip_mm": 0.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 6.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 6.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=45.9800&longitude=7.6600&time_start=1865-07-14T00:00:00Z&time_end=1865-07-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 7월 14일, 영국의 에드워드 위므퍼와 프랑스 가이드 미셸 크로 등 7명이 마터호른 정상에 처음 올랐다. 유럽 알프스의 마지막 미등반 4,000m급 봉우리로 여겨지던 산이었고, 정상에서는 경쟁자였던 이탈리아 쪽 일행의 밧줄이 조금 아래에 보였다. 하산 중 한 사람이 미끄러지며 네 명이 북벽으로 추락해 숨졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 스위스·이탈리아 국경 마터호른 격자는 최저 5.4°C·최고 19.7°C, 강수량 0.7mm의 비 없음 날씨로 재분석됩니다. 1865년 7월 14일, 구름 조금 낀 마터호른의 하늘 아래에서 일행이 정상에 섰다.",
+      "significance": "알프스 등반 시대의 상징적 첫 등정이자, 성공과 참사가 함께 남은 산악사적 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First ascent of the Matterhorn (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_ascent_of_the_Matterhorn"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "mountaineering",
+      "1865",
+      "matterhorn",
+      "alps",
+      "climbing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Matterhorn_disaster_Dore.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Matterhorn_disaster_Dore.jpg/1280px-Matterhorn_disaster_Dore.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_disaster_Dore.jpg",
+      "title": "File:Matterhorn disaster Dore.jpg",
+      "dateLabel": "1865년",
+      "credit": "Gustave Doré / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1865년 마터호른 첫 등정 뒤 하산 중 참사를 그린 도판 (귀스타브 도레)",
+      "verified": true
+    },
+    "whyThisDaySky": "1865년 7월 14일, 마터호른의 하늘 아래에서 인류가 처음 정상에 올랐고, 하산 길에 네 목숨을 잃었다."
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-wayanad-landslides-2024",
+    "slug": "wayanad-landslides-2024",
+    "mmdd": "07-30",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 7월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "와야나드 산사태 — 몬순 폭우가 삼킨 마을",
+    "one_liner": "2024년 7월 30일 새벽, 인도 케랄라주 와야나드에서 폭우로 산사태가 잇따라 420명이 숨지고 118명이 실종됐습니다.",
+    "location": {
+      "name": "인도 케랄라주 와야나드",
+      "country": "인도",
+      "lat": 11.61,
+      "lng": 76.08
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 21.0,
+      "temp_min_c": 20.4,
+      "temp_max_c": 22.2,
+      "precip_mm": 52.4,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.6100&longitude=76.0800&start_date=2024-07-30&end_date=2024-07-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 7월 30일 새벽, 인도 케랄라주 와야나드의 문다카이·추랄말라 일대에서 몬순 폭우로 산사태가 잇달아 발생했다. 사흘간 500mm가 넘는 비가 내린 뒤 산비탈이 무너져 내려 마을과 다리가 흙과 바위에 묻혔고, 420명이 숨지고 118명이 실종됐다. 케랄라주 역사상 가장 많은 인명피해를 낸 산사태였다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 케랄라주 와야나드 격자는 비(WMO 63)에 최저 20.4°C·최고 22.2°C(일평균 21.0°C)였고, 강수량 52.4mm, 최대 풍속 12.3km/h였습니다. 2024년 7월 30일 새벽, 폭우가 쏟아진 와야나드의 하늘 아래에서 산비탈이 무너져 마을을 덮쳤다.",
+      "significance": "기후 변화와 산지 개발이 맞물린 대형 산사태로, 케랄라주의 개발 규제와 재난 대비 논의를 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2024 Wayanad landslides (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2024_Wayanad_landslides"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "india",
+      "2024",
+      "kerala",
+      "landslide",
+      "monsoon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rescue_operation_in_the_Wayanad_landslide_2024_-White_Guard_Volunteers.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Rescue_operation_in_the_Wayanad_landslide_2024_-White_Guard_Volunteers.jpg/1280px-Rescue_operation_in_the_Wayanad_landslide_2024_-White_Guard_Volunteers.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rescue_operation_in_the_Wayanad_landslide_2024_-White_Guard_Volunteers.jpg",
+      "title": "File:Rescue operation in the Wayanad landslide 2024 -White Guard Volunteers.jpg",
+      "dateLabel": "2024-08-07 (확정)",
+      "credit": "Spworld2 / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "2024년 8월, 와야나드 산사태 현장에서 구조 활동을 벌이는 자원봉사자들 — 화이트 가드",
+      "verified": true
+    },
+    "whyThisDaySky": "2024년 7월 30일 새벽, 폭우가 쏟아진 와야나드의 하늘 아래에서 산비탈이 무너져 내렸다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽"
+  },
+  {
+    "id": "world-mars-2020-launch-2020",
+    "slug": "mars-2020-launch-2020",
+    "mmdd": "07-30",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 7월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스 2020 발사 — 퍼서비어런스의 화성행",
+    "one_liner": "2020년 7월 30일, NASA가 화성 탐사선 퍼서비어런스와 헬리콥터 인저뉴어티를 싣고 마스 2020을 발사했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 28.1,
+      "temp_min_c": 24.6,
+      "temp_max_c": 32.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 10.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2020-07-30&end_date=2020-07-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 7월 30일 11시 50분(UTC), NASA의 아틀라스 V 로켓이 화성 탐사선 마스 2020을 케이프커내버럴에서 쏘아 올렸다. 탐사선에는 로버 퍼서비어런스와 소형 헬리콥터 인저뉴어티가 실렸고, 2021년 2월 예제로 분화구에 착륙했다. 퍼서비어런스는 화석 미생물 흔적을 찾고, 인저뉴어티는 다른 행성에서 처음으로 동력 비행을 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 24.6°C·최고 32.2°C(일평균 28.1°C)였고, 강수량 0.3mm, 최대 풍속 10.9km/h였습니다. 2020년 7월 30일, 이슬비가 흩뿌리는 케이프커내버럴의 하늘로 마스 2020이 솟아올랐다.",
+      "significance": "다른 행성에서의 첫 동력 비행과 생명 흔적 탐사를 이끈 화성 탐사 임무였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars 2020 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars_2020"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "2020",
+      "nasa",
+      "mars",
+      "perseverance"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mars_2020_Perseverance_Launch_%28NHQ202007300008%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mars_2020_Perseverance_Launch_%28NHQ202007300008%29.jpg/1280px-Mars_2020_Perseverance_Launch_%28NHQ202007300008%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mars_2020_Perseverance_Launch_(NHQ202007300008).jpg",
+      "title": "File:Mars 2020 Perseverance Launch (NHQ202007300008).jpg",
+      "dateLabel": "2020-07-30 (확정)",
+      "credit": "Joel Kowsky / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2020년 7월 30일 케이프커내버럴에서 발사되는 아틀라스 V — 마스 2020",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 7월 30일, 케이프커내버럴의 하늘로 화성 헬리콥터를 실은 탐사선이 솟아올랐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 7시 50분(EDT)"
+  },
+  {
+    "id": "world-apollo-15-landing-1971",
+    "slug": "apollo-15-landing-1971",
+    "mmdd": "07-30",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 7월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 15호 — 달의 해들리 평원에 내리다",
+    "one_liner": "1971년 7월 30일, 아폴로 15호가 달 해들리 평원에 착륙해 첫 달 차량을 이용한 탐사를 시작했습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴 (존슨우주센터)",
+      "country": "미국",
+      "lat": 29.55,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 27.0,
+      "temp_min_c": 24.7,
+      "temp_max_c": 30.4,
+      "precip_mm": 13.7,
+      "wind_kmh_max": 15.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5500&longitude=-95.0900&start_date=1971-07-30&end_date=1971-07-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 7월 30일, 아폴로 15호의 달 착륙선 팰컨이 달의 해들리 평원에 착륙했다. 데이비드 스콧과 제임스 어윈은 이틀 넘게 달 표면을 탐사하며 첫 달 차량 '루나 로버'로 약 27km를 이동했다. 아폴로 15호는 이전 임무보다 많은 암석 표본을 채취하고, 달의 지질을 연구했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 비(WMO 63)에 최저 24.7°C·최고 30.4°C(일평균 27.0°C)였고, 강수량 13.7mm, 최대 풍속 15.5km/h였습니다. 1971년 7월 30일, 비가 내리는 휴스턴의 하늘 아래에서 아폴로 15호의 달 착륙 확인 신호가 도착했다.",
+      "significance": "첫 달 차량 운용과 장기 체류로 달 탐사의 과학적 수준을 크게 높인 임무였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 15 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_15"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "1971",
+      "apollo",
+      "nasa",
+      "moon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Apollo_15_Scott_LRV_Hadley_Delta_and_St%27_George.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Apollo_15_Scott_LRV_Hadley_Delta_and_St%27_George.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_15_Scott_LRV_Hadley_Delta_and_St%27_George.jpg",
+      "title": "File:Apollo 15 Scott LRV Hadley Delta and St' George.jpg",
+      "dateLabel": "1971-07-30 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1971년 7월 30일 해들리 협곡 가장자리에서 달 차량 옆에 선 데이비드 스콧 — 아폴로 15호",
+      "verified": true
+    },
+    "whyThisDaySky": "1971년 7월 30일, 아폴로 15호가 달 해들리 평원의 하늘 아래에 내려 첫 달 차량 탐사를 시작했다."
+  }
+]

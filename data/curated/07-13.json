@@ -1,0 +1,234 @@
+[
+  {
+    "id": "kr-kumsong-battle-1953",
+    "slug": "kumsong-battle-1953",
+    "mmdd": "07-13",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 7월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "금성 전투 — 장마 구름 속의 마지막 대공세",
+    "one_liner": "1953년 7월 13일 밤, 중국인민지원군이 강원도 금성 돌출부에 대규모 공세를 시작해 휴전 직전까지 치열한 전투가 벌어졌습니다.",
+    "location": {
+      "name": "강원도 금성 돌출부 (현 북한 금화 일대)",
+      "country": "북한",
+      "lat": 38.42,
+      "lng": 127.58
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 21.6,
+      "temp_min_c": 18.4,
+      "temp_max_c": 26.5,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 7.1,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.4200&longitude=127.5800&start_date=1953-07-13&end_date=1953-07-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 7월 13일 밤 9시경, 중국인민지원군이 강원도 금성 돌출부의 국군과 유엔군 진지에 대규모 포격과 공세를 퍼부었다. 비가 내리고 구름이 낮게 깔린 가운데 국군 5개 사단이 지키던 양쪽 견부가 뚫려 금성 돌출부가 크게 밀렸다. 전투는 7월 20일까지 이어졌고, 휴전협정을 2주 앞두고 벌어진 마지막 대규모 공세가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 강원도 금성 돌출부 격자는 이슬비(WMO 51)에 최저 18.4°C·최고 26.5°C(일평균 21.6°C)였고, 강수량 1.4mm, 최대 풍속 7.1km/h였습니다. 1953년 7월 13일 밤, 비구름이 낮게 깔린 금성 돌출부의 하늘 아래에서 대규모 공세가 시작됐다.",
+      "significance": "휴전 직전 전선의 마지막 대규모 전투로, 금성 돌출부 상실과 425고지 전투의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 금성 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B8%88%EC%84%B1_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1953",
+      "korean-war",
+      "kumsong",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sunshine_Division_in_Korea_Kumwha_Valley%2C_Republic_of_Korea_Spring_1952.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sunshine_Division_in_Korea_Kumwha_Valley%2C_Republic_of_Korea_Spring_1952.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunshine_Division_in_Korea_Kumwha_Valley,_Republic_of_Korea_Spring_1952.jpg",
+      "title": "File:Sunshine Division in Korea Kumwha Valley, Republic of Korea Spring 1952.jpg",
+      "dateLabel": "1952년 봄",
+      "credit": "Rick Reeves / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1952년 봄 금화 계곡의 국군 수도사단 병사들을 그린 미 육군 삽화(릭 리브스 작) — 1953년 금성 전투가 벌어진 같은 계곡",
+      "verified": true
+    },
+    "whyThisDaySky": "1953년 7월 13일 밤, 비구름이 낀 금성 전선의 하늘 아래에서 마지막 대규모 공세가 시작됐다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 9시경"
+  },
+  {
+    "id": "world-live-aid-1985",
+    "slug": "live-aid-1985",
+    "mmdd": "07-13",
+    "year": 1985,
+    "solar_year": 1985,
+    "display_date": "1985년 7월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라이브 에이드 — 두 대륙을 잇는 구호 공연",
+    "one_liner": "1985년 7월 13일, 런던 웸블리와 필라델피아에서 동시에 열린 라이브 에이드가 전 세계 150개국에 생중계됐습니다.",
+    "location": {
+      "name": "영국 런던 웸블리 스타디움",
+      "country": "영국",
+      "lat": 51.556,
+      "lng": -0.279
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 18.8,
+      "temp_min_c": 12.2,
+      "temp_max_c": 25.2,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 13.1,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5560&longitude=-0.2790&start_date=1985-07-13&end_date=1985-07-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1985년 7월 13일, 밥 겔도프와 미지 유어가 기획한 자선 공연 '라이브 에이드'가 런던 웸블리 스타디움과 필라델피아 JFK 스타디움에서 동시에 열렸다. 퀸, U2, 마돈나, 레드 제플린 등이 무대에 올랐고, 전 세계 약 19억 명이 150개국에서 생중계를 지켜봤다. 에티오피아 기근 구호를 위해 1억5천만 파운드 안팎이 모였다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 웸블리 스타디움 격자는 이슬비(WMO 55)에 최저 12.2°C·최고 25.2°C(일평균 18.8°C)였고, 강수량 2.5mm, 최대 풍속 13.1km/h였습니다. 1985년 7월 13일, 이슬비가 내리는 런던 웸블리의 하늘 아래로 수만 명의 관객이 모여들었다.",
+      "significance": "20세기 최대 규모의 자선 공연으로, 대중음악과 위성 중계가 세계적 구호 운동을 이끈 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Live Aid (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Live_Aid"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "music",
+      "1985",
+      "live-aid",
+      "charity",
+      "london"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Live_Aid_at_JFK_Stadium%2C_Philadelphia%2C_PA.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Live_Aid_at_JFK_Stadium%2C_Philadelphia%2C_PA.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Live_Aid_at_JFK_Stadium,_Philadelphia,_PA.jpg",
+      "title": "File:Live Aid at JFK Stadium, Philadelphia, PA.jpg",
+      "dateLabel": "1985-07-13 (확정)",
+      "credit": "Squelle / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1985년 7월 13일 필라델피아 JFK 스타디움의 라이브 에이드 무대 — 레드 제플린",
+      "verified": true
+    },
+    "whyThisDaySky": "1985년 7월 13일, 이슬비 내리는 웸블리의 하늘 아래에서 세계가 한 무대를 함께 지켜봤다."
+  },
+  {
+    "id": "world-typhoon-soulik-2013",
+    "slug": "typhoon-soulik-2013",
+    "mmdd": "07-13",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 7월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "태풍 솔릭 — 푸젠성에 상륙하다",
+    "one_liner": "2013년 7월 13일 오후, 제7호 태풍 솔릭이 대만을 지나 중국 푸젠성 연안에 상륙하며 강풍과 폭우를 몰고 왔습니다.",
+    "location": {
+      "name": "중국 푸젠성 롄장현 황치반도",
+      "country": "중국",
+      "lat": 26.07,
+      "lng": 119.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.3,
+      "temp_min_c": 25.3,
+      "temp_max_c": 27.6,
+      "precip_mm": 77.1,
+      "wind_kmh_max": 26.8,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=26.0700&longitude=119.3000&start_date=2013-07-13&end_date=2013-07-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 7월 13일 오후 4시, 제7호 태풍 솔릭이 중국 푸젠성 롄장현 황치반도 연안에 상륙했다. 상륙 당시 최대 풍속은 초속 33m, 중심기압은 975헥토파스칼이었고, 푸젠·저장성에서는 40만 명 넘게 대피했다. 앞서 같은 날 새벽 대만 북부를 관통하며 3명이 숨지고 100명 넘게 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 푸젠성 롄장현 황치반도 격자는 비(WMO 63)에 최저 25.3°C·최고 27.6°C(일평균 26.3°C)였고, 강수량 77.1mm, 최대 풍속 26.8km/h였습니다. 2013년 7월 13일, 폭우를 몰고 온 태풍 솔릭이 푸젠성 연안의 하늘을 뒤덮었다.",
+      "significance": "대만과 중국 동남부 해안을 연달아 강타한 태풍으로, 여름철 대규모 사전 대피 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Soulik (2013) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Soulik_(2013)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "china",
+      "taiwan",
+      "2013",
+      "typhoon",
+      "soulik"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Soulik_2013-07-13_0545Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Soulik_2013-07-13_0545Z.jpg/1280px-Soulik_2013-07-13_0545Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Soulik_2013-07-13_0545Z.jpg",
+      "title": "File:Soulik 2013-07-13 0545Z.jpg",
+      "dateLabel": "2013-07-13 (확정)",
+      "credit": "NASA/MODIS Rapid Response System / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2013년 7월 13일 중국 푸젠성에 상륙하는 태풍 솔릭 — 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 7월 13일, 태풍 솔릭이 푸젠성의 하늘로 상륙하며 강풍과 폭우를 쏟아냈다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시(현지시간)"
+  }
+]

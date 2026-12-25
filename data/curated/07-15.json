@@ -1,0 +1,209 @@
+[
+  {
+    "id": "kr-gungpyeong-underpass-2023",
+    "slug": "gungpyeong-underpass-2023",
+    "mmdd": "07-15",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 7월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "궁평2지하차도 침수 — 미호강이 덮친 새벽",
+    "one_liner": "2023년 7월 15일, 충북 청주 궁평2지하차도가 미호강 범람으로 물에 잠겨 차량 17대가 고립되고 14명이 숨졌습니다.",
+    "location": {
+      "name": "대한민국 충청북도 청주시 흥덕구 오송읍",
+      "country": "대한민국",
+      "lat": 36.62,
+      "lng": 127.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.7,
+      "temp_min_c": 22.8,
+      "temp_max_c": 25.9,
+      "precip_mm": 54.8,
+      "wind_kmh_max": 23.1,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.6200&longitude=127.4300&start_date=2023-07-15&end_date=2023-07-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 7월 15일, 충북 청주시 흥덕구 오송읍 궁평2지하차도가 집중호우로 불어난 미호강 물이 넘쳐 침수됐다. 차량 17대가 지하차도에 고립됐고, 1명이 구조됐으며 14명이 숨졌다. 전날부터 내린 장마비로 미호강 제방이 무너진 것이 직접 원인이었고, 이 사고로 지하차도 통제와 재난 대응 체계의 문제가 드러났다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 충청북도 청주시 흥덕구 오송읍 격자는 폭우(WMO 65)에 최저 22.8°C·최고 25.9°C(일평균 24.7°C)였고, 강수량 54.8mm, 최대 풍속 23.1km/h였습니다. 2023년 7월 15일, 폭우가 쏟아진 청주 오송의 하늘 아래로 미호강 물이 궁평2지하차도를 삼켰다.",
+      "significance": "2023년 여름 집중호우의 대표적 참사로, 지하차도 침수 대응과 재난 문자 체계 개선을 촉구했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 궁평2지하차도 침수 사고 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B6%81%ED%8F%892%EC%A7%80%ED%95%98%EC%B0%A8%EB%8F%84_%EC%B9%A8%EC%88%98_%EC%82%AC%EA%B3%A0"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "2023",
+      "flood",
+      "cheongju",
+      "heavy-rain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2023년 7월 15일, 폭우가 쏟아진 청주 오송에서 미호강이 넘쳐 지하차도를 삼켰다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-bandai-eruption-1888",
+    "slug": "bandai-eruption-1888",
+    "mmdd": "07-15",
+    "year": 1888,
+    "solar_year": 1888,
+    "display_date": "1888년 7월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "반다이산 분화 — 산이 무너지다",
+    "one_liner": "1888년 7월 15일, 일본 후쿠시마의 반다이산이 수증기 폭발과 함께 북쪽 산체가 무너져 내리며 500명 안팎이 숨졌습니다.",
+    "location": {
+      "name": "일본 후쿠시마현 반다이산",
+      "country": "일본",
+      "lat": 37.61,
+      "lng": 140.07
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 21.6,
+      "temp_min_c": 17.5,
+      "temp_max_c": 25.7,
+      "precip_mm": 6.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 15.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 15.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1888_TMIN_2m.nc?var=tmin&latitude=37.6100&longitude=140.0700&time_start=1888-07-15T00:00:00Z&time_end=1888-07-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1888년 7월 15일, 후쿠시마현 반다이산에서 수증기 폭발이 일어나 북쪽 산체가 무너져 내렸다. 산사태와 화쇄류가 산기슭 마을을 덮쳐 500명 안팎이 숨졌고, 강이 막혀 호수가 생기기도 했다. 며칠 전부터 지진과 굉음이 있었지만 대피로 이어지지 못했다.",
+      "weather_context": "20CRv3 재분석에서 이날 일본 후쿠시마현 반다이산 격자는 최저 17.5°C·최고 25.7°C, 강수량 6.0mm의 비 날씨로 재분석됩니다. 1888년 7월 15일, 비가 내리는 반다이산의 하늘에서 검은 화산재가 솟구치고 산체가 무너졌다.",
+      "significance": "근대 일본의 대표적 화산재해로, 화산 감시와 피난의 중요성을 알린 분화였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Bandai (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Bandai"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "japan",
+      "1888",
+      "volcano",
+      "bandai",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bandai-1888-10.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bandai-1888-10.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bandai-1888-10.jpg",
+      "title": "File:Bandai-1888-10.jpg",
+      "dateLabel": "1888년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1888년 분화로 연기를 내뿜는 반다이산 — 아이즈와카마쓰에서 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1888년 7월 15일, 반다이산의 하늘에서 화산재가 솟구치며 산기슭을 덮쳤다."
+  },
+  {
+    "id": "world-first-air-raid-1849",
+    "slug": "first-air-raid-1849",
+    "mmdd": "07-15",
+    "year": 1849,
+    "solar_year": 1849,
+    "display_date": "1849년 7월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베네치아의 하늘에서 — 첫 공중 폭격",
+    "one_liner": "1849년 7월 15일, 베네치아를 포위한 오스트리아군이 폭탄을 매단 열기구를 띄워 사상 첫 공중 폭격을 시도했습니다.",
+    "location": {
+      "name": "이탈리아 베네치아",
+      "country": "이탈리아",
+      "lat": 45.44,
+      "lng": 12.33
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 23.2,
+      "temp_min_c": 21.1,
+      "temp_max_c": 25.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1849_TMIN_2m.nc?var=tmin&latitude=45.4400&longitude=12.3300&time_start=1849-07-15T00:00:00Z&time_end=1849-07-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1849년 7월 15일, 제1차 이탈리아 독립전쟁 중 베네치아를 포위한 오스트리아군이 폭탄을 매단 종이 열기구 약 200개를 띄웠다. 기구들은 바람을 타고 도시로 날아갔지만 대부분 빗나가 큰 피해는 없었다. 하늘에서 폭탄을 떨어뜨리려 한 이 시도는 후대에 '최초의 공중 폭격'으로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 이탈리아 베네치아 격자는 최저 21.1°C·최고 25.4°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1849년 7월 15일, 구름 조금 낀 베네치아의 하늘에 폭탄을 매단 열기구들이 떠올랐다.",
+      "significance": "항공 무기의 원형으로 꼽히는 시도로, 20세기 공중전의 가능성을 미리 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Incendiary balloon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Incendiary_balloon"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1849",
+      "balloon",
+      "venice",
+      "war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1849년 7월 15일, 베네치아의 하늘에 폭탄을 단 열기구가 처음으로 떠올랐다."
+  }
+]

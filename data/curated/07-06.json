@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-r34-atlantic-1919",
+    "slug": "r34-atlantic-1919",
+    "mmdd": "07-06",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "R.34 — 비행선으로 대서양을 동쪽에서 서쪽으로",
+    "one_liner": "1919년 7월 6일, 영국 비행선 R.34가 스코틀랜드에서 뉴욕 롱아일랜드까지 날아 동서 대서양 횡단을 처음 해냈습니다.",
+    "location": {
+      "name": "미국 뉴욕주 미니올라",
+      "country": "미국",
+      "lat": 40.742,
+      "lng": -73.64
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 28.7,
+      "temp_min_c": 22.2,
+      "temp_max_c": 35.2,
+      "precip_mm": 8.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=40.7420&longitude=286.3600&time_start=1919-07-06T00:00:00Z&time_end=1919-07-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 7월 2일 스코틀랜드 이스트포춘을 떠난 영국 해군의 경성 비행선 R.34가 7월 6일 뉴욕 롱아일랜드의 미니올라에 닿았다. 108시간 가까이 걸린 비행으로, 동쪽에서 서쪽으로 대서양을 건넌 첫 항공기였고, 이어 영국으로 돌아오며 첫 왕복 횡단을 이뤘다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕주 미니올라 격자는 최저 22.2°C·최고 35.2°C, 강수량 8.2mm의 비 날씨로 재분석됩니다. 1919년 7월 6일, 비가 내리는 미니올라의 하늘에서 108시간을 날아온 R.34가 천천히 내려앉았다.",
+      "significance": "비행선 시대 대서양 횡단의 가능성을 연 첫 동서 횡단 비행이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — R33-class airship (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/R33-class_airship"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "aviation",
+      "1919",
+      "airship",
+      "atlantic",
+      "r34"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Airship_R34_landing_in_New_York_July_1919.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Airship_R34_landing_in_New_York_July_1919.jpg/1280px-Airship_R34_landing_in_New_York_July_1919.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Airship_R34_landing_in_New_York_July_1919.jpg",
+      "title": "File:Airship R34 landing in New York July 1919.jpg",
+      "dateLabel": "1919년 7월 (확정)",
+      "credit": "New-York tribune / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1919년 7월, 뉴욕 미니올라에 내려앉는 영국 비행선 R.34",
+      "verified": true
+    },
+    "whyThisDaySky": "1919년 7월 6일, 뉴욕의 하늘에 108시간을 날아온 비행선 R.34가 모습을 드러냈다."
+  },
+  {
+    "id": "world-battle-aqaba-1917",
+    "slug": "battle-aqaba-1917",
+    "mmdd": "07-06",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아카바 전투 — 사막을 가로지른 로렌스와 아랍군",
+    "one_liner": "1917년 7월 6일, T. E. 로렌스가 이끄는 아랍 반군이 오스만군의 홍해 항구 아카바를 점령했습니다.",
+    "location": {
+      "name": "요르단 아카바",
+      "country": "요르단",
+      "lat": 29.532,
+      "lng": 35.006
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 27.8,
+      "temp_min_c": 19.5,
+      "temp_max_c": 36.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 35.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 35.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=29.5320&longitude=35.0060&time_start=1917-07-06T00:00:00Z&time_end=1917-07-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 7월 6일, 셰리프 나시르와 아우다 아부 타이의 아랍군이 T. E. 로렌스의 조언을 받아 홍해 항구 아카바를 공격했다. 이들은 와디 룸의 사막을 가로질러 오스만군의 후방을 기습했고, 항구를 점령했다. 아카바 함락으로 영국군은 시나이에서 팔레스타인으로 이어지는 보급로를 확보했다.",
+      "weather_context": "20CRv3 재분석에서 이날 요르단 아카바 격자는 최저 19.5°C·최고 36.0°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1917년 7월 6일, 36도를 넘는 사막의 하늘 아래에서 아랍군이 아카바에 들어섰다.",
+      "significance": "아랍 반란의 전환점으로, 사막 기동과 비정규전의 대표 사례로 꼽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Aqaba (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "ww1",
+      "1917",
+      "aqaba",
+      "arab-revolt",
+      "lawrence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Foto_genomen_door_Lawrence_of_Arabia_%28T.E._Lawrence%29_van_de_aanval_op_Akaba_een_vaandeldrager_op_een_kameel%2C_Bestanddeelnr_22055_046.tif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Foto_genomen_door_Lawrence_of_Arabia_%28T.E._Lawrence%29_van_de_aanval_op_Akaba_een_vaandeldrager_op_een_kameel%2C_Bestanddeelnr_22055_046.tif/1280px-Foto_genomen_door_Lawrence_of_Arabia_%28T.E._Lawrence%29_van_de_aanval_op_Akaba_een_vaandeldrager_op_een_kameel%2C_Bestanddeelnr_22055_046.tif",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Foto_genomen_door_Lawrence_of_Arabia_(T.E._Lawrence)_van_de_aanval_op_Akaba_een_vaandeldrager_op_een_kameel,_Bestanddeelnr_22055_046.tif",
+      "title": "File:Foto genomen door Lawrence of Arabia (T.E. Lawrence) van de aanval op Akaba een vaandeldrager op een kameel, Bestanddeelnr 22055 046.tif",
+      "dateLabel": "1917-07-06 (확정)",
+      "credit": "Lawrence, T.E. / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1917년 7월 6일 아카바에 입성한 아랍군 — T. E. 로렌스가 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 7월 6일, 불볕더위의 사막 하늘 아래에서 아랍군이 홍해 항구 아카바를 차지했다."
+  },
+  {
+    "id": "world-chek-lap-kok-1998",
+    "slug": "chek-lap-kok-1998",
+    "mmdd": "07-06",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첵랍콕 공항 개항 — 바다 위의 활주로",
+    "one_liner": "1998년 7월 6일, 홍콩 첵랍콕 국제공항이 개항하며 바다를 메워 만든 새 관문이 열렸습니다.",
+    "location": {
+      "name": "중국 홍콩 첵랍콕 국제공항",
+      "country": "중국",
+      "lat": 22.308,
+      "lng": 113.918
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 26.2,
+      "temp_min_c": 25.5,
+      "temp_max_c": 27.3,
+      "precip_mm": 15.4,
+      "wind_kmh_max": 13.8,
+      "station_distance_km": 1.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.3080&longitude=113.9180&start_date=1998-07-06&end_date=1998-07-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 7월 6일, 홍콩 첵랍콕 국제공항이 개항했다. 도심 한복판의 카이탁 공항을 대신해 란타우섬 옆 바다를 메워 만든 공항으로, 개항 당시 세계에서 가장 큰 여객 터미널을 갖췄다. 홍콩은 새 공항으로 국제 항공 허브의 자리를 다시 세웠다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 홍콩 첵랍콕 국제공항 격자는 비(WMO 61)에 최저 25.5°C·최고 27.3°C(일평균 26.2°C)였고, 강수량 15.4mm, 최대 풍속 13.8km/h였습니다. 1998년 7월 6일, 비가 내리는 란타우섬 하늘 아래로 첵랍콕의 첫 여객기가 활주로에 내려앉았다.",
+      "significance": "대형 해안 매립 공항의 상징으로, 홍콩 반환 뒤 대규모 기반 시설 사업의 첫 완공이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hong Kong International Airport (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "hong-kong",
+      "1998",
+      "aviation",
+      "airport",
+      "infrastructure"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hong_Kong_International_Airport_%28526352478%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hong_Kong_International_Airport_%28526352478%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_International_Airport_(526352478).jpg",
+      "title": "File:Hong Kong International Airport (526352478).jpg",
+      "dateLabel": "2007-06-02 (확정)",
+      "credit": "Thierry from Le Plessis Robinson, France / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "첵랍콕 국제공항 전경 — 2007년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1998년 7월 6일, 비 내리는 첵랍콕의 하늘에서 홍콩의 새 항공 시대가 열렸다."
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-lituya-bay-1958",
+    "slug": "lituya-bay-1958",
+    "mmdd": "07-09",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 7월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리투야만 메가쓰나미 — 524m의 물벽",
+    "one_liner": "1958년 7월 9일 밤, 알래스카 리투야만에서 지진으로 산사태가 일어나 높이 524m의 거대한 쓰나미가 밀려왔습니다.",
+    "location": {
+      "name": "미국 알래스카주 리투야만",
+      "country": "미국",
+      "lat": 58.65,
+      "lng": -137.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.3,
+      "temp_min_c": 8.6,
+      "temp_max_c": 11.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 4.7,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=58.6500&longitude=-137.5500&start_date=1958-07-09&end_date=1958-07-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 7월 9일 오후 10시 15분(태평양 표준시), 알래스카 남동부 리투야만에서 규모 7.8~8.3의 지진이 일어났다. 만 끝의 산비탈이 무너져 내리며 물이 밀려 올라 최대 524m 높이까지 나무를 쓸어냈다. 거대한 물벽은 만 입구의 어선들을 덮쳐 5명이 숨졌고, 근대에 기록된 가장 높은 쓰나미로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 알래스카주 리투야만 격자는 흐림(WMO 3)에 최저 8.6°C·최고 11.9°C(일평균 10.3°C)였고, 강수량 0.0mm, 최대 풍속 4.7km/h였습니다. 1958년 7월 9일 밤, 알래스카 리투야만의 하늘 아래에서 산비탈이 무너지고 524m의 물벽이 솟구쳤다.",
+      "significance": "현대 계측 사상 가장 높은 쓰나미로, 메가쓰나미 연구의 기준이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1958 Lituya Bay earthquake and megatsunami (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1958",
+      "alaska",
+      "earthquake",
+      "tsunami"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lituya_Bay_overview.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lituya_Bay_overview.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lituya_Bay_overview.jpg",
+      "title": "File:Lituya Bay overview.jpg",
+      "dateLabel": "1958년 여름",
+      "credit": "D.J. Miller, United States Geological Survey / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1958년 7월 쓰나미 몇 주 뒤의 리투야만 — 밀려난 숲의 흔적",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 7월 9일 밤, 리투야만의 하늘 아래에서 524m 높이의 물벽이 솟구쳤다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 10시 15분(PST)"
+  },
+  {
+    "id": "world-south-sudan-2011",
+    "slug": "south-sudan-2011",
+    "mmdd": "07-09",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 7월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "남수단 독립 — 세계 최신 국가의 탄생",
+    "one_liner": "2011년 7월 9일, 남수단이 수단에서 독립하며 세계에서 가장 새로운 독립국 중 하나가 됐습니다.",
+    "location": {
+      "name": "남수단 주바",
+      "country": "남수단",
+      "lat": 4.8594,
+      "lng": 31.5713
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 26.8,
+      "temp_min_c": 22.2,
+      "temp_max_c": 32.2,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=4.8594&longitude=31.5713&start_date=2011-07-09&end_date=2011-07-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 7월 9일, 남수단이 수단으로부터 독립을 선언했다. 2011년 1월 주민투표에서 98.8%가 독립을 지지했고, 수십 년 내전 끝에 아프리카 54번째 국가가 탄생했다. 주바에서 열린 독립 선포식에는 전 세계 지도자들이 참석했고, 남수단은 유엔 회원국이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 남수단 주바 격자는 이슬비(WMO 51)에 최저 22.2°C·최고 32.2°C(일평균 26.8°C)였고, 강수량 0.4mm, 최대 풍속 10.7km/h였습니다. 2011년 7월 9일, 구름 낀 주바의 하늘 아래에서 남수단 국기가 처음 올라갔다.",
+      "significance": "아프리카 탈식민지화 이후 최대의 국경 재편으로, 수단 분열의 결과이자 새로운 내전의 출발점이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — South Sudan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/South_Sudan"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "south-sudan",
+      "2011",
+      "independence",
+      "sudan",
+      "africa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/South_Sudan_independence_celebration_in_Juba.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/South_Sudan_independence_celebration_in_Juba.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:South_Sudan_independence_celebration_in_Juba.jpg",
+      "title": "File:South Sudan independence celebration in Juba.jpg",
+      "dateLabel": "2011-07-09 (확정)",
+      "credit": "USAID Africa Bureau / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2011년 7월 9일 주바에서 열린 남수단 독립 축하 행사 — USAID",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 7월 9일, 주바의 하늘 아래에서 세계에서 가장 새로운 나라 남수단이 문을 열었다."
+  },
+  {
+    "id": "world-starfish-prime-1962",
+    "slug": "starfish-prime-1962",
+    "mmdd": "07-09",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 7월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스타피시 프라임 — 하늘에서 터진 핵",
+    "one_liner": "1962년 7월 9일, 미국이 태평양 상공 400km에서 1.4메가톤 핵실험을 터뜨려 인공 오로라와 전자기 펄스를 만들었습니다.",
+    "location": {
+      "name": "태평양 존스턴 환초",
+      "country": "미국령 존스턴 환초",
+      "lat": 16.73,
+      "lng": -169.52
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.2,
+      "temp_min_c": 24.5,
+      "temp_max_c": 25.9,
+      "precip_mm": 3.1,
+      "wind_kmh_max": 33.5,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7300&longitude=-169.5200&start_date=1962-07-09&end_date=1962-07-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 7월 9일, 미국은 태평양 존스턴 환초 상공 약 400km에서 1.4메가톤급 '스타피시 프라임' 핵실험을 실시했다. 폭발은 하와이 밤하늘에 인공 오로라를 띄우고 강력한 전자기 펄스로 하와이의 전화·전력망과 인공위성에 피해를 줬다. 우주 핵실험이 전자기기에 미치는 영향을 처음으로 크게 드러낸 실험이었다.",
+      "weather_context": "ERA5 재분석에서 이날 태평양 존스턴 환초 격자는 이슬비(WMO 51)에 최저 24.5°C·최고 25.9°C(일평균 25.2°C)였고, 강수량 3.1mm, 최대 풍속 33.5km/h였습니다. 1962년 7월 9일 밤, 태평양 상공 400km에서 핵폭발이 번쩍이며 하와이의 하늘에 붉은 오로라가 번졌다.",
+      "significance": "우주 핵실험의 위험과 전자기 펄스의 위력을 보여준 사례로, 1963년 부분적 핵실험 금지 조약 논의를 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Starfish Prime (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Starfish_Prime"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "nuclear",
+      "1962",
+      "space",
+      "starfish-prime",
+      "pacific"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Starfish_Prime_aurora_from_Honolulu_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Starfish_Prime_aurora_from_Honolulu_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Starfish_Prime_aurora_from_Honolulu_2.jpg",
+      "title": "File:Starfish Prime aurora from Honolulu 2.jpg",
+      "dateLabel": "1962-07-09 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1962년 7월 9일 스타피시 프라임 핵폭발로 호놀룰루 하늘에 나타난 인공 오로라",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 7월 9일 밤, 태평양 상공의 하늘에 인공 오로라가 번쩍이며 우주 핵실험의 위력을 드러냈다.",
+    "time_of_day": "night"
+  }
+]

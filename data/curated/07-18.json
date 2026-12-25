@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-anshi-siege-645",
+    "slug": "anshi-siege-645",
+    "mmdd": "07-18",
+    "year": 645,
+    "solar_year": 645,
+    "display_date": "645년 7월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": "중국 사서의 음력 6월 기록을 양력 645년 7월 18일로 정리한 연표를 따랐으며, 환산에 하루 이틀 차이가 있을 수 있습니다.",
+    "era": "three-kingdoms",
+    "region": "kr",
+    "scope": "global",
+    "title": "안시성 전투 — 이른 추위에 물러난 당군",
+    "one_liner": "645년 7월 18일, 당 태종과 이세적의 군대가 고구려 안시성에 이르러 두 달 넘게 포위했지만 성을 함락하지 못하고 물러났습니다.",
+    "location": {
+      "name": "고구려 안시성 (현 중국 랴오닝성 하이청 일대)",
+      "country": "고구려",
+      "lat": 40.85,
+      "lng": 122.75
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "이른 추위",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "7세기 사서 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "황제는 요동이 일찍 추워져서 풀이 마르고 물이 얼므로 군사와 군마가 오래 머물기 어렵고, 또한 군량이 떨어져갔으므로 명하여 철군(撤軍)하도록 하였다.",
+      "hanja_seal": "寒",
+      "source_name": "우리역사넷 — 안시성 전투",
+      "source_url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_014_0020"
+    },
+    "editorial": {
+      "summary": "645년 7월 18일, 당 태종과 이세적이 이끄는 당군이 고구려 안시성에 이르러 포위를 시작했다. 성주와 군민은 두 달 넘게 성을 지켰고, 당군은 끝내 함락하지 못했다. 삼국사기는 그해 요동이 일찍 추워 풀이 마르고 물이 얼어 군량이 떨어지자 당 태종이 철군을 명했다고 전한다.",
+      "weather_context": "645년 7월 18일, 안시성 아래에 당군이 이르렀고, 그해 요동은 이른 추위로 물이 얼어 당군이 물러났다.",
+      "significance": "고구려가 당의 대규모 침공을 막아낸 대표적 전투로, 안시성 성주의 항전이 널리 알려졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 안시성 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%8B%9C%EC%84%B1_%EC%A0%84%ED%88%AC"
+        },
+        {
+          "title": "우리역사넷 — 안시성 전투",
+          "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_014_0020"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "goguryeo",
+      "645",
+      "anshi",
+      "tang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "645년 7월 18일, 안시성 아래에 당군이 이르렀지만 이른 추위와 항전에 막혀 물러났다."
+  },
+  {
+    "id": "world-gemini-10-1966",
+    "slug": "gemini-10-1966",
+    "mmdd": "07-18",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 7월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제미니 10호 — 궤도에서 두 번 만나다",
+    "one_liner": "1966년 7월 18일, NASA 제미니 10호가 발사돼 존 영과 마이클 콜린스를 태우고 궤도 랑데부와 우주 유영을 수행했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 26.2,
+      "temp_min_c": 25.0,
+      "temp_max_c": 28.1,
+      "precip_mm": 0.6,
+      "wind_kmh_max": 16.1,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1966-07-18&end_date=1966-07-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 7월 18일, NASA 제미니 10호가 케네디 우주센터에서 발사됐다. 존 영과 마이클 콜린스는 발사 100분 뒤 아제나 표적 위성과 도킹하고, 다른 아제나 위성을 향해 1,800km를 추격해 두 번째 랑데부를 해냈다. 콜린스는 우주 유영으로 마이크로미터 유성 입자 실험을 설치했고, 제미니 계획의 랑데부 능력을 입증했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 25.0°C·최고 28.1°C(일평균 26.2°C)였고, 강수량 0.6mm, 최대 풍속 16.1km/h였습니다. 1966년 7월 18일, 이슬비가 흩뿌리는 케네디 우주센터의 하늘로 제미니 10호가 솟아올랐다.",
+      "significance": "유인 우주선의 궤도 랑데부와 도킹 기술을 넓힌 임무로, 아폴로 계획의 기반을 다졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gemini 10 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gemini_10"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "1966",
+      "nasa",
+      "gemini",
+      "rendezvous"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Gemini_X_launch_July_18%2C_1966.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Gemini_X_launch_July_18%2C_1966.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gemini_X_launch_July_18,_1966.jpg",
+      "title": "File:Gemini X launch July 18, 1966.jpg",
+      "dateLabel": "1966-07-18 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1966년 7월 18일 케네디 우주센터에서 발사되는 제미니 10호",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 7월 18일, 케네디 우주센터의 하늘로 제미니 10호가 솟아올랐다."
+  },
+  {
+    "id": "world-soufriere-hills-1995",
+    "slug": "soufriere-hills-1995",
+    "mmdd": "07-18",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 7월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "수프리에르힐스 분화 — 몬트세랫을 덮친 화산재",
+    "one_liner": "1995년 7월 18일, 카리브해 몬트세랫의 수프리에르힐스 화산이 오랜 잠에서 깨어나며 섬을 화산재로 덮었습니다.",
+    "location": {
+      "name": "영국령 몬트세랫섬 수프리에르힐스",
+      "country": "몬트세랫",
+      "lat": 16.71,
+      "lng": -62.18
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.3,
+      "temp_min_c": 21.0,
+      "temp_max_c": 23.6,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 33.0,
+      "station_distance_km": 6.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7100&longitude=-62.1800&start_date=1995-07-18&end_date=1995-07-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 7월 18일, 카리브해 몬트세랫의 수프리에르힐스 화산이 20세기 들어 처음 분화를 시작했다. 화산재와 연기가 섬을 덮치며 수도 플리머스의 주민들이 대피했고, 이후 몇 년간 분화가 이어져 플리머스는 폐허가 됐다. 섬의 절반 이상이 거주 불가능해졌고 주민의 대다수가 섬을 떠났다.",
+      "weather_context": "ERA5 재분석에서 이날 영국령 몬트세랫섬 수프리에르힐스 격자는 이슬비(WMO 51)에 최저 21.0°C·최고 23.6°C(일평균 22.3°C)였고, 강수량 0.1mm, 최대 풍속 33.0km/h였습니다. 1995년 7월 18일, 몬트세랫의 하늘에서 수프리에르힐스 화산의 재와 연기가 피어올랐다.",
+      "significance": "20세기 후반 카리브해의 대표적 화산재해로, 수도가 폐허가 된 섬의 역사를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Soufrière Hills (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Soufri%C3%A8re_Hills"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "montserrat",
+      "1995",
+      "volcano",
+      "caribbean",
+      "evacuation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Eruption_of_Soufriere_Hills_Volcano%2C_Montserrat_%2815116%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Eruption_of_Soufriere_Hills_Volcano%2C_Montserrat_%2815116%29.jpg/1280px-Eruption_of_Soufriere_Hills_Volcano%2C_Montserrat_%2815116%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Eruption_of_Soufriere_Hills_Volcano,_Montserrat_(15116).jpg",
+      "title": "File:Eruption of Soufriere Hills Volcano, Montserrat (15116).jpg",
+      "dateLabel": "2005년 7월 (확정)",
+      "credit": "NASA image created by Jesse Allen, Earth Observatory, using data obtained from the MODIS Rapid Response team. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2005년 7월 수프리에르힐스 화산 분화의 위성 사진 — 1995년 분화 뒤에도 이어진 활동",
+      "verified": true
+    },
+    "whyThisDaySky": "1995년 7월 18일, 몬트세랫의 하늘에서 오랜 잠을 깬 화산이 재를 뿌리기 시작했다."
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-ss-united-states-1952",
+    "slug": "ss-united-states-1952",
+    "mmdd": "07-03",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 7월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "SS 유나이티드 스테이츠 — 사흘 만의 대서양",
+    "one_liner": "1952년 7월 3일, 미국 여객선 SS 유나이티드 스테이츠가 첫 항해에서 뉴욕~르아브르를 사흘 남짓 만에 건너 블루 리본을 차지했습니다.",
+    "location": {
+      "name": "미국 뉴욕항",
+      "country": "미국",
+      "lat": 40.7,
+      "lng": -74.02
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.4,
+      "temp_min_c": 17.1,
+      "temp_max_c": 29.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.5,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7000&longitude=-74.0200&start_date=1952-07-03&end_date=1952-07-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1952년 7월 3일, 미국 여객선 SS 유나이티드 스테이츠가 뉴욕을 떠나 첫 대서양 항해에 나섰다. 7월 7일 르아브르에 닿으며 평균 35노트가 넘는 속도로 사흘 남짓 만에 대서양을 건너 블루 리본을 차지했다. 2차 세계대전 뒤 냉전 속에서 미국 조선 기술을 과시한 선박이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕항 격자는 맑음(WMO 0)에 최저 17.1°C·최고 29.5°C(일평균 23.4°C)였고, 강수량 0.0mm, 최대 풍속 16.5km/h였습니다. 1952년 7월 3일, 맑은 여름 하늘 아래 뉴욕항을 떠난 유나이티드 스테이츠호가 대서양으로 항로를 열었다.",
+      "significance": "대서양 최고 속도 기록을 세운 미국 여객선의 상징으로, 당시 조선·항해 기술의 정점이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS United States (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_United_States"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "maritime",
+      "1952",
+      "united-states",
+      "atlantic",
+      "blue-riband"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/SS_United_States_on_maiden_voyage_from_Southampton.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/SS_United_States_on_maiden_voyage_from_Southampton.jpg/1280px-SS_United_States_on_maiden_voyage_from_Southampton.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SS_United_States_on_maiden_voyage_from_Southampton.jpg",
+      "title": "File:SS United States on maiden voyage from Southampton.jpg",
+      "dateLabel": "1952년",
+      "credit": "My late father / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1952년 첫 항해를 마친 SS 유나이티드 스테이츠 — 영국 포츠머스 앞바다에서 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1952년 7월 3일, 맑은 뉴욕항의 하늘 아래에서 유나이티드 스테이츠호가 대서양으로 출항했다."
+  },
+  {
+    "id": "world-pickett-charge-1863",
+    "slug": "pickett-charge-1863",
+    "mmdd": "07-03",
+    "year": 1863,
+    "solar_year": 1863,
+    "display_date": "1863년 7월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "피켓의 돌격 — 게티스버그 사흘째 오후",
+    "one_liner": "1863년 7월 3일 오후, 남군 약 1만 2천 명이 게티스버그 북군 진지를 향해 돌격했지만 큰 피해를 입고 물러났습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 게티스버그",
+      "country": "미국",
+      "lat": 39.81,
+      "lng": -77.23
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 23.4,
+      "temp_min_c": 17.1,
+      "temp_max_c": 29.6,
+      "precip_mm": 3.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1863_TMIN_2m.nc?var=tmin&latitude=39.8100&longitude=282.7700&time_start=1863-07-03T00:00:00Z&time_end=1863-07-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1863년 7월 3일 오후, 로버트 리의 남군은 조지 피켓 등이 이끄는 약 1만 2천 명을 게티스버그 능선의 북군 진지로 돌격시켰다. 포격 뒤 펼쳐진 보병 돌격은 북군 포화에 무너졌고 남군은 수천 명의 사상자를 냈다. 이 실패로 남군의 북부 침공은 꺾였다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 펜실베이니아주 게티스버그 격자는 최저 17.1°C·최고 29.6°C, 강수량 3.1mm의 비 날씨로 재분석됩니다. 1863년 7월 3일, 비가 지난 뒤 무더워진 게티스버그의 하늘 아래로 남군의 돌격이 이어졌다.",
+      "significance": "남북전쟁의 전환점으로 꼽히는 게티스버그 전투의 마지막 대규모 공격이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pickett's Charge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pickett%27s_Charge"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1863",
+      "gettysburg",
+      "civil-war",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Union_Infantry_and_Artillery_Advancing_Toward_The_Angle_July_3%2C_1863_--_Gettysburg_%28PA%29_Cyclorama_2012.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Union_Infantry_and_Artillery_Advancing_Toward_The_Angle_July_3%2C_1863_--_Gettysburg_%28PA%29_Cyclorama_2012.jpg/1280px-Union_Infantry_and_Artillery_Advancing_Toward_The_Angle_July_3%2C_1863_--_Gettysburg_%28PA%29_Cyclorama_2012.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Union_Infantry_and_Artillery_Advancing_Toward_The_Angle_July_3,_1863_--_Gettysburg_(PA)_Cyclorama_2012.jpg",
+      "title": "File:Union Infantry and Artillery Advancing Toward The Angle July 3, 1863 -- Gettysburg (PA) Cyclorama 2012.jpg",
+      "dateLabel": "2012년",
+      "credit": "Ron Cogswell / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1863년 피켓의 돌격을 그린 게티스버그 사이클로라마(1883년 작) 일부 — 2012년 전시 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1863년 7월 3일 오후, 게티스버그의 들판을 가로지른 돌격이 남군의 운명을 갈랐다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-quebec-founded-1608",
+    "slug": "quebec-founded-1608",
+    "mmdd": "07-03",
+    "year": 1608,
+    "solar_year": 1608,
+    "display_date": "1608년 7월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "케벡 건설 — 샹플랭이 세운 첫 정착지",
+    "one_liner": "1608년 7월 3일, 사뮈엘 드 샹플랭이 세인트로렌스강변에 케벡 정착지를 세웠습니다.",
+    "location": {
+      "name": "캐나다 퀘벡주 케벡",
+      "country": "캐나다",
+      "lat": 46.813,
+      "lng": -71.208
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "정착 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1608년 정착 당일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Quebec was founded by Samuel de Champlain, a French explorer and diplomat, on 3 July 1608, and at the site of a long abandoned St. Lawrence Iroquoian settlement called Stadacona.",
+      "hanja_seal": "初",
+      "source_name": "Wikipedia — Quebec City",
+      "source_url": "https://en.wikipedia.org/wiki/Quebec_City"
+    },
+    "editorial": {
+      "summary": "1608년 7월 3일, 프랑스 탐험가 사뮈엘 드 샹플랭은 세인트로렌스강이 좁아지는 곳에 케벡 정착지를 세웠다. 알곤킨어로 '강이 좁아지는 곳'을 뜻하는 이름이었고, 모피 교역의 거점이자 프랑스가 북미에 세운 첫 영구 정착지가 됐다. 1759년 영국군이 점령할 때까지 뉴프랑스의 중심이었다.",
+      "weather_context": "1608년 7월 3일, 세인트로렌스강이 좁아지는 하늘 아래에 케벡이라는 이름의 정착지가 섰다.",
+      "significance": "프랑스령 북미(뉴프랑스)의 출발점이자 캐나다 퀘벡주의 기원이 된 정착지였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Quebec City (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Quebec_City"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "canada",
+      "1608",
+      "quebec",
+      "champlain",
+      "colonial"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1608년 7월 3일, 세인트로렌스강변의 하늘 아래에 프랑스의 첫 북미 정착지 케벡이 섰다."
+  }
+]

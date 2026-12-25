@@ -1,0 +1,209 @@
+[
+  {
+    "id": "kr-central-korea-flood-2011",
+    "slug": "central-korea-flood-2011",
+    "mmdd": "07-27",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 7월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "중부 집중호우 — 우면산과 춘천의 산사태",
+    "one_liner": "2011년 7월 27일, 서울 우면산과 강원 춘천에서 산사태가 잇따라 발생하며 중부 집중호우로 69명이 숨지고 8명이 실종됐습니다.",
+    "location": {
+      "name": "대한민국 서울 서초구 우면산",
+      "country": "대한민국",
+      "lat": 37.47,
+      "lng": 127.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 23.4,
+      "temp_min_c": 22.6,
+      "temp_max_c": 24.7,
+      "precip_mm": 59.2,
+      "wind_kmh_max": 15.5,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4700&longitude=127.0000&start_date=2011-07-27&end_date=2011-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 7월 27일 오전, 서울 관악구에 시간당 110.5mm의 비가 쏟아지는 등 중부 지방에 집중호우가 이어졌다. 서울 서초구 우면산과 강원 춘천 신북읍에서 산사태가 발생해 주민과 펜션 이용객이 숨졌고, 도심 하천이 범람해 도로와 지하철이 멈췄다. 7월 25일부터 28일까지 이어진 비로 69명이 숨지고 8명이 실종됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 서초구 우면산 격자는 비(WMO 63)에 최저 22.6°C·최고 24.7°C(일평균 23.4°C)였고, 강수량 59.2mm, 최대 풍속 15.5km/h였습니다. 2011년 7월 27일 오전, 시간당 110mm가 넘는 비가 쏟아진 서울과 춘천의 하늘 아래에서 산사태가 났다.",
+      "significance": "도심 산사태와 지하차도·하천 범람이 겹친 대형 재난으로, 도시 방재 체계의 문제를 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2011년 7월 한국 중부 집중호우 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2011%EB%85%84_7%EC%9B%94_%ED%95%9C%EA%B5%AD_%EC%A4%91%EB%B6%80_%EC%A7%91%EC%A4%91%ED%98%B8%EC%9A%B0"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "2011",
+      "flood",
+      "seoul",
+      "landslide"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2011년 7월 27일, 폭우가 쏟아진 서울과 춘천의 하늘 아래에서 산사태가 마을을 덮쳤다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-transatlantic-telegraph-1866",
+    "slug": "transatlantic-telegraph-1866",
+    "mmdd": "07-27",
+    "year": 1866,
+    "solar_year": 1866,
+    "display_date": "1866년 7월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "대서양 전신선 — 두 대륙을 잇는 전선",
+    "one_liner": "1866년 7월 27일, 대서양 해저 전신선이 뉴펀들랜드에 연결되어 두 대륙이 처음으로 전신으로 이어졌습니다.",
+    "location": {
+      "name": "캐나다 뉴펀들랜드 하츠콘텐트",
+      "country": "캐나다",
+      "lat": 47.87,
+      "lng": -53.36
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 13.8,
+      "temp_min_c": 11.9,
+      "temp_max_c": 15.6,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1866_TMIN_2m.nc?var=tmin&latitude=47.8700&longitude=306.6400&time_start=1866-07-27T00:00:00Z&time_end=1866-07-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1866년 7월 27일, 영국의 대형 증기선 그레이트 이스턴이 뉴펀들랜드의 하츠콘텐트에 닿아 대서양 해저 전신선을 연결했다. 1858년 시도는 며칠 만에 끊겼고 1865년 케이블도 중간에 파손됐지만, 이번에는 연결이 유지됐다. 이후 대서양을 오가던 배 편지보다 훨씬 빠르게 뉴스와 상업 정보가 전달됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 뉴펀들랜드 하츠콘텐트 격자는 최저 11.9°C·최고 15.6°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1866년 7월 27일, 구름 조금 낀 하츠콘텐트의 하늘 아래로 대서양을 건넌 전신선이 상륙했다.",
+      "significance": "대서양 양안의 통신 시간을 며칠에서 몇 분으로 줄인 사건으로, 세계화의 초기 인프라가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Transatlantic telegraph cable (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "canada",
+      "1866",
+      "telegraph",
+      "atlantic",
+      "communication"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Great_Eastern_1866.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Great_Eastern_1866.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Eastern_1866.jpg",
+      "title": "File:Great Eastern 1866.jpg",
+      "dateLabel": "1866년 7월 (확정)",
+      "credit": "most likely Robert Edward Holloway (d. 1904) according to source / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1866년 7월 뉴펀들랜드 하츠콘텐트에 정박한 그레이트 이스턴호",
+      "verified": true
+    },
+    "whyThisDaySky": "1866년 7월 27일, 하츠콘텐트의 하늘 아래로 대서양을 건넌 첫 영구 전신선이 닿았다."
+  },
+  {
+    "id": "world-comet-first-flight-1949",
+    "slug": "comet-first-flight-1949",
+    "mmdd": "07-27",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 7월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "코멧 — 첫 제트 여객기의 비행",
+    "one_liner": "1949년 7월 27일, 영국 드해빌랜드 코멧 프로토타입이 첫 비행을 마치며 세계 최초의 제트 여객기 시대를 열었습니다.",
+    "location": {
+      "name": "영국 하트퍼드셔주 하트필드",
+      "country": "영국",
+      "lat": 51.76,
+      "lng": -0.24
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.9,
+      "temp_min_c": 17.7,
+      "temp_max_c": 24.4,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 22.3,
+      "station_distance_km": 5.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.7600&longitude=-0.2400&start_date=1949-07-27&end_date=1949-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 7월 27일, 영국 드해빌랜드가 만든 제트 여객기 코멧 1호 프로토타입이 하트필드 비행장에서 첫 비행을 했다. 후퇴익과 4개의 터보제트 엔진을 갖춘 코멧은 프로펠러 여객기보다 훨씬 빠르고 조용했으며, 1952년 세계 최초로 정기 여객 운항을 시작했다. 이후 1954년 두 차례 추락으로 운항이 중단됐지만, 코멧은 제트 여객기 시대의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 하트퍼드셔주 하트필드 격자는 이슬비(WMO 51)에 최저 17.7°C·최고 24.4°C(일평균 20.9°C)였고, 강수량 0.1mm, 최대 풍속 22.3km/h였습니다. 1949년 7월 27일, 이슬비가 흩뿌리는 하트필드의 하늘로 제트 여객기 코멧이 처음 떠올랐다.",
+      "significance": "세계 최초의 제트 여객기로, 장거리 항공 여행의 속도와 방식을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — De Havilland Comet (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/De_Havilland_Comet"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "aviation",
+      "1949",
+      "comet",
+      "jet",
+      "uk"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1949년 7월 27일, 하트필드의 하늘로 첫 제트 여객기 코멧이 떠올랐다."
+  }
+]

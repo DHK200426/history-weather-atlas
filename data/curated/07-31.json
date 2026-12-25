@@ -1,0 +1,205 @@
+[
+  {
+    "id": "kr-army-disbandment-1907",
+    "slug": "army-disbandment-1907",
+    "mmdd": "07-31",
+    "year": 1907,
+    "solar_year": 1907,
+    "display_date": "1907년 7월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대한제국 군대 해산 — 장맛비 내린 밤의 조칙",
+    "one_liner": "1907년 7월 31일 밤, 순종이 대한제국 군대 해산을 명하는 조칙을 내리며 13년 군제의 마지막 장이 시작됐습니다.",
+    "location": {
+      "name": "대한제국 한성부 (현 서울)",
+      "country": "대한제국",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 23.4,
+      "temp_min_c": 22.2,
+      "temp_max_c": 24.5,
+      "precip_mm": 19.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1907_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1907-07-31T00:00:00Z&time_end=1907-07-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1907년 7월 31일 밤 10시 40분, 순종은 군대 해산을 명하는 조칙을 내렸다. 일본은 정미7조약과 고종 강제 퇴위 뒤 대한제국 군대를 줄이려 했고, 이날 조칙으로 군대 해산 절차가 시작됐다. 이튿날 남대문 밖 훈련원에서 해산식이 열렸고, 무장 해제에 반발한 일부 군인은 의병에 합류했다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 한성부 격자는 최저 22.2°C·최고 24.5°C, 강수량 19.0mm의 강한 비 날씨로 재분석됩니다. 1907년 7월 31일 밤, 장맛비가 내리는 한성의 하늘 아래에서 대한제국 군대 해산 조칙이 내려졌다.",
+      "significance": "대한제국 군제의 붕괴와 의병 항쟁 확산을 이끈 사건으로, 일본의 군사 통제를 굳혔다.",
+      "sources": [
+        {
+          "title": "순종실록 — 순종 즉위년 7월 31일 (국사편찬위원회)",
+          "url": "https://sillok.history.go.kr/id/kzb_10007031_001"
+        },
+        {
+          "title": "Wikipedia — 대한제국군 해산 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EC%A0%9C%EA%B5%AD%EA%B5%B0_%ED%95%B4%EC%82%B0"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "1907",
+      "daehanjeguk",
+      "army",
+      "joseon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1907년 7월 31일 밤, 장맛비 내리는 한성의 하늘 아래에서 대한제국 군대 해산 조칙이 내려졌다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 10시 40분"
+  },
+  {
+    "id": "world-passchendaele-1917",
+    "slug": "passchendaele-1917",
+    "mmdd": "07-31",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 7월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파스헨다엘 전투 — 비와 진흙의 3차 이프르",
+    "one_liner": "1917년 7월 31일, 영국군이 벨기에 이프르 동쪽 파스헨다엘 능선을 향해 공세를 시작했지만 폭우와 진흙 속에서 막대한 피해를 냈습니다.",
+    "location": {
+      "name": "벨기에 서플랑드르 파스헨다엘",
+      "country": "벨기에",
+      "lat": 50.85,
+      "lng": 2.88
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.8,
+      "temp_min_c": 14.2,
+      "temp_max_c": 17.5,
+      "precip_mm": 11.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 5.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 5.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=50.8500&longitude=2.8800&time_start=1917-07-31T00:00:00Z&time_end=1917-07-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 7월 31일 새벽, 영국군은 벨기에 이프르 동쪽의 파스헨다엘 능선을 향해 필켐 능선 공격을 시작했다. 공세는 초반 일부 목표를 차지했지만, 8월부터 쏟아진 폭우로 땅이 진흙탕이 되며 전진이 더뎌졌다. 11월까지 이어진 전투에서 양군은 수십만 명의 사상자를 냈고, 파스헨다엘은 1차 세계대전 최악의 참호전으로 남았다.",
+      "weather_context": "20CRv3 재분석에서 이날 벨기에 서플랑드르 파스헨다엘 격자는 최저 14.2°C·최고 17.5°C, 강수량 11.7mm의 비 날씨로 재분석됩니다. 1917년 7월 31일, 비가 내리는 파스헨다엘의 하늘 아래에서 영국군의 대공세가 시작됐다.",
+      "significance": "진흙과 비가 전투를 뒤흔든 1차 세계대전의 대표적 참호전으로, 전쟁의 참혹함을 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Passchendaele (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Passchendaele"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ww1",
+      "1917",
+      "passchendaele",
+      "belgium",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1917년 7월 31일, 비 내리는 파스헨다엘의 하늘 아래에서 영국군의 대공세가 시작됐다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 3시 50분"
+  },
+  {
+    "id": "world-ranger-7-1964",
+    "slug": "ranger-7-1964",
+    "mmdd": "07-31",
+    "year": 1964,
+    "solar_year": 1964,
+    "display_date": "1964년 7월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레인저 7호 — 달 표면의 첫 근접 사진",
+    "one_liner": "1964년 7월 31일, NASA 레인저 7호가 달에 충돌하기 직전 17분 동안 4,300장의 근접 사진을 보내왔습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.7,
+      "temp_min_c": 16.9,
+      "temp_max_c": 30.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.3,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1980&longitude=-118.1720&start_date=1964-07-31&end_date=1964-07-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1964년 7월 31일, NASA 레인저 7호가 달 표면에 충돌하기 직전 약 17분 동안 4,300장의 사진을 지구로 전송했다. 사진은 달의 분화구와 바다를 1960년대 최고 해상도로 보여줬고, 레인저 계획의 첫 완전한 성공이었다. 이 사진들은 아폴로 착륙선 설계와 달 지질 연구에 귀중한 자료가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 맑음(WMO 0)에 최저 16.9°C·최고 30.7°C(일평균 23.7°C)였고, 강수량 0.0mm, 최대 풍속 13.3km/h였습니다. 1964년 7월 31일, 맑은 패서디나의 하늘 아래 제트추진연구소로 레인저 7호의 달 사진이 전송됐다.",
+      "significance": "달 근접 사진의 첫 성공으로, 미국의 달 탐사와 아폴로 계획에 중요한 자료를 제공했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ranger 7 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ranger_7"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "1964",
+      "nasa",
+      "moon",
+      "ranger"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1964년 7월 31일, 레인저 7호가 달에 부딪히기 전 마지막 순간까지 달 표면의 사진을 보내왔다."
+  }
+]

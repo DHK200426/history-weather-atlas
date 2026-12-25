@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kr-goryeo-founded-918",
+    "slug": "goryeo-founded-918",
+    "mmdd": "07-25",
+    "year": 918,
+    "solar_year": 918,
+    "display_date": "918년 7월 25일 (음력 6월 15일)",
+    "calendar_type": "lunar",
+    "calendar_note": "고려사 태조 1년(918) 음력 6월 15일 병진 기사를 양력 7월 25일로 환산한 국사편찬위원회 기록을 따랐습니다.",
+    "era": "goryeo",
+    "region": "kr",
+    "scope": "global",
+    "title": "고려 건국 — 철원 포정전의 새 국호",
+    "one_liner": "918년 7월 25일(음력 6월 15일), 왕건이 철원 포정전에서 즉위해 국호를 고려, 연호를 천수라 선포했습니다.",
+    "location": {
+      "name": "고려 철원 포정전 (현 강원도 철원)",
+      "country": "고려",
+      "lat": 38.15,
+      "lng": 127.31
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "즉위 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "918년 즉위 당일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "〈무인〉원년(918) 여름 6월 병진 〈태조(太祖)가〉 포정전(布政殿)에서 즉위하여 국호(國號)를 고려(高麗)라 하고 연호(年號)를 고쳐 천수(天授)라 하였다.",
+      "hanja_seal": "天",
+      "source_name": "고려사 — 태조 1년 6월 15일 병진 (국사편찬위원회)",
+      "source_url": "https://db.history.go.kr/goryeo/level.do?itemId=kr&levelId=kr_001r_0020_0010_0010"
+    },
+    "editorial": {
+      "summary": "918년 7월 25일(음력 6월 15일), 왕건은 철원 포정전에서 즉위해 국호를 '고려', 연호를 '천수'라 선포했다. 궁예의 고려를 무너뜨리고 새 왕조를 세운 날이었고, 왕건은 이후 후백제를 정복하고 한반도를 통일했다. 고려는 475년 뒤 조선 건국까지 이어지며 한국 중세사의 중심 왕조가 됐다.",
+      "weather_context": "918년 7월 25일, 철원 포정전의 하늘 아래에서 왕건이 국호 고려와 연호 천수를 선포했다.",
+      "significance": "한국 중세 왕조 고려의 출발점으로, 왕건의 즉위와 새 국호 선포가 이뤄진 날이다.",
+      "sources": [
+        {
+          "title": "고려사 — 태조 1년 6월 15일 병진 (국사편찬위원회)",
+          "url": "https://db.history.go.kr/goryeo/level.do?itemId=kr&levelId=kr_001r_0020_0010_0010"
+        },
+        {
+          "title": "Wikipedia — Taejo of Goryeo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Taejo_of_Goryeo"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "918",
+      "goryeo",
+      "taejo",
+      "founding"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "918년 7월 25일, 철원 포정전의 하늘 아래에서 왕건이 국호 고려를 선포하며 새 왕조를 열었다."
+  },
+  {
+    "id": "world-bleriot-channel-1909",
+    "slug": "bleriot-channel-1909",
+    "mmdd": "07-25",
+    "year": 1909,
+    "solar_year": 1909,
+    "display_date": "1909년 7월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "블레리오 11호 — 비행기로 처음 도버 해협을",
+    "one_liner": "1909년 7월 25일, 루이 블레리오가 단엽 비행기를 몰고 프랑스에서 영국까지 도버 해협을 처음 건넜습니다.",
+    "location": {
+      "name": "프랑스 칼레",
+      "country": "프랑스",
+      "lat": 51.13,
+      "lng": 1.31
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 14.6,
+      "temp_min_c": 12.6,
+      "temp_max_c": 16.6,
+      "precip_mm": 5.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 28.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 28.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1909_TMIN_2m.nc?var=tmin&latitude=51.1300&longitude=1.3100&time_start=1909-07-25T00:00:00Z&time_end=1909-07-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1909년 7월 25일 새벽, 루이 블레리오가 자작 단엽 비행기 '블레리오 11호'를 몰고 프랑스 칼레를 떠났다. 35km 남짓 떨어진 영국 도버 해안에 36분 만에 착륙하며 비행기로 도버 해협을 건넌 첫 사람이 됐다. 안개와 비로 시야가 나빴지만 그는 해협을 지나 영국 절벽 위 잔디밭에 내려앉았다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 칼레 격자는 최저 12.6°C·최고 16.6°C, 강수량 5.0mm의 비 날씨로 재분석됩니다. 1909년 7월 25일 새벽, 비와 안개가 낀 도버 해협의 하늘을 블레리오 11호가 가로질렀다.",
+      "significance": "비행기가 해협과 국가 사이를 넘을 수 있음을 보여준 초기 항공사의 이정표였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Louis Blériot (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "aviation",
+      "1909",
+      "bleriot",
+      "english-channel",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Louis_Bl%C3%A9riot_Dover_1909.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Louis_Bl%C3%A9riot_Dover_1909.jpg/1280px-Louis_Bl%C3%A9riot_Dover_1909.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Louis_Bl%C3%A9riot_Dover_1909.jpg",
+      "title": "File:Louis Blériot Dover 1909.jpg",
+      "dateLabel": "1909-07-25 (확정)",
+      "credit": "Worlds Grafic Press / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1909년 7월 25일 도버에 착륙한 뒤 블레리오 11호 옆에 선 루이 블레리오",
+      "verified": true
+    },
+    "whyThisDaySky": "1909년 7월 25일, 비와 안개가 낀 도버 해협의 하늘을 비행기가 처음 건넜다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽"
+  },
+  {
+    "id": "world-europe-heatwave-2019",
+    "slug": "europe-heatwave-2019",
+    "mmdd": "07-25",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 7월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2019 유럽 폭염 — 영국 38.7도의 날",
+    "one_liner": "2019년 7월 25일, 유럽 폭염이 정점에 이르러 영국 케임브리지가 38.7도, 벨기에가 41.8도를 기록했습니다.",
+    "location": {
+      "name": "영국 케임브리지",
+      "country": "영국",
+      "lat": 52.21,
+      "lng": 0.12
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 27.4,
+      "temp_min_c": 18.4,
+      "temp_max_c": 34.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.7,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.2100&longitude=0.1200&start_date=2019-07-25&end_date=2019-07-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 7월 25일, 유럽을 덮친 폭염이 정점에 이르렀다. 영국 케임브리지 식물원에서 38.7도가 관측돼 영국 역대 최고 기록을 새로 썼고, 벨기에 베헤인데이크에서는 41.8도까지 올랐다. 프랑스와 네덜란드도 국가 최고기온을 경신했고, 철도 운행 중단과 대피가 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 케임브리지 격자는 흐림(WMO 3)에 최저 18.4°C·최고 34.9°C(일평균 27.4°C)였고, 강수량 0.0mm, 최대 풍속 23.7km/h였습니다. 2019년 7월 25일, 영국 케임브리지의 하늘은 영국 관측 사상 최고인 38.7도까지 달아올랐다.",
+      "significance": "유럽 여러 나라가 동시에 국가 최고기온을 경신한 폭염으로, 기후 변화의 위험을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2019 European heatwaves (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2019_European_heatwaves"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "europe",
+      "2019",
+      "heatwave",
+      "uk",
+      "climate"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/July_25_2019_Europe_max_temperatures.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/July_25_2019_Europe_max_temperatures.png/1280px-July_25_2019_Europe_max_temperatures.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:July_25_2019_Europe_max_temperatures.png",
+      "title": "File:July 25 2019 Europe max temperatures.png",
+      "dateLabel": "2019-07-25 (확정)",
+      "credit": "NOAA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2019년 7월 25일 유럽 최고기온 지도 — 프랑스 42.6도 등",
+      "verified": true
+    },
+    "whyThisDaySky": "2019년 7월 25일, 케임브리지의 하늘이 영국 관측 사상 최고인 38.7도까지 달아올랐다."
+  }
+]

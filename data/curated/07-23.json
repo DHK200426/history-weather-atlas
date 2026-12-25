@@ -1,0 +1,233 @@
+[
+  {
+    "id": "kr-imo-incident-1882",
+    "slug": "imo-incident-1882",
+    "mmdd": "07-23",
+    "year": 1882,
+    "solar_year": 1882,
+    "display_date": "1882년 7월 23일 (음력 6월 9일)",
+    "calendar_type": "lunar",
+    "calendar_note": "1882년 음력 6월 9일을 양력 7월 23일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "임오군란 — 비 내리는 한성의 봉기",
+    "one_liner": "1882년 7월 23일(음력 6월 9일), 13개월 밀린 봉급미에 분노한 구식 군인들이 봉기해 한성에서 폭동이 일어났습니다.",
+    "location": {
+      "name": "조선 한성부 (현 서울)",
+      "country": "조선",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 22.9,
+      "temp_min_c": 20.5,
+      "temp_max_c": 25.2,
+      "precip_mm": 8.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1882_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1882-07-23T00:00:00Z&time_end=1882-07-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1882년 7월 23일, 13개월 밀린 봉급미에 모래와 겨가 섞인 것을 본 구식 군인들이 봉기해 한성에서 대규모 소요가 일어났다. 군인들은 민겸호 등 권력자의 집과 일본 공사관을 습격했고, 고종은 대원군에게 정권을 넘겼다. 청군이 개입해 진압하기까지 두 달 가까이 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 한성부 격자는 최저 20.5°C·최고 25.2°C, 강수량 8.0mm의 비 날씨로 재분석됩니다. 1882년 7월 23일, 비가 내리는 한성의 하늘 아래에서 구식 군인들의 불만이 폭동으로 터졌다.",
+      "significance": "개화 정책과 구식 군인 차별, 대원군의 재집권이 얽힌 사건으로, 청·일의 군사 개입을 불렀다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 임오군란 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%98%A4%EA%B5%B0%EB%9E%80"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1882",
+      "imo-incident",
+      "joseon",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/ImoIncident_ToyoharaChikanobu_%282%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/ImoIncident_ToyoharaChikanobu_%282%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:ImoIncident_ToyoharaChikanobu_(2).jpg",
+      "title": "File:ImoIncident ToyoharaChikanobu (2).jpg",
+      "dateLabel": "1882년",
+      "credit": "Toyohara Chikanobu / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1882년 임오군란을 그린 도요하라 지카노부의 우키요에 — 하나부사 공사의 탈출",
+      "verified": true
+    },
+    "whyThisDaySky": "1882년 7월 23일, 비 내리는 한성의 하늘 아래에서 구식 군인들이 봉기했다."
+  },
+  {
+    "id": "world-sts-93-1999",
+    "slug": "sts-93-1999",
+    "mmdd": "07-23",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 7월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-93 — 여성 사령관의 첫 셔틀 비행",
+    "one_liner": "1999년 7월 23일, NASA 우주왕복선 컬럼비아가 STS-93 임무를 위해 발사돼 에일린 콜린스가 여성 최초로 셔틀을 지휘했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 28.0,
+      "temp_min_c": 25.5,
+      "temp_max_c": 30.8,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1999-07-23&end_date=1999-07-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 7월 23일 자정 무렵, NASA 우주왕복선 컬럼비아가 STS-93 임무로 케네디 우주센터를 떠났다. 에일린 콜린스가 여성 최초로 우주왕복선 사령관을 맡았고, 승무원들은 찬드라 X선 천문대를 궤도에 올려놓았다. 찬드라는 이후 수십 년간 블랙홀과 초신성 잔해를 관측했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 25.5°C·최고 30.8°C(일평균 28.0°C)였고, 강수량 0.1mm, 최대 풍속 16.6km/h였습니다. 1999년 7월 23일 자정 무렵, 이슬비가 흩뿌리는 케네디 우주센터의 하늘로 컬럼비아가 솟아올랐다.",
+      "significance": "여성 최초의 우주왕복선 사령관 비행이자, 찬드라 X선 천문대를 우주로 보낸 임무였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-93 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-93"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "1999",
+      "nasa",
+      "sts-93",
+      "eileen-collins"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/STS093-323-011_-_STS-093_-_STS-93_Commander_Collins_seated_at_the_flight_deck_commander%27s_station_-_DPLA_-_97784d8c00b467c445862177d074b690.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/STS093-323-011_-_STS-093_-_STS-93_Commander_Collins_seated_at_the_flight_deck_commander%27s_station_-_DPLA_-_97784d8c00b467c445862177d074b690.jpg/1280px-STS093-323-011_-_STS-093_-_STS-93_Commander_Collins_seated_at_the_flight_deck_commander%27s_station_-_DPLA_-_97784d8c00b467c445862177d074b690.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS093-323-011_-_STS-093_-_STS-93_Commander_Collins_seated_at_the_flight_deck_commander%27s_station_-_DPLA_-_97784d8c00b467c445862177d074b690.jpg",
+      "title": "File:STS093-323-011 - STS-093 - STS-93 Commander Collins seated at the flight deck commander's station - DPLA - 97784d8c00b467c445862177d074b690.jpg",
+      "dateLabel": "1999년 7월 (확정)",
+      "credit": "National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1999년 7월 STS-93 임무의 사령관 에일린 콜린스 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 7월 23일 자정 무렵, 케네디 우주센터의 하늘로 여성 사령관이 이끄는 셔틀이 솟았다.",
+    "time_of_day": "night",
+    "local_time_label": "자정 무렵(EDT)"
+  },
+  {
+    "id": "world-hale-bopp-1995",
+    "slug": "hale-bopp-1995",
+    "mmdd": "07-23",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 7월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "헤일-밥 혜성 발견 — 밤하늘의 손님",
+    "one_liner": "1995년 7월 23일, 앨런 헤일과 토머스 밥이 각각 밤하늘에서 밝은 혜성 헤일-밥을 발견했습니다.",
+    "location": {
+      "name": "미국 뉴멕시코주 클라우드크로프트",
+      "country": "미국",
+      "lat": 32.96,
+      "lng": -105.74
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 19.1,
+      "temp_min_c": 13.1,
+      "temp_max_c": 25.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.0,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.9600&longitude=-105.7400&start_date=1995-07-23&end_date=1995-07-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 7월 23일, 미국의 아마추어 천문학자 앨런 헤일과 토머스 밥이 각각 밤하늘을 관측하다 같은 혜성을 발견했다. 두 사람의 이름을 따 '헤일-밥'으로 명명된 혜성은 1997년 봄 밤하늘에 맨눈으로 보일 만큼 밝아졌고, 20세기 가장 밝은 혜성 중 하나가 됐다. 발견 당시 예상보다 훨씬 일찍 밝아진 거대한 혜성이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 클라우드크로프트 격자는 맑음(WMO 0)에 최저 13.1°C·최고 25.3°C(일평균 19.1°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다. 1995년 7월 23일, 맑은 뉴멕시코 밤하늘에서 아마추어 천문학자의 렌즈에 헤일-밥 혜성이 들어왔다.",
+      "significance": "아마추어 천문학자 두 사람이 함께 발견한 밝은 혜성으로, 1997년 전 세계의 밤하늘을 매료시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Comet Hale–Bopp (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Comet_Hale%E2%80%93Bopp"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "astronomy",
+      "1995",
+      "comet",
+      "hale-bopp",
+      "new-mexico"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Milky_Way_bulge_and_comet_Hale-Bopp_%2827994642898%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/The_Milky_Way_bulge_and_comet_Hale-Bopp_%2827994642898%29.jpg/1280px-The_Milky_Way_bulge_and_comet_Hale-Bopp_%2827994642898%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Milky_Way_bulge_and_comet_Hale-Bopp_(27994642898).jpg",
+      "title": "File:The Milky Way bulge and comet Hale-Bopp (27994642898).jpg",
+      "dateLabel": "1996-06-01 (확정)",
+      "credit": "Giuseppe Donatiello from Oria (Brindisi), Italy / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1996년 6월 은하수와 목성, 그리고 동그라미로 표시된 헤일-밥 혜성 — 지우세페 도나텔로 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1995년 7월 23일, 뉴멕시코의 밤하늘에서 헤일-밥 혜성이 처음 모습을 드러냈다.",
+    "time_of_day": "night"
+  }
+]

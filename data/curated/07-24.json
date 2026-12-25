@@ -1,0 +1,238 @@
+[
+  {
+    "id": "world-machu-picchu-1911",
+    "slug": "machu-picchu-1911",
+    "mmdd": "07-24",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 7월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마추픽추 — 안개 산 위의 잉카 도시",
+    "one_liner": "1911년 7월 24일, 하이럼 빙엄이 현지 주민의 안내로 페루 안데스의 마추픽추를 세상에 알렸습니다.",
+    "location": {
+      "name": "페루 쿠스코주 마추픽추",
+      "country": "페루",
+      "lat": -13.16,
+      "lng": -72.55
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 10.2,
+      "temp_min_c": 5.9,
+      "temp_max_c": 14.6,
+      "precip_mm": 3.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=-13.1600&longitude=287.4500&time_start=1911-07-24T00:00:00Z&time_end=1911-07-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 7월 24일, 미국 예일대 강사 하이럼 빙엄이 현지 주민의 안내를 받아 페루 안데스 산등성이의 마추픽추에 올랐다. 15세기 잉카가 세운 이 도시는 우르밤바 계곡 위 2,430m 지점에 있었고, 빙엄은 고대 도시의 모습을 사진으로 찍어 미국 잡지에 소개했다. 마추픽추는 이후 잉카 문명의 상징이자 세계적 유적이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 페루 쿠스코주 마추픽추 격자는 최저 5.9°C·최고 14.6°C, 강수량 3.4mm의 비 날씨로 재분석됩니다. 1911년 7월 24일, 비가 흩뿌리는 안데스 산지의 하늘 아래에서 마추픽추의 석조 유적이 사진에 담겼다.",
+      "significance": "잉카 문명을 세계에 알린 탐사로, 마추픽추는 1983년 유네스코 세계유산이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Machu Picchu (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "peru",
+      "1911",
+      "machu-picchu",
+      "inca",
+      "exploration"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Machupicchu_hb10.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Machupicchu_hb10.jpg/1280px-Machupicchu_hb10.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Machupicchu_hb10.jpg",
+      "title": "File:Machupicchu hb10.jpg",
+      "dateLabel": "1912년",
+      "credit": "Hiram Bingham III , « Work Accomplished by the Peruvian Expedition of 1912, under the Auspices of Yale University and the National Geographi",
+      "license": "Public Domain",
+      "captionKo": "1912년 하이럼 빙엄이 촬영한 마추픽추",
+      "verified": true
+    },
+    "whyThisDaySky": "1911년 7월 24일, 안데스의 구름 낀 하늘 아래에서 잉카의 도시 마추픽추가 세상에 알려졌다."
+  },
+  {
+    "id": "world-dust-bowl-heat-1935",
+    "slug": "dust-bowl-heat-1935",
+    "mmdd": "07-24",
+    "year": 1935,
+    "solar_year": 1935,
+    "display_date": "1935년 7월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "더스틴볼 폭염 — 시카고 화씨 109도",
+    "one_liner": "1935년 7월 24일, 더스틴볼 폭염이 정점에 이르러 시카고가 화씨 109도(섭씨 43도)를 기록했습니다.",
+    "location": {
+      "name": "미국 일리노이주 시카고",
+      "country": "미국",
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "hot",
+      "label": "극한 더위",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1935년 당시 관측·신문 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "July 24 – The Dust Bowl heat wave reaches its peak, sending temperatures in Chicago to a record-high 109 °F (43 °C)",
+      "hanja_seal": "暑",
+      "source_name": "Wikipedia — 1935 in the United States",
+      "source_url": "https://en.wikipedia.org/wiki/1935_in_the_United_States"
+    },
+    "editorial": {
+      "summary": "1935년 7월 24일, 더스틴볼 폭염이 정점에 이르러 시카고는 화씨 109도(섭씨 43도), 밀워키는 화씨 104도(40도)를 기록했다. 이날의 더위는 먼지 폭풍과 겹쳐 대평원을 떠나는 농민들을 늘렸고, 더스틴볼은 국가적 위기로 불렸다. 1930년대 세 차례의 가뭄과 폭염은 미국 대평원의 농업과 인구를 크게 바꿨다.",
+      "weather_context": "1935년 7월 24일, 시카고의 하늘은 먼지와 더위로 뿌옇게 달아올랐다.",
+      "significance": "더스틴볼 시대의 극단적 더위를 보여주는 날로, 대평원 이주와 농업 정책 변화의 배경이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1935 in the United States (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1935_in_the_United_States"
+        },
+        {
+          "title": "Wikipedia — Dust Bowl (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dust_Bowl"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1935",
+      "dust-bowl",
+      "heatwave",
+      "chicago"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Dust_storm_approaching_Stratford%2C_Texas.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Dust_storm_approaching_Stratford%2C_Texas.jpg/1280px-Dust_storm_approaching_Stratford%2C_Texas.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford,_Texas.jpg",
+      "title": "File:Dust storm approaching Stratford, Texas.jpg",
+      "dateLabel": "1935-04-14 (확정)",
+      "credit": "George Everett Marsh Jr. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1935년 4월 텍사스주 스트랫퍼드로 다가오는 먼지 폭풍 — 더스틴볼",
+      "verified": true
+    },
+    "whyThisDaySky": "1935년 7월 24일, 먼지와 열기로 뒤덮인 시카고의 하늘이 화씨 109도까지 달아올랐다."
+  },
+  {
+    "id": "world-bumper-8-1950",
+    "slug": "bumper-8-1950",
+    "mmdd": "07-24",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 7월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "범퍼 8호 — 케이프커내버럴의 첫 발사",
+    "one_liner": "1950년 7월 24일, 케이프커내버럴에서 범퍼 8호 로켓이 발사되며 케이프의 우주 발사 역사가 시작됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.47,
+      "lng": -80.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.6,
+      "temp_min_c": 25.7,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 23.1,
+      "station_distance_km": 6.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5300&start_date=1950-07-24&end_date=1950-07-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 7월 24일, 미국은 플로리다주 케이프커내버럴에서 범퍼 8호를 발사했다. 독일 V-2 로켓과 미국의 WAC 코포럴 상단을 결합한 2단 로켓으로, 계획의 마지막 두 발사 중 첫 번째였다. 이날을 시작으로 케이프커내버럴은 미국 우주 발사의 중심지가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 25.7°C·최고 29.7°C(일평균 27.6°C)였고, 강수량 0.4mm, 최대 풍속 23.1km/h였습니다. 1950년 7월 24일, 이슬비가 흩뿌리는 케이프커내버럴의 하늘로 범퍼 8호가 솟아올랐다.",
+      "significance": "케이프커내버럴의 첫 로켓 발사로, 이후 머큐리·제미니·아폴로 발사의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — RTV-G-4 Bumper (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/RTV-G-4_Bumper"
+        },
+        {
+          "title": "Wikipedia — Cape Canaveral Space Force Station (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cape_Canaveral_Space_Force_Station"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "1950",
+      "cape-canaveral",
+      "bumper",
+      "rocket"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/First_Rocket_Launch_from_Cape_Canaveral.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/First_Rocket_Launch_from_Cape_Canaveral.jpg/1280px-First_Rocket_Launch_from_Cape_Canaveral.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_Rocket_Launch_from_Cape_Canaveral.jpg",
+      "title": "File:First Rocket Launch from Cape Canaveral.jpg",
+      "dateLabel": "1950-07-24 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 7월 24일 케이프커내버럴에서 발사되는 범퍼 8호",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 7월 24일, 케이프커내버럴의 하늘로 첫 로켓이 솟아오르며 케이프의 발사 역사가 시작됐다."
+  }
+]

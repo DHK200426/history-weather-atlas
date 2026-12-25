@@ -1,0 +1,197 @@
+[
+  {
+    "id": "kr-choe-bu-return-1488",
+    "slug": "choe-bu-return-1488",
+    "mmdd": "07-12",
+    "year": 1488,
+    "solar_year": 1488,
+    "display_date": "1488년 7월 12일 (음력 6월 4일)",
+    "calendar_type": "lunar",
+    "calendar_note": "성종실록 19년 음력 6월 4일 압록강 도하 기록을 양력 7월 12일로 정리한 연표를 따랐습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "최부 귀환 — 표해록의 주인공이 돌아오다",
+    "one_liner": "1488년 7월 12일(음력 6월 4일), 제주에서 표류해 중국을 거친 최부 일행이 압록강을 건너 조선으로 돌아왔습니다.",
+    "location": {
+      "name": "조선 평안도 의주 (현 북한 의주)",
+      "country": "조선",
+      "lat": 40.1,
+      "lng": 124.4
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "귀환 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1488년 귀환 당일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "On 12 July Choe's party finally crossed the Yalu River and entered Joseon Korea.",
+      "hanja_seal": "歸",
+      "source_name": "Wikipedia — Choe Bu",
+      "source_url": "https://en.wikipedia.org/wiki/Choe_Bu"
+    },
+    "editorial": {
+      "summary": "1488년 7월 12일(음력 6월 4일), 최부 일행 43명은 압록강을 건너 의주에 도착했다. 최부는 제주에서 부친상을 듣고 나주로 가던 중 풍랑을 만나 148일 동안 중국 연안을 표류하고 북경을 거쳐 돌아오는 길이었다. 귀환 뒤 그는 성종의 명으로 중국 견문과 표류 과정을 적은 《표해록》을 지어 바쳤다.",
+      "weather_context": "1488년 7월 12일, 압록강을 건넌 최부 일행이 다섯 달 만에 조선의 하늘 아래로 돌아왔다.",
+      "significance": "조선 초기 해양 표류와 명나라 사회를 생생히 담은 《표해록》이 탄생한 계기가 된 귀환이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Choe Bu (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Choe_Bu"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1488",
+      "choe-bu",
+      "pyohaerok",
+      "joseon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1488년 7월 12일, 압록강을 건넌 최부 일행이 다섯 달 만에 조선의 하늘 아래로 돌아왔다."
+  },
+  {
+    "id": "world-pune-flood-1961",
+    "slug": "pune-flood-1961",
+    "mmdd": "07-12",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 7월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "판셰트 댐 붕괴 — 푸네를 덮친 물",
+    "one_liner": "1961년 7월 12일, 인도 푸네의 판셰트 댐이 붕괴해 홍수가 도시를 덮치고 2천 명 가까이 숨졌습니다.",
+    "location": {
+      "name": "인도 마하라슈트라주 푸네",
+      "country": "인도",
+      "lat": 18.52,
+      "lng": 73.86
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.9,
+      "temp_min_c": 22.1,
+      "temp_max_c": 24.4,
+      "precip_mm": 38.4,
+      "wind_kmh_max": 24.1,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.5200&longitude=73.8600&start_date=1961-07-12&end_date=1961-07-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 7월 12일, 인도 서부 푸네 북서쪽의 판셰트 댐이 붕괴했다. 몬순 폭우로 불어난 물이 푸네 시내를 덮쳐 건물과 다리가 무너졌고, 2천 명 가까이 숨지거나 실종됐다. 인도 독립 뒤 최악의 댐 참사 중 하나로 꼽히며, 이후 댐 안전 점검과 재건이 이뤄졌다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 마하라슈트라주 푸네 격자는 비(WMO 63)에 최저 22.1°C·최고 24.4°C(일평균 22.9°C)였고, 강수량 38.4mm, 최대 풍속 24.1km/h였습니다. 1961년 7월 12일, 몬순 폭우가 쏟아지는 푸네의 하늘 아래에서 판셰트 댐이 무너졌다.",
+      "significance": "인도 현대사의 대표적 댐 붕괴 참사로, 대형 수공 구조물 안전 논의를 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Panshet Dam (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Panshet_Dam"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "india",
+      "1961",
+      "pune",
+      "dam",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1961년 7월 12일, 폭우가 쏟아진 푸네에서 판셰트 댐이 무너지며 물이 도시를 삼켰다."
+  },
+  {
+    "id": "world-cook-third-voyage-1776",
+    "slug": "cook-third-voyage-1776",
+    "mmdd": "07-12",
+    "year": 1776,
+    "solar_year": 1776,
+    "display_date": "1776년 7월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쿡 제3차 항해 — 북서 항로를 찾아서",
+    "one_liner": "1776년 7월 12일, 제임스 쿡이 북태평양의 북서 항로를 찾기 위한 세 번째 항해를 시작했습니다.",
+    "location": {
+      "name": "영국 플리머스",
+      "country": "영국",
+      "lat": 50.37,
+      "lng": -4.14
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "출항 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1776년 출항 당일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "James Cook's third and final voyage (12 July 1776 – 4 October 1780) was a British attempt to discover the Northwest Passage between the Atlantic ocean and the Pacific coast of North America.",
+      "hanja_seal": "航",
+      "source_name": "Wikipedia — Third voyage of James Cook",
+      "source_url": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook"
+    },
+    "editorial": {
+      "summary": "1776년 7월 12일, 제임스 쿡은 플리머스에서 HMS 레졸루션과 디스커버리를 이끌고 세 번째 항해를 시작했다. 목표는 대서양과 태평양을 잇는 북서 항로를 찾는 것이었고, 항해 중 하와이 제도를 처음 접했다. 쿡은 1779년 하와이에서 목숨을 잃었고, 항해는 1780년 영국 귀환으로 끝났다.",
+      "weather_context": "1776년 7월 12일, 플리머스의 하늘 아래에서 쿡의 두 척이 북서 항로를 찾아 떠났다.",
+      "significance": "북태평양과 하와이를 유럽에 알린 항해로, 쿡의 마지막 탐험이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Third voyage of James Cook (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "pacific",
+      "1776",
+      "james-cook",
+      "exploration",
+      "hawaii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1776년 7월 12일, 플리머스의 하늘 아래에서 쿡이 북서 항로를 찾아 마지막 항해에 올랐다."
+  }
+]

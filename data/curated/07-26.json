@@ -1,0 +1,216 @@
+[
+  {
+    "id": "kr-cheorwon-landslide-1996",
+    "slug": "cheorwon-landslide-1996",
+    "mmdd": "07-26",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 7월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "철원 산사태 — 새벽에 무너진 막사",
+    "one_liner": "1996년 7월 26일 새벽, 강원도 철원의 한 부대 뒤 야산이 집중호우로 무너져 내무반 막사 2동을 덮치며 군인 20명이 숨졌습니다.",
+    "location": {
+      "name": "대한민국 강원도 철원군 철원읍",
+      "country": "대한민국",
+      "lat": 38.15,
+      "lng": 127.22
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 23.2,
+      "temp_min_c": 21.4,
+      "temp_max_c": 24.8,
+      "precip_mm": 92.8,
+      "wind_kmh_max": 16.1,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.1500&longitude=127.2200&start_date=1996-07-26&end_date=1996-07-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 7월 26일 새벽 4시 무렵, 강원도 철원군 철원읍 대마리의 한 부대 뒤 야산이 집중호우로 무너져 내렸다. 새벽 1시부터 4시 사이 150mm가 넘는 비가 쏟아진 뒤 흙더미가 내무반 막사 2동을 덮쳤고, 잠자던 군인 47명 중 20명이 숨지고 8명이 다쳤다. 일주일 가까이 이어진 장마비로 지반이 약해진 상태였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 강원도 철원군 철원읍 격자는 비(WMO 63)에 최저 21.4°C·최고 24.8°C(일평균 23.2°C)였고, 강수량 92.8mm, 최대 풍속 16.1km/h였습니다. 1996년 7월 26일 새벽, 시간당 30mm의 폭우가 쏟아진 철원의 하늘 아래에서 야산이 무너져 내렸다.",
+      "significance": "장마철 집중호우가 군 시설에서 대규모 인명피해로 이어진 대표적 산사태 참사였다.",
+      "sources": [
+        {
+          "title": "KBS 뉴스 — 중부지방 폭우로 철원지방에 산사태 내무반 무너져 군인 20명 사망 (1996-07-26)",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=3764323"
+        },
+        {
+          "title": "연합뉴스 — 산사태 군막사 주변 이모저모 (1996-07-26)",
+          "url": "https://www.yna.co.kr/view/AKR19960726000400034"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1996",
+      "cheorwon",
+      "landslide",
+      "heavy-rain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1996년 7월 26일 새벽, 폭우가 쏟아진 철원의 하늘 아래에서 야산이 무너져 막사를 덮쳤다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 4시 5분경"
+  },
+  {
+    "id": "world-mumbai-floods-2005",
+    "slug": "mumbai-floods-2005",
+    "mmdd": "07-26",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 7월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뭄바이 대홍수 — 하루에 944mm",
+    "one_liner": "2005년 7월 26일, 인도 뭄바이에 24시간 만에 944mm의 비가 쏟아져 도시가 마비되고 1,094명이 숨졌습니다.",
+    "location": {
+      "name": "인도 마하라슈트라주 뭄바이",
+      "country": "인도",
+      "lat": 19.076,
+      "lng": 72.877
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.9,
+      "temp_min_c": 25.5,
+      "temp_max_c": 26.3,
+      "precip_mm": 69.6,
+      "wind_kmh_max": 27.8,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.0760&longitude=72.8770&start_date=2005-07-26&end_date=2005-07-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 7월 26일 오후 2시 무렵, 뭄바이에 거센 몬순 폭풍이 덮쳤다. 산타크루즈 관측소는 24시간 동안 944mm의 비를 기록했고, 오후 2시 30분에는 열차 운행이 멈추며 도시 교통이 마비됐다. 마하라슈트라주 전체에서 1,094명이 숨지고 수십만 명이 집을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 마하라슈트라주 뭄바이 격자는 비(WMO 63)에 최저 25.5°C·최고 26.3°C(일평균 25.9°C)였고, 강수량 69.6mm, 최대 풍속 27.8km/h였습니다. 2005년 7월 26일, 뭄바이의 하늘에서 24시간 944mm의 기록적 폭우가 쏟아져 도시가 물에 잠겼다.",
+      "significance": "인도 금융 수도 뭄바이를 마비시킨 초강력 몬순 폭우로, 도시 배수와 재난 대응의 한계를 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Maharashtra floods of 2005 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Maharashtra_floods_of_2005"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "india",
+      "2005",
+      "mumbai",
+      "flood",
+      "monsoon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2005년 7월 26일, 뭄바이의 하늘에서 944mm의 비가 쏟아져 거대한 도시가 멈춰 섰다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시경"
+  },
+  {
+    "id": "world-solar-impulse-2016",
+    "slug": "solar-impulse-2016",
+    "mmdd": "07-26",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 7월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "솔라 임펄스 2호 — 태양만으로 세계 일주",
+    "one_liner": "2016년 7월 26일, 태양전지 비행기 솔라 임펄스 2호가 16개월 만에 아부다비로 돌아와 세계 일주를 마쳤습니다.",
+    "location": {
+      "name": "아랍에미리트 아부다비",
+      "country": "아랍에미리트",
+      "lat": 24.45,
+      "lng": 54.38
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 37.4,
+      "temp_min_c": 34.1,
+      "temp_max_c": 41.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.0,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.4500&longitude=54.3800&start_date=2016-07-26&end_date=2016-07-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 7월 26일, 태양전지로만 날던 솔라 임펄스 2호가 아부다비에 착륙하며 세계 일주를 마쳤다. 2015년 3월 9일 출발한 비행기는 17개 구간, 약 4만2천 km를 날아 506일 만에 돌아왔고, 베르트랑 피카르와 앙드레 보르슈베르크가 번갈아 조종했다. 태양광만으로 유인 고정익기가 세계 일주를 한 첫 사례였다.",
+      "weather_context": "ERA5 재분석에서 이날 아랍에미리트 아부다비 격자는 구름 조금(WMO 1)에 최저 34.1°C·최고 41.2°C(일평균 37.4°C)였고, 강수량 0.0mm, 최대 풍속 24.0km/h였습니다. 2016년 7월 26일, 41도를 넘는 아부다비의 뜨거운 하늘 아래로 솔라 임펄스 2호가 내려앉았다.",
+      "significance": "재생에너지와 항공 기술의 가능성을 보여준 유인 태양광 비행으로, 기후 변화 논의에 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar Impulse (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_Impulse"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "2016",
+      "solar-impulse",
+      "renewable-energy",
+      "abu-dhabi"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/B747_Solar_impulse_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/B747_Solar_impulse_2.jpg/1280px-B747_Solar_impulse_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:B747_Solar_impulse_2.jpg",
+      "title": "File:B747 Solar impulse 2.jpg",
+      "dateLabel": "2016-11-22 (확정)",
+      "credit": "FFA P-16 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2016년 11월 뒤벤도르프 기지로 옮겨진 솔라 임펄스 2호 — 7월 26일 아부다비 세계 일주 완주 뒤",
+      "verified": true
+    },
+    "whyThisDaySky": "2016년 7월 26일, 뜨거운 아부다비의 하늘로 태양만으로 세계를 돈 비행기가 돌아왔다."
+  }
+]

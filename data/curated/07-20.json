@@ -1,0 +1,236 @@
+[
+  {
+    "id": "world-viking-1-1976",
+    "slug": "viking-1-1976",
+    "mmdd": "07-20",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 7월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바이킹 1호 — 화성에 처음 성공한 착륙선",
+    "one_liner": "1976년 7월 20일, NASA 바이킹 1호 착륙선이 화성 크리세 평원에 내려 인류 첫 성공적 화성 착륙을 이뤘습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 패서디나 (제트추진연구소)",
+      "country": "미국",
+      "lat": 34.198,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.5,
+      "temp_min_c": 16.5,
+      "temp_max_c": 32.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1980&longitude=-118.1720&start_date=1976-07-20&end_date=1976-07-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 7월 20일 11시 53분(UTC), NASA 바이킹 1호 착륙선이 화성 크리세 평원에 착륙했다. 아폴로 11호 달 착륙 7주년이 되는 날이었고, 1976년 7월 4일로 예정됐던 착륙은 지형이 거칠어 연기됐다. 착륙선은 6년 넘게 화성 표면의 사진과 대기·토양 자료를 보내왔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 맑음(WMO 0)에 최저 16.5°C·최고 32.3°C(일평균 24.5°C)였고, 강수량 0.0mm, 최대 풍속 12.0km/h였습니다. 1976년 7월 20일, 맑은 패서디나의 하늘 아래 제트추진연구소에 화성 착륙 신호가 도착했다.",
+      "significance": "인류 최초의 성공적 화성 착륙으로, 화성 토양과 대기를 직접 조사한 첫 단계가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Viking 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Viking_1"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "1976",
+      "nasa",
+      "mars",
+      "viking"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mars_Viking_12a001.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Mars_Viking_12a001.png/1280px-Mars_Viking_12a001.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mars_Viking_12a001.png",
+      "title": "File:Mars Viking 12a001.png",
+      "dateLabel": "1976-07-20 (확정)",
+      "credit": "\"Roel van der Hoorn ( Van der Hoorn )\" / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1976년 7월 20일 바이킹 1호가 보내온 화성 표면의 첫 선명한 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1976년 7월 20일, 바이킹 1호가 화성 표면에 내려 인류가 다른 행성 땅에 서는 첫걸음을 뗐다."
+  },
+  {
+    "id": "world-johnstown-flood-1977",
+    "slug": "johnstown-flood-1977",
+    "mmdd": "07-20",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 7월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존스타운 홍수 — 밤사이 무너진 여섯 개의 댐",
+    "one_liner": "1977년 7월 19일 밤부터 20일 사이, 미국 펜실베이니아주 존스타운에 24시간 만에 300mm 가까운 비가 쏟아져 댐들이 무너졌습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 존스타운",
+      "country": "미국",
+      "lat": 40.33,
+      "lng": -78.92
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.3,
+      "temp_min_c": 21.3,
+      "temp_max_c": 31.2,
+      "precip_mm": 6.1,
+      "wind_kmh_max": 19.2,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.3300&longitude=-78.9200&start_date=1977-07-20&end_date=1977-07-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 7월 19일 밤, 미국 펜실베이니아주 존스타운 일대에 뇌우가 멈춰 서며 24시간 만에 300mm 가까운 비가 쏟아졌다. 크램프턴 카운티 일대의 댐 6곳이 넘치거나 무너져 물이 계곡을 따라 도시를 덮쳤고, 84명이 숨지고 2천 명 넘게 다쳤다. 1889년 대홍수 이후 다시 찾아온 대형 홍수였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아주 존스타운 격자는 비(WMO 63)에 최저 21.3°C·최고 31.2°C(일평균 26.3°C)였고, 강수량 6.1mm, 최대 풍속 19.2km/h였습니다. 1977년 7월 19일 밤부터 20일 사이, 존스타운의 하늘에 뇌우가 머물며 지역 관측소에 24시간 300mm 가까운 비가 내렸다.",
+      "significance": "미국 현대사에서 댐 안전과 호우 대비의 필요성을 크게 드러낸 참사였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Johnstown flood of 1977 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Johnstown_flood_of_1977"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1977",
+      "pennsylvania",
+      "flood",
+      "dam"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/JOHNSTOWN_FLOOD_OF_19-20_JULY_1977_-_panoramio.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/JOHNSTOWN_FLOOD_OF_19-20_JULY_1977_-_panoramio.jpg/1280px-JOHNSTOWN_FLOOD_OF_19-20_JULY_1977_-_panoramio.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:JOHNSTOWN_FLOOD_OF_19-20_JULY_1977_-_panoramio.jpg",
+      "title": "File:JOHNSTOWN FLOOD OF 19-20 JULY 1977 - panoramio.jpg",
+      "dateLabel": "1977년 7월 (확정)",
+      "credit": "Ron Shawley / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1977년 7월 19~20일 대홍수 직후의 존스타운 시내 — 론 쇼리 공개 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1977년 7월 20일, 존스타운의 하늘에서 비가 쏟아져 댐들이 무너지고 물이 도시를 덮쳤다.",
+    "time_of_day": "night",
+    "local_time_label": "7월 19일 밤~20일"
+  },
+  {
+    "id": "world-polaris-submerged-1960",
+    "slug": "polaris-submerged-1960",
+    "mmdd": "07-20",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 7월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "폴라리스 잠수 발사 — 바다 아래에서 하늘로",
+    "one_liner": "1960년 7월 20일, 미국 핵잠수함 조지 워싱턴호가 플로리다 앞바다 수중에서 폴라리스 미사일을 처음 발사했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴 앞바다",
+      "country": "미국",
+      "lat": 28.5,
+      "lng": -80.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 28.3,
+      "temp_min_c": 26.5,
+      "temp_max_c": 30.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5000&longitude=-80.5500&start_date=1960-07-20&end_date=1960-07-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 7월 20일, 미 해군 핵잠수함 조지 워싱턴호가 케이프커내버럴에서 약 48km 떨어진 대서양 수중에서 폴라리스 A1 탄도미사일을 발사했다. 잠수한 잠수함에서 미사일을 쏘아 올린 첫 성공이었고, 약 두 시간 뒤 두 번째 미사일도 발사됐다. 이후 폴라리스는 미국 해군 해상 핵억제력의 핵심이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 앞바다 격자는 이슬비(WMO 51)에 최저 26.5°C·최고 30.2°C(일평균 28.3°C)였고, 강수량 0.1mm, 최대 풍속 15.3km/h였습니다. 1960년 7월 20일, 이슬비가 흩뿌리는 케이프커내버럴 앞바다 수면 위로 폴라리스 미사일이 치솟았다.",
+      "significance": "수중 발사 탄도미사일의 등장으로 해상 핵억제 체계와 냉전 전략이 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — UGM-27 Polaris (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/UGM-27_Polaris"
+        },
+        {
+          "title": "Naval History and Heritage Command — USS George Washington (SSBN-598)",
+          "url": "https://www.history.navy.mil/browse-by-topic/ships/submarines/george-washington-ssbn-598.html"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1960",
+      "polaris",
+      "submarine",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Polaris_missile_first_submerged_launch.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Polaris_missile_first_submerged_launch.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Polaris_missile_first_submerged_launch.png",
+      "title": "File:Polaris missile first submerged launch.png",
+      "dateLabel": "1960-07-20 (확정)",
+      "credit": "U.S. Department of the Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1960년 7월 20일 수중에서 발사된 폴라리스 미사일이 수면을 뚫고 솟구치는 모습 — 미 해군",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 7월 20일, 플로리다 앞바다의 하늘로 수중에서 쏘아 올린 폴라리스가 솟구쳤다."
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "id": "world-yamazaki-1582",
+    "slug": "yamazaki-1582",
+    "mmdd": "07-02",
+    "year": 1582,
+    "solar_year": 1582,
+    "display_date": "1582년 7월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": "일본 음력 6월 13일에 해당하는 양력 날짜를 따랐습니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "야마자키 전투 — 비 내린 13일 뒤의 결판",
+    "one_liner": "1582년 7월 2일, 혼노지의 변 이후 13일 만에 하시바 히데요시가 야마자키에서 아케치 미쓰히데를 꺾었습니다.",
+    "location": {
+      "name": "일본 교토부 야마자키",
+      "country": "일본",
+      "lat": 34.92,
+      "lng": 135.68
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "16세기 일본 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "翌13日（雨天だったと言われる）も対峙は続く",
+      "hanja_seal": "雨",
+      "source_name": "Wikipedia — 山崎の戦い (일본어·CC BY-SA 4.0)",
+      "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%81%AE%E6%88%A6%E3%81%84"
+    },
+    "editorial": {
+      "summary": "1582년 6월 2일 혼노지에서 오다 노부나가가 아케치 미쓰히데에게 죽은 뒤, 하시바 히데요시는 13일 만에 군을 추스려 야마자키로 돌아왔다. 7월 2일 양력으로는 6월 13일, 비가 내린 가운데 양군은 덴노잔 일대에서 맞붙었고 히데요시가 미쓰히데를 꺾었다. 미쓰히데는 패주하던 길에 목숨을 잃었고, 히데요시의 천하 통일이 시작됐다.",
+      "weather_context": "1582년 7월 2일, 비가 내리는 교토 남서쪽의 하늘 아래에서 히데요시와 미쓰히데의 군대가 맞붙었다.",
+      "significance": "혼노지의 변 이후 패권을 잡은 전투로, 도요토미 정권으로 가는 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Yamazaki (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Yamazaki"
+        },
+        {
+          "title": "Wikipedia — 山崎の戦い (CC BY-SA 4.0)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%81%AE%E6%88%A6%E3%81%84"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "japan",
+      "1582",
+      "yamazaki",
+      "hideyoshi",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1582년 7월 2일, 비 내리는 야마자키의 하늘 아래에서 히데요시가 미쓰히데를 꺾고 천하인의 길에 올랐다."
+  },
+  {
+    "id": "world-earhart-disappearance-1937",
+    "slug": "earhart-disappearance-1937",
+    "mmdd": "07-02",
+    "year": 1937,
+    "solar_year": 1937,
+    "display_date": "1937년 7월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에어하트 실종 — 하울랜드 섬에 닿지 못하다",
+    "one_liner": "1937년 7월 2일, 세계 일주 비행 중이던 아멜리아 에어하트와 프레드 누난이 하울랜드 섬 부근에서 교신을 끊고 사라졌습니다.",
+    "location": {
+      "name": "태평양 하울랜드 섬 부근",
+      "country": "미국령 하울랜드섬",
+      "lat": 0.807,
+      "lng": -176.617
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 27.6,
+      "temp_min_c": 27.4,
+      "temp_max_c": 27.8,
+      "precip_mm": 1.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1937_TMIN_2m.nc?var=tmin&latitude=0.8070&longitude=183.3830&time_start=1937-07-02T00:00:00Z&time_end=1937-07-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1937년 7월 2일 아침, 아멜리아 에어하트와 항법사 프레드 누난은 뉴기니 라에에서 하울랜드 섬을 향해 출발한 뒤 교신을 끊었다. 적도 부근의 작은 섬을 찾지 못한 채 마지막 교신이 이어졌고, 미 해군과 해안경비대의 대규모 수색에도 두 사람과 비행기는 발견되지 않았다. 에어하트는 세계 일주에 도전하던 중이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 태평양 하울랜드 섬 부근 격자는 최저 27.4°C·최고 27.8°C, 강수량 1.2mm의 비 없음 날씨로 재분석됩니다. 1937년 7월 2일, 태평양 적도 부근의 하늘에서 에어하트의 전파가 끊겼다.",
+      "significance": "20세기 최대의 항공 미스터리 중 하나로, 여성 조종사의 세계 일주 도전은 미완에 그쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amelia Earhart (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1937",
+      "earhart",
+      "pacific",
+      "disappearance"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small.jpg/1280px-Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small.jpg",
+      "title": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg",
+      "dateLabel": "1937년 3월 (확정)",
+      "credit": "Underwood & Underwood (active 1880 – c. 1950) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1937년 3월, 록히드 일렉트라 기수 아래에 선 아멜리아 에어하트",
+      "verified": true
+    },
+    "whyThisDaySky": "1937년 7월 2일, 태평양 적도 하늘에서 에어하트의 비행기가 마지막 교신을 남기고 사라졌다."
+  },
+  {
+    "id": "world-zeppelin-lz1-1900",
+    "slug": "zeppelin-lz1-1900",
+    "mmdd": "07-02",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 7월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "체펠린 LZ 1 — 보덴호 위의 첫 비행",
+    "one_liner": "1900년 7월 2일, 페르디난트 폰 체펠린의 경성 비행선 LZ 1이 보덴호 상공에서 첫 비행에 성공했습니다.",
+    "location": {
+      "name": "독일 보덴호",
+      "country": "독일",
+      "lat": 47.65,
+      "lng": 9.48
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 18.2,
+      "temp_min_c": 11.0,
+      "temp_max_c": 25.5,
+      "precip_mm": 4.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=47.6500&longitude=9.4800&time_start=1900-07-02T00:00:00Z&time_end=1900-07-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 7월 2일, 체펠린이 만든 첫 경성 비행선 LZ 1이 보덴호 위에서 첫 비행을 했다. 알루미늄 골격과 17개의 가스주머니로 이뤄진 128m 길이의 비행선은 약 20분 가까이 떠올랐다. 첫 비행은 느렸지만, 이는 이후 20세기 초 장거리 비행과 전쟁·항공 운송의 새 장을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 보덴호 격자는 최저 11.0°C·최고 25.5°C, 강수량 4.6mm의 비 날씨로 재분석됩니다. 1900년 7월 2일, 비가 흩뿌리는 보덴호의 하늘 아래에서 거대한 은빛 비행선이 천천히 떠올랐다.",
+      "significance": "경성 비행선 시대의 출발점으로, 체펠린은 이후 대륙 간 항공 여행의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Zeppelin LZ 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_1"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "aviation",
+      "1900",
+      "zeppelin",
+      "airship",
+      "germany"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/First_Zeppelin_ascent.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/First_Zeppelin_ascent.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_Zeppelin_ascent.jpg",
+      "title": "File:First Zeppelin ascent.jpg",
+      "dateLabel": "1900-07-02 (확정)",
+      "credit": "Peter Scherer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1900년 7월 2일, 보덴호 상공을 나는 체펠린 LZ 1의 첫 비행",
+      "verified": true
+    },
+    "whyThisDaySky": "1900년 7월 2일, 보덴호의 하늘에서 인류 최초의 실용 경성 비행선이 떠올랐다.",
+    "time_of_day": "dusk",
+    "local_time_label": "저녁"
+  }
+]

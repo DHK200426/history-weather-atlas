@@ -1,0 +1,236 @@
+[
+  {
+    "id": "world-x15-flight-90-1963",
+    "slug": "x15-flight-90-1963",
+    "mmdd": "07-19",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 7월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "X-15 90번 비행 — 날개 달린 우주선",
+    "one_liner": "1963년 7월 19일, 조지프 워커가 X-15 로켓비행기로 고도 106km에 올라 날개 달린 항공기로 처음 우주 경계를 넘었습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 에드워즈 공군기지",
+      "country": "미국",
+      "lat": 34.9,
+      "lng": -117.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 26.9,
+      "temp_min_c": 16.1,
+      "temp_max_c": 36.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 25.1,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=-117.8800&start_date=1963-07-19&end_date=1963-07-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1963년 7월 19일, 조지프 워커가 노스아메리칸 X-15 로켓비행기 90번 비행에 나서 고도 106km까지 올라갔다. 국제항공연맹이 정한 카르만선(100km)을 넘은 것이며, 날개 달린 항공기로 우주 경계를 넘은 첫 비행이었다. 워커는 같은 해 8월 91번 비행에서 다시 108km에 올랐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 에드워즈 공군기지 격자는 흐림(WMO 3)에 최저 16.1°C·최고 36.5°C(일평균 26.9°C)였고, 강수량 0.0mm, 최대 풍속 25.1km/h였습니다. 1963년 7월 19일, 흐린 에드워즈 사막의 하늘 위로 X-15가 솟구쳐 우주 경계를 넘었다.",
+      "significance": "유인 우주비행의 경계를 넓힌 X-15 계획의 정점으로, 우주왕복선 시대의 기초가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Joseph A. Walker (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_A._Walker"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "1963",
+      "x15",
+      "aviation",
+      "edwards"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Joseph_Albert_Walker.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Joseph_Albert_Walker.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Albert_Walker.jpg",
+      "title": "File:Joseph Albert Walker.jpg",
+      "dateLabel": "1963년",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "X-15 비행 뒤 조지프 워커 — 1963년",
+      "verified": true
+    },
+    "whyThisDaySky": "1963년 7월 19일, X-15가 에드워즈의 하늘을 뚫고 106km의 우주 경계에 올랐다."
+  },
+  {
+    "id": "world-gps-first-signal-1977",
+    "slug": "gps-first-signal-1977",
+    "mmdd": "07-19",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 7월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "GPS 첫 신호 — 새벽 1시 40분의 전파",
+    "one_liner": "1977년 7월 19일 새벽, 미국 아이오와주 시더래피즈의 옥상 안테나가 첫 GPS 위성 신호를 받아냈습니다.",
+    "location": {
+      "name": "미국 아이오와주 시더래피즈",
+      "country": "미국",
+      "lat": 41.98,
+      "lng": -91.67
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 29.7,
+      "temp_min_c": 24.1,
+      "temp_max_c": 35.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.8,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.9800&longitude=-91.6700&start_date=1977-07-19&end_date=1977-07-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 7월 19일 새벽 1시 40분, 록웰 콜린스의 엔지니어 데이비드 밴 더셀도프가 건물 옥상에서 안테나를 조정하다가 위성 NTS-2가 보낸 첫 GPS 신호를 받아냈다. 신호는 뜻밖에도 'A' 문자의 반복이었지만, 실험팀은 그것이 정상적인 시험 메시지임을 나중에 알았다. 위성 시계로 위치를 구하는 GPS 시대가 이때 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아이오와주 시더래피즈 격자는 맑음(WMO 0)에 최저 24.1°C·최고 35.1°C(일평균 29.7°C)였고, 강수량 0.0mm, 최대 풍속 21.8km/h였습니다. 1977년 7월 19일 새벽 1시 40분, 맑고 더운 시더래피즈의 밤하늘에서 위성 신호가 옥상에 닿았다.",
+      "significance": "오늘날 스마트폰과 자동차 내비게이션에 쓰이는 GPS 기술의 출발점이 된 순간이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Global Positioning System (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+        },
+        {
+          "title": "GPS World — First GPS signal received (2017)",
+          "url": "https://www.gpsworld.com/first-gps-signal-received-40-years-ago-this-month/"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "technology",
+      "1977",
+      "gps",
+      "satellite",
+      "iowa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Navigation_Technology_Satellite_%E2%80%93_II.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Navigation_Technology_Satellite_%E2%80%93_II.jpg/1280px-Navigation_Technology_Satellite_%E2%80%93_II.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Navigation_Technology_Satellite_%E2%80%93_II.jpg",
+      "title": "File:Navigation Technology Satellite – II.jpg",
+      "dateLabel": "1977년",
+      "credit": "U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1977년 GPS 첫 신호를 보낸 항법기술위성 NTS-2",
+      "verified": true
+    },
+    "whyThisDaySky": "1977년 7월 19일 새벽, 시더래피즈의 밤하늘에서 첫 GPS 신호가 옥상 안테나에 닿았다.",
+    "time_of_day": "night",
+    "local_time_label": "새벽 1시 40분"
+  },
+  {
+    "id": "world-moscow-olympics-1980",
+    "slug": "moscow-olympics-1980",
+    "mmdd": "07-19",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 7월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "모스크바 올림픽 — 보이콧 속의 개막",
+    "one_liner": "1980년 7월 19일, 소련 모스크바에서 하계 올림픽이 개막했지만 미국 등 서방 국가들의 보이콧 속에 열렸습니다.",
+    "location": {
+      "name": "소련 모스크바 루즈니키 스타디움",
+      "country": "소련",
+      "lat": 55.72,
+      "lng": 37.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
+      "temp_min_c": 12.1,
+      "temp_max_c": 17.9,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 18.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7200&longitude=37.5500&start_date=1980-07-19&end_date=1980-07-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 7월 19일, 제22회 하계 올림픽이 모스크바 루즈니키 스타디움에서 개막했다. 소련의 아프가니스탄 침공에 항의해 미국을 비롯한 서방 국가들이 대거 참가를 거부했고, 일부 국가는 자국 국기 대신 올림픽기를 들고 입장했다. 동구권 국가들이 대부분 메달을 독식을 한 대회로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 모스크바 루즈니키 스타디움 격자는 이슬비(WMO 51)에 최저 12.1°C·최고 17.9°C(일평균 14.9°C)였고, 강수량 0.4mm, 최대 풍속 18.6km/h였습니다. 1980년 7월 19일, 이슬비가 흩뿌리는 모스크바의 하늘 아래 루즈니키 스타디움에서 개막식이 열렸다.",
+      "significance": "냉전이 스포츠 무대까지 번진 대표적 사례로, 올림픽 보이콧의 정치성을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1980 Summer Olympics (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1980_Summer_Olympics"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "olympics",
+      "1980",
+      "moscow",
+      "cold-war",
+      "boycott"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/RIAN_archive_487025_Opening_ceremony_of_the_1980_Olympic_Games.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/RIAN_archive_487025_Opening_ceremony_of_the_1980_Olympic_Games.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_487025_Opening_ceremony_of_the_1980_Olympic_Games.jpg",
+      "title": "File:RIAN archive 487025 Opening ceremony of the 1980 Olympic Games.jpg",
+      "dateLabel": "1980-07-19 (확정)",
+      "credit": "Sergey Guneev / Сергей Гунеев / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1980년 7월 19일 모스크바 루즈니키 스타디움 올림픽 개막식 — RIAN",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 7월 19일, 이슬비 내리는 모스크바의 하늘 아래에서 보이콧 속 올림픽이 개막했다."
+  }
+]

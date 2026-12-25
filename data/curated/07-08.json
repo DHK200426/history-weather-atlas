@@ -1,0 +1,218 @@
+[
+  {
+    "id": "kr-sacheon-battle-1592",
+    "slug": "sacheon-battle-1592",
+    "mmdd": "07-08",
+    "year": 1592,
+    "solar_year": 1592,
+    "display_date": "1592년 7월 8일 (음력 5월 29일)",
+    "calendar_type": "lunar",
+    "calendar_note": "1592년 음력 5월 29일을 양력 7월 8일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "사천 해전 — 거북선의 첫 실전",
+    "one_liner": "1592년 7월 8일(음력 5월 29일), 이순신 함대가 사천 앞바다에서 일본 수군을 쳐부수고 배 13척을 불태웠습니다.",
+    "location": {
+      "name": "조선 경상도 사천 선창 (현 경남 사천시)",
+      "country": "조선",
+      "lat": 34.93,
+      "lng": 128.07
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "이순신 《난중일기》 기사 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "二十九日戊戌。晴。右水使不來。獨率諸將。曉發直到露梁。",
+      "hanja_seal": "晴",
+      "source_name": "이충무공전서 — 난중일기 (1592년 음력 5월 29일)",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%82%9C%EC%A4%91%EC%9D%BC%EA%B8%B0"
+    },
+    "editorial": {
+      "summary": "1592년 7월 8일(음력 5월 29일), 이순신과 원균의 조선 수군이 경상도 사천 선창 앞바다에서 일본 수군을 공격했다. 이순신은 적을 유인해 배를 바다로 끌어낸 뒤 거북선과 판옥선으로 불을 질러 적선 13척을 태웠다. 거북선이 실전에 처음 쓰인 해전으로 알려졌고, 이순신도 왼쪽 어깨에 총탄을 맞았다.",
+      "weather_context": "1592년 7월 8일, 난중일기에는 그날 '맑음(晴)'이라고 적혀 있다. 이순신은 새벽에 출항해 사천으로 향했다.",
+      "significance": "거북선의 첫 실전이자 전라·경상 수군의 연합 작전으로, 남해 제해권을 지키는 데 기여했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 사천 해전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%B2%9C_%ED%95%B4%EC%A0%84"
+        },
+        {
+          "title": "Wikipedia — 난중일기 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%82%9C%EC%A4%91%EC%9D%BC%EA%B8%B0"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1592",
+      "sacheon",
+      "yi-sun-sin",
+      "turtle-ship"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1592년 7월 8일, 맑게 갠 사천 앞바다의 하늘 아래에서 거북선이 첫 실전에 나섰다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽"
+  },
+  {
+    "id": "world-vasco-da-gama-1497",
+    "slug": "vasco-da-gama-1497",
+    "mmdd": "07-08",
+    "year": 1497,
+    "solar_year": 1497,
+    "display_date": "1497년 7월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "바스쿠 다 가마 출항 — 인도로 가는 바닷길",
+    "one_liner": "1497년 7월 8일, 바스쿠 다 가마가 리스본을 떠나 아프리카 남단을 돌아 인도로 가는 항로를 열었습니다.",
+    "location": {
+      "name": "포르투갈 리스본",
+      "country": "포르투갈",
+      "lat": 38.7,
+      "lng": -9.42
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "출항 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1497년 출항 당일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The four-ship fleet (São Gabriel, São Rafael, Berrio, and a stores ship) departed Lisbon on 8 July 1497 with 170 men aboard.",
+      "hanja_seal": "航",
+      "source_name": "Encyclopedia.com — Vasco da Gama",
+      "source_url": "https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/vasco-da-gama"
+    },
+    "editorial": {
+      "summary": "1497년 7월 8일, 바스쿠 다 가마가 이끄는 네 척의 배와 170명의 선원이 리스본을 떠났다. 함대는 대서양을 크게 돌아 아프리카 남단 희망봉을 지나 1498년 5월 인도 칼리컷에 닿았다. 유럽과 인도를 바다로 처음 이은 항해였고, 이후 포르투갈의 인도양 무역망이 열렸다.",
+      "weather_context": "1497년 7월 8일, 리스본의 하늘 아래에서 바스쿠 다 가마의 네 척이 인도로 향하는 긴 항해를 시작했다.",
+      "significance": "유럽과 아시아를 바다로 연결한 첫 항로 개척으로, 대항해 시대의 상징적 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vasco da Gama (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+        },
+        {
+          "title": "Encyclopedia.com — Vasco da Gama",
+          "url": "https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/vasco-da-gama"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "portugal",
+      "1497",
+      "vasco-da-gama",
+      "age-of-discovery",
+      "india"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1497년 7월 8일, 리스본의 하늘 아래에서 인도로 가는 첫 바닷길이 열렸다."
+  },
+  {
+    "id": "world-typhoon-neoguri-2014",
+    "slug": "typhoon-neoguri-2014",
+    "mmdd": "07-08",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 7월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "태풍 너구리 — 오키나와를 지나다",
+    "one_liner": "2014년 7월 8일, 강력한 태풍 너구리가 오키나와를 강타해 주민 50만 명 이상이 대피했습니다.",
+    "location": {
+      "name": "일본 오키나와현 나하",
+      "country": "일본",
+      "lat": 26.2124,
+      "lng": 127.6809
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 27.6,
+      "temp_min_c": 27.0,
+      "temp_max_c": 29.4,
+      "precip_mm": 157.5,
+      "wind_kmh_max": 111.9,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=26.2124&longitude=127.6809&start_date=2014-07-08&end_date=2014-07-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 7월 6일 최성기까지 발달한 제8호 태풍 너구리가 7월 8일 오키나와를 통과했다. 중심기압 930헥토파스칼 안팎의 강풍과 폭우로 오키나와에서는 50만 명 넘게 대피했고, 7월 9일에는 규슈에 상륙했다. 태풍은 이후 일본 열도를 따라 북동진하며 피해를 남겼다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 오키나와현 나하 격자는 폭우(WMO 65)에 최저 27.0°C·최고 29.4°C(일평균 27.6°C)였고, 강수량 157.5mm, 최대 풍속 111.9km/h였습니다. 2014년 7월 8일, 폭우와 강풍을 몰고 온 태풍 너구리가 오키나와의 하늘을 뒤덮었다.",
+      "significance": "여름철 오키나와·규슈를 강타한 대형 태풍으로, 일본의 사전 대피 체계를 보여준 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Neoguri (2014) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Neoguri_(2014)"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "japan",
+      "2014",
+      "typhoon",
+      "okinawa",
+      "weather"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Neoguri_Jul_08_2014_0500Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Neoguri_Jul_08_2014_0500Z.jpg/1280px-Neoguri_Jul_08_2014_0500Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Neoguri_Jul_08_2014_0500Z.jpg",
+      "title": "File:Neoguri Jul 08 2014 0500Z.jpg",
+      "dateLabel": "2014-07-08 (확정)",
+      "credit": "NASA’s Aqua/MODIS satellite / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2014년 7월 8일 오키나와 상공의 태풍 너구리 — 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2014년 7월 8일, 태풍 너구리가 오키나와의 하늘을 삼키며 50만 명의 대피를 불렀다."
+  }
+]

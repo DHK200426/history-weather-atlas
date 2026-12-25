@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-kaesong-armistice-talks-1951",
+    "slug": "kaesong-armistice-talks-1951",
+    "mmdd": "07-10",
+    "year": 1951,
+    "solar_year": 1951,
+    "display_date": "1951년 7월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "개성 휴전회담 개막 — 폭우와 무지개",
+    "one_liner": "1951년 7월 10일, 개성 내봉장에서 첫 휴전회담이 열렸습니다. 회담을 마치고 돌아가는 대표단 위로 폭우 끝의 무지개가 떴습니다.",
+    "location": {
+      "name": "개성 내봉장 (현 북한 개성시)",
+      "country": "북한",
+      "lat": 37.97,
+      "lng": 126.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 22.2,
+      "temp_min_c": 18.3,
+      "temp_max_c": 27.9,
+      "precip_mm": 14.1,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9700&longitude=126.5500&start_date=1951-07-10&end_date=1951-07-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1951년 7월 10일 오전 11시, 개성 내봉장에서 유엔군과 공산군 대표단이 첫 휴전회담을 열었다. 회담은 의제 하나로 팽팽히 맞섰고, 회의가 끝날 무렵 개성과 문산 일대에는 폭우가 쏟아졌다. 대표단이 돌아갈 때쯤 비가 개며 무지개가 떠올라 현장 기자들이 이를 특별히 전했다.",
+      "weather_context": "ERA5 재분석에서 이날 개성 내봉장 격자는 비(WMO 61)에 최저 18.3°C·최고 27.9°C(일평균 22.2°C)였고, 강수량 14.1mm, 최대 풍속 17.6km/h였습니다. 1951년 7월 10일, 개성 회담장이 끝날 무렵 폭우가 쏟아졌고, 돌아가는 대표단 위로 무지개가 떴다.",
+      "significance": "6·25전쟁을 끝낸 휴전협정으로 가는 첫 공식 회담이 시작된 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Korean Armistice Agreement (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1951",
+      "korean-war",
+      "kaesong",
+      "armistice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Korean_War_Peace_talks._Kaesong%2C_Korea_-_NARA_-_292618.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Korean_War_Peace_talks._Kaesong%2C_Korea_-_NARA_-_292618.jpg/1280px-Korean_War_Peace_talks._Kaesong%2C_Korea_-_NARA_-_292618.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Korean_War_Peace_talks._Kaesong,_Korea_-_NARA_-_292618.jpg",
+      "title": "File:Korean War Peace talks. Kaesong, Korea - NARA - 292618.jpg",
+      "dateLabel": "1951년",
+      "credit": "Unknown author or not provided / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1951년 개성 내봉장의 휴전회담장 건물 — 미 국가기록원",
+      "verified": true
+    },
+    "whyThisDaySky": "1951년 7월 10일, 폭우가 쏟아진 개성의 하늘에 회담을 마치고 돌아가는 대표단 위로 무지개가 떴다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시"
+  },
+  {
+    "id": "world-telstar-1962",
+    "slug": "telstar-1962",
+    "mmdd": "07-10",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 7월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "텔스타 1호 — 대서양을 잇는 첫 위성 중계",
+    "one_liner": "1962년 7월 10일, NASA가 통신위성 텔스타 1호를 쏘아 올려 대서양을 가로지른 첫 생중계 TV 신호를 전달했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.392,
+      "lng": -80.607
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 28.4,
+      "temp_min_c": 26.3,
+      "temp_max_c": 31.8,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 18.1,
+      "station_distance_km": 9.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6070&start_date=1962-07-10&end_date=1962-07-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 7월 10일, NASA는 케이프커내버럴에서 통신위성 텔스타 1호를 발사했다. 텔스타는 궤도에 오른 뒤 미국과 프랑스를 오가는 전화와 TV 영상을 처음으로 중계했고, 미국의 야구 경기 생중계가 유럽에 전달됐다. 최초의 민간 후원 우주 발사이기도 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 26.3°C·최고 31.8°C(일평균 28.4°C)였고, 강수량 0.5mm, 최대 풍속 18.1km/h였습니다. 1962년 7월 10일, 이슬비가 흩뿌리는 케이프커내버럴의 하늘로 텔스타 1호가 솟아올랐다.",
+      "significance": "위성 통신 시대를 연 첫 실험으로, 이후 세계 실시간 중계의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Telstar (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Telstar"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "1962",
+      "telstar",
+      "satellite",
+      "communication"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Thor-Delta_%28Delta_11%29_launches_Telstar-1_satellite_%281962-07-10%2C_Cape_Canaveral%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Thor-Delta_%28Delta_11%29_launches_Telstar-1_satellite_%281962-07-10%2C_Cape_Canaveral%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Thor-Delta_(Delta_11)_launches_Telstar-1_satellite_(1962-07-10,_Cape_Canaveral).jpg",
+      "title": "File:Thor-Delta (Delta 11) launches Telstar-1 satellite (1962-07-10, Cape Canaveral).jpg",
+      "dateLabel": "1962-07-10 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1962년 7월 10일 케이프커내버럴에서 토르-델타 로켓으로 발사되는 텔스타 1호",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 7월 10일, 케이프커내버럴의 하늘로 솟은 텔스타 1호가 대서양을 전파로 이었다."
+  },
+  {
+    "id": "world-chicago-freedom-rally-1966",
+    "slug": "chicago-freedom-rally-1966",
+    "mmdd": "07-10",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 7월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시카고 자유운동 집회 — 솔저 필드의 수만 명",
+    "one_liner": "1966년 7월 10일, 마틴 루서 킹 주니어가 시카고 솔저 필드에서 수만 명 앞에서 주택 차별에 맞선 집회를 열었습니다.",
+    "location": {
+      "name": "미국 일리노이주 시카고 솔저 필드",
+      "country": "미국",
+      "lat": 41.865,
+      "lng": -87.617
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 27.9,
+      "temp_min_c": 24.3,
+      "temp_max_c": 30.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.9,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.8650&longitude=-87.6170&start_date=1966-07-10&end_date=1966-07-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 7월 10일, 시카고 자유운동의 마틴 루서 킹 주니어가 솔저 필드에서 대대적인 집회를 열었다. 당시 보도는 3만5천 명, 주최 측 추산으로는 6만 명 가까이 모였다고 전했다. 집회 뒤 킹은 시카고 시청으로 행진해 주택 차별 철폐를 요구하는 문서를 전달했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 시카고 솔저 필드 격자는 구름 조금(WMO 1)에 최저 24.3°C·최고 30.1°C(일평균 27.9°C)였고, 강수량 0.0mm, 최대 풍속 13.9km/h였습니다. 1966년 7월 10일, 구름 조금 낀 시카고 솔저 필드의 하늘 아래로 수만 명이 모여들었다.",
+      "significance": "미국 북부 민권 운동의 대표적 집회로, 1968년 공정주택법 논의에 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Chicago Freedom Movement (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Freedom_Movement"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1966",
+      "civil-rights",
+      "chicago",
+      "martin-luther-king"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1966년 7월 10일, 시카고 솔저 필드의 하늘 아래에서 수만 명이 주택 차별에 맞서 목소리를 냈다."
+  }
+]
