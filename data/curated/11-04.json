@@ -62,6 +62,17 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hunminjeongum.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hunminjeongum.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hunminjeongum.jpg",
+      "title": "File:Hunminjeongum.jpg",
+      "dateLabel": "1446",
+      "credit": "Sejong the Great of Joseon / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "훈민정음 해례본 — 1926년 제1회 가갸날은 세종이 훈민정음을 반포한 지 480주년이 되는 날에 열렸다",
+      "verified": true
+    },
     "whyThisDaySky": "1926년 11월 4일, 훈민정음 반포 480년을 맞은 서울의 하늘 아래에서 첫 가갸날이 열렸다.",
     "time_of_day": "morning"
   },

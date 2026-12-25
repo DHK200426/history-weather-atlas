@@ -128,6 +128,17 @@
     },
     "sensitive": true,
     "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Linda_Nov_3_1997_0717Z.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Linda_Nov_3_1997_0717Z.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Linda_Nov_3_1997_0717Z.png",
+      "title": "File:Linda Nov 3 1997 0717Z.png",
+      "dateLabel": "1997-11-03 (확정)",
+      "credit": "The National Oceanic and Atmospheric Administration, NCDC / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1997년 11월 3일 베트남에 상륙한 이튿날의 태풍 린다 — 위성 사진",
+      "verified": true
+    },
     "whyThisDaySky": "1997년 11월 2일, 열대폭풍 린다가 메콩델타의 하늘을 덮치며 남부 베트남을 삼켰다."
   },
   {
