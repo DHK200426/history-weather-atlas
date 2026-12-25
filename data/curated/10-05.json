@@ -1,0 +1,198 @@
+[
+  {
+    "id": "kr-busanpo-battle-1592",
+    "slug": "busanpo-battle-1592",
+    "mmdd": "10-05",
+    "year": 1592,
+    "solar_year": 1592,
+    "display_date": "1592년 10월 5일 (음력 9월 1일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1592년 9월 1일을 그레고리력으로 환산한 10월 5일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "부산포 해전 — 이순신 함대가 부산 앞바다를 덮치다",
+    "one_liner": "1592년 10월 5일(음력 9월 1일), 이순신 함대가 부산포의 일본 수군을 공격해 큰 승리를 거뒀습니다.",
+    "location": {
+      "name": "조선 경상도 부산포",
+      "country": "조선",
+      "lat": 35.1,
+      "lng": 129.04
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "부산포 앞바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1592년 음력 9월 1일 부산포 앞바다의 기상 기록은 계측 수치 없이 사료 서술로만 전함",
+      "raw_text": "부산포 해전(釜山浦海戰)은 1592년 10월 5일(음력 9월 1일), 부산포에 정박한 일본군 함대와 대립한 전투이다. 이 전투에서 녹도만호 정운이 전사하였고, 일본군은 100여 척의 함선을 잃었다.",
+      "hanja_seal": "戰",
+      "source_name": "위키백과 — 부산포 해전",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%82%B0%ED%8F%AC_%ED%95%B4%EC%A0%84"
+    },
+    "editorial": {
+      "summary": "1592년 10월 5일(음력 9월 1일), 전라좌수사 이순신이 전라우수사 이억기, 경상우수사 원균과 함께 판옥선을 이끌고 부산포에 정박한 일본 수군을 습격했다. 일본군은 배 100여 척을 잃고 해상에서의 적극적인 움직임을 그치게 됐다. 이날 녹도만호 정운이 싸우다 전사했다.",
+      "weather_context": "1592년 10월 5일, 부산포 앞바다의 하늘 아래에서 이순신 함대가 일본 수군의 배 100여 척을 무너뜨렸다.",
+      "significance": "임진왜란 중 조선 수군이 큰 피해를 주며 남해 제해권을 굳힌 해전이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 부산포 해전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%82%B0%ED%8F%AC_%ED%95%B4%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korea",
+      "1592",
+      "imjin-war",
+      "busan",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1592년 10월 5일, 부산포 앞바다의 하늘 아래에서 이순신 함대가 일본 수군의 배 100여 척을 무너뜨렸다."
+  },
+  {
+    "id": "world-saxby-gale-1869",
+    "slug": "saxby-gale-1869",
+    "mmdd": "10-05",
+    "year": 1869,
+    "solar_year": 1869,
+    "display_date": "1869년 10월 5일 (4일 밤~5일 새벽)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "색스비 게일 — 만조와 겹친 폭풍 해일이 펀디만을 덮치다",
+    "one_liner": "1869년 10월 4일 밤, 열대 저기압이 보름 만조와 겹치며 캐나다 펀디만 일대를 휩쓸었습니다.",
+    "location": {
+      "name": "캐나다 뉴브런즈윅주 세인트존 (펀디만)",
+      "country": "캐나다",
+      "lat": 45.2733,
+      "lng": -66.0633
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 14.8,
+      "temp_min_c": 12.2,
+      "temp_max_c": 17.5,
+      "precip_mm": 43.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 2.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 2.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1869_TMIN_2m.nc?var=tmin&latitude=45.2733&longitude=293.9367&time_start=1869-10-05T00:00:00Z&time_end=1869-10-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1869년 10월 4일 밤에서 5일 새벽까지, 열대 저기압 '색스비 게일'이 캐나다 펀디만 연안에 상륙했다. 해군 교관 스티븐 색스비가 예측한 높은 만조와 겹친 폭풍 해일이 뉴브런즈윅과 노바스코샤, 메인의 항구와 마을을 무너뜨렸다. 세인트존 항과 철도 제방, 다리가 큰 피해를 입었다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 뉴브런즈윅주 세인트존 격자는 최저 12.2°C·최고 17.5°C, 강수량 43.5mm의 강한 비 날씨로 재분석됩니다. 1869년 10월 5일 새벽, 만조와 겹친 폭풍 해일이 펀디만의 하늘과 바다를 뒤흔들었다.",
+      "significance": "천문 만조와 기상 경보를 결합한 예측이 처음 적중한 사례로 기록된 폭풍이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Saxby Gale (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Saxby_Gale"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "canada",
+      "1869",
+      "hurricane",
+      "storm-surge",
+      "bay-of-fundy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1869년 10월 5일 새벽, 만조와 겹친 폭풍 해일이 펀디만의 하늘과 바다를 뒤흔들었다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-womens-march-versailles-1789",
+    "slug": "womens-march-versailles-1789",
+    "mmdd": "10-05",
+    "year": 1789,
+    "solar_year": 1789,
+    "display_date": "1789년 10월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베르사유 행진 — 빵을 찾아 파리를 떠난 여성들",
+    "one_liner": "1789년 10월 5일, 빵값에 분노한 파리 여성들이 수천 명을 이루어 베르사유 궁을 향해 행진했습니다.",
+    "location": {
+      "name": "프랑스 베르사유 궁전",
+      "country": "프랑스 왕국",
+      "lat": 48.8049,
+      "lng": 2.1204
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "베르사유의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1789년 10월 5일 베르사유의 기상 기록은 계측 수치 없이 사료 서술로만 전함",
+      "raw_text": "The march began among women in the marketplaces of Paris who, on the morning of 5 October 1789, were rioting over the high price of bread.",
+      "hanja_seal": "糧",
+      "source_name": "Wikipedia — Women's March on Versailles",
+      "source_url": "https://en.wikipedia.org/wiki/Women%27s_March_on_Versailles"
+    },
+    "editorial": {
+      "summary": "1789년 10월 5일 아침, 파리의 시장 여성들이 빵값 폭등에 항의하며 무기를 모아 베르사유로 행진했다. 군중은 수천 명으로 불어나 궁전 앞에 이르렀고, 이튿날 루이 16세는 가족과 함께 파리로 돌아가게 됐다. 이 행진은 프랑스 혁명에서 여성과 민중이 정치의 중심으로 나선 사건으로 남았다.",
+      "weather_context": "1789년 10월 5일, 파리에서 베르사유로 이어지는 길의 하늘 아래로 수천 명의 여성이 행진했다.",
+      "significance": "프랑스 혁명에서 민중과 여성이 왕권을 압박해 파리로 왕을 끌어온 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Women's March on Versailles (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Women%27s_March_on_Versailles"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1789",
+      "french-revolution",
+      "versailles",
+      "march"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1789년 10월 5일, 베르사유로 향하는 길의 하늘 아래로 빵을 찾는 수천 명의 여성이 행진했다."
+  }
+]

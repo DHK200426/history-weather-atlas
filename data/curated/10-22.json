@@ -1,0 +1,201 @@
+[
+  {
+    "id": "world-garnerin-parachute-1797",
+    "slug": "garnerin-parachute-1797",
+    "mmdd": "10-22",
+    "year": 1797,
+    "solar_year": 1797,
+    "display_date": "1797년 10월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "가르느랭의 낙하산 — 파리 하늘에서 처음 뛰어내리다",
+    "one_liner": "1797년 10월 22일, 앙드레자크 가르느랭이 파리 몽소 공원 상공에서 낙하산으로 뛰어내렸습니다.",
+    "location": {
+      "name": "프랑스 파리 몽소 공원",
+      "country": "프랑스",
+      "lat": 48.879,
+      "lng": 2.309
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "파리 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1797년 10월 22일 파리의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "Garnerin began experiments with early parachutes based on umbrella-shaped devices and carried out the first frameless parachute descent (in the gondola) with a silk parachute on 22 October 1797 at Parc Monceau, Paris.",
+      "hanja_seal": "傘",
+      "source_name": "Wikipedia — André-Jacques Garnerin",
+      "source_url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin"
+    },
+    "editorial": {
+      "summary": "1797년 10월 22일, 프랑스의 비행사 앙드레자크 가르느랭이 파리 몽소 공원에서 약 1,000m 상공의 수소 기구에서 뛰어내려 비단 낙하산으로 무사히 착지했다. 액자가 달린 몽골리피에 기구와 달리 틀 없이 펼쳐지는 낙하산이었다. 낙하산 강하의 첫 기록으로 남았고, 그는 이후 여성 승객을 태운 강하도 시도했다.",
+      "weather_context": "1797년 10월 22일, 파리 하늘에서 가르느랭이 틀 없는 낙하산을 펼쳐 처음으로 땅에 내렸다.",
+      "significance": "틀 없는 낙하산의 첫 강하 기록으로, 낙하산과 안전 비행의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — André-Jacques Garnerin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1797",
+      "parachute",
+      "aviation",
+      "paris"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1797년 10월 22일, 파리 하늘에서 가르느랭이 틀 없는 낙하산을 펼쳐 처음으로 땅에 내렸다."
+  },
+  {
+    "id": "world-cuban-missile-crisis-speech-1962",
+    "slug": "cuban-missile-crisis-speech-1962",
+    "mmdd": "10-22",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 10월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "케네디의 TV 연설 — 쿠바를 둘러싼 '해상 봉쇄'",
+    "one_liner": "1962년 10월 22일, 케네디 대통령이 쿠바에 배치된 소련 미사일을 공개하고 해상 봉쇄를 선언했습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 백악관",
+      "country": "미국",
+      "lat": 38.8977,
+      "lng": -77.0365
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 13.8,
+      "temp_min_c": 8.9,
+      "temp_max_c": 18.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.7,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1962-10-22&end_date=1962-10-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 10월 22일 저녁, 존 F. 케네디 대통령은 TV 연설로 쿠바에 소련의 핵미사일 기지가 건설되고 있음을 공개했다. 그는 쿠바로 향하는 공격용 무기를 차단하는 '해상 검역'(봉쇄)을 선언하고 소련의 철수를 요구했다. 13일간 이어진 쿠바 미사일 위기는 냉전이 핵전쟁 직전까지 갔던 사건으로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 백악관 격자는 구름 조금(WMO 1)에 최저 8.9°C·최고 18.0°C(일평균 13.8°C)였고, 강수량 0.0mm, 최대 풍속 13.7km/h였습니다. 1962년 10월 22일 저녁, 워싱턴의 가을 하늘 아래로 쿠바 미사일 위기를 알리는 연설이 전파를 탔다.",
+      "significance": "냉전 최대의 핵 위기로, 미소 간 핫라인 설치와 군비 통제 논의의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cuban Missile Crisis (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1962",
+      "cuban-missile-crisis",
+      "kennedy",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1962년 10월 22일 저녁, 워싱턴의 가을 하늘 아래로 쿠바 미사일 위기를 알리는 연설이 전파를 탔다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 7시"
+  },
+  {
+    "id": "world-chandrayaan-1-2008",
+    "slug": "chandrayaan-1-2008",
+    "mmdd": "10-22",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 10월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "찬드라얀 1호 — 달을 향한 인도의 첫 탐사선",
+    "one_liner": "2008년 10월 22일, 인도가 스리하리코타에서 첫 달 탐사선 찬드라얀 1호를 발사했습니다.",
+    "location": {
+      "name": "인도 안드라프라데시 스리하리코타 우주센터",
+      "country": "인도",
+      "lat": 13.72,
+      "lng": 80.23
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.0,
+      "temp_min_c": 25.2,
+      "temp_max_c": 27.1,
+      "precip_mm": 44.1,
+      "wind_kmh_max": 16.2,
+      "station_distance_km": 7.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7200&longitude=80.2300&start_date=2008-10-22&end_date=2008-10-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 10월 22일 00시 52분(UTC), 인도 우주연구기구(ISRO)가 스리하리코타에서 첫 달 탐사선 찬드라얀 1호를 PSLV-XL 로켓에 실어 발사했다. 11월 달 궤도에 들어간 탐사선은 달 표면을 관측하며 물의 흔적을 찾아냈다. 인도는 이 탐사로 달 탐사에 나선 첫 아시아 개도국이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 안드라프라데시 스리하리코타 우주센터 격자는 비(WMO 63)에 최저 25.2°C·최고 27.1°C(일평균 26.0°C)였고, 강수량 44.1mm, 최대 풍속 16.2km/h였습니다. 2008년 10월 22일, 벵골만의 새벽 하늘을 찬드라얀 1호가 달을 향해 떠올랐다.",
+      "significance": "인도의 첫 달 탐사 성공으로, 달 표면의 물 흔적을 밝히는 관측을 했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Chandrayaan-1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Chandrayaan-1"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "india",
+      "2008",
+      "space",
+      "moon",
+      "chandrayaan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2008년 10월 22일, 벵골만의 새벽 하늘을 찬드라얀 1호가 달을 향해 떠올랐다.",
+    "time_of_day": "dawn",
+    "local_time_label": "오전 6시 22분 (IST)"
+  }
+]

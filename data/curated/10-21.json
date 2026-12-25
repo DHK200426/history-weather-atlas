@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-cheongsanri-1920",
+    "slug": "cheongsanri-1920",
+    "mmdd": "10-21",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 10월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "청산리 대첩 — 백운평 골짜기에서 시작된 엿새",
+    "one_liner": "1920년 10월 21일, 김좌진의 북로군정서군이 길림성 백운평에서 일본군과의 청산리 전투를 시작했습니다.",
+    "location": {
+      "name": "중화민국 길림성 화룡현 청산리 (백운평)",
+      "country": "중화민국",
+      "lat": 42.55,
+      "lng": 128.95
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 4.0,
+      "temp_min_c": -2.4,
+      "temp_max_c": 10.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=42.5500&longitude=128.9500&time_start=1920-10-21T00:00:00Z&time_end=1920-10-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1920년 10월 21일부터 26일까지, 김좌진의 북로군정서군, 홍범도의 대한독립군, 신민단 독립군 등 만주 독립군 연합부대가 길림성 화룡현 청산리 일대에서 일본군과 싸웠다. 21일 백운평의 첫 전투를 시작으로 천수평과 완루구의 골짜기에서 열흘 가까이 이어진 전투에서 독립군은 큰 승리를 거뒀다.",
+      "weather_context": "20CRv3 재분석에서 이날 중화민국 길림성 화룡현 청산리 격자는 최저 -2.4°C·최고 10.4°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1920년 10월 21일, 청산리 골짜기의 하늘 아래에서 독립군이 일본군을 향해 첫 총을 쏘았다.",
+      "significance": "1920년 만주 지역 한국 독립군의 최대 승리로, 무장 독립운동의 대표적 전과다.",
+      "sources": [
+        {
+          "title": "위키백과 — 청산리 대첩 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EC%82%B0%EB%A6%AC_%EB%8C%80%EC%B2%A9"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korea",
+      "1920",
+      "independence",
+      "cheongsanri",
+      "manchuria"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%E9%9D%92%E5%B1%B1%E9%87%8C%E6%88%98%E6%96%97%E8%83%9C%E5%88%A9%E5%90%8E%E7%9A%84%E5%8C%97%E8%B7%AF%E5%86%9B%E6%94%BF%E7%BD%B2%E9%98%9F%E5%91%98.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/%E9%9D%92%E5%B1%B1%E9%87%8C%E6%88%98%E6%96%97%E8%83%9C%E5%88%A9%E5%90%8E%E7%9A%84%E5%8C%97%E8%B7%AF%E5%86%9B%E6%94%BF%E7%BD%B2%E9%98%9F%E5%91%98.JPG/1280px-%E9%9D%92%E5%B1%B1%E9%87%8C%E6%88%98%E6%96%97%E8%83%9C%E5%88%A9%E5%90%8E%E7%9A%84%E5%8C%97%E8%B7%AF%E5%86%9B%E6%94%BF%E7%BD%B2%E9%98%9F%E5%91%98.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B1%B1%E9%87%8C%E6%88%98%E6%96%97%E8%83%9C%E5%88%A9%E5%90%8E%E7%9A%84%E5%8C%97%E8%B7%AF%E5%86%9B%E6%94%BF%E7%BD%B2%E9%98%9F%E5%91%98.JPG",
+      "title": "File:青山里战斗胜利后的北路军政署队员.JPG",
+      "dateLabel": "1920",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1920년 청산리 전투에서 승리한 뒤 촬영한 북로군정서 대원들 — 앞줄 가운데가 김좌진",
+      "verified": true
+    },
+    "whyThisDaySky": "1920년 10월 21일, 청산리 골짜기의 하늘 아래에서 독립군이 일본군을 향해 첫 총을 쏘았다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-trafalgar-1805",
+    "slug": "trafalgar-1805",
+    "mmdd": "10-21",
+    "year": 1805,
+    "solar_year": 1805,
+    "display_date": "1805년 10월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "트라팔가르 해전 — 넬슨의 마지막 승리와 뒤따른 폭풍",
+    "one_liner": "1805년 10월 21일, 넬슨의 영국 함대가 트라팔가르 앞바다에서 프랑스·스페인 연합함대를 격파했습니다.",
+    "location": {
+      "name": "스페인 트라팔가르곶 앞바다",
+      "country": "스페인",
+      "lat": 36.18,
+      "lng": -6.03
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "해전 뒤의 폭풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1805년 10월 21일 트라팔가르 앞바다의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "As Nelson lay dying, he ordered the fleet to anchor, as a storm was predicted. ... However, when the storm blew up, many of the severely damaged ships sank or ran aground on the shoals.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Battle of Trafalgar",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+    },
+    "editorial": {
+      "summary": "1805년 10월 21일, 호레이쇼 넬슨 제독의 영국 함대가 스페인 남서부 트라팔가르곶 앞바다에서 빌뇌브의 프랑스·스페인 연합함대를 꺾었다. 넬슨은 전투 중 전사했으나 영국 해군은 적 함선 대부분을 나포하거나 격침했다. 이어 닥친 폭풍으로 나포한 배들의 상당수가 침몰하며 승리의 전과가 줄었다.",
+      "weather_context": "1805년 10월 21일, 트라팔가르 앞바다의 하늘 아래에서 넬슨이 최후의 승리를 거뒀다.",
+      "significance": "나폴레옹의 영국 침공을 막고 영국 해상 지배를 굳힌 결정적 해전이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Trafalgar (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "spain",
+      "1805",
+      "trafalgar",
+      "nelson",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1805년 10월 21일, 트라팔가르 앞바다의 하늘 아래에서 넬슨이 최후의 승리를 거뒀다."
+  },
+  {
+    "id": "world-sekigahara-1600",
+    "slug": "sekigahara-1600",
+    "mmdd": "10-21",
+    "year": 1600,
+    "solar_year": 1600,
+    "display_date": "1600년 10월 21일 (음력 9월 15일)",
+    "calendar_type": "lunar",
+    "calendar_note": "일본의 음력 게이초 5년 9월 15일을 그레고리력으로 환산한 10월 21일입니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세키가하라 전투 — 안개 속에서 갈린 일본의 운명",
+    "one_liner": "1600년 10월 21일(음력 9월 15일), 짙은 안개가 감싼 세키가하라에서 도쿠가와 이에야스가 이시다 미쓰나리를 꺾었습니다.",
+    "location": {
+      "name": "일본 기후현 세키가하라",
+      "country": "일본",
+      "lat": 35.3705,
+      "lng": 136.4616
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "fog",
+      "label": "짙은 안개",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1600년 음력 9월 15일 세키가하라의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "At dawn on October 21, 1600, the Tokugawa advance guard stumbled into Ishida's army; neither side saw each other because of dense fog caused by earlier rains.",
+      "hanja_seal": "霧",
+      "source_name": "Wikipedia — Battle of Sekigahara",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
+    },
+    "editorial": {
+      "summary": "1600년 10월 21일(음력 9월 15일) 새벽, 도쿠가와 이에야스의 동군과 이시다 미쓰나리의 서군이 미노국 세키가하라에서 맞붙었다. 앞선 비로 생긴 짙은 안개 속에서 선봉끼리 우연히 마주치며 전투가 시작됐다. 오전 중 고바야카와 히데아키 등 서군의 배신으로 전세가 기울어 도쿠가와가 결정적으로 승리했고, 이는 에도 막부 260년의 출발점이 됐다.",
+      "weather_context": "1600년 10월 21일 새벽, 앞선 비가 남긴 짙은 안개가 세키가하라의 하늘을 가렸다.",
+      "significance": "일본 전국시대의 마지막 대결로, 도쿠가와 막부 성립을 이끈 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Sekigahara (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "japan",
+      "1600",
+      "sekigahara",
+      "tokugawa",
+      "fog"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1600년 10월 21일 새벽, 앞선 비가 남긴 짙은 안개가 세키가하라의 하늘을 가렸다.",
+    "time_of_day": "dawn"
+  }
+]

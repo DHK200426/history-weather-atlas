@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-constitution-referendum-1987",
+    "slug": "constitution-referendum-1987",
+    "mmdd": "10-27",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 10월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "87년 헌법 국민투표 — 93.1%, 직선제를 확정하다",
+    "one_liner": "1987년 10월 27일, 대통령 직선제 개헌안이 국민투표에서 93.1%의 찬성을 얻었습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.1,
+      "temp_min_c": 4.6,
+      "temp_max_c": 16.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1987-10-27&end_date=1987-10-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 10월 27일, 6월 민주 항쟁과 6·29 선언 뒤 마련된 9차 개헌안이 국민투표에 부쳐졌다. 투표율 78.2%, 찬성률 93.1%로 확정된 새 헌법은 대통령 직선제와 5년 단임을 담았다. 헌법 제10호는 10월 29일 공포돼 이듬해 2월 25일 시행됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 4.6°C·최고 16.9°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1987년 10월 27일, 전국의 투표소에 가을 하늘이 드리워진 가운데 93.1%가 직선제 헌법을 택했다.",
+      "significance": "대통령 직선제를 헌법으로 확정하며 87년 체제를 연 국민투표다.",
+      "sources": [
+        {
+          "title": "위키백과 — 대한민국 헌법 제10호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%ED%97%8C%EB%B2%95_%EC%A0%9C10%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1987",
+      "constitution",
+      "referendum",
+      "democracy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1987년 10월 27일, 전국의 투표소에 가을 하늘이 드리워진 가운데 93.1%가 직선제 헌법을 택했다."
+  },
+  {
+    "id": "world-donora-smog-1948",
+    "slug": "donora-smog-1948",
+    "mmdd": "10-27",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 10월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "도노라 스모그 — 계곡에 갇힌 안개가 마을을 덮다",
+    "one_liner": "1948년 10월 27일, 펜실베이니아 도노라 계곡에 역전층이 깔리며 짙은 독성 스모그가 몇 날간 마을을 덮쳤습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 도노라",
+      "country": "미국",
+      "lat": 40.1762,
+      "lng": -79.8555
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.8,
+      "temp_min_c": -0.3,
+      "temp_max_c": 18.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.2,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1762&longitude=-79.8555&start_date=1948-10-27&end_date=1948-10-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 10월 27일부터 5일간, 펜실베이니아주 도노라의 몬온가힐라강 계곡에 대기 역전층이 깔리며 제철·아연 공장의 매연이 빠져나가지 못했다. 짙은 안개와 이산화황, 불화수소가 마을을 덮치며 20명이 숨지고 주민 1만 4천 명 가운데 6천 명 이상이 호흡기 병을 앓았다. 이 사건은 미국 대기오염 관리법의 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아주 도노라 격자는 흐림(WMO 3)에 최저 -0.3°C·최고 18.9°C(일평균 7.8°C)였고, 강수량 0.0mm, 최대 풍속 6.2km/h였습니다. 1948년 10월 27일, 도노라 계곡의 하늘에 안개가 뚜껑처럼 덮이며 공기가 독해졌다.",
+      "significance": "대기 역전과 공해가 결합한 재난으로, 미국 대기오염 규제의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1948 Donora smog (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1948_Donora_smog"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1948",
+      "smog",
+      "pollution",
+      "pennsylvania"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif/1280px-The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_wire_mill,_Donora,_PA._LCCN2002713075.tif",
+      "title": "File:The wire mill, Donora, PA. LCCN2002713075.tif",
+      "dateLabel": "1910",
+      "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1910년경 펜실베이니아 도노라의 American Steel & Wire 공장 — 1948년 스모그의 배출원 중 하나",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 10월 27일, 도노라 계곡의 하늘에 안개가 뚜껑처럼 덮이며 공기가 독해졌다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-saturn-i-sa1-1961",
+    "slug": "saturn-i-sa1-1961",
+    "mmdd": "10-27",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 10월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "새턴 I 첫 비행 — 아폴로로 가는 거대한 첫걸음",
+    "one_liner": "1961년 10월 27일, 새턴 I 로켓이 케이프커내버럴에서 첫 시험 비행에 성공했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.56,
+      "lng": -80.577
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.8,
+      "temp_min_c": 22.0,
+      "temp_max_c": 23.8,
+      "precip_mm": 4.2,
+      "wind_kmh_max": 31.2,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5600&longitude=-80.5770&start_date=1961-10-27&end_date=1961-10-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 10월 27일, 미국이 케이프커내버럴에서 새턴 I 로켓(SA-1)의 첫 시험 비행을 치렀다. 이전 США 로켓보다 3배 이상 크고 10배의 추력을 낸 새턴 I은 아폴로 계획의 기반이었다. 첫 비행은 성공했고, 새턴 로켓은 이후 달 착륙 계획을 떠받치는 발사체로 발전했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 22.0°C·최고 23.8°C(일평균 22.8°C)였고, 강수량 4.2mm, 최대 풍속 31.2km/h였습니다. 1961년 10월 27일, 케이프커내버럴의 하늘에서 새턴 I이 아폴로 시대의 문을 열었다.",
+      "significance": "아폴로 계획의 발사체 새턴 시리즈의 첫 비행으로, 미국 우주 개발의 기반이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Saturn I SA-1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Saturn_I_SA-1"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1961",
+      "space",
+      "saturn",
+      "apollo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/First_Saturn_%28SA-1%29_Launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/First_Saturn_%28SA-1%29_Launch.jpg/1280px-First_Saturn_%28SA-1%29_Launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_Saturn_(SA-1)_Launch.jpg",
+      "title": "File:First Saturn (SA-1) Launch.jpg",
+      "dateLabel": "1961-10-27 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 10월 27일 케이프커내버럴에서 발사되는 새턴 I(SA-1) 로켓 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 10월 27일, 케이프커내버럴의 하늘에서 새턴 I이 아폴로 시대의 문을 열었다."
+  }
+]

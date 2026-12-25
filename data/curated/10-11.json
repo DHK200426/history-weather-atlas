@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-buhwalho-1953",
+    "slug": "buhwalho-1953",
+    "mmdd": "10-11",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 10월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "부활호 — 공군기술학교가 만든 첫 국산 항공기",
+    "one_liner": "1953년 10월 11일, 대한민국 공군 기술학교가 손수 만든 첫 항공기 부활호가 오전 10시경 시험 비행에 성공했습니다.",
+    "location": {
+      "name": "경상남도 사천 공군기지",
+      "country": "대한민국",
+      "lat": 35.088,
+      "lng": 128.07
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.8,
+      "temp_min_c": 10.2,
+      "temp_max_c": 21.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.6,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0880&longitude=128.0700&start_date=1953-10-11&end_date=1953-10-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 10월 11일, 한국전쟁 중 공군기술학교 정비교육대가 설계·제작한 부활호가 사천 공군기지에서 오전 10시경 시험 비행에 올랐다. 민영락 소령이 조종간을 잡고 이원복 소령이 뒤에 탄 비행은 약 2시간 이어졌다. 기체는 10월 10일 완성됐고, 이듬해 이승만 대통령이 '復活'이라는 휘호를 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 경상남도 사천 공군기지 격자는 흐림(WMO 3)에 최저 10.2°C·최고 21.6°C(일평균 15.8°C)였고, 강수량 0.0mm, 최대 풍속 11.6km/h였습니다. 1953년 10월 11일, 사천 공군기지의 하늘에서 국산 항공기 부활호가 처음 날았다.",
+      "significance": "전쟁 중 부품을 모아 만든 대한민국 최초의 국산 항공기 시험 비행이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 부활호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%ED%99%9C%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1953",
+      "aircraft",
+      "rokaf",
+      "sacheon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%EB%B6%80%ED%99%9C%ED%98%B8_%EB%AA%85%EB%AA%85%EC%8B%9D.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/%EB%B6%80%ED%99%9C%ED%98%B8_%EB%AA%85%EB%AA%85%EC%8B%9D.jpg/1280px-%EB%B6%80%ED%99%9C%ED%98%B8_%EB%AA%85%EB%AA%85%EC%8B%9D.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%ED%99%9C%ED%98%B8_%EB%AA%85%EB%AA%85%EC%8B%9D.jpg",
+      "title": "File:부활호 명명식.jpg",
+      "dateLabel": "1954-04-03 (확정)",
+      "credit": "대한민국 공군 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1954년 4월 3일 공군 김해기지에서 열린 부활호 명명식 — 기체에 '復活' 휘호가 보인다",
+      "verified": true
+    },
+    "whyThisDaySky": "1953년 10월 11일, 사천 공군기지의 하늘에서 국산 항공기 부활호가 처음 날았다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시경"
+  },
+  {
+    "id": "world-apollo-7-1968",
+    "slug": "apollo-7-1968",
+    "mmdd": "10-11",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 10월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 7호 발사 — 달로 가는 길을 다시 연 첫 유인 비행",
+    "one_liner": "1968년 10월 11일, 아폴로 7호가 케이프케네디에서 발사돼 열하루간 지구 궤도를 돌았습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프케네디 우주센터",
+      "country": "미국",
+      "lat": 28.56,
+      "lng": -80.577
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 25.2,
+      "temp_min_c": 23.5,
+      "temp_max_c": 27.1,
+      "precip_mm": 3.8,
+      "wind_kmh_max": 30.7,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5600&longitude=-80.5770&start_date=1968-10-11&end_date=1968-10-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 10월 11일, 아폴로 7호가 케이프케네디 공군기지에서 발사됐다. 1967년 아폴로 1호 화재로 멈췄던 유인 우주 비행을 재개한 첫 비행으로, 승무원 세 명은 11일간 지구 궤도에서 사령선과 기동 시험을 수행했다. 10월 22일 대서양에 착수하며 아폴로 계획의 유인 비행을 다시 궤도에 올렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프케네디 우주센터 격자는 이슬비(WMO 53)에 최저 23.5°C·최고 27.1°C(일평균 25.2°C)였고, 강수량 3.8mm, 최대 풍속 30.7km/h였습니다. 1968년 10월 11일, 케이프케네디의 하늘을 가른 아폴로 7호가 달로 가는 길을 다시 열었다.",
+      "significance": "아폴로 1호 참사 이후 재개된 첫 유인 우주 비행으로, 달 착륙 계획의 기반을 닦았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 7 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_7"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1968",
+      "space",
+      "apollo",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Launch_of_Apollo_7_mission.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Launch_of_Apollo_7_mission.jpg/1280px-Launch_of_Apollo_7_mission.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_Apollo_7_mission.jpg",
+      "title": "File:Launch of Apollo 7 mission.jpg",
+      "dateLabel": "1968-10-11 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1968년 10월 11일 오전 11시 3분, 케이프케네디 34번 발사대에서 발사되는 아폴로 7호",
+      "verified": true
+    },
+    "whyThisDaySky": "1968년 10월 11일, 케이프케네디의 하늘을 가른 아폴로 7호가 달로 가는 길을 다시 열었다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-burchardi-flood-1634",
+    "slug": "burchardi-flood-1634",
+    "mmdd": "10-11",
+    "year": 1634,
+    "solar_year": 1634,
+    "display_date": "1634년 10월 11일 (밤~12일)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "부르카르디 홍수 — 북프리슬란트를 삼킨 폭풍 해일",
+    "one_liner": "1634년 10월 11일 밤, 북해 연안에 폭풍 해일이 밀려들어 8천~1만 5천 명이 물에 잠겼습니다.",
+    "location": {
+      "name": "독일 북프리슬란트 (슐레스비히홀슈타인)",
+      "country": "덴마크·독일",
+      "lat": 54.6,
+      "lng": 8.8
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍 해일",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1634년 10월 11~12일 북해 연안의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "While the weather had been calm for weeks prior to the flood, a strong storm occurred from the east on the evening of 11 October 1634 which turned southwest during the evening and developed into a European windstorm from the northwest.",
+      "hanja_seal": "潮",
+      "source_name": "Wikipedia — Burchardi flood",
+      "source_url": "https://en.wikipedia.org/wiki/Burchardi_flood"
+    },
+    "editorial": {
+      "summary": "1634년 10월 11일 저녁, 동쪽에서 불어온 강한 바람이 북서풍의 폭풍으로 바뀌며 북해 연안에 폭풍 해일을 밀어 올렸다. 밤사이 둑이 무너지며 북프리슬란트와 딧마르셴, 유틀란트 남서부가 물에 잠겼다. 8천~1만 5천 명이 숨지고 슈트란트섬이 바다에 사라져 노르트슈트란트와 펠보름 섬 등이 생겨났다.",
+      "weather_context": "1634년 10월 11일 밤, 북해의 폭풍 해일이 북프리슬란트의 둑을 넘어 마을을 삼켰다.",
+      "significance": "북해 연안의 지형과 해안선을 송두리째 바꾼 대홍수이자 폭풍 해일 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Burchardi flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Burchardi_flood"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "germany",
+      "1634",
+      "storm-surge",
+      "flood",
+      "north-sea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1634년 10월 11일 밤, 북해의 폭풍 해일이 북프리슬란트의 둑을 넘어 마을을 삼켰다.",
+    "time_of_day": "night"
+  }
+]

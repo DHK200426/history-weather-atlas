@@ -1,0 +1,230 @@
+[
+  {
+    "id": "kr-hanseong-sunbo-1883",
+    "slug": "hanseong-sunbo-1883",
+    "mmdd": "10-31",
+    "year": 1883,
+    "solar_year": 1883,
+    "display_date": "1883년 10월 31일 (음력 10월 1일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1883년 10월 1일을 그레고리력으로 환산한 10월 31일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "한성순보 창간 — 한국 최초의 근대 신문",
+    "one_liner": "1883년 10월 31일(음력 10월 1일), 박문국이 한국 최초의 근대적 신문 한성순보를 펴냈습니다.",
+    "location": {
+      "name": "조선 한성부",
+      "country": "조선",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 8.0,
+      "temp_min_c": 5.2,
+      "temp_max_c": 10.8,
+      "precip_mm": 1.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1883_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1883-10-31T00:00:00Z&time_end=1883-10-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1883년 10월 31일(음력 10월 1일), 고종의 명으로 설치된 박문국이 순한문으로 된 열흘짜리 신문 《한성순보》를 펴냈다. 박영효의 건의로 시작된 이 신문은 한국인이 발행한 한국 최초의 근대적 신문으로 꼽힌다. 1884년 갑신정변으로 박문국이 불타 발행이 중단됐고, 뒤에 《한성주보》로 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 한성부 격자는 최저 5.2°C·최고 10.8°C, 강수량 1.1mm의 비 없음 날씨로 재분석됩니다. 1883년 10월 31일, 한성의 하늘 아래에서 순한문 신문 한성순보가 첫 장을 펼쳤다.",
+      "significance": "한국 최초의 근대적 신문으로, 근대 언론과 출판의 출발점이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 한성순보 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%84%B1%EC%88%9C%EB%B3%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1883",
+      "newspaper",
+      "hanseong-sunbo",
+      "joseon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Hanseong_Sunbo_1883.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Hanseong_Sunbo_1883.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hanseong_Sunbo_1883.jpg",
+      "title": "File:Hanseong Sunbo 1883.jpg",
+      "dateLabel": "1883",
+      "credit": "Hanseong Sunbo / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1883년 창간된 한성순보 첫 호 — 순한문으로 인쇄됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "1883년 10월 31일, 한성의 하늘 아래에서 순한문 신문 한성순보가 첫 장을 펼쳤다."
+  },
+  {
+    "id": "world-battle-britain-ends-1940",
+    "slug": "battle-britain-ends-1940",
+    "mmdd": "10-31",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 10월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "배틀 오브 브리튼 종결 — 독일 공군이 꺾인 가을",
+    "one_liner": "1940년 10월 31일, 영국 공군이 독일 공군의 공세를 막아내며 약 3개월의 하늘 전투가 공식 막을 내렸습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.507,
+      "lng": -0.128
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 14.0,
+      "temp_min_c": 11.3,
+      "temp_max_c": 16.0,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 30.6,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5070&longitude=-0.1280&start_date=1940-10-31&end_date=1940-10-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 7월 10일부터 10월 31일까지, 루프트바페의 영국 공습에 맞서 영국 공군(RAF)이 하늘을 지켰다. 영국은 히틀러의 상륙 작전 '바다사자'를 포기하게 만들었고, 처칠은 이 공군의 싸움을 '전쟁의 전환점'으로 불렀다. 10월 말 공습은 야간 폭격으로 옮겨갔고, 영국은 끝내 항복하지 않았다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 이슬비(WMO 53)에 최저 11.3°C·최고 16.0°C(일평균 14.0°C)였고, 강수량 1.8mm, 최대 풍속 30.6km/h였습니다. 1940년 10월 31일, 영국 상공의 하늘 전투가 막을 내리며 독일의 침공 위협이 물러났다.",
+      "significance": "공군만으로 치러진 첫 대규모 전역으로, 나치 독일의 영국 침공을 막아냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Britain (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Britain"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "uk",
+      "1940",
+      "wwii",
+      "battle-of-britain",
+      "raf"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/RAF_station_under_attack_during_Battle_of_Britain_1940.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/RAF_station_under_attack_during_Battle_of_Britain_1940.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:RAF_station_under_attack_during_Battle_of_Britain_1940.jpg",
+      "title": "File:RAF station under attack during Battle of Britain 1940.jpg",
+      "dateLabel": "1940",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1940년 영국 본토 항공전 중 공습을 받는 영국 공군 기지 — 격납고 옆에 스핏파이어가 보인다",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 10월 31일, 영국 상공의 하늘 전투가 막을 내리며 독일의 침공 위협이 물러났다."
+  },
+  {
+    "id": "world-marble-bar-heat-1923",
+    "slug": "marble-bar-heat-1923",
+    "mmdd": "10-31",
+    "year": 1923,
+    "solar_year": 1923,
+    "display_date": "1923년 10월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마블바 160일 — 37.8도가 이어진 서호주 광산 마을",
+    "one_liner": "1923년 10월 31일, 호주 서북부 마블바에서 섭씨 37.8도 이상인 날이 160일 이어지기 시작했습니다.",
+    "location": {
+      "name": "호주 서호주주 마블바",
+      "country": "호주",
+      "lat": -21.17,
+      "lng": 119.7469
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 29.0,
+      "temp_min_c": 22.2,
+      "temp_max_c": 35.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1923_TMIN_2m.nc?var=tmin&latitude=-21.1700&longitude=119.7469&time_start=1923-10-31T00:00:00Z&time_end=1923-10-31T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1923년 10월 31일부터 이듬해 4월 7일까지, 호주 서호주주 필바라 지방의 광산 마을 마블바에서 최고기온이 화씨 100도(섭씨 37.8도) 이상인 날이 160일 연속 이어졌다. 이 기록은 세계에서 가장 긴 연속 고온 기록으로 남아 있다. 마을은 태양 복사열이 강한 붉은 바위 지형으로 '뜨거운 곳'이라는 별명을 얻었다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 서호주주 마블바 격자는 최저 22.2°C·최고 35.7°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1923년 10월 31일, 서호주 마블바의 하늘이 160일 내리 달아오르기 시작했다.",
+      "significance": "세계 최장 연속 고온 기록이 시작된 날로, 극단적 열기의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Marble Bar, Western Australia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Marble_Bar,_Western_Australia"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "australia",
+      "1923",
+      "heatwave",
+      "marble-bar",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Marble_Bar_1898.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Marble_Bar_1898.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marble_Bar_1898.jpg",
+      "title": "File:Marble Bar 1898.jpg",
+      "dateLabel": "1898",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1898년의 서호주 마블바 마을 — 1923년 10월 31일부터 160일 연속 고온 기록이 시작됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "1923년 10월 31일, 서호주 마블바의 하늘이 160일 내리 달아오르기 시작했다."
+  }
+]

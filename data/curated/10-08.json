@@ -1,0 +1,227 @@
+[
+  {
+    "id": "world-great-chicago-fire-1871",
+    "slug": "great-chicago-fire-1871",
+    "mmdd": "10-08",
+    "year": 1871,
+    "solar_year": 1871,
+    "display_date": "1871년 10월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시카고 대화재 — 마른 바람이 불을 키운 사흘",
+    "one_liner": "1871년 10월 8일, 오랜 가뭄과 강풍 속에 시카고 남서부에서 시작된 불이 도시를 삼켰습니다.",
+    "location": {
+      "name": "미국 일리노이주 시카고",
+      "country": "미국",
+      "lat": 41.8693,
+      "lng": -87.6418
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 17.2,
+      "temp_min_c": 12.2,
+      "temp_max_c": 22.2,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1871_TMIN_2m.nc?var=tmin&latitude=41.8693&longitude=272.3582&time_start=1871-10-08T00:00:00Z&time_end=1871-10-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1871년 10월 8일 저녁, 시카고 남서부에서 시작된 불이 오랜 가뭄으로 바싹 마른 목조 건물과 강풍을 타고 번졌다. 불은 시카고강을 건너 도심과 북쪽을 삼켰고, 10일까지 이어지며 약 300명이 숨지고 1만 7천 채 건물이 무너졌다. 같은 날 위스콘신에서도 페슈티고 산불이 마을을 덮쳤다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 일리노이주 시카고 격자는 최저 12.2°C·최고 22.2°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1871년 10월 8일, 가뭄에 마른 시카고의 하늘에 불길이 번지며 도시가 재가 됐다.",
+      "significance": "미국 도시사에서 가장 큰 화재 중 하나로, 철과 석조 중심의 재건과 도시 계획의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Chicago Fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1871",
+      "fire",
+      "chicago",
+      "drought"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Chicago_in_Flames_by_Currier_%26_Ives%2C_1871_%28cropped%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chicago_in_Flames_by_Currier_%26_Ives%2C_1871_%28cropped%29.jpg/1280px-Chicago_in_Flames_by_Currier_%26_Ives%2C_1871_%28cropped%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_%26_Ives,_1871_(cropped).jpg",
+      "title": "File:Chicago in Flames by Currier & Ives, 1871 (cropped).jpg",
+      "dateLabel": "1871",
+      "credit": "Currier and Ives / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1871년 시카고 대화재를 그린 커리어 앤 아이브스의 석판화 — 불길에 잠긴 도심(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1871년 10월 8일, 가뭄에 마른 시카고의 하늘에 불길이 번지며 도시가 재가 됐다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 9시 무렵"
+  },
+  {
+    "id": "world-linate-fog-collision-2001",
+    "slug": "linate-fog-collision-2001",
+    "mmdd": "10-08",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 10월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "린나테 공항 참사 — 짙은 안개 속 활주로 충돌",
+    "one_liner": "2001년 10월 8일, 짙은 안개로 시야가 200m도 되지 않던 밀라노 린나테 공항에서 여객기 두 대가 충돌했습니다.",
+    "location": {
+      "name": "이탈리아 밀라노 린나테 공항",
+      "country": "이탈리아",
+      "lat": 45.4483,
+      "lng": 9.2767
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 18.5,
+      "temp_min_c": 15.8,
+      "temp_max_c": 22.5,
+      "precip_mm": 5.6,
+      "wind_kmh_max": 15.2,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4483&longitude=9.2767&start_date=2001-10-08&end_date=2001-10-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 10월 8일 아침, 짙은 안개가 깔린 밀라노 린나테 공항에서 이륙하던 SAS 686편 MD-87이 활주로를 가로지르던 세스나 비즈니스 제트기와 충돌했다. 두 항공기 탑승자 114명과 지상의 4명이 모두 숨졌다. 조사 결과 안개 속에서 공항의 지상 레이더와 표지가 제대로 작동하지 않은 것이 원인으로 지목됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 밀라노 린나테 공항 격자는 이슬비(WMO 53)에 최저 15.8°C·최고 22.5°C(일평균 18.5°C)였고, 강수량 5.6mm, 최대 풍속 15.2km/h였습니다. 2001년 10월 8일, 짙은 안개가 밀라노 린나테 공항의 시야를 200m 아래로 가둔 아침이었다.",
+      "significance": "이탈리아 항공 역사상 최악의 사고로, 공항 지상 안전 설비 개선의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Linate Airport disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Linate_Airport_disaster"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "italy",
+      "2001",
+      "aviation",
+      "fog",
+      "milan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2001년 10월 8일, 짙은 안개가 밀라노 린나테 공항의 활주로를 200m 앞도 보이지 않게 가렸다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 10분"
+  },
+  {
+    "id": "kr-panmunjom-talks-site-1951",
+    "slug": "panmunjom-talks-site-1951",
+    "mmdd": "10-08",
+    "year": 1951,
+    "solar_year": 1951,
+    "display_date": "1951년 10월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "판문점 — 휴전회담이 널문리 주막 마을로 옮겨지다",
+    "one_liner": "1951년 10월 8일, 유엔군이 개성 대신 널문리(판문점)를 새 휴전회담 장소로 받아들였습니다.",
+    "location": {
+      "name": "경기도 파주 널문리 (판문점)",
+      "country": "대한민국",
+      "lat": 37.9556,
+      "lng": 126.6778
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 17.1,
+      "temp_min_c": 10.5,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9556&longitude=126.6778&start_date=1951-10-08&end_date=1951-10-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1951년 10월 7일 공산측이 개성을 대신할 새 회담 장소로 널문리 주막 마을을 제안하자, 이튿날인 10월 8일 유엔측이 이를 받아들였다. 널문리는 개성과 서울을 잇는 길목의 초가집 몇 채와 주막이 전부인 작은 마을이었다. 이곳에 회담장이 들어서며 한자로 판문점(板門店)이라는 이름이 붙었고, 1953년 정전협정도 이곳에서 조인됐다.",
+      "weather_context": "ERA5 재분석에서 이날 경기도 파주 널문리 격자는 구름 조금(WMO 2)에 최저 10.5°C·최고 25.1°C(일평균 17.1°C)였고, 강수량 0.0mm, 최대 풍속 12.3km/h였습니다. 1951년 10월 8일, 널문리 콩밭 위의 하늘 아래로 휴전회담의 무대가 옮겨졌다.",
+      "significance": "정전협정이 조인될 '판문점'이라는 지명과 공간이 탄생한 날이다.",
+      "sources": [
+        {
+          "title": "한국민족문화대백과사전 — 판문점",
+          "url": "https://encykorea.aks.ac.kr/Article/E0059650"
+        },
+        {
+          "title": "위키백과 — 판문점 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EB%AC%B8%EC%A0%90"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1951",
+      "korean-war",
+      "panmunjom",
+      "armistice-talks"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Korean_War_Armistice_Negotiations%2C_Panmunjom%2C_Korea_%2810066832%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Korean_War_Armistice_Negotiations%2C_Panmunjom%2C_Korea_%2810066832%29.jpg/1280px-Korean_War_Armistice_Negotiations%2C_Panmunjom%2C_Korea_%2810066832%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Korean_War_Armistice_Negotiations,_Panmunjom,_Korea_(10066832).jpg",
+      "title": "File:Korean War Armistice Negotiations, Panmunjom, Korea (10066832).jpg",
+      "dateLabel": "1951-11-02 (확정)",
+      "credit": "[null Courtesy] / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1951년 11월 판문점 휴전회담 휴회 중 문서를 검토하는 유엔군 대표 호지스 소장과 버크 제독 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1951년 10월 8일, 널문리 콩밭 위 하늘 아래로 휴전회담의 무대가 옮겨졌다."
+  }
+]

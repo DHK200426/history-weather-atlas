@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-agincourt-1415",
+    "slug": "agincourt-1415",
+    "mmdd": "10-25",
+    "year": 1415,
+    "solar_year": 1415,
+    "display_date": "1415년 10월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "아쟁쿠르 전투 — 진흙과 장궁 앞에서 무너진 프랑스 기사단",
+    "one_liner": "1415년 10월 25일, 헨리 5세의 영국군이 진흙탕 아쟁쿠르에서 수적으로 우세한 프랑스군을 꺾었습니다.",
+    "location": {
+      "name": "프랑스 아쟁쿠르",
+      "country": "프랑스 왕국",
+      "lat": 50.4636,
+      "lng": 2.1417
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "비로 질척한 벌판",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1415년 10월 25일 아쟁쿠르의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The recently ploughed land hemmed in by dense woodland favoured the English, both because of its narrowness, and because of the thick mud through which the French knights had to walk. Recent heavy rain had made the battlefield very muddy, proving very tiring to walk through in full plate armour.",
+      "hanja_seal": "泥",
+      "source_name": "Wikipedia — Battle of Agincourt",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+    },
+    "editorial": {
+      "summary": "1415년 10월 25일(성 크리스핀의 날), 헨리 5세가 이끄는 영국군이 프랑스 북부 아쟁쿠르에서 수 배의 프랑스 기사단을 꺾었다. 최근 내린 비로 질척해진 좁은 밭에서 무거운 갑옷을 입은 프랑스 기사들이 진흙에 빠지며 영국 장궁의 표적이 됐다. 이 승리로 잉글랜드는 백년전쟁의 주도권을 잡았다.",
+      "weather_context": "1415년 10월 25일, 내린 비로 질척해진 아쟁쿠르의 밭에서 프랑스 중기병이 진흙에 빠졌다.",
+      "significance": "백년전쟁의 판도를 바꾼 승리로, 장궁과 지형·날씨가 전투를 가른 대표 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Agincourt (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1415",
+      "hundred-years-war",
+      "agincourt",
+      "mud"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1415년 10월 25일, 비로 질척해진 아쟁쿠르의 밭에서 프랑스 기사단이 진흙에 빠졌다."
+  },
+  {
+    "id": "world-balaclava-1854",
+    "slug": "balaclava-1854",
+    "mmdd": "10-25",
+    "year": 1854,
+    "solar_year": 1854,
+    "display_date": "1854년 10월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "발라클라바 전투 — '빛의 기병대'가 달린 골짜기",
+    "one_liner": "1854년 10월 25일, 크림전쟁 중 발라클라바에서 영국 경기병대의 무모한 돌격이 벌어졌습니다.",
+    "location": {
+      "name": "크림반도 발라클라바",
+      "country": "러시아 제국",
+      "lat": 44.5353,
+      "lng": 33.6019
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "크림반도 골짜기",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1854년 10월 25일 발라클라바의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The Battle of Balaclava, fought on 25 October 1854 during the Crimean War, was part of the Siege of Sevastopol (1854–55), an attempt by the British, French and Ottoman allies to capture the port and fortress of Sevastopol.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Balaclava",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Balaclava"
+    },
+    "editorial": {
+      "summary": "1854년 10월 25일, 크림전쟁 중 세바스토폴 포위전의 한 갈래로 발라클라바에서 영국·프랑스·오스만 연합군과 러시아군이 맞붙었다. 이날 오후 명령의 혼선 속에 영국 경기병대가 러시아 포대를 향해 골짜기를 돌격했고, 큰 손실을 입었다. 이 돌격은 테니슨의 시 '빛의 기병대의 돌격'으로 널리 알려졌다.",
+      "weather_context": "1854년 10월 25일, 크림반도 골짜기의 하늘 아래로 경기병대의 말발굽 소리가 울렸다.",
+      "significance": "명령의 혼선과 기병 돌격의 참혹함으로 전쟁 지휘와 군 수뇌의 문제를 드러낸 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Balaclava (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Balaclava"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "crimea",
+      "1854",
+      "crimean-war",
+      "balaclava",
+      "cavalry"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Charge_of_the_Light_Brigade2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Charge_of_the_Light_Brigade2.jpg/1280px-Charge_of_the_Light_Brigade2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade2.jpg",
+      "title": "File:Charge of the Light Brigade2.jpg",
+      "dateLabel": "1855-03-01 (확정)",
+      "credit": "Simpson, William, 1823-1899, artist., E. Walker, lithographer / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1855년에 그려진 '빛의 기병대의 돌격' — 윌리엄 심슨의 석판화(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1854년 10월 25일, 크림반도 골짜기의 하늘 아래로 경기병대의 말발굽 소리가 울렸다."
+  },
+  {
+    "id": "kr-uldo-edict-1900",
+    "slug": "uldo-edict-1900",
+    "mmdd": "10-25",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 10월 25일 (제정 10월 5일)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "칙령 제41호 — 울도군의 관할에 석도(독도)를 넣다",
+    "one_liner": "1900년 10월 25일, 대한제국이 칙령 제41호를 반포해 울릉도를 울도군으로 올리고 그 관할에 석도(독도)를 명시했습니다.",
+    "location": {
+      "name": "대한제국 한성부",
+      "country": "대한제국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.7,
+      "temp_min_c": 9.2,
+      "temp_max_c": 16.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1900-10-25T00:00:00Z&time_end=1900-10-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 10월 5일 제정되고 10월 25일 반포된 대한제국 칙령 제41호는 울릉도를 울도로 개칭하고 도감을 군수로 바꾸며 울도군의 관할 범위에 독도(석도)를 명시했다. 이는 근대적 법령으로 울릉도와 독도의 관할을 다시 확인한 문서로 평가된다. 1905년 일본의 독도 편입보다 5년 앞선 기록이다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 한성부 격자는 최저 9.2°C·최고 16.2°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1900년 10월 25일, 대한제국의 칙령 제41호가 울도군의 하늘과 바다에 속한 섬을 문서로 못 박았다.",
+      "significance": "근대 국제법 체계에서 독도 영유권을 명시한 대한제국의 대표적 칙령이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 대한제국 칙령 제41호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EC%A0%9C%EA%B5%AD_%EC%B9%99%EB%A0%B9_%EC%A0%9C41%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1900",
+      "korean-empire",
+      "dokdo",
+      "uldo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Royal_Decree_No.41.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Royal_Decree_No.41.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Royal_Decree_No.41.jpg",
+      "title": "File:Royal Decree No.41.jpg",
+      "dateLabel": "1900-10-25 (확정)",
+      "credit": "Empire of Korea Government （1900） / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1900년 10월 25일 반포된 대한제국 칙령 제41호 — 울도군 관할에 석도를 명시했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1900년 10월 25일, 대한제국의 칙령 제41호가 울도군의 하늘과 바다에 속한 섬을 문서로 못 박았다."
+  }
+]

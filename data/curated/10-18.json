@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-venera-4-1967",
+    "slug": "venera-4-1967",
+    "mmdd": "10-18",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 10월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베네라 4호 — 다른 행성의 대기를 처음 재다",
+    "one_liner": "1967년 10월 18일, 소련의 베네라 4호가 금성 대기에 들어가 다른 행성의 대기를 처음으로 측정했습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지 (베네라 4호 발사지)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 10.9,
+      "temp_min_c": 4.7,
+      "temp_max_c": 17.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.3,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1967-10-18&end_date=1967-10-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 10월 18일, 소련의 베네라 4호 착륙선이 금성 대기에 들어갔다. 탐사선은 낙하산을 펼치고 하강하며 금성 대기의 온도와 압력, 성분을 처음으로 직접 측정했다. 다른 행성의 대기를 꿰뚫어 살핀 첫 시도로, 금성이 이산화탄소가 주된 뜨거운 행성임을 알렸다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 맑음(WMO 0)에 최저 4.7°C·최고 17.5°C(일평균 10.9°C)였고, 강수량 0.0mm, 최대 풍속 11.3km/h였습니다. 1967년 10월 18일, 베네라 4호가 금성의 두꺼운 하늘을 뚫고 들어갔다.",
+      "significance": "다른 행성의 대기를 처음으로 측정한 탐사로, 행성 과학의 이정표다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Venera 4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Venera_4"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "soviet-union",
+      "1967",
+      "space",
+      "venus",
+      "venera"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Venera-4_capsule_in_museum.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Venera-4_capsule_in_museum.JPG/1280px-Venera-4_capsule_in_museum.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Venera-4_capsule_in_museum.JPG",
+      "title": "File:Venera-4 capsule in museum.JPG",
+      "dateLabel": "2011-06-12 (확정)",
+      "credit": "Rave / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "모스크바 우주기념박물관에 전시된 베네라 4호 착륙 캡슐 — 1967년 금성 대기에 들어갔다",
+      "verified": true
+    },
+    "whyThisDaySky": "1967년 10월 18일, 베네라 4호가 금성의 두꺼운 하늘을 뚫고 들어갔다."
+  },
+  {
+    "id": "world-all-female-spacewalk-2019",
+    "slug": "all-female-spacewalk-2019",
+    "mmdd": "10-18",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 10월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첫 여성 우주 유영 — 코흐와 마이어, ISS 바깥으로",
+    "one_liner": "2019년 10월 18일, 크리스티나 코흐와 제시카 마이어가 사상 처음으로 여성 두 명만으로 우주 유영을 했습니다.",
+    "location": {
+      "name": "국제우주정거장 (지상 관제: 미국 휴스턴)",
+      "country": "미국",
+      "lat": 29.56,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 19.3,
+      "temp_min_c": 15.5,
+      "temp_max_c": 23.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5600&longitude=-95.0900&start_date=2019-10-18&end_date=2019-10-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 10월 18일, 국제우주정거장(ISS)의 크리스티나 코흐와 제시카 마이어가 우주정거장 바깥으로 나가 전력 제어 장치를 교체하는 우주 유영을 했다. 두 여성만으로 이뤄진 첫 우주 유영으로 기록됐다. 7시간 넘게 이어진 작업으로 ISS의 전원 공급 회로를 복구했다.",
+      "weather_context": "ERA5 재분석에서 이날 국제우주정거장 격자는 구름 조금(WMO 1)에 최저 15.5°C·최고 23.6°C(일평균 19.3°C)였고, 강수량 0.0mm, 최대 풍속 12.3km/h였습니다. 2019년 10월 18일, 지구 밖 어둠 속 ISS 바깥에서 두 여성이 나란히 배터리를 갈았다.",
+      "significance": "여성 우주비행사 두 명만으로 이뤄진 첫 우주 유영으로, 우주 개발사의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Jessica Meir (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Jessica_Meir"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2019",
+      "space",
+      "iss",
+      "spacewalk"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/First_all-female_spacewalk_-_3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/First_all-female_spacewalk_-_3.jpg/1280px-First_all-female_spacewalk_-_3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_all-female_spacewalk_-_3.jpg",
+      "title": "File:First all-female spacewalk - 3.jpg",
+      "dateLabel": "2019-10-18 (확정)",
+      "credit": "Bill Ingalls / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2019년 10월 18일 우주 유영을 준비하는 크리스티나 코흐와 제시카 마이어 — NASA 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2019년 10월 18일, 지구 밖 어둠 속 ISS 바깥에서 두 여성이 나란히 배터리를 갈았다."
+  },
+  {
+    "id": "world-galileo-launch-1989",
+    "slug": "galileo-launch-1989",
+    "mmdd": "10-18",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 10월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갈릴레오호 발사 — 아틀란티스가 목성으로 보낸 탐사선",
+    "one_liner": "1989년 10월 18일, 우주왕복선 아틀란티스호가 목성 탐사선 갈릴레오를 궤도에 올렸습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.56,
+      "lng": -80.577
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.1,
+      "temp_min_c": 24.9,
+      "temp_max_c": 28.0,
+      "precip_mm": 4.7,
+      "wind_kmh_max": 15.6,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5600&longitude=-80.5770&start_date=1989-10-18&end_date=1989-10-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 10월 18일, 우주왕복선 아틀란티스호(STS-34)가 케네디 우주센터를 떠올라 목성 탐사선 갈릴레오를 궤도에 올렸다. 갈릴레오호는 금성과 지구의 중력 도움을 받아 1995년 목성 궤도에 들어갔고, 목성과 그 위성, 소행성 가스프라와 이다를 탐사했다. 외행성을 도는 첫 탐사선이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 비(WMO 63)에 최저 24.9°C·최고 28.0°C(일평균 26.1°C)였고, 강수량 4.7mm, 최대 풍속 15.6km/h였습니다. 1989년 10월 18일, 케네디 우주센터의 하늘에서 아틀란티스호가 갈릴레오호를 싣고 떠올랐다.",
+      "significance": "외행성 궤도선 시대를 연 탐사선 발사로, 목성계의 비밀을 처음 상세히 밝혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Galileo (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1989",
+      "space",
+      "galileo",
+      "jupiter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/STS-34_Galileo_processing_at_KSC%27s_SAEF-2_planetary_spacecraft_facility_%28S89-42091%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/STS-34_Galileo_processing_at_KSC%27s_SAEF-2_planetary_spacecraft_facility_%28S89-42091%29.jpg/1280px-STS-34_Galileo_processing_at_KSC%27s_SAEF-2_planetary_spacecraft_facility_%28S89-42091%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-34_Galileo_processing_at_KSC%27s_SAEF-2_planetary_spacecraft_facility_(S89-42091).jpg",
+      "title": "File:STS-34 Galileo processing at KSC's SAEF-2 planetary spacecraft facility (S89-42091).jpg",
+      "dateLabel": "1989-07-21 (확정)",
+      "credit": "NASA/KSC / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1989년 케네디 우주센터에서 STS-34 발사를 준비하는 갈릴레오 탐사선 — NASA 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 10월 18일, 케네디 우주센터의 하늘에서 아틀란티스호가 갈릴레오호를 싣고 떠올랐다."
+  }
+]

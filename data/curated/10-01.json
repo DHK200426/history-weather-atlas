@@ -1,0 +1,228 @@
+[
+  {
+    "id": "kr-yangyang-38th-crossing-1950",
+    "slug": "yangyang-38th-crossing-1950",
+    "mmdd": "10-01",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 10월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "38선 최초 돌파 — 양양에서 북으로 넘은 하루",
+    "one_liner": "1950년 10월 1일, 육군 제3보병사단 23연대가 동해안 양양에서 38선을 가장 먼저 넘어 북진했습니다.",
+    "location": {
+      "name": "강원도 양양 38선",
+      "country": "대한민국",
+      "lat": 38.075,
+      "lng": 128.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 14.7,
+      "temp_min_c": 9.9,
+      "temp_max_c": 20.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.6,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.0750&longitude=128.6200&start_date=1950-10-01&end_date=1950-10-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 10월 1일, 한국전쟁 중 육군 제3보병사단 23연대가 동해안 양양 일대에서 38선을 최초로 돌파했다. 인천상륙 뒤 반격에 나선 국군과 유엔군이 동부전선에서 먼저 국경을 향해 북진한 것이다. 이 날을 기념해 1956년 국군의 날이 제정됐고, 1949년 10월 1일 공군 창군일과도 겹쳐 국군의 날은 10월 1일이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 강원도 양양 38선 격자는 맑음(WMO 0)에 최저 9.9°C·최고 20.2°C(일평균 14.7°C)였고, 강수량 0.0mm, 최대 풍속 7.6km/h였습니다. 1950년 10월 1일, 동해안 양양의 하늘 아래에서 국군 3사단 23연대가 38선을 가장 먼저 넘었다.",
+      "significance": "한국전쟁 반격의 첫 38선 돌파이자 국군의 날의 기원이 된 날이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 국군의 날 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EA%B5%B0%EC%9D%98_%EB%82%A0"
+        },
+        {
+          "title": "위키백과 — 제3보병사단 (대한민국) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C3%EB%B3%B4%EB%B3%91%EC%82%AC%EB%8B%A8_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "38th-parallel",
+      "yangyang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 10월 1일, 양양의 하늘 아래에서 국군 3사단 23연대가 38선을 가장 먼저 넘었다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-el-faro-hurricane-joaquin-2015",
+    "slug": "el-faro-hurricane-joaquin-2015",
+    "mmdd": "10-01",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 10월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엘 패로호 침몰 — 허리케인 호아킨의 눈벽으로 들어간 배",
+    "one_liner": "2015년 10월 1일, 컨테이너선 엘 패로호가 허리케인 호아킨의 눈벽을 만나 통째로 침몰했습니다.",
+    "location": {
+      "name": "바하마 크룩드섬 동북쪽 바다",
+      "country": "바하마",
+      "lat": 23.3811,
+      "lng": -73.9111
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 28.5,
+      "temp_min_c": 28.0,
+      "temp_max_c": 29.1,
+      "precip_mm": 113.1,
+      "wind_kmh_max": 106.9,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.3811&longitude=-73.9111&start_date=2015-10-01&end_date=2015-10-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 9월 29일 플로리다주 잭슨빌을 떠난 미국 화물선 엘 패로호는 10월 1일, 카테고리 4등급으로 커진 허리케인 호아킨의 눈벽에 들어갔다. 배는 추진력을 잃고 바하마 크룩드섬 동북쪽 바다에서 선원 33명과 함께 침몰했다. 10월 말 해저에서 잔해가 발견됐고, 기상 항로 선택의 문제가 미국 해운 교통안전위원회(NTSB)의 권고로 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 바하마 크룩드섬 동북쪽 바다 격자는 폭우(WMO 65)에 최저 28.0°C·최고 29.1°C(일평균 28.5°C)였고, 강수량 113.1mm, 최대 풍속 106.9km/h였습니다. 2015년 10월 1일, 허리케인 호아킨의 눈벽에 들어간 엘 패로호가 33명의 선원과 함께 바다에 가라앉았다.",
+      "significance": "허리케인 한가운데로 향한 항로 선택이 낳은 침몰로, 기상 안전 항로 규정이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS El Faro (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_El_Faro"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "bahamas",
+      "2015",
+      "hurricane",
+      "shipwreck",
+      "joaquin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/CURV_photo_of_the_stern_of_El_Faro_160103-N-ZZ999-550.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/CURV_photo_of_the_stern_of_El_Faro_160103-N-ZZ999-550.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CURV_photo_of_the_stern_of_El_Faro_160103-N-ZZ999-550.jpg",
+      "title": "File:CURV photo of the stern of El Faro 160103-N-ZZ999-550.jpg",
+      "dateLabel": "2016-01-03 (확정)",
+      "credit": "(U.S. Navy video frame grab/Released) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2016년 1월, 바하마 앞바다 수심 4,500m 해저에서 발견된 엘 패로호의 선미 — 미 해군 무인잠수정 CURV-21 영상 캡처",
+      "verified": true
+    },
+    "whyThisDaySky": "2015년 10월 1일, 허리케인 호아킨의 눈벽에 들어간 엘 패로호가 33명과 함께 바다에 가라앉았다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 7시 13분 (마지막 교신)"
+  },
+  {
+    "id": "world-prc-founded-1949",
+    "slug": "prc-founded-1949",
+    "mmdd": "10-01",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 10월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "중화인민공화국 성립 — 톈안먼 광장의 선포",
+    "one_liner": "1949년 10월 1일, 마오쩌둥이 베이징 톈안먼 광장에서 중화인민공화국의 성립을 선포했습니다.",
+    "location": {
+      "name": "중국 베이징 톈안먼 광장",
+      "country": "중화인민공화국",
+      "lat": 39.9055,
+      "lng": 116.3976
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.1,
+      "temp_min_c": 13.3,
+      "temp_max_c": 21.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.2,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9055&longitude=116.3976&start_date=1949-10-01&end_date=1949-10-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 10월 1일 오후, 마오쩌둥이 베이징 톈안먼 성루에서 신국가의 수립을 선포했다. 톈안먼 광장에는 수십만 군중이 모여 인민해방군 열병과 군중 행진을 지켜봤다. 이 날은 중화인민공화국의 국경일이 됐고, 중국 공산당은 1931년 루이진에서 세웠던 중화소비에트공화국을 대신해 대륙 전체를 다스리는 정부를 갖게 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 톈안먼 광장 격자는 흐림(WMO 3)에 최저 13.3°C·최고 21.1°C(일평균 17.1°C)였고, 강수량 0.0mm, 최대 풍속 7.2km/h였습니다. 1949년 10월 1일, 톈안먼 광장의 하늘 아래에서 마오쩌둥이 새 국가의 이름을 선포했다.",
+      "significance": "중화인민공화국의 출범이자 현대 중국의 시작점이 된 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Proclamation of the People's Republic of China (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Proclamation_of_the_People%27s_Republic_of_China"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "china",
+      "1949",
+      "prc",
+      "beijing",
+      "founding"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mao_Proclaiming_New_China.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mao_Proclaiming_New_China.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mao_Proclaiming_New_China.JPG",
+      "title": "File:Mao Proclaiming New China.JPG",
+      "dateLabel": "1949-10-01 (확정)",
+      "credit": "Orihara1 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1949년 10월 1일 베이징 톈안먼 성루에서 중화인민공화국의 성립을 선포하는 마오쩌둥 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1949년 10월 1일, 톈안먼 광장의 하늘 아래에서 중화인민공화국의 출범이 선포됐다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3시"
+  }
+]

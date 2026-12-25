@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-un-resolution-376-1950",
+    "slug": "un-resolution-376-1950",
+    "mmdd": "10-07",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 10월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "유엔 결의 376호 — 38선 이북 진격에 이름을 얻다",
+    "one_liner": "1950년 10월 7일, 유엔 총회가 376(V) 결의를 채택해 유엔군의 38선 이북 진격을 공식 승인했습니다.",
+    "location": {
+      "name": "미국 뉴욕 유엔 총회",
+      "country": "미국",
+      "lat": 40.7489,
+      "lng": -73.968
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
+      "temp_min_c": 13.0,
+      "temp_max_c": 18.3,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1950-10-07&end_date=1950-10-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 10월 7일, 유엔 총회는 미국과 영국이 제출한 376(V) 결의를 채택했다. 한국 통일을 위한 유엔 임무를 확인하고, 유엔군사령부가 38선 이북에서의 작전에 필요한 조치를 취하도록 했다. 소련의 거부권을 우회하려 총회로 자리를 옮긴 이 결의로 유엔군의 북진은 유엔의 공식 이름을 얻었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 유엔 총회 격자는 이슬비(WMO 51)에 최저 13.0°C·최고 18.3°C(일평균 14.9°C)였고, 강수량 0.1mm, 최대 풍속 14.5km/h였습니다. 1950년 10월 7일, 뉴욕의 가을 하늘 아래에서 유엔 총회가 38선 이북으로의 진격을 승인했다.",
+      "significance": "한국전쟁에서 유엔군의 38선 이북 작전에 국제적 명분을 부여한 결의다.",
+      "sources": [
+        {
+          "title": "Wikipedia — UN offensive into North Korea (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/UN_offensive_into_North_Korea"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1950",
+      "united-nations",
+      "korean-war",
+      "resolution"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 10월 7일, 뉴욕 유엔 총회의 하루가 38선 이북으로의 진격을 승인했다."
+  },
+  {
+    "id": "world-luna-3-1959",
+    "slug": "luna-3-1959",
+    "mmdd": "10-07",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 10월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루나 3호 — 달 뒷면을 처음 찍은 카메라",
+    "one_liner": "1959년 10월 7일, 소련의 루나 3호가 사상 처음으로 달 뒷면의 사진을 찍어 지구로 보냈습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지 (루나 3호 발사지)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.4,
+      "temp_min_c": -0.1,
+      "temp_max_c": 9.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.3,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1959-10-07&end_date=1959-10-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 10월 7일, 달 궤도를 지나던 소련의 루나 3호가 태양 빛이 비친 달 뒷면을 처음으로 촬영하기 시작했다. 사진은 지구로 전송돼 인류가 처음 보는 달 뒷면의 모습을 드러냈다. 이후 '모스크바의 바다' 등 드문 평탄 지대가 이름을 얻었다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -0.1°C·최고 9.7°C(일평균 5.4°C)였고, 강수량 0.0mm, 최대 풍속 17.3km/h였습니다. 1959년 10월 7일, 루나 3호의 렌즈가 인류가 한 번도 보지 못한 달 뒷면을 담기 시작했다.",
+      "significance": "인류가 처음으로 달 뒷면을 본 사건으로, 달 탐사의 지평을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Luna 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Luna_3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "soviet-union",
+      "1959",
+      "space",
+      "moon",
+      "luna-3"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Luna_3_moon.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Luna_3_moon.jpg/1280px-Luna_3_moon.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Luna_3_moon.jpg",
+      "title": "File:Luna 3 moon.jpg",
+      "dateLabel": "1959-10-07 (확정)",
+      "credit": "OKB-1 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1959년 10월 7일 루나 3호가 보내온 달 뒷면의 첫 사진 — 흑백의 얼룩진 첫 지도",
+      "verified": true
+    },
+    "whyThisDaySky": "1959년 10월 7일, 루나 3호의 렌즈가 인류가 한 번도 본 적 없는 달 뒷면의 하늘을 담았다."
+  },
+  {
+    "id": "world-great-flood-1993-end",
+    "slug": "great-flood-1993-end",
+    "mmdd": "10-07",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 10월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1993년 미시시피 대홍수 — 103일 만에 물이 빠지다",
+    "one_liner": "1993년 10월 7일, 미시시피강 세인트루이스 수위가 103일 만에 홍수 기준 아래로 내려갔습니다.",
+    "location": {
+      "name": "미국 미주리주 세인트루이스",
+      "country": "미국",
+      "lat": 38.627,
+      "lng": -90.1994
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 20.7,
+      "temp_min_c": 14.7,
+      "temp_max_c": 27.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.6,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6270&longitude=-90.1994&start_date=1993-10-07&end_date=1993-10-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 봄부터 여름까지 미준위 상승과 잇단 호우로 미시시피강과 미주리강이 넘쳐 9개 주가 물에 잠겼다. 10월 7일, 세인트루이스의 미시시피강 수위가 103일 만에 홍수 경계 아래로 떨어지며 대홍수가 막을 내렸다. 50명이 숨지고 피해는 120억~160억 달러에 이르러 미국 역사상 가장 큰 홍수 피해로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미주리주 세인트루이스 격자는 구름 조금(WMO 1)에 최저 14.7°C·최고 27.1°C(일평균 20.7°C)였고, 강수량 0.0mm, 최대 풍속 13.6km/h였습니다. 1993년 10월 7일, 103일간 미시시피를 부풀리던 홍수가 세인트루이스에서 물러갔다.",
+      "significance": "미국 중서부를 강타한 대홍수의 종료일로, 홍수 재해 대응의 기준이 된 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Flood of 1993 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1993"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1993",
+      "flood",
+      "mississippi",
+      "st-louis"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Saint_Louis_satellite_photo_of_Great_Flood.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Saint_Louis_satellite_photo_of_Great_Flood.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Saint_Louis_satellite_photo_of_Great_Flood.jpg",
+      "title": "File:Saint Louis satellite photo of Great Flood.jpg",
+      "dateLabel": "1993",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1993년 대홍수 때 미시시피강과 미주리강이 합류하는 세인트루이스 부근을 찍은 위성 사진 — NASA",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 10월 7일, 103일간 미시시피를 부풀리던 홍수가 세인트루이스에서 막을 내렸다."
+  }
+]

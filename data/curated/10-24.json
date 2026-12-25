@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-earth-from-space-1946",
+    "slug": "earth-from-space-1946",
+    "mmdd": "10-24",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 10월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우주에서 찍은 첫 지구 사진 — V-2 로켓의 105km",
+    "one_liner": "1946년 10월 24일, 뉴멕시코에서 쏘아 올린 V-2 로켓이 105km 상공에서 처음으로 지구를 찍었습니다.",
+    "location": {
+      "name": "미국 뉴멕시코주 화이트샌즈 미사일 기지",
+      "country": "미국",
+      "lat": 32.9,
+      "lng": -106.41
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.2,
+      "temp_min_c": 9.6,
+      "temp_max_c": 23.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.2,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.9000&longitude=-106.4100&start_date=1946-10-24&end_date=1946-10-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 10월 24일, 미국 뉴멕시코주 화이트샌즈 미사일 기지에서 발사된 V-2 13호 로켓이 105km 상공에 올라 지구를 촬영했다. 로켓에 실린 35mm 영화 카메라가 흑백 사진을 남기며 인류가 우주에서 찍은 첫 지구 사진이 됐다. 이 사진은 이후 우주 관측과 기상 위성의 씨앗이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 화이트샌즈 미사일 기지 격자는 맑음(WMO 0)에 최저 9.6°C·최고 23.6°C(일평균 16.2°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다. 1946년 10월 24일, 뉴멕시코의 사막 하늘을 뚫고 오른 V-2가 검은 우주에서 첫 지구 사진을 담았다.",
+      "significance": "우주에서 지구를 촬영한 첫 사진으로, 우주 관측 시대의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — V-2 No. 13 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/V-2_No._13"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1946",
+      "space",
+      "photography",
+      "v2"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/First_photo_from_space.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/First_photo_from_space.jpg/1280px-First_photo_from_space.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg",
+      "title": "File:First photo from space.jpg",
+      "dateLabel": "1946-10-24 (확정)",
+      "credit": "U.S. Army / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1946년 10월 24일 V-2 13호가 105km 상공에서 찍은 첫 지구 사진 — 미 육군",
+      "verified": true
+    },
+    "whyThisDaySky": "1946년 10월 24일, 뉴멕시코의 사막 하늘을 뚫고 오른 V-2가 검은 우주에서 첫 지구 사진을 담았다."
+  },
+  {
+    "id": "world-peace-of-westphalia-1648",
+    "slug": "peace-of-westphalia-1648",
+    "mmdd": "10-24",
+    "year": 1648,
+    "solar_year": 1648,
+    "display_date": "1648년 10월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베스트팔렌 조약 — 30년 전쟁을 끝낸 두 조약",
+    "one_liner": "1648년 10월 24일, 뮌스터와 오스나브뤼크에서 베스트팔렌 조약이 조인돼 30년 전쟁이 막을 내렸습니다.",
+    "location": {
+      "name": "독일 뮌스터",
+      "country": "신성 로마 제국",
+      "lat": 51.9607,
+      "lng": 7.6261
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "뮌스터의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1648년 10월 24일 뮌스터의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The Peace of Westphalia is the collective name for two peace treaties signed in October 1648 in the Westphalian cities of Osnabrück and Münster. They ended the Thirty Years' War (1618–1648).",
+      "hanja_seal": "和",
+      "source_name": "Wikipedia — Peace of Westphalia",
+      "source_url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+    },
+    "editorial": {
+      "summary": "1648년 10월 24일, 베스트팔렌 지역의 뮌스터와 오스나브뤼크에서 두 조약이 조인되며 30년 전쟁이 끝났다. 신성 로마 제국 황제와 프랑스, 스웨덴과 제국 제후들이 참여한 이 조약은 450만~800만 명의 목숨을 앗아간 유럽의 종교·권력 전쟁을 닫았다. 이후 주권 국가의 관계를 다루는 근대 국제 질서의 출발점으로 평가된다.",
+      "weather_context": "1648년 10월 24일, 뮌스터의 하늘 아래에서 30년 전쟁의 총성이 멎었다.",
+      "significance": "유럽의 종교전쟁을 끝내고 근대 주권국가 체제의 출발로 평가되는 평화 조약이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Peace of Westphalia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "germany",
+      "1648",
+      "westphalia",
+      "thirty-years-war",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1648년 10월 24일, 뮌스터의 하늘 아래에서 30년 전쟁의 총성이 멎었다."
+  },
+  {
+    "id": "world-concorde-last-flight-2003",
+    "slug": "concorde-last-flight-2003",
+    "mmdd": "10-24",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 10월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콩코드, 마지막 상업 비행 — 초음속 여객기의 종말",
+    "one_liner": "2003년 10월 24일, 영국항공의 콩코드가 마지막 상업 비행을 끝내고 하늘에서 물러났습니다.",
+    "location": {
+      "name": "영국 런던 히스로 공항",
+      "country": "영국",
+      "lat": 51.47,
+      "lng": -0.4543
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.2,
+      "temp_min_c": 1.8,
+      "temp_max_c": 9.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.1,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=-0.4543&start_date=2003-10-24&end_date=2003-10-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 10월 24일, 영국항공 콩코드의 마지막 상업 비행이 뉴욕에서 런던 히스로에 도착하며 27년의 초음속 여객 운항이 막을 내렸다. 히스로에는 마지막 비행을 보려는 사람들이 모였고, 영국항공은 이날로 콩코드 운항을 끝냈다. 프랑스항공은 그해 5월 마지막 비행을 마쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 히스로 공항 격자는 흐림(WMO 3)에 최저 1.8°C·최고 9.4°C(일평균 5.2°C)였고, 강수량 0.0mm, 최대 풍속 21.1km/h였습니다. 2003년 10월 24일, 히스로 공항의 하늘에 마지막 콩코드가 내려앉았다.",
+      "significance": "마하 2로 사람을 실어 나르던 초음속 여객기의 상업 운항이 끝난 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Concorde (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Concorde"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "uk",
+      "2003",
+      "concorde",
+      "aviation",
+      "heathrow"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/235ac_-_British_Airways_Concorde%3B_G-BOAD%40LHR%3B15.05.2003_%288056002570%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/235ac_-_British_Airways_Concorde%3B_G-BOAD%40LHR%3B15.05.2003_%288056002570%29.jpg/1280px-235ac_-_British_Airways_Concorde%3B_G-BOAD%40LHR%3B15.05.2003_%288056002570%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:235ac_-_British_Airways_Concorde;_G-BOAD@LHR;15.05.2003_(8056002570).jpg",
+      "title": "File:235ac - British Airways Concorde; G-BOAD@LHR;15.05.2003 (8056002570).jpg",
+      "dateLabel": "2003-05-15 (확정)",
+      "credit": "Aero Icarus from Zürich, Switzerland / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "2003년 5월 런던 히스로 공항에 접근하는 영국항공 콩코드(G-BOAD)",
+      "verified": true
+    },
+    "whyThisDaySky": "2003년 10월 24일, 히스로 공항의 하늘에 마지막 콩코드가 내려앉았다."
+  }
+]

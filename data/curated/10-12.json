@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-korean-empire-1897",
+    "slug": "korean-empire-1897",
+    "mmdd": "10-12",
+    "year": 1897,
+    "solar_year": 1897,
+    "display_date": "1897년 10월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대한제국 선포 — 환구단에서 하늘에 고한 황제국",
+    "one_liner": "1897년 10월 12일, 고종이 서울 환구단에서 하늘에 제사를 지낸 뒤 대한제국의 황제로 즉위했습니다.",
+    "location": {
+      "name": "한성부 환구단",
+      "country": "대한제국",
+      "lat": 37.556,
+      "lng": 126.982
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.3,
+      "temp_min_c": 11.2,
+      "temp_max_c": 17.4,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1897_TMIN_2m.nc?var=tmin&latitude=37.5560&longitude=126.9820&time_start=1897-10-12T00:00:00Z&time_end=1897-10-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1897년 10월 12일, 고종은 한성 남산 기슭에 환구단을 지어 하늘에 천제를 올린 뒤 국호를 대한제국, 연호를 광무로 정하고 초대 황제로 즉위했다. 청의 봉건 질서에서 벗어나 독자적인 황제국임을 대내외에 선포한 것이다. 대한제국은 1910년 경술국치까지 13년간 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 한성부 환구단 격자는 최저 11.2°C·최고 17.4°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1897년 10월 12일, 환구단에서 하늘에 제를 올린 자리에서 고종이 황제로 섰다.",
+      "significance": "조선을 황제국 대한제국으로 바꾸며 자주 독립국임을 선포한 날이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 대한제국 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EC%A0%9C%EA%B5%AD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1897",
+      "korean-empire",
+      "gojong",
+      "hwangudan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Temple_of_Heaven_Seoul2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Temple_of_Heaven_Seoul2.jpg/1280px-Temple_of_Heaven_Seoul2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_Seoul2.jpg",
+      "title": "File:Temple of Heaven Seoul2.jpg",
+      "dateLabel": "1925",
+      "credit": "Burton Holmes from Ewing Galloway, New York / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "서울 환구단 — 1897년 10월 12일 고종이 이곳에서 하늘에 제사를 지내고 대한제국 황제로 즉위했다(1925년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1897년 10월 12일, 환구단에서 하늘에 제를 올린 자리에서 고종이 황제로 섰다."
+  },
+  {
+    "id": "world-typhoon-hagibis-2019",
+    "slug": "typhoon-hagibis-2019",
+    "mmdd": "10-12",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 10월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "태풍 하기비스 — 이즈반도에 상륙한 '레이와 1년 동일본 태풍'",
+    "one_liner": "2019년 10월 12일, 대형 태풍 하기비스가 시즈오카 이즈반도에 상륙해 도쿄와 동북 지방을 적셨습니다.",
+    "location": {
+      "name": "일본 시즈오카현 이즈반도",
+      "country": "일본",
+      "lat": 34.9,
+      "lng": 138.95
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 21.3,
+      "temp_min_c": 18.6,
+      "temp_max_c": 23.0,
+      "precip_mm": 312.2,
+      "wind_kmh_max": 37.4,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=138.9500&start_date=2019-10-12&end_date=2019-10-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 10월 12일, 제19호 태풍 하기비스가 시즈오카현 이즈반도에 상륙해 간토와 도호쿠 지방을 휩쓸었다. 기록적인 호우로 치바현에서 큰 토네이도가 관측됐고, 지바현에서 불어난 강물로 주택이 물에 잠겼다. 럭비 월드컵 일정에도 영향을 줄 만큼 큰 태풍으로 '레이와 1년 동일본 태풍'이라 불렸다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 시즈오카현 이즈반도 격자는 폭우(WMO 65)에 최저 18.6°C·최고 23.0°C(일평균 21.3°C)였고, 강수량 312.2mm, 최대 풍속 37.4km/h였습니다. 2019년 10월 12일, 태풍 하기비스가 이즈반도의 하늘에서 도쿄를 향해 북상했다.",
+      "significance": "일본에 큰 피해를 남긴 대형 태풍으로, 기상 관측과 재난 대응의 기록이 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Hagibis (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Hagibis"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "japan",
+      "2019",
+      "typhoon",
+      "hagibis",
+      "shizuoka"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Super_Typhoon_Hagibis_October_10th_0430_utc.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Super_Typhoon_Hagibis_October_10th_0430_utc.png/1280px-Super_Typhoon_Hagibis_October_10th_0430_utc.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Super_Typhoon_Hagibis_October_10th_0430_utc.png",
+      "title": "File:Super Typhoon Hagibis October 10th 0430 utc.png",
+      "dateLabel": "2019-10-10 (확정)",
+      "credit": "RAMMB / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2019년 10월 10일 최성기의 슈퍼태풍 하기비스 — 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2019년 10월 12일, 태풍 하기비스가 이즈반도의 하늘에서 도쿄를 향해 북상했다."
+  },
+  {
+    "id": "world-columbus-landfall-1492",
+    "slug": "columbus-landfall-1492",
+    "mmdd": "10-12",
+    "year": 1492,
+    "solar_year": 1492,
+    "display_date": "1492년 10월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "콜럼버스, 산살바도르에 닿다",
+    "one_liner": "1492년 10월 12일 아침, 콜럼버스의 선단이 바하마의 과나하니섬에 상륙했습니다.",
+    "location": {
+      "name": "바하마 산살바도르섬 (과나하니)",
+      "country": "바하마",
+      "lat": 24.05,
+      "lng": -74.48
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "대서양의 맑은 아침",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1492년 10월 12일 산살바도르섬의 기상 기록은 계측 수치가 아니라 항해 일지 서술로만 전함",
+      "raw_text": "They landed on the morning of 12 October.",
+      "hanja_seal": "洋",
+      "source_name": "Wikipedia — Voyages of Christopher Columbus",
+      "source_url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+    },
+    "editorial": {
+      "summary": "1492년 10월 12일 아침, 제노바 출신의 크리스토퍼 콜럼버스가 이끄는 스페인 왕실의 선단이 바하마 제도의 과나하니섬에 닿았다. 콜럼버스는 이 섬을 산살바도르라 이름 붙였다. 아시아로 가는 서쪽 항로를 찾던 항해가 신대륙에 닿은 순간으로, 이후 유럽의 아메리카 식민화가 시작됐다.",
+      "weather_context": "1492년 10월 12일 아침, 콜럼버스가 과나하니섬의 낯선 하늘 아래 첫발을 내디뎠다.",
+      "significance": "유럽인의 아메리카 도착을 알린 항해로, 세계사의 방향을 바꾼 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Voyages of Christopher Columbus (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "bahamas",
+      "1492",
+      "columbus",
+      "exploration",
+      "atlantic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1492년 10월 12일 아침, 콜럼버스가 과나하니섬의 낯선 하늘 아래 첫발을 내디뎠다.",
+    "time_of_day": "morning"
+  }
+]

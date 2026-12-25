@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-battle-hastings-1066",
+    "slug": "battle-hastings-1066",
+    "mmdd": "10-14",
+    "year": 1066,
+    "solar_year": 1066,
+    "display_date": "1066년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "헤이스팅스 전투 — 잉글랜드의 운명을 바꾼 하루",
+    "one_liner": "1066년 10월 14일, 윌리엄의 노르만 군이 해럴드 2세의 잉글랜드 군을 꺾고 정복의 길을 열었습니다.",
+    "location": {
+      "name": "잉글랜드 배틀 (헤이스팅스 북서쪽)",
+      "country": "잉글랜드 왕국",
+      "lat": 50.911,
+      "lng": 0.487
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "서식스 구릉의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1066년 10월 14일 헤이스팅스의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The Battle of Hastings was fought on 14 October 1066 between the Norman-French army of William, Duke of Normandy, and an English army under the Anglo-Saxon King Harold Godwinson.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Hastings",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+    },
+    "editorial": {
+      "summary": "1066년 10월 14일, 노르망디 공작 윌리엄의 노르만-프랑스 군이 잉글랜드 왕 해럴드 2세의 군을 헤이스팅스 북서쪽 배틀 언덕에서 꺾었다. 해럴드 2세가 전사하며 잉글랜드 왕국은 윌리엄의 손에 넘어갔고, 노르만 정복이 시작됐다. 이 전투로 잉글랜드의 언어와 제도, 귀족 구성이 크게 바뀌었다.",
+      "weather_context": "1066년 10월 14일, 서식스 구릉의 하늘 아래에서 앵글로색슨 왕국이 무너졌다.",
+      "significance": "노르만 정복의 결정적 전투로, 잉글랜드 중세사의 방향을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Hastings (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "england",
+      "1066",
+      "norman-conquest",
+      "hastings",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1066년 10월 14일, 서식스 구릉의 하늘 아래에서 앵글로색슨 왕국이 무너졌다."
+  },
+  {
+    "id": "world-bell-x1-1947",
+    "slug": "bell-x1-1947",
+    "mmdd": "10-14",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "벨 X-1 — 처음으로 음속의 벽을 넘다",
+    "one_liner": "1947년 10월 14일, 척 예거가 벨 X-1을 몰고 수평 비행으로 처음 음속을 넘었습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 머록 육군 비행장",
+      "country": "미국",
+      "lat": 34.9,
+      "lng": -117.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.1,
+      "temp_min_c": 7.9,
+      "temp_max_c": 22.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.9,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=-117.8800&start_date=1947-10-14&end_date=1947-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 10월 14일, 미국 공군의 시험 비행사 척 예거가 벨 X-1 로켓기 '글레머러스 글레니스'를 몰고 머록 육군 비행장 상공에서 마하 1.05로 수평 비행에 성공했다. 갈비뼈가 부러진 채 말을 탄 비행사는 B-29에서 공중 투하된 X-1로 로켓 모터를 점화해 음속의 벽을 넘었다. 이 비행은 초음속 항공 시대의 문을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 머록 육군 비행장 격자는 흐림(WMO 3)에 최저 7.9°C·최고 22.3°C(일평균 15.1°C)였고, 강수량 0.0mm, 최대 풍속 17.9km/h였습니다. 1947년 10월 14일, 모하비 사막 상공에서 벨 X-1이 '쾅' 소리와 함께 음속을 넘었다.",
+      "significance": "유인 항공기의 첫 수평 초음속 비행으로, 초음속 비행 시대의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bell X-1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bell_X-1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1947",
+      "aviation",
+      "supersonic",
+      "bell-x1"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Chuck_Yeager_X-1_%28color%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Chuck_Yeager_X-1_%28color%29.jpg/1280px-Chuck_Yeager_X-1_%28color%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chuck_Yeager_X-1_(color).jpg",
+      "title": "File:Chuck Yeager X-1 (color).jpg",
+      "dateLabel": "1947-09-26 (확정)",
+      "credit": "Jack Ridley / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "벨 X-1 '글레머러스 글레니스'의 조종석에 앉은 찰스 '척' 예거 대위 — 1947년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 10월 14일, 모하비 사막 상공에서 벨 X-1이 음속의 벽을 넘었다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시 30분 무렵"
+  },
+  {
+    "id": "world-valencia-flood-1957",
+    "slug": "valencia-flood-1957",
+    "mmdd": "10-14",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1957년 발렌시아 대홍수 — 투리아강이 도시를 덮치다",
+    "one_liner": "1957년 10월 14일, 사흘간의 '차가운 저기압' 폭우로 투리아강이 넘쳐 발렌시아에서 최소 81명이 숨졌습니다.",
+    "location": {
+      "name": "스페인 발렌시아",
+      "country": "스페인",
+      "lat": 39.47,
+      "lng": -0.376
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 17.8,
+      "temp_min_c": 16.3,
+      "temp_max_c": 19.6,
+      "precip_mm": 39.2,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 0.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.4700&longitude=-0.3760&start_date=1957-10-14&end_date=1957-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 10월 12일부터 사흘간 지중해의 찬 공기와 따뜻한 바다가 만나 만든 '차가운 저기압'(DANA)이 스페인 동부에 기록적인 폭우를 쏟았다. 10월 14일 투리아강이 발렌시아 시내에서 넘쳐 최소 81명이 숨지고 도심이 물에 잠겼다. 이 참사로 스페인 정부는 투리아강 물길을 남쪽으로 돌리는 '플란 수르' 공사를 추진했다.",
+      "weather_context": "ERA5 재분석에서 이날 스페인 발렌시아 격자는 비(WMO 63)에 최저 16.3°C·최고 19.6°C(일평균 17.8°C)였고, 강수량 39.2mm, 최대 풍속 14.5km/h였습니다. 1957년 10월 14일, 사흘을 쏟아진 폭우가 발렌시아의 하늘에서 강을 부풀려 도시를 삼켰다.",
+      "significance": "스페인 현대사 최악의 홍수 중 하나로, 발렌시아 도시 구조와 강의 흐름을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1957 Valencia flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1957_Valencia_flood"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "spain",
+      "1957",
+      "flood",
+      "valencia",
+      "rainstorm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Calle_Pintor_Sorolla_inundada_en_octubre_de_1957.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Calle_Pintor_Sorolla_inundada_en_octubre_de_1957.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Calle_Pintor_Sorolla_inundada_en_octubre_de_1957.jpg",
+      "title": "File:Calle Pintor Sorolla inundada en octubre de 1957.jpg",
+      "dateLabel": "1957-10 (확정)",
+      "credit": "Anonymous Unknown author / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1957년 10월 14일 물에 잠긴 발렌시아 핀토르 소롤랴 거리 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 10월 14일, 사흘을 쏟아진 폭우가 발렌시아의 하늘에서 강을 부풀려 도시를 삼켰다.",
+    "time_of_day": "morning"
+  }
+]

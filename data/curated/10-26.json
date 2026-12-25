@@ -1,0 +1,199 @@
+[
+  {
+    "id": "kr-myeongnyang-1597",
+    "slug": "myeongnyang-1597",
+    "mmdd": "10-26",
+    "year": 1597,
+    "solar_year": 1597,
+    "display_date": "1597년 10월 26일 (음력 9월 16일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1597년 9월 16일을 그레고리력으로 환산한 10월 26일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "명량 대첩 — 열세 척으로 울돌목을 지키다",
+    "one_liner": "1597년 10월 26일(음력 9월 16일), 이순신의 전선 13척이 울돌목의 급류를 등에 업고 일본 함대를 꺾었습니다.",
+    "location": {
+      "name": "조선 전라도 해남 울돌목 (명량)",
+      "country": "조선",
+      "lat": 34.57,
+      "lng": 126.3
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "울돌목의 물살",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1597년 음력 9월 16일 명량의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "명량 해전(鳴梁海戰) 또는 명량 대첩(鳴梁大捷)은 1597년(선조 30) 음력 9월 16일(양력 10월 26일) 정유재란 당시 조선 수군이 이순신 장군의 지휘 아래 일본 수군의 대규모 함대를 상대로 승리를 거둔 전투이다. 조선군은 울돌목의 급류를 이용하여 일본 함대의 이동을 제한하고, 조선 전함의 기동성을 활용하여 일본군에 효과적으로 대응할 수 있었다.",
+      "hanja_seal": "潮",
+      "source_name": "위키백과 — 명량 대첩",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%9F%89_%EB%8C%80%EC%B2%A9"
+    },
+    "editorial": {
+      "summary": "1597년 10월 26일(음력 9월 16일), 칠천량 해전의 참패 뒤 다시 삼도수군통제사가 된 이순신은 전선 13척으로 명량 울돌목에서 일본 수군의 대함대를 맞았다. 좁은 목구멍의 거센 급류가 일본 함대의 이동을 가로막았고, 조선 수군은 이 틈을 타 일본군을 무너뜨렸다. 이 승리로 조선 수군은 제해권을 되찾을 발판을 마련했다.",
+      "weather_context": "1597년 10월 26일, 울돌목의 거센 물살이 이순신의 13척을 지켜낸 방벽이 됐다.",
+      "significance": "정유재란의 전환점으로, 조선 수군이 제해권을 다시 잡은 대표적 해전이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 명량 대첩 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%9F%89_%EB%8C%80%EC%B2%A9"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korea",
+      "1597",
+      "imjin-war",
+      "myeongnyang",
+      "yi-sun-sin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1597년 10월 26일, 울돌목의 거센 물살이 이순신의 13척을 지켜낸 방벽이 됐다."
+  },
+  {
+    "id": "kr-an-jung-geun-1909",
+    "slug": "an-jung-geun-1909",
+    "mmdd": "10-26",
+    "year": 1909,
+    "solar_year": 1909,
+    "display_date": "1909년 10월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "안중근, 하얼빈역에서 이토 히로부미를 쏘다",
+    "one_liner": "1909년 10월 26일, 안중근이 하얼빈역 플랫폼에서 이토 히로부미를 저격했습니다.",
+    "location": {
+      "name": "중국 하얼빈역",
+      "country": "청 제국",
+      "lat": 45.7597,
+      "lng": 126.645
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -1.3,
+      "temp_min_c": -4.3,
+      "temp_max_c": 1.7,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1909_TMIN_2m.nc?var=tmin&latitude=45.7597&longitude=126.6450&time_start=1909-10-26T00:00:00Z&time_end=1909-10-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1909년 10월 26일, 안중근은 하얼빈역에 도착한 일본의 이토 히로부미를 플랫폼에서 권총으로 저격했다. 만주와 러시아를 오가며 의병 운동을 벌이던 그는 이토가 한국 병탄의 길을 닦았다고 보았다. 이튿날 체포된 안중근은 뤼순 감옥에서 1910년 3월 26일 처형됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 하얼빈역 격자는 최저 -4.3°C·최고 1.7°C, 강수량 0.5mm의 쌀쌀함 날씨로 재분석됩니다. 1909년 10월 26일, 하얼빈역 플랫폼의 차가운 하늘 아래에서 총성이 울렸다.",
+      "significance": "일제 침탈에 맞선 무장 항일 의거의 대표적 사건이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 안중근 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%A4%91%EA%B7%BC"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "korea",
+      "1909",
+      "an-jung-geun",
+      "harbin",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1909년 10월 26일, 하얼빈역 플랫폼의 차가운 하늘 아래에서 총성이 울렸다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 무렵"
+  },
+  {
+    "id": "world-royal-charter-storm-1859",
+    "slug": "royal-charter-storm-1859",
+    "mmdd": "10-26",
+    "year": 1859,
+    "solar_year": 1859,
+    "display_date": "1859년 10월 26일 (25일 오후~26일)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로열 차터 폭풍 — 아일랜드해를 휩쓴 19세기 최악의 폭풍",
+    "one_liner": "1859년 10월 25~26일, 로열 차터호를 앵글시섬 해안에 밀어붙인 폭풍으로 800명 넘게 숨졌습니다.",
+    "location": {
+      "name": "웨일스 앵글시섬",
+      "country": "영국",
+      "lat": 53.354,
+      "lng": -4.235
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 9.1,
+      "temp_min_c": 8.0,
+      "temp_max_c": 10.1,
+      "precip_mm": 17.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1859_TMIN_2m.nc?var=tmin&latitude=53.3540&longitude=355.7650&time_start=1859-10-26T00:00:00Z&time_end=1859-10-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1859년 10월 25일 오후부터 26일까지, 아일랜드해를 휩쓴 폭풍이 19세기 최악의 해난을 불렀다. 앵글시섬 동해안에 밀려난 로열 차터호가 좌초하며 450명이 넘는 목숨을 잃었고, 전체 사망자는 800명을 넘었다. 이 폭풍을 계기로 영국의 기상 예보 체계가 마련됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 웨일스 앵글시섬 격자는 최저 8.0°C·최고 10.1°C, 강수량 17.0mm의 강한 비 날씨로 재분석됩니다. 1859년 10월 26일, 아일랜드해의 폭풍이 로열 차터호를 앵글시섬 해안으로 몰아넣었다.",
+      "significance": "해난의 참상이 일기 예보와 폭풍 경보의 필요성을 불러온 폭풍이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Royal Charter Storm (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Royal_Charter_Storm"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "uk",
+      "1859",
+      "storm",
+      "shipwreck",
+      "irish-sea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1859년 10월 26일, 아일랜드해의 폭풍이 로열 차터호를 앵글시섬 해안으로 몰아넣었다."
+  }
+]

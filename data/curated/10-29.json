@@ -1,0 +1,235 @@
+[
+  {
+    "id": "kr-candlelight-vigil-2016",
+    "slug": "candlelight-vigil-2016",
+    "mmdd": "10-29",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 10월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "첫 촛불 — 광화문 광장에 모인 사람들",
+    "one_liner": "2016년 10월 29일, 서울 광화문 광장에서 박근혜 대통령의 퇴진을 요구하는 첫 촛불 집회가 열렸습니다.",
+    "location": {
+      "name": "서울 종로구 광화문 광장",
+      "country": "대한민국",
+      "lat": 37.572,
+      "lng": 126.9769
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.5,
+      "temp_min_c": 3.6,
+      "temp_max_c": 9.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.4,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5720&longitude=126.9769&start_date=2016-10-29&end_date=2016-10-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 10월 29일 저녁, 서울 광화문 광장과 전국 각지에서 박근혜 대통령의 퇴진을 요구하는 촛불 집회가 열렸다. 최순실 게이트 보도 뒤 열린 첫 대규모 촛불 시위였고, 이후 매주 이어진 촛불 집회는 탄핵 국면으로 이어졌다. 이날의 촛불은 2016년 겨울을 물들인 촛불 항쟁의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 종로구 광화문 광장 격자는 흐림(WMO 3)에 최저 3.6°C·최고 9.7°C(일평균 7.5°C)였고, 강수량 0.0mm, 최대 풍속 16.4km/h였습니다. 2016년 10월 29일, 광화문의 밤하늘 아래로 촛불이 하나둘 모여 들었다.",
+      "significance": "탄핵으로 이어진 2016년 촛불 집회의 첫 대규모 시위가 열린 날이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 박근혜 대통령 퇴진 운동 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EA%B7%BC%ED%98%9C_%EB%8C%80%ED%86%B5%EB%A0%B9_%ED%87%B4%EC%A7%84_%EC%9A%B4%EB%8F%99"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2016",
+      "candlelight",
+      "gwanghwamun",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mass_protest_in_Cheonggye_Plaza_04.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Mass_protest_in_Cheonggye_Plaza_04.jpg/1280px-Mass_protest_in_Cheonggye_Plaza_04.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mass_protest_in_Cheonggye_Plaza_04.jpg",
+      "title": "File:Mass protest in Cheonggye Plaza 04.jpg",
+      "dateLabel": "2016-10-29 (확정)",
+      "credit": "Teddy Cross / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2016년 10월 29일 저녁 청계광장 일대를 가득 메운 촛불 집회 — 테디 크로스 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2016년 10월 29일, 광화문의 밤하늘 아래로 촛불이 하나둘 모여 들었다.",
+    "time_of_day": "night",
+    "local_time_label": "저녁"
+  },
+  {
+    "id": "world-hurricane-sandy-2012",
+    "slug": "hurricane-sandy-2012",
+    "mmdd": "10-29",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 10월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 샌디 — 뉴욕의 지하철을 잠근 밤",
+    "one_liner": "2012년 10월 29일, 허리케인 샌디가 뉴저지 해안에 상륙해 뉴욕의 거리와 지하철을 물에 잠기게 했습니다.",
+    "location": {
+      "name": "미국 뉴저지주 브리건틴 (애틀랜틱시티 부근)",
+      "country": "미국",
+      "lat": 39.42,
+      "lng": -74.42
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 14.0,
+      "temp_min_c": 11.4,
+      "temp_max_c": 17.7,
+      "precip_mm": 86.2,
+      "wind_kmh_max": 65.1,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.4200&longitude=-74.4200&start_date=2012-10-29&end_date=2012-10-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 10월 29일, 허리케인 샌디가 뉴저지주 브리건틴 부근에 상륙했다. 기록상 가장 넓은 대서양 허리케인이었던 샌디는 뉴욕항에 폭풍 해일을 밀어 올려 거리와 터널, 지하철을 물에 잠그게 하고 맨해튼 남부의 전력을 끊었다. 카리브해에서 캐나다까지 8개국에서 250명 가까이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴저지주 브리건틴 격자는 폭우(WMO 65)에 최저 11.4°C·최고 17.7°C(일평균 14.0°C)였고, 강수량 86.2mm, 최대 풍속 65.1km/h였습니다. 2012년 10월 29일, 허리케인 샌디의 폭풍 해일이 뉴욕항의 물을 도시 안으로 밀어 올렸다.",
+      "significance": "뉴욕의 지하철과 전력을 마비시킨 초대형 허리케인으로, 미국 동부 해안 방재의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Sandy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Sandy"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2012",
+      "hurricane",
+      "sandy",
+      "new-york"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hurricane_Sandy_New_York_Blackout_2012.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Hurricane_Sandy_New_York_Blackout_2012.JPG/1280px-Hurricane_Sandy_New_York_Blackout_2012.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Sandy_New_York_Blackout_2012.JPG",
+      "title": "File:Hurricane Sandy New York Blackout 2012.JPG",
+      "dateLabel": "2012-10-30 (확정)",
+      "credit": "David Shankbone / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "2012년 10월 30일 허리케인 샌디로 전력이 끊긴 뉴욕의 밤 — 데이비드 섕크본 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 10월 29일, 허리케인 샌디의 폭풍 해일이 뉴욕항의 물을 도시 안으로 밀어 올렸다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-arpanet-first-message-1969",
+    "slug": "arpanet-first-message-1969",
+    "mmdd": "10-29",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 10월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "ARPANET 첫 연결 — 'LO' 두 글자만 가고 시스템이 멈췄다",
+    "one_liner": "1969년 10월 29일 밤, UCLA와 스탠퍼드연구소 컴퓨터가 인터넷의 전신인 ARPANET으로 처음 이어졌습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 로스앤젤레스 UCLA",
+      "country": "미국",
+      "lat": 34.0689,
+      "lng": -118.4452
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 19.2,
+      "temp_min_c": 11.1,
+      "temp_max_c": 29.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.1,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0689&longitude=-118.4452&start_date=1969-10-29&end_date=1969-10-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 10월 29일 밤 10시 30분(태평양표준시), UCLA의 컴퓨터가 스탠퍼드연구소(SRI)의 컴퓨터로 첫 호스트 간 연결을 시도했다. 'LOGIN'을 보내려던 프로그래머 찰리 클라인은 'L'과 'O' 두 글자만 보낸 뒤 시스템이 멈춰 섰다. 이 연결은 인터넷의 전신인 ARPANET의 첫 통신으로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 로스앤젤레스 UCLA 격자는 맑음(WMO 0)에 최저 11.1°C·최고 29.3°C(일평균 19.2°C)였고, 강수량 0.0mm, 최대 풍속 12.1km/h였습니다. 1969년 10월 29일 밤, UCLA의 컴퓨터가 첫 메시지를 보내다 두 글자 만에 멈춰 섰다.",
+      "significance": "인터넷의 전신 ARPANET의 첫 호스트 간 연결이라는 시도이자 현대 인터넷의 시작점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — ARPANET (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/ARPANET"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1969",
+      "internet",
+      "arpanet",
+      "ucla"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1969_ARPANET_BBN_IMP.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1969_ARPANET_BBN_IMP.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1969_ARPANET_BBN_IMP.jpg",
+      "title": "File:1969 ARPANET BBN IMP.jpg",
+      "dateLabel": "2017-12-05 (확정)",
+      "credit": "ARPANET IMP / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "ARPANET의 첫 패킷 스위치였던 IMP(인터페이스 메시지 프로세서) — BBN 제작",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 10월 29일 밤, UCLA의 컴퓨터가 첫 메시지를 보내다 두 글자 만에 멈춰 섰다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 10시 30분 (PST)"
+  }
+]

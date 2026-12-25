@@ -1,0 +1,234 @@
+[
+  {
+    "id": "kr-baekma-hill-1952",
+    "slug": "baekma-hill-1952",
+    "mmdd": "10-06",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 10월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "백마고지 전투 — 제방을 터뜨린 중공군의 기습",
+    "one_liner": "1952년 10월 6일 저녁, 중공군이 철원 봉래호 제방을 터뜨려 역곡천을 범람시키며 백마고지 공격을 시작했습니다.",
+    "location": {
+      "name": "강원도 철원 백마고지 (395고지)",
+      "country": "대한민국",
+      "lat": 38.238,
+      "lng": 127.193
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.9,
+      "temp_min_c": 7.5,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.4,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.2380&longitude=127.1930&start_date=1952-10-06&end_date=1952-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1952년 10월 6일 저녁, 중공군 제38군이 철원 서북방 395고지(백마고지)를 향해 공격을 시작했다. 중공군은 먼저 봉래호 제방을 폭파해 역곡천을 범람시킨 뒤 약 4만 4천 명의 병력과 55문의 포로 국군 제9보병사단을 밀어붙였다. 고지는 열흘간 여러 차례 주인이 바뀌다 10월 15일 국군이 지켜냈다.",
+      "weather_context": "ERA5 재분석에서 이날 강원도 철원 백마고지 격자는 흐림(WMO 3)에 최저 7.5°C·최고 23.2°C(일평균 15.9°C)였고, 강수량 0.0mm, 최대 풍속 7.4km/h였습니다. 1952년 10월 6일, 제방이 터져 불어난 물과 함께 중공군이 철원 백마고지의 하늘 아래로 밀려들었다.",
+      "significance": "한국전쟁 후반 고지전의 대표적 전투로, 국군 제9보병사단이 '백마'의 이름을 얻은 싸움이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 백마고지 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%B1%EB%A7%88%EA%B3%A0%EC%A7%80_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1952",
+      "korean-war",
+      "cheorwon",
+      "baekma-hill"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%EA%B5%AD%EA%B5%B09%EC%82%AC%EB%8B%A853%ED%83%B1%ED%81%AC%EB%8C%80%EB%8C%80%EB%B0%B1%EB%A7%88%EA%B3%A0%EC%A7%80%EC%A0%84%ED%88%AC%ED%99%9C%EC%95%BD%EC%83%81.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%EA%B5%AD%EA%B5%B09%EC%82%AC%EB%8B%A853%ED%83%B1%ED%81%AC%EB%8C%80%EB%8C%80%EB%B0%B1%EB%A7%88%EA%B3%A0%EC%A7%80%EC%A0%84%ED%88%AC%ED%99%9C%EC%95%BD%EC%83%81.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%EA%B5%AD%EA%B5%B09%EC%82%AC%EB%8B%A853%ED%83%B1%ED%81%AC%EB%8C%80%EB%8C%80%EB%B0%B1%EB%A7%88%EA%B3%A0%EC%A7%80%EC%A0%84%ED%88%AC%ED%99%9C%EC%95%BD%EC%83%81.jpg",
+      "title": "File:국군9사단53탱크대대백마고지전투활약상.jpg",
+      "dateLabel": "1952",
+      "credit": "공보처 홍보국 사진담당관 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1952년 백마고지에서 중공군과 교전하는 국군 제9사단 53전차대대 — 공보처 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1952년 10월 6일, 제방이 터져 불어난 물과 함께 중공군이 철원 백마고지의 하늘 아래로 밀려들었다.",
+    "time_of_day": "night",
+    "local_time_label": "저녁"
+  },
+  {
+    "id": "world-yom-kippur-war-1973",
+    "slug": "yom-kippur-war-1973",
+    "mmdd": "10-06",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 10월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "욤키푸르 전쟁 — 속죄일 아침의 기습",
+    "one_liner": "1973년 10월 6일, 이집트와 시리아가 욤키푸르(속죄일)에 이스라엘을 기습 공격했습니다.",
+    "location": {
+      "name": "이집트 수에즈운하 (시나이반도)",
+      "country": "이집트",
+      "lat": 30.5,
+      "lng": 32.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 24.1,
+      "temp_min_c": 19.6,
+      "temp_max_c": 29.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.0,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5000&longitude=32.3000&start_date=1973-10-06&end_date=1973-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 10월 6일, 이집트와 시리아는 유대교의 속죄일(욤키푸르)이자 라마단 기간에 맞춰 이스라엘 점령지인 시나이반도와 골란고원을 기습 공격했다. 이집트군은 수에즈운하를 건너 유전된 방어선을 뚫었다. 전쟁은 10월 25일까지 이어졌고, 중동 정세와 세계 석유 위기의 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이집트 수에즈운하 격자는 구름 조금(WMO 1)에 최저 19.6°C·최고 29.1°C(일평균 24.1°C)였고, 강수량 0.0mm, 최대 풍속 21.0km/h였습니다. 1973년 10월 6일, 수에즈운하 위의 하늘 아래에서 이집트와 시리아의 기습이 시작됐다.",
+      "significance": "중동 전쟁의 전환점이자 1973년 석유 파동과 캠프 데이비드 협상으로 이어진 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Yom Kippur War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "egypt",
+      "1973",
+      "yom-kippur-war",
+      "sinai",
+      "middle-east"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Yom_Kippur_war_crossing_the_canal_D607-030.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Yom_Kippur_war_crossing_the_canal_D607-030.jpg/1280px-Yom_Kippur_war_crossing_the_canal_D607-030.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yom_Kippur_war_crossing_the_canal_D607-030.jpg",
+      "title": "File:Yom Kippur war crossing the canal D607-030.jpg",
+      "dateLabel": "1973-10-25 (확정)",
+      "credit": "Ron Ilan / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1973년 10월 수에즈운하에 설치된 이스라엘군의 이동식 교량 — 욤키푸르 전쟁 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1973년 10월 6일, 수에즈운하 위 하늘 아래에서 이집트와 시리아의 기습이 시작됐다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 2시"
+  },
+  {
+    "id": "world-51-pegasi-b-1995",
+    "slug": "51-pegasi-b-1995",
+    "mmdd": "10-06",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 10월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "51 페가시 b — 다른 별을 도는 첫 행성을 찾다",
+    "one_liner": "1995년 10월 6일, 제네바의 천문학자들이 태양 같은 별 주위를 도는 첫 외계행성 51 페가시 b를 발표했습니다.",
+    "location": {
+      "name": "스위스 제네바 천문대 (소베르니)",
+      "country": "스위스",
+      "lat": 46.251,
+      "lng": 6.134
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 15.0,
+      "temp_min_c": 10.6,
+      "temp_max_c": 19.7,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 7.2,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2510&longitude=6.1340&start_date=1995-10-06&end_date=1995-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 10월 6일, 제네바 대학의 미셸 마요르와 디디에 켈로즈가 페가수스자리 51번 별이 흔들리는 도플러 속도 변화를 분석해 행성 51 페가시 b의 존재를 발표했다. 어머니별에 매우 가까운 '뜨거운 목성'으로 밝혀진 이 행성은 태양 같은 별을 도는 첫 외계행성으로 기록됐다. 두 사람은 2019년 노벨 물리학상을 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 천문대 격자는 이슬비(WMO 51)에 최저 10.6°C·최고 19.7°C(일평균 15.0°C)였고, 강수량 0.1mm, 최대 풍속 7.2km/h였습니다. 1995년 10월 6일, 제네바의 밤하늘을 재던 천문학자들이 다른 별 곁을 도는 행성을 처음 확인했다.",
+      "significance": "태양과 같은 주계열성 주위의 외계행성을 처음 확인한 발견이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 51 Pegasi b (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/51_Pegasi_b"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "switzerland",
+      "1995",
+      "astronomy",
+      "exoplanet",
+      "51-pegasi"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/51_Pegasi.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/51_Pegasi.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:51_Pegasi.jpg",
+      "title": "File:51 Pegasi.jpg",
+      "dateLabel": "1995",
+      "credit": "UK Schmidt Telescope, Skyview Copyright © Royal Observatory Edinburgh, Anglo-Australian Observatory, and AURA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "페가수스자리 51번 별 — 1995년 영국 슈미트 망원경 촬영. 곁을 도는 행성 51 페가시 b는 이 별의 흔들림으로 찾아냈다",
+      "verified": true
+    },
+    "whyThisDaySky": "1995년 10월 6일, 제네바의 밤하늘을 재던 천문학자들이 다른 별 곁을 도는 행성을 처음 확인했다."
+  }
+]

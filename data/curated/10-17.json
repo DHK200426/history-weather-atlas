@@ -1,0 +1,211 @@
+[
+  {
+    "id": "world-london-tornado-1091",
+    "slug": "london-tornado-1091",
+    "mmdd": "10-17",
+    "year": 1091,
+    "solar_year": 1091,
+    "display_date": "1091년 10월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "1091년 런던 토네이도 — 잉글랜드에 기록된 첫 회오리",
+    "one_liner": "1091년 10월 17일, 강력한 토네이도가 런던을 스쳐 성 메리 르 보우 교회를 무너뜨렸습니다.",
+    "location": {
+      "name": "잉글랜드 런던",
+      "country": "잉글랜드 왕국",
+      "lat": 51.513,
+      "lng": -0.094
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "강한 회오리바람",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1091년 10월 17일 런던의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The London Tornado of 1091 is the earliest reported tornado in England, occurring in London on Friday, 17 October 1091. ... The church of St Mary-le-Bow in the city of London was badly damaged.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — London tornado of 1091",
+      "source_url": "https://en.wikipedia.org/wiki/London_tornado_of_1091"
+    },
+    "editorial": {
+      "summary": "1091년 10월 17일, 잉글랜드에 기록된 가장 오래된 토네이도가 런던을 덮쳤다. 회오리는 성 메리 르 보우 교회를 무너뜨리고 26피트(약 7.9m)짜리 들보 네 개를 땅에 박아 넣었다. 다른 교회들도 무너지고 600채가 넘는 목조 가옥이 부서졌다고 전한다.",
+      "weather_context": "1091년 10월 17일, 런던의 하늘에서 내려온 회오리가 성당의 들보를 땅에 박아 넣었다.",
+      "significance": "잉글랜드 최초의 토네이도 기록으로, 중세 기상 기록의 중요한 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — London tornado of 1091 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/London_tornado_of_1091"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "england",
+      "1091",
+      "tornado",
+      "london",
+      "weather"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1091년 10월 17일, 런던의 하늘에서 내려온 회오리가 성당의 들보를 땅에 박아 넣었다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-yorktown-surrender-terms-1781",
+    "slug": "yorktown-surrender-terms-1781",
+    "mmdd": "10-17",
+    "year": 1781,
+    "solar_year": 1781,
+    "display_date": "1781년 10월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "요크타운 — 콘월리스가 항복을 청하다",
+    "one_liner": "1781년 10월 17일, 요크타운에 갇힌 영국군 콘월리스가 워싱턴에게 항복 조건을 요청했습니다.",
+    "location": {
+      "name": "미국 버지니아주 요크타운",
+      "country": "미국",
+      "lat": 37.2308,
+      "lng": -76.5025
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "요크타운의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1781년 10월 17일 요크타운의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "With the British defense weakened, on October 14, 1781, Washington commanded two columns to attack the last major remaining British outer defenses. ... Cornwallis asked for capitulation terms on October 17.",
+      "hanja_seal": "旗",
+      "source_name": "Wikipedia — Siege of Yorktown",
+      "source_url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+    },
+    "editorial": {
+      "summary": "1781년 10월 17일, 프랑스 함대의 봉쇄와 워싱턴·로샹보의 포위 속에 요크타운에 갇힌 영국군 찰스 콘월리스가 항복 조건을 요청했다. 이틀 뒤 공식 항복식이 열리며 미국 독립전쟁의 주요 지상전이 막을 내렸다. 이 패배로 영국 의회는 북미에서의 전쟁을 포기하기에 이르렀다.",
+      "weather_context": "1781년 10월 17일, 요크타운의 하늘 아래에서 영국군이 항복의 조건을 내밀었다.",
+      "significance": "미국 독립전쟁의 결정적 전환점으로, 영국의 북미 포기를 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Siege of Yorktown (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "usa",
+      "1781",
+      "american-revolution",
+      "yorktown",
+      "surrender"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1781년 10월 17일, 요크타운의 하늘 아래에서 영국군이 항복의 조건을 내밀었다."
+  },
+  {
+    "id": "world-loma-prieta-1989",
+    "slug": "loma-prieta-1989",
+    "mmdd": "10-17",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 10월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로마프리에타 지진 — 월드시리즈가 멈춘 15초",
+    "one_liner": "1989년 10월 17일 오후 5시 4분, 샌프란시스코만을 규모 6.9 지진이 흔들며 월드시리즈를 중단시켰습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 산타크루즈 산맥 (로마프리에타)",
+      "country": "미국",
+      "lat": 37.04,
+      "lng": -121.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.2,
+      "temp_min_c": 11.9,
+      "temp_max_c": 22.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.2,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.0400&longitude=-121.8800&start_date=1989-10-17&end_date=1989-10-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 10월 17일 오후 5시 4분, 산안드레아스 단층의 로마프리에타 구간이 규모 6.9로 흔들렸다. 샌프란시스코만 지역의 고속도로와 건물이 무너져 63명이 숨졌다. 마침 같은 시각 열리고 있던 미국 메이저리그 월드시리즈 3차전이 중단되며, 경기장의 관중들이 대피하는 장면이 생중계됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 산타크루즈 산맥 격자는 맑음(WMO 0)에 최저 11.9°C·최고 22.7°C(일평균 16.2°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다. 1989년 10월 17일, 샌프란시스코의 월드시리즈가 열린 오후에 땅이 흔들렸다.",
+      "significance": "1989년 샌프란시스코 지진으로, 대규모 스포츠 경기와 재난이 겹친 사례로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1989 Loma Prieta earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1989",
+      "earthquake",
+      "san-francisco",
+      "loma-prieta"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Loma_prieta_earthquake_fema1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Loma_prieta_earthquake_fema1.jpg/1280px-Loma_prieta_earthquake_fema1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Loma_prieta_earthquake_fema1.jpg",
+      "title": "File:Loma prieta earthquake fema1.jpg",
+      "dateLabel": "1989-10 (확정)",
+      "credit": "FEMA News Photo / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1989년 10월 로마프리에타 지진 뒤 샌프란시스코 마리나 지구의 화재 피해 현장 — FEMA 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 10월 17일, 샌프란시스코의 월드시리즈가 열린 오후에 땅이 흔들렸다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 5시 4분"
+  }
+]

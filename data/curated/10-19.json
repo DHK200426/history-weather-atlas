@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-pyongyang-recaptured-1950",
+    "slug": "pyongyang-recaptured-1950",
+    "mmdd": "10-19",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 10월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "평양 수복 — 38선을 넘은 지 열흘 만에",
+    "one_liner": "1950년 10월 19일, 국군 제1사단과 유엔군이 평양을 탈환했습니다.",
+    "location": {
+      "name": "평양",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.019,
+      "lng": 125.755
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 12.9,
+      "temp_min_c": 10.5,
+      "temp_max_c": 16.6,
+      "precip_mm": 25.8,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0190&longitude=125.7550&start_date=1950-10-19&end_date=1950-10-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 10월 17일부터 국군 제1보병사단과 미 제1기병사단 등 유엔군은 평양 외곽의 산악 방어선을 뚫고 진격했다. 10월 19일 국군 제1사단이 평양 시내에 들어가 수복을 완료했다. 38선을 넘은 지 열흘 만이었고, 같은 날 중국인민지원군이 압록강을 건너기 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 평양 격자는 비(WMO 63)에 최저 10.5°C·최고 16.6°C(일평균 12.9°C)였고, 강수량 25.8mm, 최대 풍속 9.7km/h였습니다. 1950년 10월 19일, 대동강 위로 가을 하늘이 열리며 평양이 다시 국군의 손에 들어왔다.",
+      "significance": "한국전쟁 북진의 정점으로, 중국인민지원군 참전과 전세 역전의 분기점이 된 날이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 평양 전투 (1950년) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8F%89%EC%96%91_%EC%A0%84%ED%88%AC_(1950%EB%85%84)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "pyongyang",
+      "recapture"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1st_Cavalry_Division_tanks_and_infantry_advance_on_Pyongyang.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1st_Cavalry_Division_tanks_and_infantry_advance_on_Pyongyang.jpg/1280px-1st_Cavalry_Division_tanks_and_infantry_advance_on_Pyongyang.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1st_Cavalry_Division_tanks_and_infantry_advance_on_Pyongyang.jpg",
+      "title": "File:1st Cavalry Division tanks and infantry advance on Pyongyang.jpg",
+      "dateLabel": "1950-10-19 (확정)",
+      "credit": "Wyatt / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 10월 19일 평양으로 진격하는 미 제1기병사단의 전차와 병사들 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 10월 19일, 대동강 위로 가을 하늘이 열리며 평양이 다시 국군의 손에 들어왔다."
+  },
+  {
+    "id": "world-napoleon-leaves-moscow-1812",
+    "slug": "napoleon-leaves-moscow-1812",
+    "mmdd": "10-19",
+    "year": 1812,
+    "solar_year": 1812,
+    "display_date": "1812년 10월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "나폴레옹, 불타는 모스크바를 떠나다",
+    "one_liner": "1812년 10월 19일, 다섯 주를 머문 모스크바에서 나폴레옹의 대군이 퇴각을 시작했습니다.",
+    "location": {
+      "name": "러시아 모스크바",
+      "country": "러시아 제국",
+      "lat": 55.75,
+      "lng": 37.62
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "가을 냉기",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1812년 10월 19일 모스크바의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "On 19 October, after five weeks of occupation, the French Army left Moscow.",
+      "hanja_seal": "寒",
+      "source_name": "Wikipedia — French invasion of Russia",
+      "source_url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+    },
+    "editorial": {
+      "summary": "1812년 10월 19일, 다섯 주 동안 모스크바에 머물던 나폴레옹의 대군이 도시를 떠났다. 평화 협상을 기대했으나 알렉산드르 1세는 응하지 않았고, 불에 탄 도시에서 보급도 바닥났다. 남쪽 칼루가로 우회하려던 퇴각은 말로야로슬라베츠에서 막혔고, 대군은 다가오는 겨울 속으로 되돌아가게 됐다.",
+      "weather_context": "1812년 10월 19일, 불에 탄 모스크바의 하늘을 등지고 대군이 겨울로 향하는 퇴각을 시작했다.",
+      "significance": "나폴레옹 원정의 몰락이 시작된 날로, 유럽 세력 판도의 전환점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — French invasion of Russia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "russia",
+      "1812",
+      "napoleon",
+      "moscow",
+      "retreat"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1812년 10월 19일, 불에 탄 모스크바의 하늘을 등지고 대군이 겨울로 향하는 퇴각을 시작했다."
+  },
+  {
+    "id": "world-hurricane-wilma-2005",
+    "slug": "hurricane-wilma-2005",
+    "mmdd": "10-19",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 10월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 윌마 — 882hPa, 대서양 최강의 기록",
+    "one_liner": "2005년 10월 19일, 허리케인 윌마의 중심 기압이 882hPa까지 떨어져 대서양 기록을 세웠습니다.",
+    "location": {
+      "name": "카리브해 서부 (유카탄반도 동쪽 바다)",
+      "country": "카리브해",
+      "lat": 17.5,
+      "lng": -83.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 27.0,
+      "temp_min_c": 25.9,
+      "temp_max_c": 27.8,
+      "precip_mm": 125.2,
+      "wind_kmh_max": 114.8,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=17.5000&longitude=-83.5000&start_date=2005-10-19&end_date=2005-10-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 10월 19일까지 30시간 사이에 허리케인 윌마의 중심 기압은 982hPa에서 882hPa로 떨어졌다. 이는 대서양에서 관측된 가장 낮은 기압이며, 눈의 지름도 3.7km까지 줄어들었다. 윌마는 이어 유카탄반도를 지나 플로리다를 강타했다.",
+      "weather_context": "ERA5 재분석에서 이날 카리브해 서부 격자는 폭우(WMO 65)에 최저 25.9°C·최고 27.8°C(일평균 27.0°C)였고, 강수량 125.2mm, 최대 풍속 114.8km/h였습니다. 2005년 10월 19일, 카리브해의 허리케인 윌마가 882헥토파스칼까지 깊어지며 기록을 세웠다.",
+      "significance": "대서양 허리케인 최저 기압 기록을 세운 초강력 허리케인이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Wilma (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Wilma"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "caribbean",
+      "2005",
+      "hurricane",
+      "wilma",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wilma_2005-10-19_1640Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wilma_2005-10-19_1640Z.jpg/1280px-Wilma_2005-10-19_1640Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wilma_2005-10-19_1640Z.jpg",
+      "title": "File:Wilma 2005-10-19 1640Z.jpg",
+      "dateLabel": "2005-10-19 (확정)",
+      "credit": "NASA image courtesy Jeff Schmaltz, MODIS Rapid Response Team,Goddard Space Flight Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2005년 10월 19일 최성기의 허리케인 윌마 — 테라 위성 MODIS 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 10월 19일, 카리브해의 허리케인 윌마가 882헥토파스칼까지 깊어지며 기록을 세웠다.",
+    "time_of_day": "night"
+  }
+]

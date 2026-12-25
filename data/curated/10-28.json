@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-statue-liberty-dedicated-1886",
+    "slug": "statue-liberty-dedicated-1886",
+    "mmdd": "10-28",
+    "year": 1886,
+    "solar_year": 1886,
+    "display_date": "1886년 10월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자유의 여신상 제막 — 뉴욕항의 새로운 얼굴",
+    "one_liner": "1886년 10월 28일, 뉴욕항 리버티섬에서 프랑스가 선물한 자유의 여신상 제막식이 열렸습니다.",
+    "location": {
+      "name": "미국 뉴욕 리버티섬",
+      "country": "미국",
+      "lat": 40.6892,
+      "lng": -74.0444
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.0,
+      "temp_min_c": 11.8,
+      "temp_max_c": 14.2,
+      "precip_mm": 14.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 41.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 41.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1886_TMIN_2m.nc?var=tmin&latitude=40.6892&longitude=285.9556&time_start=1886-10-28T00:00:00Z&time_end=1886-10-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1886년 10월 28일, 그로버 클리블랜드 대통령이 참석한 가운데 뉴욕항 리버티섬에서 자유의 여신상 제막식이 열렸다. 프랑스가 독립 100주년을 기념해 선물한 조각상은 파리에서 제작해 214개의 상자에 담겨 대서양을 건너왔고, 구스타브 에펠이 철골을 설계했다. 이날 뉴욕에서는 첫 티커테이프 퍼레이드도 열렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 리버티섬 격자는 최저 11.8°C·최고 14.2°C, 강수량 14.9mm의 비 날씨로 재분석됩니다. 1886년 10월 28일, 뉴욕항의 하늘 아래로 프랑스가 보낸 자유의 여신상이 모습을 드러냈다.",
+      "significance": "미국과 프랑스 우정의 상징이자 이민과 자유의 대표적 상징물이 탄생한 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Statue of Liberty (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1886",
+      "statue-of-liberty",
+      "new-york",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg",
+      "title": "File:EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg",
+      "dateLabel": "1886",
+      "credit": "Edward Moran / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1886년 10월 28일 자유의 여신상 제막식을 그린 에드워드 모런의 그림(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1886년 10월 28일, 뉴욕항의 하늘 아래로 프랑스가 보낸 자유의 여신상이 모습을 드러냈다."
+  },
+  {
+    "id": "world-milvian-bridge-312",
+    "slug": "milvian-bridge-312",
+    "mmdd": "10-28",
+    "year": 312,
+    "solar_year": 312,
+    "display_date": "312년 10월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-ancient",
+    "region": "world",
+    "scope": "global",
+    "title": "밀비우스 다리 전투 — 콘스탄티누스의 승리",
+    "one_liner": "312년 10월 28일, 콘스탄티누스가 밀비우스 다리에서 막센티우스를 꺾고 로마의 서쪽을 손에 넣었습니다.",
+    "location": {
+      "name": "이탈리아 로마 밀비우스 다리",
+      "country": "로마 제국",
+      "lat": 41.9356,
+      "lng": 12.4669
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "티베르강의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "312년 10월 28일 로마의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The Battle of the Milvian Bridge took place between the Roman Emperors Constantine I and Maxentius on 28 October AD 312. ... According to Christian chroniclers Eusebius of Caesarea and Lactantius, the battle marked the beginning of Constantine's conversion to Christianity.",
+      "hanja_seal": "天",
+      "source_name": "Wikipedia — Battle of the Milvian Bridge",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge"
+    },
+    "editorial": {
+      "summary": "312년 10월 28일, 콘스탄티누스가 로마 북쪽 티베르강의 밀비우스 다리에서 막센티우스의 군을 꺾었다. 막센티우스는 강을 건너 달아나다 익사했고 콘스탄티누스는 로마의 서쪽을 차지했다. 기독교 사가들은 콘스탄티누스가 전투 전 하늘에서 십자가의 표징을 보았다고 기록했으며, 이 승리는 그가 기독교로 돌아선 계기로 여겨진다.",
+      "weather_context": "312년 10월 28일, 로마 북쪽 티베르강 하늘 아래에서 콘스탄티누스의 군대가 승리했다.",
+      "significance": "로마 제국의 기독교 전환과 콘스탄티누스 단독 통치로 향하는 첫 큰 걸음이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Milvian Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "rome",
+      "312",
+      "constantine",
+      "milvian-bridge",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "312년 10월 28일, 로마 북쪽 티베르강 하늘 아래에서 콘스탄티누스의 군대가 승리했다."
+  },
+  {
+    "id": "world-greco-italian-war-1940",
+    "slug": "greco-italian-war-1940",
+    "mmdd": "10-28",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 10월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이탈리아의 그리스 침공 — '오히(아니오)'의 날",
+    "one_liner": "1940년 10월 28일, 이탈리아가 그리스에 최후통첩을 보내고 알바니아에서 침공을 시작했습니다.",
+    "location": {
+      "name": "그리스 에페이로스 (알바니아 국경)",
+      "country": "그리스 왕국",
+      "lat": 40.0,
+      "lng": 20.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 11.6,
+      "temp_min_c": 8.3,
+      "temp_max_c": 17.1,
+      "precip_mm": 8.2,
+      "wind_kmh_max": 9.2,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.0000&longitude=20.7000&start_date=1940-10-28&end_date=1940-10-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 10월 28일 새벽, 이탈리아의 무솔리니는 그리스 요안니스 메탁사스 총리에게 전략 요충지의 통과를 요구하는 최후통첩을 보냈다. 메탁사스가 '오히(아니오)'로 거절하자 몇 시간 만에 이탈리아군이 알바니아에서 그리스로 침공했다. 그리스군은 핀도스 산악에서 오히려 이탈리아군을 밀어냈고, 그리스는 이날을 '오히의 날'로 기린다.",
+      "weather_context": "ERA5 재분석에서 이날 그리스 에페이로스 격자는 비(WMO 61)에 최저 8.3°C·최고 17.1°C(일평균 11.6°C)였고, 강수량 8.2mm, 최대 풍속 9.2km/h였습니다. 1940년 10월 28일, 알바니아 국경의 험한 산지 하늘 아래에서 이탈리아의 침공이 시작됐다.",
+      "significance": "제2차 세계대전의 발칸 전선이 열린 날로, 그리스의 저항을 상징하는 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Greco-Italian War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Greco-Italian_War"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "greece",
+      "1940",
+      "wwii",
+      "ohi-day",
+      "italy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Italian_Siai-Marchetti_SM-79_bombers_over_Greek_territory_in_the_Autumn_of_1940.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Italian_Siai-Marchetti_SM-79_bombers_over_Greek_territory_in_the_Autumn_of_1940.jpg/1280px-Italian_Siai-Marchetti_SM-79_bombers_over_Greek_territory_in_the_Autumn_of_1940.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Italian_Siai-Marchetti_SM-79_bombers_over_Greek_territory_in_the_Autumn_of_1940.jpg",
+      "title": "File:Italian Siai-Marchetti SM-79 bombers over Greek territory in the Autumn of 1940.jpg",
+      "dateLabel": "1940-11-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1940년 가을 그리스 상공을 나는 이탈리아 공군 SM.79 폭격기",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 10월 28일, 알바니아 국경의 험한 산지 하늘 아래에서 이탈리아의 침공이 시작됐다."
+  }
+]

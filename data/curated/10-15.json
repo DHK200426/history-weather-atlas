@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-seoul-paralympics-1988",
+    "slug": "seoul-paralympics-1988",
+    "mmdd": "10-15",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 10월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "1988 서울 패럴림픽 개막 — 잠실의 두 번째 축제",
+    "one_liner": "1988년 10월 15일, 서울 하계 패럴림픽이 잠실 올림픽주경기장에서 열흘간의 일정을 시작했습니다.",
+    "location": {
+      "name": "서울 송파구 잠실 올림픽주경기장",
+      "country": "대한민국",
+      "lat": 37.515,
+      "lng": 127.072
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.7,
+      "temp_min_c": 10.9,
+      "temp_max_c": 19.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5150&longitude=127.0720&start_date=1988-10-15&end_date=1988-10-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 10월 15일, 서울 하계 패럴림픽(VIII Paralympic Games)이 잠실 올림픽주경기장에서 개막해 10월 24일까지 열렸다. 9월 서울올림픽에 이어 열린 이 대회부터 하계 올림픽 개최 도시가 패럴림픽도 함께 여는 관례가 자리 잡았다. 마스코트는 반달가슴곰 두 마리 '곰두리'였다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 송파구 잠실 올림픽주경기장 격자는 흐림(WMO 3)에 최저 10.9°C·최고 19.7°C(일평균 14.7°C)였고, 강수량 0.0mm, 최대 풍속 14.5km/h였습니다. 1988년 10월 15일, 잠실의 가을 하늘 아래에서 서울 패럴림픽이 막을 올렸다.",
+      "significance": "서울올림픽 뒤에 열린 장애인 올림픽으로, 이후 올림픽-패럴림픽 동반 개최의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "위키백과 — 1988년 하계 패럴림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1988%EB%85%84_%ED%95%98%EA%B3%84_%ED%8C%A8%EB%9F%B4%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1988",
+      "paralympics",
+      "seoul",
+      "jamsil"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xx1088_-_Opening_Ceremony_Seoul_Paralympics_-17_-_3b_-_Scan.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Xx1088_-_Opening_Ceremony_Seoul_Paralympics_-17_-_3b_-_Scan.jpg/1280px-Xx1088_-_Opening_Ceremony_Seoul_Paralympics_-17_-_3b_-_Scan.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Xx1088_-_Opening_Ceremony_Seoul_Paralympics_-17_-_3b_-_Scan.jpg",
+      "title": "File:Xx1088 - Opening Ceremony Seoul Paralympics -17 - 3b - Scan.jpg",
+      "dateLabel": "1988-10 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1988년 10월 서울 패럴림픽 개회식 — 잠실 올림픽주경기장",
+      "verified": true
+    },
+    "whyThisDaySky": "1988년 10월 15일, 잠실의 가을 하늘 아래에서 서울 패럴림픽이 막을 올렸다."
+  },
+  {
+    "id": "world-montgolfier-first-ascent-1783",
+    "slug": "montgolfier-first-ascent-1783",
+    "mmdd": "10-15",
+    "year": 1783,
+    "solar_year": 1783,
+    "display_date": "1783년 10월 15일 (추정)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "몽골피에 열기구 — 사람이 처음 하늘로 떠오르다",
+    "one_liner": "1783년 10월 15일, 파리에서 몽골피에 형제의 열기구가 사람을 태우고 처음으로 뜨는 데 성공했습니다.",
+    "location": {
+      "name": "프랑스 파리 레베이옹 작업장 (생투앙 교외)",
+      "country": "프랑스 왕국",
+      "lat": 48.851,
+      "lng": 2.377
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "파리의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1783년 10월 15일 파리의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "Étienne Montgolfier was the first human to lift off the Earth in a balloon, making a tethered test flight from the yard of the Réveillon workshop in the Faubourg Saint-Antoine, most likely on 15 October 1783.",
+      "hanja_seal": "氣",
+      "source_name": "Wikipedia — Montgolfier brothers",
+      "source_url": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+    },
+    "editorial": {
+      "summary": "1783년 10월 15일, 몽골피에 형제의 열기구가 파리 생투앙 교외 레베이옹 작업장에서 사람을 태우고 처음으로 떴다. 자크에티엔 몽골피에가 줄로 묶은 기구를 타고 하늘로 올라갔다고 전하며, 이는 확인된 인류 최초의 유인 비행으로 꼽힌다. 같은 해 11월에는 사람을 태운 기구가 파리 상공을 자유 비행했다.",
+      "weather_context": "1783년 10월 15일, 파리의 하늘에 사람을 태운 열기구가 처음 솟아올랐다.",
+      "significance": "인류 최초의 유인 비행으로, 항공 시대의 시작을 알린 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Montgolfier brothers (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "france",
+      "1783",
+      "balloon",
+      "aviation",
+      "montgolfier"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1783년 10월 15일, 파리의 하늘에 사람을 태운 열기구가 처음 솟아올랐다."
+  },
+  {
+    "id": "world-great-storm-1987",
+    "slug": "great-storm-1987",
+    "mmdd": "10-15",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 10월 15일 (밤~16일 새벽)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1987년 대폭풍 — 예보 없이 잉글랜드를 덮친 밤",
+    "one_liner": "1987년 10월 15일 밤부터 16일 새벽까지, 허리케인급 바람이 잉글랜드 남부와 프랑스를 휩쓸었습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.507,
+      "lng": -0.128
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 10.9,
+      "temp_min_c": 8.6,
+      "temp_max_c": 16.1,
+      "precip_mm": 10.2,
+      "wind_kmh_max": 34.2,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5070&longitude=-0.1280&start_date=1987-10-15&end_date=1987-10-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 10월 15일 밤, 비스케이만에서 북동진한 깊은 저기압이 잉글랜드 남부를 강타했다. 런던과 켄트의 순간 풍속은 200년 만의 값으로, 숲과 공원, 도로가 쓰러진 나무로 막히고 영국 전력망에도 큰 피해가 났다. 예보가 폭풍을 제대로 알리지 못해 피해가 커졌고, 이 사건은 영국 기상 예보 개선의 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 비(WMO 61)에 최저 8.6°C·최고 16.1°C(일평균 10.9°C)였고, 강수량 10.2mm, 최대 풍속 34.2km/h였습니다. 1987년 10월 15일 밤, 예보가 놓친 허리케인급 폭풍이 잉글랜드의 밤하늘을 뒤집었다.",
+      "significance": "예보 실패가 화제가 된 대표적 폭풍으로, 영국 기상 예보 체계 개편을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Storm of 1987 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Storm_of_1987"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "uk",
+      "1987",
+      "storm",
+      "london",
+      "windstorm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Aftermath_of_the_Great_Storm_of_1987.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Aftermath_of_the_Great_Storm_of_1987.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aftermath_of_the_Great_Storm_of_1987.jpg",
+      "title": "File:Aftermath of the Great Storm of 1987.jpg",
+      "dateLabel": "1987-10 (확정)",
+      "credit": "David Wright / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1987년 10월 대폭풍 뒤 런던 테이마운트 라이즈 — 쓰러진 나무에 막힌 거리",
+      "verified": true
+    },
+    "whyThisDaySky": "1987년 10월 15일 밤, 예보가 놓친 허리케인급 폭풍이 잉글랜드의 밤하늘을 뒤집었다.",
+    "time_of_day": "night"
+  }
+]

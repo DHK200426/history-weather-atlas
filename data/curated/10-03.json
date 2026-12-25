@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-battle-maryang-san-1951",
+    "slug": "battle-maryang-san-1951",
+    "mmdd": "10-03",
+    "year": 1951,
+    "solar_year": 1951,
+    "display_date": "1951년 10월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "제1차 마량산 전투 — 연천 고지의 닷새",
+    "one_liner": "1951년 10월 3일, 영연방 1사단이 임진강 북쪽 마량산에서 중공군과 닷새간의 고지전을 벌였습니다.",
+    "location": {
+      "name": "경기도 연천 마량산 (임진강 북쪽)",
+      "country": "대한민국",
+      "lat": 38.135,
+      "lng": 126.9208
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 14.1,
+      "temp_min_c": 8.5,
+      "temp_max_c": 20.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.6,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.1350&longitude=126.9208&start_date=1951-10-03&end_date=1951-10-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1951년 10월 3일부터 8일까지, 유엔군 '코만도' 작전의 일환으로 영연방 1사단(호주·영국·캐나다군)이 임진강 북쪽 마량산(317고지)을 공격해 중공군 제64군의 진지를 빼앗았다. 중공군의 반격이 이어졌으나 영연방군은 고지를 지켜냈고, 유엔군은 임진강에서 제임스타운 선까지 전선을 밀어 올렸다.",
+      "weather_context": "ERA5 재분석에서 이날 경기도 연천 마량산 격자는 구름 조금(WMO 2)에 최저 8.5°C·최고 20.2°C(일평균 14.1°C)였고, 강수량 0.0mm, 최대 풍속 10.6km/h였습니다. 1951년 10월 3일, 연천 마량산의 하늘 아래에서 영연방군과 중공군이 닷새간 고지를 놓고 맞섰다.",
+      "significance": "유엔군의 제한 공세 '코만도' 작전 가운데 가장 치열했던 고지전으로, 임진강 전선을 안정시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First Battle of Maryang-san (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_Battle_of_Maryang-san"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1951",
+      "korean-war",
+      "yeoncheon",
+      "commonwealth"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Australian_machine_gunners_Maryang_San_Oct_1951_%28AWM_HOBJ2432%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Australian_machine_gunners_Maryang_San_Oct_1951_%28AWM_HOBJ2432%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Australian_machine_gunners_Maryang_San_Oct_1951_(AWM_HOBJ2432).jpg",
+      "title": "File:Australian machine gunners Maryang San Oct 1951 (AWM HOBJ2432).jpg",
+      "dateLabel": "1951-10 (확정)",
+      "credit": "Hobson, Phillip Oliver Hobson / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1951년 10월 마량산 고지에서 지원 사격을 준비하는 호주군 기관총 사수 — 영연방 1사단",
+      "verified": true
+    },
+    "whyThisDaySky": "1951년 10월 3일, 연천 마량산 하늘 아래에서 영연방군과 중공군이 닷새간 고지를 놓고 맞섰다."
+  },
+  {
+    "id": "world-german-reunification-1990",
+    "slug": "german-reunification-1990",
+    "mmdd": "10-03",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 10월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일 통일 — 분단 41년 만에 하나가 된 나라",
+    "one_liner": "1990년 10월 3일, 동독이 서독에 편입되며 분단 41년의 독일이 다시 하나가 됐습니다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.52,
+      "lng": 13.405
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 13.6,
+      "temp_min_c": 9.5,
+      "temp_max_c": 18.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5200&longitude=13.4050&start_date=1990-10-03&end_date=1990-10-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 10월 3일, 독일민주공화국(동독)이 해체되고 그 주들이 독일연방공화국(서독)에 편입되며 독일이 통일됐다. 1989년 11월 베를린 장벽 붕괴와 '2+4 협상'을 거쳐 41년 만에 하나가 된 것이다. 같은 날 동베를린과 서베를린도 하나의 베를린으로 통합됐고, 이 날은 독일 통일의 날이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 베를린 격자는 흐림(WMO 3)에 최저 9.5°C·최고 18.9°C(일평균 13.6°C)였고, 강수량 0.0mm, 최대 풍속 14.5km/h였습니다. 1990년 10월 3일, 베를린의 하늘 아래에서 동서독이 하나의 독일로 통일됐다.",
+      "significance": "냉전 분단의 상징이었던 독일이 평화적으로 통일한 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German reunification (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_reunification"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "germany",
+      "1990",
+      "reunification",
+      "berlin",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1990년 10월 3일, 베를린 하늘 아래에서 동서독이 하나의 독일로 통일됐다."
+  },
+  {
+    "id": "world-v2-85km-1942",
+    "slug": "v2-85km-1942",
+    "mmdd": "10-03",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 10월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "V-2 로켓 — 85km 상공에 닿은 첫 발사체",
+    "one_liner": "1942년 10월 3일, 독일의 V-2(A-4) 로켓이 84.5km 상공까지 올라 성공적으로 비행했습니다.",
+    "location": {
+      "name": "독일 페네뮌데",
+      "country": "나치 독일",
+      "lat": 54.14,
+      "lng": 13.79
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 11.4,
+      "temp_min_c": 8.6,
+      "temp_max_c": 14.8,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.1400&longitude=13.7900&start_date=1942-10-03&end_date=1942-10-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 10월 3일, 페네뮌데에서 발사된 A-4(후의 V-2) 로켓 네 번째 시험이 84.5km 상공까지 올라간 뒤 목표 지점에서 4km 안팎에 떨어졌다. 이후 1944년 6월의 수직 발사는 100km를 넘어 우주 경계를 처음 넘은 인공물로 기록됐다. V-2는 세계 최초의 실용적 탄도 미사일이자 준궤도 로켓이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 페네뮌데 격자는 이슬비(WMO 51)에 최저 8.6°C·최고 14.8°C(일평균 11.4°C)였고, 강수량 0.2mm, 최대 풍속 15.3km/h였습니다. 1942년 10월 3일, 발트해 위 하늘로 솟은 V-2가 84.5km 상공에 닿았다.",
+      "significance": "세계 최초의 실용 탄도 미사일 시험 성공으로, 이후 로켓 기술과 우주 개발의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — V-2 rocket (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/V-2_rocket"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "germany",
+      "1942",
+      "rocket",
+      "v2",
+      "peenemunde"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bundesarchiv_RH8II_Bild-B2054-44%2C_Peenem%C3%BCnde%2C_Raketenrampe_mit_V2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bundesarchiv_RH8II_Bild-B2054-44%2C_Peenem%C3%BCnde%2C_Raketenrampe_mit_V2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B2054-44,_Peenem%C3%BCnde,_Raketenrampe_mit_V2.jpg",
+      "title": "File:Bundesarchiv RH8II Bild-B2054-44, Peenemünde, Raketenrampe mit V2.jpg",
+      "dateLabel": "1942-03 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "페네뮌데 발사대에 세워진 V-2(A-4) 로켓 — 같은 해 10월 3일 시험 비행에 성공했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 10월 3일, 발트해 위 하늘로 솟은 V-2가 85km 상공에 닿았다."
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "world-wuchang-uprising-1911",
+    "slug": "wuchang-uprising-1911",
+    "mmdd": "10-10",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 10월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우창 봉기 — 청 제국을 무너뜨린 첫 총성",
+    "one_liner": "1911년 10월 10일, 후베이 우창의 신군이 봉기해 신해혁명의 불을 지폈습니다.",
+    "location": {
+      "name": "중국 후베이성 우창",
+      "country": "청 제국",
+      "lat": 30.55,
+      "lng": 114.3
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.8,
+      "temp_min_c": 8.4,
+      "temp_max_c": 21.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=30.5500&longitude=114.3000&time_start=1911-10-10T00:00:00Z&time_end=1911-10-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 10월 10일, 후베이성 우창의 신군 병사들이 봉기를 일으켜 청 조정의 관청을 점령했다. 전날 우연한 폭발로 계획이 들통났으나 오히려 봉기가 앞당겨졌다. 우창을 차지한 혁명군은 각 성의 호응을 얻으며 신해혁명을 전국으로 번지게 했고, 이듬해 청 제국은 무너졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 후베이성 우창 격자는 최저 8.4°C·최고 21.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1911년 10월 10일, 우창의 밤하늘에 봉기의 총성이 울렸다.",
+      "significance": "신해혁명의 시작으로, 2천 년 넘게 이어진 중국 황제제도의 끝을 부른 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wuchang Uprising (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wuchang_Uprising"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "china",
+      "1911",
+      "xinhai-revolution",
+      "wuchang",
+      "republic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hubei_Military_Government.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Hubei_Military_Government.jpg/1280px-Hubei_Military_Government.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hubei_Military_Government.jpg",
+      "title": "File:Hubei Military Government.jpg",
+      "dateLabel": "1911-10 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1911년 10월 우창 봉기 뒤 세워진 후베이 군정부 앞의 사람들 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1911년 10월 10일, 우창의 밤하늘에 봉기의 총성이 울렸다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-hurricane-michael-2018",
+    "slug": "hurricane-michael-2018",
+    "mmdd": "10-10",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 10월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 마이클 — 플로리다 판핸들에 상륙한 5등급",
+    "one_liner": "2018년 10월 10일, 허리케인 마이클이 카테고리 5로 플로리다 멕시코비치에 상륙했습니다.",
+    "location": {
+      "name": "미국 플로리다주 멕시코비치",
+      "country": "미국",
+      "lat": 30.03,
+      "lng": -85.42
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.5,
+      "temp_min_c": 24.6,
+      "temp_max_c": 26.4,
+      "precip_mm": 104.6,
+      "wind_kmh_max": 96.6,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0300&longitude=-85.4200&start_date=2018-10-10&end_date=2018-10-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 10월 10일, 허리케인 마이클이 카테고리 5등급으로 플로리다 판핸들 멕시코비치 부근에 상륙했다. 1992년 허리케인 앤드루 이후 처음으로 미국 본토에 상륙한 5등급 허리케인이었고, 최대풍속 260km/h를 기록했다. 판핸들 연안의 마을들이 큰 피해를 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 멕시코비치 격자는 폭우(WMO 65)에 최저 24.6°C·최고 26.4°C(일평균 25.5°C)였고, 강수량 104.6mm, 최대 풍속 96.6km/h였습니다. 2018년 10월 10일, 허리케인 마이클이 플로리다 판핸들의 하늘을 찢었다.",
+      "significance": "미국 본토에 상륙한 첫 10월 카테고리 5 허리케인으로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Michael (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Michael"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2018",
+      "hurricane",
+      "florida",
+      "michael"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Michael_2018-10-10_1730Z_NESDIS.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Michael_2018-10-10_1730Z_NESDIS.jpg/1280px-Michael_2018-10-10_1730Z_NESDIS.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Michael_2018-10-10_1730Z_NESDIS.jpg",
+      "title": "File:Michael 2018-10-10 1730Z NESDIS.jpg",
+      "dateLabel": "2018-10-10 (확정)",
+      "credit": "NOAA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2018년 10월 10일 플로리다 판핸들에 상륙한 허리케인 마이클 — 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2018년 10월 10일, 허리케인 마이클이 플로리다 판핸들의 하늘을 찢었다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 1시 무렵"
+  },
+  {
+    "id": "kr-seohae-ferry-1993",
+    "slug": "seohae-ferry-1993",
+    "mmdd": "10-10",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 10월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서해훼리호 침몰 — 위도 앞바다의 돌풍",
+    "one_liner": "1993년 10월 10일, 부안 위도에서 출항한 서해훼리호가 돌풍과 파도를 맞아 뒤집혀 292명이 숨졌습니다.",
+    "location": {
+      "name": "전라북도 부안 위도 임수도 앞바다",
+      "country": "대한민국",
+      "lat": 35.6,
+      "lng": 126.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 17.5,
+      "temp_min_c": 14.6,
+      "temp_max_c": 18.5,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 32.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6000&longitude=126.3000&start_date=1993-10-10&end_date=1993-10-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 10월 10일 오전 9시 40분, 승객 362명을 태운 110톤급 여객선 서해훼리호가 부안 위도 파장금항을 떠났다. 오전 10시 10분 임수도 부근 해상에서 돌풍을 만나 파도를 맞고 전복·침몰했다. 정원을 넘긴 승객과 거친 바다가 겹치며 292명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 전라북도 부안 위도 임수도 앞바다 격자는 이슬비(WMO 51)에 최저 14.6°C·최고 18.5°C(일평균 17.5°C)였고, 강수량 0.2mm, 최대 풍속 32.4km/h였습니다. 1993년 10월 10일, 위도 앞바다의 돌풍이 110톤 여객선을 뒤집었다.",
+      "significance": "한국 연안 여객선 안전의 허점을 드러낸 대형 해난 사고다.",
+      "sources": [
+        {
+          "title": "위키백과 — 서해훼리호 침몰 사고 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%ED%95%B4%ED%9B%BC%EB%A6%AC%ED%98%B8_%EC%B9%A8%EB%AA%B0_%EC%82%AC%EA%B3%A0"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1993",
+      "ferry",
+      "seohae",
+      "buan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1993년 10월 10일, 위도 앞바다의 돌풍이 110톤 여객선을 뒤집었다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시 10분"
+  }
+]

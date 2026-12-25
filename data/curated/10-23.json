@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-hungarian-revolution-1956",
+    "slug": "hungarian-revolution-1956",
+    "mmdd": "10-23",
+    "year": 1956,
+    "solar_year": 1956,
+    "display_date": "1956년 10월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "헝가리 혁명 — 부다페스트의 가을, 다시 거리로",
+    "one_liner": "1956년 10월 23일, 부다페스트 대학생들이 의회 앞으로 모이며 헝가리 혁명이 시작됐습니다.",
+    "location": {
+      "name": "헝가리 부다페스트",
+      "country": "헝가리 인민공화국",
+      "lat": 47.5,
+      "lng": 19.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 11.5,
+      "temp_min_c": 6.2,
+      "temp_max_c": 18.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5000&longitude=19.0400&start_date=1956-10-23&end_date=1956-10-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1956년 10월 23일, 부다페스트의 대학생들이 소련의 지배와 공산 정권에 반대하며 의회 광장으로 행진했다. 시위는 시민과 군인들로 번졌고, 임레 너지 정부가 들어서며 자유화가 시도됐다. 그러나 11월 4일 소련군의 대규모 개입으로 혁명은 꺾였고, 수천 명이 숨지거나 국외로 피신했다.",
+      "weather_context": "ERA5 재분석에서 이날 헝가리 부다페스트 격자는 구름 조금(WMO 2)에 최저 6.2°C·최고 18.2°C(일평균 11.5°C)였고, 강수량 0.0mm, 최대 풍속 8.9km/h였습니다. 1956년 10월 23일, 부다페스트의 하늘 아래로 학생들의 행진이 시작됐다.",
+      "significance": "냉전 동유럽의 대표적 자유화 항쟁으로, 소련군의 개입으로 실패한 반란이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hungarian Revolution of 1956 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "hungary",
+      "1956",
+      "hungarian-revolution",
+      "budapest",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/1956%2C_Budapest%2C_%C3%9Cll%C5%91i_%C3%BAt_-_Ferenc_k%C3%B6r%C3%BAt%2C_Kili%C3%A1n_laktanya.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/1956%2C_Budapest%2C_%C3%9Cll%C5%91i_%C3%BAt_-_Ferenc_k%C3%B6r%C3%BAt%2C_Kili%C3%A1n_laktanya.jpg/1280px-1956%2C_Budapest%2C_%C3%9Cll%C5%91i_%C3%BAt_-_Ferenc_k%C3%B6r%C3%BAt%2C_Kili%C3%A1n_laktanya.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1956,_Budapest,_%C3%9Cll%C5%91i_%C3%BAt_-_Ferenc_k%C3%B6r%C3%BAt,_Kili%C3%A1n_laktanya.jpg",
+      "title": "File:1956, Budapest, Üllői út - Ferenc körút, Kilián laktanya.jpg",
+      "dateLabel": "1956",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1956년 부다페스트 킬리안 막사 부근, 전투로 파괴된 거리 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1956년 10월 23일, 부다페스트의 하늘 아래로 학생들의 행진이 시작됐다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-hurricane-patricia-2015",
+    "slug": "hurricane-patricia-2015",
+    "mmdd": "10-23",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 10월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 패트리시아 — 345km/h, 전 세계 최강의 바람",
+    "one_liner": "2015년 10월 23일, 허리케인 패트리시아가 최대풍속 345km/h로 기록을 세우고 멕시코에 상륙했습니다.",
+    "location": {
+      "name": "멕시코 할리스코주 쿠익스말라",
+      "country": "멕시코",
+      "lat": 19.47,
+      "lng": -105.03
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.0,
+      "temp_min_c": 24.0,
+      "temp_max_c": 27.0,
+      "precip_mm": 122.0,
+      "wind_kmh_max": 36.0,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.4700&longitude=-105.0300&start_date=2015-10-23&end_date=2015-10-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 10월 23일, 허리케인 패트리시아가 최대풍속 345km/h에 달해 전 세계 열대 저기압 가운데 가장 강한 바람 기록을 세웠다. 중심 기압은 872hPa까지 떨어졌다. 그날 늦게 할리스코주 쿠익스말라 부근에 상륙할 때는 세력이 약해졌으나, 멕시코 서해안에 큰 피해를 남겼다.",
+      "weather_context": "ERA5 재분석에서 이날 멕시코 할리스코주 쿠익스말라 격자는 폭우(WMO 65)에 최저 24.0°C·최고 27.0°C(일평균 25.0°C)였고, 강수량 122.0mm, 최대 풍속 36.0km/h였습니다. 2015년 10월 23일, 멕시코 서해의 하늘에서 패트리시아가 전 세계 최강의 바람으로 다가왔다.",
+      "significance": "전 세계 관측 사상 최대풍속을 기록한 허리케인이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Patricia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Patricia"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "mexico",
+      "2015",
+      "hurricane",
+      "patricia",
+      "record"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Patricia_2015-10-23_1730Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Patricia_2015-10-23_1730Z.jpg/1280px-Patricia_2015-10-23_1730Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Patricia_2015-10-23_1730Z.jpg",
+      "title": "File:Patricia 2015-10-23 1730Z.jpg",
+      "dateLabel": "2015-10-23 (확정)",
+      "credit": "MODIS image captured by NASA’s Terra satellite / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2015년 10월 23일 최성기의 허리케인 패트리시아 — 테라 위성 MODIS 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2015년 10월 23일, 멕시코 서해의 하늘에서 패트리시아가 전 세계 최강의 바람으로 다가왔다."
+  },
+  {
+    "id": "world-el-alamein-1942",
+    "slug": "el-alamein-1942",
+    "mmdd": "10-23",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 10월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제2차 엘알라메인 전투 — 사막의 밤에 시작된 반격",
+    "one_liner": "1942년 10월 23일, 몽고메리의 영국 제8군이 이집트 엘알라메인에서 대공세를 시작했습니다.",
+    "location": {
+      "name": "이집트 엘알라메인",
+      "country": "이집트 왕국",
+      "lat": 30.8414,
+      "lng": 28.9431
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 20.9,
+      "temp_min_c": 17.2,
+      "temp_max_c": 25.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.8414&longitude=28.9431&start_date=1942-10-23&end_date=1942-10-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 10월 23일 밤, 버나드 몽고메리 장군의 영국 제8군이 이집트 엘알라메인에서 독일·이탈리아의 아프리카 군단을 향해 대공세를 시작했다. 열흘 넘게 이어진 전투에서 연합군은 축군의 방어선을 뚫고 후퇴를 강요했다. 이 승리는 북아프리카 전선의 전환점이자 영국군의 첫 대규모 반격이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이집트 엘알라메인 격자는 구름 조금(WMO 1)에 최저 17.2°C·최고 25.5°C(일평균 20.9°C)였고, 강수량 0.0mm, 최대 풍속 15.3km/h였습니다. 1942년 10월 23일, 사하라 사막의 밤하늘 아래에서 천여 문의 대포가 불을 뿜었다.",
+      "significance": "북아프리카 전선을 뒤집고 추축군의 중동 위협을 끝낸 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Second Battle of El Alamein (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "egypt",
+      "1942",
+      "wwii",
+      "el-alamein",
+      "north-africa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/El_Alamein_1942_-_British_infantry.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/El_Alamein_1942_-_British_infantry.jpg/1280px-El_Alamein_1942_-_British_infantry.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Alamein_1942_-_British_infantry.jpg",
+      "title": "File:El Alamein 1942 - British infantry.jpg",
+      "dateLabel": "1942-10-24 (확정)",
+      "credit": "Len Chetwyn / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 10월 엘알라메인 전투를 재현해 촬영한 영국 보병의 전진 — 사진가 렌 체트윈(재현 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 10월 23일, 사하라 사막의 밤하늘 아래에서 천여 문의 대포가 불을 뿜었다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 9시 40분"
+  }
+]

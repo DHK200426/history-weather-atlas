@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kr-kna-first-domestic-flight-1948",
+    "slug": "kna-first-domestic-flight-1948",
+    "mmdd": "10-30",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 10월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대한국민항공 첫 국내선 — 서울에서 부산으로",
+    "one_liner": "1948년 10월 30일, 대한국민항공(KNA)이 서울~부산 첫 정기 여객 비행을 시작했습니다.",
+    "location": {
+      "name": "서울 여의도 비행장",
+      "country": "대한민국",
+      "lat": 37.527,
+      "lng": 126.924
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 5.6,
+      "temp_min_c": 0.3,
+      "temp_max_c": 11.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.9,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5270&longitude=126.9240&start_date=1948-10-30&end_date=1948-10-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 10월 30일, 한국 최초의 항공사 대한국민항공(KNA)이 서울에서 부산으로 향하는 첫 정기 여객 비행을 시작했다. 이날은 오늘날 한국의 '항공의 날'의 기원이 됐다. KNA는 1962년까지 국내선을 이어가다 대한항공공사의 출범으로 막을 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 여의도 비행장 격자는 맑음(WMO 0)에 최저 0.3°C·최고 11.4°C(일평균 5.6°C)였고, 강수량 0.0mm, 최대 풍속 14.9km/h였습니다. 1948년 10월 30일, 여의도 비행장의 하늘에서 대한민국 첫 정기 여객기가 부산을 향해 떠올랐다.",
+      "significance": "대한민국 최초의 정기 여객 항공편으로, 항공의 날의 기원이 된 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Korean National Airlines (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Korean_National_Airlines"
+        },
+        {
+          "title": "위키백과 — 대한국민항공 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EA%B5%AD%EB%AF%BC%ED%95%AD%EA%B3%B5"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "korea",
+      "1948",
+      "aviation",
+      "kna",
+      "seoul-busan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Douglas_DC-4-1009_Korean_National_Airlines_HL-108.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Douglas_DC-4-1009_Korean_National_Airlines_HL-108.jpg/1280px-Douglas_DC-4-1009_Korean_National_Airlines_HL-108.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Douglas_DC-4-1009_Korean_National_Airlines_HL-108.jpg",
+      "title": "File:Douglas DC-4-1009 Korean National Airlines HL-108.jpg",
+      "dateLabel": "1953-10-20 (확정)",
+      "credit": "Bill Larkins / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1953년 10월 대한국민항공(KNA)의 더글러스 DC-4(HL-108) — 빌 라킨스 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 10월 30일, 여의도 비행장의 하늘에서 대한민국 첫 정기 여객기가 부산을 향해 떠올랐다."
+  },
+  {
+    "id": "world-tsar-bomba-1961",
+    "slug": "tsar-bomba-1961",
+    "mmdd": "10-30",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 10월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "차르 봄바 — 인류가 터뜨린 가장 큰 폭탄",
+    "one_liner": "1961년 10월 30일, 소련이 노바야젬랴 상공에서 50메가톤의 차르 봄바를 터뜨렸습니다.",
+    "location": {
+      "name": "러시아 노바야젬랴 미튜시하만",
+      "country": "소련",
+      "lat": 73.8072,
+      "lng": 54.9817
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -2.0,
+      "temp_min_c": -3.7,
+      "temp_max_c": -1.6,
+      "precip_mm": 3.5,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=73.8072&longitude=54.9817&start_date=1961-10-30&end_date=1961-10-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 10월 30일, 소련이 북극해 노바야젬랴 상공에서 수소폭탄 '차르 봄바'(AN602)를 공중 폭발시켰다. 위력은 TNT 50메가톤으로, 인류가 지금까지 터뜨린 무기 가운데 가장 강력했다. 폭발의 버섯구름은 고도 67km까지 올랐고, 충격파는 멀리 북유럽에서도 감지됐다.",
+      "weather_context": "ERA5 재분석에서 이날 러시아 노바야젬랴 미튜시하만 격자는 눈(WMO 71)에 최저 -3.7°C·최고 -1.6°C(일평균 -2.0°C)였고, 강수량 3.5mm, 최대 풍속 9.4km/h였습니다. 1961년 10월 30일, 북극권 노바야젬랴의 하늘에 인류 최대의 버섯구름이 솟았다.",
+      "significance": "인류 최대의 핵실험으로, 핵무기 개발 경쟁과 억제 논의의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tsar Bomba (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tsar_Bomba"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "soviet-union",
+      "1961",
+      "nuclear",
+      "tsar-bomba",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1961년 10월 30일, 북극권 노바야젬랴의 하늘에 인류 최대의 버섯구름이 솟았다."
+  },
+  {
+    "id": "world-mudros-armistice-1918",
+    "slug": "mudros-armistice-1918",
+    "mmdd": "10-30",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 10월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무드로스 휴전 — 오스만 제국이 총을 내리다",
+    "one_liner": "1918년 10월 30일, 리무스섬 무드로스항의 HMS 아가멤논함에서 오스만 제국의 휴전 협정이 조인됐습니다.",
+    "location": {
+      "name": "그리스 리무스섬 무드로스항",
+      "country": "그리스 왕국",
+      "lat": 39.87,
+      "lng": 25.27
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 18.3,
+      "temp_min_c": 16.6,
+      "temp_max_c": 20.0,
+      "precip_mm": 38.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1918_TMIN_2m.nc?var=tmin&latitude=39.8700&longitude=25.2700&time_start=1918-10-30T00:00:00Z&time_end=1918-10-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1918년 10월 30일, 에게해 리무스섬 무드로스항에 정박한 영국 전함 HMS 아가멤논에서 오스만 제국의 해군대신 라우프 오르바이와 영국의 콜소프 제독이 휴전 협정에 서명했다. 협정은 다음 날 정오부터 발효됐고, 중동 전선의 교전이 끝났다. 오스만 제국의 해체와 현대 중동의 국경을 여는 문이 열린 셈이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 그리스 리무스섬 무드로스항 격자는 최저 16.6°C·최고 20.0°C, 강수량 38.2mm의 강한 비 날씨로 재분석됩니다. 1918년 10월 30일, 에게해 무드로스항의 하늘 아래에서 오스만의 600년 제국이 막을 내렸다.",
+      "significance": "제1차 세계대전의 중동 전선을 끝내고 오스만 제국 해체의 출발점이 된 휴전이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Armistice of Mudros (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Armistice_of_Mudros"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "ottoman-empire",
+      "1918",
+      "wwi",
+      "mudros",
+      "armistice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1918년 10월 30일, 에게해 무드로스항의 하늘 아래에서 오스만의 600년 제국이 막을 내렸다."
+  }
+]

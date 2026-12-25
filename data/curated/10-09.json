@@ -1,0 +1,210 @@
+[
+  {
+    "id": "world-kepler-supernova-1604",
+    "slug": "kepler-supernova-1604",
+    "mmdd": "10-09",
+    "year": 1604,
+    "solar_year": 1604,
+    "display_date": "1604년 10월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "케플러의 초신성 — 밤하늘에 새 별이 나타나다",
+    "one_liner": "1604년 10월 9일, 뱀주인자리 하늘에 맨눈으로 보이는 새 별(SN 1604)이 처음 기록됐습니다.",
+    "location": {
+      "name": "체코 프라하 (케플러 관측지)",
+      "country": "보헤미아 왕국",
+      "lat": 50.09,
+      "lng": 14.42
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑은 밤하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1604년 10월 9일 프라하의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "The first recorded observation in Europe was by Lodovico delle Colombe in northern Italy on 9 October 1604.",
+      "hanja_seal": "星",
+      "source_name": "Wikipedia — Kepler's Supernova",
+      "source_url": "https://en.wikipedia.org/wiki/Kepler%27s_Supernova"
+    },
+    "editorial": {
+      "summary": "1604년 10월 9일, 이탈리아 북부에서 처음 기록된 새 별이 밤하늘에 나타났다. 천문학자 요하네스 케플러가 그해 10월 프라하에서 1년 가까이 추적 관측해 이름을 얻은 SN 1604는 은하수에서 맨눈으로 확인된 마지막 초신성이다. 밝기는 금성에 버금가 하늘을 한동안 새 별로 채웠다.",
+      "weather_context": "1604년 10월 9일, 뱀주인자리 밤하늘에 맨눈으로 보이는 새 별이 솟아났다.",
+      "significance": "은하수에서 맨눈으로 관측된 마지막 초신성으로, 근대 천문학의 중요한 기록이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kepler's Supernova (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kepler%27s_Supernova"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "europe",
+      "1604",
+      "astronomy",
+      "supernova",
+      "kepler"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1604년 10월 9일, 뱀주인자리 밤하늘에 맨눈으로 보이는 새 별이 솟아났다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-hurricane-milton-2024",
+    "slug": "hurricane-milton-2024",
+    "mmdd": "10-09",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 10월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 밀턴 — 플로리다를 다시 덮친 밤",
+    "one_liner": "2024년 10월 9일 밤, 허리케인 밀턴이 카테고리 3으로 플로리다 시에스타키에 상륙했습니다.",
+    "location": {
+      "name": "미국 플로리다주 시에스타키",
+      "country": "미국",
+      "lat": 27.27,
+      "lng": -82.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.1,
+      "temp_min_c": 23.4,
+      "temp_max_c": 25.9,
+      "precip_mm": 73.1,
+      "wind_kmh_max": 82.6,
+      "station_distance_km": 8.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.2700&longitude=-82.5500&start_date=2024-10-09&end_date=2024-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 10월 9일 밤, 허리케인 밀턴이 플로리다 서해안 시에스타키 부근에 상륙했다. 멕시코만에서 카테고리 5까지 커졌다가 조금 약해진 채 상륙했으나, 탬파 일대에 큰 비와 돌풍을 몰아왔다. 허리케인 헬렌이 플로리다를 강타한 지 2주 만에 찾아온 폭풍이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 시에스타키 격자는 폭우(WMO 65)에 최저 23.4°C·최고 25.9°C(일평균 24.1°C)였고, 강수량 73.1mm, 최대 풍속 82.6km/h였습니다. 2024년 10월 9일, 허리케인 밀턴이 플로리다 서해안의 밤하늘을 갈라놓았다.",
+      "significance": "헬렌에 이어 플로리다를 강타한 대형 허리케인으로, 2024년 대서양 허리케인 시즌의 강도를 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Milton (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Milton"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2024",
+      "hurricane",
+      "florida",
+      "milton"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Hurricane_Milton_Crossing_the_Gulf_of_Mexico_%28CIRA_2024-10-09%29.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Hurricane_Milton_Crossing_the_Gulf_of_Mexico_%28CIRA_2024-10-09%29.png/1280px-Hurricane_Milton_Crossing_the_Gulf_of_Mexico_%28CIRA_2024-10-09%29.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Milton_Crossing_the_Gulf_of_Mexico_(CIRA_2024-10-09).png",
+      "title": "File:Hurricane Milton Crossing the Gulf of Mexico (CIRA 2024-10-09).png",
+      "dateLabel": "2024-10-09 (확정)",
+      "credit": "GOES imagery: CSU/CIRA & NOAA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2024년 10월 9일 멕시코만을 가로질러 플로리다로 향하는 허리케인 밀턴 — 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2024년 10월 9일, 허리케인 밀턴이 플로리다 서해안의 밤하늘을 갈라놓았다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-che-guevara-executed-1967",
+    "slug": "che-guevara-executed-1967",
+    "mmdd": "10-09",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 10월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "체 게바라, 라 이게라에서 끝나다",
+    "one_liner": "1967년 10월 9일, 볼리비아 산골 마을 라 이게라에서 붙잡힌 체 게바라가 총살됐습니다.",
+    "location": {
+      "name": "볼리비아 라 이게라",
+      "country": "볼리비아",
+      "lat": -18.49,
+      "lng": -64.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.9,
+      "temp_min_c": 13.5,
+      "temp_max_c": 25.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.9,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.4900&longitude=-64.1100&start_date=1967-10-09&end_date=1967-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 10월 8일 볼리비아 정부군에 붙잡힌 에르네스토 '체' 게바라는 이튿날 라 이게라의 학교에서 총살됐다. 쿠바 혁명의 주요 인물이자 혁명 이론가였던 그는 볼리비아에서 게릴라 운동을 이끌다 목숨을 잃었다. 사망한 모습의 사진은 세계적으로 퍼지며 저항의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 볼리비아 라 이게라 격자는 흐림(WMO 3)에 최저 13.5°C·최고 25.2°C(일평균 17.9°C)였고, 강수량 0.0mm, 최대 풍속 21.9km/h였습니다. 1967년 10월 9일, 볼리비아 산골 학교의 하늘 아래에서 체 게바라의 생이 끝났다.",
+      "significance": "냉전 시대 라틴아메리카 혁명 운동의 상징적 인물의 죽음을 알린 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Che Guevara (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Che_Guevara"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "bolivia",
+      "1967",
+      "che-guevara",
+      "guerrilla",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1967년 10월 9일, 볼리비아 안데스 산골 학교의 하늘 아래에서 체 게바라의 생이 끝났다."
+  }
+]

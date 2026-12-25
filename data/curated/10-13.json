@@ -1,0 +1,238 @@
+[
+  {
+    "id": "kr-kdj-nobel-2000",
+    "slug": "kdj-nobel-2000",
+    "mmdd": "10-13",
+    "year": 2000,
+    "solar_year": 2000,
+    "display_date": "2000년 10월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김대중, 노벨 평화상에 뽑히다",
+    "one_liner": "2000년 10월 13일, 노르웨이 노벨위원회가 남북 화해와 인권에 힘써 온 김대중 대통령을 노벨 평화상 수상자로 발표했습니다.",
+    "location": {
+      "name": "노르웨이 오슬로 (노르웨이 노벨위원회)",
+      "country": "노르웨이",
+      "lat": 59.9139,
+      "lng": 10.7522
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 9.2,
+      "temp_min_c": 7.1,
+      "temp_max_c": 11.8,
+      "precip_mm": 2.4,
+      "wind_kmh_max": 6.6,
+      "station_distance_km": 6.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.9139&longitude=10.7522&start_date=2000-10-13&end_date=2000-10-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2000년 10월 13일, 노르웨이 노벨위원회는 한국의 김대중 대통령을 2000년 노벨 평화상 수상자로 발표했다. 한국과 동아시아의 민주주의·인권, 북한과의 평화와 화해를 위한 노력이 평가됐다. 한국인으로는 처음으로 노벨 평화상을 받은 김 대통령은 그해 6월 평양에서 열린 남북정상회담을 이끌었다.",
+      "weather_context": "ERA5 재분석에서 이날 노르웨이 오슬로 격자는 이슬비(WMO 53)에 최저 7.1°C·최고 11.8°C(일평균 9.2°C)였고, 강수량 2.4mm, 최대 풍속 6.6km/h였습니다. 2000년 10월 13일, 오슬로의 가을 하늘 아래에서 노르웨이 노벨위원회가 한국인 첫 평화상 수상자를 발표했다.",
+      "significance": "한국인 최초의 노벨 평화상 수상으로, 남북 화해와 민주주의 공로를 국제적으로 인정받은 사건이다.",
+      "sources": [
+        {
+          "title": "NobelPrize.org — The Nobel Peace Prize 2000 Press release",
+          "url": "https://www.nobelprize.org/prizes/peace/2000/press-release/"
+        },
+        {
+          "title": "위키백과 — 김대중 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%8C%80%EC%A4%91"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "2000",
+      "nobel",
+      "kim-dae-jung",
+      "peace"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kim_Dae-jung_%282001%29.tif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kim_Dae-jung_%282001%29.tif",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kim_Dae-jung_(2001).tif",
+      "title": "File:Kim Dae-jung (2001).tif",
+      "dateLabel": "2001-12-11 (확정)",
+      "credit": "EC - Audiovisual Service / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "김대중 대통령 — 2000년 노벨 평화상 수상자(2001년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2000년 10월 13일, 오슬로의 가을 하늘 아래에서 노벨위원회가 한국인 첫 평화상 수상자를 발표했다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-copiapo-rescue-2010",
+    "slug": "copiapo-rescue-2010",
+    "mmdd": "10-13",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 10월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "산호세 광산 33인 — 69일 만에 아타카마 사막으로",
+    "one_liner": "2010년 10월 13일, 칠레 아타카마 사막 700m 아래 갇혔던 광부 33명이 모두 지상으로 구조됐습니다.",
+    "location": {
+      "name": "칠레 코피아포 산호세 광산",
+      "country": "칠레",
+      "lat": -27.1586,
+      "lng": -70.4977
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 12.1,
+      "temp_min_c": 7.3,
+      "temp_max_c": 19.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.8,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.1586&longitude=-70.4977&start_date=2010-10-13&end_date=2010-10-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 8월 5일, 칠레 코피아포의 산호세 광산이 무너져 광부 33명이 지하 700m에 갇혔다. 17일 만에 생존이 확인된 뒤 지름 66cm의 구멍으로 물자와 소식이 오갔다. 10월 13일, 특수 제작된 캡슐로 광부들이 한 명씩 아타카마 사막 위로 인양됐고 마지막 광부는 밤 9시 56분에 구조됐다.",
+      "weather_context": "ERA5 재분석에서 이날 칠레 코피아포 산호세 광산 격자는 구름 조금(WMO 2)에 최저 7.3°C·최고 19.3°C(일평균 12.1°C)였고, 강수량 0.0mm, 최대 풍속 16.8km/h였습니다. 2010년 10월 13일, 아타카마 사막의 밤하늘 아래로 33명이 하나씩 구명 캡슐을 타고 얼굴을 내밀었다.",
+      "significance": "장기 매몰 구조의 대표 사례로 세계가 지켜본 69일간의 구조극이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2010 Copiapó mining accident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "chile",
+      "2010",
+      "mining",
+      "rescue",
+      "atacama"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mina_San_Jos%C3%A9_-_Mario_G%C3%B3mez_Rescue_-_Gobierno_de_Chile.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Mina_San_Jos%C3%A9_-_Mario_G%C3%B3mez_Rescue_-_Gobierno_de_Chile.jpg/1280px-Mina_San_Jos%C3%A9_-_Mario_G%C3%B3mez_Rescue_-_Gobierno_de_Chile.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mario_G%C3%B3mez_Rescue_-_Gobierno_de_Chile.jpg",
+      "title": "File:Mina San José - Mario Gómez Rescue - Gobierno de Chile.jpg",
+      "dateLabel": "2010-10-13 (확정)",
+      "credit": "Gobierno de Chile / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2010년 10월 13일 구명 캡슐에서 나와 칠레 국기를 흔드는 광부 마리오 고메스 — 칠레 정부 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2010년 10월 13일, 아타카마 사막의 밤하늘 아래로 33명이 하나씩 구명 캡슐을 타고 올라왔다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 9시 56분 (마지막 구조)"
+  },
+  {
+    "id": "world-fatima-miracle-sun-1917",
+    "slug": "fatima-miracle-sun-1917",
+    "mmdd": "10-13",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 10월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파티마의 태양 — 수만 명이 본 하늘의 기적",
+    "one_liner": "1917년 10월 13일, 포르투갈 파티마에 모인 수만 명이 하늘에서 태양이 움직이는 것을 보았다고 증언했습니다.",
+    "location": {
+      "name": "포르투갈 파티마 코바 다 이리아",
+      "country": "포르투갈",
+      "lat": 39.631,
+      "lng": -8.672
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.6,
+      "temp_min_c": 10.4,
+      "temp_max_c": 16.9,
+      "precip_mm": 2.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=39.6310&longitude=351.3280&time_start=1917-10-13T00:00:00Z&time_end=1917-10-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 10월 13일, 포르투갈 파티마의 코바 다 이리아에 수만 명이 모였다. 세 목동의 예언대로 이날 정오 무렵 하늘의 태양이 춤추듯 흔들리고 땅을 향해 다가오는 듯했다고 수많은 목격자들이 증언했다. 가톨릭 교회는 1930년 이 사건을 '믿을 만한 것'으로 선포했다.",
+      "weather_context": "20CRv3 재분석에서 이날 포르투갈 파티마 코바 다 이리아 격자는 최저 10.4°C·최고 16.9°C, 강수량 2.0mm의 비 날씨로 재분석됩니다. 1917년 10월 13일, 파티마 벌판의 하늘에서 태양이 흔들렸다고 수만 명이 증언했다.",
+      "significance": "근대 가톨릭의 대표적 기적 사건으로, 파티마 성지의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Miracle of the Sun (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Miracle_of_the_Sun"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "portugal",
+      "1917",
+      "fatima",
+      "sun",
+      "religion"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/People_looking_miracle_sun.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/People_looking_miracle_sun.jpg/1280px-People_looking_miracle_sun.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:People_looking_miracle_sun.jpg",
+      "title": "File:People looking miracle sun.jpg",
+      "dateLabel": "1917-10-13 (확정)",
+      "credit": "Judah Bento Ruah / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 10월 13일 파티마에서 하늘을 올려다보는 군중 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 10월 13일, 파티마 벌판의 하늘에서 태양이 흔들렸다고 수만 명이 증언했다.",
+    "time_of_day": "afternoon"
+  }
+]
