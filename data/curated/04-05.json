@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-naksansa-fire-2005",
+    "slug": "naksansa-fire-2005",
+    "mmdd": "04-05",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 4월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "낙산사 전소 — 양양 산불이 삼킨 1,300년 고찰",
+    "one_liner": "2005년 4월 5일, 양양 산불이 강풍을 타고 낙산사로 번져 보물 동종과 원통보전 등이 불에 탔습니다.",
+    "location": {
+      "name": "대한민국 강원도 양양군 낙산사",
+      "country": "대한민국",
+      "lat": 38.125,
+      "lng": 128.625
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 14.0,
+      "temp_min_c": 7.8,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 36.6,
+      "station_distance_km": 6.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.1250&longitude=128.6250&start_date=2005-04-05&end_date=2005-04-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 4월 4일 밤 양양군에서 시작된 산불이 이튿날 새벽 낙산사로 번졌다. 보물 낙산사 동종, 원통보전, 대웅전 등이 사라졌고 산림 973ha와 주택이 불에 탔다. 이재민 800명 이상이 발생했고 불은 4월 6일 꺼졌다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 강원도 양양군 낙산사 격자는 구름 조금(WMO 1)에 최저 7.8°C·최고 20.5°C(일평균 14.0°C)였고, 강수량 0.0mm, 최대 풍속 36.6km/h였습니다. 2005년 4월 5일 새벽, 양양의 강풍을 타고 낙산사 지붕 위로 불길이 넘어왔다.",
+      "significance": "신라 시대부터 이어져 온 문화유산이 산불로 소실되며, 건조 시기 산불의 위험과 문화재 방재의 필요성이 드러났다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2005년 양양 산불 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2005%EB%85%84_%EC%96%91%EC%96%91_%EC%82%B0%EB%B6%88"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wildfire",
+      "2005",
+      "naksansa",
+      "yangyang",
+      "heritage"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Korea-Naksansa_2215-07_grounds.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Naksansa_2215-07_grounds.JPG/1280px-Korea-Naksansa_2215-07_grounds.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Korea-Naksansa_2215-07_grounds.JPG",
+      "title": "File:Korea-Naksansa 2215-07 grounds.JPG",
+      "dateLabel": "2007-10-09 (확정)",
+      "credit": "Steve46814 / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2005년 산불로 전소된 뒤 복원된 낙산사 경내 (2007년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 4월 5일, 봄철 강풍을 탄 불길이 동해안의 절집 낙산사를 삼키고 1,300년의 시간을 재로 만들었다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-battle-on-the-ice-1242",
+    "slug": "battle-on-the-ice-1242",
+    "mmdd": "04-05",
+    "year": 1242,
+    "solar_year": 1242,
+    "display_date": "1242년 4월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "얼음 위의 전투 — 페이푸스 호 얼음판의 결전",
+    "one_liner": "1242년 4월 5일, 알렉산드르 넵스키의 노브고로드군이 페이푸스 호의 얼어붙은 호수 위에서 리보니아 기사단을 무찔렀습니다.",
+    "location": {
+      "name": "에스토니아·러시아 국경 페이푸스 호",
+      "country": "에스토니아",
+      "lat": 58.68,
+      "lng": 27.49
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "얼어붙은 호수",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "13세기 연대기 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The Battle on the Ice ... took place on 5 April 1242. It was fought on the frozen Lake Peipus when the united forces of the Republic of Novgorod and Vladimir-Suzdal, led by Prince Alexander Nevsky, emerged victorious against the forces of the Livonian Order and Bishopric of Dorpat.",
+      "hanja_seal": "氷",
+      "source_name": "역사 기록 (Wikipedia — Battle on the Ice)",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice"
+    },
+    "editorial": {
+      "summary": "1242년 4월 5일, 알렉산드르 넵스키가 이끄는 노브고로드 연합군이 페이푸스 호(초드호)의 얼어붙은 호수 위에서 리보니아 기사단과 도르파트 주교령의 군대를 격파했다. 여러 연대기는 무거운 갑옷을 입은 기사들이 봄 얼음 위에서 미끄러졌다고 전한다.",
+      "weather_context": "1242년 4월 5일, 녹기 시작한 두꺼운 호수 얼음 위에서 기사단의 철갑 대열이 무너졌다.",
+      "significance": "북방 십자군의 동진을 막아낸 전투로, 러시아 역사에서 넵스키의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle on the Ice (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "battle",
+      "1242",
+      "peipus",
+      "novgorod",
+      "ice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1242년 4월 5일, 승부는 겨울을 버텨 낸 페이푸스 호의 얼음 위에서 갈렸다."
+  },
+  {
+    "id": "world-tupelo-tornado-1936",
+    "slug": "tupelo-tornado-1936",
+    "mmdd": "04-05",
+    "year": 1936,
+    "solar_year": 1936,
+    "display_date": "1936년 4월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1936 터펄로 토네이도 — 미시시피를 덮친 F5",
+    "one_liner": "1936년 4월 5일 저녁, F5 토네이도가 미시시피주 터펄로를 강타해 233명이 숨지고 도시 절반이 파괴됐습니다.",
+    "location": {
+      "name": "미국 미시시피주 터펄로",
+      "country": "미국",
+      "lat": 34.2576,
+      "lng": -88.7034
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 17.1,
+      "temp_min_c": 12.4,
+      "temp_max_c": 21.9,
+      "precip_mm": 28.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1936_TMIN_2m.nc?var=tmin&latitude=34.2576&longitude=271.2966&time_start=1936-04-05T00:00:00Z&time_end=1936-04-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1936년 4월 5일 저녁, F5 토네이도가 미시시피주 터펄로를 덮쳤다. 도시의 수백 채 건물이 무너져 233명이 숨지고 1,000명 넘게 다쳤다. 같은 폭풍계가 이튿날 조지아주 게인스빌도 강타했고, 이틀간 이어진 대발생으로 모두 454명이 목숨을 잃었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 미시시피주 터펄로 격자는 최저 12.4°C·최고 21.9°C, 강수량 28.9mm의 강한 비 날씨로 재분석됩니다. 1936년 4월 5일 저녁, 한낮처럼 어두워진 터펄로의 하늘에서 F5 회오리가 내려앉았다.",
+      "significance": "미국 남부 역사상 최악의 토네이도 재해 중 하나로, 20세기 전반의 기상 관측과 경보 체계가 얼마나 취약했는지 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1936 Tupelo–Gainesville tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1936_Tupelo%E2%80%93Gainesville_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "tornado",
+      "1936",
+      "tupelo",
+      "mississippi",
+      "f5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/1936_Tupelo_tornado_Aerial_Photo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/1936_Tupelo_tornado_Aerial_Photo.jpg/1280px-1936_Tupelo_tornado_Aerial_Photo.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1936_Tupelo_tornado_Aerial_Photo.jpg",
+      "title": "File:1936 Tupelo tornado Aerial Photo.jpg",
+      "dateLabel": "1936-04-07 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1936년 4월 7일, 토네이도가 휩쓸고 간 터펄로의 항공 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1936년 4월 5일, 부활절이었던 날의 저녁 하늘에서 내려온 회오리가 터펄로를 반쯤 지워 버렸다.",
+    "time_of_day": "dusk"
+  }
+]

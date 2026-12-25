@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-super-outbreak-1974",
+    "slug": "super-outbreak-1974",
+    "mmdd": "04-03",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 4월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1974 슈퍼 대발생 — 하루 반나절에 148개 토네이도",
+    "one_liner": "1974년 4월 3일부터 이틀간 미국 중서부와 남부에 148개의 토네이도가 휩쓸어 315명 이상이 숨졌습니다.",
+    "location": {
+      "name": "미국 오하이오주 제니아",
+      "country": "미국",
+      "lat": 39.685,
+      "lng": -83.93
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 15.6,
+      "temp_min_c": 10.8,
+      "temp_max_c": 19.3,
+      "precip_mm": 2.7,
+      "wind_kmh_max": 32.9,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6850&longitude=-83.9300&start_date=1974-04-03&end_date=1974-04-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 4월 3일 오후부터 4일까지 미국 13개 주와 캐나다 온타리오에 148개의 토네이도가 발생했다. 오하이오주 제니아를 비롯한 여러 도시가 F5 토네이도에 직격당했고 315명 이상이 숨지고 수천 명이 다쳤다. 당시 기록된 가장 격렬한 토네이도 대발생이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 제니아 격자는 이슬비(WMO 53)에 최저 10.8°C·최고 19.3°C(일평균 15.6°C)였고, 강수량 2.7mm, 최대 풍속 32.9km/h였습니다. 1974년 4월 3일 오후, 오하이오주 제니아의 하늘에서 F5 토네이도가 내려와 시내를 갈아엎었다.",
+      "significance": "하루에 30개의 폭력적(F4·F5) 토네이도가 발생한 역대급 대발생으로, 미국의 토네이도 경보 체계를 다시 설계하는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1974 Super Outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1974_Super_Outbreak"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "1974",
+      "xenia",
+      "ohio",
+      "super-outbreak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/A_tornado_funnel_is_shown_moving_through_Xenia.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/A_tornado_funnel_is_shown_moving_through_Xenia.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A_tornado_funnel_is_shown_moving_through_Xenia.jpg",
+      "title": "File:A tornado funnel is shown moving through Xenia.jpg",
+      "dateLabel": "1974-04-03 (확정)",
+      "credit": "Fred Stewart, Xenia Hospital / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1974년 4월 3일, 오하이오주 제니아를 덮친 F5 토네이도의 깔때기",
+      "verified": true
+    },
+    "whyThisDaySky": "1974년 4월 3일, 거대한 저기압이 불러들인 회오리들이 미국 13개 주를 휩쓸며 하늘 아래 도시들을 지워 버렸다."
+  },
+  {
+    "id": "world-everest-overflight-1933",
+    "slug": "everest-overflight-1933",
+    "mmdd": "04-03",
+    "year": 1933,
+    "solar_year": 1933,
+    "display_date": "1933년 4월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에베레스트 상공 첫 비행 — 8,848m의 하늘을 넘다",
+    "one_liner": "1933년 4월 3일, 영국 원정대의 웨스트랜드 복엽기가 세계 최초로 에베레스트 정상 위를 날았습니다.",
+    "location": {
+      "name": "네팔·중국 국경 에베레스트산",
+      "country": "네팔",
+      "lat": 27.988,
+      "lng": 86.925
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 3.6,
+      "temp_min_c": -0.8,
+      "temp_max_c": 8.1,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=27.9880&longitude=86.9250&time_start=1933-04-03T00:00:00Z&time_end=1933-04-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1933년 4월 3일, 클라이즈데일 경과 데이비드 매킨타이어가 조종한 웨스트랜드 복엽기 두 대가 에베레스트 상공을 비행했다. 산소 부족과 난류 속에서도 정상 위를 넘어 처음으로 촬영에 성공했고, 이 비행은 히말라야 항공과 지도 제작에 새 장을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 네팔·중국 국경 에베레스트산 격자는 최저 -0.8°C·최고 8.1°C, 강수량 0.4mm의 쌀쌀함 날씨로 재분석됩니다. 1933년 4월 3일, 8,848m의 에베레스트 정상 바로 위로 복엽기 두 대가 처음 날아올랐다.",
+      "significance": "세계 최고봉 상공을 처음 개척한 비행으로, 고고도 항공과 히말라야 탐험의 가능성을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Houston–Mount Everest flight expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Houston%E2%80%93Mount_Everest_flight_expedition"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "everest",
+      "1933",
+      "aviation",
+      "himalaya",
+      "flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/WPV3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/WPV3.jpg/1280px-WPV3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:WPV3.jpg",
+      "title": "File:WPV3.jpg",
+      "dateLabel": "1933년",
+      "credit": "TRSL / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1933년 에베레스트 상공 비행에 나선 웨스트랜드 PV-3 복엽기",
+      "verified": true
+    },
+    "whyThisDaySky": "1933년 4월 3일, 사람이 처음으로 에베레스트의 하늘을 비행기로 가르며 세계의 지붕을 위에서 내려다봤다."
+  },
+  {
+    "id": "world-pony-express-1860",
+    "slug": "pony-express-1860",
+    "mmdd": "04-03",
+    "year": 1860,
+    "solar_year": 1860,
+    "display_date": "1860년 4월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포니 익스프레스 출발 — 말을 갈아타며 대륙을 가르다",
+    "one_liner": "1860년 4월 3일, 미국 미주리주 세인트조지프를 떠난 포니 익스프레스가 10일 만에 캘리포니아까지 우편을 전달했습니다.",
+    "location": {
+      "name": "미국 미주리주 세인트조지프",
+      "country": "미국",
+      "lat": 39.767,
+      "lng": -94.847
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.7,
+      "temp_min_c": -5.5,
+      "temp_max_c": 8.8,
+      "precip_mm": 9.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 14.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 14.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1860_TMIN_2m.nc?var=tmin&latitude=39.7670&longitude=265.1530&time_start=1860-04-03T00:00:00Z&time_end=1860-04-03T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1860년 4월 3일, 포니 익스프레스의 첫 기수가 미주리주 세인트조지프를 출발했다. 말을 갈아타며 낮과 밤을 이어 달려 4월 13일 새크라멘토에 우편을 전달했다. 남북전쟁이 다가오며 서부와 동부를 잇던 이 우편 사업은 1861년 10월까지 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 미주리주 세인트조지프 격자는 최저 -5.5°C·최고 8.8°C, 강수량 9.2mm의 비 날씨로 재분석됩니다. 1860년 4월 3일, 미주리강가의 아침 하늘 아래 포니 익스프레스의 첫 기수가 말을 박차고 나갔다.",
+      "significance": "전신이 대륙을 잇기 전, 대륙횡단 우편의 가능성을 증명해 미국 서부 개척과 통신의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pony Express (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pony_Express"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "pony-express",
+      "1860",
+      "usa",
+      "mail",
+      "west"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/First_Westbound_Pony_Express_Apr3_1860.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/First_Westbound_Pony_Express_Apr3_1860.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_Westbound_Pony_Express_Apr3_1860.jpg",
+      "title": "File:First Westbound Pony Express Apr3 1860.jpg",
+      "dateLabel": "1860-04-03 (확정)",
+      "credit": "Pony Express / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1860년 4월 3일 날인된 포니 익스프레스 첫 서행 우편 봉투",
+      "verified": true
+    },
+    "whyThisDaySky": "1860년 4월 3일, 대륙을 가로지르는 3,100km의 우편 길에서 말발굽이 처음 울렸다.",
+    "time_of_day": "morning"
+  }
+]

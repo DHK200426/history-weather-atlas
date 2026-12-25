@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-gagarin-1961",
+    "slug": "gagarin-vostok-1-1961",
+    "mmdd": "04-12",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 4월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "가가린의 보스토크 1호 — 인류 첫 우주 비행",
+    "one_liner": "1961년 4월 12일, 소련의 유리 가가린이 보스토크 1호를 타고 지구 궤도를 한 바퀴 돌며 인류 최초의 우주인이 됐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.0,
+      "temp_min_c": 4.3,
+      "temp_max_c": 17.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1961-04-12&end_date=1961-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 4월 12일, 유리 가가린을 태운 보스토크 1호가 바이코누르 우주기지에서 발사됐다. 108분 동안 지구를 한 바퀴 돌고 카자흐스탄 초원에 착륙했으며, 가가린은 인류 최초로 우주를 비행한 사람이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 4.3°C·최고 17.8°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 18.4km/h였습니다. 1961년 4월 12일 아침, 바이코누르의 하늘을 뚫고 가가린의 보스토크 1호가 올랐다.",
+      "significance": "최초의 유인 우주 비행으로, 미소 간 우주 경쟁과 우주 시대를 본격적으로 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vostok 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vostok_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "gagarin",
+      "1961",
+      "vostok",
+      "space",
+      "soviet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Yuri_Gagarin_%281961%29_-_Restoration.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Yuri_Gagarin_%281961%29_-_Restoration.jpg/1280px-Yuri_Gagarin_%281961%29_-_Restoration.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961)_-_Restoration.jpg",
+      "title": "File:Yuri Gagarin (1961) - Restoration.jpg",
+      "dateLabel": "1961년",
+      "credit": "Arto Jousi / /Suomen valokuvataiteen museo / Alma Media / Uuden Suomen kokoelma; Restored by Adam Cuerden / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년, 유리 가가린",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 4월 12일, '지구는 푸르다'고 외친 가가린이 인류 최초로 우주에서 지구를 내려다봤다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 9시 7분 (모스크바 시간)"
+  },
+  {
+    "id": "world-sts-1-1981",
+    "slug": "sts-1-1981",
+    "mmdd": "04-12",
+    "year": 1981,
+    "solar_year": 1981,
+    "display_date": "1981년 4월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-1 — 우주왕복선 컬럼비아호의 첫 비행",
+    "one_liner": "1981년 4월 12일, 우주왕복선 컬럼비아호가 STS-1 임무로 발사돼 궤도에 오른 첫 재사용 우주선이 됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.5,
+      "temp_min_c": 20.8,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.8,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1981-04-12&end_date=1981-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1981년 4월 12일, 우주왕복선 컬럼비아호가 존 영과 로버트 크리펜을 태우고 케네디 우주센터에서 발사됐다. 54시간 반 동안 지구를 37바퀴 돌고 4월 14일 에드워즈 공군기지에 착륙했다. 1975년 이후 미국의 첫 유인 우주 비행이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 20.8°C·최고 25.1°C(일평균 22.5°C)였고, 강수량 0.0mm, 최대 풍속 18.8km/h였습니다. 1981년 4월 12일, 가가린의 우주 비행 20주년이 되는 날, 컬럼비아호가 케네디 우주센터의 하늘을 가르며 올랐다.",
+      "significance": "재사용 우주선 시대를 연 첫 비행으로, 이후 30년간 우주왕복선 운용의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sts-1",
+      "1981",
+      "columbia",
+      "shuttle",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Space_Shuttle_Columbia_launching.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/1280px-Space_Shuttle_Columbia_launching.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+      "title": "File:Space Shuttle Columbia launching.jpg",
+      "dateLabel": "1981-04-12 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1981년 4월 12일, STS-1로 발사되는 컬럼비아호",
+      "verified": true
+    },
+    "whyThisDaySky": "1981년 4월 12일, 20년 전 가가린이 날아오른 같은 날, 컬럼비아호가 우주왕복선의 첫 궤도 비행을 시작했다."
+  },
+  {
+    "id": "world-mount-washington-gust-1934",
+    "slug": "mount-washington-gust-1934",
+    "mmdd": "04-12",
+    "year": 1934,
+    "solar_year": 1934,
+    "display_date": "1934년 4월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시속 372km — 마운트워싱턴이 기록한 최강의 바람",
+    "one_liner": "1934년 4월 12일 오후, 뉴햄프셔 마운트워싱턴 정상에서 시속 231마일(372km/h)의 돌풍이 관측됐습니다.",
+    "location": {
+      "name": "미국 뉴햄프셔주 마운트워싱턴",
+      "country": "미국",
+      "lat": 44.2705,
+      "lng": -71.3033
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 1.8,
+      "temp_min_c": 0.5,
+      "temp_max_c": 3.1,
+      "precip_mm": 32.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1934_TMIN_2m.nc?var=tmin&latitude=44.2705&longitude=288.6967&time_start=1934-04-12T00:00:00Z&time_end=1934-04-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1934년 4월 12일 오후, 뉴햄프셔주 마운트워싱턴 산맥 관측소의 기상관측원들이 시속 231마일, 약 372km/h의 돌풍을 기록했다. 이는 1996년까지 세계 최고 풍속 기록이었고, 토네이도나 열대저기압과 무관한 바람으로는 여전히 최고 기록이다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴햄프셔주 마운트워싱턴 격자는 최저 0.5°C·최고 3.1°C, 강수량 32.2mm의 강한 비 날씨로 재분석됩니다. 1934년 4월 12일 오후, 마운트워싱턴 정상에 세워 둔 관측 기구가 시속 372km의 돌풍을 받아 흔들렸다.",
+      "significance": "극한 기상 관측의 대표 기록으로, 산악 기상과 구조물 설계 기준에 오랫동안 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Washington (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Washington"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "wind",
+      "1934",
+      "mount-washington",
+      "weather-record",
+      "new-hampshire"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Observatory_at_the_Top_of_Mount_Washington.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Observatory_at_the_Top_of_Mount_Washington.jpg/1280px-Observatory_at_the_Top_of_Mount_Washington.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Observatory_at_the_Top_of_Mount_Washington.jpg",
+      "title": "File:Observatory at the Top of Mount Washington.jpg",
+      "dateLabel": "2016-08-27 (확정)",
+      "credit": "Rizka / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "마운트워싱턴 정상의 기상 관측소 (2016년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1934년 4월 12일, 마운트워싱턴 정상에서 시속 372km의 바람이 측정되며 지구의 하늘이 얼마나 거센지 증명됐다.",
+    "time_of_day": "afternoon"
+  }
+]

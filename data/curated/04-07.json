@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-vesuvius-1906",
+    "slug": "vesuvius-1906",
+    "mmdd": "04-07",
+    "year": 1906,
+    "solar_year": 1906,
+    "display_date": "1906년 4월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베수비오 1906년 분화 — 나폴리를 덮친 용암",
+    "one_liner": "1906년 4월 5일 시작된 베수비오 산 분화가 7일 절정에 달해 나폴리와 주변 마을을 덮치고 100명 넘게 숨졌습니다.",
+    "location": {
+      "name": "이탈리아 나폴리 (베수비오산)",
+      "country": "이탈리아",
+      "lat": 40.821,
+      "lng": 14.426
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.4,
+      "temp_min_c": 4.8,
+      "temp_max_c": 12.1,
+      "precip_mm": 3.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1906_TMIN_2m.nc?var=tmin&latitude=40.8210&longitude=14.4260&time_start=1906-04-07T00:00:00Z&time_end=1906-04-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1906년 4월 5일 시작된 베수비오 산의 분화는 4월 7일 절정에 달했다. 검은 재와 화산탄이 나폴리와 주변 마을을 덮쳤고 100명 넘게 숨졌다. 이때 베수비오는 역사상 기록된 것 가운데 가장 많은 양의 용암을 뿜어냈다.",
+      "weather_context": "20CRv3 재분석에서 이날 이탈리아 나폴리 격자는 최저 4.8°C·최고 12.1°C, 강수량 3.7mm의 비 날씨로 재분석됩니다. 1906년 4월 7일, 베수비오의 검은 연기가 나폴리의 하늘을 덮고 재가 도시에 쏟아졌다.",
+      "significance": "근대 도시 나폴리를 직접 덮친 대분화로, 이탈리아의 화산 관측과 위기 대응 체계를 바꾸는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Vesuvius (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "volcano",
+      "1906",
+      "vesuvius",
+      "naples",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Vesuvius_eruption_1906.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Vesuvius_eruption_1906.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vesuvius_eruption_1906.jpg",
+      "title": "File:Vesuvius eruption 1906.jpg",
+      "dateLabel": "1906-04-05 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1906년 4월 5일 분화를 그린 나폴리 그림엽서 (당대 기록)",
+      "verified": true
+    },
+    "whyThisDaySky": "1906년 4월 7일, 베수비오의 재구름이 나폴리만의 하늘을 삼키며 근대 도시를 검게 물들였다."
+  },
+  {
+    "id": "world-yamato-1945",
+    "slug": "yamato-sinking-1945",
+    "mmdd": "04-07",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 4월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "야마토 침몰 — 전함 시대의 끝",
+    "one_liner": "1945년 4월 7일, 일본의 최대 전함 야마토가 규슈 서쪽 바다에서 미 항모기들의 공습을 받고 침몰해 3,000명 넘게 숨졌습니다.",
+    "location": {
+      "name": "동중국해 (일본 규슈 서쪽)",
+      "country": "일본",
+      "lat": 30.37,
+      "lng": 128.07
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 13.7,
+      "temp_min_c": 12.6,
+      "temp_max_c": 14.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.4,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.3700&longitude=128.0700&start_date=1945-04-07&end_date=1945-04-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 4월 7일, 일본 해군의 초대형 전함 야마토는 오키나와를 지원하려다 규슈 서쪽 동중국해에서 미국 항공모함 함재기의 연속 공습을 받았다. 어뢰와 폭탄을 맞고 폭발하며 침몰했고, 승조원 3,000명 이상이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 동중국해 격자는 흐림(WMO 3)에 최저 12.6°C·최고 14.9°C(일평균 13.7°C)였고, 강수량 0.0mm, 최대 풍속 19.4km/h였습니다. 1945년 4월 7일 오후, 규슈 서쪽 바다의 하늘은 야마토를 덮친 함재기들로 가득 찼다.",
+      "significance": "세계 최대의 전함이 항공기 앞에서 무력함을 드러내며, 전함 시대의 막을 내린 사건이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Japanese battleship Yamato (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "yamato",
+      "1945",
+      "battleship",
+      "ww2",
+      "pacific"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Explosion_of_the_Japanese_battleship_Yamato_on_7_April_1945_%2880-G-413914%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Explosion_of_the_Japanese_battleship_Yamato_on_7_April_1945_%2880-G-413914%29.jpg/1280px-Explosion_of_the_Japanese_battleship_Yamato_on_7_April_1945_%2880-G-413914%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Explosion_of_the_Japanese_battleship_Yamato_on_7_April_1945_(80-G-413914).jpg",
+      "title": "File:Explosion of the Japanese battleship Yamato on 7 April 1945 (80-G-413914).jpg",
+      "dateLabel": "1945-04-07 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 4월 7일, 공습을 받고 폭발하는 전함 야마토",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 4월 7일, 동중국해의 하늘에서 쏟아진 폭탄과 어뢰가 세계 최대의 전함을 삼켰다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-mars-odyssey-2001",
+    "slug": "mars-odyssey-2001",
+    "mmdd": "04-07",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 4월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2001 마스 오디세이 — 붉은 행성의 장기 관측자",
+    "one_liner": "2001년 4월 7일, NASA의 2001 마스 오디세이 탐사선이 발사돼 20년 넘게 화성을 돌며 물과 얼음의 흔적을 찾았습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.392,
+      "lng": -80.608
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.8,
+      "temp_min_c": 19.4,
+      "temp_max_c": 24.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.0,
+      "station_distance_km": 9.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=2001-04-07&end_date=2001-04-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 4월 7일, NASA의 2001 마스 오디세이 궤도선이 케이프커내버럴에서 델타 II 로켓으로 발사됐다. 그해 10월 화성 궤도에 들어가 이듬해부터 본격 관측을 시작했고, 물과 얼음의 흔적을 찾아내 지금까지도 화성에서 가장 오래 활동한 궤도선으로 남아 있다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 19.4°C·최고 24.0°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 17.0km/h였습니다. 2001년 4월 7일, 케이프커내버럴의 아침 하늘로 화성을 향한 오디세이호가 올랐다.",
+      "significance": "화성에 물과 얼음이 존재한다는 증거를 제시한 장수 궤도선으로, 이후 화성 탐사의 기반을 만들었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2001 Mars Odyssey (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "mars",
+      "2001",
+      "nasa",
+      "odyssey",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/2001_Mars_Odyssey_being_encapsulated_in_Delta_II_rocket_fairing_%28KSC-01PP-0699%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/2001_Mars_Odyssey_being_encapsulated_in_Delta_II_rocket_fairing_%28KSC-01PP-0699%29.jpg/1280px-2001_Mars_Odyssey_being_encapsulated_in_Delta_II_rocket_fairing_%28KSC-01PP-0699%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2001_Mars_Odyssey_being_encapsulated_in_Delta_II_rocket_fairing_(KSC-01PP-0699).jpg",
+      "title": "File:2001 Mars Odyssey being encapsulated in Delta II rocket fairing (KSC-01PP-0699).jpg",
+      "dateLabel": "2001-04 (확정)",
+      "credit": "NASA/KSC / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2001년 4월, 델타 II 로켓 발사체에 실리는 2001 마스 오디세이",
+      "verified": true
+    },
+    "whyThisDaySky": "2001년 4월 7일, 오디세이호가 지구의 하늘을 떠나 붉은 행성의 물을 찾는 긴 관측을 시작했다."
+  }
+]

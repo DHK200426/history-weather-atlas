@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-solar-eclipse-2005-04-08",
+    "slug": "solar-eclipse-2005-04-08",
+    "mmdd": "04-08",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2005년 4월 8일 혼성 일식 — 바다 위로 지나간 그림자",
+    "one_liner": "2005년 4월 8일, 금환일식과 개기일식이 오가는 혼성 일식이 남태평양을 가로질러 남아메리카 북서부에서 관측됐습니다.",
+    "location": {
+      "name": "남태평양 (개기일식대)",
+      "country": "태평양",
+      "lat": -25.0,
+      "lng": -121.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 24.1,
+      "temp_min_c": 22.8,
+      "temp_max_c": 24.7,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 31.7,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25.0000&longitude=-121.0000&start_date=2005-04-08&end_date=2005-04-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 4월 8일, 달의 그림자가 남태평양에서 남아메리카 북서부로 지나가는 혼성 일식이 일어났다. 개기일식은 바다 위에서만 보였지만, 코스타리카 남부와 파나마·콜롬비아·베네수엘라 일부에서는 금환일식이 관측됐다.",
+      "weather_context": "ERA5 재분석에서 이날 남태평양 격자는 이슬비(WMO 51)에 최저 22.8°C·최고 24.7°C(일평균 24.1°C)였고, 강수량 1.1mm, 최대 풍속 31.7km/h였습니다. 2005년 4월 8일, 남태평양의 하늘에서 달이 해를 완전히 가려 대낮이 어스름한 밤처럼 변했다.",
+      "significance": "개기와 금환을 오가는 드문 혼성 일식으로, 태양 코로나와 달의 지형 연구에 귀중한 관측 기회가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of April 8, 2005 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2005"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "solar-eclipse",
+      "2005",
+      "hybrid",
+      "costa-rica",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Solar_eclipse_%28105132783%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Solar_eclipse_%28105132783%29.jpg/1280px-Solar_eclipse_%28105132783%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_(105132783).jpg",
+      "title": "File:Solar eclipse (105132783).jpg",
+      "dateLabel": "2005-04-08 (확정)",
+      "credit": "Greg Hewgill from Christchurch, New Zealand / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2005년 4월 8일 일식 당시의 태양",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 4월 8일, 태양의 가운데가 가려진 채 고리가 남는 드문 일식이 지구의 하늘을 가로질렀다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-sts-110-2002",
+    "slug": "sts-110-2002",
+    "mmdd": "04-08",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-110 — 아틀란티스호, 우주정거장의 척추를 싣다",
+    "one_liner": "2002년 4월 8일, 아틀란티스호가 발사돼 국제우주정거장의 뼈대가 될 S0 트러스 구조물을 설치했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.9,
+      "temp_min_c": 20.5,
+      "temp_max_c": 23.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 31.1,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=2002-04-08&end_date=2002-04-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 4월 8일, 우주왕복선 아틀란티스호가 STS-110 임무로 케네디 우주센터에서 발사됐다. 승무원들은 국제우주정거장에 S0 트러스 구간을 설치하고 캐나다의 이동식 우주정거장 로봇팔을 처음으로 정거장에 붙였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 20.5°C·최고 23.1°C(일평균 21.9°C)였고, 강수량 0.0mm, 최대 풍속 31.1km/h였습니다. 2002년 4월 8일, 케네디 우주센터의 하늘로 아틀란티스호가 우주정거장의 뼈대를 싣고 올랐다.",
+      "significance": "국제우주정거장의 거대한 트러스 구조를 세우는 첫 단계로, 이후 정거장 확장의 기초가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-110 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-110"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sts-110",
+      "2002",
+      "atlantis",
+      "iss",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/STS-110_Launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/STS-110_Launch.jpg/1280px-STS-110_Launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-110_Launch.jpg",
+      "title": "File:STS-110 Launch.jpg",
+      "dateLabel": "2002-04-08 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2002년 4월 8일, STS-110 임무로 발사되는 아틀란티스호",
+      "verified": true
+    },
+    "whyThisDaySky": "2002년 4월 8일, 아틀란티스호가 플로리다의 하늘을 가르며 우주정거장의 긴 척추를 궤도로 날라 올렸다."
+  },
+  {
+    "id": "world-entente-cordiale-1904",
+    "slug": "entente-cordiale-1904",
+    "mmdd": "04-08",
+    "year": 1904,
+    "solar_year": 1904,
+    "display_date": "1904년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "앙탕트 코르디알 — 영·프, 백년의 적에서 동맹으로",
+    "one_liner": "1904년 4월 8일, 영국과 프랑스가 식민지 분쟁을 정리하는 협약에 서명하며 '우호 협상'의 길을 열었습니다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.507,
+      "lng": -0.128
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 9.2,
+      "temp_min_c": 4.4,
+      "temp_max_c": 14.0,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1904_TMIN_2m.nc?var=tmin&latitude=51.5070&longitude=0.0000&time_start=1904-04-08T00:00:00Z&time_end=1904-04-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1904년 4월 8일, 영국과 프랑스는 이집트·모로코·뉴펀들랜드·서아프리카 등 식민지 이해가 얽힌 문제를 정리하는 일련의 협약에 서명했다. 두 나라는 수백 년의 경쟁 관계를 접고 우호 관계로 돌아섰고, 이는 훗날 삼국협상의 토대가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 격자는 최저 4.4°C·최고 14.0°C, 강수량 1.8mm의 비 날씨로 재분석됩니다. 1904년 4월 8일, 런던의 봄 하늘 아래에서 영국과 프랑스 대표가 오랜 경쟁을 접는 문서에 서명했다.",
+      "significance": "유럽 열강의 세력 구도가 바뀌는 전환점으로, 1차 세계대전의 동맹 구도를 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Entente Cordiale (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Entente_Cordiale"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "entente",
+      "1904",
+      "britain",
+      "france",
+      "diplomacy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Entente_Cordiale_dancing.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Entente_Cordiale_dancing.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Entente_Cordiale_dancing.png",
+      "title": "File:Entente Cordiale dancing.png",
+      "dateLabel": "1903년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1903년, 영·프 화해를 풍자한 프랑스의 풍자화",
+      "verified": true
+    },
+    "whyThisDaySky": "1904년 4월 8일, 런던에서 서명된 한 문서가 영국과 프랑스의 백년 경쟁을 마감했다."
+  }
+]

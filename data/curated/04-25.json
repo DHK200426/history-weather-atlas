@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-professors-declaration-1960",
+    "slug": "professors-declaration-1960",
+    "mmdd": "04-25",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "4·25 교수단 시위 — 대학이 광장으로 나오다",
+    "one_liner": "1960년 4월 25일, 서울의 대학 교수 400여 명이 3·15 부정선거 규탄 성명을 발표하며 거리 시위에 나섰습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 16.3,
+      "temp_min_c": 10.3,
+      "temp_max_c": 22.5,
+      "precip_mm": 3.2,
+      "wind_kmh_max": 14.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1960-04-25&end_date=1960-04-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 4월 25일, 서울 각 대학의 교수 400여 명이 3·15 부정선거에 항의하는 시국 선언문을 발표하고 거리로 나섰다. 교수들은 대통령과 국회의원, 대법관의 사퇴를 요구했고 시민들도 함께 행진에 합류했다. 이 시위로 4·19 항쟁이 다시 불붙어 이튿날 이승만 대통령이 하야했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 비(WMO 61)에 최저 10.3°C·최고 22.5°C(일평균 16.3°C)였고, 강수량 3.2mm, 최대 풍속 14.3km/h였습니다. 1960년 4월 25일, 서울의 봄 하늘 아래 교수들이 학생들과 나란히 거리를 걸으며 정부에 물러날 것을 요구했다.",
+      "significance": "4·19 혁명의 결정적 전환점으로, 이튿날 이승만의 하야와 제2공화국의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 4·19 혁명 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/4%C2%B719_%ED%98%81%EB%AA%85"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1960",
+      "seoul",
+      "professors",
+      "april-19"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/4.19_%ED%98%81%EB%AA%85.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/4.19_%ED%98%81%EB%AA%85.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:4.19_%ED%98%81%EB%AA%85.jpg",
+      "title": "File:4.19 혁명.jpg",
+      "dateLabel": "1960-04-19 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1960년 4월 19일, 서울 시위 현장 (4·19 혁명 당시)",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 4월 25일, 가운에 서 있던 교수들이 거리로 나와 이승만 정권에 물러설 것을 요구했다."
+  },
+  {
+    "id": "world-gallipoli-1915",
+    "slug": "gallipoli-1915",
+    "mmdd": "04-25",
+    "year": 1915,
+    "solar_year": 1915,
+    "display_date": "1915년 4월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갈리폴리 상륙 — 반도에 막힌 연합군",
+    "one_liner": "1915년 4월 25일, 영국·프랑스·호주·뉴질랜드군이 갈리폴리 반도에 상륙하며 8개월의 참혹한 전투가 시작됐습니다.",
+    "location": {
+      "name": "터키 갈리폴리 반도 (겔리볼루)",
+      "country": "오스만 제국 (현 터키)",
+      "lat": 40.23,
+      "lng": 26.28
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.9,
+      "temp_min_c": 10.9,
+      "temp_max_c": 14.8,
+      "precip_mm": 1.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1915_TMIN_2m.nc?var=tmin&latitude=40.2300&longitude=26.2800&time_start=1915-04-25T00:00:00Z&time_end=1915-04-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1915년 4월 25일, 연합군이 다르다넬스 해협을 열기 위해 갈리폴리 반도에 상륙했다. 호주·뉴질랜드 군단(ANZAC)이 해안 절벽에 상륙했지만 오스만 군의 거센 저항에 막혔다. 8개월 넘는 전투 끝에 연합군은 철수했고 양쪽에서 50만 명 가까운 사상자가 나왔다.",
+      "weather_context": "20CRv3 재분석에서 이날 터키 갈리폴리 반도 격자는 최저 10.9°C·최고 14.8°C, 강수량 1.4mm의 비 없음 날씨로 재분석됩니다. 1915년 4월 25일 새벽, 갈리폴리 해변의 어둠 속에서 상륙정들이 절벽을 향해 밀려 들어왔다.",
+      "significance": "호주·뉴질랜드의 국가적 기억이 된 전투이자, 처칠의 실각과 1차 세계대전 전략을 바꾼 참패였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gallipoli campaign (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gallipoli_campaign"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ww1",
+      "1915",
+      "gallipoli",
+      "turkey",
+      "anzac"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Landing_of_Australian_troops_at_ANZAC_Cove%2C_25_April_1915_slnsw.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Landing_of_Australian_troops_at_ANZAC_Cove%2C_25_April_1915_slnsw.jpg/1280px-Landing_of_Australian_troops_at_ANZAC_Cove%2C_25_April_1915_slnsw.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Landing_of_Australian_troops_at_ANZAC_Cove,_25_April_1915_slnsw.jpg",
+      "title": "File:Landing of Australian troops at ANZAC Cove, 25 April 1915 slnsw.jpg",
+      "dateLabel": "1915-04-25 (확정)",
+      "credit": "Published by Brookes / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1915년 4월 25일, ANZAC 만에 상륙하는 호주군",
+      "verified": true
+    },
+    "whyThisDaySky": "1915년 4월 25일, 갈리폴리 반도의 새벽 바다에서 연합군이 첫 발을 내디디며 8개월의 전투가 시작됐다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-carnation-revolution-1974",
+    "slug": "carnation-revolution-1974",
+    "mmdd": "04-25",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 4월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카네이션 혁명 — 꽃을 꽂은 총구",
+    "one_liner": "1974년 4월 25일, 포르투갈 장교들이 거의 피를 흘리지 않고 독재 정권을 무너뜨리고 민주화를 열었습니다.",
+    "location": {
+      "name": "포르투갈 리스본",
+      "country": "포르투갈",
+      "lat": 38.722,
+      "lng": -9.139
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 13.3,
+      "temp_min_c": 11.6,
+      "temp_max_c": 14.9,
+      "precip_mm": 1.9,
+      "wind_kmh_max": 16.5,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.7220&longitude=-9.1390&start_date=1974-04-25&end_date=1974-04-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 4월 25일, 포르투갈 군대가 일으킨 '4월 25일 혁명'이 살라자르 이래 이어진 에스타두 노부 독재 정권을 무너뜨렸다. 승리한 장병들의 총구에 시민들이 카네이션을 꽂아 준 데서 '카네이션 혁명'이라 불렸다. 포르투갈은 식민지 전쟁을 끝내고 민주 선거를 치렀다.",
+      "weather_context": "ERA5 재분석에서 이날 포르투갈 리스본 격자는 이슬비(WMO 53)에 최저 11.6°C·최고 14.9°C(일평균 13.3°C)였고, 강수량 1.9mm, 최대 풍속 16.5km/h였습니다. 1974년 4월 25일, 리스본의 봄 아침 거리에서 시민들이 군인들의 총구에 카네이션을 꽂았다.",
+      "significance": "유럽 최후의 독재 정권 중 하나를 거의 무혈로 무너뜨려, 포르투갈 식민지들의 독립과 민주화를 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Carnation Revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Carnation_Revolution"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "portugal",
+      "1974",
+      "revolution",
+      "lisbon",
+      "democracy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Revolu%C3%A7%C3%A3o_dos_Cravos.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Revolu%C3%A7%C3%A3o_dos_Cravos.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Revolu%C3%A7%C3%A3o_dos_Cravos.jpg",
+      "title": "File:Revolução dos Cravos.jpg",
+      "dateLabel": "1974-04-25 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1974년 4월 25일, 리스본에서 전차 위에 오른 시민들",
+      "verified": true
+    },
+    "whyThisDaySky": "1974년 4월 25일, 리스본의 봄 하늘 아래 총구에 꽂힌 카네이션 한 송이가 독재를 무너뜨렸다.",
+    "time_of_day": "morning"
+  }
+]

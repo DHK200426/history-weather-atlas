@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-pioneer-11-1973",
+    "slug": "pioneer-11-1973",
+    "mmdd": "04-06",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 4월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파이오니어 11호 — 토성으로 떠난 9년의 항해",
+    "one_liner": "1973년 4월 6일, NASA의 파이오니어 11호가 발사돼 인류 최초로 토성을 근접 통과하는 탐사선이 됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.392,
+      "lng": -80.608
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.0,
+      "temp_min_c": 15.9,
+      "temp_max_c": 21.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.0,
+      "station_distance_km": 9.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=1973-04-06&end_date=1973-04-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 4월 6일, NASA의 파이오니어 11호가 케이프커내버럴에서 아틀라스-센타우르 로켓으로 발사됐다. 1974년 목성을 지나 1979년 토성에 도달해 최초로 토성을 근접 관측했고, 이후 태양계 밖으로 향하는 궤도에 올랐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 15.9°C·최고 21.6°C(일평균 19.0°C)였고, 강수량 0.0mm, 최대 풍속 18.0km/h였습니다. 1973년 4월 6일, 케이프커내버럴의 아침 하늘을 가르며 파이오니어 11호가 토성을 향해 떠났다.",
+      "significance": "토성을 처음 근접 탐사한 우주선으로, 외태양계 행성의 고리와 위성에 대한 첫 자료를 보내왔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pioneer 11 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pioneer_11"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "pioneer-11",
+      "1973",
+      "saturn",
+      "nasa",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Pioneer_11_prior_to_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Pioneer_11_prior_to_launch.jpg/1280px-Pioneer_11_prior_to_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pioneer_11_prior_to_launch.jpg",
+      "title": "File:Pioneer 11 prior to launch.jpg",
+      "dateLabel": "1973-03-16 (확정)",
+      "credit": "NASA Kennedy Space Center (NASA-KSC) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1973년 3월 16일, 보호 덮개를 기다리는 파이오니어 11호(당시 명칭 파이오니어 G)",
+      "verified": true
+    },
+    "whyThisDaySky": "1973년 4월 6일, 파이오니어 11호가 플로리다의 하늘을 떠나 6년 뒤 토성의 고리 앞에 닿았다."
+  },
+  {
+    "id": "world-athens-olympics-1896",
+    "slug": "athens-olympics-1896",
+    "mmdd": "04-06",
+    "year": 1896,
+    "solar_year": 1896,
+    "display_date": "1896년 4월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 근대 올림픽 개막 — 아테네 대리석 경기장",
+    "one_liner": "1896년 4월 6일, 아테네의 파나테나이코스 경기장에서 1,500년 만에 근대 올림픽이 문을 열었습니다.",
+    "location": {
+      "name": "그리스 아테네 파나테나이코스 경기장",
+      "country": "그리스",
+      "lat": 37.968,
+      "lng": 23.741
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.7,
+      "temp_min_c": 10.2,
+      "temp_max_c": 17.2,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1896_TMIN_2m.nc?var=tmin&latitude=37.9680&longitude=23.7410&time_start=1896-04-06T00:00:00Z&time_end=1896-04-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1896년 4월 6일, 그리스 아테네의 파나테나이코스 경기장에서 제1회 근대 올림픽이 개막했다. 14개국 241명의 선수가 4월 15일까지 43개 종목에서 겨뤘고, 마라톤 경주는 스피리돈 루이스가 우승하며 대회의 상징이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 그리스 아테네 파나테나이코스 경기장 격자는 최저 10.2°C·최고 17.2°C, 강수량 1.8mm의 비 날씨로 재분석됩니다. 1896년 4월 6일, 대리석 경기장 관중석을 가득 채운 사람들 위로 봄 하늘이 열리고 첫 근대 올림픽이 시작됐다.",
+      "significance": "고대 올림픽이 중단된 뒤 1,500년 만에 부활한 첫 현대 올림픽으로, 오늘의 IOC 체제와 올림픽 운동의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1896 Summer Olympics (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "olympics",
+      "1896",
+      "athens",
+      "sport",
+      "revival"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Panathenaic_Stadium_1896_oppening.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Panathenaic_Stadium_1896_oppening.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium_1896_oppening.jpg",
+      "title": "File:Panathenaic Stadium 1896 oppening.jpg",
+      "dateLabel": "1896-04 (확정)",
+      "credit": "Άγνωστος/Unknown / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1896년 4월, 제1회 근대 올림픽이 열린 아테네 파나테나이코스 경기장",
+      "verified": true
+    },
+    "whyThisDaySky": "1896년 4월 6일, 아테네의 봄 하늘 아래 대리석 경기장에서 1,500년 만에 올림픽이 다시 열렸다."
+  },
+  {
+    "id": "world-peary-north-pole-1909",
+    "slug": "peary-north-pole-1909",
+    "mmdd": "04-06",
+    "year": 1909,
+    "solar_year": 1909,
+    "display_date": "1909년 4월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "피어리, 북극점에 닿았다 — 1909년의 주장",
+    "one_liner": "1909년 4월 6일, 로버트 피어리와 매슈 헨슨 일행이 북극점에 도달했다고 발표했지만 진위는 오늘도 논쟁 중입니다.",
+    "location": {
+      "name": "북극점",
+      "country": "북극해",
+      "lat": 90.0,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -24.2,
+      "temp_min_c": -25.6,
+      "temp_max_c": -22.9,
+      "precip_mm": 1.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 55.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 55.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1909_TMIN_2m.nc?var=tmin&latitude=89.5000&longitude=0.0000&time_start=1909-04-06T00:00:00Z&time_end=1909-04-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1909년 4월 6일, 로버트 피어리는 매슈 헨슨과 이누이트 대원들을 이끌고 북극점에 도달했다고 선언했다. 그러나 오늘날의 측량과 분석은 그들이 실제 북극점에 닿지 못했다고 본다. 어느 쪽이든 이 탐험은 북극 탐사의 상징이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 북극점 격자는 최저 -25.6°C·최고 -22.9°C, 강수량 1.5mm의 눈 · 추위 날씨로 재분석됩니다. 1909년 4월 6일, 얼어붙은 북극해 한가운데에서 피어리 일행이 세계의 꼭대기에 섰다고 선언했다.",
+      "significance": "북극점 도달 경쟁의 절정이자, 탐험의 진실성을 둘러싼 과학적 검증이 시작된 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Robert Peary (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Peary"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "north-pole",
+      "1909",
+      "peary",
+      "arctic",
+      "exploration"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Diary_of_Robert_E._Peary_-_NARA_-_304960.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Diary_of_Robert_E._Peary_-_NARA_-_304960.jpg/1280px-Diary_of_Robert_E._Peary_-_NARA_-_304960.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Diary_of_Robert_E._Peary_-_NARA_-_304960.jpg",
+      "title": "File:Diary of Robert E. Peary - NARA - 304960.jpg",
+      "dateLabel": "1909-04-06 (확정)",
+      "credit": "Robert Peary / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1909년 4월 6일자가 적힌 피어리의 북극 탐험 일기장",
+      "verified": true
+    },
+    "whyThisDaySky": "1909년 4월 6일, 영하의 북극 하늘 아래 피어리 일행이 지구 가장 위쪽의 점에 깃발을 꽂았다고 알렸다."
+  }
+]

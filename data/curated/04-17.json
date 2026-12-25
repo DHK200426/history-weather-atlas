@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-joseon-communist-party-1925",
+    "slug": "joseon-communist-party-1925",
+    "mmdd": "04-17",
+    "year": 1925,
+    "solar_year": 1925,
+    "display_date": "1925년 4월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "조선공산당 창당 — 서울 식당의 비밀 회합",
+    "one_liner": "1925년 4월 17일, 박헌영·조봉암 등이 서울의 한 식당에서 비밀리에 조선공산당을 창당했습니다.",
+    "location": {
+      "name": "대한민국 서울 (아서원)",
+      "country": "일제강점기 조선",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 8.0,
+      "temp_min_c": 3.9,
+      "temp_max_c": 12.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1925_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1925-04-17T00:00:00Z&time_end=1925-04-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1925년 4월 17일, 박헌영·김단야·조봉암 등이 서울 시내의 식당 아서원에서 비밀리에 조선공산당을 창립했다. 초대 책임비서로 김재봉을 선출했고, 이튿날 박헌영의 집에서 외곽단체인 고려공산청년회를 만들었다. 당은 1928년 일제의 탄압과 내부분열로 해산했다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한민국 서울 격자는 최저 3.9°C·최고 12.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1925년 4월 17일, 서울의 작은 식당 방 안에서 10여 명의 청년이 비밀리에 조선공산당의 깃발을 올렸다.",
+      "significance": "한국 공산주의 운동의 출발점으로, 해방 후 노동운동과 정당 정치에 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 조선공산당 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EA%B3%B5%EC%82%B0%EB%8B%B9"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1925",
+      "seoul",
+      "communist",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1925년 4월 17일, 서울의 어느 식당에서 청년들이 비밀리에 모여 조선공산당을 세웠다."
+  },
+  {
+    "id": "world-jerrie-mock-1964",
+    "slug": "jerrie-mock-1964",
+    "mmdd": "04-17",
+    "year": 1964,
+    "solar_year": 1964,
+    "display_date": "1964년 4월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제리 목 — 여성 최초의 세계 일주 단독 비행",
+    "one_liner": "1964년 4월 17일, 제리 목이 29일간 단발 프로펠러기로 지구를 한 바퀴 돌아 여성 최초의 세계 일주 단독 비행을 마쳤습니다.",
+    "location": {
+      "name": "미국 오하이오주 콜럼버스",
+      "country": "미국",
+      "lat": 39.961,
+      "lng": -82.999
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.0,
+      "temp_min_c": 11.0,
+      "temp_max_c": 24.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 25.7,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9610&longitude=-82.9990&start_date=1964-04-17&end_date=1964-04-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1964년 3월 19일 오하이오주 콜럼버스에서 출발한 제리 목은 세스나 180 '스피릿 오브 콜럼버스' 한 대로 29일 11시간 동안 세계를 돌았다. 4월 17일 콜럼버스로 돌아와 여성 최초의 단독 세계 일주 비행을 마쳤다. 21곳에 기착하며 총 3만 6,000km 넘게 날았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 콜럼버스 격자는 흐림(WMO 3)에 최저 11.0°C·최고 24.6°C(일평균 18.0°C)였고, 강수량 0.0mm, 최대 풍속 25.7km/h였습니다. 1964년 4월 17일, 콜럼버스의 공항 하늘로 작은 세스나 한 대가 지구 반대편을 돌아 귀환했다.",
+      "significance": "여성 비행사의 세계 일주 기록으로, 단발 소형기로 대양을 건너는 단독 비행의 가능성을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Jerrie Mock (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Jerrie_Mock"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1964",
+      "jerrie-mock",
+      "circumnavigation",
+      "woman"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cessna_180_%E2%80%98N1538C%E2%80%99_%E2%80%9CSpirit_of_Columbus%E2%80%9D_%2851219368384%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Cessna_180_%E2%80%98N1538C%E2%80%99_%E2%80%9CSpirit_of_Columbus%E2%80%9D_%2851219368384%29.jpg/1280px-Cessna_180_%E2%80%98N1538C%E2%80%99_%E2%80%9CSpirit_of_Columbus%E2%80%9D_%2851219368384%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cessna_180_%E2%80%98N1538C%E2%80%99_%E2%80%9CSpirit_of_Columbus%E2%80%9D_(51219368384).jpg",
+      "title": "File:Cessna 180 ‘N1538C’ “Spirit of Columbus” (51219368384).jpg",
+      "dateLabel": "2015-05-07 (확정)",
+      "credit": "Alan Wilson from Peterborough, Cambs, UK / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "박물관에 전시된 제리 목의 세스나 180 스피릿 오브 콜럼버스호 (2015년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1964년 4월 17일, 제리 목이 29일 만에 지구를 한 바퀴 돌아 오하이오의 하늘 아래로 귀환했다."
+  },
+  {
+    "id": "world-bay-of-pigs-1961",
+    "slug": "bay-of-pigs-1961",
+    "mmdd": "04-17",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 4월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "피그스만 상륙 — 쿠바를 향한 실패한 침공",
+    "one_liner": "1961년 4월 17일, CIA가 지원한 쿠바 망명군이 피그스만에 상륙했지만 사흘 만에 무너졌습니다.",
+    "location": {
+      "name": "쿠바 피그스만 (플라야히론)",
+      "country": "쿠바",
+      "lat": 22.06,
+      "lng": -81.03
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.5,
+      "temp_min_c": 24.3,
+      "temp_max_c": 32.0,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 16.2,
+      "station_distance_km": 6.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.0600&longitude=-81.0300&start_date=1961-04-17&end_date=1961-04-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 4월 17일, 미국 CIA의 지원을 받은 쿠바 반카스트로 망명군이 쿠바 남서부 피그스만에 상륙했다. 그러나 카스트로 정부군의 반격으로 4월 20일 무너졌고, 1,000명 넘게 포로가 됐다. 이 실패는 냉전 초기 미국의 대외 정책에 큰 타격을 줬다.",
+      "weather_context": "ERA5 재분석에서 이날 쿠바 피그스만 격자는 이슬비(WMO 51)에 최저 24.3°C·최고 32.0°C(일평균 27.5°C)였고, 강수량 0.8mm, 최대 풍속 16.2km/h였습니다. 1961년 4월 17일 새벽, 피그스만의 어두운 하늘 아래 상륙정들이 해변으로 밀려 들어왔다.",
+      "significance": "미국이 직접 개입한 냉전의 대표적 실패로, 쿠바와 소련의 관계를 더욱 긴밀하게 만들었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bay of Pigs Invasion (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "cuba",
+      "1961",
+      "bay-of-pigs",
+      "cold-war",
+      "invasion"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Brigadistas_capturados_na_Ba%C3%ADa_dos_Porcos_1961.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Brigadistas_capturados_na_Ba%C3%ADa_dos_Porcos_1961.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Brigadistas_capturados_na_Ba%C3%ADa_dos_Porcos_1961.jpg",
+      "title": "File:Brigadistas capturados na Baía dos Porcos 1961.jpg",
+      "dateLabel": "1961-04-20 (확정)",
+      "credit": "Miguel Vinas / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 4월, 피그스만에서 사로잡힌 침공군 병사들",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 4월 17일, 피그스만의 새벽 하늘 아래에서 쿠바를 둘러싼 냉전의 전선이 열렸다.",
+    "time_of_day": "dawn"
+  }
+]

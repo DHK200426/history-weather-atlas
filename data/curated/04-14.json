@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-black-sunday-1935",
+    "slug": "black-sunday-1935",
+    "mmdd": "04-14",
+    "year": 1935,
+    "solar_year": 1935,
+    "display_date": "1935년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "검은 일요일 — 먼지 폭풍이 낮을 삼키다",
+    "one_liner": "1935년 4월 14일, 미국 대평원을 거대한 먼지 폭풍이 덮쳐 낮이 한낮에 검게 변하고 30만 톤의 흙이 날아갔습니다.",
+    "location": {
+      "name": "미국 오클라호마주 보이스시티",
+      "country": "미국",
+      "lat": 36.73,
+      "lng": -102.51
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.9,
+      "temp_min_c": 13.9,
+      "temp_max_c": 25.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1935_TMIN_2m.nc?var=tmin&latitude=36.7300&longitude=257.4900&time_start=1935-04-14T00:00:00Z&time_end=1935-04-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1935년 4월 14일, 대평원을 뒤덮은 검은 먼지 폭풍이 오클라호마와 텍사스 일대를 삼켰다. 한낮의 하늘이 몇 시간 동안 캄캄해졌고 약 30만 톤의 표토가 바람에 실려 날아갔다. 이른바 '더스트 볼' 시대의 가장 끔찍한 먼지 폭풍이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 오클라호마주 보이스시티 격자는 최저 13.9°C·최고 25.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1935년 4월 14일 오후, 300m 높이의 먼지 벽이 오클라호마의 하늘을 덮쳐 낮이 밤으로 변했다.",
+      "significance": "가뭄과 토양 침식이 결합된 환경 재앙의 상징으로, 미국의 토양 보전 정책과 농업 개혁을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Black Sunday (storm) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Black_Sunday_(storm)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "dust-storm",
+      "1935",
+      "dust-bowl",
+      "oklahoma",
+      "drought"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Dust_storm_approaching_Stratford%2C_Texas.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Dust_storm_approaching_Stratford%2C_Texas.jpg/1280px-Dust_storm_approaching_Stratford%2C_Texas.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford,_Texas.jpg",
+      "title": "File:Dust storm approaching Stratford, Texas.jpg",
+      "dateLabel": "1935-04-14 (확정)",
+      "credit": "George Everett Marsh Jr. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1935년 4월 14일, 텍사스주 스트랫퍼드로 몰려드는 검은 먼지 폭풍",
+      "verified": true
+    },
+    "whyThisDaySky": "1935년 4월 14일, 대평원의 말라붙은 흙이 바람을 타고 하늘을 덮어 낮을 어둠으로 바꿨다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-gopalganj-hail-1986",
+    "slug": "gopalganj-hail-1986",
+    "mmdd": "04-14",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "고팔간지 우박 — 1kg짜리 얼음이 쏟아지다",
+    "one_liner": "1986년 4월 14일, 방글라데시 고팔간지에 세계 최고 무게로 기록된 1.02kg 우박이 쏟아져 최소 92명이 숨졌습니다.",
+    "location": {
+      "name": "방글라데시 고팔간지",
+      "country": "방글라데시",
+      "lat": 23.0,
+      "lng": 89.83
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 30.1,
+      "temp_min_c": 26.3,
+      "temp_max_c": 35.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.9,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.0000&longitude=89.8300&start_date=1986-04-14&end_date=1986-04-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 4월 14일, 방글라데시 고팔간지 지역에 자몽만 한 우박이 쏟아졌다. 세계기상기구에 기록된 가장 무거운 우박은 1.02kg에 달했고, 이 우박으로 최소 92명이 숨졌다. 4월의 방글라데시는 종종 거대한 뇌우를 만난다.",
+      "weather_context": "ERA5 재분석에서 이날 방글라데시 고팔간지 격자는 구름 조금(WMO 2)에 최저 26.3°C·최고 35.6°C(일평균 30.1°C)였고, 강수량 0.0mm, 최대 풍속 22.9km/h였습니다. 1986년 4월 14일, 방글라데시 고팔간지의 하늘에서 1kg이 넘는 얼음덩어리들이 쏟아져 내렸다.",
+      "significance": "세계에서 가장 무거운 우박 기록을 남긴 사례로, 강한 뇌우가 만드는 극단적 날씨를 보여 준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hail (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hail"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "hail",
+      "1986",
+      "bangladesh",
+      "record",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1986년 4월 14일, 하늘에서 떨어진 1kg의 얼음덩어리가 방글라데시 마을을 덮쳤다."
+  },
+  {
+    "id": "world-second-spanish-republic-1931",
+    "slug": "second-spanish-republic-1931",
+    "mmdd": "04-14",
+    "year": 1931,
+    "solar_year": 1931,
+    "display_date": "1931년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스페인 제2공화국 선포 — 왕이 떠난 봄날",
+    "one_liner": "1931년 4월 14일, 국민들의 환호 속에 스페인 제2공화국이 선포되고 알폰소 13세가 망명했습니다.",
+    "location": {
+      "name": "스페인 마드리드",
+      "country": "스페인",
+      "lat": 40.4168,
+      "lng": -3.7038
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 11.3,
+      "temp_min_c": 5.2,
+      "temp_max_c": 17.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1931_TMIN_2m.nc?var=tmin&latitude=40.4168&longitude=356.2962&time_start=1931-04-14T00:00:00Z&time_end=1931-04-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1931년 4월 14일, 스페인 지방 선거에서 공화파가 압승을 거두자 알폰소 13세가 왕위를 포기하고 망명했다. 같은 날 마드리드 시청 발코니에서 스페인 제2공화국이 선포됐고, 임시정부가 들어섰다. 공화국은 1939년 프랑코의 승리로 막을 내렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 스페인 마드리드 격자는 최저 5.2°C·최고 17.4°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1931년 4월 14일, 마드리드 시청 앞 광장에 모인 사람들 위로 '공화국 만세'의 함성이 터져 나왔다.",
+      "significance": "스페인 근대사의 분기점으로, 여성 참정권과 세속화 개혁을 시도했다가 내전으로 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Second Spanish Republic (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Second_Spanish_Republic"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "spain",
+      "1931",
+      "republic",
+      "revolution",
+      "madrid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_102-11543%2C_Madrid%2C_Ausrufung_der_Zweiten_Spanischen_Republik.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_102-11543%2C_Madrid%2C_Ausrufung_der_Zweiten_Spanischen_Republik.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11543,_Madrid,_Ausrufung_der_Zweiten_Spanischen_Republik.jpg",
+      "title": "File:Bundesarchiv Bild 102-11543, Madrid, Ausrufung der Zweiten Spanischen Republik.jpg",
+      "dateLabel": "1931-04-14 (확정)",
+      "credit": "Unknown Unknown / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1931년 4월 14일, 마드리드에서 선포되는 스페인 제2공화국",
+      "verified": true
+    },
+    "whyThisDaySky": "1931년 4월 14일, 마드리드의 봄 하늘 아래 군주제가 끝나고 스페인 제2공화국이 선포됐다."
+  }
+]

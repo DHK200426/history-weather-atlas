@@ -1,0 +1,208 @@
+[
+  {
+    "id": "kr-yalu-river-1904",
+    "slug": "yalu-river-1904",
+    "mmdd": "04-30",
+    "year": 1904,
+    "solar_year": 1904,
+    "display_date": "1904년 4월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "압록강 회전 — 러일전쟁의 첫 지상 전투",
+    "one_liner": "1904년 4월 30일, 일본군이 압록강을 건너 의주 부근의 러시아군을 공격하며 러일전쟁의 지상전이 시작됐습니다.",
+    "location": {
+      "name": "대한제국 평안북도 의주 압록강",
+      "country": "대한제국 (조선)",
+      "lat": 40.06,
+      "lng": 124.43
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 9.9,
+      "temp_min_c": 5.9,
+      "temp_max_c": 14.0,
+      "precip_mm": 2.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1904_TMIN_2m.nc?var=tmin&latitude=40.0600&longitude=124.4300&time_start=1904-04-30T00:00:00Z&time_end=1904-04-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1904년 4월 30일부터 5월 1일까지 일본 제국 육군이 압록강을 건너 의주 부근에 진을 친 러시아 제국 육군과 첫 대규모 지상전을 벌였다. 일본군은 강을 건너 러시아군 진지를 돌파했고, 이 전투로 러일전쟁의 전선이 만주로 옮겨 갔다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 평안북도 의주 압록강 격자는 최저 5.9°C·최고 14.0°C, 강수량 2.5mm의 비 날씨로 재분석됩니다. 1904년 4월 30일, 압록강의 얼음이 풀린 강물 위로 일본군의 다리가 놓이고 기병이 강을 건넜다.",
+      "significance": "러일전쟁의 첫 주요 지상전으로, 한반도가 두 제국주의 열강의 전쟁터가 됐음을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Yalu River (1904) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1904",
+      "russo-japanese-war",
+      "yalu",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Battle_of_Yalu_River_1904.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Battle_of_Yalu_River_1904.jpg/1280px-Battle_of_Yalu_River_1904.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Yalu_River_1904.jpg",
+      "title": "File:Battle of Yalu River 1904.jpg",
+      "dateLabel": "1904년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1904년 압록강 회전을 그린 일본 목판화",
+      "verified": true
+    },
+    "whyThisDaySky": "1904년 4월 30일, 압록강을 건너는 일본군의 다리가 놓이며 러일전쟁의 지상전이 시작됐다."
+  },
+  {
+    "id": "world-fall-of-saigon-1975",
+    "slug": "fall-of-saigon-1975",
+    "mmdd": "04-30",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 4월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이공 함락 — 베트남전의 끝",
+    "one_liner": "1975년 4월 30일, 북베트남군이 사이공을 점령하며 20년에 걸친 베트남전쟁이 끝났습니다.",
+    "location": {
+      "name": "베트남 사이공",
+      "country": "베트남",
+      "lat": 10.823,
+      "lng": 106.63
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 27.6,
+      "temp_min_c": 26.0,
+      "temp_max_c": 30.1,
+      "precip_mm": 25.1,
+      "wind_kmh_max": 9.1,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8230&longitude=106.6300&start_date=1975-04-30&end_date=1975-04-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 4월 30일, 북베트남군 전차가 사이공의 대통령궁에 들어가며 남베트남 정부가 항복했다. 사이공은 호찌민 시로 이름이 바뀌었고, 1976년 베트남 사회주의 공화국으로 통일됐다. 20년간 이어진 베트남전쟁이 막을 내린 날이었다.",
+      "weather_context": "ERA5 재분석에서 이날 베트남 사이공 격자는 비(WMO 63)에 최저 26.0°C·최고 30.1°C(일평균 27.6°C)였고, 강수량 25.1mm, 최대 풍속 9.1km/h였습니다. 1975년 4월 30일, 사이공의 하늘 위로 헬리콥터가 멀어지고 북베트남군의 전차가 대통령궁으로 들어왔다.",
+      "significance": "냉전 시기 가장 긴 전쟁 중 하나를 끝낸 사건으로, 동남아시아 정세와 미국의 대외정책을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fall of Saigon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "vietnam",
+      "1975",
+      "saigon",
+      "war",
+      "end"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1975년 4월 30일, 북베트남 전차가 사이공에 들어서며 20년 전쟁이 끝났다."
+  },
+  {
+    "id": "world-marapi-1979",
+    "slug": "marapi-1979",
+    "mmdd": "04-30",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 4월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마라피 산 분화 — 수마트라를 덮친 재",
+    "one_liner": "1979년 4월 30일, 인도네시아 수마트라의 마라피 산이 분화해 80명 이상이 숨지고 주변 마을이 재에 묻혔습니다.",
+    "location": {
+      "name": "인도네시아 서수마트라주 마라피 산",
+      "country": "인도네시아",
+      "lat": -0.38,
+      "lng": 100.474
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 9.9,
+      "temp_min_c": 7.2,
+      "temp_max_c": 15.1,
+      "precip_mm": 10.5,
+      "wind_kmh_max": 5.4,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-0.3800&longitude=100.4740&start_date=1979-04-30&end_date=1979-04-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 4월 30일, 수마트라섬 서부의 마라피 산이 분화했다. 화산재와 화산탄이 주변 마을을 덮치고 80명 이상이 숨졌으며, 일부 추정에서는 100명까지 사망했다고 보고됐다. 마라피 산은 수마트라에서 가장 활발한 화산이다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 서수마트라주 마라피 산 격자는 비(WMO 63)에 최저 7.2°C·최고 15.1°C(일평균 9.9°C)였고, 강수량 10.5mm, 최대 풍속 5.4km/h였습니다. 1979년 4월 30일, 마라피 산에서 검은 재구름이 피어올라 수마트라 서부의 하늘을 덮었다.",
+      "significance": "수마트라의 활발한 화산 재해로, 인도네시아의 화산 감시와 주민 대피 체계의 필요성을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1979 eruption of Mount Marapi (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1979_eruption_of_Mount_Marapi"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "volcano",
+      "1979",
+      "indonesia",
+      "sumatra",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1979년 4월 30일, 마라피 산의 분화가 수마트라의 하늘을 재로 덮고 80명 넘는 목숨을 앗아갔다."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-vadersolstavlan-1535",
+    "slug": "vadersolstavlan-1535",
+    "mmdd": "04-20",
+    "year": 1535,
+    "solar_year": 1535,
+    "display_date": "1535년 4월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스톡홀름의 무리 — 1535년 하늘의 기이한 태양들",
+    "one_liner": "1535년 4월 20일, 스톡홀름 상공에 여러 태양과 후광이 나타나 주민들을 놀라게 했고, 이는 스웨덴 최초의 풍경화로 남았습니다.",
+    "location": {
+      "name": "스웨덴 스톡홀름",
+      "country": "스웨덴",
+      "lat": 59.325,
+      "lng": 18.071
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "무리 현상",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "16세기 기록·그림 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "Vädersolstavlan is an oil-on-panel painting depicting a halo display, an atmospheric optical phenomenon, observed over Stockholm on 20 April 1535. It is named after the sun dogs (Vädersol) appearing on the upper right part of the painting.",
+      "hanja_seal": "暈",
+      "source_name": "역사 기록 (Wikipedia — Vädersolstavlan)",
+      "source_url": "https://en.wikipedia.org/wiki/V%C3%A4dersolstavlan"
+    },
+    "editorial": {
+      "summary": "1535년 4월 20일, 스톡홀름의 하늘에 태양이 여러 개로 보이는 무리(할로) 현상이 나타났다. 당시 사람들은 이를 재앙의 징조로 두려워했고, 도시가 이 장면을 그림으로 남기게 했다. 오늘날 '베데르솔스타블란'으로 불리는 이 그림은 스톡홀름을 그린 가장 오래된 채색 그림이 됐다.",
+      "weather_context": "1535년 4월 20일, 스톡홀름의 하늘에 태양 곁으로 또 다른 태양들이 떠오르자 시민들은 재앙을 두려워했다.",
+      "significance": "대기 광학 현상의 오래된 기록이자, 스웨덴 미술과 스톡홀름 도시사의 첫 시각 자료다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vädersolstavlan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/V%C3%A4dersolstavlan"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "halo",
+      "1535",
+      "stockholm",
+      "painting",
+      "phenomenon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1535년 4월 20일, 스톡홀름 하늘에 여러 태양이 떠올라 그날의 기이한 하늘이 그림으로 남았다."
+  },
+  {
+    "id": "world-amethyst-incident-1949",
+    "slug": "amethyst-incident-1949",
+    "mmdd": "04-20",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 4월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "양쯔강의 HMS 애미시스트 — 3개월의 대치",
+    "one_liner": "1949년 4월 20일, 영국군함 HMS 애미시스트가 중국 인민해방군의 포격을 받고 양쯔강에 갇히며 석 달간의 대치가 시작됐습니다.",
+    "location": {
+      "name": "중국 장쑤성 장인 부근 양쯔강",
+      "country": "중국",
+      "lat": 31.92,
+      "lng": 120.28
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 17.1,
+      "temp_min_c": 13.8,
+      "temp_max_c": 21.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 10.4,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.9200&longitude=120.2800&start_date=1949-04-20&end_date=1949-04-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 4월 20일, 영국 해군의 호위함 HMS 애미시스트가 양쯔강을 항해하던 중 장인 부근에서 인민해방군의 포격을 받아 좌초했다. 영국은 구출 작전을 벌였지만 배는 7월 30일 밤에야 강을 빠져나왔다. 이 사건은 중국 내전에 영국이 개입한 국제적 충돌로 번졌다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 장쑤성 장인 부근 양쯔강 격자는 이슬비(WMO 51)에 최저 13.8°C·최고 21.2°C(일평균 17.1°C)였고, 강수량 0.3mm, 최대 풍속 10.4km/h였습니다. 1949년 4월 20일, 양쯔강 하구의 안개 낀 아침, 포격을 받은 HMS 애미시스트가 모래톱에 걸렸다.",
+      "significance": "중국 내전 중 영국 군함이 공격받은 사건으로, 중국 공산당과 영국의 외교 갈등을 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amethyst incident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amethyst_incident"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "china",
+      "1949",
+      "britain",
+      "yangtze",
+      "navy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/HMS_Amethyst_%28F116%29_docked_at_Hong_Kong_IWM_HU_129713.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/HMS_Amethyst_%28F116%29_docked_at_Hong_Kong_IWM_HU_129713.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_Amethyst_(F116)_docked_at_Hong_Kong_IWM_HU_129713.jpg",
+      "title": "File:HMS Amethyst (F116) docked at Hong Kong IWM HU 129713.jpg",
+      "dateLabel": "1949-08-10 (확정)",
+      "credit": "Royal Navy official photographer (Photographer) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1949년 8월, 홍콩에 정박한 HMS 애미시스트",
+      "verified": true
+    },
+    "whyThisDaySky": "1949년 4월 20일, 양쯔강의 강 안개 속에서 영국 군함이 포격을 받으며 석 달의 대치가 시작됐다."
+  },
+  {
+    "id": "world-april-uprising-1876",
+    "slug": "april-uprising-1876",
+    "mmdd": "04-20",
+    "year": 1876,
+    "solar_year": 1876,
+    "display_date": "1876년 4월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "불가리아 4월 봉기 — 오스만 제국에 맞선 불꽃",
+    "one_liner": "1876년 4월 20일, 불가리아 코프리프슈티차에서 봉기가 시작돼 오스만 제국에 맞선 민족 해방 투쟁이 번졌습니다.",
+    "location": {
+      "name": "불가리아 코프리프슈티차",
+      "country": "불가리아",
+      "lat": 42.633,
+      "lng": 24.35
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.9,
+      "temp_min_c": 8.9,
+      "temp_max_c": 24.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 28.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 28.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1876_TMIN_2m.nc?var=tmin&latitude=42.6330&longitude=24.3500&time_start=1876-04-20T00:00:00Z&time_end=1876-04-20T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1876년 4월 20일, 불가리아 코프리프슈티차에서 혁명위원회가 오스만 제국의 경찰서를 포위하며 4월 봉기가 시작됐다. 봉기는 한 달여 만에 진압됐지만, 유럽 열강의 여론을 크게 흔들어 불가리아 독립의 길을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 불가리아 코프리프슈티차 격자는 최저 8.9°C·최고 24.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1876년 4월 20일, 발칸산맥의 봄 하늘 아래 코프리프슈티차의 종소리가 봉기의 신호를 울렸다.",
+      "significance": "불가리아 민족 해방 운동의 상징으로, 1878년 불가리아 자치 공국의 토대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — April Uprising of 1876 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/April_Uprising_of_1876"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "bulgaria",
+      "1876",
+      "uprising",
+      "ottoman",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/BulgarianRebels1876Antonoff.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/BulgarianRebels1876Antonoff.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:BulgarianRebels1876Antonoff.jpg",
+      "title": "File:BulgarianRebels1876Antonoff.jpg",
+      "dateLabel": "1876년",
+      "credit": "V. Antonoff / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1876년 4월 봉기에서 오스만군과 싸우는 불가리아 반군을 그린 그림",
+      "verified": true
+    },
+    "whyThisDaySky": "1876년 4월 20일, 불가리아의 작은 마을에서 울린 종소리가 오스만 제국에 맞선 민족의 봄을 깨웠다."
+  }
+]

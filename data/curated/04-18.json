@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-korea-univ-attack-1960",
+    "slug": "korea-univ-attack-1960",
+    "mmdd": "04-18",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "4·18 고려대 학생 피습 — 4·19의 도화선",
+    "one_liner": "1960년 4월 18일, 3·15 부정선거에 항의하던 고려대 학생들이 종로에서 여당 폭력배들의 습격을 받았습니다.",
+    "location": {
+      "name": "대한민국 서울 종로 (천일백화점 앞)",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.99
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.8,
+      "temp_min_c": 0.3,
+      "temp_max_c": 14.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.6,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9900&start_date=1960-04-18&end_date=1960-04-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 4월 18일, 고려대 학생들이 3·15 부정선거에 항의하며 평화행진을 벌였다. 행렬이 종로의 천일백화점 앞을 지날 때 대한반공청년단 소속 폭력배들의 습격을 받아 수십 명이 다쳤다. 이 사건은 다음 날 4·19 혁명을 불러일으키는 도화선이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 종로 격자는 흐림(WMO 3)에 최저 0.3°C·최고 14.6°C(일평균 7.8°C)였고, 강수량 0.0mm, 최대 풍속 12.6km/h였습니다. 1960년 4월 18일, 서울 종로의 봄 하늘 아래 학생들의 행진이 폭력배들의 몽둥이에 부딪혔다.",
+      "significance": "학생 시위가 전국적 항쟁으로 번지는 계기가 됐고, 4·19 혁명의 직접적 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 4·18 고려대학생 피습 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/4%C2%B718_%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EC%83%9D_%ED%94%BC%EC%8A%B5_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1960",
+      "seoul",
+      "student",
+      "april-19"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1960년 4월 18일, 종로 거리의 학생들이 피습당한 그날의 분노가 이튿날 4·19 혁명으로 터졌다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-doolittle-raid-1942",
+    "slug": "doolittle-raid-1942",
+    "mmdd": "04-18",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 4월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "둘리틀 공습 — 도쿄가 처음 본 미국 폭격기",
+    "one_liner": "1942년 4월 18일, 제임스 둘리틀이 이끄는 B-25 16대가 항공모함에서 이륙해 도쿄를 처음으로 공습했습니다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.68,
+      "lng": 139.77
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 10.5,
+      "temp_min_c": 6.5,
+      "temp_max_c": 14.8,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 20.2,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6800&longitude=139.7700&start_date=1942-04-18&end_date=1942-04-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 4월 18일, 지미 둘리틀 중령이 이끄는 B-25 폭격기 16대가 항공모함 호넷호에서 이륙해 도쿄, 요코하마, 고베 등을 폭격했다. 피해는 크지 않았지만 일본 본토가 미국의 공격을 받을 수 있다는 사실이 드러났고, 일본의 미드웨이 작전 결정에 영향을 줬다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 격자는 이슬비(WMO 51)에 최저 6.5°C·최고 14.8°C(일평균 10.5°C)였고, 강수량 0.1mm, 최대 풍속 20.2km/h였습니다. 1942년 4월 18일, 도쿄 상공에 처음으로 미국 폭격기의 그림자가 드리웠다.",
+      "significance": "미국이 일본 본토를 처음 공격한 작전으로, 태평양 전쟁의 심리전과 전략에 큰 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Doolittle Raid (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Doolittle_Raid"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "ww2",
+      "1942",
+      "doolittle",
+      "tokyo",
+      "raid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/B-25_bomber_by_James_Doolittle_took_off_from_the_USS_Hornet_for_Doolittle_Raid_in_1942.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/B-25_bomber_by_James_Doolittle_took_off_from_the_USS_Hornet_for_Doolittle_Raid_in_1942.jpg/1280px-B-25_bomber_by_James_Doolittle_took_off_from_the_USS_Hornet_for_Doolittle_Raid_in_1942.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:B-25_bomber_by_James_Doolittle_took_off_from_the_USS_Hornet_for_Doolittle_Raid_in_1942.jpg",
+      "title": "File:B-25 bomber by James Doolittle took off from the USS Hornet for Doolittle Raid in 1942.jpg",
+      "dateLabel": "1942-04-18 (확정)",
+      "credit": "Anonymous Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 4월 18일, 호넷호에서 이륙하는 둘리틀의 B-25 폭격기",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 4월 18일, 항공모함에서 이륙한 B-25들이 도쿄의 하늘을 가르며 일본 본토가 안전하지 않음을 알렸다."
+  },
+  {
+    "id": "world-bandung-conference-1955",
+    "slug": "bandung-conference-1955",
+    "mmdd": "04-18",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 4월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "반둥 회의 — 아시아·아프리카 29개국의 목소리",
+    "one_liner": "1955년 4월 18일, 인도네시아 반둥에서 아시아·아프리카 29개국 대표가 모여 식민주의 반대와 평화 공존을 논의했습니다.",
+    "location": {
+      "name": "인도네시아 반둥",
+      "country": "인도네시아",
+      "lat": -6.914,
+      "lng": 107.61
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.9,
+      "temp_min_c": 18.8,
+      "temp_max_c": 27.0,
+      "precip_mm": 11.9,
+      "wind_kmh_max": 4.3,
+      "station_distance_km": 1.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.9140&longitude=107.6100&start_date=1955-04-18&end_date=1955-04-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 4월 18일부터 24일까지 인도네시아 반둥에서 아시아·아프리카 회의가 열렸다. 신생 독립국을 포함한 29개국이 참석해 식민주의 반대, 인종 차별 철폐, 평화적 공존을 담은 '반둥 10원칙'에 합의했다. 15억 인구를 대표하는 최초의 남남 협력 회의였다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 반둥 격자는 비(WMO 63)에 최저 18.8°C·최고 27.0°C(일평균 22.9°C)였고, 강수량 11.9mm, 최대 풍속 4.3km/h였습니다. 1955년 4월 18일, 반둥의 고원 도시에 29개국의 깃발이 나란히 걸리고 회의가 시작됐다.",
+      "significance": "비동맹 운동과 제3세계 연대의 출발점으로, 냉전의 양극 체제에 제3의 목소리를 냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bandung Conference (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bandung_Conference"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "bandung",
+      "1955",
+      "indonesia",
+      "conference",
+      "third-world"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg",
+      "title": "File:Asian–African Conference at Bandung April 1955.jpg",
+      "dateLabel": "1955-04 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1955년 4월, 인도네시아 반둥에서 열린 아시아·아프리카 회의",
+      "verified": true
+    },
+    "whyThisDaySky": "1955년 4월 18일, 반둥의 하늘 아래 29개 신생국이 모여 식민지 출신 나라들의 연대를 선언했다."
+  }
+]

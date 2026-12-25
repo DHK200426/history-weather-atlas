@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-kontiki-1947",
+    "slug": "kontiki-1947",
+    "mmdd": "04-28",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 4월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콘티키 탐험 — 뗏목으로 태평양을 건넌 사람들",
+    "one_liner": "1947년 4월 28일, 토르 헤이에르달이 페루에서 뗏목 콘티키호로 태평양을 건너 남태평양 원주민의 기원을 실험했습니다.",
+    "location": {
+      "name": "페루 칼라오",
+      "country": "페루",
+      "lat": -12.056,
+      "lng": -77.148
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.6,
+      "temp_min_c": 20.1,
+      "temp_max_c": 24.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.6,
+      "station_distance_km": 9.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.0560&longitude=-77.1480&start_date=1947-04-28&end_date=1947-04-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 4월 28일, 노르웨이의 탐험가 토르 헤이에르달과 다섯 동료가 페루 칼라오에서 뗏목 콘티키호를 타고 태평양을 향해 출발했다. 이들은 101일 만인 8월 7일 투아모투 제도의 라로이아 환초에 닿았고, 남아메리카에서 남태평양을 건너온 이주의 가능성을 실험했다.",
+      "weather_context": "ERA5 재분석에서 이날 페루 칼라오 격자는 흐림(WMO 3)에 최저 20.1°C·최고 24.7°C(일평균 21.6°C)였고, 강수량 0.0mm, 최대 풍속 13.6km/h였습니다. 1947년 4월 28일, 페루 앞바다의 파도 위에서 뗏목 한 척이 돛을 올리고 태평양으로 나갔다.",
+      "significance": "고대 항해의 가능성을 실험한 탐험으로, 태평양 원주민 기원 논쟁과 해양 탐험사에 큰 반향을 일으켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kon-Tiki expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kontiki",
+      "1947",
+      "pacific",
+      "exploration",
+      "raft"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kon-Tiki_raft%2C_side_view.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Kon-Tiki_raft%2C_side_view.jpg/1280px-Kon-Tiki_raft%2C_side_view.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kon-Tiki_raft,_side_view.jpg",
+      "title": "File:Kon-Tiki raft, side view.jpg",
+      "dateLabel": "2024-06-20 (확정)",
+      "credit": "Wikipek / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "박물관에 전시된 콘티키호 뗏목 (2024년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 4월 28일, 뗏목 한 척이 페루의 하늘 아래에서 태평양을 건너는 101일의 항해를 시작했다."
+  },
+  {
+    "id": "world-muhammad-ali-refusal-1967",
+    "slug": "muhammad-ali-refusal-1967",
+    "mmdd": "04-28",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 4월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무하마드 알리, 징집을 거부하다",
+    "one_liner": "1967년 4월 28일, 무하마드 알리가 베트남전 징집을 거부해 세계 헤비급 타이틀을 빼앗겼습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴",
+      "country": "미국",
+      "lat": 29.76,
+      "lng": -95.369
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 21.8,
+      "temp_min_c": 18.4,
+      "temp_max_c": 25.8,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 29.0,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.7600&longitude=-95.3690&start_date=1967-04-28&end_date=1967-04-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 4월 28일, 헤비급 챔피언 무하마드 알리는 휴스턴의 징집 사무소에서 베트남전 참전을 거부했다. 그는 종교적 신념과 인종 차별에 대한 항의로 '나와 베트콩은 싸울 이유가 없다'고 말했고, 복싱 면허와 타이틀을 박탈당했다. 알리는 4년 가까이 링을 떠나며 반전과 인권의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 이슬비(WMO 51)에 최저 18.4°C·최고 25.8°C(일평균 21.8°C)였고, 강수량 0.3mm, 최대 풍속 29.0km/h였습니다. 1967년 4월 28일, 휴스턴의 아침 하늘 아래 알리는 징집 영장을 거부하고 링을 떠났다.",
+      "significance": "스포츠와 양심적 병역 거부의 상징적 사건으로, 반전 운동과 흑인 인권 운동에 큰 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Muhammad Ali (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "boxing",
+      "1967",
+      "ali",
+      "vietnam",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Muhammad_Ali_NYWTS.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/1280px-Muhammad_Ali_NYWTS.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+      "title": "File:Muhammad Ali NYWTS.jpg",
+      "dateLabel": "1967년",
+      "credit": "Ira Rosenberg / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1967년의 무하마드 알리",
+      "verified": true
+    },
+    "whyThisDaySky": "1967년 4월 28일, 세계 챔피언 무하마드 알리가 하늘 아래서 징집을 거부하며 전쟁에 등을 돌렸다."
+  },
+  {
+    "id": "world-degaulle-resign-1969",
+    "slug": "degaulle-resign-1969",
+    "mmdd": "04-28",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 4월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "드골의 사임 — 프랑스 제5공화국의 전환점",
+    "one_liner": "1969년 4월 28일, 샤를 드골 대통령이 국민투표 참패 뒤 자리에서 물러나 제5공화국 초기의 종막을 알렸습니다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.856,
+      "lng": 2.352
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 10.4,
+      "temp_min_c": 5.2,
+      "temp_max_c": 14.5,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 17.0,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8560&longitude=2.3520&start_date=1969-04-28&end_date=1969-04-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 4월 27일 치러진 지방분권·상원 개혁 국민투표가 부결되자, 샤를 드골 대통령은 다음 날인 4월 28일 사임을 발표했다. 1958년 제5공화국을 세운 그는 10년 넘게 프랑스를 이끌었고, 사임 다음 달 조르주 퐁피두가 대통령이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 격자는 이슬비(WMO 51)에 최저 5.2°C·최고 14.5°C(일평균 10.4°C)였고, 강수량 0.1mm, 최대 풍속 17.0km/h였습니다. 1969년 4월 28일, 파리의 봄 아침 하늘 아래 드골이 대통령직에서 물러난다는 성명을 발표했다.",
+      "significance": "전후 프랑스를 이끈 강력한 지도자의 퇴장으로, 제5공화국 정치 체제가 안정적으로 이어지는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Charles de Gaulle (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "france",
+      "1969",
+      "de-gaulle",
+      "resignation",
+      "politics"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Charles_de_Gaulle_%28cropped%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Charles_de_Gaulle_%28cropped%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_(cropped).jpg",
+      "title": "File:Charles de Gaulle (cropped).jpg",
+      "dateLabel": "1959년",
+      "credit": "SAS Scandinavian Airlines / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1959년 봄, 항공기를 살피는 샤를 드골 대통령",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 4월 28일, 국민투표의 심판을 받은 드골이 10년의 집권을 접고 엘리제궁을 떠났다."
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "kr-hanseong-government-1919",
+    "slug": "hanseong-government-1919",
+    "mmdd": "04-23",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 4월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한성정부 선포 — 서울에서 울린 '공화국 만세'",
+    "one_liner": "1919년 4월 23일, 서울에서 13도 대표 23명이 한성정부를 선포하며 민주공화제를 선언했습니다.",
+    "location": {
+      "name": "대한민국 서울 (봉춘관)",
+      "country": "일제강점기 조선",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 7.7,
+      "temp_min_c": 3.7,
+      "temp_max_c": 11.6,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1919-04-23T00:00:00Z&time_end=1919-04-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 4월 23일, 서울의 봉춘관에 '국민대회' 간판을 걸고 13도 대표 23명이 한성정부를 선포했다. 이승만을 집정관 총재, 이동휘를 국무총리 총재로 하는 민주공화제 정부를 선언하고, 납세 거부와 적의 명령 거부를 담은 임시정부령을 발표했다. 한성정부는 그해 9월 11일 상하이 임시정부와 대한국민의회를 아우르는 통합 대한민국 임시정부로 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한민국 서울 격자는 최저 3.7°C·최고 11.6°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1919년 4월 23일, 서울 봉춘관 앞 거리에서 '공화국 만세'를 외치는 사람들의 목소리가 터져 나왔다.",
+      "significance": "국내에서 수립된 임시정부로, 대한민국 임시정부 통합의 법통적 근거가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한성정부 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%84%B1%EC%A0%95%EB%B6%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1919",
+      "seoul",
+      "provisional-government",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1919년 4월 23일, 서울 한복판에서 '공화국 만세'가 외쳐지며 한성정부가 선포됐다."
+  },
+  {
+    "id": "world-soyuz-1-1967",
+    "slug": "soyuz-1-1967",
+    "mmdd": "04-23",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 4월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "소유즈 1호 — 첫 유인 소유즈의 비극",
+    "one_liner": "1967년 4월 23일, 블라디미르 코마로프를 태운 소유즈 1호가 발사됐지만 이튿날 귀환 도중 추락해 그가 숨졌습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.7,
+      "temp_min_c": 18.2,
+      "temp_max_c": 27.6,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 23.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1967-04-23&end_date=1967-04-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 4월 23일, 소유즈 1호가 블라디미르 코마로프를 태우고 바이코누르에서 발사됐다. 우주선은 발사 직후부터 여러 고장을 겪었고, 4월 24일 귀환 낙하산이 펴지지 않아 지면에 추락했다. 코마로프는 우주 비행 중 처음으로 목숨을 잃은 우주비행사가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 이슬비(WMO 51)에 최저 18.2°C·최고 27.6°C(일평균 22.7°C)였고, 강수량 0.4mm, 최대 풍속 23.0km/h였습니다. 1967년 4월 23일, 바이코누르의 하늘로 첫 유인 소유즈 우주선이 올랐지만 이튿날 귀환은 비극으로 끝났다.",
+      "significance": "우주 비행 최초의 사망 사고로, 소련의 달 경쟁 계획을 멈춰 세우고 우주선 안전 설계를 다시 묻게 했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Soyuz 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Soyuz_1"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "soyuz-1",
+      "1967",
+      "komarov",
+      "soviet",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1967년 4월 23일, 첫 유인 소유즈 우주선이 하늘로 오른 지 하루 만에 코마로프가 숨졌다."
+  },
+  {
+    "id": "world-tbmm-1920",
+    "slug": "tbmm-1920",
+    "mmdd": "04-23",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 4월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "터키 대국민의회 — 앙카라에서 시작된 새 나라",
+    "one_liner": "1920년 4월 23일, 무스타파 케말이 앙카라에 터키 대국민의회를 소집하며 오스만 제국에 맞선 독립 전쟁의 중심을 세웠습니다.",
+    "location": {
+      "name": "터키 앙카라",
+      "country": "터키",
+      "lat": 39.925,
+      "lng": 32.854
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 14.8,
+      "temp_min_c": 9.4,
+      "temp_max_c": 20.2,
+      "precip_mm": 1.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=39.9250&longitude=32.8540&time_start=1920-04-23T00:00:00Z&time_end=1920-04-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1920년 4월 23일, 무스타파 케말의 주도로 앙카라에서 대국민의회가 처음 열렸다. 의회는 오스만 제국의 술탄 정부에 반기를 들고 튀르키예 독립 전쟁의 중심 기관이 됐으며, 오늘날 4월 23일은 튀르키예의 '국가 주권과 어린이의 날'이다.",
+      "weather_context": "20CRv3 재분석에서 이날 터키 앙카라 격자는 최저 9.4°C·최고 20.2°C, 강수량 1.7mm의 비 날씨로 재분석됩니다. 1920년 4월 23일, 앙카라의 봄 하늘 아래 소박한 의회 건물에 각지의 대표들이 모여들었다.",
+      "significance": "터키 공화국 수립의 씨앗이 된 의회로, 민족 독립 전쟁을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Grand National Assembly of Turkey (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "turkey",
+      "1920",
+      "ankara",
+      "parliament",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Opening_of_the_Grand_National_Assembly%2C_23_April_1920.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Opening_of_the_Grand_National_Assembly%2C_23_April_1920.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Grand_National_Assembly,_23_April_1920.jpg",
+      "title": "File:Opening of the Grand National Assembly, 23 April 1920.jpg",
+      "dateLabel": "1920-04-23 (확정)",
+      "credit": "Image from www.arastiralim.net / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1920년 4월 23일, 앙카라에서 열린 터키 대국민의회 개원식",
+      "verified": true
+    },
+    "whyThisDaySky": "1920년 4월 23일, 앙카라에 모인 대표들이 오스만의 수도가 아닌 곳에서 새 나라의 의회를 열었다."
+  }
+]

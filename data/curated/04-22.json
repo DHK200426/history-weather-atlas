@@ -1,0 +1,231 @@
+[
+  {
+    "id": "kr-gapyeong-battle-1951",
+    "slug": "gapyeong-battle-1951",
+    "mmdd": "04-22",
+    "year": 1951,
+    "solar_year": 1951,
+    "display_date": "1951년 4월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "가평 전투 — 중공군 춘계공세를 막아낸 3일",
+    "one_liner": "1951년 4월 22일, 오스트레일리아·캐나다 등 영연방군이 가평에서 중국인민지원군의 대공세를 사흘간 막아냈습니다.",
+    "location": {
+      "name": "대한민국 경기도 가평군 북면",
+      "country": "대한민국",
+      "lat": 37.83,
+      "lng": 127.51
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.0,
+      "temp_min_c": 2.4,
+      "temp_max_c": 16.3,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 22.9,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.8300&longitude=127.5100&start_date=1951-04-22&end_date=1951-04-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1951년 4월 22일부터 25일까지 경기도 가평군 북면 목동리와 이곡리 일대에서 영연방 27여단이 중국인민지원군의 공세를 막아냈다. 오스트레일리아 왕립연대 3대대와 캐나다 패트리샤 공주 경보병대대가 탄약이 떨어질 때까지 버텼고, 유엔군은 서울로 향하는 길을 지켜냈다. 이 전투로 두 부대는 대통령 부대 표창을 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 경기도 가평군 북면 격자는 이슬비(WMO 51)에 최저 2.4°C·최고 16.3°C(일평균 9.0°C)였고, 강수량 0.3mm, 최대 풍속 22.9km/h였습니다. 1951년 4월 22일 밤, 가평의 산등성이마다 중공군의 조명탄이 하늘을 밝히며 공세가 시작됐다.",
+      "significance": "중공군 춘계공세를 멈춘 전투로, 서울 방어와 한국전쟁의 전선 안정에 결정적이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 가평 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%ED%8F%89_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1951",
+      "korean-war",
+      "gapyeong",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/US_M4A3E8_Sherman_approaches_B_Company%2C_3RAR_position_at_Kapyong.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/US_M4A3E8_Sherman_approaches_B_Company%2C_3RAR_position_at_Kapyong.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:US_M4A3E8_Sherman_approaches_B_Company,_3RAR_position_at_Kapyong.jpg",
+      "title": "File:US M4A3E8 Sherman approaches B Company, 3RAR position at Kapyong.jpg",
+      "dateLabel": "1951-04-23 (확정)",
+      "credit": "Parry, Raymond Norman (Ray) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1951년 4월 23일, 가평 전선으로 이동하는 미군 셔먼 전차",
+      "verified": true
+    },
+    "whyThisDaySky": "1951년 4월 22일, 가평의 산 위로 터진 불꽃이 사흘간의 혈전을 알리며 서울로 가는 길을 막아섰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-earth-day-1970",
+    "slug": "earth-day-1970",
+    "mmdd": "04-22",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 4월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첫 지구의 날 — 거리로 나온 2천만 명",
+    "one_liner": "1970년 4월 22일, 미국에서 2천만 명이 참여하는 첫 지구의 날 행사가 열려 환경 보호가 정치 의제가 됐습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.8977,
+      "lng": -77.0365
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 13.9,
+      "temp_min_c": 6.6,
+      "temp_max_c": 21.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.1,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1970-04-22&end_date=1970-04-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 4월 22일, 미국 전역에서 대학생과 시민 2천만 명이 참여한 첫 지구의 날 행사가 열렸다. 공해와 생태계 파괴에 대한 관심을 불러일으킨 이날은 이후 1970년 미국환경청(EPA) 설립과 환경 법안의 출발점이 됐고, 지구의 날은 전 세계 기념일로 자리 잡았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 격자는 구름 조금(WMO 2)에 최저 6.6°C·최고 21.3°C(일평균 13.9°C)였고, 강수량 0.0mm, 최대 풍속 14.1km/h였습니다. 1970년 4월 22일, 워싱턴의 봄 하늘 아래 학생과 시민들이 지구를 지키자는 팻말을 들고 거리로 나왔다.",
+      "significance": "현대 환경 운동의 출발점으로, 환경 문제를 일상 정치의 중심으로 끌어올렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Earth Day (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Earth_Day"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "earth-day",
+      "1970",
+      "environment",
+      "usa",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Earth-Day-Austan1-web.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Earth-Day-Austan1-web.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Earth-Day-Austan1-web.jpg",
+      "title": "File:Earth-Day-Austan1-web.jpg",
+      "dateLabel": "1970-04-22 (확정)",
+      "credit": "Peter54321 / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1970년 4월 22일, 첫 지구의 날 필라델피아 페어마운트 공원에서 연설하는 오스틴 리브라흐",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 4월 22일, 사람들이 하늘 아래로 나와 지구의 공기와 물을 지키자고 처음으로 한목소리를 냈다."
+  },
+  {
+    "id": "world-knox-johnston-1969",
+    "slug": "knox-johnston-1969",
+    "mmdd": "04-22",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 4월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "녹스존스턴 — 홀로 쉬지 않고 세계를 돌다",
+    "one_liner": "1969년 4월 22일, 로빈 녹스존스턴이 313일간 무기항 단독 세계 일주를 마치고 영국 콘월에 돌아왔습니다.",
+    "location": {
+      "name": "영국 콘월주 팰머스",
+      "country": "영국",
+      "lat": 50.15,
+      "lng": -5.07
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 8.2,
+      "temp_min_c": 6.2,
+      "temp_max_c": 10.3,
+      "precip_mm": 5.4,
+      "wind_kmh_max": 38.6,
+      "station_distance_km": 8.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.1500&longitude=-5.0700&start_date=1969-04-22&end_date=1969-04-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 6월 14일 영국 팰머스에서 출발한 로빈 녹스존스턴은 32피트 범선 수하일리호를 타고 313일 동안 한 번도 항구에 들르지 않고 세계를 돌았다. 1969년 4월 22일 팰머스로 귀환하며 인류 최초의 무기항 단독 세계 일주를 이뤄냈다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 콘월주 팰머스 격자는 이슬비(WMO 55)에 최저 6.2°C·최고 10.3°C(일평균 8.2°C)였고, 강수량 5.4mm, 최대 풍속 38.6km/h였습니다. 1969년 4월 22일, 콘월 앞바다의 봄 안개 속에서 수하일리호가 팰머스 항으로 미끄러져 들어왔다.",
+      "significance": "무기항 단독 세계 일주를 처음 성공시켜, 이후 해양 요트 경기와 항해사들에게 전설이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Robin Knox-Johnston (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Robin_Knox-Johnston"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "sailing",
+      "1969",
+      "circumnavigation",
+      "britain",
+      "knox-johnston"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Suhaili.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Suhaili.jpg/1280px-Suhaili.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Suhaili.jpg",
+      "title": "File:Suhaili.jpg",
+      "dateLabel": "2018-05-13 (확정)",
+      "credit": "Thomas Keyser / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "박물관에 보존된 로빈 녹스존스턴의 범선 수하일리호 (2018년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 4월 22일, 313일 동안 파도를 견딘 작은 배가 팰머스의 하늘 아래로 돌아왔다."
+  }
+]

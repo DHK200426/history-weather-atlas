@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-appomattox-1865",
+    "slug": "appomattox-1865",
+    "mmdd": "04-09",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 4월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애포매톡스 항복 — 남북전쟁의 마지막 날",
+    "one_liner": "1865년 4월 9일, 로버트 E. 리 장군이 애포매톡스 법원에서 그랜트에게 항복하며 4년의 남북전쟁이 막을 내렸습니다.",
+    "location": {
+      "name": "미국 버지니아주 애포매톡스 법원",
+      "country": "미국",
+      "lat": 37.377,
+      "lng": -78.796
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.4,
+      "temp_min_c": 4.7,
+      "temp_max_c": 12.2,
+      "precip_mm": 4.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=37.3770&longitude=281.2040&time_start=1865-04-09T00:00:00Z&time_end=1865-04-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 4월 9일, 남군 총사령관 로버트 E. 리는 버지니아주 애포매톡스 법원에서 그랜트 장군의 북군에 항복했다. 북버지니아군 약 2만 7,000명이 무기를 내려놓았고, 이 항복으로 미국 남북전쟁의 주요 전투가 끝났다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 버지니아주 애포매톡스 법원 격자는 최저 4.7°C·최고 12.2°C, 강수량 4.1mm의 비 날씨로 재분석됩니다. 1865년 4월 9일 아침, 버지니아의 봄 하늘 아래 두 군대의 사령관이 작은 법원 건물에서 마주 앉았다.",
+      "significance": "남북전쟁을 끝낸 항복으로, 미국의 노예제 폐지와 연방 재통합의 길이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Appomattox Court House (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "civil-war",
+      "1865",
+      "appomattox",
+      "lincoln",
+      "surrender"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg/1280px-General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg",
+      "title": "File:General Robert E. Lee surrenders at Appomattox Court House 1865.jpg",
+      "dateLabel": "19세기",
+      "credit": "Thomas Nast / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1865년 애포매톡스 법원에서의 리 장군 항복을 그린 19세기 석판화 (재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1865년 4월 9일, 4년간 피를 흘린 미국 남북전쟁이 버지니아의 한 법원 마당에서 끝났다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-concorde-002-1969",
+    "slug": "concorde-002-1969",
+    "mmdd": "04-09",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 4월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콩코드 002 첫 비행 — 영국이 날린 음속 여객기",
+    "one_liner": "1969년 4월 9일, 영국이 만든 콩코드 시제기 002가 브리스틀 인근에서 첫 시험 비행에 성공했습니다.",
+    "location": {
+      "name": "영국 글로스터셔주 필턴",
+      "country": "영국",
+      "lat": 51.51,
+      "lng": -2.55
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.6,
+      "temp_min_c": 5.9,
+      "temp_max_c": 15.2,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1969_TMIN_2m.nc?var=tmin&latitude=51.5100&longitude=357.4500&time_start=1969-04-09T00:00:00Z&time_end=1969-04-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1969년 4월 9일, 영국 항공기공사가 만든 콩코드 시제기 002가 필턴 공장을 이륙해 페어퍼드 공군기지까지 첫 비행을 마쳤다. 프랑스의 001호가 한 달여 먼저 날았고, 두 나라가 함께 개발한 초음속 여객기는 1976년 정식 운항에 들어갔다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 글로스터셔주 필턴 격자는 최저 5.9°C·최고 15.2°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1969년 4월 9일, 글로스터셔의 하늘을 가르며 콩코드 002호가 첫 이륙을 했다.",
+      "significance": "초음속 여객기 시대를 연 시험 비행으로, 유럽 항공 산업의 기술 협력과 한계를 동시에 보여 준 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Concorde (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Concorde"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "concorde",
+      "1969",
+      "aviation",
+      "britain",
+      "supersonic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/British_Aircraft_Corporation_Concorde_%E2%80%98G-BSST%E2%80%99_%2849939259187%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/British_Aircraft_Corporation_Concorde_%E2%80%98G-BSST%E2%80%99_%2849939259187%29.jpg/1280px-British_Aircraft_Corporation_Concorde_%E2%80%98G-BSST%E2%80%99_%2849939259187%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:British_Aircraft_Corporation_Concorde_%E2%80%98G-BSST%E2%80%99_(49939259187).jpg",
+      "title": "File:British Aircraft Corporation Concorde ‘G-BSST’ (49939259187).jpg",
+      "dateLabel": "2019-06-30 (확정)",
+      "credit": "Alan Wilson from Peterborough, Cambs, UK / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "박물관에 보존된 콩코드 시제기 002호(G-BSST, 2019년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 4월 9일, 영국의 콩코드 002호가 처음으로 하늘을 날아 음속 여객기의 시대를 예고했다."
+  },
+  {
+    "id": "world-tornado-outbreak-1947",
+    "slug": "tornado-outbreak-1947",
+    "mmdd": "04-09",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 4월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1947년 4월 대발생 — 하나의 슈퍼셀이 만든 181명의 희생",
+    "one_liner": "1947년 4월 9일, 텍사스·오클라호마·캔자스를 잇는 단일 슈퍼셀에서 토네이도가 연달아 태어나 181명이 숨졌습니다.",
+    "location": {
+      "name": "미국 오클라호마주 우드워드",
+      "country": "미국",
+      "lat": 36.434,
+      "lng": -99.39
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 11.5,
+      "temp_min_c": 6.6,
+      "temp_max_c": 18.1,
+      "precip_mm": 4.1,
+      "wind_kmh_max": 45.6,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.4340&longitude=-99.3900&start_date=1947-04-09&end_date=1947-04-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 4월 9일, 하나의 거대한 슈퍼셀이 텍사스주 글레이저와 히긴스, 오클라호마주 우드워드를 차례로 강타했다. 이 토네이도 가족은 이동 경로를 바꾸며 오클라호마와 캔자스까지 이어질 정도로 무서운 위력을 보였다. 이날과 이어진 폭풍으로 181명이 숨지고 970명이 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오클라호마주 우드워드 격자는 비(WMO 61)에 최저 6.6°C·최고 18.1°C(일평균 11.5°C)였고, 강수량 4.1mm, 최대 풍속 45.6km/h였습니다. 1947년 4월 9일, 하루 종일 뇌운이 텍사스와 오클라호마 평원 위에 머물며 회오리를 하나씩 쏟아냈다.",
+      "significance": "단일 슈퍼셀이 장거리에 걸쳐 여러 토네이도를 낳는 현상을 보여 준 대표 사례로, 토네이도 연구의 중요한 기록이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of April 9–11, 1947 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_April_9%E2%80%9311,_1947"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1947",
+      "woodward",
+      "oklahoma",
+      "supercell"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Aerial_of_Woodward_after_1947_tornado.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Aerial_of_Woodward_after_1947_tornado.jpg/1280px-Aerial_of_Woodward_after_1947_tornado.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_of_Woodward_after_1947_tornado.jpg",
+      "title": "File:Aerial of Woodward after 1947 tornado.jpg",
+      "dateLabel": "1947-04-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1947년 4월, 토네이도가 지나간 뒤 오클라호마주 우드워드의 항공 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 4월 9일, 평원 위의 거대한 뇌운 하나가 글레이저에서 우드워드까지 회오리를 쏟아냈다."
+  }
+]

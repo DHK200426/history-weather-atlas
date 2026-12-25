@@ -1,0 +1,222 @@
+[
+  {
+    "id": "kr-syngman-rhee-resign-1960",
+    "slug": "syngman-rhee-resign-1960",
+    "mmdd": "04-26",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "이승만 하야 — 4·19 혁명이 이긴 날",
+    "one_liner": "1960년 4월 26일, 이승만 대통령이 4·19 혁명의 물결에 밀려 하야 성명을 발표하며 12년의 집권을 끝냈습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.7,
+      "temp_min_c": 8.7,
+      "temp_max_c": 22.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1960-04-26&end_date=1960-04-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 4월 26일, 이승만 대통령이 국민에게 하야 성명을 발표했다. 4월 19일 학생과 시민 시위, 4월 25일 교수단 시위로 항쟁이 거세지자 그는 자리에서 물러났고, 이튿날 국회에 사임서를 냈다. 이로써 제1공화국이 끝나고 허정 과도정부와 제2공화국이 들어섰다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 8.7°C·최고 22.2°C(일평균 15.7°C)였고, 강수량 0.0mm, 최대 풍속 16.6km/h였습니다. 1960년 4월 26일, 서울의 봄 하늘 아래에서 이승만 대통령의 12년 집권이 막을 내렸다.",
+      "significance": "4·19 혁명의 승리를 확정지어, 대한민국 최초로 국민의 시위로 정권이 바뀐 민주주의의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 4·19 혁명 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/4%C2%B719_%ED%98%81%EB%AA%85"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1960",
+      "seoul",
+      "april-19",
+      "democracy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Syngman_Rhee%2C_1951-May-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Syngman_Rhee%2C_1951-May-1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Syngman_Rhee,_1951-May-1.jpg",
+      "title": "File:Syngman Rhee, 1951-May-1.jpg",
+      "dateLabel": "1951-05-01 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "이승만 대통령 (1951년)",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 4월 26일, 4·19 혁명의 함성이 이승만 대통령을 권좌에서 내리고 대한민국의 봄을 열었다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-chernobyl-1986",
+    "slug": "chernobyl-1986",
+    "mmdd": "04-26",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 4월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "체르노빌 원자력 발전소 폭발",
+    "one_liner": "1986년 4월 26일 새벽, 체르노빌 4호 원자로가 폭발해 방사성 물질이 바람을 타고 유럽 전역으로 퍼졌습니다.",
+    "location": {
+      "name": "우크라이나 프리피야티 (체르노빌)",
+      "country": "소련 (현 우크라이나)",
+      "lat": 51.389,
+      "lng": 30.099
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 14.1,
+      "temp_min_c": 7.6,
+      "temp_max_c": 20.0,
+      "precip_mm": 1.0,
+      "wind_kmh_max": 12.6,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3890&longitude=30.0990&start_date=1986-04-26&end_date=1986-04-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 4월 26일 새벽 1시 23분, 소련 우크라이나의 체르노빌 원자력 발전소 4호 원자로가 출력 시험 도중 폭발했다. 폭발과 화재로 방사성 물질이 대기로 방출되어 바람을 타고 스칸디나비아와 유럽 전역으로 퍼졌다. 수십 명이 급성 방사선 피해로 숨고 수십만 명이 고향을 떠났다.",
+      "weather_context": "ERA5 재분석에서 이날 우크라이나 프리피야티 격자는 이슬비(WMO 55)에 최저 7.6°C·최고 20.0°C(일평균 14.1°C)였고, 강수량 1.0mm, 최대 풍속 12.6km/h였습니다. 1986년 4월 26일 새벽, 체르노빌 4호 원자로의 폭발로 방사성 구름이 프리피야티의 밤하늘로 올라갔다.",
+      "significance": "인류 역사상 최악의 원자력 사고로, 원자력 안전과 냉전 정보 체계의 문제를 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Chernobyl disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "chernobyl",
+      "1986",
+      "nuclear",
+      "ukraine",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/IAEA_02790015_%285613115146%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/IAEA_02790015_%285613115146%29.jpg/1280px-IAEA_02790015_%285613115146%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg",
+      "title": "File:IAEA 02790015 (5613115146).jpg",
+      "dateLabel": "1986-04-26 (확정)",
+      "credit": "IAEA Imagebank / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1986년, 체르노빌 원자력 발전소 4호 원자로",
+      "verified": true
+    },
+    "whyThisDaySky": "1986년 4월 26일, 체르노빌의 밤하늘이 폭발하며 바람을 탄 방사능 구름이 유럽 하늘을 덮었다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 1시 23분"
+  },
+  {
+    "id": "world-daulatpur-saturia-tornado-1989",
+    "slug": "daulatpur-saturia-tornado-1989",
+    "mmdd": "04-26",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 4월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "다울라트푸르 토네이도 — 기록상 최다 희생",
+    "one_liner": "1989년 4월 26일, 방글라데시 마니크간지에서 토네이도가 지나가며 약 1,300명이 숨져 역대 최악의 토네이도가 됐습니다.",
+    "location": {
+      "name": "방글라데시 마니크간지구",
+      "country": "방글라데시",
+      "lat": 23.87,
+      "lng": 90.05
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 30.2,
+      "temp_min_c": 26.5,
+      "temp_max_c": 36.8,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 26.2,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.8700&longitude=90.0500&start_date=1989-04-26&end_date=1989-04-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 4월 26일, 방글라데시 마니크간지구의 다울라트푸르와 사투리아를 거대한 토네이도가 휩쓸었다. 세계기상기구는 이 토네이도의 사망자를 약 1,300명으로 추정하며, 기록상 가장 많은 인명을 앗아간 토네이도로 남아 있다.",
+      "weather_context": "ERA5 재분석에서 이날 방글라데시 마니크간지구 격자는 이슬비(WMO 55)에 최저 26.5°C·최고 36.8°C(일평균 30.2°C)였고, 강수량 1.1mm, 최대 풍속 26.2km/h였습니다. 1989년 4월 26일, 방글라데시 마니크간지의 하늘에서 내려온 토네이도가 두 마을을 지워 버렸다.",
+      "significance": "사망자 수에서 역대 최악의 토네이도로 기록돼, 방글라데시의 기상 대비와 건축 안전에 대한 논의를 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Daulatpur–Saturia tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Daulatpur%E2%80%93Saturia_tornado"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tornado",
+      "1989",
+      "bangladesh",
+      "deadliest",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1989년 4월 26일, 방글라데시의 작은 마을 위로 내려앉은 회오리가 기록상 가장 많은 목숨을 앗아갔다."
+  }
+]

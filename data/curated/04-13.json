@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-apollo-13-1970",
+    "slug": "apollo-13-1970",
+    "mmdd": "04-13",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 4월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 13호 — '휴스턴, 문제가 생겼습니다'",
+    "one_liner": "1970년 4월 13일, 아폴로 13호의 산소 탱크가 폭발해 달 착륙이 중단되고 세 우주비행사의 귀환 작전이 시작됐습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴 (NASA 존슨 우주센터)",
+      "country": "미국",
+      "lat": 29.559,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.9,
+      "temp_min_c": 17.2,
+      "temp_max_c": 24.7,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 14.2,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5590&longitude=-95.0900&start_date=1970-04-13&end_date=1970-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 4월 13일 밤, 아폴로 13호의 서비스 모듈 산소 탱크가 폭발했다. 세 우주비행사는 달 착륙을 포기하고 달 착륙선을 구명정 삼아 지구로 돌아왔으며, 4월 17일 태평양에 무사히 귀환했다. 이 사고는 우주 개발 역사상 가장 극적인 구조 작전으로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 이슬비(WMO 51)에 최저 17.2°C·최고 24.7°C(일평균 20.9°C)였고, 강수량 0.4mm, 최대 풍속 14.2km/h였습니다. 1970년 4월 13일 밤, 지구에서 33만km 떨어진 우주에서 '휴스턴, 문제가 생겼습니다'라는 무전이 울렸다.",
+      "significance": "우주 비행의 위험성과 지상 관제의 역할을 보여 준 사례로, 이후 우주선 안전 설계가 크게 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 13 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_13"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "apollo-13",
+      "1970",
+      "nasa",
+      "space",
+      "rescue"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Apollo_13_LM_with_Mailbox.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Apollo_13_LM_with_Mailbox.jpg/1280px-Apollo_13_LM_with_Mailbox.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_LM_with_Mailbox.jpg",
+      "title": "File:Apollo 13 LM with Mailbox.jpg",
+      "dateLabel": "1970-04-17 (확정)",
+      "credit": "NASA Astronaut (either James A. Lovell , John L. Swigert , or Fred W. Haise ) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1970년 4월 17일, 아폴로 13호 달 착륙선 내부와 산소 정화 장치 '메일박스'",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 4월 13일, 달을 향하던 세 사람의 우주선에서 폭발이 일어나며 인류가 처음으로 우주에서의 구명 작전을 벌였다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 9시 7분 (휴스턴 시간)"
+  },
+  {
+    "id": "world-vienna-1945",
+    "slug": "vienna-1945",
+    "mmdd": "04-13",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 4월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "소련군, 빈 점령 — 제2차 세계대전의 종막",
+    "one_liner": "1945년 4월 13일, 소련군이 오스트리아 빈을 점령하며 나치 독일의 지배가 끝났습니다.",
+    "location": {
+      "name": "오스트리아 빈",
+      "country": "오스트리아",
+      "lat": 48.208,
+      "lng": 16.373
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.2,
+      "temp_min_c": 9.3,
+      "temp_max_c": 16.7,
+      "precip_mm": 3.4,
+      "wind_kmh_max": 22.1,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.2080&longitude=16.3730&start_date=1945-04-13&end_date=1945-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 4월 13일, 소련 제2·제3우크라이나 방면군이 거리마다 이어진 시가전 끝에 오스트리아 빈을 점령했다. 3월 16일 시작된 공세 이후 일주일 넘게 도시를 둘러싼 싸움이 이어졌고, 빈은 10년간 연합국 4개국이 나눠 관리하게 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 오스트리아 빈 격자는 이슬비(WMO 51)에 최저 9.3°C·최고 16.7°C(일평균 13.2°C)였고, 강수량 3.4mm, 최대 풍속 22.1km/h였습니다. 1945년 4월 13일, 빈의 거리마다 연기가 피어오르는 가운데 소련군이 도시 중심에 깃발을 세웠다.",
+      "significance": "제2차 세계대전 종전 직전의 큰 전환점으로, 오스트리아의 전후 처리와 냉전 분단의 씨앗이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vienna offensive (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vienna_offensive"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "ww2",
+      "1945",
+      "vienna",
+      "soviet",
+      "capture"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/9_GMK_Vienna_1945.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/9_GMK_Vienna_1945.jpg/1280px-9_GMK_Vienna_1945.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:9_GMK_Vienna_1945.jpg",
+      "title": "File:9 GMK Vienna 1945.jpg",
+      "dateLabel": "1945년",
+      "credit": "sconosciuto / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년, 빈으로 진격하는 소련군 제9근위기계화군단의 셔먼 전차",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 4월 13일, 소련군이 빈에 들어서며 나치 독일의 마지막 방어선 중 하나가 무너졌다."
+  },
+  {
+    "id": "world-transit-1b-1960",
+    "slug": "transit-1b-1960",
+    "mmdd": "04-13",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "트랜싯 1B — 위성으로 위치를 재다",
+    "one_liner": "1960년 4월 13일, 미국이 첫 위성항법 실험 위성 트랜싯 1B를 발사해 위성으로 배의 위치를 잡는 시대가 열렸습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.392,
+      "lng": -80.608
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.0,
+      "temp_min_c": 18.9,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.8,
+      "station_distance_km": 9.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=1960-04-13&end_date=1960-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 4월 13일, 미국 해군의 트랜싯 1B가 케이프커내버럴에서 발사돼 궤도에 올랐다. 이 위성은 지구를 도는 동안 보내는 신호를 받아 잠수함과 선박의 위치를 정하는 실험을 성공시켰고, 1964년부터 트랜싯 항법 체계가 본격 운용됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 18.9°C·최고 23.2°C(일평균 21.0°C)였고, 강수량 0.0mm, 최대 풍속 21.8km/h였습니다. 1960년 4월 13일, 케이프커내버럴의 하늘로 항법의 기준이 될 작은 위성이 올랐다.",
+      "significance": "GPS의 전신인 첫 위성항법 시스템의 출발점으로, 해양과 항공 항법을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Transit (satellite navigation system) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Transit_(satellite_navigation_system)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "transit",
+      "1960",
+      "navigation",
+      "satellite",
+      "navy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Transit_1B_%28cropped%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Transit_1B_%28cropped%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Transit_1B_(cropped).jpg",
+      "title": "File:Transit 1B (cropped).jpg",
+      "dateLabel": "1960년",
+      "credit": "National Museum of the U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "트랜싯 1B 위성",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 4월 13일, 하늘에서 신호를 보내는 위성을 받아 자기 위치를 재는 첫 시대가 열렸다."
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-apollo-16-1972",
+    "slug": "apollo-16-1972",
+    "mmdd": "04-16",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 4월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 16호 — 달의 고원으로 떠나다",
+    "one_liner": "1972년 4월 16일, 아폴로 16호가 케네디 우주센터에서 발사돼 달의 데카르트 고원을 향해 떠났습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.4,
+      "temp_min_c": 20.8,
+      "temp_max_c": 26.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1972-04-16&end_date=1972-04-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 4월 16일, 아폴로 16호가 케네디 우주센터에서 새턴 V 로켓으로 발사됐다. 존 영과 찰스 듀크가 달의 데카르트 고원에 착륙해 71시간가량 머무르며 월면차를 처음으로 고지대에서 운용했고, 4월 27일 지구로 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 맑음(WMO 0)에 최저 20.8°C·최고 26.9°C(일평균 24.4°C)였고, 강수량 0.0mm, 최대 풍속 16.3km/h였습니다. 1972년 4월 16일 오후, 케네디 우주센터의 하늘로 아폴로 16호가 올랐다.",
+      "significance": "아폴로 계획의 다섯 번째 달 착륙 임무로, 달 고지대의 지질을 처음 조사했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 16 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_16"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "apollo-16",
+      "1972",
+      "moon",
+      "nasa",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Apollo_16_Launch_-_GPN-2000-000638.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Apollo_16_Launch_-_GPN-2000-000638.jpg/1280px-Apollo_16_Launch_-_GPN-2000-000638.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_16_Launch_-_GPN-2000-000638.jpg",
+      "title": "File:Apollo 16 Launch - GPN-2000-000638.jpg",
+      "dateLabel": "1972-04-16 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 4월 16일, 발사되는 아폴로 16호",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 4월 16일, 아폴로 16호가 케네디 우주센터의 하늘을 가르며 달의 고원으로 향했다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-quimby-channel-1912",
+    "slug": "quimby-channel-1912",
+    "mmdd": "04-16",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 4월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "해리엇 퀌비 — 첫 여성의 영국해협 비행",
+    "one_liner": "1912년 4월 16일, 해리엇 퀌비가 영국에서 프랑스까지 영국해협을 홀로 건너며 여성 최초의 비행을 해냈습니다.",
+    "location": {
+      "name": "영국해협 (두버–칼레)",
+      "country": "영국",
+      "lat": 51.04,
+      "lng": 1.58
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 7.9,
+      "temp_min_c": 5.0,
+      "temp_max_c": 10.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1912_TMIN_2m.nc?var=tmin&latitude=51.0400&longitude=1.5800&time_start=1912-04-16T00:00:00Z&time_end=1912-04-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1912년 4월 16일, 미국의 여성 비행사 해리엇 퀌비가 모노코트 비행기를 몰고 잉글랜드 두버를 이륙해 프랑스 칼레 부근에 착륙했다. 약 59분 만에 영국해협을 건너 여성 최초로 이 해로를 비행했다. 불과 3개월 뒤 비행 사고로 세상을 떠났다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국해협 격자는 최저 5.0°C·최고 10.8°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1912년 4월 16일, 안개 낀 영국해협의 하늘을 작은 비행기 한 대가 홀로 건너갔다.",
+      "significance": "여성 항공사의 선구자로, 여성도 장거리 비행을 할 수 있음을 세계에 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Harriet Quimby (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Harriet_Quimby"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1912",
+      "quimby",
+      "english-channel",
+      "woman"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Harriet_Quimby_in_1911.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Harriet_Quimby_in_1911.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Harriet_Quimby_in_1911.png",
+      "title": "File:Harriet Quimby in 1911.png",
+      "dateLabel": "1911년",
+      "credit": "Leslie Ronald Jones / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1911년의 해리엇 퀌비",
+      "verified": true
+    },
+    "whyThisDaySky": "1912년 4월 16일, 해리엇 퀌비가 영국해협의 하늘을 홀로 건너며 여성 비행의 새 장을 열었다."
+  },
+  {
+    "id": "world-lenin-return-1917",
+    "slug": "lenin-return-1917",
+    "mmdd": "04-16",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 4월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레닌, 페트로그라드로 돌아오다 — 봉인된 열차",
+    "one_liner": "1917년 4월 16일, 망명지 스위스를 떠난 레닌이 봉인 열차를 타고 페트로그라드에 도착해 혁명의 방향을 틀었습니다.",
+    "location": {
+      "name": "러시아 페트로그라드 (핀란드역)",
+      "country": "러시아",
+      "lat": 59.955,
+      "lng": 30.356
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 5.8,
+      "temp_min_c": 1.6,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 8.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 8.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=59.9550&longitude=30.3560&time_start=1917-04-16T00:00:00Z&time_end=1917-04-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 4월 16일, 블라디미르 레닌이 독일의 허락으로 '봉인 열차'를 타고 스위스에서 페트로그라드로 돌아왔다. 핀란드역에 도착하자 군중이 그를 맞았고, 그는 이튿날 '4월 테제'를 발표해 소비에트 권력 장악을 주장했다. 이는 볼셰비키 혁명의 방향을 결정지었다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 페트로그라드 격자는 최저 1.6°C·최고 10.0°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1917년 4월 16일 밤, 페트로그라드 핀란드역의 지붕 아래로 레닌이 검은 차에서 내렸다.",
+      "significance": "볼셰비키가 임시정부와 결별하고 권력 장악으로 나아가는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vladimir Lenin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "lenin",
+      "1917",
+      "russia",
+      "revolution",
+      "train"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1917년 4월 16일, 10년 만에 고국 땅을 밟은 레닌이 페트로그라드의 밤하늘 아래서 혁명의 방향을 바꿨다.",
+    "time_of_day": "night"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "kr-provisional-government-1919",
+    "slug": "provisional-government-1919",
+    "mmdd": "04-11",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 4월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대한민국 임시정부 수립 — 상하이의 불꽃",
+    "one_liner": "1919년 4월 11일, 상하이에서 임시의정원이 대한민국 임시정부를 세우고 임시 헌장을 채택했습니다.",
+    "location": {
+      "name": "중화민국 상하이 프랑스 조계",
+      "country": "중화민국",
+      "lat": 31.21,
+      "lng": 121.46
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 10.2,
+      "temp_min_c": 6.7,
+      "temp_max_c": 13.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=31.2100&longitude=121.4600&time_start=1919-04-11T00:00:00Z&time_end=1919-04-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 4월 11일, 상하이의 임시의정원 회의에서 국호를 '대한민국'으로 하고 민주공화제를 골간으로 한 대한민국 임시 헌장이 채택됐다. 국무원이 구성돼 국무총리에 이승만, 내무총장에 안창호, 외무총장에 김규식 등이 선임됐다. 이 정부는 1948년 대한민국 정부 수립까지 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 중화민국 상하이 프랑스 조계 격자는 최저 6.7°C·최고 13.6°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1919년 4월 11일, 상하이 조계의 봄 하늘 아래에서 '대한민국'이라는 국호가 처음 선포됐다.",
+      "significance": "3·1 운동의 열기가 낳은 망명 정부로, 대한민국의 임시정부 계승이라는 정통성을 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대한민국 임시정부 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%9E%84%EC%8B%9C%EC%A0%95%EB%B6%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "provisional-government",
+      "1919",
+      "shanghai",
+      "independence",
+      "republic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Provisional_Government_of_the_Republic_of_Korea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Provisional_Government_of_the_Republic_of_Korea.jpg/1280px-Provisional_Government_of_the_Republic_of_Korea.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Provisional_Government_of_the_Republic_of_Korea.jpg",
+      "title": "File:Provisional Government of the Republic of Korea.jpg",
+      "dateLabel": "1919-10-11 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1919년, 대한민국 임시정부 인물들의 기념 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1919년 4월 11일, 상하이에서 대한민국 임시정부가 수립되며 나라 잃은 민족에게 '대한민국'이라는 이름이 세워졌다."
+  },
+  {
+    "id": "world-palm-sunday-tornado-1965",
+    "slug": "palm-sunday-tornado-1965",
+    "mmdd": "04-11",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 4월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1965 종려주일 토네이도 — 하루에 55개의 회오리",
+    "one_liner": "1965년 4월 11일, 미국 중서부에 55개의 토네이도가 한꺼번에 몰아쳐 266명이 숨지고 3,600명 넘게 다쳤습니다.",
+    "location": {
+      "name": "미국 인디애나주 엘크하트",
+      "country": "미국",
+      "lat": 41.68,
+      "lng": -85.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 14.9,
+      "temp_min_c": 8.6,
+      "temp_max_c": 21.4,
+      "precip_mm": 18.1,
+      "wind_kmh_max": 35.9,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.6800&longitude=-85.9800&start_date=1965-04-11&end_date=1965-04-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 4월 11일 오후부터 12일 새벽까지 미국 아이오와에서 오하이오까지 이어지는 지역에 55개의 토네이도가 발생했다. 인디애나주 엘크하트와 미들버리 등에서 '쌍둥이 깔때기' 토네이도가 관측됐고, 이 대발생으로 266명이 숨지고 3,600명 넘게 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 인디애나주 엘크하트 격자는 비(WMO 63)에 최저 8.6°C·최고 21.4°C(일평균 14.9°C)였고, 강수량 18.1mm, 최대 풍속 35.9km/h였습니다. 1965년 4월 11일 오후, 인디애나주 하늘에 두 개의 깔때기가 나란히 내려와 나란히 마을을 갈랐다.",
+      "significance": "당시 기록상 두 번째로 큰 토네이도 대발생으로, 쌍둥이 토네이도 관측과 예보 연구에 큰 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1965 Palm Sunday tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1965_Palm_Sunday_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1965",
+      "indiana",
+      "palm-sunday",
+      "outbreak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/1965_Elkhart_Double_Tornado-Palm_Sunday.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/1965_Elkhart_Double_Tornado-Palm_Sunday.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1965_Elkhart_Double_Tornado-Palm_Sunday.jpg",
+      "title": "File:1965 Elkhart Double Tornado-Palm Sunday.jpg",
+      "dateLabel": "1965-04-11 (확정)",
+      "credit": "Paul Huffman (d. 2014) [1] / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 4월 11일, 인디애나주 엘크하트에 나타난 쌍둥이 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 4월 11일, 부활절 종려주일의 하늘에서 55개의 토네이도가 태어나 중서부를 휩쓸었다."
+  },
+  {
+    "id": "world-tel-aviv-1909",
+    "slug": "tel-aviv-1909",
+    "mmdd": "04-11",
+    "year": 1909,
+    "solar_year": 1909,
+    "display_date": "1909년 4월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "텔아비브 건설 — 모래언덕 위의 새 도시",
+    "one_liner": "1909년 4월 11일, 오스만 제국 지중해 연안의 모래언덕에서 66가구가 제비뽑기로 택지를 나누며 텔아비브가 태어났습니다.",
+    "location": {
+      "name": "이스라엘 텔아비브",
+      "country": "오스만 제국 (현 이스라엘)",
+      "lat": 32.085,
+      "lng": 34.78
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 17.0,
+      "temp_min_c": 14.1,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 35.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 35.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1909_TMIN_2m.nc?var=tmin&latitude=32.0850&longitude=34.7800&time_start=1909-04-11T00:00:00Z&time_end=1909-04-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1909년 4월 11일, 지중해 연안의 모래언덕에서 유대인 이민자 66가구가 모여 땅을 나누는 제비뽑기를 했다. 이렇게 세워진 마을 아후자트 바이트는 훗날 텔아비브가 됐고, 1910년 '봄의 언덕'이라는 뜻의 이름을 얻었다.",
+      "weather_context": "20CRv3 재분석에서 이날 이스라엘 텔아비브 격자는 최저 14.1°C·최고 19.9°C, 강수량 0.5mm의 비 없음 날씨로 재분석됩니다. 1909년 4월 11일, 지중해의 봄 하늘 아래 모래언덕에서 66장의 쪽지가 도시의 첫 땅을 나눴다.",
+      "significance": "20세기 유대인 민족주의와 도시 건설의 상징으로, 지중해 연안의 중심 도시로 자라났다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tel Aviv (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tel_Aviv"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tel-aviv",
+      "1909",
+      "israel",
+      "city",
+      "founding"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/TelAviv-Founding.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/TelAviv-Founding.jpg/1280px-TelAviv-Founding.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:TelAviv-Founding.jpg",
+      "title": "File:TelAviv-Founding.jpg",
+      "dateLabel": "1909-04-11 (확정)",
+      "credit": "Avraham Soskin / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1909년 4월 11일, 텔아비브 건설 부지의 제비뽑기 현장",
+      "verified": true
+    },
+    "whyThisDaySky": "1909년 4월 11일, 모래언덕에서 조개껍데기를 뽑던 66가구의 손끝에서 텔아비브의 첫 거리가 시작됐다."
+  }
+]

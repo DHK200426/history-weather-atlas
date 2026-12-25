@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-bangladesh-cyclone-1991",
+    "slug": "bangladesh-cyclone-1991",
+    "mmdd": "04-29",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 4월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1991년 방글라데시 사이클론 — 13만 명의 희생",
+    "one_liner": "1991년 4월 29일, 시속 250km의 사이클론이 방글라데시를 덮쳐 13만 명 넘게 숨지고 해안이 폐허가 됐습니다.",
+    "location": {
+      "name": "방글라데시 치타공",
+      "country": "방글라데시",
+      "lat": 22.35,
+      "lng": 91.83
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.5,
+      "temp_min_c": 25.0,
+      "temp_max_c": 29.5,
+      "precip_mm": 19.2,
+      "wind_kmh_max": 52.1,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.3500&longitude=91.8300&start_date=1991-04-29&end_date=1991-04-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 4월 29일, 사이클론이 시속 250km의 강풍과 6m에 이르는 폭풍 해일을 몰고 방글라데시 치타공 일대에 상륙했다. 해안 마을과 섬들이 흔적도 없이 쓸려갔고 13만 8,000명 이상이 숨졌다. 이 참사로 방글라데시와 국제사회는 사이클론 대피 시설과 경보 체계를 크게 늘렸다.",
+      "weather_context": "ERA5 재분석에서 이날 방글라데시 치타공 격자는 비(WMO 63)에 최저 25.0°C·최고 29.5°C(일평균 26.5°C)였고, 강수량 19.2mm, 최대 풍속 52.1km/h였습니다. 1991년 4월 29일 밤, 벵골만의 거대한 사이클론이 방글라데시 해안을 삼켰다.",
+      "significance": "역대 최악의 열대 저기압 재해 중 하나로, 이후 방글라데시의 사이클론 대비 체계를 만드는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1991 Bangladesh cyclone (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1991_Bangladesh_cyclone"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "cyclone",
+      "1991",
+      "bangladesh",
+      "chittagong",
+      "storm-surge"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bangladesh_aid_after_1991_cyclone.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Bangladesh_aid_after_1991_cyclone.jpg/1280px-Bangladesh_aid_after_1991_cyclone.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bangladesh_aid_after_1991_cyclone.jpg",
+      "title": "File:Bangladesh aid after 1991 cyclone.jpg",
+      "dateLabel": "1991-05-17 (확정)",
+      "credit": "Airman 1st Class Cheryl Sanzi (USAF) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1991년 5월, 사이클론이 지나간 뒤 방글라데시에 닿은 구호 물자",
+      "verified": true
+    },
+    "whyThisDaySky": "1991년 4월 29일, 벵골만의 사이클론이 방글라데시 해안을 덮치며 13만 명의 목숨을 앗아갔다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-operation-frequent-wind-1975",
+    "slug": "operation-frequent-wind-1975",
+    "mmdd": "04-29",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 4월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프리퀀트 윈드 작전 — 사이공의 하늘을 채운 헬기",
+    "one_liner": "1975년 4월 29일, 북베트남군이 사이공에 다가오자 미군이 헬기로 7,000명 넘게 대피시키는 작전을 시작했습니다.",
+    "location": {
+      "name": "베트남 사이공",
+      "country": "베트남",
+      "lat": 10.823,
+      "lng": 106.63
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 30.4,
+      "temp_min_c": 27.0,
+      "temp_max_c": 37.0,
+      "precip_mm": 5.2,
+      "wind_kmh_max": 14.2,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8230&longitude=106.6300&start_date=1975-04-29&end_date=1975-04-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 4월 29일, 북베트남군이 사이공을 향해 진격하자 미국은 '프리퀀트 윈드' 작전을 시작했다. 헬리콥터들이 사이공의 옥상과 공항에서 미국인과 위험에 처한 베트남인 7,000명 넘게를 태워 바다의 항공모함으로 옮겼다. 이 장면은 베트남전 종전의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 베트남 사이공 격자는 비(WMO 61)에 최저 27.0°C·최고 37.0°C(일평균 30.4°C)였고, 강수량 5.2mm, 최대 풍속 14.2km/h였습니다. 1975년 4월 29일, 사이공의 하늘에 헬리콥터들이 무리 지어 오르내리며 마지막 탈출이 시작됐다.",
+      "significance": "베트남전 종전 직전의 대규모 민간인·군인 대피 작전으로, 전쟁의 끝과 냉전의 상처를 상징한다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Frequent Wind (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Frequent_Wind"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "vietnam",
+      "1975",
+      "saigon",
+      "evacuation",
+      "helicopter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/279_-_Operation_Frequent_Wind_%281975_evacuation_of_Phnom_Penh_and_Saigon%29_-_April_29%2C_1975.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/279_-_Operation_Frequent_Wind_%281975_evacuation_of_Phnom_Penh_and_Saigon%29_-_April_29%2C_1975.jpg/1280px-279_-_Operation_Frequent_Wind_%281975_evacuation_of_Phnom_Penh_and_Saigon%29_-_April_29%2C_1975.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:279_-_Operation_Frequent_Wind_(1975_evacuation_of_Phnom_Penh_and_Saigon)_-_April_29,_1975.jpg",
+      "title": "File:279 - Operation Frequent Wind (1975 evacuation of Phnom Penh and Saigon) - April 29, 1975.jpg",
+      "dateLabel": "1975-04-29 (확정)",
+      "credit": "Cpl M.A. Abrham / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1975년 4월 29일, 사이공에서 헬리콥터로 대피하는 사람들",
+      "verified": true
+    },
+    "whyThisDaySky": "1975년 4월 29일, 사이공 상공을 가득 채운 헬기 소리가 20년 전쟁의 종말을 알렸다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-easter-rising-surrender-1916",
+    "slug": "easter-rising-surrender-1916",
+    "mmdd": "04-29",
+    "year": 1916,
+    "solar_year": 1916,
+    "display_date": "1916년 4월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "부활절 봉기 종결 — 더블린의 불길이 꺼지다",
+    "one_liner": "1916년 4월 29일, 부활절 봉기를 일으킨 아일랜드 반군이 6일간의 전투 끝에 영국군에 항복했습니다.",
+    "location": {
+      "name": "아일랜드 더블린",
+      "country": "아일랜드",
+      "lat": 53.349,
+      "lng": -6.26
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 9.8,
+      "temp_min_c": 6.8,
+      "temp_max_c": 12.7,
+      "precip_mm": 1.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1916_TMIN_2m.nc?var=tmin&latitude=53.3490&longitude=353.7400&time_start=1916-04-29T00:00:00Z&time_end=1916-04-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1916년 4월 24일부터 더블린 곳곳을 점거하며 시작된 부활절 봉기는 영국군의 포격과 병력 우세에 밀려 4월 29일 패트릭 피어스의 지도부가 무조건 항복했다. 봉기는 실패했지만 지도자들의 처형이 아일랜드 독립 여론을 불러일으켜 1922년 아일랜드 자유국의 탄생으로 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 아일랜드 더블린 격자는 최저 6.8°C·최고 12.7°C, 강수량 1.6mm의 비 날씨로 재분석됩니다. 1916년 4월 29일, 더블린 시내 여러 곳의 불길이 꺼진 뒤 반군 지도부가 항복 문서에 서명했다.",
+      "significance": "아일랜드 독립 운동의 전환점으로, 실패한 봉기가 오히려 독립 여론을 폭발시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Easter Rising (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Easter_Rising"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ireland",
+      "1916",
+      "easter-rising",
+      "dublin",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/GPO_1916.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/GPO_1916.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GPO_1916.jpg",
+      "title": "File:GPO 1916.jpg",
+      "dateLabel": "1916년",
+      "credit": "RossGannon1995 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1916년 부활절 봉기 당시 더블린 우체국 앞 군중 (당대 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1916년 4월 29일, 더블린의 총성이 멎고 봉기는 끝났지만 아일랜드 독립의 불씨는 남았다."
+  }
+]

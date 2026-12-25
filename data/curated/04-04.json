@@ -1,0 +1,226 @@
+[
+  {
+    "id": "kr-gangwon-wildfire-2019",
+    "slug": "gangwon-wildfire-2019",
+    "mmdd": "04-04",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 4월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2019 고성·속초 산불 — 강풍이 키운 불길",
+    "one_liner": "2019년 4월 4일 저녁, 고성에서 시작된 산불이 강풍을 타고 속초와 동해안으로 번지며 2명이 숨지고 4,000여 명이 대피했습니다.",
+    "location": {
+      "name": "대한민국 강원도 고성군 토성면",
+      "country": "대한민국",
+      "lat": 38.3,
+      "lng": 128.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 7.3,
+      "temp_min_c": 2.4,
+      "temp_max_c": 13.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 36.4,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.3000&longitude=128.4300&start_date=2019-04-04&end_date=2019-04-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 4월 4일 오후 7시 17분경 강원도 고성군 토성면에서 산불이 시작됐다. 강한 바람을 타고 불길은 속초, 인제, 강릉, 동해로 번졌고 4월 6일 진화됐다. 주민 4,000여 명이 대피했고 2명이 숨지고 30여 명이 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 강원도 고성군 토성면 격자는 맑음(WMO 0)에 최저 2.4°C·최고 13.2°C(일평균 7.3°C)였고, 강수량 0.0mm, 최대 풍속 36.4km/h였습니다. 2019년 4월 4일 밤, 강원 동해안의 거센 바람을 타고 고성에서 시작된 불길이 속초의 밤하늘을 붉게 물들였다.",
+      "significance": "동해안 산불이 도시를 덮친 사례로, 강풍과 건조한 날씨가 겹칠 때 산불이 얼마나 빠르게 번지는지 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2019년 강원도 산불 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2019%EB%85%84_%EA%B0%95%EC%9B%90%EB%8F%84_%EC%82%B0%EB%B6%88"
+        },
+        {
+          "title": "Wikipedia — 2019 Goseong fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2019_Goseong_fire"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "wildfire",
+      "2019",
+      "gangwon",
+      "goseong",
+      "wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2019년 4월 4일, 고성의 작은 불씨가 봄바람을 만나 속초와 동해안의 밤하늘을 재로 덮었다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 7시 17분"
+  },
+  {
+    "id": "world-uss-akron-1933",
+    "slug": "uss-akron-1933",
+    "mmdd": "04-04",
+    "year": 1933,
+    "solar_year": 1933,
+    "display_date": "1933년 4월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "USS 애크런 침몰 — 폭풍이 삼킨 비행선",
+    "one_liner": "1933년 4월 4일, 미 해군 대형 비행선 USS 애크런이 뉴저지 앞바다의 뇌우 속에서 추락해 73명이 숨졌습니다.",
+    "location": {
+      "name": "미국 뉴저지주 배건겟 연안",
+      "country": "미국",
+      "lat": 39.76,
+      "lng": -74.11
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.2,
+      "temp_min_c": 6.7,
+      "temp_max_c": 9.8,
+      "precip_mm": 13.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=39.7600&longitude=285.8900&time_start=1933-04-04T00:00:00Z&time_end=1933-04-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1933년 4월 4일 이른 아침, 미 해군의 경식 비행선 USS 애크런이 뉴저지주 해안 앞바다에서 뇌우와 강풍을 만나 균형을 잃고 바다에 추락했다. 탑승자 76명 가운데 73명이 숨졌다. 당시 세계 최대 규모의 비행선이었던 애크런의 마지막 비행이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴저지주 배건겟 연안 격자는 최저 6.7°C·최고 9.8°C, 강수량 13.4mm의 비 날씨로 재분석됩니다. 1933년 4월 4일 새벽, 뉴저지 앞바다의 뇌우 속에서 USS 애크런이 꼬리를 꺾고 바다로 떨어졌다.",
+      "significance": "비행선 시대의 안전성에 대한 의문을 키운 참사로, 미 해군의 경식 비행선 운용이 사실상 끝나게 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Akron (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Akron"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "airship",
+      "1933",
+      "new-jersey",
+      "storm",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/USS_Akron_%28ZRS-4%29_in_flight_over_Manhattan%2C_circa_1931-1933.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/USS_Akron_%28ZRS-4%29_in_flight_over_Manhattan%2C_circa_1931-1933.jpg/1280px-USS_Akron_%28ZRS-4%29_in_flight_over_Manhattan%2C_circa_1931-1933.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Akron_(ZRS-4)_in_flight_over_Manhattan,_circa_1931-1933.jpg",
+      "title": "File:USS Akron (ZRS-4) in flight over Manhattan, circa 1931-1933.jpg",
+      "dateLabel": "1931–1933년경 (추정)",
+      "credit": "U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1931~1933년경 맨해튼 상공을 나는 미 해군 비행선 USS 애크런",
+      "verified": true
+    },
+    "whyThisDaySky": "1933년 4월 4일, 대서양 하늘을 떠돌던 거대 비행선이 뉴저지 앞바다의 뇌우를 이기지 못했다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-apollo-6-1968",
+    "slug": "apollo-6-1968",
+    "mmdd": "04-04",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 4월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 6호 — 무인 채 달을 향한 두 번째 시험",
+    "one_liner": "1968년 4월 4일, NASA가 새턴 V 로켓의 두 번째 무인 시험인 아폴로 6호를 발사했지만 발사 중 여러 엔진이 꺼졌습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 22.8,
+      "temp_min_c": 20.4,
+      "temp_max_c": 25.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1968-04-04&end_date=1968-04-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 4월 4일, NASA는 새턴 V 로켓의 두 번째 무인 시험 비행 아폴로 6호를 케네디 우주센터에서 발사했다. 2단과 3단 엔진 일부가 예정보다 일찍 꺼지고 우주선은 격렬한 진동을 겪었지만, 끝내 예정 궤도에 올라 시험을 마쳤다. 이 비행으로 새턴 V는 유인 비행에 쓸 수 있다는 판정을 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 구름 조금(WMO 2)에 최저 20.4°C·최고 25.8°C(일평균 22.8°C)였고, 강수량 0.0mm, 최대 풍속 26.3km/h였습니다. 1968년 4월 4일 아침, 케네디 우주센터 하늘로 새턴 V 로켓이 진동을 안은 채 솟아올랐다.",
+      "significance": "새턴 V의 마지막 무인 시험으로, 달 유인 비행을 앞두고 로켓과 우주선의 문제점을 드러내 보완하는 데 쓰였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 6 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_6"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "apollo",
+      "1968",
+      "saturn-v",
+      "nasa",
+      "launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Launch_apollo6.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Launch_apollo6.jpg/1280px-Launch_apollo6.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Launch_apollo6.jpg",
+      "title": "File:Launch apollo6.jpg",
+      "dateLabel": "1968-04-04 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1968년 4월 4일, 케네디 우주센터에서 발사되는 아폴로 6호",
+      "verified": true
+    },
+    "whyThisDaySky": "1968년 4월 4일, 111m 새턴 V가 케네디 우주센터의 아침 하늘을 가르며 달을 향한 마지막 시험에 나섰다."
+  }
+]

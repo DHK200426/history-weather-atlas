@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-b52-first-flight-1952",
+    "slug": "b52-first-flight-1952",
+    "mmdd": "04-15",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "B-52 스트라토포트리스 — 첫 비행",
+    "one_liner": "1952년 4월 15일, 보잉이 개발한 전략폭격기 B-52가 시애틀에서 처음으로 하늘을 날았습니다.",
+    "location": {
+      "name": "미국 워싱턴주 시애틀 (보잉 필드)",
+      "country": "미국",
+      "lat": 47.53,
+      "lng": -122.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.1,
+      "temp_min_c": 2.4,
+      "temp_max_c": 15.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.6,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5300&longitude=-122.3000&start_date=1952-04-15&end_date=1952-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1952년 4월 15일, 보잉의 YB-52 시제기가 워싱턴주 시애틀 보잉 필드를 이륙해 첫 비행에 성공했다. B-52는 냉전 시대 미국 전략폭격 전력의 중심이 되어 1955년부터 실전 배치됐고, 개량형이 오늘날까지도 운용되고 있다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 시애틀 격자는 흐림(WMO 3)에 최저 2.4°C·최고 15.0°C(일평균 9.1°C)였고, 강수량 0.0mm, 최대 풍속 9.6km/h였습니다. 1952년 4월 15일, 시애틀의 흐린 하늘로 거대한 후퇴익 폭격기 YB-52가 처음 떠올랐다.",
+      "significance": "냉전 시대 전략폭격의 상징으로, 70년 가까이 운용되며 항공 역사상 가장 오래 쓰인 군용기 중 하나가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boeing B-52 Stratofortress (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "b-52",
+      "1952",
+      "boeing",
+      "aviation",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Boeing_B-52_First_Flight_P-12139_%287251480460%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Boeing_B-52_First_Flight_P-12139_%287251480460%29.jpg/1280px-Boeing_B-52_First_Flight_P-12139_%287251480460%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-52_First_Flight_P-12139_(7251480460).jpg",
+      "title": "File:Boeing B-52 First Flight P-12139 (7251480460).jpg",
+      "dateLabel": "1952-04-15 (확정)",
+      "credit": "AF GlobalStrike / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "1952년 4월 15일, 첫 비행 중인 B-52",
+      "verified": true
+    },
+    "whyThisDaySky": "1952년 4월 15일, B-52의 첫 비행이 시애틀의 하늘에서 시작돼 냉전의 하늘을 수십 년 지키게 됐다."
+  },
+  {
+    "id": "world-tiananmen-protests-1989",
+    "slug": "tiananmen-protests-1989",
+    "mmdd": "04-15",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "천안문 광장의 학생들 — 후야오방을 애도하며",
+    "one_liner": "1989년 4월 15일, 개혁파 지도자 후야오방이 세상을 떠나자 베이징 대학생들이 천안문 광장에 모여 민주화를 요구했습니다.",
+    "location": {
+      "name": "중국 베이징 천안문 광장",
+      "country": "중국",
+      "lat": 39.9055,
+      "lng": 116.3976
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.0,
+      "temp_min_c": 6.7,
+      "temp_max_c": 21.1,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 16.9,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9055&longitude=116.3976&start_date=1989-04-15&end_date=1989-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 4월 15일, 전 공산당 총서기 후야오방이 세상을 떠나자 베이징의 대학생들이 천안문 광장으로 모여 그를 애도하고 민주화와 반부패를 요구하기 시작했다. 시위는 전국으로 번져 수주간 이어졌고, 6월 3∼4일 무력 진압으로 끝났다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 천안문 광장 격자는 이슬비(WMO 51)에 최저 6.7°C·최고 21.1°C(일평균 13.0°C)였고, 강수량 0.4mm, 최대 풍속 16.9km/h였습니다. 1989년 4월 15일, 베이징의 봄 하늘 아래 학생들이 후야오방을 추모하는 꽃다발을 들고 광장으로 걸어 나왔다.",
+      "significance": "1980년대 중국의 민주화 요구를 상징하는 사건으로, 이후 중국 정치와 사회에 오래 남은 상흔이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1989 Tiananmen Square protests and massacre (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "china",
+      "1989",
+      "beijing",
+      "student",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E8%92%B2%E5%BF%97%E5%BC%B719890510.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E8%92%B2%E5%BF%97%E5%BC%B719890510.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E8%92%B2%E5%BF%97%E5%BC%B719890510.jpg",
+      "title": "File:蒲志強19890510.jpg",
+      "dateLabel": "1989-05-10 (확정)",
+      "credit": "蔡淑芳@sfchoi8964 / Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "captionKo": "1989년 5월 10일, 베이징에서 언론 자유를 요구하며 행진하는 푸즈창",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 4월 15일, 한 지도자의 죽음을 계기로 베이징의 학생들이 광장의 하늘 아래로 쏟아져 나왔다."
+  },
+  {
+    "id": "world-el-dorado-canyon-1986",
+    "slug": "el-dorado-canyon-1986",
+    "mmdd": "04-15",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엘도라도 캐니언 — 미국의 리비아 공습",
+    "one_liner": "1986년 4월 15일, 미국이 서베를린 디스코텍 폭탄 사건의 보복으로 리비아의 트리폴리와 벵가지 군사 시설을 공습했습니다.",
+    "location": {
+      "name": "리비아 트리폴리",
+      "country": "리비아",
+      "lat": 32.887,
+      "lng": 13.191
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 19.9,
+      "temp_min_c": 13.8,
+      "temp_max_c": 29.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.0,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.8870&longitude=13.1910&start_date=1986-04-15&end_date=1986-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 4월 15일, 미국 공군과 해군 항공대가 리비아의 트리폴리와 벵가지에 있는 군사 시설과 카다피의 거주지를 공습했다. 미국은 서베를린 디스코텍 폭탄 사건을 리비아의 소행으로 보고 보복에 나섰다. 리비아 측은 민간인을 포함해 40명 이상의 사상자가 나왔다고 밝혔다.",
+      "weather_context": "ERA5 재분석에서 이날 리비아 트리폴리 격자는 구름 조금(WMO 2)에 최저 13.8°C·최고 29.5°C(일평균 19.9°C)였고, 강수량 0.0mm, 최대 풍속 26.0km/h였습니다. 1986년 4월 15일 새벽, 트리폴리의 하늘에서 방공포가 불을 뿜고 폭격기가 낮게 지나갔다.",
+      "significance": "미국과 리비아의 충돌을 격화한 군사 작전으로, 국제 테러리즘에 대한 보복 공격이라는 논쟁을 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1986 United States bombing of Libya (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "libya",
+      "1986",
+      "usa",
+      "airstrike",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/F-111F_48_TFW_taking_off_for_Libya_1986.JPEG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/F-111F_48_TFW_taking_off_for_Libya_1986.JPEG/1280px-F-111F_48_TFW_taking_off_for_Libya_1986.JPEG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:F-111F_48_TFW_taking_off_for_Libya_1986.JPEG",
+      "title": "File:F-111F 48 TFW taking off for Libya 1986.JPEG",
+      "dateLabel": "1986-04-14 (확정)",
+      "credit": "SSgt. Woodward, USAF / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1986년 4월, 리비아 공습을 위해 이륙하는 F-111F",
+      "verified": true
+    },
+    "whyThisDaySky": "1986년 4월 15일, 트리폴리의 새벽 하늘을 미국의 폭격기가 가르며 보복 공습이 시작됐다.",
+    "time_of_day": "dawn"
+  }
+]

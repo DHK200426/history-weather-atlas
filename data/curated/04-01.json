@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-tiros-1-1960",
+    "slug": "tiros-1-1960",
+    "mmdd": "04-01",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "티로스 1호 — 우주에서 보내온 첫 기상 사진",
+    "one_liner": "1960년 4월 1일, 미국의 첫 기상 위성 티로스 1호가 궤도에 오르며 우주에서 지구의 구름을 찍어 전송했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.392,
+      "lng": -80.608
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 21.0,
+      "temp_min_c": 17.3,
+      "temp_max_c": 24.4,
+      "precip_mm": 11.8,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 9.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=1960-04-01&end_date=1960-04-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 4월 1일, NASA는 플로리다주 케이프커내버럴에서 첫 기상 위성 티로스 1호를 발사했다. 작은 원통형 위성은 궤도에서 지구의 구름과 해안선을 촬영해 지상으로 전송했고, 우주에서 하늘을 내려다보는 기상 관측의 시대가 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 비(WMO 63)에 최저 17.3°C·최고 24.4°C(일평균 21.0°C)였고, 강수량 11.8mm, 최대 풍속 17.6km/h였습니다. 1960년 4월 1일, 케이프커내버럴의 하늘을 뚫고 오른 티로스 1호가 우주에서 구름을 담은 첫 사진을 보내왔다.",
+      "significance": "기상 위성의 실용성을 입증해, 이후 태풍 추적과 일기 예보가 우주에서 지구를 내려다보는 방식으로 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Television Infrared Observation Satellite (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Television_Infrared_Observation_Satellite"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tiros",
+      "1960",
+      "weather-satellite",
+      "nasa",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/TIROS-1_satellite_image_1_April_1960.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/TIROS-1_satellite_image_1_April_1960.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:TIROS-1_satellite_image_1_April_1960.png",
+      "title": "File:TIROS-1 satellite image 1 April 1960.png",
+      "dateLabel": "1960-04-01 (확정)",
+      "credit": "National Aeronautics and Space Administration image from TIROS-1 weather satellite / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1960년 4월 1일, 티로스 1호가 우주에서 보내온 첫 구름 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 4월 1일, 티로스 1호가 우주에서 지구의 구름을 처음으로 사진에 담아 보내왔다. 그날부터 사람들은 하늘을 위에서 읽기 시작했다."
+  },
+  {
+    "id": "world-ss-atlantic-1873",
+    "slug": "ss-atlantic-1873",
+    "mmdd": "04-01",
+    "year": 1873,
+    "solar_year": 1873,
+    "display_date": "1873년 4월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "SS 애틀랜틱호 좌초 — 역풍이 부른 참사",
+    "one_liner": "1873년 4월 1일, 화이트 스타 라인의 SS 애틀랜틱호가 노바스코샤 연안의 암초에 부딪혀 침몰, 최소 535명이 숨졌습니다.",
+    "location": {
+      "name": "캐나다 노바스코샤주 로어 프로스펙트 (미거스섬)",
+      "country": "캐나다",
+      "lat": 44.47,
+      "lng": -63.72
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 0.4,
+      "temp_min_c": -1.9,
+      "temp_max_c": 2.7,
+      "precip_mm": 8.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1873_TMIN_2m.nc?var=tmin&latitude=44.4700&longitude=296.2800&time_start=1873-04-01T00:00:00Z&time_end=1873-04-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1873년 3월 말 리버풀을 떠난 SS 애틀랜틱호는 대서양에서 거센 파도와 맞바람을 만나 연료가 부족해졌다. 석탄을 보충하려 핼리팩스로 방향을 꺾은 배는 4월 1일 새벽 미거스섬 앞 암초에 부딪혀 침몰했다. 승객과 선원 최소 535명이 숨졌고 429명이 구조됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 노바스코샤주 로어 프로스펙트 격자는 최저 -1.9°C·최고 2.7°C, 강수량 8.5mm의 비 날씨로 재분석됩니다. 1873년 4월 1일, 거센 역풍으로 연료를 잃고 핼리팩스로 돌아서던 SS 애틀랜틱호가 새벽 암초에 부딪혔다.",
+      "significance": "당시 북대서양 최악의 민간 해난으로, 항해 중 연료 관리와 연안 수로 표시의 중요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS Atlantic (1870) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_Atlantic_(1870)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "shipwreck",
+      "1873",
+      "nova-scotia",
+      "white-star-line",
+      "gale"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Burial_service_of_victims_of_wreck_of_SS_Atlantic%2C_at_Lower_Prospect%2C_Halifax_County%2C_Nova_Scotia%2C_Canada%2C_April_1873.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Burial_service_of_victims_of_wreck_of_SS_Atlantic%2C_at_Lower_Prospect%2C_Halifax_County%2C_Nova_Scotia%2C_Canada%2C_April_1873.jpg/1280px-Burial_service_of_victims_of_wreck_of_SS_Atlantic%2C_at_Lower_Prospect%2C_Halifax_County%2C_Nova_Scotia%2C_Canada%2C_April_1873.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Burial_service_of_victims_of_wreck_of_SS_Atlantic,_at_Lower_Prospect,_Halifax_County,_Nova_Scotia,_Canada,_April_1873.jpg",
+      "title": "File:Burial service of victims of wreck of SS Atlantic, at Lower Prospect, Halifax County, Nova Scotia, Canada, April 1873.jpg",
+      "dateLabel": "1873년 4월 (확정)",
+      "credit": "W. Chase / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1873년 4월, SS 애틀랜틱호 희생자들을 로어 프로스펙트에서 함께 묻는 장례",
+      "verified": true
+    },
+    "whyThisDaySky": "1873년 4월 1일, 애틀랜틱호를 핼리팩스로 돌리게 한 것도, 새벽 암초 앞에서 눈을 가린 것도 거센 바다와 날씨였다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-iran-islamic-republic-1979",
+    "slug": "iran-islamic-republic-1979",
+    "mmdd": "04-01",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 4월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이란 이슬람 공화국 — 99% 찬성의 투표",
+    "one_liner": "1979년 4월 1일, 이란 국민투표에서 압도적 찬성으로 이슬람 공화국이 선포되며 2,500년 군주제가 막을 내렸습니다.",
+    "location": {
+      "name": "이란 테헤란",
+      "country": "이란",
+      "lat": 35.689,
+      "lng": 51.389
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 8.6,
+      "temp_min_c": 0.5,
+      "temp_max_c": 15.4,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 9.6,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6890&longitude=51.3890&start_date=1979-04-01&end_date=1979-04-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 4월 1일, 이란에서 이슬람 공화국 수립을 묻는 국민투표가 실시됐다. 약 2,015만 명이 찬성해 99%가 넘는 지지를 기록했고, 호메이니는 그날 승리를 선언했다. 팔라비 왕조의 군주제가 끝나고 이슬람 공화국이 출범했다.",
+      "weather_context": "ERA5 재분석에서 이날 이란 테헤란 격자는 이슬비(WMO 53)에 최저 0.5°C·최고 15.4°C(일평균 8.6°C)였고, 강수량 2.5mm, 최대 풍속 9.6km/h였습니다. 1979년 4월 1일, 테헤란의 봄 하늘 아래에서 이란 국민투표가 치러졌고 호메이니는 이슬람 공화국의 승리를 선언했다.",
+      "significance": "이란 혁명을 제도화한 투표로, 이후 중동의 정치 지형과 국제 관계를 크게 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Iranian Revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Iranian_Revolution"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "iran",
+      "1979",
+      "referendum",
+      "revolution",
+      "islamic-republic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Iranian_referendum_1979.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Iranian_referendum_1979.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Iranian_referendum_1979.jpg",
+      "title": "File:Iranian referendum 1979.jpg",
+      "dateLabel": "1979-03-30 (확정)",
+      "credit": "Interim Government of Iran / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1979년 3월 30일, 이란 이슬람 공화국 국민투표에 쓰인 투표용지",
+      "verified": true
+    },
+    "whyThisDaySky": "1979년 4월 1일, 테헤란의 하늘 아래에서 이란인들은 2,500년 군주제를 마감하고 이슬람 공화국을 택했다."
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-san-jacinto-1836",
+    "slug": "san-jacinto-1836",
+    "mmdd": "04-21",
+    "year": 1836,
+    "solar_year": 1836,
+    "display_date": "1836년 4월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "산하신토 전투 — 18분의 텍사스 독립",
+    "one_liner": "1836년 4월 21일, 샘 휴스턴의 텍사스군이 산하신토에서 멕시코군을 18분 만에 격파하고 산타 안나를 사로잡았습니다.",
+    "location": {
+      "name": "미국 텍사스주 라포르테 (산하신토)",
+      "country": "미국",
+      "lat": 29.75,
+      "lng": -95.08
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 20.0,
+      "temp_min_c": 16.9,
+      "temp_max_c": 23.2,
+      "precip_mm": 3.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1836_TMIN_2m.nc?var=tmin&latitude=29.7500&longitude=264.9200&time_start=1836-04-21T00:00:00Z&time_end=1836-04-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1836년 4월 21일, 샘 휴스턴이 이끄는 텍사스군이 산하신토 강가에서 산타 안나의 멕시코군을 기습했다. 전투는 18분 만에 끝났고, 이튿날 산타 안나는 사로잡혀 텍사스 독립을 인정했다. 이에 앞서 내린 비로 강과 길이 흙탕물이 되어 군대의 행군이 더뎌졌던 것도 이날의 배경이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 텍사스주 라포르테 격자는 최저 16.9°C·최고 23.2°C, 강수량 3.5mm의 비 날씨로 재분석됩니다. 1836년 4월 21일, 비로 불어난 산하신토 강가의 오후 하늘 아래 텍사스군이 멕시코 진영으로 달려갔다.",
+      "significance": "텍사스 혁명을 결정지어 텍사스 공화국의 독립을 낳은 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of San Jacinto (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_San_Jacinto"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "texas",
+      "1836",
+      "battle",
+      "santa-anna",
+      "revolution"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1836년 4월 21일, 폭우가 적신 텍사스의 초원에서 18분 만에 텍사스의 운명이 갈렸다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-brasilia-1960",
+    "slug": "brasilia-1960",
+    "mmdd": "04-21",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 4월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브라질리아 개청 — 정해진 하늘의 수도",
+    "one_liner": "1960년 4월 21일, 브라질이 리우데자네이루 대신 브라질리아를 새 수도로 삼아 국기를 옮겼습니다.",
+    "location": {
+      "name": "브라질 브라질리아",
+      "country": "브라질",
+      "lat": -15.797,
+      "lng": -47.892
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.8,
+      "temp_min_c": 15.7,
+      "temp_max_c": 27.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.7970&longitude=-47.8920&start_date=1960-04-21&end_date=1960-04-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 4월 21일, 쿠비체크 대통령이 내륙 고원에 새로 설계한 도시 브라질리아를 정식 수도로 선포했다. 도시는 루시오 코스타의 도시계획과 오스카르 니마이어의 건축으로 41개월 만에 지어졌고, 1987년 유네스코 세계문화유산이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 브라질 브라질리아 격자는 흐림(WMO 3)에 최저 15.7°C·최고 27.1°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 7.9km/h였습니다. 1960년 4월 21일, 브라질 고원의 넓은 하늘 아래 새 수도 브라질리아에서 국기가 게양됐다.",
+      "significance": "근대 도시 계획이 실제 수도로 실현된 대표 사례로, 브라질의 내륙 개발을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Brasília (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "brasilia",
+      "1960",
+      "brazil",
+      "capital",
+      "architecture"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Opera%C3%A7%C3%A3o_Alvorada_-_Inaugura%C3%A7%C3%A3o_de_Bras%C3%ADlia_DF_%281960%29_%2852331226331%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Opera%C3%A7%C3%A3o_Alvorada_-_Inaugura%C3%A7%C3%A3o_de_Bras%C3%ADlia_DF_%281960%29_%2852331226331%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Opera%C3%A7%C3%A3o_Alvorada_-_Inaugura%C3%A7%C3%A3o_de_Bras%C3%ADlia_DF_(1960)_(52331226331).jpg",
+      "title": "File:Operação Alvorada - Inauguração de Brasília DF (1960) (52331226331).jpg",
+      "dateLabel": "1960년",
+      "credit": "Marinha do Brasil / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1960년 브라질리아 개청식에서 쿠비체크 대통령에게 해군의 메시지를 전하는 클린턴 사령관",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 4월 21일, 브라질 고원의 하늘 아래 세계에서 가장 계획적인 수도가 문을 열었다."
+  },
+  {
+    "id": "world-belvidere-tornado-1967",
+    "slug": "belvidere-tornado-1967",
+    "mmdd": "04-21",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 4월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1967년 벨비디어 토네이도 — 일리노이를 덮친 F4",
+    "one_liner": "1967년 4월 21일, 일리노이주 벨비디어와 오크론을 토네이도가 덮쳐 모두 58명이 숨지고 1,400명 넘게 다쳤습니다.",
+    "location": {
+      "name": "미국 일리노이주 벨비디어",
+      "country": "미국",
+      "lat": 42.264,
+      "lng": -88.844
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 15.3,
+      "temp_min_c": 10.8,
+      "temp_max_c": 20.4,
+      "precip_mm": 22.1,
+      "wind_kmh_max": 32.1,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2640&longitude=-88.8440&start_date=1967-04-21&end_date=1967-04-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 4월 21일, 일리노이주 북부에 45개의 토네이도가 발생했다. F4 토네이도가 벨비디어를 강타해 24명이 숨지고, 시카고 남서부 오크론에서도 33명이 숨졌다. 이 대발생으로 모두 58명이 숨지고 1,400명 넘게 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 벨비디어 격자는 비(WMO 63)에 최저 10.8°C·최고 20.4°C(일평균 15.3°C)였고, 강수량 22.1mm, 최대 풍속 32.1km/h였습니다. 1967년 4월 21일, 일리노이의 낮 하늘이 어두워지며 벨비디어의 학교와 거리로 회오리가 내려왔다.",
+      "significance": "시카고 대도시권 역사상 최악의 토네이도 재해로, 일리노이 주의 토네이도 경보 체계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of April 21, 1967 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_April_21,_1967"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1967",
+      "illinois",
+      "belvidere",
+      "outbreak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/21_April_1967_WSR-57.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/21_April_1967_WSR-57.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:21_April_1967_WSR-57.jpg",
+      "title": "File:21 April 1967 WSR-57.jpg",
+      "dateLabel": "1967-04-21 (확정)",
+      "credit": "Weather Bureau Office in Chicago / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1967년 4월 21일, WSR-57 기상 레이더에 잡힌 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "1967년 4월 21일, 일리노이주 하늘에서 내려온 회오리가 학교와 동네를 덮쳐 58명의 목숨을 앗아갔다."
+  }
+]

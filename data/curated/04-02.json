@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-tornado-outbreak-2006",
+    "slug": "tornado-outbreak-2006",
+    "mmdd": "04-02",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 4월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2006년 4월 토네이도 대발생 — 하룻밤의 66개 회오리",
+    "one_liner": "2006년 4월 2일 저녁, 미국 중서부를 66개의 토네이도가 휩쓸며 테네시·아칸소 등에서 27명이 숨졌습니다.",
+    "location": {
+      "name": "미국 테네시주 뉴번",
+      "country": "미국",
+      "lat": 36.11,
+      "lng": -89.26
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 19.4,
+      "temp_min_c": 16.2,
+      "temp_max_c": 23.6,
+      "precip_mm": 9.0,
+      "wind_kmh_max": 28.1,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.1100&longitude=-89.2600&start_date=2006-04-02&end_date=2006-04-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 4월 2일 오후부터 저녁까지 미국 중서부에 66개의 토네이도가 발생했다. 아칸소주 마머듀크, 미주리주 캐더스빌, 테네시주 뉴번이 큰 피해를 입었다. 토네이도로 27명이 숨지고 2명이 직선풍에 목숨을 잃었으며, 희생 대부분은 단일 슈퍼셀이 낳은 토네이도에서 나왔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 테네시주 뉴번 격자는 비(WMO 61)에 최저 16.2°C·최고 23.6°C(일평균 19.4°C)였고, 강수량 9.0mm, 최대 풍속 28.1km/h였습니다. 2006년 4월 2일 저녁, 슈퍼셀에서 쏟아진 66개의 토네이도가 테네시주 뉴번 시내를 무너뜨렸다.",
+      "significance": "2006년 하루 최다 토네이도 발생일로, 단일 슈퍼셀이 장거리 토네이도를 연달아 내는 위력을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of April 2, 2006 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_April_2,_2006"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "2006",
+      "tennessee",
+      "supercell",
+      "spring"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/EF3_tornado_near_Wynne.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/EF3_tornado_near_Wynne.jpg/1280px-EF3_tornado_near_Wynne.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:EF3_tornado_near_Wynne.jpg",
+      "title": "File:EF3 tornado near Wynne.jpg",
+      "dateLabel": "2006-04-02 (확정)",
+      "credit": "Bryan Kemp / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2006년 4월 2일, 아칸소주 윈 인근을 지나던 EF3 토네이도",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 4월 2일, 늦은 오후의 불안정한 하늘에서 66개의 토네이도가 태어나 테네시와 아칸소의 마을들을 덮쳤다."
+  },
+  {
+    "id": "world-falklands-invasion-1982",
+    "slug": "falklands-invasion-1982",
+    "mmdd": "04-02",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 4월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포클랜드 상륙 — 아르헨티나군, 스탠리를 점령하다",
+    "one_liner": "1982년 4월 2일, 아르헨티나군이 포클랜드 제도에 상륙해 영국 수비대를 항복시키며 포클랜드 전쟁이 시작됐습니다.",
+    "location": {
+      "name": "포클랜드 제도 스탠리",
+      "country": "포클랜드 제도 (영국령)",
+      "lat": 51.695,
+      "lng": -57.85
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": -0.1,
+      "temp_min_c": -3.5,
+      "temp_max_c": 2.2,
+      "precip_mm": 10.2,
+      "wind_kmh_max": 24.5,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.6950&longitude=-57.8500&start_date=1982-04-02&end_date=1982-04-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 4월 1일 밤 아르헨티나군이 포클랜드 제도의 스탠리 부근에 상륙해 총독 관저를 포위했고, 4월 2일 영국 해병대 수비대가 항복했다. 아르헨티나군은 섬을 장악했고, 이 상륙은 남대서양을 무대로 한 포클랜드 전쟁의 시작이었다.",
+      "weather_context": "ERA5 재분석에서 이날 포클랜드 제도 스탠리 격자는 눈(WMO 73)에 최저 -3.5°C·최고 2.2°C(일평균 -0.1°C)였고, 강수량 10.2mm, 최대 풍속 24.5km/h였습니다. 1982년 4월 2일 남대서양의 찬 바람 속, 아르헨티나 상륙대가 포클랜드의 스탠리 해안으로 올라섰다.",
+      "significance": "아르헨티나와 영국 사이의 전면전을 촉발해, 두 나라의 정치와 남대서양 질서를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1982 invasion of the Falkland Islands (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1982_invasion_of_the_Falkland_Islands"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "falklands",
+      "1982",
+      "argentina",
+      "britain",
+      "invasion"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Port_Stanley_-_Falklands_1982.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Port_Stanley_-_Falklands_1982.jpg/1280px-Port_Stanley_-_Falklands_1982.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Port_Stanley_-_Falklands_1982.jpg",
+      "title": "File:Port Stanley - Falklands 1982.jpg",
+      "dateLabel": "1982-06-18 (확정)",
+      "credit": "Ken Griffiths / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1982년 6월, 송환을 기다리는 아르헨티나군 포로들 (스탠리)",
+      "verified": true
+    },
+    "whyThisDaySky": "1982년 4월 2일, 남대서양의 거친 바다 위로 아르헨티나군이 포클랜드에 상륙하며 전쟁의 문을 열었다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-us-wwi-declaration-1917",
+    "slug": "us-wwi-declaration-1917",
+    "mmdd": "04-02",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 4월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국, 1차 세계대전 참전 — 윌슨의 전쟁 메시지",
+    "one_liner": "1917년 4월 2일, 윌슨 대통령이 의회에 독일에 대한 선전포고를 요청하며 미국이 1차 세계대전에 뛰어들었습니다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.8977,
+      "lng": -77.0365
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 16.9,
+      "temp_min_c": 13.7,
+      "temp_max_c": 20.0,
+      "precip_mm": 4.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=38.8977&longitude=282.9635&time_start=1917-04-02T00:00:00Z&time_end=1917-04-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 4월 2일, 우드로 윌슨 미국 대통령은 의회 양원 합동회의에서 독일에 대한 선전포고를 요청했다. 같은 날 상원이 가결하고 4월 6일 하원도 동의해 미국은 1차 세계대전에 참전했다. 이 결정은 전쟁의 전력과 전후 질서를 바꿔 놓았다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 격자는 최저 13.7°C·최고 20.0°C, 강수량 4.3mm의 비 날씨로 재분석됩니다. 1917년 4월 2일 저녁, 워싱턴 의회에서 윌슨 대통령이 독일에 대한 선전포고를 요청했다.",
+      "significance": "미국이 중립을 포기하고 유럽 전쟁에 뛰어들어, 연합국의 승리와 전후 국제질서에 결정적 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — United States declaration of war on Germany (1917) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/United_States_declaration_of_war_on_Germany_(1917)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ww1",
+      "1917",
+      "usa",
+      "wilson",
+      "congress"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany%2C_2_April_1917.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany%2C_2_April_1917.jpg/1280px-President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany%2C_2_April_1917.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany,_2_April_1917.jpg",
+      "title": "File:President Woodrow Wilson asking Congress to declare war on Germany, 2 April 1917.jpg",
+      "dateLabel": "1917-04-02 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 4월 2일, 의회에서 독일에 대한 선전포고를 요청하는 윌슨 대통령",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 4월 2일, 윌슨은 의회에서 '세계를 민주주의를 위해 안전하게 만들자'며 선전포고를 요청했다.",
+    "time_of_day": "night"
+  }
+]

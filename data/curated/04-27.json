@@ -1,0 +1,224 @@
+[
+  {
+    "id": "kr-panmunjom-declaration-2018",
+    "slug": "panmunjom-declaration-2018",
+    "mmdd": "04-27",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 4월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "판문점 선언 — 군사분계선을 함께 넘은 두 정상",
+    "one_liner": "2018년 4월 27일, 판문점 평화의 집에서 문재인 대통령과 김정은이 한반도 평화를 위한 판문점 선언에 서명했습니다.",
+    "location": {
+      "name": "대한민국·조선민주주의인민공화국 판문점",
+      "country": "대한민국",
+      "lat": 37.956,
+      "lng": 126.677
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.7,
+      "temp_min_c": 6.5,
+      "temp_max_c": 20.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9560&longitude=126.6770&start_date=2018-04-27&end_date=2018-04-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 4월 27일, 판문점 평화의 집에서 남북 정상회담이 열렸다. 문재인 대통령과 김정은은 군사분계선을 함께 넘고 판문점 선언에 서명해 한반도의 완전한 비핵화와 평화 체제 추진을 밝혔다. 이 회담은 2007년 이후 11년 만의 남북 정상회담이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국·조선민주주의인민공화국 판문점 격자는 흐림(WMO 3)에 최저 6.5°C·최고 20.1°C(일평균 12.7°C)였고, 강수량 0.0mm, 최대 풍속 13.0km/h였습니다. 2018년 4월 27일, 판문점의 봄 하늘 아래 두 정상이 군사분계선을 함께 넘었다.",
+      "significance": "남북 관계의 긴장을 완화한 정상회담으로, 한반도 평화 논의를 다시 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 판문점 선언 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EB%AC%B8%EC%A0%90_%EC%84%A0%EC%96%B8"
+        },
+        {
+          "title": "Wikipedia — Panmunjom Declaration (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Panmunjom_Declaration"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2018",
+      "panmunjom",
+      "summit",
+      "peace"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2018년 4월 27일, 판문점의 봄 하늘 아래 두 정상이 군사분계선을 같이 밟으며 평화의 문을 두드렸다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-super-outbreak-2011",
+    "slug": "super-outbreak-2011",
+    "mmdd": "04-27",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 4월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2011 슈퍼 대발생 — 360개 넘는 토네이도",
+    "one_liner": "2011년 4월 27일, 미국 남부에 360개가 넘는 토네이도가 발생해 앨라배마주를 중심으로 324명이 숨졌습니다.",
+    "location": {
+      "name": "미국 앨라배마주 터스컬루사",
+      "country": "미국",
+      "lat": 33.209,
+      "lng": -87.569
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 22.7,
+      "temp_min_c": 16.6,
+      "temp_max_c": 28.0,
+      "precip_mm": 29.6,
+      "wind_kmh_max": 31.6,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.2090&longitude=-87.5690&start_date=2011-04-27&end_date=2011-04-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 4월 25일부터 28일까지 미국 남부와 중서부에 360개가 넘는 토네이도가 발생했다. 4월 27일 앨라배마주 터스컬루사와 해클버그-필 캠벨, 미시시피주 스미스빌 등이 강력한 토네이도에 직격당했고, 이 대발생으로 324명이 숨지고 3,000명 넘게 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 앨라배마주 터스컬루사 격자는 폭우(WMO 65)에 최저 16.6°C·최고 28.0°C(일평균 22.7°C)였고, 강수량 29.6mm, 최대 풍속 31.6km/h였습니다. 2011년 4월 27일, 앨라배마 상공의 뇌운에서 쏟아진 회오리들이 터스컬루사의 거리를 갈아엎었다.",
+      "significance": "기록상 최대 규모의 토네이도 대발생으로, 미국의 토네이도 경보와 대피 시스템을 다시 점검하는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2011 Super Outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2011_Super_Outbreak"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "tornado",
+      "2011",
+      "alabama",
+      "tuscaloosa",
+      "outbreak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Tornado_damage_2011_Tuscaloosa_AL_USA.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Tornado_damage_2011_Tuscaloosa_AL_USA.JPG/1280px-Tornado_damage_2011_Tuscaloosa_AL_USA.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tornado_damage_2011_Tuscaloosa_AL_USA.JPG",
+      "title": "File:Tornado damage 2011 Tuscaloosa AL USA.JPG",
+      "dateLabel": "2011-04-28 (확정)",
+      "credit": "Silosarg / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2011년 4월 28일, 토네이도가 지나간 다음 날 터스컬루사 15번가와 맥팔랜드 대로의 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 4월 27일, 앨라배마의 하늘에서 내려온 360여 개의 회오리가 미 남부를 기록적 재해로 덮쳤다."
+  },
+  {
+    "id": "world-a380-first-flight-2005",
+    "slug": "a380-first-flight-2005",
+    "mmdd": "04-27",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 4월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에어버스 A380 첫 비행 — 하늘에 오른 최대 여객기",
+    "one_liner": "2005년 4월 27일, 세계 최대 여객기 에어버스 A380이 프랑스 툴루즈에서 첫 비행에 성공했습니다.",
+    "location": {
+      "name": "프랑스 툴루즈 블라냑 공항",
+      "country": "프랑스",
+      "lat": 43.629,
+      "lng": 1.364
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 15.5,
+      "temp_min_c": 9.6,
+      "temp_max_c": 20.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.4,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.6290&longitude=1.3640&start_date=2005-04-27&end_date=2005-04-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 4월 27일, 에어버스 A380 시제기가 프랑스 툴루즈 블라냑 공항에서 첫 비행에 성공했다. 길이 73m, 날개폭 80m에 가까운 이 비행기는 2007년 첫 상업 운항을 시작해 15년간 세계 최대 여객기 자리를 지켰다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 툴루즈 블라냑 공항 격자는 구름 조금(WMO 2)에 최저 9.6°C·최고 20.9°C(일평균 15.5°C)였고, 강수량 0.0mm, 최대 풍속 15.4km/h였습니다. 2005년 4월 27일, 툴루즈의 하늘로 거대한 복층 여객기 A380이 조용히 떠올랐다.",
+      "significance": "항공 산업 역사상 가장 큰 여객기로, 유럽 항공 산업의 기술력과 협력을 상징했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Airbus A380 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Airbus_A380"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "airbus",
+      "a380",
+      "2005",
+      "aviation",
+      "toulouse"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/A380_f%29_1st_flight.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/A380_f%29_1st_flight.JPG/1280px-A380_f%29_1st_flight.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A380_f)_1st_flight.JPG",
+      "title": "File:A380 f) 1st flight.JPG",
+      "dateLabel": "2005년",
+      "credit": "AlNo (discuter/talk/hablar/falar) / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2005년 4월 27일, 툴루즈에서 첫 비행을 하는 에어버스 A380",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 4월 27일, 하늘을 나는 가장 큰 여객기가 툴루즈에서 처음 날아올랐다."
+  }
+]

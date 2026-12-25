@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-salyut-1-1971",
+    "slug": "salyut-1-1971",
+    "mmdd": "04-19",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 4월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "살류트 1호 — 인류 첫 우주정거장",
+    "one_liner": "1971년 4월 19일, 소련의 살류트 1호가 발사돼 인류 최초의 우주정거장이 궤도에 올랐습니다.",
+    "location": {
+      "name": "카자흐스탄 바이코누르 우주기지",
+      "country": "소련 (카자흐스탄)",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 15.0,
+      "temp_min_c": 6.9,
+      "temp_max_c": 18.2,
+      "precip_mm": 4.3,
+      "wind_kmh_max": 34.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1971-04-19&end_date=1971-04-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 4월 19일, 소련은 바이코누르에서 살류트 1호를 발사했다. 세계 최초의 우주정거장이 된 이 모듈은 175일 동안 궤도를 돌았고, 소유즈 11호 승무원이 도킹해 23일간 머물렀다. 귀환 과정의 사고로 승무원 3명이 숨지며 우주정거장 시대의 첫 비극도 함께 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 비(WMO 61)에 최저 6.9°C·최고 18.2°C(일평균 15.0°C)였고, 강수량 4.3mm, 최대 풍속 34.0km/h였습니다. 1971년 4월 19일, 바이코누르의 하늘로 인류 최초의 우주정거장이 올랐다.",
+      "significance": "장기 우주 체류 시대를 연 첫 우주정거장으로, 오늘의 우주정거장 운영에까지 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Salyut 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Salyut_1"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "salyut",
+      "1971",
+      "space-station",
+      "soviet",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1971년 4월 19일, 살류트 1호가 궤도에 오르며 사람이 머물 수 있는 첫 '하늘의 집'이 세워졌다."
+  },
+  {
+    "id": "world-sts-100-2001",
+    "slug": "sts-100-2001",
+    "mmdd": "04-19",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 4월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "STS-100 — 엔데버호, 캐나다암 2호를 싣고",
+    "one_liner": "2001년 4월 19일, 엔데버호가 발사돼 국제우주정거장에 캐나다암 2호 로봇팔을 설치했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 18.3,
+      "temp_min_c": 15.4,
+      "temp_max_c": 20.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=2001-04-19&end_date=2001-04-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 4월 19일, 우주왕복선 엔데버호가 STS-100 임무로 케네디 우주센터에서 발사됐다. 승무원들은 4월 23일과 25일 두 차례의 우주유영으로 국제우주정거장에 캐나다암 2호 로봇팔을 설치했다. 캐나다암 2호는 이후 정거장 건설과 보급의 핵심 장비가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 구름 조금(WMO 1)에 최저 15.4°C·최고 20.7°C(일평균 18.3°C)였고, 강수량 0.0mm, 최대 풍속 16.9km/h였습니다. 2001년 4월 19일, 케네디 우주센터의 하늘로 엔데버호가 로봇팔을 싣고 올랐다.",
+      "significance": "국제우주정거장의 조립을 이끈 로봇팔을 설치한 임무로, 정거장 건설 속도를 크게 높였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-100 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-100"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sts-100",
+      "2001",
+      "endeavour",
+      "iss",
+      "canadarm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lanzamiento_sts-100.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Lanzamiento_sts-100.jpg/1280px-Lanzamiento_sts-100.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lanzamiento_sts-100.jpg",
+      "title": "File:Lanzamiento sts-100.jpg",
+      "dateLabel": "2001-04-19 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2001년 4월 19일, STS-100으로 발사되는 엔데버호",
+      "verified": true
+    },
+    "whyThisDaySky": "2001년 4월 19일, 엔데버호가 플로리다의 하늘을 가르며 우주정거장을 밀고 당길 로봇팔을 날랐다."
+  },
+  {
+    "id": "world-brownwood-tornado-1976",
+    "slug": "brownwood-tornado-1976",
+    "mmdd": "04-19",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 4월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브라운우드 F5 토네이도 — 저녁 하늘의 회오리",
+    "one_liner": "1976년 4월 19일 저녁, 텍사스주 브라운우드에 F5 토네이도가 내려앉아 11명이 다쳤지만 사망자는 없었습니다.",
+    "location": {
+      "name": "미국 텍사스주 브라운우드",
+      "country": "미국",
+      "lat": 31.709,
+      "lng": -98.991
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 18.6,
+      "temp_min_c": 14.8,
+      "temp_max_c": 23.3,
+      "precip_mm": 32.6,
+      "wind_kmh_max": 29.0,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.7090&longitude=-98.9910&start_date=1976-04-19&end_date=1976-04-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 4월 19일 저녁, 텍사스주 브라운우드에 강력한 F5 토네이도가 내려앉았다. 시내의 건물과 차량이 크게 파손되고 11명이 다쳤지만, 다행히 사망자는 없었다. 폭풍은 저녁 무렵 빠르게 지나갔다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 브라운우드 격자는 비(WMO 63)에 최저 14.8°C·최고 23.3°C(일평균 18.6°C)였고, 강수량 32.6mm, 최대 풍속 29.0km/h였습니다. 1976년 4월 19일 해 질 녘, 브라운우드의 하늘에서 거대한 깔때기가 내려와 지상을 할퀴었다.",
+      "significance": "사망자 없이 F5 토네이도를 기록한 드문 사례로, 토네이도 구조와 대피의 중요성을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1976 Brownwood tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1976_Brownwood_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1976",
+      "texas",
+      "f5",
+      "brownwood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/1976_Brownwood_tornado.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/1976_Brownwood_tornado.png/1280px-1976_Brownwood_tornado.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1976_Brownwood_tornado.png",
+      "title": "File:1976 Brownwood tornado.png",
+      "dateLabel": "1976-04-19 (확정)",
+      "credit": "Buddy Pitts / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1976년 4월 19일, 텍사스주 브라운우드의 F5 토네이도 (즉석 카메라 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1976년 4월 19일 저녁, 텍사스의 작은 도시 위로 F5 회오리가 내려앉으며 하늘의 위력을 드러냈다.",
+    "time_of_day": "dusk"
+  }
+]
