@@ -204,6 +204,17 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Comet_Prototype_at_Hatfield.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Comet_Prototype_at_Hatfield.jpg/1280px-Comet_Prototype_at_Hatfield.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Comet_Prototype_at_Hatfield.jpg",
+      "title": "File:Comet Prototype at Hatfield.jpg",
+      "dateLabel": "1949-10-04 (확정)",
+      "credit": "Government of the United Kingdom / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1949년 10월 하트필드의 드해빌랜드 코멧 1호 시제기 — 7월 27일 첫 비행 뒤 촬영",
+      "verified": true
+    },
     "whyThisDaySky": "1949년 7월 27일, 하트필드의 하늘로 첫 제트 여객기 코멧이 떠올랐다."
   }
 ]
