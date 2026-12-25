@@ -38,7 +38,7 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-06-19&end_date=1960-06-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1960년 6월 19일 오후 3시 45분경, 아이젠하워 미국 대통령이 전용기로 김포공항에 도착했다. 현직 미국 대통령의 첫 한국 방문이었다. 그는 용산과 서울역, 남대문, 시청을 거쳐 경무대로 향하는 길에 시민들의 환영을 받았고, 20일 오후 떠나기 전까지 28시간 남짓 한국에 머물렀다.",
+      "summary": "1960년 6월 19일 오후 3시 45분경, 아이젠하워 미국 대통령이 전용기로 김포공항에 도착했다. 현직 미국 대통령의 첫 한국 방문이었다. 그는 서울 시내를 지나 경무대로 향하는 길에 시민들의 환영을 받았고, 다음 날 오후 떠나기 전까지 한국에 머물렀다.",
       "weather_context": "ERA5 재분석에서 이날 대한민국 김포국제공항 격자는 흐림(WMO 3)에 최저 15.8°C·최고 24.7°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 1960년 6월 19일, 안개가 걷힌 김포공항의 푸른 하늘 아래 아이젠하워가 내려섰다.",
       "significance": "현직 미국 대통령의 첫 방한으로, 4·19 혁명 직후 한국과 미국의 관계를 보여준 장면이 됐다.",
       "sources": [
