@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-battle-of-sarikamish-1914",
+    "slug": "battle-of-sarikamish-1914",
+    "mmdd": "12-22",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 12월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사리카미시 — 눈보라 속에서 얼어 죽은 오스만 제3군",
+    "one_liner": "1914년 12월 22일, 오스만 제국 제3군이 코카서스 사리카미시로 공세를 시작했지만 혹한과 눈보라 속에 약 25,000명이 얼어 죽었습니다.",
+    "location": {
+      "name": "러시아 제국 카르스주 사리카미시 (현 튀르키예)",
+      "country": "러시아 제국(오스만 침공)",
+      "lat": 40.33,
+      "lng": 42.57
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "snow",
+      "label": "눈보라·혹한",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1914년 12월 22일 사리카미시의 기상 기록은 계측 수치가 아니라 전투 서술로만 전함",
+      "raw_text": "It is estimated that approximately 25,000 Ottoman soldiers froze to death before the main engagement began.",
+      "hanja_seal": "雪",
+      "source_name": "Wikipedia — Battle of Sarikamish",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Sarikamish"
+    },
+    "editorial": {
+      "summary": "1914년 12월 22일, 제1차 세계대전 코카서스 전선에서 엔베르 파샤가 이끄는 오스만 제3군이 사리카미시 방면으로 공세를 시작했다. 겨울 장비가 없는 병사들이 산악 지역의 혹한과 눈보라에 노출돼, 본격 교전 전에 약 25,000명이 얼어 죽은 것으로 추정된다. 전투는 1915년 1월 17일까지 이어져 러시아군이 승리했다.",
+      "weather_context": "1914년 12월 22일, 카프카스 산맥의 눈보라가 오스만 제3군을 덮치며 약 25,000명이 본격 교전 전에 얼어 죽었다.",
+      "significance": "겨울 산악 전투에서 날씨와 보급이 군대를 어떻게 무너뜨리는지 보여 준 최악의 사례 중 하나로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Sarikamish (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Sarikamish"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "world-war-i",
+      "caucasus",
+      "1914",
+      "winter",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sarikam.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sarikam.jpg/1280px-Sarikam.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sarikam.jpg",
+      "title": "File:Sarikam.jpg",
+      "dateLabel": "1914~1915",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "사리카미시 숲의 눈 덮인 참호에 있는 러시아군 — 1914~15년 겨울",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 12월 22일, 카프카스 산맥의 혹한과 눈보라 속에서 오스만 제3군이 사리카미시로 향했고 약 25,000명이 얼어 죽었다."
+  },
+  {
+    "id": "world-sunda-strait-tsunami-2018",
+    "slug": "sunda-strait-tsunami-2018",
+    "mmdd": "12-22",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 12월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "순다 해협 쓰나미 — 아낙 크라카타우의 붕괴가 부른 밤의 해일",
+    "one_liner": "2018년 12월 22일 밤 9시 38분, 아낙 크라카타우 화산 응회암의 붕괴로 순다 해협에 해일이 밀려와 426명이 숨졌습니다.",
+    "location": {
+      "name": "인도네시아 순다 해협 (반텐주 연안)",
+      "country": "인도네시아",
+      "lat": -6.103,
+      "lng": 105.423
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 24.9,
+      "temp_min_c": 23.6,
+      "temp_max_c": 25.8,
+      "precip_mm": 4.7,
+      "wind_kmh_max": 19.2,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.1030&longitude=105.4230&start_date=2018-12-22&end_date=2018-12-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 12월 22일 밤 9시 38분(현지 시간), 아낙 크라카타우 화산의 남서쪽 사면이 붕괴하며 생긴 해일이 자와섬 서부와 수마트라섬 남부 순다 해협 연안을 덮쳤다. 전날 화산은 2분 넘게 분화해 높은 화산재 구름을 냈다. 야간에 경보 없이 덮친 해일로 426명이 숨지고 14,059명이 다쳤으며, 2,752채의 집과 510척의 배가 피해를 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 순다 해협 격자는 이슬비(WMO 53)에 최저 23.6°C·최고 25.8°C(일평균 24.9°C)였고, 강수량 4.7mm, 최대 풍속 19.2km/h였습니다. 2018년 12월 22일 밤, 아낙 크라카타우의 붕괴가 순다 해협의 검은 바다를 뒤집어 해일이 연안 마을을 덮쳤다.",
+      "significance": "화산 활동이 직접 해일을 일으켜 큰 인명 피해를 낸 사례로, 인도네시아의 해일 경보 체계를 다시 묻는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2018 Sunda Strait tsunami (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tsunami",
+      "krakatoa",
+      "2018",
+      "indonesia",
+      "volcano"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sunda_strait_tsunami_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sunda_strait_tsunami_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunda_strait_tsunami_2.jpg",
+      "title": "File:Sunda strait tsunami 2.jpg",
+      "dateLabel": "2018-12-23 (확정)",
+      "credit": "Indonesian National Armed Forces / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2018년 12월 23일 순다 해협 해일이 휩쓴 반텐주 해변의 잔해",
+      "verified": true
+    },
+    "whyThisDaySky": "2018년 12월 22일 밤, 아낙 크라카타우의 붕괴로 순다 해협의 어두운 바다가 뒤집히며 해일이 연안을 덮쳤다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 21:38 (현지 시간)"
+  },
+  {
+    "id": "world-brandenburg-gate-reopens-1989",
+    "slug": "brandenburg-gate-reopens-1989",
+    "mmdd": "12-22",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 12월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브란덴부르크 문이 열리다 — 28년 만에 걸어서 통과한 총리",
+    "one_liner": "1989년 12월 22일, 베를린의 브란덴부르크 문 국경 통행이 재개돼 콜 서독 총리가 걸어서 문을 통과했습니다.",
+    "location": {
+      "name": "동독 베를린 브란덴부르크 문",
+      "country": "동독(베를린)",
+      "lat": 52.5163,
+      "lng": 13.3777
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 10.5,
+      "temp_min_c": 9.9,
+      "temp_max_c": 11.5,
+      "precip_mm": 8.3,
+      "wind_kmh_max": 21.7,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5163&longitude=13.3777&start_date=1989-12-22&end_date=1989-12-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 12월 22일, 1961년 베를린 장벽 설치 이후 28년 동안 닫혀 있던 브란덴부르크 문의 국경 통행이 재개됐다. 헬무트 콜 서독 총리가 걸어서 문을 통과했고 한스 모드로 동독 총리가 그를 맞았다. 11월 9일 장벽 붕괴 이후 두 독일의 통일 논의가 본격화되는 상징적 장면이었다.",
+      "weather_context": "ERA5 재분석에서 이날 동독 베를린 브란덴부르크 문 격자는 비(WMO 61)에 최저 9.9°C·최고 11.5°C(일평균 10.5°C)였고, 강수량 8.3mm, 최대 풍속 21.7km/h였습니다. 1989년 12월 22일, 28년 만에 열린 브란덴부르크 문 앞에 모인 사람들이 겨울 하늘 아래 통일을 맞이했다.",
+      "significance": "냉전 분단의 상징이었던 브란덴부르크 문이 열리며 독일 통일과 동유럽 냉전 종식의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Brandenburg Gate (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "berlin-wall",
+      "1989",
+      "germany",
+      "brandenburg-gate",
+      "unification"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Politicians_at_Brandenburg_Gate_opening_1989.JPEG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Politicians_at_Brandenburg_Gate_opening_1989.JPEG/1280px-Politicians_at_Brandenburg_Gate_opening_1989.JPEG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Politicians_at_Brandenburg_Gate_opening_1989.JPEG",
+      "title": "File:Politicians at Brandenburg Gate opening 1989.JPEG",
+      "dateLabel": "1989-12-22 (확정)",
+      "credit": "SSgt. F. Lee Corkran / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1989년 12월 22일 브란덴부르크 문 개방식에 모인 독일 정치인들과 시민들",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 12월 22일, 28년 만에 열린 브란덴부르크 문 앞에 모인 사람들이 겨울 하늘 아래 독일 통일의 첫걸음을 함께했다.",
+    "time_of_day": "morning"
+  }
+]

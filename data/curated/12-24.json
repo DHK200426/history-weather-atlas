@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-uin-seok-righteous-army-1895",
+    "slug": "uin-seok-righteous-army-1895",
+    "mmdd": "12-24",
+    "year": 1895,
+    "solar_year": 1895,
+    "display_date": "1895년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "의암 유인석의 격문 — 춘천에서 울린 복수보형의 함성",
+    "one_liner": "1895년 12월 24일, 유인석이 강원도 춘천에서 안승우·이필희 등과 함께 복수보형을 내걸고 전국 의병 활동을 선포했습니다.",
+    "location": {
+      "name": "강원도 춘천부",
+      "country": "조선",
+      "lat": 37.88,
+      "lng": 127.73
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": -1.1,
+      "temp_min_c": -4.8,
+      "temp_max_c": 2.5,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 42.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 42.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1895_TMIN_2m.nc?var=tmin&latitude=37.8800&longitude=127.7300&time_start=1895-12-24T00:00:00Z&time_end=1895-12-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1895년 12월 24일, 학자이자 의병장인 유인석이 강원도 춘천에서 안승우·이필희·서상렬 등과 함께 '복수보형'을 기치로 전국적인 의병 활동을 선포하고 격문 '격고팔도열읍'을 발표했다. 을미사변과 단발령에 반발한 을미의병의 중심이었다. 이후 호좌의병진은 충주·제천 등지에서 관군과 맞섰다.",
+      "weather_context": "20CRv3 재분석에서 이날 강원도 춘천부 격자는 최저 -4.8°C·최고 2.5°C, 강수량 1.8mm의 비 날씨로 재분석됩니다. 1895년 12월 24일, 춘천의 겨울 하늘 아래에서 유인석이 팔도에 격문을 띄우며 을미의병의 불을 지폈다.",
+      "significance": "을미의병을 전국적으로 확산시킨 선언으로, 항일 의병 운동의 출발점 중 하나다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 유인석 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%9D%B8%EC%84%9D"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "joseon",
+      "righteous-army",
+      "1895",
+      "chuncheon",
+      "uiyeong"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1895년 12월 24일, 춘천의 겨울 하늘 아래에서 유인석이 복수보형을 내걸고 팔도에 격문을 띄우며 의병 활동을 선포했다."
+  },
+  {
+    "id": "world-cyclone-tracy-1974",
+    "slug": "cyclone-tracy-1974",
+    "mmdd": "12-24",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 12월 24일 (25일 새벽 상륙)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사이클론 트레이시 — 크리스마스이브에 다윈을 덮친 열대 폭풍",
+    "one_liner": "1974년 12월 24일, 진로를 바꾼 열대성 저기압 트레이시가 밤 10시 이후 호주 다윈을 강타해 66명이 숨지고 도시가 초토화됐습니다.",
+    "location": {
+      "name": "호주 노던테리토리 다윈",
+      "country": "호주",
+      "lat": -12.46,
+      "lng": 130.84
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.1,
+      "temp_min_c": 24.2,
+      "temp_max_c": 26.4,
+      "precip_mm": 19.0,
+      "wind_kmh_max": 29.6,
+      "station_distance_km": 6.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.4600&longitude=130.8400&start_date=1974-12-24&end_date=1974-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 12월 24일, 작지만 강한 열대성 저기압 트레이시가 예상을 깨고 방향을 바꿔 호주 다윈으로 향했다. 밤 10시 이후 피해가 급격히 커졌고, 다윈 공항의 풍속계는 바늘이 휘어질 만큼 강한 바람을 기록하다 고장 났다. 크리스마스 새벽 상륙한 트레이시로 66명이 숨지고 주민 4만 7천 명 중 2만 5천 명 넘게 집을 잃었으며 3만 명 이상이 대피했다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 노던테리토리 다윈 격자는 비(WMO 63)에 최저 24.2°C·최고 26.4°C(일평균 25.1°C)였고, 강수량 19.0mm, 최대 풍속 29.6km/h였습니다. 1974년 12월 24일 밤, 크리스마스이브의 다윈 하늘을 사이클론 트레이시가 덮치며 도시를 초토화했다.",
+      "significance": "호주 역사상 가장 파괴적인 자연재해로, 다윈 재건과 사이클론 대비 건축 기준을 바꾼 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Cyclone Tracy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Cyclone_Tracy"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "cyclone",
+      "darwin",
+      "1974",
+      "christmas-eve",
+      "australia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Houses-after-tracy.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Houses-after-tracy.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Houses-after-tracy.jpg",
+      "title": "File:Houses-after-tracy.jpg",
+      "dateLabel": "1974-12-25 (확정)",
+      "credit": "Billbeee . You can contact him through his website . He mentionned to feel free to use it, just credit him as the photographer. / Wikimedia ",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1974년 크리스마스날 사이클론 트레이시가 지나간 뒤의 다윈 시가지",
+      "verified": true
+    },
+    "whyThisDaySky": "1974년 12월 24일 밤, 크리스마스이브의 다윈 하늘을 사이클론 트레이시가 덮쳐 도시를 초토화하고 66명이 숨졌다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-ariane-1-first-launch-1979",
+    "slug": "ariane-1-first-launch-1979",
+    "mmdd": "12-24",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아리안 1호 첫 발사 — 유럽의 독자 발사체가 기아나에서 오르다",
+    "one_liner": "1979년 12월 24일, 유럽 우주국 ESA의 첫 발사체 아리안 1호가 프랑스령 기니 기아나 우주센터에서 첫 발사에 성공했습니다.",
+    "location": {
+      "name": "프랑스령 기니 기아나 우주센터 ELA-1",
+      "country": "프랑스령 기니",
+      "lat": 5.236,
+      "lng": -52.768
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 25.2,
+      "temp_min_c": 23.7,
+      "temp_max_c": 27.5,
+      "precip_mm": 7.3,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.2360&longitude=-52.7680&start_date=1979-12-24&end_date=1979-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 12월 24일, 유럽 우주국 ESA의 첫 독자 발사체 아리안 1호가 프랑스령 기니 기아나 우주센터 ELA-1에서 첫 발사에 성공했다. 12월 15일 예정됐던 발사는 기술 문제로 중단됐다가 24일 재시도됐고, 발사 버튼은 지스카르 데스탱 프랑스 대통령이 직접 눌렀다. 아리안 1호는 1986년까지 11차례 발사돼 9번 성공했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스령 기니 기아나 우주센터 ELA-1 격자는 비(WMO 61)에 최저 23.7°C·최고 27.5°C(일평균 25.2°C)였고, 강수량 7.3mm, 최대 풍속 15.3km/h였습니다. 1979년 12월 24일, 적도 아래 쿠루의 하늘로 유럽 첫 독자 발사체 아리안 1호가 솟아올랐다.",
+      "significance": "유럽이 독자적인 우주 발사 능력을 확보한 출발점으로, 오늘날 아리안 로켓 계열의 원형이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ariane 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ariane_1"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ariane",
+      "esa",
+      "1979",
+      "kourou",
+      "rocket"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/First_Ariane_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/First_Ariane_launch.jpg/1280px-First_Ariane_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:First_Ariane_launch.jpg",
+      "title": "File:First Ariane launch.jpg",
+      "dateLabel": "1979-12-24 (확정)",
+      "credit": "ESA / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 igo",
+      "captionKo": "1979년 12월 24일 기아나 우주센터에서 첫 발사되는 아리안 1호",
+      "verified": true
+    },
+    "whyThisDaySky": "1979년 12월 24일, 적도 아래 쿠루의 하늘로 유럽 첫 독자 발사체 아리안 1호가 솟아올라 ESA 발사체 시대를 열었다."
+  }
+]

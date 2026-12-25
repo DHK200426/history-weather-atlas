@@ -1,0 +1,210 @@
+[
+  {
+    "id": "world-aegean-sea-oil-spill-1992",
+    "slug": "aegean-sea-oil-spill-1992",
+    "mmdd": "12-03",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 12월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아에게안 시호 좌초 — 시속 93km 바람과 100m 안개 속에서",
+    "one_liner": "1992년 12월 3일, 순간풍속 93km/h의 바람과 100m 앞도 안 보이는 안개 속에서 유조선 아에게안 시호가 갈리시아 해안에 좌초했습니다.",
+    "location": {
+      "name": "스페인 갈리시아주 아코루냐 앞바다(에르쿨레스 탑 인근)",
+      "country": "스페인",
+      "lat": 43.389,
+      "lng": -8.41
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 11.9,
+      "temp_min_c": 10.8,
+      "temp_max_c": 13.1,
+      "precip_mm": 18.4,
+      "wind_kmh_max": 39.2,
+      "station_distance_km": 7.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.3890&longitude=-8.4100&start_date=1992-12-03&end_date=1992-12-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 12월 3일, 스코틀랜드 술롬보를 떠나 스페인 아코루냐 정유소로 향하던 그리스 유조선 아에게안 시호가 갈리시아 해안에 좌초했다. 당시 풍속은 50노트(시속 93km)를 넘고 가시거리는 100m도 안 됐다. 선원 32명은 모두 구조됐지만 실린 원유가 유출돼 갈리시아 연안 최대 규모의 기름 유출 피해를 남겼다.",
+      "weather_context": "ERA5 재분석에서 이날 스페인 갈리시아주 아코루냐 앞바다 격자는 비(WMO 63)에 최저 10.8°C·최고 13.1°C(일평균 11.9°C)였고, 강수량 18.4mm, 최대 풍속 39.2km/h였습니다. 1992년 12월 3일, 시속 93km가 넘는 바람과 100m 앞도 보이지 않는 안개가 아코루냐 항로를 덮쳐 유조선이 암초에 걸렸다.",
+      "significance": "극한 악천후 속 항해 위험과 대형 유류 오염의 참상을 보여 준 사고로, 갈리시아 어업과 관광 산업에 큰 타격을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Aegean Sea tanker oil spill (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Aegean_Sea_tanker_oil_spill"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "oil-spill",
+      "galicia",
+      "1992",
+      "storm",
+      "tanker"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1992년 12월 3일, 시속 93km의 바람과 100m도 안 보이는 안개 속에서 유조선 아에게안 시호가 갈리시아 해안에 좌초했다."
+  },
+  {
+    "id": "world-great-coastal-gale-2007",
+    "slug": "great-coastal-gale-2007",
+    "mmdd": "12-03",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 12월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2007년 대연안 폭풍 — 220km/h 돌풍이 오리건 해안을 덮치다",
+    "one_liner": "2007년 12월 3일, 오리건·워싱턴 해안에 허리케인급 돌풍이 몰아쳐 기록적 홍수와 최소 18명의 사망을 남겼습니다.",
+    "location": {
+      "name": "미국 워싱턴주·오리건주 태평양 연안",
+      "country": "미국",
+      "lat": 46.5,
+      "lng": -124.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 11.8,
+      "temp_min_c": 11.4,
+      "temp_max_c": 12.5,
+      "precip_mm": 53.0,
+      "wind_kmh_max": 59.3,
+      "station_distance_km": 11.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 11.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.5000&longitude=-124.0000&start_date=2007-12-03&end_date=2007-12-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 12월 2~3일, 세 차례 연이은 강력한 저기압이 미국 오리건·워싱턴주와 캐나다 브리티시컬럼비아주 해안을 덮쳤다. 워싱턴주 홀리크로스에서 최대 풍속이 시속 220km에 이르렀고, 오리건 해안 베이시티에서도 시속 208km가 관측됐다. 폭우가 기록적 홍수를 일으켜 최소 18명이 숨졌고, 기상청은 오리건 해안에 사상 첫 허리케인급 강풍 경보를 냈다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주·오리건주 태평양 연안 격자는 비(WMO 63)에 최저 11.4°C·최고 12.5°C(일평균 11.8°C)였고, 강수량 53.0mm, 최대 풍속 59.3km/h였습니다. 2007년 12월 3일, 허리케인급 돌풍이 오리건 해안을 휩쓸고 폭우가 기록적 홍수를 만들었다. 기상청은 오리건 해안에 사상 첫 허리케인급 강풍 경보를 냈다.",
+      "significance": "미국 태평양 연안이 겪은 최악의 겨울 폭풍 중 하나로, 오리건 해안 최초의 허리케인급 강풍 경보를 이끌어 냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Coastal Gale of 2007 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "storm",
+      "pacific-northwest",
+      "2007",
+      "wind",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_view_of_the_flood-stricken_town_of_Vernonia%2C_Oregon%2C_Dec._4%2C_2007.JPEG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Aerial_view_of_the_flood-stricken_town_of_Vernonia%2C_Oregon%2C_Dec._4%2C_2007.JPEG/1280px-Aerial_view_of_the_flood-stricken_town_of_Vernonia%2C_Oregon%2C_Dec._4%2C_2007.JPEG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_flood-stricken_town_of_Vernonia,_Oregon,_Dec._4,_2007.JPEG",
+      "title": "File:Aerial view of the flood-stricken town of Vernonia, Oregon, Dec. 4, 2007.JPEG",
+      "dateLabel": "2007-12-04 (확정)",
+      "credit": "Tech. Sgt. Nick Choy, U.S. Air Force / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2007년 12월 4일 오리건주 버노니아의 침수된 마을을 찍은 항공 사진 — 대연안 폭풍의 기록적 홍수",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 12월 3일, 시속 220km의 돌풍이 오리건 해안을 덮치고 폭우가 기록적 홍수를 만들었다. 기상청은 오리건 해안에 사상 첫 허리케인급 강풍 경보를 냈다."
+  },
+  {
+    "id": "world-hayabusa2-launch-2014",
+    "slug": "hayabusa2-launch-2014",
+    "mmdd": "12-03",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 12월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "하야부사2 발사 — 소행성 류구로 향한 여정의 시작",
+    "one_liner": "2014년 12월 3일, H-IIA 로켓이 다네가시마 우주센터에서 소행성 탐사기 하야부사2를 우주로 올려보냈습니다.",
+    "location": {
+      "name": "일본 가고시마현 다네가시마 우주센터",
+      "country": "일본",
+      "lat": 30.4,
+      "lng": 130.97
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.5,
+      "temp_min_c": 13.5,
+      "temp_max_c": 17.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 40.3,
+      "station_distance_km": 8.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.4000&longitude=130.9700&start_date=2014-12-03&end_date=2014-12-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 12월 3일 오후 1시 22분(현지 시간), 일본 JAXA의 H-IIA 로켓이 다네가시마 우주센터에서 소행성 탐사기 하야부사2를 발사했다. 발사는 당초 11월 30일 예정이었으나 12월 3일로 미뤄졌다. 하야부사2는 2018년 소행성 162173 류구에 도착해 시료를 채취했고, 2020년 12월 지구로 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 가고시마현 다네가시마 우주센터 격자는 흐림(WMO 3)에 최저 13.5°C·최고 17.7°C(일평균 15.5°C)였고, 강수량 0.0mm, 최대 풍속 40.3km/h였습니다. 2014년 12월 3일 오후, 다네가시마의 하늘을 가르며 H-IIA 로켓이 하야부사2를 실어 올랐다.",
+      "significance": "소행성 시료를 귀환시킨 일본의 두 번째 소행성 탐사 임무로, 태양계 형성 연구의 귀중한 표본을 가져왔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hayabusa2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hayabusa2"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "hayabusa2",
+      "2014",
+      "jaxa",
+      "asteroid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2014년 12월 3일 오후, 다네가시마의 하늘을 가르며 H-IIA 로켓이 소행성 류구로 향하는 하야부사2를 올려보냈다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 13:22 (현지 시간)"
+  }
+]

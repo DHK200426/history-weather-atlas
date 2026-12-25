@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-score-satellite-1958",
+    "slug": "score-satellite-1958",
+    "mmdd": "12-18",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 12월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "SCORE — 우주에서 보내온 첫 크리스마스 인사",
+    "one_liner": "1958년 12월 18일, 미국의 통신위성 SCORE가 케이프커내버럴에서 발사되어 우주에서 지구로 음성을 전했다는 기록을 남겼습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴 LC-11",
+      "country": "미국",
+      "lat": 28.45,
+      "lng": -80.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.4,
+      "temp_min_c": 14.3,
+      "temp_max_c": 18.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.3,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4500&longitude=-80.5300&start_date=1958-12-18&end_date=1958-12-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 12월 18일, 미국 육군·ARPA가 만든 통신위성 SCORE(Signal Communications via Orbiting Relay Equipment)가 케이프커내버럴 LC-11에서 아틀라스 B 로켓으로 발사됐다. SCORE는 궤도에 오른 뒤 저장된 음성을 지구로 방송해, 아이젠하워 대통령의 크리스마스 메시지를 전했다. 세계 최초의 통신위성으로 기록됐으며 12월 30일 교신이 끊기고 이듬해 1월 대기권에 재돌입했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 LC-11 격자는 흐림(WMO 3)에 최저 14.3°C·최고 18.9°C(일평균 16.4°C)였고, 강수량 0.0mm, 최대 풍속 26.3km/h였습니다. 1958년 12월 18일 밤, 케이프커내버럴의 하늘로 올라간 SCORE가 우주에서 지구를 향해 첫 음성 메시지를 내보냈다.",
+      "significance": "세계 최초의 통신위성으로, 이후 텔스타 등 위성 통신 시대의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SCORE (satellite) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SCORE_(satellite)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "satellite",
+      "score",
+      "1958",
+      "communications",
+      "cape-canaveral"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Atlas-B_with_Score_payload.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Atlas-B_with_Score_payload.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Atlas-B_with_Score_payload.jpg",
+      "title": "File:Atlas-B with Score payload.jpg",
+      "dateLabel": "1958",
+      "credit": "U.S. Air Force / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1958년 케이프커내버럴에서 SCORE 위성을 싣고 발사 준비 중인 아틀라스 B",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 12월 18일 밤, 케이프커내버럴의 하늘로 올라간 SCORE가 우주에서 지구를 향해 첫 음성 메시지를 내보냈다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 23:02 (GMT)"
+  },
+  {
+    "id": "world-southeast-asian-floods-2006",
+    "slug": "southeast-asian-floods-2006",
+    "mmdd": "12-18",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 12월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2006~07년 동남아 홍수 — 태풍 우토르가 남긴 폭우",
+    "one_liner": "2006년 12월 18일, 태풍 우토르의 영향으로 말레이시아 남부에 하루 350mm의 폭우가 쏟아져 대홍수가 시작됐습니다.",
+    "location": {
+      "name": "말레이시아 조호르주",
+      "country": "말레이시아",
+      "lat": 1.5,
+      "lng": 103.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 25.3,
+      "temp_min_c": 24.3,
+      "temp_max_c": 27.3,
+      "precip_mm": 6.8,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.5000&longitude=103.8000&start_date=2006-12-18&end_date=2006-12-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 12월 18일, 며칠 전 필리핀과 베트남을 지나간 태풍 우토르의 영향으로 말레이시아 남부 조호르·네그리셈빌란·믈라카·파항에 하루 350mm에 이르는 폭우가 쏟아졌다. 홍수는 2007년 1월 13일까지 이어졌고, 최소 118명이 숨지고 15명이 실종됐으며 약 40만 명이 집을 잃었다. 싱가포르와 인도네시아 일부에도 같은 태풍의 비가 홍수를 일으켰다.",
+      "weather_context": "ERA5 재분석에서 이날 말레이시아 조호르주 격자는 이슬비(WMO 55)에 최저 24.3°C·최고 27.3°C(일평균 25.3°C)였고, 강수량 6.8mm, 최대 풍속 17.6km/h였습니다. 2006년 12월 18일, 태풍 우토르가 남긴 폭우 구름이 말레이시아 남부 하늘을 덮으며 하루 350mm의 비를 쏟아냈다.",
+      "significance": "열대 태풍이 주변 지역에 남긴 폭우가 이틀 만에 대규모 홍수로 번진 사례로, 동남아 재난 대응의 시험대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2006–2007 Southeast Asian floods (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2006%E2%80%932007_Southeast_Asian_floods"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "flood",
+      "malaysia",
+      "2006",
+      "monsoon",
+      "typhoon-utor"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Johor_Flood_2007.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Johor_Flood_2007.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Johor_Flood_2007.jpg",
+      "title": "File:Johor Flood 2007.jpg",
+      "dateLabel": "2007",
+      "credit": "The original uploader was Mr Tan at English Wikipedia . / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2007년 말레이시아 코타팅기의 침수된 집과 배 — 2006~07년 홍수 피해 지역",
+      "verified": true
+    },
+    "whyThisDaySky": "2006년 12월 18일, 태풍 우토르가 남긴 폭우 구름이 말레이시아 남부 하늘을 덮으며 하루 350mm의 비를 쏟아 대홍수를 시작했다."
+  },
+  {
+    "id": "world-lvm3-first-flight-2014",
+    "slug": "lvm3-first-flight-2014",
+    "mmdd": "12-18",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 12월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "GSLV Mk III 첫 시험 비행 — 인도의 대형 발사체가 준비하다",
+    "one_liner": "2014년 12월 18일, 인도 ISRO의 대형 발사체 GSLV Mk III(현 LVM3)가 첫 시험 비행에 성공해 우주선 귀환 시험용 캡슐을 실어 올렸습니다.",
+    "location": {
+      "name": "인도 안드라프라데시주 스리하리코타 사티시 다완 우주센터",
+      "country": "인도",
+      "lat": 13.73,
+      "lng": 80.23
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 25.9,
+      "temp_min_c": 25.1,
+      "temp_max_c": 27.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 27.4,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7300&longitude=80.2300&start_date=2014-12-18&end_date=2014-12-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 12월 18일, 인도 ISRO는 안드라프라데시주 스리하리코타에서 대형 발사체 GSLV Mk III(현 LVM3)의 첫 개발 비행을 실시했다. 이 비행은 유인 우주선 귀환 시험용 모듈(CARE)을 실어 올려 대기권 재돌입 시험을 수행했다. GSLV Mk III는 2017년 첫 궤도 발사에 성공했고, 뒤에 달 탐사선 찬드라얀 3호의 발사체가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 안드라프라데시주 스리하리코타 사티시 다완 우주센터 격자는 흐림(WMO 3)에 최저 25.1°C·최고 27.2°C(일평균 25.9°C)였고, 강수량 0.0mm, 최대 풍속 27.4km/h였습니다. 2014년 12월 18일, 벵골만을 마주한 스리하리코타의 하늘로 인도의 대형 발사체 LVM3가 첫 시험 비행을 올랐다.",
+      "significance": "인도의 대형 위성 발사와 유인 우주 계획을 위한 발사체의 첫 시험 비행이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — LVM3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/LVM3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "india",
+      "isro",
+      "lvm3",
+      "2014",
+      "rocket"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chandrayaan_2_Module_on_GSLV_MK_III_at_Satish_Dhawan_Space_Centre_Second_Launch_Pad.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chandrayaan_2_Module_on_GSLV_MK_III_at_Satish_Dhawan_Space_Centre_Second_Launch_Pad.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chandrayaan_2_Module_on_GSLV_MK_III_at_Satish_Dhawan_Space_Centre_Second_Launch_Pad.jpg",
+      "title": "File:Chandrayaan 2 Module on GSLV MK III at Satish Dhawan Space Centre Second Launch Pad.jpg",
+      "dateLabel": "2019-07-21 (확정)",
+      "credit": "https://twitter.com/isro / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2019년 스리하리코타 발사대의 GSLV Mk III(현 LVM3) — 2014년 12월 18일 첫 시험 비행",
+      "verified": true
+    },
+    "whyThisDaySky": "2014년 12월 18일, 벵골만을 마주한 스리하리코타의 하늘로 인도의 대형 발사체 LVM3가 첫 시험 비행을 올랐다."
+  }
+]

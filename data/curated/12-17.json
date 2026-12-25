@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-dc3-first-flight-1935",
+    "slug": "dc3-first-flight-1935",
+    "mmdd": "12-17",
+    "year": 1935,
+    "solar_year": 1935,
+    "display_date": "1935년 12월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "DC-3 첫 비행 — 라이트 형제 32주년에 떠오른 여객기의 원형",
+    "one_liner": "1935년 12월 17일, 더글러스의 여객기 DST(후일 DC-3) 시제기가 캘리포니아 산타모니카에서 첫 비행을 마쳤습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 산타모니카",
+      "country": "미국",
+      "lat": 34.02,
+      "lng": -118.45
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.9,
+      "temp_min_c": 7.0,
+      "temp_max_c": 18.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 30.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 30.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1935_TMIN_2m.nc?var=tmin&latitude=34.0200&longitude=241.5500&time_start=1935-12-17T00:00:00Z&time_end=1935-12-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1935년 12월 17일, 더글러스 항공의 수면 여객기 DST 시제기가 캘리포니아 산타모니카에서 수석 시험비행사 칼 커버의 조종으로 첫 비행을 했다. 이날은 라이트 형제의 첫 비행 32주년이었다. DST는 21석 여객기 DC-3의 원형이 되어, 이후 세계 최고의 상업용 여객기로 자리 잡았다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 산타모니카 격자는 최저 7.0°C·최고 18.8°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1935년 12월 17일, 산타모니카의 맑은 겨울 하늘을 더글러스 DST 시제기가 처음 날아 올랐다.",
+      "significance": "DC-3의 등장으로 항공 여객 운송이 흑자 사업이 됐고, 현대 항공 교통의 토대가 마련됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Douglas DC-3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Douglas_DC-3"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "dc-3",
+      "1935",
+      "douglas",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Douglas_DC-3_Airliner._%2816055221680%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Douglas_DC-3_Airliner._%2816055221680%29.jpg/1280px-Douglas_DC-3_Airliner._%2816055221680%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3_Airliner._(16055221680).jpg",
+      "title": "File:Douglas DC-3 Airliner. (16055221680).jpg",
+      "dateLabel": "2014-04-19 (현용기) (확정)",
+      "credit": "Bernard Spragg. NZ from Christchurch, New Zealand / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "비행 중인 더글러스 DC-3 — 1935년 12월 17일 첫 비행한 DST 시제기의 후계",
+      "verified": true
+    },
+    "whyThisDaySky": "1935년 12월 17일, 라이트 형제의 첫 비행 32주년에 맞춰 더글러스 DST 시제기가 산타모니카의 겨울 하늘로 처음 날아 올랐다."
+  },
+  {
+    "id": "world-atlas-icbm-first-launch-1957",
+    "slug": "atlas-icbm-first-launch-1957",
+    "mmdd": "12-17",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 12월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아틀라스 A 첫 성공 — 미국 첫 대륙간탄도미사일이 뜨다",
+    "one_liner": "1957년 12월 17일, 미국의 첫 대륙간탄도미사일 아틀라스 A가 케이프커내버럴에서 첫 성공 발사에 올랐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.45,
+      "lng": -80.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.3,
+      "temp_min_c": 18.9,
+      "temp_max_c": 21.2,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4500&longitude=-80.5300&start_date=1957-12-17&end_date=1957-12-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 12월 17일, 미국의 첫 대륙간탄도미사일(ICBM) 아틀라스 A가 케이프커내버럴에서 첫 성공 발사됐다. 아틀라스 A는 앞선 여덟 차례 시도 가운데 세 차례만 성공했고, 이날의 성공은 이후 아틀라스 D의 실전 배치와 머큐리 유인 우주비행의 발사체로 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 18.9°C·최고 21.2°C(일평균 20.3°C)였고, 강수량 0.9mm, 최대 풍속 23.4km/h였습니다. 1957년 12월 17일, 케이프커내버럴의 하늘로 아틀라스 A가 솟아올라 미국 ICBM 개발의 첫 성공을 알렸다.",
+      "significance": "미국 우주·미사일 경쟁의 출발점으로, 아틀라스 로켓은 뒤에 머큐리 유인 우주비행의 발사체가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SM-65 Atlas (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SM-65_Atlas"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "atlas",
+      "icbm",
+      "1957",
+      "cape-canaveral",
+      "rocket"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Atlas_missile_test_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Atlas_missile_test_launch.jpg/1280px-Atlas_missile_test_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Atlas_missile_test_launch.jpg",
+      "title": "File:Atlas missile test launch.jpg",
+      "dateLabel": "1958-02-20 (확정)",
+      "credit": "U.S. Air Force photo / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1958년 2월 발사되는 아틀라스 미사일 — 아틀라스 A의 첫 성공은 1957년 12월 17일",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 12월 17일, 케이프커내버럴의 하늘로 아틀라스 A가 솟아올라 미국 첫 대륙간탄도미사일의 첫 성공을 알렸다."
+  },
+  {
+    "id": "world-mohamed-bouazizi-2010",
+    "slug": "mohamed-bouazizi-2010",
+    "mmdd": "12-17",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 12월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시디부지드의 분신 — 아랍의 봄을 깨운 노점상",
+    "one_liner": "2010년 12월 17일, 튀니지 시디부지드의 노점상 모하메드 부아지지가 당국의 수탈에 항의해 분신했고 이는 아랍의 봄의 불씨가 됐습니다.",
+    "location": {
+      "name": "튀니지 시디부지드",
+      "country": "튀니지",
+      "lat": 35.04,
+      "lng": 9.48
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.1,
+      "temp_min_c": 3.9,
+      "temp_max_c": 10.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 27.4,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0400&longitude=9.4800&start_date=2010-12-17&end_date=2010-12-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 12월 17일, 튀니지 시디부지드의 노점상 모하메드 부아지지가 당국에 가판대를 빼앗기고 모욕을 당한 뒤 분신했다. 그는 2011년 1월 4일 숨졌지만, 이 사건은 튀니지 전역의 시위로 번져 벤 알리 정권을 무너뜨렸고 이집트·리비아 등으로 확산돼 '아랍의 봄'을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 튀니지 시디부지드 격자는 흐림(WMO 3)에 최저 3.9°C·최고 10.9°C(일평균 6.1°C)였고, 강수량 0.0mm, 최대 풍속 27.4km/h였습니다. 2010년 12월 17일, 튀니지 중부 시디부지드의 거리에서 한 노점상의 분신이 겨울 하늘 아래 번져 나갔다.",
+      "significance": "아랍의 봄의 출발점으로 불리는 사건으로, 중동·북아프리카의 정치 지형을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mohamed Bouazizi (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Bouazizi"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tunisia",
+      "2010",
+      "arab-spring",
+      "bouazizi",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2010년 12월 17일, 튀니지 시디부지드의 거리에서 한 노점상의 분신이 겨울 하늘 아래 번져 아랍의 봄을 깨웠다."
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-tornado-outbreak-2021-12",
+    "slug": "tornado-outbreak-december-2021",
+    "mmdd": "12-10",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 12월 10일 (11일 새벽까지)",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2021년 12월 대토네이도 — 24시간 동안 71개의 회오리",
+    "one_liner": "2021년 12월 10일 밤부터 11일 새벽까지 미국 중부·남부에서 토네이도 71개가 발생해 89명이 숨졌습니다.",
+    "location": {
+      "name": "미국 켄터키주 메이필드 일대",
+      "country": "미국",
+      "lat": 36.74,
+      "lng": -88.64
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 16.9,
+      "temp_min_c": 11.2,
+      "temp_max_c": 20.6,
+      "precip_mm": 11.7,
+      "wind_kmh_max": 26.3,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.7400&longitude=-88.6400&start_date=2021-12-10&end_date=2021-12-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 12월 10일 늦은 밤부터 11일 새벽까지, 미국 중부·남부에서 24시간 11분 동안 토네이도 71개가 발생했다. 강력한 EF4 토네이도가 켄터키 서부의 케이시·메이필드·프린스턴·도슨스프링스·브레멘 등을 휩쓸어 마을 곳곳이 초토화됐다. 이 outbreak로 89명이 숨지고 676명이 다쳤으며, 전력 74만 호가 끊겼다. 12월 토네이도로는 미국 기록상 최다 사망 사건이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 켄터키주 메이필드 일대 격자는 비(WMO 63)에 최저 11.2°C·최고 20.6°C(일평균 16.9°C)였고, 강수량 11.7mm, 최대 풍속 26.3km/h였습니다. 2021년 12월 10일 밤, 대류 불안정이 커진 미국 중부의 하늘에서 71개의 토네이도가 줄지어 발생해 24시간 넘게 이어졌다.",
+      "significance": "12월이라는 겨울철에 발생한 미국 역사상 가장 치명적인 토네이도 outbreak로, 겨울 토네이도 대비 필요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak of December 10–11, 2021 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_December_10%E2%80%9311,_2021"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "kentucky",
+      "2021",
+      "outbreak",
+      "mayfield"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Mayfield_KY_State_Farm_CRU_-23.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Mayfield_KY_State_Farm_CRU_-23.jpg/1280px-Mayfield_KY_State_Farm_CRU_-23.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mayfield_KY_State_Farm_CRU_-23.jpg",
+      "title": "File:Mayfield KY State Farm CRU -23.jpg",
+      "dateLabel": "2021-12-12 (확정)",
+      "credit": "State Farm / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2021년 12월 12일 켄터키주 메이필드 시가지의 항공 사진 — 12월 10일 토네이도 피해",
+      "verified": true
+    },
+    "whyThisDaySky": "2021년 12월 10일 밤, 12월답지 않게 불안정해진 미국 중부의 하늘에서 토네이도 71개가 24시간 넘게 이어져 89명이 숨졌다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-kaohsiung-incident-1979",
+    "slug": "kaohsiung-incident-1979",
+    "mmdd": "12-10",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 12월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "가오슝 사건 — 계엄령 아래 '인권의 날' 거리 시위",
+    "one_liner": "1979년 12월 10일 인권의 날, 대만 가오슝에서 《포모사》 잡지 주도로 민주화를 요구하는 시위가 열렸고 곧 대규모 탄압이 이어졌습니다.",
+    "location": {
+      "name": "대만 가오슝",
+      "country": "중화민국(대만)",
+      "lat": 22.63,
+      "lng": 120.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 19.7,
+      "temp_min_c": 18.2,
+      "temp_max_c": 22.0,
+      "precip_mm": 4.3,
+      "wind_kmh_max": 8.1,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.6300&longitude=120.3000&start_date=1979-12-10&end_date=1979-12-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 12월 10일, 대만 가오슝에서 《포모사》 잡지와 야당 인사들이 계엄 치하에서 세계 인권의 날을 기념하는 민주화 시위를 열었다. 시위는 충돌로 번졌고, 정부는 곧 대규모 검거에 나서 지도부를 체포했다. 이 사건은 대만의 민주화 운동을 촉발해 후일 야당 민주진보당 창당으로 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 대만 가오슝 격자는 이슬비(WMO 53)에 최저 18.2°C·최고 22.0°C(일평균 19.7°C)였고, 강수량 4.3mm, 최대 풍속 8.1km/h였습니다. 1979년 12월 10일, 대만 남부의 밤하늘 아래 가오슝 거리로 사람들이 모여 인권과 민주화를 외쳤다.",
+      "significance": "대만의 계엄 체제를 흔들고 민주화 운동의 물꼬를 튼 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kaohsiung Incident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kaohsiung_Incident"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "taiwan",
+      "1979",
+      "democracy",
+      "kaohsiung",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1979년 12월 10일 밤, 가오슝의 거리로 모인 사람들이 계엄 치하의 하늘 아래에서 인권과 민주화를 외쳤다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-mongolian-revolution-1989",
+    "slug": "mongolian-democratic-union-1989",
+    "mmdd": "12-10",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 12월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "몽골 민주화의 첫 함성 — 울란바토르 광장의 겨울 시위",
+    "one_liner": "1989년 12월 10일, 울란바토르 수흐바타르 광장에서 몽골 최초의 공개 민주화 시위가 열리고 민주연합 창설이 선언됐습니다.",
+    "location": {
+      "name": "몽골 울란바토르 수흐바타르 광장",
+      "country": "몽골",
+      "lat": 47.92,
+      "lng": 106.92
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -11.8,
+      "temp_min_c": -17.0,
+      "temp_max_c": -6.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.8,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.9200&longitude=106.9200&start_date=1989-12-10&end_date=1989-12-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 12월 10일, 울란바토르 수흐바타르 광장에서 민주화를 요구하는 첫 공개 집회가 열렸다. 이날 차히아긴 엘베그도르지는 몽골민주연합(MDU)의 창설을 선언했다. 시위는 1990년까지 이어져 다당제와 자유선거로 가는 몽골 민주화 혁명의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 몽골 울란바토르 수흐바타르 광장 격자는 구름 조금(WMO 2)에 최저 -17.0°C·최고 -6.3°C(일평균 -11.8°C)였고, 강수량 0.0mm, 최대 풍속 8.8km/h였습니다. 1989년 12월 10일, 울란바토르의 매서운 겨울 하늘 아래 수흐바타르 광장에 사람들이 모여 민주화를 외쳤다.",
+      "significance": "동유럽 혁명의 물결이 몽골로 번진 날로, 70년 공산 일당 체제가 무너지는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mongolian Revolution of 1990 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1990"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "mongolia",
+      "1989",
+      "democracy",
+      "ulaanbaatar",
+      "revolution"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Public_meeting_Sukhbaatar_Square_1989.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Public_meeting_Sukhbaatar_Square_1989.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Public_meeting_Sukhbaatar_Square_1989.jpg",
+      "title": "File:Public meeting Sukhbaatar Square 1989.jpg",
+      "dateLabel": "1989-12-10 (확정)",
+      "credit": "Naila Oto / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1989년 12월 10일 울란바토르 수흐바타르 광장의 첫 민주화 집회",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 12월 10일, 울란바토르의 매서운 겨울 하늘 아래 광장에 모인 사람들이 몽골 최초의 공개 민주화 시위를 열었다."
+  }
+]

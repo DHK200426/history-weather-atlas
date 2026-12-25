@@ -1,0 +1,230 @@
+[
+  {
+    "id": "kr-pyongyang-retreat-1950",
+    "slug": "pyongyang-retreat-1950",
+    "mmdd": "12-04",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 12월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "평양 철수 — 대동강 다리 위로 피란민이 몰리다",
+    "one_liner": "1950년 12월 4일, 중공군의 공세 앞에 국군과 유엔군이 평양을 떠났고, 대동강 다리에는 피란민 행렬이 이어졌습니다.",
+    "location": {
+      "name": "평안남도 평양 (대동강 일대)",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.02,
+      "lng": 125.75
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -7.8,
+      "temp_min_c": -10.3,
+      "temp_max_c": -5.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.0,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0200&longitude=125.7500&start_date=1950-12-04&end_date=1950-12-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 12월 4일, 한국전쟁 중 공세를 펼친 중국인민지원군에 밀려 대한민국 국군과 유엔군이 한 달 반 전에 점령했던 평양을 철수했다. 철수 과정에서 대동강의 다리가 끊겨 수많은 피란민이 강을 건너지 못하고 남겨졌다. 이틀 뒤인 12월 6일 조선인민군이 평양을 다시 점령했다.",
+      "weather_context": "ERA5 재분석에서 이날 평안남도 평양 격자는 맑음(WMO 0)에 최저 -10.3°C·최고 -5.6°C(일평균 -7.8°C)였고, 강수량 0.0mm, 최대 풍속 18.0km/h였습니다. 1950년 12월 4일, 겨울 추위가 내려앉은 평양의 하늘 아래에서 국군과 유엔군이 대동강을 등지고 물러났다.",
+      "significance": "한국전쟁에서 유엔군의 북진이 꺾이고 후퇴로 돌아선 전환점 중 하나로, 평양을 둘러싼 피란의 참상이 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 평양 철수 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8F%89%EC%96%91_%EC%B2%A0%EC%88%98"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "korean-war",
+      "pyongyang",
+      "1950",
+      "retreat",
+      "taedong"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Max_Desfor_-_Flight_of_Refugees_Across_Wrecked_Bridge_in_Korea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Max_Desfor_-_Flight_of_Refugees_Across_Wrecked_Bridge_in_Korea.jpg/1280px-Max_Desfor_-_Flight_of_Refugees_Across_Wrecked_Bridge_in_Korea.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Max_Desfor_-_Flight_of_Refugees_Across_Wrecked_Bridge_in_Korea.jpg",
+      "title": "File:Max Desfor - Flight of Refugees Across Wrecked Bridge in Korea.jpg",
+      "dateLabel": "1950-12-04 (확정)",
+      "credit": "Max Desfor / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 12월 4일 평양 대동강의 끊어진 다리를 건너는 피란민들 — 맥스 데스포르 촬영, 1951년 퓰리처상 수상 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 12월 4일, 겨울 추위가 내려앉은 평양의 하늘 아래에서 국군과 유엔군이 대동강을 등지고 물러났다."
+  },
+  {
+    "id": "world-thomas-fire-2017",
+    "slug": "thomas-fire-2017",
+    "mmdd": "12-04",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 12월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "토마스 산불 — 산타아나 강풍이 불붙인 캘리포니아의 겨울 산불",
+    "one_liner": "2017년 12월 4일, 유난히 강하고 오래간 산타아나 바람 속에서 토마스 산불이 번져 벤투라의 500채 넘는 집이 불탔습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 벤투라 카운티",
+      "country": "미국",
+      "lat": 34.28,
+      "lng": -119.29
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 14.4,
+      "temp_min_c": 8.5,
+      "temp_max_c": 19.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 27.1,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2800&longitude=-119.2900&start_date=2017-12-04&end_date=2017-12-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 12월 4일, 캘리포니아 남부에서 토마스 산불이 시작돼 밤사이 벤투라 시로 번졌다. 불은 500채 넘는 주택을 태웠고, 완진될 때까지 약 44만 에이커(1,140km²)를 태워 당시 캘리포니아 현대사 최대 산불이 됐다. 기상청은 이 시기 이례적으로 강하고 오래가는 산타아나 바람 사태가 이어졌다고 설명했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 벤투라 카운티 격자는 구름 조금(WMO 1)에 최저 8.5°C·최고 19.5°C(일평균 14.4°C)였고, 강수량 0.0mm, 최대 풍속 27.1km/h였습니다. 2017년 12월 4일, 이례적으로 강하고 오래간 산타아나 바람이 불어붙이며 토마스 산불을 벤투라로 밀어냈다. 불은 스스로 구름을 만드는 화재 폭풍이 될 만큼 커졌다.",
+      "significance": "겨울철 산타아나 바람이 얼마나 큰 산불을 만들 수 있는지 보여 준 사례로, 당시 캘리포니아 현대사 최대 산불로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Thomas Fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Fire"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wildfire",
+      "california",
+      "2017",
+      "santa-ana-winds",
+      "ventura"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Thomas_Fire_Ventura_2017-12-04.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Thomas_Fire_Ventura_2017-12-04.jpg/1280px-Thomas_Fire_Ventura_2017-12-04.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Fire_Ventura_2017-12-04.jpg",
+      "title": "File:Thomas Fire Ventura 2017-12-04.jpg",
+      "dateLabel": "2017-12-04 (확정)",
+      "credit": "Patrick Pelletier / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2017년 12월 4일 밤 캘리포니아 벤투라에서 본 토마스 산불의 불길",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 12월 4일, 이례적으로 오래 불어온 산타아나 바람이 토마스 산불을 키워 벤투라의 밤하늘을 재로 덮었다."
+  },
+  {
+    "id": "world-mary-celeste-1872",
+    "slug": "mary-celeste-1872",
+    "mmdd": "12-04",
+    "year": 1872,
+    "solar_year": 1872,
+    "display_date": "1872년 12월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "메리 셀레스트호 — 아조레스 앞바다에 버려진 배",
+    "one_liner": "1872년 12월 4일, 아조레스와 포르투갈 사이 대서양에서 돛을 반쯤 올린 채 표류하는 메리 셀레스트호가 발견됐습니다.",
+    "location": {
+      "name": "아조레스 제도와 포르투갈 사이 대서양",
+      "country": "대서양 공해",
+      "lat": 38.5,
+      "lng": -18.5
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "잔잔한 바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1872년 12월 4일 아조레스 앞 대서양의 기상 기록은 계측 수치가 아니라 사건 서술로만 전함",
+      "raw_text": "The weather was relatively calm for most of the way to Gibraltar, but each ship was seriously undermanned and progress was slow.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Mary Celeste",
+      "source_url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+    },
+    "editorial": {
+      "summary": "1872년 12월 4일, 캐나다에서 만든 미국 등록 브리간틴 메리 셀레스트호가 아조레스 제도와 포르투갈 사이 대서양에서 돛을 일부 올린 채 표류하는 것이 발견됐다. 배는 항해할 수 있는 상태였고 화물과 선원들의 물건은 그대로였지만 구명보트가 없었고, 일지의 마지막 기록은 10일 전이었다. 탑승했던 이들은 다시 나타나지 않았다.",
+      "weather_context": "1872년 12월 4일, 발견한 배는 바다 한가운데에서 돛을 반쯤 단 채 홀로 떠 있었고, 그날의 바다는 잔잔한 편이었다.",
+      "significance": "밤사이 사라진 선원들의 행방이 끝내 밝혀지지 않아 해양 미스터리의 대명사가 된 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mary Celeste (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "mary-celeste",
+      "1872",
+      "atlantic",
+      "ghost-ship",
+      "mystery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mary_Celeste_engraving.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mary_Celeste_engraving.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+      "title": "File:Mary Celeste engraving.jpg",
+      "dateLabel": "1870~1890 (추정)",
+      "credit": "Original uploader was RedCoat10 at en.wikipedia (Original text : No illustrator given. ) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "메리 셀레스트호의 판화 — 1872년 12월 4일 아조레스 앞바다에서 버려진 채 발견됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "1872년 12월 4일, 아조레스와 포르투갈 사이 잔잔한 대서양에 돛을 반쯤 올린 채 홀로 떠다니던 메리 셀레스트호가 발견됐다."
+  }
+]

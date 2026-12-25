@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-namyeongho-sinking-1970",
+    "slug": "namyeongho-sinking-1970",
+    "mmdd": "12-15",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 12월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "남영호 침몰 — 새벽 1시 15분, 거문도 앞 겨울 바다",
+    "one_liner": "1970년 12월 15일 새벽 1시 15분, 제주 서귀포에서 부산으로 가던 남영호가 거문도 동쪽 바다에서 침몰해 326명이 숨졌습니다.",
+    "location": {
+      "name": "전라남도 여수 거문도 동쪽 해상",
+      "country": "대한민국",
+      "lat": 34.0833,
+      "lng": 128.0833
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.8,
+      "temp_min_c": 8.4,
+      "temp_max_c": 13.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.5,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0833&longitude=128.0833&start_date=1970-12-15&end_date=1970-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 12월 15일 새벽 1시 15분, 제주 서귀포를 떠나 부산으로 향하던 남양상선 소속 남영호가 거문도 동쪽 해상(대마도 서쪽 100여 km)에서 침몰했다. 이 사고로 326명이 숨지고 12명만 구조됐다. 당시 승선 인원은 정원을 크게 넘었고, 사고 원인은 인명 과실로 기록됐다.",
+      "weather_context": "ERA5 재분석에서 이날 전라남도 여수 거문도 동쪽 해상 격자는 흐림(WMO 3)에 최저 8.4°C·최고 13.4°C(일평균 10.8°C)였고, 강수량 0.0mm, 최대 풍속 28.5km/h였습니다. 1970년 12월 15일 새벽, 거문도 동쪽 겨울 바다의 어두운 하늘 아래에서 남영호가 배가 뒤집히며 가라앉았다.",
+      "significance": "1970년대 최악의 해난 사고로, 이후 여객선 정원과 안전 규정을 다시 묻는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 남영호 침몰 사고 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%98%81%ED%98%B8_%EC%B9%A8%EB%AA%B0_%EC%82%AC%EA%B3%A0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "shipwreck",
+      "korea",
+      "1970",
+      "namyeongho",
+      "maritime"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1970년 12월 15일 새벽 1시 15분, 거문도 동쪽 겨울 바다의 어두운 하늘 아래에서 남영호가 뒤집혀 326명이 숨졌다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 01:15"
+  },
+  {
+    "id": "world-vargas-tragedy-1999",
+    "slug": "vargas-tragedy-1999",
+    "mmdd": "12-15",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 12월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바르가스의 산사태 — 며칠간의 폭우가 카리브 해안을 덮치다",
+    "one_liner": "1999년 12월 15일 저녁부터, 며칠간 쏟아진 폭우가 베네수엘라 바르가스주 해안을 토사류로 덮쳐 수만 명이 목숨을 잃었습니다.",
+    "location": {
+      "name": "베네수엘라 바르가스주 (현 라과이라)",
+      "country": "베네수엘라",
+      "lat": 10.6052,
+      "lng": -66.8495
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 24.3,
+      "temp_min_c": 23.1,
+      "temp_max_c": 26.2,
+      "precip_mm": 13.9,
+      "wind_kmh_max": 11.7,
+      "station_distance_km": 6.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.6052&longitude=-66.8495&start_date=1999-12-15&end_date=1999-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 12월 14~16일, 베네수엘라 북중부 해안에 극한의 폭우가 쏟아졌다. 15일 저녁 8시경부터 산에서 흘러내린 물이 토사류로 바뀌어 바르가스주 해안 마을들을 덮쳤고, 16일 오전까지 여러 차례 토사류가 이어졌다. 수만 명이 숨지고 주 전체의 기반 시설이 무너진 이 재난은 '바르가스 비극'으로 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 베네수엘라 바르가스주 격자는 비(WMO 61)에 최저 23.1°C·최고 26.2°C(일평균 24.3°C)였고, 강수량 13.9mm, 최대 풍속 11.7km/h였습니다. 1999년 12월 15일 저녁, 며칠간 쏟아진 폭우로 물이 머금은 산지가 무너지며 카리브 해안의 하늘 아래로 토사류가 쏟아졌다.",
+      "significance": "20세기 말 라틴아메리카 최악의 자연재해 중 하나로, 산사태 위험 지도와 재난 대비 체계를 바꾼 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vargas tragedy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vargas_tragedy"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "landslide",
+      "venezuela",
+      "1999",
+      "rain",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vargas_debris_flow_deposits_1999.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vargas_debris_flow_deposits_1999.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Vargas_debris_flow_deposits_1999.jpg",
+      "title": "File:Vargas debris flow deposits 1999.jpg",
+      "dateLabel": "2001",
+      "credit": "Wieczorek, G.F., Larsen, M.C., Eaton, L.S., Morgan, B.A. and Blair, J. L. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1999년 바르가스 토사류가 남긴 퇴적층을 조사하는 지질학자들 — USGS",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 12월 15일 저녁, 며칠간 쏟아진 폭우로 무너진 산의 토사류가 베네수엘라 바르가스 해안을 덮쳐 수만 명이 숨졌다.",
+    "time_of_day": "night",
+    "local_time_label": "오후 8시경 (현지 시간)"
+  },
+  {
+    "id": "world-gemini-6a-rendezvous-1965",
+    "slug": "gemini-6a-rendezvous-1965",
+    "mmdd": "12-15",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 12월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제미니 6A — 궤도에서 처음 두 우주선이 만나다",
+    "one_liner": "1965년 12월 15일, 제미니 6A가 발사되어 같은 달 4일 먼저 오른 제미니 7호와 궤도에서 첫 유인 랑데부를 이뤘습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프케네디 LC-19",
+      "country": "미국",
+      "lat": 28.51,
+      "lng": -80.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.9,
+      "temp_min_c": 19.8,
+      "temp_max_c": 24.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.5,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5100&longitude=-80.5500&start_date=1965-12-15&end_date=1965-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 12월 15일, 발사된 제미니 6A가 궤도에서 먼저 올라 있던 제미니 7호와 만나 두 유인 우주선의 첫 랑데부를 이뤘다. 발사는 예정보다 여러 차례 연기됐고, 당일 발사대에 문제가 생겨 몇 분 만에 다시 쏘아 올려졌다. 월리 시라와 톰 스태퍼드가 탄 제미니 6A는 16회 궤도를 돌고 대서양에 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프케네디 LC-19 격자는 흐림(WMO 3)에 최저 19.8°C·최고 24.1°C(일평균 21.9°C)였고, 강수량 0.0mm, 최대 풍속 18.5km/h였습니다. 1965년 12월 15일, 케이프케네디의 하늘로 올라간 제미니 6A가 몇 시간 뒤 궤도에서 제미니 7호와 마주 보았다.",
+      "significance": "아폴로 계획의 달 랑데부와 도킹을 가능하게 한 첫 유인 궤도 랑데부였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gemini 6A (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gemini_6A"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "gemini",
+      "space",
+      "1965",
+      "nasa",
+      "rendezvous"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gemini_6_Views_Gemini_7.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Gemini_6_Views_Gemini_7.jpg/1280px-Gemini_6_Views_Gemini_7.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gemini_6_Views_Gemini_7.jpg",
+      "title": "File:Gemini 6 Views Gemini 7.jpg",
+      "dateLabel": "1965-12-15 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 12월 15일 제미니 6A에서 촬영한 제미니 7호 — 두 유인 우주선의 첫 랑데부",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 12월 15일, 케이프케네디의 하늘을 가른 제미니 6A가 궤도에서 제미니 7호를 만나 인류 첫 우주 랑데부를 이뤘다."
+  }
+]

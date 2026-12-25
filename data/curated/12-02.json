@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-battle-of-austerlitz-1805",
+    "slug": "battle-of-austerlitz-1805",
+    "mmdd": "12-02",
+    "year": 1805,
+    "solar_year": 1805,
+    "display_date": "1805년 12월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아우스터리츠의 아침 안개 — 나폴레옹, '삼황제의 전투'를 이기다",
+    "one_liner": "1805년 12월 2일, 아침 안개가 걷히는 순간 나폴레옹은 연합군 중앙을 찌르는 술트 군단을 움직여 대승을 거뒀습니다.",
+    "location": {
+      "name": "오스트리아 제국 아우스터리츠 (현 체코 슬라브코프우브르나)",
+      "country": "오스트리아 제국",
+      "lat": 49.1281,
+      "lng": 16.7625
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "fog",
+      "label": "아침 안개",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1805년 12월 2일 아우스터리츠의 기상 기록은 계측 수치가 아니라 전투 서술로만 전함",
+      "raw_text": "Napoleon also exploited the weather: noticing the weakened Allied centre, he sent this corps just as the early morning mist – which contributed to the concealment of both Soult's corps and the Allied centre – was clearing.",
+      "hanja_seal": "霧",
+      "source_name": "Wikipedia — Battle of Austerlitz",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+    },
+    "editorial": {
+      "summary": "1805년 12월 2일, 나폴레옹의 대육군이 오스트리아 아우스터리츠 근처에서 러시아·오스트리아 연합군을 꺾었다. 세 황제가 모두 전장에 있던 이 싸움은 제3차 대프랑스 동맹 전쟁의 결정적 전투로 꼽힌다. 나폴레옹은 이른 아침 안개가 걷히는 틈을 타 연합군 중앙의 약한 곳을 술트 군단으로 찔렀고, 프레스부르크 조약으로 전쟁을 끝냈다.",
+      "weather_context": "1805년 12월 2일 아침, 안개가 양군을 가려 술트 군단의 이동을 숨겼고, 안개가 걷히자마자 연합군 중앙이 무너졌다.",
+      "significance": "나폴레옹의 대표적 전술 승리이자 제3차 대프랑스 동맹을 무너뜨린 전투다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Austerlitz (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "napoleonic-wars",
+      "austerlitz",
+      "1805",
+      "fog",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1805년 12월 2일, 아침 안개가 걷히자마자 술트 군단이 안개에 가려 있던 연합군 중앙을 찔러 나폴레옹의 대승을 만들었다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-granma-landing-1956",
+    "slug": "granma-landing-1956",
+    "mmdd": "12-02",
+    "year": 1956,
+    "solar_year": 1956,
+    "display_date": "1956년 12월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그란마호의 상륙 — 거친 날씨가 이틀 늦춘 쿠바 혁명의 출발",
+    "one_liner": "1956년 12월 2일, 거친 날씨로 예정보다 이틀 늦게 쿠바에 닿은 그란마호에서 카스트로와 82명이 상륙했습니다.",
+    "location": {
+      "name": "쿠바 오리엔테주 니케로 앞바다(라스 콜로라다스 해변)",
+      "country": "쿠바",
+      "lat": 19.86,
+      "lng": -77.45
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.1,
+      "temp_min_c": 22.9,
+      "temp_max_c": 27.8,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 26.0,
+      "station_distance_km": 6.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.8600&longitude=-77.4500&start_date=1956-12-02&end_date=1956-12-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1956년 11월 25일 멕시코 툭스판을 떠난 요트 그란마호에는 피델 카스트로, 라울 카스트로, 체 게바라 등 82명이 타고 있었다. 거친 날씨 때문에 배는 예정보다 이틀 늦은 12월 2일 쿠바 해변에 닿았다. 상륙이 늦어지면서 호위 반란대와의 연락이 끊겼고, 반란대는 고립돼 곧 진압됐다.",
+      "weather_context": "ERA5 재분석에서 이날 쿠바 오리엔테주 니케로 앞바다 격자는 이슬비(WMO 51)에 최저 22.9°C·최고 27.8°C(일평균 25.1°C)였고, 강수량 0.3mm, 최대 풍속 26.0km/h였습니다. 1956년 12월 2일, 거친 바다 날씨에 이틀 늦게 쿠바 해변에 닿은 그란마호 위에서 카스트로의 82명이 내렸다.",
+      "significance": "쿠바 혁명의 무장 투쟁이 시작된 상륙 작전으로, 이후 카스트로 세력의 게릴라전 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Landing of the Granma (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Landing_of_the_Granma"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "cuban-revolution",
+      "granma",
+      "1956",
+      "cuba",
+      "landing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Granma_Memorial_-_Flickr_-_exfordy.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/The_Granma_Memorial_-_Flickr_-_exfordy.jpg/1280px-The_Granma_Memorial_-_Flickr_-_exfordy.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Granma_Memorial_-_Flickr_-_exfordy.jpg",
+      "title": "File:The Granma Memorial - Flickr - exfordy.jpg",
+      "dateLabel": "2007-04-25 (확정)",
+      "credit": "Brian Snelson from Hockley, Essex, England / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "쿠바 그란마 기념관에 전시된 그란마호 — 1956년 12월 2일 카스트로 일행이 이 배로 쿠바에 상륙했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1956년 12월 2일, 거친 바다 날씨에 이틀 늦게 쿠바 해변에 닿은 그란마호에 카스트로의 82명이 올라타고 있었다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-sts-61-hubble-repair-1993",
+    "slug": "sts-61-hubble-repair-1993",
+    "mmdd": "12-02",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 12월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허블의 눈을 고치다 — STS-61, 첫 수리 임무를 띄우다",
+    "one_liner": "1993년 12월 2일, 날씨 때문에 하루 미뤄진 발사 끝에 우주왕복선 엔데버호가 허블 망원경 첫 수리 임무를 시작했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 21.6,
+      "temp_min_c": 20.3,
+      "temp_max_c": 23.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 31.1,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1993-12-02&end_date=1993-12-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 12월 2일, 우주왕복선 엔데버호가 허블 우주망원경의 첫 수리 임무 STS-61을 위해 발사됐다. 전날 12월 1일 발사는 착륙장 날씨 기준을 어겨 취소됐고, 하루 뒤 다시 나섰다. 승무원들은 다섯 차례의 우주유영으로 주 카메라와 교정 광학계를 설치해 허블의 흐린 시력을 되찾았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 구름 조금(WMO 2)에 최저 20.3°C·최고 23.0°C(일평균 21.6°C)였고, 강수량 0.0mm, 최대 풍속 31.1km/h였습니다. 1993년 12월 1일 발사는 날씨 때문에 취소됐고, 엔데버호는 이튿날 12월 2일 플로리다의 하늘로 올라 허블을 향했다.",
+      "significance": "허블의 거울 결함을 고친 첫 수리 임무로, 우주왕복선의 궤도 수리 능력을 입증했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-61 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-61"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space-shuttle",
+      "hubble",
+      "1993",
+      "nasa",
+      "endeavour"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/STS061-98-050_-_Astronauts_Musgrave_and_Hoffman_during_servicing_of_HST_%28Retouched%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/STS061-98-050_-_Astronauts_Musgrave_and_Hoffman_during_servicing_of_HST_%28Retouched%29.jpg/1280px-STS061-98-050_-_Astronauts_Musgrave_and_Hoffman_during_servicing_of_HST_%28Retouched%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS061-98-050_-_Astronauts_Musgrave_and_Hoffman_during_servicing_of_HST_(Retouched).jpg",
+      "title": "File:STS061-98-050 - Astronauts Musgrave and Hoffman during servicing of HST (Retouched).jpg",
+      "dateLabel": "1993-12 (확정)",
+      "credit": "Askeuhd / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1993년 12월 우주왕복선 엔데버호의 화물칸에 고정된 허블 우주망원경과 우주유영 중인 우주비행사 — STS-61 첫 수리 임무",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 12월 2일, 발사장 날씨 때문에 하루 늦춰진 끝에 엔데버호가 허블의 시력을 되찾아 줄 첫 수리 임무를 띄웠다."
+  }
+]

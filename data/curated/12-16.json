@@ -1,0 +1,215 @@
+[
+  {
+    "id": "kr-battle-of-noryang-1598",
+    "slug": "battle-of-noryang-1598",
+    "mmdd": "12-16",
+    "year": 1598,
+    "solar_year": 1598,
+    "display_date": "1598년 12월 16일 (음력 11월 19일)",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 선조 31년 음력 11월 19일이며, 그레고리력(양력)으로 환산하면 1598년 12월 16일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "노량 해전 — 이순신의 마지막 밤, '내가 죽었다는 말을 하지 말라'",
+    "one_liner": "1598년 12월 16일(음력 11월 19일) 새벽, 이순신이 이끄는 조명 연합수군이 노량해협에서 철수하는 일본군을 공격했고 이순신이 전사했습니다.",
+    "location": {
+      "name": "경상도 남해현 노량해협",
+      "country": "조선",
+      "lat": 34.85,
+      "lng": 127.86
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "밤바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1598년 12월 16일(음력 11월 19일) 노량 해협의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "十九日。黎明。公方督戰。忽中飛丸。公曰。戰方急。 愼勿言我死。言訖而逝。",
+      "hanja_seal": "戰",
+      "source_name": "이충무공전서 행록 (이분) — ko.wikipedia 노량 해전",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89_%ED%95%B4%EC%A0%84"
+    },
+    "editorial": {
+      "summary": "1598년 12월 16일(선조 31년 음력 11월 19일) 새벽, 이순신과 명나라 진린이 이끄는 조명 연합수군이 경상도 남해현 노량해협에서 철수하는 일본군 함대를 공격했다. 이순신은 싸움이 한창이던 새벽에 날아온 총탄을 맞고 '싸움이 급하니 내가 죽었다는 말을 하지 말라'고 말한 뒤 숨졌다. 이 해전의 승리로 임진왜란이 막을 내렸다.",
+      "weather_context": "1598년 12월 16일(음력 11월 19일) 새벽, 노량해협의 어두운 하늘 아래에서 이순신이 전투를 독려하다 총탄에 쓰러졌다.",
+      "significance": "임진왜란의 마지막 대전투로, 이순신이 전사한 날이자 조선 수군이 승리를 거둔 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 노량 해전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89_%ED%95%B4%EC%A0%84"
+        },
+        {
+          "title": "ko.wikiquote — 이순신",
+          "url": "https://ko.wikiquote.org/wiki/%EC%9D%B4%EC%88%9C%EC%8B%A0"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "imjin-war",
+      "noryang",
+      "1598",
+      "yi-sun-sin",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1598년 12월 16일(음력 11월 19일) 새벽, 노량해협의 어두운 하늘 아래에서 이순신이 싸움을 독려하다 총탄에 쓰러졌다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 04시경"
+  },
+  {
+    "id": "world-boston-tea-party-1773",
+    "slug": "boston-tea-party-1773",
+    "mmdd": "12-16",
+    "year": 1773,
+    "solar_year": 1773,
+    "display_date": "1773년 12월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보스턴 차 사건 — 밤의 항구에 쏟아진 342상자의 차",
+    "one_liner": "1773년 12월 16일 밤, 원주민으로 변장한 보스턴의 반영 인사들이 배에서 영국 동인도회사의 차 상자 수백 개를 항구로 던졌습니다.",
+    "location": {
+      "name": "매사추세츠만 식민지 보스턴 항",
+      "country": "그레이트브리튼 왕국(13식민지)",
+      "lat": 42.3536,
+      "lng": -71.0524
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "12월의 밤",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1773년 12월 16일 보스턴의 기상 기록은 계측 수치가 아니라 사건 서술로만 전함",
+      "raw_text": "Disguised as Native Americans, members of the Sons of Liberty boarded the merchantman Dartmouth on the night of December 16 after it had docked in Boston with a major shipment of EIC tea and threw 340 or 342 chests into Boston harbor.",
+      "hanja_seal": "夜",
+      "source_name": "Wikipedia — Boston Tea Party",
+      "source_url": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+    },
+    "editorial": {
+      "summary": "1773년 12월 16일 밤, '자유의 아들들' 회원들이 원주민으로 변장해 보스턴 항에 정박한 영국 동인도회사 차 화물선 다트머스호에 올랐다. 이들은 차 상자 340여 개(342개로도 기록)를 항구에 던져 넣었다. 차법에 대한 저항의 상징이 된 이 사건은 영국과 13식민지의 갈등을 키워 미국 독립혁명으로 이어졌다.",
+      "weather_context": "1773년 12월 16일 밤, 보스턴 항의 차가운 밤하늘 아래에서 원주민으로 변장한 사람들이 차 상자를 바다로 던졌다.",
+      "significance": "미국 독립혁명의 도화선이 된 조세 저항 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boston Tea Party (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "american-revolution",
+      "boston",
+      "1773",
+      "tea",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1773년 12월 16일 밤, 보스턴 항의 차가운 밤하늘 아래에서 '자유의 아들들'이 차 상자 340여 개를 바다로 던졌다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-romanian-revolution-1989",
+    "slug": "romanian-revolution-1989",
+    "mmdd": "12-16",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 12월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "티미쇼아라의 불꽃 — 루마니아 혁명이 시작되다",
+    "one_liner": "1989년 12월 16일, 루마니아 티미쇼아라에서 목회자 추방 저지 시위를 계기로 반정부 시위가 번져 혁명이 시작됐습니다.",
+    "location": {
+      "name": "루마니아 티미쇼아라",
+      "country": "루마니아",
+      "lat": 45.75,
+      "lng": 21.23
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.5,
+      "temp_min_c": 7.6,
+      "temp_max_c": 13.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.8,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.7500&longitude=21.2300&start_date=1989-12-16&end_date=1989-12-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 12월 16일, 루마니아 티미쇼아라에서 당국이 헝가리계 개신교 목회자 라슬로 퇴케시의 강제 이주를 막으려는 신도와 시민들이 모였다. 경찰의 진압으로 충돌이 번졌고, 시위자들은 티미쇼아라 대성당 주변에 다시 모여 행진했다. 이 시위는 부쿠레슈티로 퍼져 12월 22일 차우셰스쿠 정권이 무너지고, 12월 25일 부부가 처형됐다.",
+      "weather_context": "ERA5 재분석에서 이날 루마니아 티미쇼아라 격자는 흐림(WMO 3)에 최저 7.6°C·최고 13.5°C(일평균 9.5°C)였고, 강수량 0.0mm, 최대 풍속 17.8km/h였습니다. 1989년 12월 16일, 겨울 티미쇼아라의 거리로 모인 사람들이 차우셰스쿠 정권에 맞서 첫 외침을 터뜨렸다.",
+      "significance": "1989년 동유럽 혁명의 마지막 물결로, 루마니아의 독재 체제를 무너뜨린 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Romanian revolution (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Romanian_revolution"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "romania",
+      "1989",
+      "revolution",
+      "timisoara",
+      "eastern-europe"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Coloana_de_manifestanti_in_Timisoara%2C_17_decembrie_1989.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Coloana_de_manifestanti_in_Timisoara%2C_17_decembrie_1989.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coloana_de_manifestanti_in_Timisoara,_17_decembrie_1989.jpg",
+      "title": "File:Coloana de manifestanti in Timisoara, 17 decembrie 1989.jpg",
+      "dateLabel": "1989-12-17 (확정)",
+      "credit": "Partizanu / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1989년 12월 17일 티미쇼아라 거리의 시위 행렬 — 당국 감시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 12월 16일, 겨울 티미쇼아라의 하늘 아래 거리로 모인 사람들이 루마니아 독재 정권에 맞선 혁명의 불씨를 지폈다."
+  }
+]

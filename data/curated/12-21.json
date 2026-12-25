@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-challenger-expedition-departs-1872",
+    "slug": "challenger-expedition-departs-1872",
+    "mmdd": "12-21",
+    "year": 1872,
+    "solar_year": 1872,
+    "display_date": "1872년 12월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "챌린저호 출항 — 세계 일주로 바다의 비밀을 캐다",
+    "one_liner": "1872년 12월 21일, 영국 해군의 HMS 챌린저호가 포츠머스를 떠나 1876년까지 세계 일주 심해 탐사에 나섰습니다.",
+    "location": {
+      "name": "영국 포츠머스",
+      "country": "그레이트브리튼 아일랜드 연합왕국",
+      "lat": 50.8,
+      "lng": -1.09
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.1,
+      "temp_min_c": 5.7,
+      "temp_max_c": 8.4,
+      "precip_mm": 7.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1872_TMIN_2m.nc?var=tmin&latitude=50.8000&longitude=358.9100&time_start=1872-12-21T00:00:00Z&time_end=1872-12-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1872년 12월 21일, 영국 해군의 HMS 챌린저호가 포츠머스를 출항해 1876년 5월까지 세계 일주 심해 탐사를 수행했다. 탐사대는 492회의 심해 측심과 133회의 해저 준설, 151회의 표층·중층 트롤로 해양 자료를 모았다. 이 탐사는 현대 해양학의 기초를 놓은 것으로 평가된다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 포츠머스 격자는 최저 5.7°C·최고 8.4°C, 강수량 7.9mm의 비 날씨로 재분석됩니다. 1872년 12월 21일, 포츠머스의 겨울 하늘 아래 챌린저호가 닻을 올리고 4년 가까운 세계 일주 항해를 시작했다.",
+      "significance": "현대 해양학의 출발점으로, 해저 지형과 해양 생물의 체계적 조사를 처음으로 시도했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Challenger expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Challenger_expedition"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "oceanography",
+      "challenger",
+      "1872",
+      "expedition",
+      "portsmouth"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Challenger_expedition.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Challenger_expedition.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Challenger_expedition.jpg",
+      "title": "File:Challenger expedition.jpg",
+      "dateLabel": "1874",
+      "credit": "http://www.zamboanga.com/history/histor8.jpg / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1874년 촬영한 HMS 챌린저호 탐사대 승무원",
+      "verified": true
+    },
+    "whyThisDaySky": "1872년 12월 21일, 포츠머스의 겨울 하늘 아래 챌린저호가 닻을 올리고 4년 가까운 세계 일주 심해 탐사를 시작했다."
+  },
+  {
+    "id": "world-great-conjunction-2020",
+    "slug": "great-conjunction-2020",
+    "mmdd": "12-21",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 12월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "목성과 토성의 대합 — 397년 만에 가장 가까운 밤하늘",
+    "one_liner": "2020년 12월 21일, 목성과 토성이 하늘에서 6각분까지 가까워져 1623년 이후 가장 가까운 대합을 이뤘습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.97
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -2.9,
+      "temp_min_c": -6.6,
+      "temp_max_c": 2.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.4,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9700&start_date=2020-12-21&end_date=2020-12-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 12월 21일, 목성과 토성이 하늘에서 가장 가까이 만나는 대합(大合)이 일어났다. 두 행성의 간격은 6각분까지 좁혀져 1623년 이후 가장 가까운 거리였다. 이런 대합은 약 20년마다 일어나며, 다음 대합은 2040년 11월 4일이다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 2)에 최저 -6.6°C·최고 2.6°C(일평균 -2.9°C)였고, 강수량 0.0mm, 최대 풍속 10.4km/h였습니다. 2020년 12월 21일 해 질 무렵, 목성과 토성이 6각분 간격으로 나란히 빛나며 397년 만에 가장 가까운 대합을 이뤘다.",
+      "significance": "17세기 이후 가장 가까운 목성-토성 대합으로, 2020년 연말 전 세계의 밤하늘 관측 행사가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great conjunction (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_conjunction"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "astronomy",
+      "conjunction",
+      "2020",
+      "jupiter",
+      "saturn"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Great_conjunction_from_Persepolis.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Great_conjunction_from_Persepolis.jpg/1280px-Great_conjunction_from_Persepolis.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_conjunction_from_Persepolis.jpg",
+      "title": "File:Great conjunction from Persepolis.jpg",
+      "dateLabel": "2020-12-21 (확정)",
+      "credit": "TahaAliabadi / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2020년 12월 21일 이란 페르세폴리스 유적 위 저녁 하늘의 목성과 토성 대합",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 12월 21일 해 질 무렵, 목성과 토성이 6각분 간격으로 나란히 빛나 1623년 이후 가장 가까운 대합을 이뤘다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-f14-first-flight-1970",
+    "slug": "f14-first-flight-1970",
+    "mmdd": "12-21",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 12월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "F-14 톰캣 첫 비행 — 22개월 만에 하늘로",
+    "one_liner": "1970년 12월 21일, 그루먼의 F-14 톰캣 전투기가 뉴욕 캘버턴에서 첫 비행에 성공했습니다.",
+    "location": {
+      "name": "미국 뉴욕주 캘버턴 (그루먼 시험장)",
+      "country": "미국",
+      "lat": 40.91,
+      "lng": -72.75
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 1.1,
+      "temp_min_c": -0.2,
+      "temp_max_c": 2.7,
+      "precip_mm": 1.0,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.9100&longitude=-72.7500&start_date=1970-12-21&end_date=1970-12-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 12월 21일, 그루먼의 F-14 톰캣이 뉴욕주 캘버턴에서 첫 비행을 했다. 계약 체결 이후 22개월 만이었고, 1974년 미 해군에 처음 배치됐다. 가변 후퇴익을 갖춘 함대 방공 전투기로 개발돼 1990년대와 2000년대의 항공모함 작전을 이끌었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕주 캘버턴 격자는 눈(WMO 73)에 최저 -0.2°C·최고 2.7°C(일평균 1.1°C)였고, 강수량 1.0mm, 최대 풍속 18.9km/h였습니다. 1970년 12월 21일, 롱아일랜드 캘버턴의 겨울 하늘을 가변익 전투기 F-14 톰캣이 처음 날아 올랐다.",
+      "significance": "냉전기 미 해군 함대 방공의 주력으로, 가변익 전투기 시대를 대표하는 기종의 첫 비행이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Grumman F-14 Tomcat (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "aviation",
+      "f-14",
+      "1970",
+      "grumman",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/F-14_Tomcat_prototypes_in_flight_c1972.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/F-14_Tomcat_prototypes_in_flight_c1972.jpg/1280px-F-14_Tomcat_prototypes_in_flight_c1972.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:F-14_Tomcat_prototypes_in_flight_c1972.jpg",
+      "title": "File:F-14 Tomcat prototypes in flight c1972.jpg",
+      "dateLabel": "1970년대 초",
+      "credit": "U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1970년대 초 뉴욕 캘버턴 상공을 나는 그루먼 F-14A 프로토타입 3대",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 12월 21일, 롱아일랜드 캘버턴의 겨울 하늘을 가변익 전투기 F-14 톰캣이 처음 날아 올랐다."
+  }
+]

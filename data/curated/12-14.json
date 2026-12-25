@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-repatriation-ship-first-departure-1959",
+    "slug": "repatriation-ship-first-departure-1959",
+    "mmdd": "12-14",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 12월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "첫 북송선, 니가타항을 떠나다 — 재일 조선인의 귀향",
+    "one_liner": "1959년 12월 14일, 일본 니가타항에서 조선민주주의인민공화국으로 향하는 첫 북송선이 출항했습니다.",
+    "location": {
+      "name": "일본 니가타현 니가타항",
+      "country": "일본",
+      "lat": 37.92,
+      "lng": 139.04
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 8.2,
+      "temp_min_c": 6.4,
+      "temp_max_c": 10.0,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 19.2,
+      "station_distance_km": 0.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9200&longitude=139.0400&start_date=1959-12-14&end_date=1959-12-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 12월 14일, 일본 니가타항에서 재일 조선인 북송사업의 첫 귀환선이 출항했다. 북송사업은 1959년 일본·북한 적십자 협정을 거쳐 시작돼 1984년까지 이어졌으며, 모두 93,340명이 북으로 갔다. 그 가운데 6,839명은 일본인 아내와 그 자녀들이었다. 북으로 간 이들 상당수는 경상도·전라도·제주도 등 한반도 남부 출신이었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 니가타현 니가타항 격자는 이슬비(WMO 51)에 최저 6.4°C·최고 10.0°C(일평균 8.2°C)였고, 강수량 1.5mm, 최대 풍속 19.2km/h였습니다. 1959년 12월 14일, 겨울 동해를 마주한 니가타항의 하늘 아래로 첫 북송선이 떠났다.",
+      "significance": "재일 조선인과 일본 사회에 깊은 상처를 남긴 냉전기 인구 이동으로, 오늘날까지 기억과 재조명이 이어지고 있다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 재일 조선인 북송사업 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%AC%EC%9D%BC_%EC%A1%B0%EC%84%A0%EC%9D%B8_%EB%B6%81%EC%86%A1%EC%82%AC%EC%97%85"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korean-diaspora",
+      "japan",
+      "1959",
+      "repatriation",
+      "niigata"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1959년 12월 14일, 겨울 동해를 마주한 니가타항의 하늘 아래로 조선민주주의인민공화국으로 향하는 첫 북송선이 떠났다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-solar-eclipse-2020-12-14",
+    "slug": "solar-eclipse-2020-12-14",
+    "mmdd": "12-14",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 12월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2020년 남미의 개기일식 — 칠레 푸에르토 사아베드라에 내려앉은 달의 그림자",
+    "one_liner": "2020년 12월 14일, 달의 그림자가 칠레 푸에르토 사아베드라에 상륙해 남미 남부를 가로지르며 낮을 어둠으로 바꿨습니다.",
+    "location": {
+      "name": "칠레 라 아라우카니아주 푸에르토 사아베드라",
+      "country": "칠레",
+      "lat": -38.78,
+      "lng": -73.4
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 13.4,
+      "temp_min_c": 10.0,
+      "temp_max_c": 15.3,
+      "precip_mm": 7.1,
+      "wind_kmh_max": 24.0,
+      "station_distance_km": 9.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-38.7800&longitude=-73.4000&start_date=2020-12-14&end_date=2020-12-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 12월 14일(월요일), 달의 본그림자가 칠레 푸에르토 사아베드라에 상륙해 아라우카니아·로스리오스·바이오바이오주 일부를 지나 아르헨티나와 남대서양으로 이어졌다. 개기일식의 식분은 1.0254였다. 테무코, 비야리카, 푸콘 등 칠레 도시들도 개기일식 경로에 들었다.",
+      "weather_context": "ERA5 재분석에서 이날 칠레 라 아라우카니아주 푸에르토 사아베드라 격자는 비(WMO 61)에 최저 10.0°C·최고 15.3°C(일평균 13.4°C)였고, 강수량 7.1mm, 최대 풍속 24.0km/h였습니다. 2020년 12월 14일, 칠레 남부의 하늘을 지나간 달의 그림자가 한낮을 잠시 어둠으로 바꿨다.",
+      "significance": "2019년 7월 이후 다시 찾아온 남미 개기일식으로, 칠레와 아르헨티나의 남부 지역이 관측의 중심이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of December 14, 2020 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_December_14,_2020"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "solar-eclipse",
+      "chile",
+      "2020",
+      "astronomy",
+      "south-america"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png/1280px-Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Eclipse_total_14_de_diciembre_de_2020,_Valcheta,_Argentina_-_Esteban_J_Andrada.png",
+      "title": "File:Eclipse total 14 de diciembre de 2020, Valcheta, Argentina - Esteban J Andrada.png",
+      "dateLabel": "2020-12-14 (확정)",
+      "credit": "Esteban J. Andrada / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2020년 12월 14일 아르헨티나 발체타에서 본 개기일식 — 구름과 바람 사이로 드러난 총식",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 12월 14일, 칠레 푸에르토 사아베드라의 하늘에 달의 그림자가 내려앉아 한낮을 어둠으로 바꿨다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-thomas-w-lawson-wreck-1907",
+    "slug": "thomas-w-lawson-wreck-1907",
+    "mmdd": "12-14",
+    "year": 1907,
+    "solar_year": 1907,
+    "display_date": "1907년 12월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "토마스 W. 로슨호 침몰 — 일곱 돛대 범선을 삼킨 폭풍",
+    "one_liner": "1907년 12월 14일, 일곱 돛대를 가진 거대한 범선 토마스 W. 로슨호가 실리 제도 앞바다의 폭풍 속에서 부서져 16명이 숨졌습니다.",
+    "location": {
+      "name": "영국 실리 제도 애닛섬 앞바다",
+      "country": "영국",
+      "lat": 49.93,
+      "lng": -6.32
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "폭풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1907년 12월 14일 실리 제도 앞바다의 폭풍 기록은 계측 수치가 아니라 사건 서술로만 전함",
+      "raw_text": "Thomas W. Lawson was destroyed off the uninhabited island of Annet, in the Isles of Scilly, in a storm on 14 December 1907, killing all but two of her eighteen crew and a harbor pilot already aboard.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Thomas W. Lawson (ship)",
+      "source_url": "https://en.wikipedia.org/wiki/Thomas_W._Lawson_(ship)"
+    },
+    "editorial": {
+      "summary": "1907년 12월 14일, 일곱 돛대를 가진 석유 운반 범선 토마스 W. 로슨호가 영국 실리 제도의 무인도 애닛섬 앞바다에서 폭풍을 만나 파선했다. 선원 18명 가운데 2명만 살아남았고, 이미 배에 타고 있던 도선사까지 숨져 16명이 목숨을 잃었다. 이 배는 돛만으로 움직인 상선 가운데 가장 큰 배로 기록됐다.",
+      "weather_context": "1907년 12월 14일, 실리 제도 앞바다의 폭풍이 일곱 돛대를 펼친 거대한 범선을 암초에 밀어붙였다.",
+      "significance": "돛의 시대가 저무는 무렵 만들어진 최대급 범선이 폭풍에 사라진 사건으로, 해난사에 남은 마지막 대형 범선 참사 중 하나다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Thomas W. Lawson (ship) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Thomas_W._Lawson_(ship)"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "shipwreck",
+      "1907",
+      "storm",
+      "scilly",
+      "sail"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Schooner_%27Thomas_W._Lawson%27_1902-1907a.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Schooner_%27Thomas_W._Lawson%27_1902-1907a.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Schooner_%27Thomas_W._Lawson%27_1902-1907a.jpg",
+      "title": "File:Schooner 'Thomas W. Lawson' 1902-1907a.jpg",
+      "dateLabel": "1902~1907",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "일곱 돛대 범선 토마스 W. 로슨호 — 1907년 12월 14일 실리 제도 앞바다 폭풍으로 침몰했다",
+      "verified": true
+    },
+    "whyThisDaySky": "1907년 12월 14일, 실리 제도 앞바다를 덮친 폭풍이 일곱 돛대 거대 범선 토마스 W. 로슨호를 암초에 부딪혀 부수었다."
+  }
+]

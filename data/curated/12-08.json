@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-ss-heraklion-sinking-1966",
+    "slug": "ss-heraklion-sinking-1966",
+    "mmdd": "12-08",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 12월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "헤라클리온호 침몰 — 보퍼트 9등급 폭풍의 에게해",
+    "one_liner": "1966년 12월 8일 새벽, 보퍼트 9등급의 거센 바람 속에 에게해를 건너던 여객선 헤라클리온호가 뒤집혀 217명이 숨졌습니다.",
+    "location": {
+      "name": "그리스 에게해(크레타 남동쪽) ",
+      "country": "그리스",
+      "lat": 36.8,
+      "lng": 25.4
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 16.2,
+      "temp_min_c": 15.1,
+      "temp_max_c": 17.2,
+      "precip_mm": 38.7,
+      "wind_kmh_max": 60.1,
+      "station_distance_km": 13.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 13.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.8000&longitude=25.4000&start_date=1966-12-08&end_date=1966-12-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 12월 7일, 그리스 여객선 헤라클리온호는 보퍼트 9등급의 남동풍이 부는 가운데 크레타 수다만을 떠나 피레우스로 향했다. 항만 당국은 거친 날씨에 소형선 출항을 금했지만 이 배는 출항을 강행했다. 배는 이튿날 12월 8일 새벽 에게해에서 뒤집혀 침몰했고, 공식 기록상 승객과 승조원 217명이 숨지고 46명만 구조됐다.",
+      "weather_context": "ERA5 재분석에서 이날 그리스 에게해 격자는 비(WMO 63)에 최저 15.1°C·최고 17.2°C(일평균 16.2°C)였고, 강수량 38.7mm, 최대 풍속 60.1km/h였습니다. 1966년 12월 8일 새벽, 보퍼트 9등급의 거센 바람이 부는 에게해의 검은 바다에서 헤라클리온호가 뒤집혔다.",
+      "significance": "그리스 해운 역사상 최악의 해난 중 하나로, 악천후 속 출항 판단과 구조 체계의 문제를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SS Heraklion (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_Heraklion"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "shipwreck",
+      "aegean",
+      "1966",
+      "storm",
+      "greece"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1966년 12월 8일 새벽, 보퍼트 9등급 바람이 몰아치는 에게해에서 여객선 헤라클리온호가 뒤집혀 217명이 숨졌다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-battle-of-the-falkland-islands-1914",
+    "slug": "battle-of-the-falkland-islands-1914",
+    "mmdd": "12-08",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 12월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포클랜드 해전 — 맑고 잔잔한 남대서양의 아침",
+    "one_liner": "1914년 12월 8일, 시야가 최대이고 바다가 잔잔했던 날 남대서양 포클랜드 앞바다에서 영국 함대가 독일 동아시아 함대를 꺾었습니다.",
+    "location": {
+      "name": "남대서양 포클랜드 제도 앞바다",
+      "country": "포클랜드 제도(영국)",
+      "lat": -52.5,
+      "lng": -56.17
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 6.0,
+      "temp_min_c": 5.4,
+      "temp_max_c": 6.6,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=-52.5000&longitude=303.8300&time_start=1914-12-08T00:00:00Z&time_end=1914-12-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 12월 8일, 제1차 세계대전 중 영국 함대가 포클랜드 제도 앞바다에서 막시밀리안 폰 슈페가 이끄는 독일 동아시아 함대를 격파했다. 전투 기록은 이날 날씨를 두고 '시야가 최대였고 바다는 잔잔했으며 바람은 약했고 하루는 밝고 화창했다'고 적고 있다. 독일 순양전차 샤른호르스트와 그나이제나우는 침몰했고, 슈페 제독도 배와 함께 숨졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 남대서양 포클랜드 제도 앞바다 격자는 최저 5.4°C·최고 6.6°C, 강수량 0.9mm의 비 없음 날씨로 재분석됩니다. 1914년 12월 8일, 남대서양의 시야는 최대였고 바다는 잔잔했고 하늘은 밝고 화창했다. 그 맑은 바다에서 독일 동아시아 함대가 무너졌다.",
+      "significance": "독일 동아시아 함대를 궤멸시켜 남대서양의 통상로를 지킨 해전으로, 영국 해군의 완전한 승리로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Falkland Islands (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-i",
+      "naval",
+      "1914",
+      "falklands",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/HMS_%27Canopus%27_at_Port_Stanley%2C_firing_the_opening_salvoes_of_the_Battle_of_the_Falkland_Islands%2C_8_December_1914_RMG_PV1039.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/HMS_%27Canopus%27_at_Port_Stanley%2C_firing_the_opening_salvoes_of_the_Battle_of_the_Falkland_Islands%2C_8_December_1914_RMG_PV1039.jpg/1280px-HMS_%27Canopus%27_at_Port_Stanley%2C_firing_the_opening_salvoes_of_the_Battle_of_the_Falkland_Islands%2C_8_December_1914_RMG_PV1039.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_%27Canopus%27_at_Port_Stanley,_firing_the_opening_salvoes_of_the_Battle_of_the_Falkland_Islands,_8_December_1914_RMG_PV1039.jpg",
+      "title": "File:HMS 'Canopus' at Port Stanley, firing the opening salvoes of the Battle of the Falkland Islands, 8 December 1914 RMG PV1039.jpg",
+      "dateLabel": "1914",
+      "credit": "William Lionel Wyllie / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년 12월 8일 포트스탠리에서 첫 포격을 퍼붓는 HMS 캐너퍼스 — 포클랜드 해전 그림",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 12월 8일, 시야가 최대이고 바다가 잔잔하고 하늘이 화창하던 남대서양에서 영국 함대가 독일 동아시아 함대를 꺾었다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-spacex-cots-demo-1-2010",
+    "slug": "spacex-cots-demo-1-2010",
+    "mmdd": "12-08",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 12월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "드래곤 캡슐의 귀환 — 민간 우주선이 궤도에 오르고 돌아오다",
+    "one_liner": "2010년 12월 8일, 스페이스X의 팰컨 9 로켓과 드래곤 캡슐이 발사·궤도 비행·회수에 성공해 민간 기업으로는 처음이 됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴 공군기지",
+      "country": "미국",
+      "lat": 28.45,
+      "lng": -80.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.1,
+      "temp_min_c": 9.4,
+      "temp_max_c": 14.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.1,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4500&longitude=-80.5300&start_date=2010-12-08&end_date=2010-12-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 12월 8일, 스페이스X는 팰컨 9 로켓의 두 번째 발사와 드래곤 캡슐의 첫 궤도 비행(COTS Demo Flight 1)에 성공했다. 드래곤 캡슐은 궤도를 돌고 태평양으로 귀환해 회수됐다. 스페이스X는 민간 기업으로는 처음으로 우주선을 발사하고 궤도에 올려 회수한 회사가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 공군기지 격자는 흐림(WMO 3)에 최저 9.4°C·최고 14.6°C(일평균 12.1°C)였고, 강수량 0.0mm, 최대 풍속 20.1km/h였습니다. 2010년 12월 8일, 케이프커내버럴의 하늘을 가른 팰컨 9가 드래곤 캡슐을 궤도에 올린 뒤 태평양으로 돌려보냈다.",
+      "significance": "민간 우주 기업이 궤도 발사와 회수를 해낸 첫 사례로, 상업 우주비행 시대의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SpaceX COTS Demo Flight 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "spacex",
+      "dragon",
+      "2010",
+      "commercial-space",
+      "cape-canaveral"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Falcon_9_COTS_Demo_F1_Launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Falcon_9_COTS_Demo_F1_Launch.jpg/1280px-Falcon_9_COTS_Demo_F1_Launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Falcon_9_COTS_Demo_F1_Launch.jpg",
+      "title": "File:Falcon 9 COTS Demo F1 Launch.jpg",
+      "dateLabel": "2010-12-08 (확정)",
+      "credit": "NASA/Tony Gray and Kevin O'Connell / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2010년 12월 8일 케이프커내버럴에서 발사되는 스페이스X 팰컨 9과 드래곤 캡슐",
+      "verified": true
+    },
+    "whyThisDaySky": "2010년 12월 8일, 케이프커내버럴의 하늘을 가른 팰컨 9가 드래곤 캡슐을 궤도에 올리고 태평양으로 무사히 돌려보냈다."
+  }
+]

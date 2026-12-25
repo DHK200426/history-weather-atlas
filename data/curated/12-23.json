@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-voyager-round-the-world-1986",
+    "slug": "voyager-round-the-world-1986",
+    "mmdd": "12-23",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 12월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보이저호의 9일 — 무착륙·무급유로 지구를 한 바퀴",
+    "one_liner": "1986년 12월 23일, 딕 루탄과 지나 예거가 탄 보이저호가 9일 3분 만에 무착륙·무급유 세계 일주를 마치고 에드워즈 공군기지에 내렸습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 에드워즈 공군기지",
+      "country": "미국",
+      "lat": 34.9,
+      "lng": -117.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 8.7,
+      "temp_min_c": 4.4,
+      "temp_max_c": 13.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=-117.8800&start_date=1986-12-23&end_date=1986-12-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 12월 14일 캘리포니아 모하비 사막의 에드워즈 공군기지를 이륙한 보이저호가 9일 3분 44초 만에 12월 23일 같은 곳에 돌아왔다. 딕 루탄과 지나 예거가 조종한 이 비행은 무착륙·무급유로 지구를 한 바퀴 돈 첫 비행이었다. 비행 중 태풍 마지와 악천후를 피해 여러 차례 항로를 돌아야 했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 에드워즈 공군기지 격자는 구름 조금(WMO 2)에 최저 4.4°C·최고 13.5°C(일평균 8.7°C)였고, 강수량 0.0mm, 최대 풍속 13.4km/h였습니다. 1986년 12월 23일, 에드워즈 공군기지의 맑은 겨울 하늘을 보이저호가 천천히 내려앉아 9일간의 세계 일주를 마쳤다.",
+      "significance": "붙박이 연료 없이 체공과 항해를 버틴 극한 설계의 비행체로, 장거리 항공 기록사에 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Rutan Voyager (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Rutan_Voyager"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "voyager",
+      "1986",
+      "record",
+      "edwards"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rutan_Voyager_at_the_National_Air_and_Space_Museum%2C_Dec_2017.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Rutan_Voyager_at_the_National_Air_and_Space_Museum%2C_Dec_2017.jpg/1280px-Rutan_Voyager_at_the_National_Air_and_Space_Museum%2C_Dec_2017.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rutan_Voyager_at_the_National_Air_and_Space_Museum,_Dec_2017.jpg",
+      "title": "File:Rutan Voyager at the National Air and Space Museum, Dec 2017.jpg",
+      "dateLabel": "2017-12-31 (확정)",
+      "credit": "Mys 721tx / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "워싱턴 국립항공우주박물관에 전시된 루탄 보이저호",
+      "verified": true
+    },
+    "whyThisDaySky": "1986년 12월 23일, 에드워즈의 맑은 겨울 하늘을 보이저호가 내려앉아 무착륙·무급유 9일 세계 일주를 마쳤다."
+  },
+  {
+    "id": "world-andes-survivors-rescued-1972",
+    "slug": "andes-survivors-rescued-1972",
+    "mmdd": "12-23",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 12월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "안데스 산악의 기적 — 72일 만에 구조된 마지막 생존자들",
+    "one_liner": "1972년 12월 23일, 안데스산맥에서 72일 동안 눈과 추위를 견뎌 온 우루과이 공군 571편 추락 사고의 마지막 생존자들이 구조됐습니다.",
+    "location": {
+      "name": "칠레 아르헨티나 국경 안데스산맥",
+      "country": "칠레",
+      "lat": -34.7649,
+      "lng": -70.2852
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -1.4,
+      "temp_min_c": -9.3,
+      "temp_max_c": 4.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 5.5,
+      "station_distance_km": 0.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-34.7649&longitude=-70.2852&start_date=1972-12-23&end_date=1972-12-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 10월 13일 우루과이 공군 571편이 안데스산맥에 추락해, 추위와 눈과 굶주림 속에서 생존자들이 72일을 버텼다. 12월 23일 마지막 생존자들이 구조됐다. 충돌 직후와 눈사태로 13명이 더 숨졌고, 험준한 빙설 지역 때문에 사고 뒤 갈 곳을 잃은 이들은 극한의 생존 투쟁 끝에 구조됐다.",
+      "weather_context": "ERA5 재분석에서 이날 칠레 아르헨티나 국경 안데스산맥 격자는 흐림(WMO 3)에 최저 -9.3°C·최고 4.4°C(일평균 -1.4°C)였고, 강수량 0.0mm, 최대 풍속 5.5km/h였습니다. 1972년 12월 23일, 안데스산맥의 영하 눈사태 지대에서 헬기가 내려앉아 72일간 버틴 마지막 생존자들을 실어 올렸다.",
+      "significance": "극한 환경에서의 생존 사례로, 1972년 사고와 구조는 전 세계에 큰 충격을 주었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Uruguayan Air Force Flight 571 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "andes",
+      "survival",
+      "1972",
+      "rescue",
+      "air-crash"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1972년 12월 23일, 안데스산맥의 영하 눈사태 지대 위로 헬기가 날아와 72일간 추위를 견딘 마지막 생존자들을 구조했다."
+  },
+  {
+    "id": "world-wake-island-falls-1941",
+    "slug": "wake-island-falls-1941",
+    "mmdd": "12-23",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 12월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "웨이크섬 함락 — 거친 바다가 늦춘 지원 함대가 돌아서다",
+    "one_liner": "1941년 12월 23일, 15일 동안 버티던 태평양 웨이크섬의 미군이 항복했습니다. 지원 함대는 거친 날씨로 지연돼 제때 도착하지 못했습니다.",
+    "location": {
+      "name": "태평양 웨이크섬",
+      "country": "미국령 태평양",
+      "lat": 19.28,
+      "lng": 166.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 25.1,
+      "temp_min_c": 24.5,
+      "temp_max_c": 25.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 40.1,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.2800&longitude=166.6500&start_date=1941-12-23&end_date=1941-12-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 12월 8일(하와이 시간 7일) 일본군의 공격으로 시작된 웨이크섬 전투는 12월 23일 미군의 항복으로 끝났다. 해군 지원 함대 TF 14는 12월 21일 구축함 연료 보급이 거친 날씨로 지연되면서 24일 도착 예정이 됐고, 웨이크섬 함락 소식을 들은 23일 회항했다. 웨이크섬은 이후 전쟁 기간 일본군이 점령했다.",
+      "weather_context": "ERA5 재분석에서 이날 태평양 웨이크섬 격자는 구름 조금(WMO 2)에 최저 24.5°C·최고 25.7°C(일평균 25.1°C)였고, 강수량 0.0mm, 최대 풍속 40.1km/h였습니다. 1941년 12월 23일, 태평양 웨이크섬의 하늘 아래에서 15일간 버티던 미군이 항복했고, 거친 바다에 늦어진 지원 함대는 되돌아섰다.",
+      "significance": "태평양 전쟁 초기 미군의 상징적 저항 사례로, 지원 함대의 지연과 함께 기억된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Wake Island",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Wake_Island"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-ii",
+      "pacific",
+      "1941",
+      "wake-island",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/F4F-3_wreck_VMF-211_Wake_Island_1941.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/F4F-3_wreck_VMF-211_Wake_Island_1941.jpg/1280px-F4F-3_wreck_VMF-211_Wake_Island_1941.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:F4F-3_wreck_VMF-211_Wake_Island_1941.jpg",
+      "title": "File:F4F-3 wreck VMF-211 Wake Island 1941.jpg",
+      "dateLabel": "1941-12 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1941년 웨이크섬에 남은 미 해병대 F4F-3 와일드캣 잔해",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 12월 23일, 태평양 웨이크섬의 하늘 아래 15일간 버티던 미군이 항복했고, 거친 날씨로 늦어진 지원 함대는 발길을 돌렸다."
+  }
+]

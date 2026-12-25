@@ -1,0 +1,224 @@
+[
+  {
+    "id": "world-highland-towers-collapse-1993",
+    "slug": "highland-towers-collapse-1993",
+    "mmdd": "12-11",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 12월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "하일랜드 타워 붕괴 — 두 주간 내린 폭우가 산을 무너뜨리다",
+    "one_liner": "1993년 12월 11일 오후, 2주간 이어진 폭우로 말레이시아 쿠알라룸푸르 외곽의 고층 아파트가 산사태에 무너져 48명이 숨졌습니다.",
+    "location": {
+      "name": "말레이시아 슬랑오르주 울루클랑 타만힐뷰",
+      "country": "말레이시아",
+      "lat": 3.2,
+      "lng": 101.74
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 23.9,
+      "temp_min_c": 22.4,
+      "temp_max_c": 26.6,
+      "precip_mm": 13.9,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=3.2000&longitude=101.7400&start_date=1993-12-11&end_date=1993-12-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 12월 11일 오후 1시 35분, 말레이시아 쿠알라룸푸르 외곽 울루클랑의 하일랜드 타워 1동이 산사태로 무너져 내렸다. 원인은 2주 동안 계속된 폭우로 배수관이 터지고 흙이 물을 머금으면서 생긴 산사태였다. 이 붕괴로 48명이 숨지고 2명이 다쳤다. 말레이시아 고층 주택 개발과 경사지 안전 규제를 다시 보게 한 사고였다.",
+      "weather_context": "ERA5 재분석에서 이날 말레이시아 슬랑오르주 울루클랑 타만힐뷰 격자는 비(WMO 61)에 최저 22.4°C·최고 26.6°C(일평균 23.9°C)였고, 강수량 13.9mm, 최대 풍속 8.0km/h였습니다. 1993년 12월 11일, 2주간 쏟아진 폭우로 흙이 물을 머금은 언덕이 무너져 내리며 아파트 한 동을 덮쳤다.",
+      "significance": "열대 폭우와 경사지 개발이 겹친 대형 산사태 참사로, 말레이시아의 사면 안전 기준을 바꾼 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Highland Towers collapse (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Highland_Towers_collapse"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "landslide",
+      "malaysia",
+      "1993",
+      "rain",
+      "collapse"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Highland_Towers_2008.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Highland_Towers_2008.JPG/1280px-Highland_Towers_2008.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Highland_Towers_2008.JPG",
+      "title": "File:Highland Towers 2008.JPG",
+      "dateLabel": "2008-09-14 (확정)",
+      "credit": "Sonicblue4 at English Wikipedia / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "1993년 산사태로 1동이 무너진 뒤 남은 하일랜드 타워 2·3동(2008년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 12월 11일, 2주간 이어진 폭우로 물을 머금은 언덕이 무너져 내리며 하일랜드 타워 1동을 덮쳐 48명이 숨졌다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 13:35 (현지 시간)"
+  },
+  {
+    "id": "world-interstate-75-fog-pileup-1990",
+    "slug": "interstate-75-fog-pileup-1990",
+    "mmdd": "12-11",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 12월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "I-75 안개 연쇄충돌 — 아침 9시, 99대가 뒤엉키다",
+    "one_liner": "1990년 12월 11일 오전 9시 무렵, 미국 테네시주 I-75 고속도로를 덮친 짙은 안개 속에서 차량 99대가 연쇄 추돌해 12명이 숨졌습니다.",
+    "location": {
+      "name": "미국 테네시주 캘훈 (I-75)",
+      "country": "미국",
+      "lat": 35.3246,
+      "lng": -84.7824
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.2,
+      "temp_min_c": -0.1,
+      "temp_max_c": 16.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.6,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3246&longitude=-84.7824&start_date=1990-12-11&end_date=1990-12-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 12월 11일 오전 9시 10분에서 20분 사이, 미국 테네시주 캘훈 부근의 I-75 고속도로가 갑자기 나타난 짙은 안개에 덮였다. 시야를 잃은 차량 99대가 잇달아 충돌해 12명이 숨지고 42명이 다쳤다. 이 구간은 계곡과 강이 만나는 곳이라 안개가 자주 생겼고, 사고 뒤 방지 대책을 요구하는 목소리가 커졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 테네시주 캘훈 격자는 흐림(WMO 3)에 최저 -0.1°C·최고 16.2°C(일평균 7.2°C)였고, 강수량 0.0mm, 최대 풍속 8.6km/h였습니다. 1990년 12월 11일 오전, 테네시강 계곡 위에 낀 짙은 안개가 시야를 삼키면서 고속도로에서 99대가 뒤엉켰다.",
+      "significance": "짙은 안개가 일으킨 대표적 연쇄 추돌 사고로, 고속도로 안개 구간 경보와 시야 개선 대책의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1990 Interstate 75 fog pileup (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1990_Interstate_75_fog_pileup"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "fog",
+      "tennessee",
+      "1990",
+      "highway",
+      "pileup"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1990년 12월 11일 오전 9시 무렵, 테네시강 계곡 위에 갑자기 낀 짙은 안개가 시야를 삼키며 99대의 연쇄 충돌을 불렀다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 09:10~09:20 (현지 시간)"
+  },
+  {
+    "id": "world-allenby-enters-jerusalem-1917",
+    "slug": "allenby-enters-jerusalem-1917",
+    "mmdd": "12-11",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 12월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "앨런비, 걸어서 예루살렘에 들어가다 — 401년 오스만 지배의 끝",
+    "one_liner": "1917년 12월 11일, 영국군 에드먼드 앨런비 장군이 말이 아닌 도보로 야파 문을 지나 예루살렘 구시가에 들어왔습니다.",
+    "location": {
+      "name": "오스만 제국 예루살렘 구시가",
+      "country": "오스만 제국",
+      "lat": 31.7764,
+      "lng": 35.2275
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.1,
+      "temp_min_c": 8.5,
+      "temp_max_c": 15.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=31.7764&longitude=35.2275&time_start=1917-12-11T00:00:00Z&time_end=1917-12-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 12월 9일 예루살렘의 오스만 측이 항복한 뒤, 12월 11일 영국군 에드먼드 앨런비 장군이 야파 문을 지나 구시가으로 걸어 들어왔다. 그는 거룩한 도시를 존중한다는 뜻으로 말이나 차 대신 도보를 택했다. 이로써 1516년 이후 이어진 오스만 제국의 예루살렘 지배 401년이 끝났다.",
+      "weather_context": "20CRv3 재분석에서 이날 오스만 제국 예루살렘 구시가 격자는 최저 8.5°C·최고 15.7°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1917년 12월 11일, 예루살렘 구시가의 겨울 하늘 아래로 앨런비 장군이 도보로 야파 문을 통과했다.",
+      "significance": "제1차 세계대전 중동 전선의 전환점으로, 예루살렘의 오스만 지배가 끝나고 영국 위임통치의 길이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Jerusalem (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Jerusalem"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-i",
+      "jerusalem",
+      "1917",
+      "allenby",
+      "ottoman"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Allenby_enters_Jerusalem_1917.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Allenby_enters_Jerusalem_1917.jpg/1280px-Allenby_enters_Jerusalem_1917.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Allenby_enters_Jerusalem_1917.jpg",
+      "title": "File:Allenby enters Jerusalem 1917.jpg",
+      "dateLabel": "1917-12-11 (확정)",
+      "credit": "Underwood & Underwood / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 12월 11일 예루살렘 구시가에 도보로 들어오는 에드먼드 앨런비 장군",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 12월 11일, 예루살렘 구시가의 겨울 하늘 아래로 앨런비 장군이 말 대신 두 발로 야파 문을 걸어 들어왔다.",
+    "time_of_day": "morning"
+  }
+]

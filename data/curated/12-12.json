@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-marconi-transatlantic-signal-1901",
+    "slug": "marconi-transatlantic-signal-1901",
+    "mmdd": "12-12",
+    "year": 1901,
+    "solar_year": 1901,
+    "display_date": "1901년 12월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마르코니의 'S' — 대서양을 건넌 첫 무선 신호",
+    "one_liner": "1901년 12월 12일, 굴리엘모 마르코니가 뉴펀들랜드 시그널 힐에서 영국 콘월에서 보낸 모스 부호 'S'를 받아냈다고 발표했습니다.",
+    "location": {
+      "name": "캐나다 뉴펀들랜드 세인트존스 시그널 힐",
+      "country": "뉴펀들랜드 식민지",
+      "lat": 47.56,
+      "lng": -52.7
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 1.6,
+      "temp_min_c": -0.5,
+      "temp_max_c": 3.8,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1901_TMIN_2m.nc?var=tmin&latitude=47.5600&longitude=307.3000&time_start=1901-12-12T00:00:00Z&time_end=1901-12-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1901년 12월 12일, 굴리엘모 마르코니는 캐나다 뉴펀들랜드 세인트존스의 시그널 힐에서 연을 띄워 안테나를 높이고 잉글랜드 콘월 폴두 기지가 보낸 모스 부호 'S'를 수신했다고 발표했다. 대서양을 건넌 첫 무선 신호로, 이후 대양을 사이에 둔 무선 통신 시대가 열렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 뉴펀들랜드 세인트존스 시그널 힐 격자는 최저 -0.5°C·최고 3.8°C, 강수량 1.0mm의 쌀쌀함 날씨로 재분석됩니다. 1901년 12월 12일, 뉴펀들랜드 시그널 힐의 겨울 하늘에 연을 띄워 올린 안테나로 대서양 건너의 전파가 처음 잡혔다.",
+      "significance": "대서양 횡단 무선 통신의 첫 성공으로, 해상 안전과 국제 통신의 지형을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Guglielmo Marconi (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "radio",
+      "marconi",
+      "1901",
+      "newfoundland",
+      "communication"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Marconi_at_Signal_Hill_with_instruments_used_to_receive_the_first_Transatlantic_signals_-_December_1901.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Marconi_at_Signal_Hill_with_instruments_used_to_receive_the_first_Transatlantic_signals_-_December_1901.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marconi_at_Signal_Hill_with_instruments_used_to_receive_the_first_Transatlantic_signals_-_December_1901.jpg",
+      "title": "File:Marconi at Signal Hill with instruments used to receive the first Transatlantic signals - December 1901.jpg",
+      "dateLabel": "1901-12 (확정)",
+      "credit": "James M. Vey (photographer); published in Marconi Company, Marconi Jubilee 1897-1947 (Chelmsford, England: Marconi's Wireless Telegraph Comp",
+      "license": "Public Domain",
+      "captionKo": "1901년 12월 뉴펀들랜드 시그널 힐에서 대서양 횡단 신호 수신 장치를 앞에 둔 굴리엘모 마르코니",
+      "verified": true
+    },
+    "whyThisDaySky": "1901년 12월 12일, 뉴펀들랜드 시그널 힐의 겨울 하늘에 연을 띄운 안테나가 대서양 건너에서 보낸 전파 'S'를 처음 잡아냈다."
+  },
+  {
+    "id": "world-arrow-air-flight-1285-1985",
+    "slug": "arrow-air-flight-1285-1985",
+    "mmdd": "12-12",
+    "year": 1985,
+    "solar_year": 1985,
+    "display_date": "1985년 12월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애로우 에어 1285편 — 얼어붙은 날개와 눈 덮인 활주로",
+    "one_liner": "1985년 12월 12일, 캐나다 갠더 공항을 이륙한 애로우 에어 1285편이 곧바로 추락해 탑승자 256명 전원이 숨졌습니다.",
+    "location": {
+      "name": "캐나다 뉴펀들랜드 갠더 국제공항",
+      "country": "캐나다",
+      "lat": 48.9119,
+      "lng": -54.5742
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -2.8,
+      "temp_min_c": -4.0,
+      "temp_max_c": -1.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.1,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.9119&longitude=-54.5742&start_date=1985-12-12&end_date=1985-12-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1985년 12월 12일, 캐나다 갠더 국제공항에서 출발한 애로우 에어 1285편(DC-8)이 이륙 직후 숨을 거두고 추락했다. 탑승자 256명 전원이 숨졌다. 조사 초기 보고서는 날개 위의 결빙과 과적을 사고 원인으로 지목했고, 이후 원인을 둘러싼 논란이 이어졌다. 이날 갠더에는 얼어붙은 강수가 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 뉴펀들랜드 갠더 국제공항 격자는 흐림(WMO 3)에 최저 -4.0°C·최고 -1.5°C(일평균 -2.8°C)였고, 강수량 0.0mm, 최대 풍속 7.1km/h였습니다. 1985년 12월 12일, 갠더의 어두운 하늘 아래에서 이륙한 비행기가 얼어붙은 날개를 이기지 못하고 추락했다.",
+      "significance": "캐나다 최악의 항공 참사 중 하나로, 겨울철 항공기 결빙과 제빙 절차를 둘러싼 논쟁을 불러왔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Arrow Air Flight 1285R (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Arrow_Air_Flight_1285R"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "aviation",
+      "canada",
+      "1985",
+      "icing",
+      "gander"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Wreckage_from_Arrow_Air_Flight_1285_in_storage.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Wreckage_from_Arrow_Air_Flight_1285_in_storage.jpg/1280px-Wreckage_from_Arrow_Air_Flight_1285_in_storage.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wreckage_from_Arrow_Air_Flight_1285_in_storage.jpg",
+      "title": "File:Wreckage from Arrow Air Flight 1285 in storage.jpg",
+      "dateLabel": "1985-12-16 (확정)",
+      "credit": "SSGT Arnold W. Kalmanson / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1985년 12월 갠더 공항 격납고에 보관된 애로우 에어 1285편의 잔해 — 미 공군 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1985년 12월 12일, 동트기 전 어두운 겨울 아침 하늘 아래 갠더를 떠난 비행기가 날개에 맺힌 얼음을 이기지 못하고 추락했다.",
+    "time_of_day": "dawn",
+    "local_time_label": "오전 06:45 (현지 시간)"
+  },
+  {
+    "id": "kr-kwangmyeongsong-3-launch-2012",
+    "slug": "kwangmyeongsong-3-launch-2012",
+    "mmdd": "12-12",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 12월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "광명성 3호 2호기 발사 — 서해 위로 오른 로켓",
+    "one_liner": "2012년 12월 12일 오전 9시 49분(현지 시간), 조선민주주의인민공화국이 평안북도 동창리에서 광명성 3호 2호기를 쏘아 올렸습니다.",
+    "location": {
+      "name": "평안북도 철산군 동창리 서해위성발사장",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.66,
+      "lng": 124.71
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": -7.1,
+      "temp_min_c": -11.0,
+      "temp_max_c": -2.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.8,
+      "station_distance_km": 10.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 10.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6600&longitude=124.7100&start_date=2012-12-12&end_date=2012-12-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 12월 12일 0시 49분(UTC, 현지 시간 오전 9시 49분), 조선민주주의인민공화국이 평안북도 동창리 서해위성발사장에서 광명성 3호 2호기를 발사했다. 위성은 지구 저궤도에 진입한 것으로 판정돼, 4월 실패한 광명성 3호 1호기와 달리 북한의 첫 성공적 위성 발사로 기록됐다. 유엔 안전보장이사회는 이에 대한 제재 결의를 채택했다.",
+      "weather_context": "ERA5 재분석에서 이날 평안북도 철산군 동창리 서해위성발사장 격자는 구름 조금(WMO 2)에 최저 -11.0°C·최고 -2.7°C(일평균 -7.1°C)였고, 강수량 0.0mm, 최대 풍속 17.8km/h였습니다. 2012년 12월 12일 오전, 평안북도 동창리의 겨울 하늘을 로켓의 불길이 갈랐다.",
+      "significance": "북한의 첫 위성 궤도 진입 발사로, 한반도와 국제사회의 대북 제재 논의에 큰 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kwangmyŏngsŏng-3 Unit 2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "north-korea",
+      "2012",
+      "rocket-launch",
+      "satellite",
+      "sohae"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/North_Korean_Unha-3_rocket_at_launch_pad.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/North_Korean_Unha-3_rocket_at_launch_pad.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:North_Korean_Unha-3_rocket_at_launch_pad.jpg",
+      "title": "File:North Korean Unha-3 rocket at launch pad.jpg",
+      "dateLabel": "2012-04-08 (확정)",
+      "credit": "Sungwon Baik / VOA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2012년 4월 서해위성발사장의 은하 3호 로켓 — 같은 해 12월 12일 광명성 3호 2호기를 실어 올린 발사체",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 12월 12일 오전, 평안북도 동창리의 겨울 하늘을 로켓의 불길이 가르며 광명성 3호 2호기가 올라갔다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 09:49 (현지 시간)"
+  }
+]

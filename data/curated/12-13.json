@@ -1,0 +1,233 @@
+[
+  {
+    "id": "world-battle-of-the-river-plate-1939",
+    "slug": "battle-of-the-river-plate-1939",
+    "mmdd": "12-13",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 12월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라플라타 해전 — 남대서양에서 포위된 그라프 슈페",
+    "one_liner": "1939년 12월 13일, 독일 주력함 그라프 슈페가 우루과이 앞 라플라타 하구에서 영국 순양함 3척과 맞붙어 몬테비디오로 피했습니다.",
+    "location": {
+      "name": "남대서양 라플라타 하구 (우루과이 앞바다)",
+      "country": "우루과이",
+      "lat": -34.0,
+      "lng": -49.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 17.4,
+      "temp_min_c": 17.2,
+      "temp_max_c": 17.7,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=-34.0000&longitude=311.0000&time_start=1939-12-13T00:00:00Z&time_end=1939-12-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 12월 13일, 제2차 세계대전 초기 독일의 주력함 아드미랄 그라프 슈페가 남대서양 라플라타 하구에서 헨리 하우드의 영국 순양함 3척을 만나 교전했다. 그라프 슈페는 손상을 입고 우루과이 몬테비디오항으로 피했고, 나흘 뒤인 12월 17일 승무원들이 자침시켰다. 전투는 12월 13일 시작해 17일까지 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 남대서양 라플라타 하구 격자는 최저 17.2°C·최고 17.7°C, 강수량 0.9mm의 비 없음 날씨로 재분석됩니다. 1939년 12월 13일, 남대서양 라플라타 하구의 하늘 아래에서 독일 주력함과 영국 순양함 3척이 첫 격돌했다.",
+      "significance": "개전 초기 독일 해군의 대양 작전을 꺾은 해전으로, 영국 해군이 남대서양 통상로를 지킨 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the River Plate (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-war-ii",
+      "naval",
+      "1939",
+      "river-plate",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/HMS_Exeter_River_Plate.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/HMS_Exeter_River_Plate.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_Exeter_River_Plate.jpg",
+      "title": "File:HMS Exeter River Plate.jpg",
+      "dateLabel": "1939",
+      "credit": "Cdr Eric Erskine Campbell Tufnell RN (Retired) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1939년 라플라타 해전에서 포격하는 HMS 엑시터와 HMS 아킬레스 — 수채화",
+      "verified": true
+    },
+    "whyThisDaySky": "1939년 12월 13일, 남대서양 라플라타 하구의 하늘 아래에서 그라프 슈페가 영국 순양함 3척과 맞붙어 몬테비디오로 피했다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-relay-1-launch-1962",
+    "slug": "relay-1-launch-1962",
+    "mmdd": "12-13",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 12월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "릴레이 1호 — 대서양과 태평양을 잇는 중계 위성이 오르다",
+    "one_liner": "1962년 12월 13일, NASA가 통신 중계 위성 릴레이 1호를 발사해 대서양 횡단 첫 텔레비전 중계의 길을 열었습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.45,
+      "lng": -80.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.2,
+      "temp_min_c": 3.2,
+      "temp_max_c": 9.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 32.4,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4500&longitude=-80.5300&start_date=1962-12-13&end_date=1962-12-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 12월 13일, NASA는 미국의 실험용 통신 중계 위성 릴레이 1호를 케이프커내버럴에서 발사했다. 릴레이 1호는 궤도에서 대서양을 건너는 첫 미국의 텔레비전 중계를 전달했고, 뒤에는 태평양을 건너는 중계도 수행했다. 위성은 태양전지로 전력을 공급받는 능동형 중계기로, 이후 통신 위성의 실용화를 앞당겼다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 3.2°C·최고 9.2°C(일평균 6.2°C)였고, 강수량 0.0mm, 최대 풍속 32.4km/h였습니다. 1962년 12월 13일, 케이프커내버럴의 하늘로 올라간 릴레이 1호가 대서양 상공에서 텔레비전 전파를 이어 주기 시작했다.",
+      "significance": "능동형 통신 중계 위성의 첫 실용적 성공으로, 위성 TV와 국제 전화 시대의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Relay program (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Relay_program"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "satellite",
+      "nasa",
+      "1962",
+      "communications",
+      "cape-canaveral"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Relay_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Relay_1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Relay_1.jpg",
+      "title": "File:Relay 1.jpg",
+      "dateLabel": "1962 (상상도)",
+      "credit": "user:NH2501 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "NASA가 그린 릴레이 1호 통신 위성 상상도",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 12월 13일, 케이프커내버럴의 하늘로 올라간 릴레이 1호가 대서양 상공에서 텔레비전 전파를 이어 주기 시작했다."
+  },
+  {
+    "id": "world-apollo-17-last-moonwalk-1972",
+    "slug": "apollo-17-last-moonwalk-1972",
+    "mmdd": "12-13",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 12월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "달 표면의 마지막 걸음 — 아폴로 17호의 세 번째 우주유영",
+    "one_liner": "1972년 12월 13일, 아폴로 17호의 유진 서넌과 해리슨 슈미트가 달 표면에서 마지막 우주유영을 시작했습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴 (존슨우주센터)",
+      "country": "미국",
+      "lat": 29.55,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 8.3,
+      "temp_min_c": 3.9,
+      "temp_max_c": 11.7,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5500&longitude=-95.0900&start_date=1972-12-13&end_date=1972-12-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 12월 13일(미국 동부 시간), 아폴로 17호의 유진 서넌과 해리슨 슈미트가 달 표면에서 세 번째이자 마지막 우주유영(EVA)을 시작했다. 이로써 인류는 마지막으로 달 표면을 밟은 것이 됐고, 이후 아무도 다시 달에 내려서지 않았다. 임무는 12월 7일 발사돼 12월 19일 태평양에 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 이슬비(WMO 53)에 최저 3.9°C·최고 11.7°C(일평균 8.3°C)였고, 강수량 0.8mm, 최대 풍속 20.9km/h였습니다. 1972년 12월 13일, 휴스턴의 관제실 너머 달 표면에서 서넌과 슈미트의 마지막 발걸음이 이어졌다.",
+      "significance": "아폴로 계획의 마지막 달 표면 유영으로, 인류의 달 착륙 시대를 닫은 장면이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 17 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_17"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "apollo",
+      "space",
+      "1972",
+      "moonwalk",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Apollo_17_Cernan_on_moon.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Apollo_17_Cernan_on_moon.jpg/1280px-Apollo_17_Cernan_on_moon.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_17_Cernan_on_moon.jpg",
+      "title": "File:Apollo 17 Cernan on moon.jpg",
+      "dateLabel": "1972-12-13 (확정)",
+      "credit": "NASA / Harrison H. Schmitt / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 12월 13일 달 표면의 아폴로 17호 우주비행사 유진 서넌",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 12월 13일, 휴스턴 관제실의 하늘 너머에서 아폴로 17호의 두 우주비행사가 달 표면의 마지막 발자국을 남겼다.",
+    "time_of_day": "night",
+    "local_time_label": "미국 동부 시간 오후 17:25경 시작"
+  }
+]

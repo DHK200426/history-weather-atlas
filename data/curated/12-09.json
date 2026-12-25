@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-kecksburg-ufo-incident-1965",
+    "slug": "kecksburg-ufo-incident-1965",
+    "mmdd": "12-09",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 12월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "케크스버그의 불덩이 — 미시간에서 펜실베이니아까지 본 저녁 하늘",
+    "one_liner": "1965년 12월 9일 오후 4시 44분, 미시간에서 펜실베이니아까지 거대한 불덩이가 저녁 하늘을 가르며 펜실베이니아 케크스버그에 떨어졌다는 주장이 나왔습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 케크스버그",
+      "country": "미국",
+      "lat": 40.19,
+      "lng": -79.46
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.6,
+      "temp_min_c": -0.6,
+      "temp_max_c": 8.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1900&longitude=-79.4600&start_date=1965-12-09&end_date=1965-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 12월 9일 오후 4시 44분 무렵, 아이다호·인디애나·오하이오·펜실베이니아·웨스트버지니아·뉴욕 등 여러 주에서 거대하고 밝은 불덩이가 목격됐다. 목격자들은 그것이 디트로이트와 윈저 상공을 지나 펜실베이니아 서부 케크스버그 숲에 떨어졌다고 주장했다. 이후 미군이 수색에 나섰고, 목격담과 음모론은 오늘날까지 이어진다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아주 케크스버그 격자는 흐림(WMO 3)에 최저 -0.6°C·최고 8.1°C(일평균 2.6°C)였고, 강수량 0.0mm, 최대 풍속 12.0km/h였습니다. 1965년 12월 9일 해 질 무렵, 펜실베이니아 서쪽의 저녁 하늘에 거대한 불덩이가 수십 초 동안 번쩍였다.",
+      "significance": "냉전기 미확인 비행물체 논쟁을 상징하는 사건으로, 미군의 수거 여부를 둘러싼 논란이 이어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kecksburg UFO incident (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "ufo",
+      "fireball",
+      "1965",
+      "pennsylvania",
+      "mystery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kecksburg_UFO.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kecksburg_UFO.JPG/1280px-Kecksburg_UFO.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kecksburg_UFO.JPG",
+      "title": "File:Kecksburg UFO.JPG",
+      "dateLabel": "2008-07-30 (재현 모형) (확정)",
+      "credit": "Ryright / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "1965년 케크스버그 사건 당시 목격자들이 묘사한 물체를 재현한 모형 — 펜실베이니아 케크스버그",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 12월 9일 해 질 무렵, 미시간에서 펜실베이니아까지 이어진 저녁 하늘에 거대한 불덩이가 번쩍였다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 16:44 (현지 시간)"
+  },
+  {
+    "id": "world-december-9th-movement-1935",
+    "slug": "december-9th-movement-1935",
+    "mmdd": "12-09",
+    "year": 1935,
+    "solar_year": 1935,
+    "display_date": "1935년 12월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "12·9 운동 — 베이징의 한파 속 학생들이 거리로 나오다",
+    "one_liner": "1935년 12월 9일, 베이징의 학생 수천 명이 일본의 화북 침략에 맞선 항전을 요구하며 매서운 추위 속 시위에 나섰습니다.",
+    "location": {
+      "name": "중화민국 베이핑 (현 중국 베이징)",
+      "country": "중화민국",
+      "lat": 39.91,
+      "lng": 116.4
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -9.2,
+      "temp_min_c": -12.5,
+      "temp_max_c": -5.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1935_TMIN_2m.nc?var=tmin&latitude=39.9100&longitude=116.4000&time_start=1935-12-09T00:00:00Z&time_end=1935-12-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1935년 12월 9일 이른 아침, 경찰과 군대가 학생들을 막기 위해 여러 학교를 포위하고 시청자이먼(西直門) 문을 닫았다. 학생들은 봉쇄선을 뚫고 시다이와 동 장안가로 행진했고, 경찰과 군대의 봉쇄에 막힌 칭화대·베이징대 학생들은 도성 밖에서 추위를 견디며 길을 지켰다. 이 시위는 곧 전국으로 번져 항일 구국운동이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 중화민국 베이핑 격자는 최저 -12.5°C·최고 -5.9°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1935년 12월 9일, 베이핑의 매서운 추위 속에서 문 밖으로 밀려난 학생들이 성벽 앞 거리에서 하루를 버텼다.",
+      "significance": "일본의 화북 침략에 맞선 전국적 항일 운동의 출발점으로, 1936년 시안 사건 등에 영향을 주었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — December 9th Movement",
+          "url": "https://en.wikipedia.org/wiki/December_9th_Movement"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "china",
+      "1935",
+      "student-movement",
+      "beijing",
+      "protest"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NEU_students_marching_in_the_December_9th_Movement.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NEU_students_marching_in_the_December_9th_Movement.jpg/1280px-NEU_students_marching_in_the_December_9th_Movement.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NEU_students_marching_in_the_December_9th_Movement.jpg",
+      "title": "File:NEU students marching in the December 9th Movement.jpg",
+      "dateLabel": "1935-12-09 (확정)",
+      "credit": "国通社 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1935년 12월 9일 베이핑에서 행진하는 동북대 학생들 — 12·9 운동",
+      "verified": true
+    },
+    "whyThisDaySky": "1935년 12월 9일, 베이핑의 매서운 한파 속에서 문 밖으로 밀려난 학생들이 성벽 앞에서 하루를 버티며 항전을 외쳤다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-tanganyika-independence-1961",
+    "slug": "tanganyika-independence-1961",
+    "mmdd": "12-09",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 12월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "탕가니카 독립 — 다르에스살람의 하늘에 새 국기가 오르다",
+    "one_liner": "1961년 12월 9일, 영국 식민지였던 탕가니카가 독립해 엘리자베스 2세를 국가원수로 한 자치령이 됐습니다.",
+    "location": {
+      "name": "탄자니아 다르에스살람 (당시 탕가니카)",
+      "country": "탕가니카",
+      "lat": -6.8,
+      "lng": 39.28
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.3,
+      "temp_min_c": 24.2,
+      "temp_max_c": 28.8,
+      "precip_mm": 19.0,
+      "wind_kmh_max": 10.0,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.8000&longitude=39.2800&start_date=1961-12-09&end_date=1961-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 12월 9일, 영국령이던 탕가니카가 독립해 엘리자베스 2세를 국가원수로 둔 영연방 자치령이 됐다. 탕가니카는 오늘날 탄자니아의 본토 부분으로, 1963년 공화국이 됐고 1964년 잔지바르와 합쳐 탄자니아가 됐다. 독립 선언은 수도 다르에스살람에서 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 탄자니아 다르에스살람 격자는 비(WMO 63)에 최저 24.2°C·최고 28.8°C(일평균 26.3°C)였고, 강수량 19.0mm, 최대 풍속 10.0km/h였습니다. 1961년 12월 9일, 인도양을 마주한 다르에스살람의 하늘 위로 독립한 탕가니카의 새 국기가 올랐다.",
+      "significance": "동아프리카 탈식민화의 첫 물결이자 오늘날 탄자니아의 출발점이 된 독립이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tanganyika (1961–1964) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tanganyika_(1961%E2%80%931964)"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "africa",
+      "1961",
+      "independence",
+      "tanzania",
+      "tanganyika"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1961년 12월 9일, 인도양을 마주한 다르에스살람의 하늘 위로 독립한 탕가니카의 새 국기가 올랐다."
+  }
+]

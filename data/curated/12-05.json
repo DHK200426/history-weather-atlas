@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-battle-of-moscow-1941",
+    "slug": "battle-of-moscow-1941",
+    "mmdd": "12-05",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 12월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "모스크바 역공 — 20세기 최악의 겨울이 독일군을 멈추다",
+    "one_liner": "1941년 12월 5일, 혹한에 지친 독일군에 맞서 소련군이 모스크바 전선에서 대규모 역공을 시작했습니다.",
+    "location": {
+      "name": "소련 모스크바 외곽",
+      "country": "소비에트 연방",
+      "lat": 55.75,
+      "lng": 37.6333
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -22.2,
+      "temp_min_c": -25.7,
+      "temp_max_c": -20.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7500&longitude=37.6333&start_date=1941-12-05&end_date=1941-12-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 12월 5일, 모스크바 앞에서 공세를 멈추지 못하던 독일군에 맞서 소련군이 모스크바 전선 전역에서 대규모 역공을 개시했다. 1941~42년 겨울은 20세기 가장 추운 겨울이었고, 독일군은 겨울 장비 없이 영하권에 노출됐다. 동상 환자가 13만 건을 넘었고, 동결된 기름을 긁어내야 포탄을 장전할 수 있었다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 모스크바 외곽 격자는 흐림(WMO 3)에 최저 -25.7°C·최고 -20.2°C(일평균 -22.2°C)였고, 강수량 0.0mm, 최대 풍속 18.4km/h였습니다. 1941년 12월 5일, 20세기 가장 추운 겨울의 모스크바 전선에서 소련군이 얼어붙은 독일군을 향해 역공을 개시했다.",
+      "significance": "독일군의 대모스크바 공세를 멈춘 전환점으로, 제2차 세계대전 동부전선의 흐름이 바뀐 것으로 평가된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Moscow (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world-war-ii",
+      "moscow",
+      "1941",
+      "winter",
+      "counteroffensive"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Battle_of_Moscow_5.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Battle_of_Moscow_5.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Moscow_5.jpg",
+      "title": "File:Battle of Moscow 5.jpg",
+      "dateLabel": "1941",
+      "credit": "Министерство обороны Российской Федерации / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1941년 겨울 눈밭에서 엄폐한 소련군 병사 — 모스크바 방어전",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 12월 5일, 20세기 가장 추운 겨울의 모스크바 전선에서 소련군이 얼어붙은 독일군을 향해 역공을 개시했다."
+  },
+  {
+    "id": "world-endurance-departs-1914",
+    "slug": "endurance-departs-1914",
+    "mmdd": "12-05",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 12월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "인듀어런스호, 사우스조지아를 떠나다 — 남극 횡단 원정의 출항",
+    "one_liner": "1914년 12월 5일, 어니스트 섀클턴의 인듀어런스호가 사우스조지아의 그리트비켄을 떠나 남극 웨들해로 향했습니다.",
+    "location": {
+      "name": "영국령 사우스조지아 그리트비켄",
+      "country": "영국령 사우스조지아",
+      "lat": 54.28,
+      "lng": -36.5
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 2.9,
+      "temp_min_c": 2.0,
+      "temp_max_c": 3.8,
+      "precip_mm": 7.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=54.2800&longitude=323.5000&time_start=1914-12-05T00:00:00Z&time_end=1914-12-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 12월 5일, 어니스트 섀클턴의 제국 남극 횡단 원정대를 태운 인듀어런스호가 사우스조지아 그리트비켄의 포경기지를 한 달 머문 끝에 남극을 향해 출항했다. 이틀 뒤 배는 남위 57도 26분에서 이미 유빙을 만났고, 이후 웨들해의 얼음에 갇혀 표류하다 1915년 11월 침몰했다. 원정대 전원은 구명보트로 탈출해 결국 모두 구조됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국령 사우스조지아 그리트비켄 격자는 최저 2.0°C·최고 3.8°C, 강수량 7.4mm의 비 날씨로 재분석됩니다. 1914년 12월 5일, 사우스조지아의 여름 하늘 아래를 떠난 인듀어런스호는 이틀 뒤 남극 유빙과 마주쳤다.",
+      "significance": "남극 탐험의 영웅 시대를 마무리한 원정으로, 실패한 목표 대신 전원 생존이라는 극적인 구조로 기억된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Imperial Trans-Antarctic Expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "antarctica",
+      "shackleton",
+      "1914",
+      "endurance",
+      "expedition"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Endurance_night_1915_SLNSW.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Endurance_night_1915_SLNSW.jpg/1280px-Endurance_night_1915_SLNSW.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg",
+      "title": "File:Endurance night 1915 SLNSW.jpg",
+      "dateLabel": "1915",
+      "credit": "Frank Hurley / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1915년 웨들해의 얼음에 갇힌 인듀어런스호 — 섀클턴 원정대",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 12월 5일, 사우스조지아의 여름 하늘 아래를 떠난 인듀어런스호는 이틀 뒤 남극의 유빙에 가로막혔다."
+  },
+  {
+    "id": "world-flight-19-1945",
+    "slug": "flight-19-1945",
+    "mmdd": "12-05",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 12월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "플라이트 19 — 버뮤다 상공에서 사라진 다섯 대의 어벤저",
+    "one_liner": "1945년 12월 5일, 훈련 비행에 나선 미 해군 어벤저 5대가 날씨가 악화된 플로리다 앞바다에서 연락이 끊겼습니다.",
+    "location": {
+      "name": "미국 플로리다주 포트로더데일 해군항공기지",
+      "country": "미국",
+      "lat": 26.07,
+      "lng": -80.16
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.8,
+      "temp_min_c": 14.4,
+      "temp_max_c": 19.3,
+      "precip_mm": 0.6,
+      "wind_kmh_max": 34.7,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=26.0700&longitude=-80.1600&start_date=1945-12-05&end_date=1945-12-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 12월 5일, 미 해군의 TBF 어벤저 뇌격기 5대가 플로리다 포트로더데일을 떠나 항법 훈련 비행에 나섰다. 출발 당시 날씨는 좋았지만 나중에 악화됐고, 비행대는 해가 진 뒤 연락이 끊겼다. 수색에 나선 마틴 PBM 마리너 비행정 13명도 함께 사라졌다. 해군 조사단은 나침반 고장 뒤 대열이 바다로 향한 것으로 추정했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 포트로더데일 해군항공기지 격자는 이슬비(WMO 51)에 최저 14.4°C·최고 19.3°C(일평균 16.8°C)였고, 강수량 0.6mm, 최대 풍속 34.7km/h였습니다. 1945년 12월 5일, 출발 때는 '좋은 편'이던 날씨가 오후에 악화되고 해가 지면서 플라이트 19와의 교신이 끊겼다.",
+      "significance": "버뮤다 삼각지대 미스터리의 출발점이 된 사건으로, 이후 수십 년간 항법 훈련과 해상 구조의 교훈으로 연구됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Flight 19 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Flight_19"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "aviation",
+      "bermuda-triangle",
+      "1945",
+      "navy",
+      "mystery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Three_General_Motors_TBM-3_Avenger_of_VT-6_in_flight%2C_in_1945.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Three_General_Motors_TBM-3_Avenger_of_VT-6_in_flight%2C_in_1945.jpg/1280px-Three_General_Motors_TBM-3_Avenger_of_VT-6_in_flight%2C_in_1945.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Three_General_Motors_TBM-3_Avenger_of_VT-6_in_flight,_in_1945.jpg",
+      "title": "File:Three General Motors TBM-3 Avenger of VT-6 in flight, in 1945.jpg",
+      "dateLabel": "1945",
+      "credit": "U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 비행 중인 미 해군 TBM-3 어벤저 — 플라이트 19와 같은 기종",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 12월 5일, 날씨가 악화되고 해가 진 플로리다 앞바다 밤하늘에서 훈련 비행에 나섰던 어벤저 5대가 사라졌다."
+  }
+]

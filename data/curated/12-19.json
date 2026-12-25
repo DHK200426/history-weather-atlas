@@ -1,0 +1,221 @@
+[
+  {
+    "id": "world-valley-forge-encampment-1777",
+    "slug": "valley-forge-encampment-1777",
+    "mmdd": "12-19",
+    "year": 1777,
+    "solar_year": 1777,
+    "display_date": "1777년 12월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "밸리포지의 겨울 — 대륙군이 얼어붙은 언덕에 진을 치다",
+    "one_liner": "1777년 12월 19일, 조지 워싱턴의 대륙군이 펜실베이니아 밸리포지에서 겨울 숙영을 시작했고, 춥고 젖은 날씨 속에 1,700~2,000명이 목숨을 잃었습니다.",
+    "location": {
+      "name": "미국 펜실베이니아주 밸리포지",
+      "country": "미국",
+      "lat": 40.0969,
+      "lng": -75.4389
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "혹한의 겨울",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1777년 12월 19일 밸리포지의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
+      "raw_text": "During the encampment at Valley Forge, an estimated 1,700 to 2,000 soldiers died from disease, possibly exacerbated by malnutrition and cold, wet weather.",
+      "hanja_seal": "雪",
+      "source_name": "Wikipedia — Valley Forge",
+      "source_url": "https://en.wikipedia.org/wiki/Valley_Forge"
+    },
+    "editorial": {
+      "summary": "1777년 12월 19일, 조지 워싱턴이 이끄는 대륙군이 필라델피아를 지키던 영국군을 눈앞에 두고 펜실베이니아 밸리포지에서 겨울 숙영을 시작했다. 군수품이 떨어지고 추위와 젖은 날씨가 이어지며, 질병과 영양실조로 1,700~2,000명의 병사가 목숨을 잃은 것으로 추정된다. 이 겨울 동안 대륙군은 재훈련과 재조직을 거쳐 전열을 정비했다.",
+      "weather_context": "1777년 12월 19일, 밸리포지의 혹한과 젖은 날씨 속에서 대륙군이 오두막을 짓고 겨울을 버텼다.",
+      "significance": "미국 독립전쟁의 최악의 겨울로 기억되며, 이곳의 정비가 이듬해 프랑스 동맹과 전세 회복의 발판이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Valley Forge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Valley_Forge"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "american-revolution",
+      "valley-forge",
+      "1777",
+      "winter",
+      "continental-army"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1777년 12월 19일, 밸리포지의 혹한과 젖은 날씨 속에 대륙군이 겨울 숙영을 시작해 1,700~2,000명이 목숨을 잃었다."
+  },
+  {
+    "id": "world-penlee-lifeboat-disaster-1981",
+    "slug": "penlee-lifeboat-disaster-1981",
+    "mmdd": "12-19",
+    "year": 1981,
+    "solar_year": 1981,
+    "display_date": "1981년 12월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "펜리 구명정 참사 — 허리케인급 폭풍 속으로 들어간 8명",
+    "one_liner": "1981년 12월 19일 저녁, 콘월 마운츠베이의 폭풍 속에서 구명정 솔로몬 브라운호가 난파선을 구조하러 나섰다가 16명이 모두 숨졌습니다.",
+    "location": {
+      "name": "영국 콘월주 마운츠베이",
+      "country": "영국",
+      "lat": 50.08,
+      "lng": -5.48
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 5.0,
+      "temp_min_c": -0.5,
+      "temp_max_c": 8.6,
+      "precip_mm": 7.4,
+      "wind_kmh_max": 64.8,
+      "station_distance_km": 9.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0800&longitude=-5.4800&start_date=1981-12-19&end_date=1981-12-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1981년 12월 19일 저녁, 영국 콘월 마운츠베이에서 화물선 유니언 스타호가 엔진 고장으로 좌초 위기에 몰렸다. 펜리 구명정소의 자원봉사 대원 8명이 구명정 솔로몬 브라운호로 출동했지만, 당시 날씨는 보퍼트 12등급의 허리케인급 바람과 거대한 파도였다. 구명정은 난파선에 접근하던 중 뒤집혀 대원 8명이 모두 숨졌고, 유니언 스타호의 선원·승객 8명도 목숨을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 콘월주 마운츠베이 격자는 비(WMO 61)에 최저 -0.5°C·최고 8.6°C(일평균 5.0°C)였고, 강수량 7.4mm, 최대 풍속 64.8km/h였습니다. 1981년 12월 19일 저녁, 콘월 마운츠베이에 보퍼트 12등급의 폭풍이 몰아치는 가운데 구명정이 검은 파도 속으로 사라졌다.",
+      "significance": "영국 해안 구조대 역사상 가장 상징적인 희생으로, 이후 해난 구조와 선박 안전 규정이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Penlee lifeboat disaster (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "rescue",
+      "storm",
+      "cornwall",
+      "1981",
+      "lifeboat"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Penlee_lifeboat_memorial.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Penlee_lifeboat_memorial.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Penlee_lifeboat_memorial.jpg",
+      "title": "File:Penlee lifeboat memorial.jpg",
+      "dateLabel": "2010-11-22 (확정)",
+      "credit": "Geof Sheppard / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "펜리 구명정소의 솔로몬 브라운호 승무원을 기리는 기념비 — 콘월",
+      "verified": true
+    },
+    "whyThisDaySky": "1981년 12월 19일 저녁, 보퍼트 12등급 폭풍이 몰아친 콘월 마운츠베이의 검은 바다로 구명정이 구조에 나섰다가 16명이 모두 숨졌다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-gaia-launch-2013",
+    "slug": "gaia-launch-2013",
+    "mmdd": "12-19",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 12월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "가이아 우주망원경 발사 — 은하수 10억 천체의 지도를 그리다",
+    "one_liner": "2013년 12월 19일, ESA의 가이아 우주망원경이 프랑스령 기니 쿠루에서 발사되어 약 10억 천체의 3차원 지도 제작을 시작했습니다.",
+    "location": {
+      "name": "프랑스령 기니 쿠루 우주센터",
+      "country": "프랑스령 기니",
+      "lat": 5.236,
+      "lng": -52.768
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.8,
+      "temp_min_c": 24.6,
+      "temp_max_c": 27.2,
+      "precip_mm": 0.6,
+      "wind_kmh_max": 22.2,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.2360&longitude=-52.7680&start_date=2013-12-19&end_date=2013-12-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 12월 19일 오전 9시 12분(UTC), ESA의 가이아 우주망원경이 프랑스령 기니 쿠루에서 소유즈 ST-B 로켓으로 발사됐다. 가이아는 별의 위치와 거리·운동을 측정하는 측성(astrometry) 임무로, 약 10억 개 천체의 가장 정밀한 3차원 지도를 만드는 것을 목표로 했다. 망원경은 태양-지구 L2 주변 궤도에서 2025년 3월까지 운영됐다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스령 기니 쿠루 우주센터 격자는 이슬비(WMO 51)에 최저 24.6°C·최고 27.2°C(일평균 25.8°C)였고, 강수량 0.6mm, 최대 풍속 22.2km/h였습니다. 2013년 12월 19일, 적도 아래 쿠루의 이른 아침 하늘로 가이아 우주망원경이 올라 은하수의 별들을 재기 시작했다.",
+      "significance": "은하수의 3차원 지도 제작을 통해 별의 거리와 은하 구조 연구의 기준을 바꾼 ESA의 대형 측성 임무다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gaia (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "gaia",
+      "esa",
+      "2013",
+      "astronomy",
+      "kourou"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/VST_Snaps_Gaia_en_Route_to_a_Billion_Stars.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/VST_Snaps_Gaia_en_Route_to_a_Billion_Stars.jpg/1280px-VST_Snaps_Gaia_en_Route_to_a_Billion_Stars.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:VST_Snaps_Gaia_en_Route_to_a_Billion_Stars.jpg",
+      "title": "File:VST Snaps Gaia en Route to a Billion Stars.jpg",
+      "dateLabel": "2014-02-17 (확정)",
+      "credit": "ESO / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "2014년 2월 지구에서 관측된 가이아 우주망원경(화살표) — ESO VST",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 12월 19일, 쿠루의 이른 아침 하늘로 올라간 가이아 우주망원경이 약 10억 천체의 3차원 지도를 그리기 시작했다.",
+    "time_of_day": "morning"
+  }
+]

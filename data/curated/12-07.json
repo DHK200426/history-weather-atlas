@@ -1,0 +1,224 @@
+[
+  {
+    "id": "world-great-storm-of-1703",
+    "slug": "great-storm-of-1703",
+    "mmdd": "12-07",
+    "year": 1703,
+    "solar_year": 1703,
+    "display_date": "1703년 12월 7일 (율리우스력 11월 26일)",
+    "calendar_type": "julian",
+    "calendar_note": "잉글랜드가 1752년까지 율리우스력을 쓰던 시기로, 원기록 1703년 11월 26일(율리우스력)을 그레고리력으로 환산하면 1703년 12월 7일입니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1703년 대폭풍 — 런던의 굴뚝 2,000개가 무너진 밤",
+    "one_liner": "1703년 12월 7일(율리우스력 11월 26일), 영국 남부를 휩쓴 대폭풍이 런던의 굴뚝 2,000개를 무너뜨리고 해협의 배들을 침몰시켰습니다.",
+    "location": {
+      "name": "잉글랜드 런던·영국 남부 해안",
+      "country": "잉글랜드 왕국",
+      "lat": 51.5,
+      "lng": -0.12
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "대폭풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1703년 12월 7일(율리우스력 11월 26일) 영국 남부의 폭풍 기록은 계측 수치가 아니라 동시대 서술과 재구성으로만 전함",
+      "raw_text": "High winds caused 2,000 chimney stacks to collapse in London and damaged the New Forest, which lost 4,000 oaks. Ships were blown hundreds of miles off-course, and over 1,000 seamen died on the Goodwin Sands alone.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Great storm of 1703",
+      "source_url": "https://en.wikipedia.org/wiki/Great_storm_of_1703"
+    },
+    "editorial": {
+      "summary": "1703년 12월 7일(율리우스력 11월 26일), 대서양에서 발달한 온대 저기압이 웨일스 남부와 잉글랜드 중·남부를 강타했다. 런던에서는 굴뚝 2,000개가 무너졌고 뉴포리스트의 참나무 4,000그루가 쓰러졌다. 플리머스 앞바다의 첫 에디스톤 등대도 붕괴해 6명이 숨졌고, 굿윈 샌즈에서는 선원 1,000명 넘게 목숨을 잃었다. 현대 연구는 시속 177km에 이르는 돌풍을 재구성했다.",
+      "weather_context": "1703년 12월 7일(율리우스력 11월 26일), 영국 남부를 덮친 대폭풍이 런던의 굴뚝 2,000개를 무너뜨리고 해협의 함선들을 침몰시켰다.",
+      "significance": "영국 역사상 가장 강력한 폭풍 중 하나로 꼽히며, 대서양-북해의 겨울 폭풍 연구의 고전 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great storm of 1703 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_storm_of_1703"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "storm",
+      "england",
+      "1703",
+      "london",
+      "wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1703년 12월 7일, 영국 남부를 덮친 대폭풍이 런던의 굴뚝 2,000개를 무너뜨리고 굿윈 샌즈에서 선원 1,000명 넘게를 삼켰다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-attack-on-pearl-harbor-1941",
+    "slug": "attack-on-pearl-harbor-1941",
+    "mmdd": "12-07",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 12월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "진주만 공습 — 1941년 12월 7일 일요일 아침의 기습",
+    "one_liner": "1941년 12월 7일 일요일 아침, 일본 해군 항공대가 하와이 진주만의 미국 태평양 함대를 기습 공격했습니다.",
+    "location": {
+      "name": "미국 하와이 진주만",
+      "country": "미국",
+      "lat": 21.365,
+      "lng": -157.95
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.7,
+      "temp_min_c": 22.7,
+      "temp_max_c": 25.7,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 29.1,
+      "station_distance_km": 7.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.3650&longitude=-157.9500&start_date=1941-12-07&end_date=1941-12-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 12월 7일 일요일 아침, 일본 제국 해군의 항공대가 하와이 오아후섬의 진주만을 기습 공격했다. 미국 태평양 함대와 육군·해병 항공대가 큰 타격을 입었고, 미국은 이튿날 일본에 선전포고하며 제2차 세계대전에 참전했다. 루스벨트 대통령은 이날을 '치욕스러운 날'로 기억될 것이라고 말했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 하와이 진주만 격자는 이슬비(WMO 51)에 최저 22.7°C·최고 25.7°C(일평균 23.7°C)였고, 강수량 0.1mm, 최대 풍속 29.1km/h였습니다. 1941년 12월 7일 일요일 아침, 하와이의 맑은 하늘 아래에서 일본 함재기가 진주만에 내려앉았다.",
+      "significance": "미국의 제2차 세계대전 참전을 결정지은 기습 공격으로, 태평양 전쟁의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Attack on Pearl Harbor (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world-war-ii",
+      "pearl-harbor",
+      "1941",
+      "hawaii",
+      "attack"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_USS_Arizona_%28BB-39%29_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/The_USS_Arizona_%28BB-39%29_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg/1280px-The_USS_Arizona_%28BB-39%29_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg",
+      "title": "File:The USS Arizona (BB-39) burning after the Japanese attack on Pearl Harbor - NARA 195617 - Edit.jpg",
+      "dateLabel": "1941-12-07 (확정)",
+      "credit": "Photographer: Unknown Unknown Retouched by: Mmxx / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1941년 12월 7일 진주만 공습으로 불타는 미 해군 전함 USS 애리조나",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 12월 7일 일요일 아침, 하와이 진주만의 하늘 아래에서 일본 함재기가 내려앉아 미국의 태평양 함대를 기습했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 07:48 (현지 시간)"
+  },
+  {
+    "id": "world-apollo-17-launch-1972",
+    "slug": "apollo-17-launch-1972",
+    "mmdd": "12-07",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 12월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 17호, 한밤중에 떠나다 — 아폴로의 마지막 달 임무",
+    "one_liner": "1972년 12월 7일 새벽 0시 33분(현지 시간), 새턴 V 로켓이 케네디 우주센터의 밤하늘을 갈라 아폴로 17호를 달로 보냈습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터 LC-39A",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.6,
+      "temp_min_c": 20.4,
+      "temp_max_c": 24.4,
+      "precip_mm": 1.0,
+      "wind_kmh_max": 19.6,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1972-12-07&end_date=1972-12-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 12월 7일 새벽 0시 33분(미국 동부 시간), 새턴 V 로켓 SA-512가 케네디 우주센터 LC-39A에서 아폴로 17호를 발사했다. 유진 서넌 선장, 로널드 에번스, 해리슨 슈미트가 탑승한 이 임무는 아폴로 프로그램의 마지막 유인 달 착륙 임무였다. 밤하늘을 가르는 거대한 불기둥은 아폴로 시대의 막을 내리는 장면이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 LC-39A 격자는 이슬비(WMO 51)에 최저 20.4°C·최고 24.4°C(일평균 22.6°C)였고, 강수량 1.0mm, 최대 풍속 19.6km/h였습니다. 1972년 12월 7일 새벽 0시 33분, 케네디 우주센터의 어두운 하늘을 새턴 V의 화염이 갈랐다.",
+      "significance": "인류가 달 표면에 선 마지막 아폴로 임무의 출발로, 토성 V 로켓의 야간 발사로 기억된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 17 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_17"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "apollo",
+      "space",
+      "1972",
+      "saturn-v",
+      "night-launch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Apollo_17_Night_Launch_-_GPN-2000-001150.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Apollo_17_Night_Launch_-_GPN-2000-001150.jpg/1280px-Apollo_17_Night_Launch_-_GPN-2000-001150.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Apollo_17_Night_Launch_-_GPN-2000-001150.jpg",
+      "title": "File:Apollo 17 Night Launch - GPN-2000-001150.jpg",
+      "dateLabel": "1972-12-07 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 12월 7일 케네디 우주센터에서 밤하늘을 가르며 발사되는 아폴로 17호",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 12월 7일 새벽, 케네디 우주센터의 어두운 하늘을 새턴 V의 화염이 갈라 아폴로 17호가 달로 향했다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 00:33 (현지 시간)"
+  }
+]

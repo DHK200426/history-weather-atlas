@@ -1,0 +1,225 @@
+[
+  {
+    "id": "world-evelyn-frozen-thames-1662",
+    "slug": "evelyn-frozen-thames-1662",
+    "mmdd": "12-01",
+    "year": 1662,
+    "solar_year": 1662,
+    "display_date": "1662년 12월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존 에벌린의 일기 — 얼어붙은 세인트제임스 공원 호수",
+    "one_liner": "1662년 12월 1일, 런던의 일기 작가 존 에벌린이 세인트제임스 공원의 얼어붙은 호수에서 스케이트를 타는 사람들을 기록했습니다.",
+    "location": {
+      "name": "영국 런던 세인트제임스 공원",
+      "country": "잉글랜드 왕국",
+      "lat": 51.5025,
+      "lng": -0.1339
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "cold",
+      "label": "얼어붙은 호수",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1662년 12월 1일 런던의 기상 기록은 계측 수치가 아니라 같은 시대 일기 서술로만 전함",
+      "raw_text": "Diarist John Evelyn records skating on the frozen lake in St James's Park, London, watched by Charles II and Queen Catherine.",
+      "hanja_seal": "冰",
+      "source_name": "Wikipedia — December 1 (Julian Humphreys, 'Milestones' 인용)",
+      "source_url": "https://en.wikipedia.org/wiki/December_1"
+    },
+    "editorial": {
+      "summary": "1662년 12월 1일, 일기 작가 존 에벌린은 런던 세인트제임스 공원의 얼어붙은 호수에서 사람들이 스케이트를 타는 모습을 일기에 남겼다. 기록에 따르면 찰스 2세와 캐서린 왕비도 그 장면을 지켜보았다. 에벌린의 일기는 17세기 런던의 겨울 추위와 궁정 생활을 전하는 대표적인 동시대 기록이다.",
+      "weather_context": "1662년 12월 1일, 런던의 공원 호수가 얼음으로 덮일 만큼 추위가 매섭던 날 에벌린은 얼음 위 스케이트 장면을 일기에 적었다.",
+      "significance": "17세기 런던의 혹독한 겨울을 보여 주는 동시대 일기 기록으로, 오늘날까지 런던의 기후사 자료로 읽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — December 1",
+          "url": "https://en.wikipedia.org/wiki/December_1"
+        },
+        {
+          "title": "Wikipedia — John Evelyn (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/John_Evelyn"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "london",
+      "1662",
+      "frost",
+      "diary",
+      "stuart"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1662년 12월 1일, 런던 세인트제임스 공원의 호수가 얼 만큼 추위가 매섭던 날, 존 에벌린이 얼음 위의 스케이트 장면을 일기에 남겼다."
+  },
+  {
+    "id": "world-controlled-impact-demonstration-1984",
+    "slug": "controlled-impact-demonstration-1984",
+    "mmdd": "12-01",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 12월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사막의 충돌 실험 — NASA가 보잉 720을 일부러 떨어뜨리다",
+    "one_liner": "1984년 12월 1일, NASA와 FAA는 원격 조종으로 보잉 720을 모하비 사막에 추락시켜 여객기 생존성을 시험했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 에드워즈 공군기지 로저스 드라이레이크",
+      "country": "미국",
+      "lat": 34.8869,
+      "lng": -117.82
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.7,
+      "temp_min_c": 2.1,
+      "temp_max_c": 13.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8869&longitude=-117.8200&start_date=1984-12-01&end_date=1984-12-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 12월 1일, NASA와 FAA가 공동으로 추진한 '통제 충돌 시연'(CID)에서 무인으로 조종된 보잉 720이 캘리포니아 에드워즈 공군기지의 로저스 드라이레이크에 일부러 추락했다. 4년 넘게 준비한 시험이었고, 충돌 뒤 커다란 화염이 일어나 진화에 한 시간 넘게 걸렸다. FAA는 승객의 약 4분의 1이 생존했을 것으로 결론 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 에드워즈 공군기지 로저스 드라이레이크 격자는 흐림(WMO 3)에 최저 2.1°C·최고 13.0°C(일평균 7.7°C)였고, 강수량 0.0mm, 최대 풍속 9.8km/h였습니다. 1984년 12월 1일, 모하비 사막의 맑은 하늘 아래로 보잉 720이 스스로 머리를 숙이며 내려앉았고, 충돌 지점에서 거대한 불덩이가 솟았다.",
+      "significance": "여객기 추락 생존성과 난연 연료를 시험한 대규모 실험으로, 이후 기내 안전 규정 개선의 자료가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Controlled Impact Demonstration (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Controlled_Impact_Demonstration"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "nasa",
+      "crash-test",
+      "1984",
+      "faa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Boeing_720_Controlled_Impact_Demonstration.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Boeing_720_Controlled_Impact_Demonstration.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Boeing_720_Controlled_Impact_Demonstration.jpg",
+      "title": "File:Boeing 720 Controlled Impact Demonstration.jpg",
+      "dateLabel": "1984-12-01 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1984년 12월 1일 캘리포니아 에드워즈 공군기지에서 통제 충돌 시험으로 추락하는 보잉 720 — 충돌 직후 거대한 화염이 일었다",
+      "verified": true
+    },
+    "whyThisDaySky": "1984년 12월 1일, 모하비 사막의 하늘 아래에서 NASA가 일부러 추락시킨 보잉 720이 큰 불덩이와 검은 연기를 남겼다."
+  },
+  {
+    "id": "world-arecibo-telescope-collapse-2020",
+    "slug": "arecibo-telescope-collapse-2020",
+    "mmdd": "12-01",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 12월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아레시보 망원경의 붕괴 — 57년을 지켜온 305m 접시가 내려앉다",
+    "one_liner": "2020년 12월 1일 오전 7시 55분, 푸에르토리코 아레시보의 305m 전파망원경이 케이블이 끊기며 접시 안으로 무너져 내렸습니다.",
+    "location": {
+      "name": "푸에르토리코 아레시보 천문대",
+      "country": "푸에르토리코(미국)",
+      "lat": 18.3442,
+      "lng": -66.7528
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.4,
+      "temp_min_c": 20.6,
+      "temp_max_c": 25.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.3442&longitude=-66.7528&start_date=2020-12-01&end_date=2020-12-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 12월 1일 오전 7시 55분(현지 시간), 푸에르토리코 아레시보 천문대의 305m 전파망원경에서 지지 케이블이 끊기며 수신기 구조물과 돔이 접시 안으로 떨어졌다. 1963년 완공된 이 망원경은 53년 동안 세계 최대 단일 구경 망원경이었다. 2017년 허리케인 마리아와 2019~2020년 지진으로 손상됐고, 같은 해 11월 해체가 발표된 뒤 붕괴했다.",
+      "weather_context": "ERA5 재분석에서 이날 푸에르토리코 아레시보 천문대 격자는 흐림(WMO 3)에 최저 20.6°C·최고 25.8°C(일평균 22.4°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다. 2020년 12월 1일 아침, 푸에르토리코의 하늘 높이 150m에 매달려 있던 수신기가 끊어진 케이블과 함께 305m 접시로 떨어졌다.",
+      "significance": "전파천문학과 외계문명 탐색의 상징이던 거대 망원경의 소멸로, 세계 천문학계가 큰 손실로 기록한 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Arecibo Telescope (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "radio-telescope",
+      "arecibo",
+      "puerto-rico",
+      "2020",
+      "collapse"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Arecibo_Radio_Telescope_near_Arecibo%2C_Puerto_Rico%2C_USA%2C_2012.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Arecibo_Radio_Telescope_near_Arecibo%2C_Puerto_Rico%2C_USA%2C_2012.jpg/1280px-Arecibo_Radio_Telescope_near_Arecibo%2C_Puerto_Rico%2C_USA%2C_2012.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Arecibo_Radio_Telescope_near_Arecibo,_Puerto_Rico,_USA,_2012.jpg",
+      "title": "File:Arecibo Radio Telescope near Arecibo, Puerto Rico, USA, 2012.jpg",
+      "dateLabel": "2012-12-07 (확정)",
+      "credit": "RealtimeAI / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2012년 촬영한 푸에르토리코 아레시보의 305m 전파망원경 — 2020년 12월 1일 붕괴 전 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 12월 1일 아침, 푸에르토리코 계곡 위 하늘에 매달려 있던 아레시보의 수신기가 끊어진 케이블과 함께 305m 접시로 무너져 내렸다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 07:55 (현지 시간)"
+  }
+]

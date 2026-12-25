@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-kiddy-car-airlift-1950",
+    "slug": "kiddy-car-airlift-1950",
+    "mmdd": "12-20",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 12월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "유모차 공수작전 — 김포의 하늘에서 제주로 아이들을 실어 날라",
+    "one_liner": "1950년 12월 20일, 미 공군 군목 러셀 블레이즈델이 김포비행장에서 고아 964명과 보육원 직원 80명을 수송기 16대로 제주도로 옮겼습니다.",
+    "location": {
+      "name": "경기도 김포비행장 (현 김포국제공항)",
+      "country": "대한민국",
+      "lat": 37.56,
+      "lng": 126.79
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 0.5,
+      "temp_min_c": -3.8,
+      "temp_max_c": 4.6,
+      "precip_mm": 14.1,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5600&longitude=126.7900&start_date=1950-12-20&end_date=1950-12-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 12월 20일, 중국인민지원군의 공세로 서울이 위협받자 미 공군 군목 러셀 블레이즈델 중령과 상사 메를 스트랭이 서울 지역 고아 964명과 보육원 직원 80명을 김포비행장으로 옮겼다. 해병대 트럭을 동원해 모은 아이들은 C-54 수송기 16대에 나눠 실려 제주도로 대피했다. 이 작전은 '유모차 공수작전'(Kiddy Car Airlift)으로 알려졌다.",
+      "weather_context": "ERA5 재분석에서 이날 경기도 김포비행장 격자는 눈(WMO 73)에 최저 -3.8°C·최고 4.6°C(일평균 0.5°C)였고, 강수량 14.1mm, 최대 풍속 10.7km/h였습니다. 1950년 12월 20일, 겨울 하늘 아래 김포비행장에서 C-54 수송기 16대가 아이들을 태우고 제주로 날아올랐다.",
+      "significance": "한국전쟁 중 보육원 아이들을 대피시킨 인도적 공수 작전으로, 이후 영화 《전송가》의 소재이기도 하다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Russell L. Blaisdell (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Russell_L._Blaisdell"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "korean-war",
+      "kiddy-car",
+      "1950",
+      "airlift",
+      "orphans"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/LCOL_Blaisdell_and_COL_Hess_visit_orphans_on_Jejudo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/LCOL_Blaisdell_and_COL_Hess_visit_orphans_on_Jejudo.jpg/1280px-LCOL_Blaisdell_and_COL_Hess_visit_orphans_on_Jejudo.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LCOL_Blaisdell_and_COL_Hess_visit_orphans_on_Jejudo.jpg",
+      "title": "File:LCOL Blaisdell and COL Hess visit orphans on Jejudo.jpg",
+      "dateLabel": "1950",
+      "credit": "U.S. Air Force / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1950년 제주도에서 고아들과 만난 블레이즈델 중령과 딘 헤스 대령",
+      "verified": true
+    },
+    "whyThisDaySky": "1950년 12월 20일, 겨울 하늘 아래 김포비행장에서 수송기 16대가 고아 964명을 태우고 제주로 날아올랐다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-boeing-707-first-flight-1957",
+    "slug": "boeing-707-first-flight-1957",
+    "mmdd": "12-20",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 12월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보잉 707 첫 비행 — 제트 여객 시대의 문을 열다",
+    "one_liner": "1957년 12월 20일, 보잉 707-120 초도 생산형이 워싱턴주에서 첫 비행에 성공해 제트 여객기의 시대를 열었습니다.",
+    "location": {
+      "name": "미국 워싱턴주 렌턴 (보잉 공장)",
+      "country": "미국",
+      "lat": 47.5,
+      "lng": -122.22
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 5.8,
+      "temp_min_c": 4.4,
+      "temp_max_c": 7.4,
+      "precip_mm": 15.6,
+      "wind_kmh_max": 22.7,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5000&longitude=-122.2200&start_date=1957-12-20&end_date=1957-12-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 12월 20일, 보잉 707-120 초도 생산형이 첫 비행을 마쳤다. 1958년 9월 18일 FAA 인증을 받았고, 팬암과 아메리칸 항공이 발주해 제트 여객 여행의 대중화를 이끌었다. 조종사 조지프 존 '팀' 팀치신 등이 시험 비행을 맡았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 렌턴 격자는 비(WMO 61)에 최저 4.4°C·최고 7.4°C(일평균 5.8°C)였고, 강수량 15.6mm, 최대 풍속 22.7km/h였습니다. 1957년 12월 20일, 비 내리는 워싱턴주 렌턴의 겨울 하늘을 보잉 707-120이 처음 날아 대륙 간 제트 여객 시대를 예고했다.",
+      "significance": "첫 성공적인 미국 제트 여객기로, 장거리 비행 시간을 크게 줄이고 현대 항공 산업을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boeing 707 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boeing_707"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "boeing-707",
+      "aviation",
+      "1957",
+      "jet",
+      "first-flight"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1957년 12월 20일, 렌턴의 겨울 하늘을 보잉 707-120이 처음 날아 장거리 제트 여객 시대를 열었다."
+  },
+  {
+    "id": "world-koza-riot-1970",
+    "slug": "koza-riot-1970",
+    "mmdd": "12-20",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 12월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "코자 소요 — 오키나와의 밤, 미군정 25년에 대한 분노",
+    "one_liner": "1970년 12월 20일 밤부터 이튿날 새벽까지, 오키나와 코자에서 약 5,000명의 주민이 미군 헌병과 충돌하며 차량 80대를 불태웠습니다.",
+    "location": {
+      "name": "일본 오키나와현 코자 (현 오키나와시)",
+      "country": "일본(미군 통치)",
+      "lat": 26.33,
+      "lng": 127.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.7,
+      "temp_min_c": 18.9,
+      "temp_max_c": 20.2,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 31.0,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=26.3300&longitude=127.8000&start_date=1970-12-20&end_date=1970-12-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 12월 20일 밤부터 이튿날 새벽까지, 오키나와 코자에서 미군의 음주운전 사고를 계기로 약 5,000명의 주민이 약 700명의 미군 헌병과 충돌했다. 사고는 25년 미군 통치에 쌓인 불만에 불을 붙였다. 이 소요로 미군 60명과 오키나와 주민 27명이 다쳤고 차량 80대가 불탔으며, 미군 헌병은 최루탄을 썼다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 오키나와현 코자 격자는 이슬비(WMO 51)에 최저 18.9°C·최고 20.2°C(일평균 19.7°C)였고, 강수량 2.5mm, 최대 풍속 31.0km/h였습니다. 1970년 12월 20일 밤, 오키나와 코자의 거리가 미군정에 쌓인 분노로 들끓으며 이튿날 새벽까지 번졌다.",
+      "significance": "오키나와 미군 기지 문제와 미군 통치에 대한 민중 저항을 상징하는 사건으로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Koza riot (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Koza_riot"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "okinawa",
+      "1970",
+      "protest",
+      "us-military",
+      "koza"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Koza_Riot_3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Koza_Riot_3.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Koza_Riot_3.jpg",
+      "title": "File:Koza Riot 3.jpg",
+      "dateLabel": "1970-12-20 (확정)",
+      "credit": "Larry Gray, United States Government military member / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1970년 12월 20일 오키나와 코자에서 불탄 차량 옆을 지나는 미군 병사",
+      "verified": true
+    },
+    "whyThisDaySky": "1970년 12월 20일 밤, 오키나와 코자의 거리가 미군정 25년에 쌓인 분노로 들끓으며 이튿날 새벽까지 불태워졌다.",
+    "time_of_day": "night"
+  }
+]
