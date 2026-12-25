@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-elizabeth-coronation-1953",
+    "slug": "elizabeth-coronation-1953",
+    "mmdd": "06-02",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 6월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엘리자베스 2세 대관식 — 웨스트민스터의 6월",
+    "one_liner": "1953년 6월 2일, 런던 웨스트민스터 사원에서 엘리자베스 2세의 대관식이 열려 영국 대관식이 처음으로 생중계됐습니다.",
+    "location": {
+      "name": "영국 런던 웨스트민스터 사원",
+      "country": "영국",
+      "lat": 51.4993,
+      "lng": -0.1273
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 8.9,
+      "temp_min_c": 6.9,
+      "temp_max_c": 11.8,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 30.4,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4993&longitude=-0.1273&start_date=1953-06-02&end_date=1953-06-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 6월 2일, 엘리자베스 2세의 대관식이 런던 웨스트민스터 사원에서 열렸다. 아버지 조지 6세가 서거하고 1년여 만이었다. 이 대관식은 영국 대관식으로는 처음으로 텔레비전으로 생중계돼 수백만 명이 집에서 지켜봤고, 행렬은 런던 거리를 가로질렀다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 웨스트민스터 사원 격자는 비(WMO 61)에 최저 6.9°C·최고 11.8°C(일평균 8.9°C)였고, 강수량 3.3mm, 최대 풍속 30.4km/h였습니다. 1953년 6월 2일, 웨스트민스터 사원으로 향하는 대관식 행렬이 런던의 하늘 아래 이어지며 화면에 담겼다.",
+      "significance": "영국 대관식이 처음으로 텔레비전에 생중계돼, 엘리자베스 2세의 70년 재위가 대중 앞에 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Coronation of Elizabeth II (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Coronation_of_Elizabeth_II"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "uk",
+      "1953",
+      "coronation",
+      "elizabeth-ii",
+      "london"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Coronation_of_Queen_Elizabeth_II_4.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Coronation_of_Queen_Elizabeth_II_4.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Coronation_of_Queen_Elizabeth_II_4.jpg",
+      "title": "File:Coronation of Queen Elizabeth II 4.jpg",
+      "dateLabel": "1953년 6월 (확정)",
+      "credit": "UK government / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1953년 6월 2일 대관식 뒤 버킹엄 궁전 발코니에 선 엘리자베스 2세와 영국 왕실 가족",
+      "verified": true
+    },
+    "whyThisDaySky": "1953년 6월 2일, 런던의 하늘 아래에서 엘리자베스 2세의 대관식이 처음으로 생중계됐다."
+  },
+  {
+    "id": "world-surveyor-1-1966",
+    "slug": "surveyor-1-1966",
+    "mmdd": "06-02",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 6월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "서베이어 1호 — 달의 폭풍의 대양에 내려앉다",
+    "one_liner": "1966년 6월 2일, 미국의 무인 달 착륙선 서베이어 1호가 달 표면의 폭풍의 대양에 연착륙했습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴 (발사장)",
+      "country": "미국",
+      "lat": 28.4667,
+      "lng": -80.5333
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.5,
+      "temp_min_c": 22.3,
+      "temp_max_c": 24.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.0,
+      "station_distance_km": 6.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4667&longitude=-80.5333&start_date=1966-06-02&end_date=1966-06-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "서베이어 1호는 1966년 5월 30일 케이프커내버럴에서 발사돼 6월 2일 달의 폭풍의 대양에 연착륙했다. 소련 루나 9호에 이어 세계에서 두 번째, 미국으로서는 첫 무인 달 연착륙이었다. 서베이어 1호는 달 표면 사진과 흙의 지지력 자료를 보내 유인 아폴로 착륙 계획의 토대가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 22.3°C·최고 24.8°C(일평균 23.5°C)였고, 강수량 0.0mm, 최대 풍속 28.0km/h였습니다. 1966년 6월 2일, 플로리다의 하늘을 떠난 지 사흘 만에 서베이어 1호가 달 표면에 내려앉았다.",
+      "significance": "미국 첫 무인 달 연착륙으로, 아폴로 유인 착륙을 앞둔 달 표면 조사의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Surveyor 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Surveyor_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "nasa",
+      "1966",
+      "moon",
+      "surveyor",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Surveyor_1_-_America%E2%80%99s_first_soft_lunar_landing_%28LROC13_-_surv_thumb%29.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Surveyor_1_-_America%E2%80%99s_first_soft_lunar_landing_%28LROC13_-_surv_thumb%29.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Surveyor_1_-_America%E2%80%99s_first_soft_lunar_landing_(LROC13_-_surv_thumb).png",
+      "title": "File:Surveyor 1 - America’s first soft lunar landing (LROC13 - surv thumb).png",
+      "dateLabel": "2009-09-30 (확정)",
+      "credit": "NASA/GSFC/Arizona State University / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "달의 폭풍의 대양에 내려앉은 서베이어 1호 — 2009년 달정찰궤도선(LRO)이 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 6월 2일, 플로리다 발사장의 하늘을 떠난 서베이어 1호가 달 표면에 무사히 내려앉았다."
+  },
+  {
+    "id": "world-lower-ohio-outbreak-1990",
+    "slug": "lower-ohio-outbreak-1990",
+    "mmdd": "06-02",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 6월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1990년 오하이오강 하류 대발생 — 이틀에 65개 회오리",
+    "one_liner": "1990년 6월 2~3일, 미국 일리노이·인디애나·오하이오·켄터키 일대에서 토네이도 65개가 잇따라 발생했습니다.",
+    "location": {
+      "name": "미국 인디애나주 남부",
+      "country": "미국",
+      "lat": 38.5,
+      "lng": -86.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.4,
+      "temp_min_c": 20.1,
+      "temp_max_c": 27.1,
+      "precip_mm": 13.7,
+      "wind_kmh_max": 23.8,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5000&longitude=-86.5000&start_date=1990-06-02&end_date=1990-06-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 6월 2~3일, 노스다코타 동부의 이례적으로 강한 저기압이 끌어온 한랭전선이 미시시피 계곡을 가로지르며 강력한 토네이도 대발생을 일으켰다. 이틀 동안 토네이도 65개가 발생했고 그중 7개가 F4였다. 인디애나주에서는 하루에 토네이도 37개가 발생해 1974년 슈퍼 아웃브레이크의 단일일 기록 21개를 넘어섰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 인디애나주 남부 격자는 비(WMO 63)에 최저 20.1°C·최고 27.1°C(일평균 22.4°C)였고, 강수량 13.7mm, 최대 풍속 23.8km/h였습니다. 1990년 6월 2일, 차가운 전선 앞으로 불안정한 공기가 쌓이며 오하이오강 하류의 하늘이 뒤집혔다.",
+      "significance": "인디애나의 단일일 토네이도 기록을 갈아치운 대발생으로, 중서부 봄철 악천후의 규모를 다시 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — June 1990 Lower Ohio Valley tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/June_1990_Lower_Ohio_Valley_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1990",
+      "indiana",
+      "outbreak",
+      "severe-weather"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Petersburg_IN_1990_aftermath.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Petersburg_IN_1990_aftermath.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Petersburg_IN_1990_aftermath.png",
+      "title": "File:Petersburg IN 1990 aftermath.png",
+      "dateLabel": "1990년 6월 (확정)",
+      "credit": "Don Miley / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1990년 6월 토네이도로 크게 부서진 인디애나주 피터스버그의 주택들 (돈 마일리 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1990년 6월 2일, 강한 저기압이 부른 거대한 뇌우가 오하이오강 하류에 회오리 65개를 쏟았다."
+  }
+]

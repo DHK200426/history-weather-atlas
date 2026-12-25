@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-scapa-flow-1919",
+    "slug": "scapa-flow-1919",
+    "mmdd": "06-21",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 6월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스카파플로 자침 — 정박 중이던 독일 함대를 스스로 가라앉히다",
+    "one_liner": "1919년 6월 21일, 영국 스코틀랜드 스카파플로에 억류돼 있던 독일 제국 해군 함대가 스스로 배를 가라앉혔습니다.",
+    "location": {
+      "name": "영국 스코틀랜드 오크니 제도 스카파플로",
+      "country": "영국",
+      "lat": 58.89,
+      "lng": -3.18
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 9.9,
+      "temp_min_c": 6.9,
+      "temp_max_c": 12.9,
+      "precip_mm": 1.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=58.8900&longitude=356.8200&time_start=1919-06-21T00:00:00Z&time_end=1919-06-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 6월 21일, 제1차 세계대전 종전 뒤 영국 스코틀랜드 스카파플로에 억류돼 있던 독일 제국 해군 주력 함대의 수병들이 배의 해수 밸브를 열어 함선들을 잇달아 가라앉혔다. 베르사유 조약의 조건에 따라 함대가 영국에 넘어갈 것을 우려한 결정이었다. 함선 70여 척 가운데 일부를 제외하고 대부분이 바다 밑으로 가라앉았다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 스코틀랜드 오크니 제도 스카파플로 격자는 최저 6.9°C·최고 12.9°C, 강수량 1.5mm의 비 날씨로 재분석됩니다. 1919년 6월 21일, 스카파플로의 잔잔한 바다 위로 억류된 함선들이 하나씩 기울며 가라앉았다.",
+      "significance": "제1차 세계대전 종전 처리의 상징적 사건으로, 영국과 독일 사이의 긴장을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Scuttling of the German fleet at Scapa Flow (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Scuttling_of_the_German_fleet_at_Scapa_Flow"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ww1",
+      "1919",
+      "scapa-flow",
+      "navy",
+      "germany"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/SMS_Bayern_sinking.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/SMS_Bayern_sinking.jpg/1280px-SMS_Bayern_sinking.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SMS_Bayern_sinking.jpg",
+      "title": "File:SMS Bayern sinking.jpg",
+      "dateLabel": "1919-06-21 (확정)",
+      "credit": "Royal Navy official photographer (C. W. Burrows) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1919년 6월 21일, 스카파플로에서 선미가 가라앉는 독일 전함 바이에른함 (영국 해군 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1919년 6월 21일, 스카파플로의 바다 위에서 억류된 함대가 스스로 가라앉았다."
+  },
+  {
+    "id": "world-spaceshipone-2004",
+    "slug": "spaceshipone-2004",
+    "mmdd": "06-21",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 6월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스페이스십원 — 민간 우주선의 첫 우주비행",
+    "one_liner": "2004년 6월 21일, 민간이 만든 우주선 스페이스십원이 모하비 사막 상공에서 우주 비행에 성공했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 모하비 사막",
+      "country": "미국",
+      "lat": 35.059,
+      "lng": -118.152
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 24.5,
+      "temp_min_c": 15.7,
+      "temp_max_c": 33.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.5,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0590&longitude=-118.1520&start_date=2004-06-21&end_date=2004-06-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 6월 21일, 버트 루탄이 조종한 민간 우주선 스페이스십원이 모하비 사막에서 비행기로 공중에 실려 올라간 뒤 로켓을 점화해 우주 경계(100km)를 넘었다. 민간 자금으로 만들어진 우주선의 첫 우주비행이었다. 같은 해 10월에는 이 성과로 안사리 X 프라이즈를 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 모하비 사막 격자는 구름 조금(WMO 2)에 최저 15.7°C·최고 33.0°C(일평균 24.5°C)였고, 강수량 0.0mm, 최대 풍속 18.5km/h였습니다. 2004년 6월 21일, 모하비 사막의 맑은 하늘을 민간 우주선 스페이스십원이 뚫고 올라갔다.",
+      "significance": "민간 우주개발의 문을 연 비행으로, 상업적 우주비행의 가능성을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — SpaceShipOne (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SpaceShipOne"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "2004",
+      "spaceshipone",
+      "mohave",
+      "private-space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg/1280px-SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SpaceShipOne_Flight_15P_photo_Don_Ramey_Logan.jpg",
+      "title": "File:SpaceShipOne Flight 15P photo Don Ramey Logan.jpg",
+      "dateLabel": "2004-06-21 (확정)",
+      "credit": "Don Ramey Logan / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2004년 6월 21일, 15P 비행을 위해 화이트 나이트에 실려 활주로에 선 스페이스십원 (돈 레이미 로건 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2004년 6월 21일, 모하비 사막의 하늘을 뚫은 민간 우주선이 처음으로 우주에 닿았다."
+  },
+  {
+    "id": "world-tobruk-1942",
+    "slug": "tobruk-1942",
+    "mmdd": "06-21",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 6월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "토브룩 함락 — 북아프리카 사막의 요새가 무너지다",
+    "one_liner": "1942년 6월 21일, 롬멜의 아프리카군단이 리비아 토브룩을 점령하며 연합군 3만여 명을 포로로 잡았습니다.",
+    "location": {
+      "name": "리비아 토브룩",
+      "country": "리비아",
+      "lat": 32.08,
+      "lng": 23.96
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.9,
+      "temp_min_c": 22.4,
+      "temp_max_c": 29.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.5,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.0800&longitude=23.9600&start_date=1942-06-21&end_date=1942-06-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 6월 21일, 롬멜의 독일·이탈리아 아프리카군단이 리비아의 항구 요새 토브룩을 점령했다. 6월 17일부터 시작된 공격은 4일 만에 요새를 무너뜨렸고 연합군 3만 3천 명이 포로가 됐다. 이 승리로 롬멜은 원수로 승진했고, 독일군은 이집트 알렉산드리아를 향해 진격할 수 있게 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 리비아 토브룩 격자는 맑음(WMO 0)에 최저 22.4°C·최고 29.8°C(일평균 25.9°C)였고, 강수량 0.0mm, 최대 풍속 28.5km/h였습니다. 1942년 6월 21일, 북아프리카 사막의 뜨거운 하늘 아래 토브룩 요새에 독일군이 들어섰다.",
+      "significance": "북아프리카 전선의 판도를 바꾼 승리로, 롬멜의 명성을 높이고 이집트 침공의 발판이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Axis capture of Tobruk (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Axis_capture_of_Tobruk"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "ww2",
+      "1942",
+      "tobruk",
+      "rommel",
+      "north-africa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bundesarchiv_Bild_101I-785-0299-24A%2C_Tobruk%2C_Rommel%2C_Bayerlein%2C_englische_Kriegsgefangene.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bundesarchiv_Bild_101I-785-0299-24A%2C_Tobruk%2C_Rommel%2C_Bayerlein%2C_englische_Kriegsgefangene.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-785-0299-24A,_Tobruk,_Rommel,_Bayerlein,_englische_Kriegsgefangene.jpg",
+      "title": "File:Bundesarchiv Bild 101I-785-0299-24A, Tobruk, Rommel, Bayerlein, englische Kriegsgefangene.jpg",
+      "dateLabel": "1942년 6월 (확정)",
+      "credit": "Moosmüller / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1942년 6월, 토브룩에서 영국군 포로들과 함께 있는 롬멜과 바이어를라인 장군 (연방기록원)",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 6월 21일, 사막의 하늘 아래 토브룩 요새가 무너지며 3만여 명이 포로가 됐다."
+  }
+]

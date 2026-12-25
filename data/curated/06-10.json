@@ -1,0 +1,231 @@
+[
+  {
+    "id": "kr-june-10-manse-1926",
+    "slug": "june-10-manse-1926",
+    "mmdd": "06-10",
+    "year": 1926,
+    "solar_year": 1926,
+    "display_date": "1926년 6월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6·10 만세운동 — 순종의 장례 행렬 위로 울린 만세",
+    "one_liner": "1926년 6월 10일, 순종의 장례일을 맞아 학생들이 중심이 된 시위대가 서울 거리에서 '조선독립만세'를 외쳤습니다.",
+    "location": {
+      "name": "대한민국 서울 훈련원",
+      "country": "대한민국",
+      "lat": 37.5663,
+      "lng": 127.007
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.9,
+      "temp_min_c": 12.7,
+      "temp_max_c": 21.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1926_TMIN_2m.nc?var=tmin&latitude=37.5663&longitude=127.0070&time_start=1926-06-10T00:00:00Z&time_end=1926-06-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1926년 6월 10일, 조선의 마지막 왕 순종의 장례 행렬이 지나는 서울에서 학생과 사회주의·민족주의·종교계 인사들이 연합해 만세 시위를 벌였다. 권오설 등은 미리 격문을 인쇄해 전국에 배포하려 했으나 일부가 경찰에 압수됐고, 시위는 장례 행렬을 따라 일어났다. 이날은 3·1 운동 이후 학생들이 주도한 대표적 항일 만세운동인 6·10 만세운동으로 불린다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한민국 서울 훈련원 격자는 최저 12.7°C·최고 21.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1926년 6월 10일, 초여름 서울 거리에서 순종의 장례 행렬을 따라간 시위대가 만세를 외쳤다.",
+      "significance": "3·1 운동 이후 학생 중심의 항일 시위로, 사회주의와 민족주의 세력이 함께한 연합 항일운동으로 평가된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 6·10 만세운동 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6%C2%B710_%EB%A7%8C%EC%84%B8_%EC%9A%B4%EB%8F%99"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1926",
+      "june-10",
+      "manse",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/6.10_%EB%A7%8C%EC%84%B8%EC%9A%B4%EB%8F%99.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/6.10_%EB%A7%8C%EC%84%B8%EC%9A%B4%EB%8F%99.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:6.10_%EB%A7%8C%EC%84%B8%EC%9A%B4%EB%8F%99.jpg",
+      "title": "File:6.10 만세운동.jpg",
+      "dateLabel": "1926-06-10 (확정)",
+      "credit": "조선일보(본 자료는 국사편찬위원회에서 퍼왔으나, 이 사진의 원출처는 1926년 6월 12일자 신문에 보도된거 재인용.) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1926년 6월 10일, 만세 시위를 벌이려는 군중을 진압하는 일본 경찰 (조선일보 보도 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1926년 6월 10일, 순종의 장례 행렬이 지난 서울의 거리에서 만세 소리가 터졌다."
+  },
+  {
+    "id": "world-tarawera-1886",
+    "slug": "tarawera-1886",
+    "mmdd": "06-10",
+    "year": 1886,
+    "solar_year": 1886,
+    "display_date": "1886년 6월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타라웨라 분화 — 핑크 앤 화이트 테라스가 묻히다",
+    "one_liner": "1886년 6월 10일, 뉴질랜드 타라웨라산이 갑자기 대분화해 153명이 숨지고 세계적 명소 핑크 앤 화이트 테라스가 사라졌습니다.",
+    "location": {
+      "name": "뉴질랜드 타라웨라산",
+      "country": "뉴질랜드",
+      "lat": -38.2269,
+      "lng": 176.5067
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 7.3,
+      "temp_min_c": 3.6,
+      "temp_max_c": 11.1,
+      "precip_mm": 1.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 2.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 2.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1886_TMIN_2m.nc?var=tmin&latitude=-38.2269&longitude=176.5067&time_start=1886-06-10T00:00:00Z&time_end=1886-06-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1886년 6월 10일 새벽, 뉴질랜드 북섬의 타라웨라산이 갑작스럽게 대분화했다. 화산재와 수증기가 17km에 이르는 균열을 따라 퍼지며 주변 마을을 덮었고, 그 유명했던 핑크 앤 화이트 테라스가 묻히고 사라졌다. 분화로 153명이 숨졌고, 활동은 이후 3개월간 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 뉴질랜드 타라웨라산 격자는 최저 3.6°C·최고 11.1°C, 강수량 1.2mm의 비 없음 날씨로 재분석됩니다. 1886년 6월 10일 새벽, 타라웨라산의 하늘에서 검은 화산재와 불길이 솟구쳤다.",
+      "significance": "뉴질랜드 역사상 가장 큰 화산재해 중 하나로, 세계적 자연 명소를 잃고 화산 관측의 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mount Tarawera (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Tarawera"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "volcano",
+      "1886",
+      "new-zealand",
+      "tarawera",
+      "eruption"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Crater_of_Mount_Tarawera_after_the_1886_eruption.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Crater_of_Mount_Tarawera_after_the_1886_eruption.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Crater_of_Mount_Tarawera_after_the_1886_eruption.jpg",
+      "title": "File:Crater of Mount Tarawera after the 1886 eruption.jpg",
+      "dateLabel": "1886년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1886년 분화 뒤의 타라웨라산 화구 (버턴 브러더스 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1886년 6월 10일 새벽, 타라웨라가 뿜은 화산재가 하늘을 덮으며 호숫가의 명소를 묻었다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-spirit-rover-2003",
+    "slug": "spirit-rover-2003",
+    "mmdd": "06-10",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 6월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스피릿 로버 발사 — 화성으로 간 여섯 바퀴",
+    "one_liner": "2003년 6월 10일, NASA의 화성 탐사 로버 스피릿이 케이프커내럴에서 발사됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내럴 공군기지",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.0,
+      "temp_min_c": 24.4,
+      "temp_max_c": 27.8,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 13.8,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2003-06-10&end_date=2003-06-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 6월 10일, NASA의 화성 탐사 로버 스피릿(MER-A)이 케이프커내럴에서 델타 2 로켓에 실려 발사됐다. 스피릿은 2004년 1월 4일 화성의 구세프 충돌구에 내려 2010년까지 6년 넘게 활동하며 화성의 물과 암석을 조사했다. 같은 해 7월에는 쌍둥이 오퍼튜니티호가 발사됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내럴 공군기지 격자는 이슬비(WMO 53)에 최저 24.4°C·최고 27.8°C(일평균 26.0°C)였고, 강수량 1.4mm, 최대 풍속 13.8km/h였습니다. 2003년 6월 10일, 케이프커내럴의 여름 하늘로 스피릿 로버를 실은 로켓이 솟았다.",
+      "significance": "스피릿과 오퍼튜니티의 장기 탐사는 화성에 물이 있던 흔적을 캐내며 이후 로버 계획을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Spirit (rover) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Spirit_(rover)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "nasa",
+      "2003",
+      "mars",
+      "rover",
+      "spirit"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Spirit_Launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Spirit_Launch.jpg/1280px-Spirit_Launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Spirit_Launch.jpg",
+      "title": "File:Spirit Launch.jpg",
+      "dateLabel": "2003-06-10 (확정)",
+      "credit": "NASA/Kennedy Space Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2003년 6월 10일, 델타 II 로켓에 실려 발사되는 화성 탐사 로버 스피릿",
+      "verified": true
+    },
+    "whyThisDaySky": "2003년 6월 10일, 플로리다의 하늘로 오른 로켓이 화성 로버 스피릿을 싣고 떠났다."
+  }
+]

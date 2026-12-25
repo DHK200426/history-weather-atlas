@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-yellow-river-flood-1938",
+    "slug": "yellow-river-flood-1938",
+    "mmdd": "06-07",
+    "year": 1938,
+    "solar_year": 1938,
+    "display_date": "1938년 6월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "화원구 제방 결궤 — 황하의 물길을 돌린 결단",
+    "one_liner": "1938년 6월 7일, 중국 국민혁명군이 황하 화원구 제방을 터뜨려 일본군을 막으려 했고, 물은 허난·안후이·장쑤를 덮었습니다.",
+    "location": {
+      "name": "중국 허난성 화원구",
+      "country": "중국",
+      "lat": 34.87,
+      "lng": 113.65
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 24.3,
+      "temp_min_c": 17.7,
+      "temp_max_c": 30.9,
+      "precip_mm": 0.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1938_TMIN_2m.nc?var=tmin&latitude=34.8700&longitude=113.6500&time_start=1938-06-07T00:00:00Z&time_end=1938-06-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1938년 6월 7일, 중국 국민혁명군은 일본군의 진격을 늦추려 황하 남쪽 제방인 화원구를 굴착과 폭파로 터뜨렸다. 물은 허난·안후이·장쑤 일대로 퍼져 수천 제곱킬로미터의 땅을 덮었고, 수십만 명이 숨지고 수백만 명이 고향을 떠났다. 황하는 1947년 제방이 다시 막힐 때까지 새 물길을 따라 흘렀다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 허난성 화원구 격자는 최저 17.7°C·최고 30.9°C, 강수량 0.7mm의 더위 날씨로 재분석됩니다. 1938년 6월 7일, 여름 장마를 앞둔 황하의 물이 뚫린 제방을 통해 평야로 쏟아져 나왔다.",
+      "significance": "20세기 최대의 인재 홍수로 꼽히는 사건으로, 전쟁이 민간인에게 남긴 피해의 규모를 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1938 Yellow River flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "china",
+      "1938",
+      "yellow-river",
+      "flood",
+      "ww2"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Huayuankou.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Huayuankou.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Huayuankou.jpg",
+      "title": "File:Huayuankou.jpg",
+      "dateLabel": "1938-06-09 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1938년 6월, 화원구 제방 결궤로 물에 잠긴 황하 하류 (당시 보도 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1938년 6월 7일, 황하의 여름 물이 터진 제방을 넘어 평야를 삼켰다."
+  },
+  {
+    "id": "world-aleutian-campaign-1942",
+    "slug": "aleutian-campaign-1942",
+    "mmdd": "06-07",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 6월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알류샨 전역 — 안개 속의 키스카·애투 점령",
+    "one_liner": "1942년 6월 7일, 일본군이 알류샨 열도의 애투섬에 상륙하며 미국 본토 영토가 처음으로 점령됐습니다.",
+    "location": {
+      "name": "미국 알래스카주 애투섬",
+      "country": "미국",
+      "lat": 52.88,
+      "lng": 173.17
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 4.9,
+      "temp_min_c": 4.8,
+      "temp_max_c": 5.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1942_TMIN_2m.nc?var=tmin&latitude=52.8800&longitude=173.1700&time_start=1942-06-07T00:00:00Z&time_end=1942-06-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1942년 6월, 미드웨이 작전과 나란히 일본군은 알류샨 열도의 키스카(6월 6일)와 애투(6월 7일)에 상륙했다. 안개와 거친 날씨가 뒤덮인 외딴 섬들이었고, 미군은 날씨와 지형 탓에 반격에 거의 1년이 걸렸다. 이 전역은 '잊혀진 전투'로 불린다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 알래스카주 애투섬 격자는 최저 4.8°C·최고 5.1°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1942년 6월 7일, 안개가 자욱한 알류샨 열도의 하늘 아래 일본군이 애투섬 해변에 올랐다.",
+      "significance": "미국 본토 영토가 점령된 사건이자, 날씨와 지형이 작전을 좌우한 태평양 북부의 전역이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Aleutian Islands campaign (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ww2",
+      "1942",
+      "aleutians",
+      "attu",
+      "kiska"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Japanese_Occupation_Site_%2820519699736%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Japanese_Occupation_Site_%2820519699736%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Occupation_Site_(20519699736).jpg",
+      "title": "File:Japanese Occupation Site (20519699736).jpg",
+      "dateLabel": "2013년",
+      "credit": "National Park Service, Alaska Region / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "알래스카 키스카섬 일본군 점령지에 남은 해안포 — 미국 국립공원관리청, 2013년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 6월 7일, 안개 낀 알류샨의 섬에 일본군이 올라섰고 되찾는 데 1년이 걸렸다."
+  },
+  {
+    "id": "world-six-day-war-jerusalem-1967",
+    "slug": "six-day-war-jerusalem-1967",
+    "mmdd": "06-07",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 6월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "예루살렘 구시가지 — 엿새 전쟁의 사흘째",
+    "one_liner": "1967년 6월 7일, 이스라엘군이 요르단이 지키던 예루살렘 구시가지에 진입했습니다.",
+    "location": {
+      "name": "이스라엘 예루살렘 구시가지",
+      "country": "이스라엘",
+      "lat": 31.7767,
+      "lng": 35.2342
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 17.4,
+      "temp_min_c": 12.7,
+      "temp_max_c": 21.1,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 21.5,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.7767&longitude=35.2342&start_date=1967-06-07&end_date=1967-06-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 6월 5일 시작된 제3차 중동전쟁(엿새 전쟁) 사흘째인 6월 7일, 이스라엘군이 요르단군이 지키던 예루살렘 구시가지에 진입했다. 같은 날 시나이와 요르단강 서안의 전선에서도 전세가 기울었고, 전쟁은 6월 10일 휴전으로 끝났다. 예루살렘 구시가지와 서안의 지위는 이후 중동 분쟁의 중심 쟁점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이스라엘 예루살렘 구시가지 격자는 이슬비(WMO 51)에 최저 12.7°C·최고 21.1°C(일평균 17.4°C)였고, 강수량 0.4mm, 최대 풍속 21.5km/h였습니다. 1967년 6월 7일, 예루살렘 구시가지 상공에 포연이 번지며 이스라엘군이 성문 안으로 들어왔다.",
+      "significance": "엿새 전쟁으로 이스라엘은 예루살렘 구시가지와 서안·가자·시나이·골란고원을 차지했고, 이후 평화 협상의 최대 쟁점이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Six-Day War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Six-Day_War"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "israel",
+      "1967",
+      "six-day-war",
+      "jerusalem",
+      "middle-east"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren%2C_who_is_surrounded_by_IDF_soldiers%2C_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren%2C_who_is_surrounded_by_IDF_soldiers%2C_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg/1280px-Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren%2C_who_is_surrounded_by_IDF_soldiers%2C_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren,_who_is_surrounded_by_IDF_soldiers,_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg",
+      "title": "File:Six Day War. Army chief chaplain rabbi Shlomo Goren, who is surrounded by IDF soldiers, blows the shofar in front of the western wall in Jerusalem. June 1967. D327-043.jpg",
+      "dateLabel": "1967-06-07 (확정)",
+      "credit": "David Rubinger / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1967년 6월 7일, 예루살렘 통곡의 벽 앞에서 숫양 뿔나팔을 부는 군 랍비 슐로모 고렌과 이스라엘군 병사들 (다비드 루빙거 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1967년 6월 7일, 예루살렘의 하늘 아래에서 엿새 전쟁의 향방이 갈렸다."
+  }
+]

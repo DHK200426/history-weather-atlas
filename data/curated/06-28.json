@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-hangang-bridge-1950",
+    "slug": "hangang-bridge-1950",
+    "mmdd": "06-28",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 6월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한강 인도교 폭파 — 서울의 마지막 다리가 끊기다",
+    "one_liner": "1950년 6월 28일 새벽 2시 30분, 국군이 한강 인도교를 폭파했고 피난민과 군인 500~800명이 숨진 것으로 추정됩니다.",
+    "location": {
+      "name": "대한민국 서울 한강 인도교",
+      "country": "대한민국",
+      "lat": 37.5175,
+      "lng": 126.9588
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 23.0,
+      "temp_min_c": 19.2,
+      "temp_max_c": 26.0,
+      "precip_mm": 4.8,
+      "wind_kmh_max": 22.1,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5175&longitude=126.9588&start_date=1950-06-28&end_date=1950-06-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 6월 28일 새벽 2시 30분, 국군이 북한군의 남진을 늦추기 위해 한강 인도교를 폭파했다. 폭파는 피난민과 군인, 물자로 붐비던 다리 위에서 일어나 500~800명이 숨진 것으로 추정됐고, 서울은 같은 날 북한군에게 점령됐다. 조기 폭파로 많은 시민과 병력이 강북에 남겨졌다는 비판이 뒤따랐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 한강 인도교 격자는 이슬비(WMO 53)에 최저 19.2°C·최고 26.0°C(일평균 23.0°C)였고, 강수량 4.8mm, 최대 풍속 22.1km/h였습니다. 1950년 6월 28일 새벽, 한강 위로 폭음이 울리며 서울의 마지막 다리가 끊어졌다.",
+      "significance": "한국전쟁 초기의 비극적 장면으로, 서울 함락과 피난민의 참상을 상징한다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한강인도교 폭파 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EC%9D%B8%EB%8F%84%EA%B5%90_%ED%8F%AD%ED%8C%8C"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "hangang",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 6월 28일 새벽, 한강 위의 폭음이 서울을 가르며 피난길을 끊었다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 2시 30분"
+  },
+  {
+    "id": "world-franz-ferdinand-1914",
+    "slug": "franz-ferdinand-1914",
+    "mmdd": "06-28",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 6월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사라예보 — 한 발의 총성이 1차 세계대전을 불렀다",
+    "one_liner": "1914년 6월 28일, 오스트리아-헝가리 페르디난트 대공 부부가 사라예보에서 암살돼 1차 세계대전의 불씨가 됐습니다.",
+    "location": {
+      "name": "오스트리아-헝가리 사라예보",
+      "country": "오스트리아-헝가리",
+      "lat": 43.8579,
+      "lng": 18.4289
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.7,
+      "temp_min_c": 8.2,
+      "temp_max_c": 21.2,
+      "precip_mm": 1.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=43.8579&longitude=18.4289&time_start=1914-06-28T00:00:00Z&time_end=1914-06-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 6월 28일, 오스트리아-헝가리 제국의 황위 계승자 프란츠 페르디난트 대공과 아내 소피가 보스니아의 사라예보를 방문했다가 세르비아계 청년 가브릴로 프린치프가 쏜 총에 맞아 숨졌다. 이날 오전 첫 폭탄 공격을 피한 대공 부부는 기사를 바꾸는 과정에서 우연히 다시 암살자의 앞에 섰다. 한 달 뒤 오스트리아-헝가리가 세르비아에 선전포고하며 1차 세계대전이 시작됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 오스트리아-헝가리 사라예보 격자는 최저 8.2°C·최고 21.2°C, 강수량 1.4mm의 비 없음 날씨로 재분석됩니다. 1914년 6월 28일, 사라예보의 여름 하늘 아래 대공 부부의 차가 길 위에 멈춰 섰다.",
+      "significance": "1차 세계대전의 직접적 도화선으로, 20세기 세계사의 방향을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Assassination of Archduke Franz Ferdinand (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ww1",
+      "1914",
+      "sarajevo",
+      "franz-ferdinand",
+      "assassination"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Franz_Ferdinand_%26_Sophie_Leave_Sarajevo_Guildhall.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Franz_Ferdinand_%26_Sophie_Leave_Sarajevo_Guildhall.jpg/1280px-Franz_Ferdinand_%26_Sophie_Leave_Sarajevo_Guildhall.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Franz_Ferdinand_%26_Sophie_Leave_Sarajevo_Guildhall.jpg",
+      "title": "File:Franz Ferdinand & Sophie Leave Sarajevo Guildhall.jpg",
+      "dateLabel": "1914-06-28 (확정)",
+      "credit": "Unknown photographer (1914) / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "1914년 6월 28일, 사라예보 시청을 나서는 프란츠 페르디난트 대공 부부 — 몇 분 뒤 암살됐다",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 6월 28일, 사라예보의 하늘 아래에서 한 발의 총성이 유럽을 전쟁으로 밀어 넣었다."
+  },
+  {
+    "id": "world-monmouth-1778",
+    "slug": "monmouth-1778",
+    "mmdd": "06-28",
+    "year": 1778,
+    "solar_year": 1778,
+    "display_date": "1778년 6월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "몬머스 전투 — 폭염 속에서 벌어진 싸움",
+    "one_liner": "1778년 6월 28일, 미국 독립전쟁의 몬머스 전투에서 양군은 32도를 넘는 폭염 속에 쓰러지며 싸웠습니다.",
+    "location": {
+      "name": "미국 뉴저지주 프리홀드 (몬머스)",
+      "country": "미국",
+      "lat": 40.2563,
+      "lng": -74.3209
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "hot",
+      "label": "폭염",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "18세기 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The march was conducted in short segments during a heat wave in which temperatures frequently exceeded 90 °F, which further slowed progress and caused casualties from heat exhaustion.",
+      "hanja_seal": "暑",
+      "source_name": "Wikipedia — Battle of Monmouth",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Monmouth"
+    },
+    "editorial": {
+      "summary": "1778년 6월 28일, 미국 독립전쟁 중 조지 워싱턴의 대륙군이 뉴저지주 몬머스 코트하우스 부근에서 헨리 클린턴의 영국군과 싸웠다. 전투가 벌어진 날은 폭염이 이어지며 양군 모두 열사병과 탈진으로 큰 손실을 냈다. 전투는 결정적 승부 없이 끝났지만 대륙군은 필라델피아 전역 이후 처음으로 영국군을 상대로 버텨냈다.",
+      "weather_context": "1778년 6월 28일, 뉴저지의 폭염 속에서 양군 병사들이 전투보다 더위에 쓰러져 갔다.",
+      "significance": "대륙군이 영국군의 주력과 맞서 싸운 전투로, 폭염이 전투의 양상을 바꾼 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Monmouth (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Monmouth"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1778",
+      "monmouth",
+      "revolutionary-war",
+      "heat"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1778년 6월 28일, 32도를 넘는 폭염이 몬머스의 전장에서 양군을 쓰러뜨렸다."
+  }
+]

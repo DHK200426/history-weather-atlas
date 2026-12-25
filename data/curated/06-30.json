@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-im-su-kyung-1989",
+    "slug": "im-su-kyung-1989",
+    "mmdd": "06-30",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 6월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "임수경, 평양에 도착하다 — 총학생회 대표의 방북",
+    "one_liner": "1989년 6월 30일, 전국대학생대표자협의회 대표 임수경이 평양에 도착해 제13차 세계청년학생축전에 참석했습니다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평양",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.0392,
+      "lng": 125.7625
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 22.4,
+      "temp_min_c": 19.6,
+      "temp_max_c": 27.5,
+      "precip_mm": 6.3,
+      "wind_kmh_max": 13.2,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1989-06-30&end_date=1989-06-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 6월 30일, 전국대학생대표자협의회(전대협) 대표 임수경이 평양에 도착해 제13차 세계청년학생축전에 참석했다. 그는 정부의 허가 없이 동베를린을 거쳐 북한으로 들어갔고, 8월 15일 문규현 신부와 함께 판문점을 통해 귀환하며 공개적으로 휴전선을 넘은 첫 민간인으로 기록됐다. 방북 사실이 알려지며 남한 사회에 큰 논란이 일었고, 그는 국가보안법 위반으로 처벌받았다.",
+      "weather_context": "ERA5 재분석에서 이날 조선민주주의인민공화국 평양 격자는 비(WMO 61)에 최저 19.6°C·최고 27.5°C(일평균 22.4°C)였고, 강수량 6.3mm, 최대 풍속 13.2km/h였습니다. 1989년 6월 30일, 여름 장마가 시작된 평양의 하늘 아래 임수경이 도착했다.",
+      "significance": "1980년대 학생 통일운동의 상징적 사건으로, 남북 민간 교류 논쟁을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 임수경 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%88%98%EA%B2%BD"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1989",
+      "im-su-kyung",
+      "pyongyang",
+      "student-movement"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lim_Su-kyung.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lim_Su-kyung.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lim_Su-kyung.jpg",
+      "title": "File:Lim Su-kyung.jpg",
+      "dateLabel": "2024-08-18 (확정)",
+      "credit": "촛불행동tv / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "2024년 8월 18일 촛불행동 집회에 참석한 임수경 전 국회의원 (촛불행동tv)",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 6월 30일, 한 학생운동 대표가 평양의 하늘에 내려섰고 남한 사회가 들썩였다."
+  },
+  {
+    "id": "world-tunguska-1908",
+    "slug": "tunguska-1908",
+    "mmdd": "06-30",
+    "year": 1908,
+    "solar_year": 1908,
+    "display_date": "1908년 6월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "툰구스카 사건 — 시베리아 하늘에서 터진 거대한 불덩이",
+    "one_liner": "1908년 6월 30일 아침, 시베리아 툰구스카강 상공에서 거대한 폭발이 일어나 2,000제곱킬로미터의 숲이 쓰러졌습니다.",
+    "location": {
+      "name": "러시아 시베리아 툰구스카강",
+      "country": "러시아",
+      "lat": 60.9031,
+      "lng": 101.9097
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 21.4,
+      "temp_min_c": 13.7,
+      "temp_max_c": 29.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1908_TMIN_2m.nc?var=tmin&latitude=60.9031&longitude=101.9097&time_start=1908-06-30T00:00:00Z&time_end=1908-06-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1908년 6월 30일 아침 7시 14분경, 러시아 시베리아 툰구스카강 상공에서 거대한 천체가 폭발했다. 폭발의 충격파로 200km 밖의 창문이 깨지고 2,000제곱킬로미터가 넘는 숲의 나무들이 쓰러졌으며, 3명 이상이 숨진 것으로 알려졌다. 이 '툰구스카 사건'은 기록된 역사상 가장 큰 천체 충돌 폭발로, 원인이 무엇이었는지는 지금도 연구 중이다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 시베리아 툰구스카강 격자는 최저 13.7°C·최고 29.2°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1908년 6월 30일 아침, 시베리아의 하늘을 지나간 거대한 불덩이가 숲 위에서 터졌다.",
+      "significance": "기록상 가장 큰 천체 충돌 폭발로, 지구를 지키는 충돌 감시의 필요성을 일깨웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tunguska event (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "russia",
+      "1908",
+      "tunguska",
+      "meteor",
+      "explosion"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1908년 6월 30일 아침, 시베리아의 하늘에서 거대한 불덩이가 터지며 숲이 쓰러졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "아침 7시 14분경"
+  },
+  {
+    "id": "world-regina-cyclone-1912",
+    "slug": "regina-cyclone-1912",
+    "mmdd": "06-30",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 6월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레지나 사이클론 — 캐나다가 겪은 가장 치명적인 토네이도",
+    "one_liner": "1912년 6월 30일 오후, 캐나다 서스캐처원주 레지나를 강력한 토네이도가 덮쳐 28명이 숨지고 300명이 다쳤습니다.",
+    "location": {
+      "name": "캐나다 서스캐처원주 레지나",
+      "country": "캐나다",
+      "lat": 50.448,
+      "lng": -104.6146
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 24.5,
+      "temp_min_c": 20.2,
+      "temp_max_c": 28.9,
+      "precip_mm": 14.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1912_TMIN_2m.nc?var=tmin&latitude=50.4480&longitude=255.3854&time_start=1912-06-30T00:00:00Z&time_end=1912-06-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1912년 6월 30일 오후 4시 50분경, 캐나다 서스캐처원주 레지나 남쪽에서 초록빛 깔때기 구름이 내려왔다. 토네이도는 도시 주거지를 가로지르며 건물을 무너뜨렸고 28명이 숨지고 약 300명이 다쳤다. '레지나 사이클론'으로 불리는 이 토네이도는 지금까지도 캐나다에서 가장 많은 목숨을 앗아간 토네이도로 남아 있다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 서스캐처원주 레지나 격자는 최저 20.2°C·최고 28.9°C, 강수량 14.1mm의 비 날씨로 재분석됩니다. 1912년 6월 30일 오후, 캐나다 평원의 하늘에서 초록빛 깔때기 구름이 레지나로 내려왔다.",
+      "significance": "캐나다 역사상 가장 치명적인 토네이도로, 도시 방재와 기상 관측의 중요성을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Regina Cyclone (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Regina_Cyclone"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1912",
+      "canada",
+      "regina",
+      "saskatchewan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/After_the_cyclone%2C_Regina_City%2C_June_30th%2C_1912%2C_south_part_of_the_city.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/After_the_cyclone%2C_Regina_City%2C_June_30th%2C_1912%2C_south_part_of_the_city.jpg/1280px-After_the_cyclone%2C_Regina_City%2C_June_30th%2C_1912%2C_south_part_of_the_city.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:After_the_cyclone,_Regina_City,_June_30th,_1912,_south_part_of_the_city.jpg",
+      "title": "File:After the cyclone, Regina City, June 30th, 1912, south part of the city.jpg",
+      "dateLabel": "1912-06-30 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1912년 6월 30일 사이클론 직후, 폐허가 된 레지나 남부 시내",
+      "verified": true
+    },
+    "whyThisDaySky": "1912년 6월 30일 오후, 캐나다 평원의 하늘에서 내려온 회오리가 레지나를 덮쳤다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시 50분경"
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-albert-ii-1949",
+    "slug": "albert-ii-1949",
+    "mmdd": "06-14",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 6월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "앨버트 2세 — 우주에 오른 첫 포유류",
+    "one_liner": "1949년 6월 14일, 새끼 원숭이 앨버트 2세를 태운 V-2 로켓이 뉴멕시코에서 고도 134km까지 올라갔습니다.",
+    "location": {
+      "name": "미국 뉴멕시코주 홀로먼 공군기지",
+      "country": "미국",
+      "lat": 32.85,
+      "lng": -106.1
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 28.1,
+      "temp_min_c": 19.2,
+      "temp_max_c": 36.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.7,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.8500&longitude=-106.1000&start_date=1949-06-14&end_date=1949-06-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 6월 14일, 미국 뉴멕시코주 홀로먼 공군기지에서 발사된 V-2 로켓이 붉은털원숭이 앨버트 2세를 태우고 고도 134km까지 올라갔다. 카르만 선을 훌쩍 넘는 높이로, 포유류가 우주에 간 첫 비행이었다. 앨버트 2세는 낙하산이 펴지지 않아 착지 과정에서 목숨을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 홀로먼 공군기지 격자는 구름 조금(WMO 2)에 최저 19.2°C·최고 36.0°C(일평균 28.1°C)였고, 강수량 0.0mm, 최대 풍속 16.7km/h였습니다. 1949년 6월 14일, 홀로먼의 하늘을 가른 V-2 로켓이 작은 원숭이를 우주로 데려갔다.",
+      "significance": "우주로 간 첫 포유류 실험으로, 이후 인간 우주비행을 준비한 생체 실험의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Albert II (monkey) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Albert_II_(monkey)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "1949",
+      "v-2",
+      "albert-ii",
+      "new-mexico"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1949년 6월 14일, 뉴멕시코의 하늘을 넘어선 로켓에 우주로 간 첫 포유류가 탔다."
+  },
+  {
+    "id": "world-birmingham-tornado-1931",
+    "slug": "birmingham-tornado-1931",
+    "mmdd": "06-14",
+    "year": 1931,
+    "solar_year": 1931,
+    "display_date": "1931년 6월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "버밍엄 F3 토네이도 — 영국에 드문 회오리",
+    "one_liner": "1931년 6월 14일 저녁, 영국 버밍엄 남동부 교외를 F3 토네이도가 지나가며 1명이 숨지고 10명이 다쳤습니다.",
+    "location": {
+      "name": "영국 버밍엄",
+      "country": "영국",
+      "lat": 52.4862,
+      "lng": -1.8904
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 16.6,
+      "temp_min_c": 12.6,
+      "temp_max_c": 20.6,
+      "precip_mm": 13.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1931_TMIN_2m.nc?var=tmin&latitude=52.4862&longitude=358.1096&time_start=1931-06-14T00:00:00Z&time_end=1931-06-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1931년 6월 14일 저녁, 영국 버밍엄 남부와 동부 교외를 F3 토네이도가 지나갔다. 회오리는 약 10km를 이동하며 2,200채가 넘는 집과 건물에 피해를 입혔고 1명이 숨지고 10명 이상이 다쳤다. 당시 영국에는 두 개의 저기압 중심이 자리해 따뜻한 공기가 끌어올려졌고, 그날 잉글랜드 곳곳에서 뇌우가 잦았다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 버밍엄 격자는 최저 12.6°C·최고 20.6°C, 강수량 13.7mm의 비 날씨로 재분석됩니다. 1931년 6월 14일 저녁, 뇌우가 잦던 잉글랜드의 하늘에서 버밍엄으로 회오리가 내려왔다.",
+      "significance": "영국에서 드물게 도시 외곽을 강타한 토네이도로, 유럽 토네이도의 위험을 보여주는 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1931 Birmingham tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1931_Birmingham_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1931",
+      "birmingham",
+      "uk",
+      "f3"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/1931_Birmingham_tornado_damage.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/1931_Birmingham_tornado_damage.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1931_Birmingham_tornado_damage.jpg",
+      "title": "File:1931 Birmingham tornado damage.jpg",
+      "dateLabel": "1931-06-14 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1931년 6월 14일, 토네이도로 부서진 버밍엄의 한 상점을 바라보는 경찰관",
+      "verified": true
+    },
+    "whyThisDaySky": "1931년 6월 14일 저녁, 영국 버밍엄의 하늘에서 드문 강한 회오리가 내려왔다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-paris-occupied-1940",
+    "slug": "paris-occupied-1940",
+    "mmdd": "06-14",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 6월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파리 점령 — 6월의 텅 빈 거리",
+    "one_liner": "1940년 6월 14일, 독일군이 파리에 들어섰고 프랑스 정부는 이미 보르도로 피신한 뒤였습니다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.2,
+      "temp_min_c": 10.8,
+      "temp_max_c": 20.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=1940-06-14&end_date=1940-06-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 6월 14일, 프랑스 정부가 보르도로 옮겨간 뒤 독일군이 파리에 진입했다. 파리는 큰 전투 없이 점령됐고, 시민 대부분은 이미 피난을 떠난 상태였다. 파리 점령은 나치 독일의 프랑스 전역을 굳히는 상징이 됐고, 6월 22일 프랑스는 정전협정을 맺었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 격자는 이슬비(WMO 51)에 최저 10.8°C·최고 20.2°C(일평균 16.2°C)였고, 강수량 0.3mm, 최대 풍속 11.5km/h였습니다. 1940년 6월 14일, 여름 하늘 아래 파리의 거리를 독일군 차량이 가로지르기 시작했다.",
+      "significance": "프랑스 항복을 앞둔 상징적 장면으로, 파리는 1944년 8월 해방될 때까지 점령 상태에 놓였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — German military administration in occupied France during World War II (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_military_administration_in_occupied_France_during_World_War_II"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "ww2",
+      "1940",
+      "paris",
+      "france",
+      "occupation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bundesarchiv_Bild_101I-126-0347-09A%2C_Paris%2C_Deutsche_Truppen_am_Arc_de_Triomphe.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bundesarchiv_Bild_101I-126-0347-09A%2C_Paris%2C_Deutsche_Truppen_am_Arc_de_Triomphe.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-126-0347-09A,_Paris,_Deutsche_Truppen_am_Arc_de_Triomphe.jpg",
+      "title": "File:Bundesarchiv Bild 101I-126-0347-09A, Paris, Deutsche Truppen am Arc de Triomphe.jpg",
+      "dateLabel": "1940-06-14 (확정)",
+      "credit": "Gutjahr / Wikimedia Commons",
+      "license": "CC BY-SA 3.0 de",
+      "captionKo": "1940년 6월 14일, 개선문 앞을 행진하는 독일군 (연방기록원)",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 6월 14일, 여름 하늘 아래 파리의 거리에 독일군이 들어섰다."
+  }
+]

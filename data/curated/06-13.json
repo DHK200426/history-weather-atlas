@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-inter-korean-summit-2000",
+    "slug": "inter-korean-summit-2000",
+    "mmdd": "06-13",
+    "year": 2000,
+    "solar_year": 2000,
+    "display_date": "2000년 6월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2000 남북정상회담 — 김대중, 평양에 내려서다",
+    "one_liner": "2000년 6월 13일, 김대중 대통령이 평양 순안공항에 도착하며 분단 이후 첫 남북 정상회담이 시작됐습니다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평양 순안공항",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.219,
+      "lng": 125.67
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.8,
+      "temp_min_c": 15.6,
+      "temp_max_c": 28.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.8,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.2190&longitude=125.6700&start_date=2000-06-13&end_date=2000-06-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2000년 6월 13일, 김대중 대통령과 수행단이 평양 순안공항에 도착하며 남북 정상회담이 시작됐다. 1948년 분단 이후 두 정상이 처음 마주한 회담은 6월 15일까지 사흘간 이어졌고, 마지막 날 '6·15 남북 공동선언'이 발표됐다. 김대중 대통령은 이 회담과 햇볕정책으로 그해 노벨 평화상을 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 조선민주주의인민공화국 평양 순안공항 격자는 흐림(WMO 3)에 최저 15.6°C·최고 28.5°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 15.8km/h였습니다. 2000년 6월 13일, 김대중 대통령이 탄 비행기가 평양 순안공항의 하늘에 내려앉았다.",
+      "significance": "분단 이후 첫 남북 정상회담으로, 이산가족 상봉 등 민간 교류의 물꼬를 텄다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2000년 남북정상회담 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2000%EB%85%84_%EB%82%A8%EB%B6%81%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2000",
+      "summit",
+      "pyongyang",
+      "kim-dae-jung"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/June_15th_Joint_Declaration_6.15_%EA%B3%B5%EB%8F%99%EC%84%A0%EC%96%B8.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/June_15th_Joint_Declaration_6.15_%EA%B3%B5%EB%8F%99%EC%84%A0%EC%96%B8.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:June_15th_Joint_Declaration_6.15_%EA%B3%B5%EB%8F%99%EC%84%A0%EC%96%B8.jpg",
+      "title": "File:June 15th Joint Declaration 6.15 공동선언.jpg",
+      "dateLabel": "2008-11-24 (확정)",
+      "credit": "InSapphoWeTrust / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "판문점 통일전망대에 전시된 6·15 남북 공동선언 첫 장과 마지막 장 (2008년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2000년 6월 13일, 평양의 하늘에 남북 정상의 비행기가 내려앉으며 첫 정상회담이 열렸다."
+  },
+  {
+    "id": "world-jeannette-sinking-1881",
+    "slug": "jeannette-sinking-1881",
+    "mmdd": "06-13",
+    "year": 1881,
+    "solar_year": 1881,
+    "display_date": "1881년 6월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제니트호 침몰 — 북극의 얼음이 배를 부수다",
+    "one_liner": "1881년 6월 13일, 북극 해류를 따라 표류하던 USS 제니트호가 시베리아 앞바다의 얼음에 눌려 침몰했습니다.",
+    "location": {
+      "name": "시베리아 북쪽 북극해",
+      "country": "러시아",
+      "lat": 77.25,
+      "lng": 155.0
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 0.2,
+      "temp_min_c": -0.3,
+      "temp_max_c": 0.7,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1881_TMIN_2m.nc?var=tmin&latitude=77.2500&longitude=155.0000&time_start=1881-06-13T00:00:00Z&time_end=1881-06-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1881년 6월 13일 새벽, 북극 탐험선 USS 제니트호가 2년 가까이 얼음에 갇혀 표류한 끝에 시베리아 해안 북쪽에서 얼음에 눌려 침몰했다. 조지 드 롱 대장과 선원 33명은 배가 가라앉기 전에 보급품과 배를 얼음 위로 옮겼다. 이후 소형 보트로 시베리아 해안을 향해 떠났지만 8명이 목숨을 잃었다.",
+      "weather_context": "20CRv3 재분석에서 이날 시베리아 북쪽 북극해 격자는 최저 -0.3°C·최고 0.7°C, 강수량 0.6mm의 쌀쌀함 날씨로 재분석됩니다. 1881년 6월 13일 새벽, 북극의 얼음 사이에서 제니트호의 선체가 꺾이며 가라앉았다.",
+      "significance": "북극 탐험 시대의 대표적 비극으로, 북극 항로와 구조의 한계를 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Jeannette (1878) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Jeannette_(1878)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "arctic",
+      "1881",
+      "jeannette",
+      "shipwreck",
+      "ice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FMIB_46625_The_Jeannette.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FMIB_46625_The_Jeannette.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:FMIB_46625_The_Jeannette.jpeg",
+      "title": "File:FMIB 46625 The Jeannette.jpeg",
+      "dateLabel": "1882년",
+      "credit": "Raymond L. Newcomb / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "《The Jeannette》 — 1882년 간행된 제니트호 탐험기 책의 도판",
+      "verified": true
+    },
+    "whyThisDaySky": "1881년 6월 13일, 북극 해의 얼음이 제니트호를 부수며 선원들을 얼음 위에 남겼다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-hayabusa-return-2010",
+    "slug": "hayabusa-return-2010",
+    "mmdd": "06-13",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 6월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "하야부사 귀환 — 소행성의 먼지를 안고 지구에 내리다",
+    "one_liner": "2010년 6월 13일, 일본 탐사선 하야부사의 캡슐이 호주 사막에 떨어져 소행성 이토카와의 입자를 지구로 가져왔습니다.",
+    "location": {
+      "name": "호주 우메라 사막",
+      "country": "호주",
+      "lat": -31.15,
+      "lng": 136.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.1,
+      "temp_min_c": 6.2,
+      "temp_max_c": 14.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.2,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.1500&longitude=136.8000&start_date=2010-06-13&end_date=2010-06-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 6월 13일, 일본 우주항공연구개발기구(JAXA)의 소행성 탐사선 하야부사의 캡슐이 호주 남부 우메라 사막에 낙하했다. 캡슐에는 소행성 25143 이토카와에서 채취한 미립자가 들어 있었고, 이후 분석으로 소행성 물질임이 확인됐다. 하야부사 본체는 대기권에서 불타 사라졌고, 이는 소행성 시료를 지구로 가져온 최초의 사례가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 우메라 사막 격자는 흐림(WMO 3)에 최저 6.2°C·최고 14.4°C(일평균 10.1°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다. 2010년 6월 13일 밤, 호주 사막의 하늘에 불덩이가 지나며 하야부사의 캡슐이 내려앉았다.",
+      "significance": "소행성 표면 시료를 지구로 가져온 첫 사례로, 태양계 형성 연구에 귀중한 재료를 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hayabusa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hayabusa"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "japan",
+      "2010",
+      "hayabusa",
+      "asteroid",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hayabusa_Re-entry_seen_from_Sturt_Highway.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Hayabusa_Re-entry_seen_from_Sturt_Highway.jpg/1280px-Hayabusa_Re-entry_seen_from_Sturt_Highway.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hayabusa_Re-entry_seen_from_Sturt_Highway.jpg",
+      "title": "File:Hayabusa Re-entry seen from Sturt Highway.jpg",
+      "dateLabel": "2010-06-13 (확정)",
+      "credit": "C m handler / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "2010년 6월 13일, 호주 우메라 상공에서 대기권에 들어오는 하야부사 탐사선의 불꽃 궤적",
+      "verified": true
+    },
+    "whyThisDaySky": "2010년 6월 13일, 호주 사막의 밤하늘을 가른 불덩이가 소행성의 먼지를 싣고 내려왔다.",
+    "time_of_day": "night"
+  }
+]

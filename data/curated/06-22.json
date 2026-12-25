@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-korea-japan-treaty-1965",
+    "slug": "korea-japan-treaty-1965",
+    "mmdd": "06-22",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한일기본조약 조인 — 14년 협상 끝의 국교 정상화",
+    "one_liner": "1965년 6월 22일, 서울에서 한일기본조약이 조인돼 한일 양국이 국교를 정상화했습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.566,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.6,
+      "temp_min_c": 17.8,
+      "temp_max_c": 28.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.8,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=1965-06-22&end_date=1965-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 6월 22일, 대한민국과 일본은 서울에서 '대한민국과 일본국 간의 기본관계에 관한 조약'(한일기본조약)을 조인했다. 1951년부터 다섯 차례에 걸친 회담 끝에 이뤄진 국교 정상화였고, 조약에는 청구권 협정 등 네 개의 협정과 25개 문서가 딸렸다. 이 조약은 같은 해 12월 발효됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 17.8°C·최고 28.4°C(일평균 22.6°C)였고, 강수량 0.0mm, 최대 풍속 15.8km/h였습니다. 1965년 6월 22일, 초여름 서울에서 한일 양국의 대표가 조약에 서명했다.",
+      "significance": "한일 국교 정상화의 법적 기초로, 이후 양국 관계의 틀을 정했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한일기본조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9D%BC%EA%B8%B0%EB%B3%B8%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1965",
+      "korea-japan",
+      "treaty",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Chunichi1965-06-23-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chunichi1965-06-23-1.jpg/1280px-Chunichi1965-06-23-1.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Chunichi1965-06-23-1.jpg",
+      "title": "File:Chunichi1965-06-23-1.jpg",
+      "dateLabel": "1965-06-22 (확정)",
+      "credit": "中日新聞社 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 6월 22일, 한일기본조약 조인식에 임한 양국 대표 (일본 총리 관저, 주니치 신문)",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 6월 22일, 서울에서 한일 양국이 14년 협상 끝에 국교를 열었다."
+  },
+  {
+    "id": "world-barbarossa-1941",
+    "slug": "barbarossa-1941",
+    "mmdd": "06-22",
+    "year": 1941,
+    "solar_year": 1941,
+    "display_date": "1941년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바르바로사 작전 — 소련 침공의 시작",
+    "one_liner": "1941년 6월 22일, 독일과 추축국 군대가 소련을 침공하며 제2차 세계대전 최대의 지상전이 시작됐습니다.",
+    "location": {
+      "name": "소련 서부 국경 (브레스트)",
+      "country": "소련",
+      "lat": 52.1,
+      "lng": 23.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.6,
+      "temp_min_c": 10.9,
+      "temp_max_c": 22.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.8,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.1000&longitude=23.7000&start_date=1941-06-22&end_date=1941-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1941년 6월 22일 새벽, 독일과 추축국 군대가 길이 2,900km의 국경을 따라 소련을 침공했다. 380만 명이 넘는 병력이 동원된 인류 역사상 최대 규모의 군사 공격이었다. 독일군은 초반에 크게 진격했지만, 소련의 반격과 겨울, 긴 보급선에 부딪혀 결국 모스크바 앞에서 멈췄다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 서부 국경 격자는 흐림(WMO 3)에 최저 10.9°C·최고 22.3°C(일평균 17.6°C)였고, 강수량 0.0mm, 최대 풍속 18.8km/h였습니다. 1941년 6월 22일 새벽, 소련 서부 국경의 하늘에 포화가 번지며 침공이 시작됐다.",
+      "significance": "제2차 세계대전의 최대 전선을 연 공격으로, 이후 독일의 패배로 이어지는 전환의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Operation Barbarossa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ww2",
+      "1941",
+      "barbarossa",
+      "soviet-union",
+      "invasion"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Operation_Barbarossa_collage.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Operation_Barbarossa_collage.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Operation_Barbarossa_collage.jpg",
+      "title": "File:Operation Barbarossa collage.jpg",
+      "dateLabel": "2024년",
+      "credit": "Bundesarchiv, Bild 146-1974-099-19 / Kempe / CC-BY-SA 3.0 Samaryi Guraryi / Самарий Гурарий Ustinov / Александр Устинов Bundesarchiv, Bild 1",
+      "license": "CC0",
+      "captionKo": "바르바로사 작전 콜라주 — 독일군의 진격, 소련군 항전, 겨울 전투 장면 (연방기록원 등 자료, 2024년 제작)",
+      "verified": true
+    },
+    "whyThisDaySky": "1941년 6월 22일 새벽, 소련 서부의 하늘 아래로 380만 병력이 밀려들었다.",
+    "time_of_day": "dawn"
+  },
+  {
+    "id": "world-elie-tornado-2007",
+    "slug": "elie-tornado-2007",
+    "mmdd": "06-22",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엘리 F5 토네이도 — 캐나다를 덮친 가장 강한 회오리",
+    "one_liner": "2007년 6월 22일 저녁, 캐나다 매니토바주 엘리 마을에 F5 토네이도가 덮쳐 기록상 캐나다 최강의 토네이도가 됐습니다.",
+    "location": {
+      "name": "캐나다 매니토바주 엘리",
+      "country": "캐나다",
+      "lat": 49.901,
+      "lng": -97.758
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 20.3,
+      "temp_min_c": 13.2,
+      "temp_max_c": 28.7,
+      "precip_mm": 17.2,
+      "wind_kmh_max": 22.9,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.9010&longitude=-97.7580&start_date=2007-06-22&end_date=2007-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 6월 22일 저녁, 캐나다 매니토바주 위니펙 서쪽 엘리 마을에 강력한 토네이도가 덮쳤다. 크기는 작았지만 F5 등급을 받아 캐나다에서 기록된 가장 강한 토네이도가 됐다. 회오리는 특이하게 흔들리는 경로를 그리며 마을을 지나갔다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 매니토바주 엘리 격자는 폭우(WMO 65)에 최저 13.2°C·최고 28.7°C(일평균 20.3°C)였고, 강수량 17.2mm, 최대 풍속 22.9km/h였습니다. 2007년 6월 22일 저녁, 캐나다 매니토바 평원의 하늘에서 작고 강한 회오리가 내려왔다.",
+      "significance": "캐나다에서 관측된 유일한 F5 토네이도로, 북미 북부에서도 강력한 회오리가 가능함을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2007 Elie tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2007_Elie_tornado"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "tornado",
+      "2007",
+      "manitoba",
+      "elie",
+      "f5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/F5_tornado_Elie_Manitoba_2007.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/F5_tornado_Elie_Manitoba_2007.jpg/1280px-F5_tornado_Elie_Manitoba_2007.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg",
+      "title": "File:F5 tornado Elie Manitoba 2007.jpg",
+      "dateLabel": "2007-06-22 (확정)",
+      "credit": "Justin Hobson ( Justin1569 at English Wikipedia ) / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "2007년 6월 22일 저녁, 매니토바주 엘리로 다가오는 F5 토네이도 (저스틴 홉슨 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 6월 22일 저녁, 캐나다 평원의 하늘에서 F5 회오리가 엘리를 덮쳤다.",
+    "time_of_day": "dusk"
+  }
+]

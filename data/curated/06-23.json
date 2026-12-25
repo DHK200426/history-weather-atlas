@@ -1,0 +1,230 @@
+[
+  {
+    "id": "world-tham-luang-2018",
+    "slug": "tham-luang-2018",
+    "mmdd": "06-23",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 6월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "탐루앙 동굴 — 폭우가 12명의 아이들을 가두다",
+    "one_liner": "2018년 6월 23일, 태국 탐루앙 동굴에 들어간 축구팀 소년들과 코치가 몬순 폭우로 길이 막혀 18일 만에 구조됐습니다.",
+    "location": {
+      "name": "태국 치앙라이주 탐루앙 동굴",
+      "country": "태국",
+      "lat": 20.3817,
+      "lng": 99.8683
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 25.9,
+      "temp_min_c": 22.1,
+      "temp_max_c": 30.3,
+      "precip_mm": 2.9,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.3817&longitude=99.8683&start_date=2018-06-23&end_date=2018-06-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 6월 23일, 태국 치앙라이주의 탐루앙 동굴에 들어간 축구팀 소년 12명과 코치가 몬순 폭우로 불어난 물에 길이 막혀 갇혔다. 수위가 계속 오르는 가운데 국제 구조팀이 동굴을 탐색했고, 7월 2일 아이들이 동굴 깊은 곳에서 살아 있는 것을 확인했다. 7월 8~10일 잠수사들의 안내로 모두 구조됐다.",
+      "weather_context": "ERA5 재분석에서 이날 태국 치앙라이주 탐루앙 동굴 격자는 비(WMO 61)에 최저 22.1°C·최고 30.3°C(일평균 25.9°C)였고, 강수량 2.9mm, 최대 풍속 7.9km/h였습니다. 2018년 6월 23일, 태국 북부에 몬순 폭우가 시작되며 탐루앙 동굴로 물이 밀려들었다.",
+      "significance": "몬순의 힘과 구조의 한계를 보여준 사건으로, 세계적인 구조 작전의 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tham Luang cave rescue (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "thailand",
+      "2018",
+      "cave",
+      "monsoon",
+      "rescue"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg/1280px-4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg",
+      "title": "File:4547292 Cave rescue divers prepare dive equipment at Tham Luang cave.jpg",
+      "dateLabel": "2018-07-02 (확정)",
+      "credit": "U.S. Air Force Capt. Jessica Tait 353rd Special Operations Group Public Affairs / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2018년 7월 2일, 탐루앙 동굴 구조를 준비하는 잠수사들과 구조대원들 (미 공군)",
+      "verified": true
+    },
+    "whyThisDaySky": "2018년 6월 23일, 태국의 하늘에서 쏟아진 몬순의 비가 동굴 입구를 물로 막았다."
+  },
+  {
+    "id": "world-wallenda-2013",
+    "slug": "wallenda-2013",
+    "mmdd": "06-23",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 6월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "월렌다, 그랜드캐니언을 줄 위로 건너다",
+    "one_liner": "2013년 6월 23일, 닉 월렌다가 안전줄 없이 그랜드캐니언 협곡 위 550m 높이의 줄을 걸었습니다.",
+    "location": {
+      "name": "미국 애리조나주 그랜드캐니언",
+      "country": "미국",
+      "lat": 36.1,
+      "lng": -112.1
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 30.5,
+      "temp_min_c": 22.5,
+      "temp_max_c": 36.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.2,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.1000&longitude=-112.1000&start_date=2013-06-23&end_date=2013-06-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 6월 23일, 닉 월렌다가 미국 애리조나주 그랜드캐니언 협곡 위 약 550m 높이에 걸린 외줄을 안전장치 없이 걸어 건넜다. 길이는 400m가 넘었고, 이 장면은 텔레비전으로 생중계됐다. 그는 이탈리아·일본계 가족의 7대째 줄타기 수행자다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 애리조나주 그랜드캐니언 격자는 흐림(WMO 3)에 최저 22.5°C·최고 36.8°C(일평균 30.5°C)였고, 강수량 0.0mm, 최대 풍속 21.2km/h였습니다. 2013년 6월 23일, 그랜드캐니언의 깊은 하늘 위로 한 사람이 외줄을 걸었다.",
+      "significance": "안전줄 없이 협곡 위를 걸은 첫 사례로, 생중계되며 큰 화제가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nik Wallenda (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nik_Wallenda"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2013",
+      "wallenda",
+      "grand-canyon",
+      "tightrope"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Nik_Wallenda_Trains_for_Grand_Canyon_Walk_with_large_fan_at_Nathan_Benderson_Park%2C_June_14%2C_2013.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Nik_Wallenda_Trains_for_Grand_Canyon_Walk_with_large_fan_at_Nathan_Benderson_Park%2C_June_14%2C_2013.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nik_Wallenda_Trains_for_Grand_Canyon_Walk_with_large_fan_at_Nathan_Benderson_Park,_June_14,_2013.jpg",
+      "title": "File:Nik Wallenda Trains for Grand Canyon Walk with large fan at Nathan Benderson Park, June 14, 2013.jpg",
+      "dateLabel": "2013-06-14 (확정)",
+      "credit": "Jennifer Huber / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "2013년 6월 14일, 그랜드캐니언 도보를 앞두고 플로리다에서 훈련하는 닉 월렌다 (제니퍼 후버 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2013년 6월 23일, 그랜드캐니언의 하늘 높이에 걸린 외줄을 한 사람이 걸어 건넜다."
+  },
+  {
+    "id": "world-henry-larsen-1940",
+    "slug": "henry-larsen-1940",
+    "mmdd": "06-23",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 6월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세인트 로크호 — 서쪽에서 동쪽으로 북서항로에 오르다",
+    "one_liner": "1940년 6월, 헨리 라슨이 이끄는 RCMP 경찰함 세인트 로크호가 밴쿠버를 떠나 북서항로 서→동 첫 통과에 나섰습니다.",
+    "location": {
+      "name": "캐나다 브리티시컬럼비아주 밴쿠버",
+      "country": "캐나다",
+      "lat": 49.28,
+      "lng": -123.12
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.3,
+      "temp_min_c": 9.7,
+      "temp_max_c": 21.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1940_TMIN_2m.nc?var=tmin&latitude=49.2800&longitude=236.8800&time_start=1940-06-23T00:00:00Z&time_end=1940-06-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1940년 6월, 헨리 라슨이 이끄는 캐나다 왕립기마경찰(RCMP)의 경찰함 세인트 로크호가 밴쿠버를 떠나 북서항로를 서쪽에서 동쪽으로 통과하는 항해에 나섰다. 포인트배로 동쪽 얼음에 막혀 첫 겨울을 빅토리아섬에서 보내야 했고, 항해는 1942년까지 이어졌다. 그는 아문센 이후 두 번째이자 서→동으로는 첫 북서항로 통과가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 브리티시컬럼비아주 밴쿠버 격자는 최저 9.7°C·최고 21.0°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1940년 6월, 밴쿠버를 떠난 세인트 로크호가 북극의 얼음 바다로 들어섰다.",
+      "significance": "북서항로를 서쪽에서 동쪽으로 처음 통과한 항해로, 캐나다 북극 항로 탐사의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Henry Larsen (explorer) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Henry_Larsen_(explorer)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "canada",
+      "1940",
+      "arctic",
+      "northwest-passage",
+      "st-roch"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/St._Roch_ship_Vancouver.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/St._Roch_ship_Vancouver.jpg/1280px-St._Roch_ship_Vancouver.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:St._Roch_ship_Vancouver.jpg",
+      "title": "File:St. Roch ship Vancouver.jpg",
+      "dateLabel": "1929년경 (추정)",
+      "credit": "Matthews, James Skitt, Major (1878-1970) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1929년 무렵 밴쿠버의 RCMP 경찰함 세인트 로크호 (제임스 스키트 매슈스 소장)",
+      "verified": true
+    },
+    "whyThisDaySky": "1940년 6월, 밴쿠버의 하늘 아래를 떠난 작은 배가 얼음 바다를 동쪽으로 향했다."
+  }
+]

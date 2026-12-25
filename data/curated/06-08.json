@@ -1,0 +1,220 @@
+[
+  {
+    "id": "world-laki-1783",
+    "slug": "laki-1783",
+    "mmdd": "06-08",
+    "year": 1783,
+    "solar_year": 1783,
+    "display_date": "1783년 6월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라키 분화 — 유독한 안개가 하늘을 덮다",
+    "one_liner": "1783년 6월 8일, 아이슬란드 라키 화산의 거대한 균열이 열려 8개월간 분화하며 유럽 하늘을 유독한 안개로 덮었습니다.",
+    "location": {
+      "name": "아이슬란드 라키 화산",
+      "country": "아이슬란드",
+      "lat": 64.0647,
+      "lng": -18.2261
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "fog",
+      "label": "유독한 연무",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "18세기 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "On 8 June 1783, a 25 km-long fissure of at least 130 vents opened with phreatomagmatic explosions because of the groundwater interacting with the rising basalt magma.",
+      "hanja_seal": "霧",
+      "source_name": "Wikipedia — Laki",
+      "source_url": "https://en.wikipedia.org/wiki/Laki"
+    },
+    "editorial": {
+      "summary": "1783년 6월 8일, 아이슬란드 라키 화산에서 길이 25km에 이르는 균열이 열리며 130개 넘는 분출구가 분화를 시작했다. 분화는 8개월간 계속돼 막대한 양의 용암과 이산화황을 내뿜었고, 유독한 안개가 유럽 전역으로 퍼져 흉작과 혹독한 겨울을 불렀다. 아이슬란드에서는 인구의 5분의 1이 숨진 것으로 평가된다.",
+      "weather_context": "1783년 6월 8일, 라키의 균열이 열리고 유독한 연무가 하늘을 타고 유럽으로 흘러갔다.",
+      "significance": "근대 유럽의 기후와 사회를 뒤흔든 대분화로, 화산이 하늘을 거쳐 사회를 바꾼 대표 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Laki (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Laki"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "volcano",
+      "1783",
+      "iceland",
+      "laki",
+      "haze"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1783년 6월 8일, 라키가 뿜은 유독한 연무가 유럽의 하늘을 덮고 혹독한 겨울을 불렀다."
+  },
+  {
+    "id": "world-everest-mallory-1924",
+    "slug": "everest-mallory-1924",
+    "mmdd": "06-08",
+    "year": 1924,
+    "solar_year": 1924,
+    "display_date": "1924년 6월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "말로리와 어바인 — 에베레스트 북릉에서 사라지다",
+    "one_liner": "1924년 6월 8일, 조지 말로리와 앤드루 어바인이 에베레스트 마지막 정상 공격에 올랐다가 사라졌습니다.",
+    "location": {
+      "name": "에베레스트 북릉 (티베트 쪽)",
+      "country": "중국",
+      "lat": 27.9881,
+      "lng": 86.925
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.4,
+      "temp_min_c": 6.7,
+      "temp_max_c": 10.1,
+      "precip_mm": 10.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 39.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1924_TMIN_2m.nc?var=tmin&latitude=27.9881&longitude=86.9250&time_start=1924-06-08T00:00:00Z&time_end=1924-06-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1924년 영국 에베레스트 원정대는 세 번째 정상 공격에서 조지 말로리와 앤드루 어바인을 8,000m 이상으로 보냈다. 두 사람은 6월 8일 정상을 향해 올라간 뒤 돌아오지 않았다. 정상에 닿았는지는 지금도 확인되지 않았고, 말로리의 시신은 1999년 8,156m 지점에서 발견됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 에베레스트 북릉 격자는 최저 6.7°C·최고 10.1°C, 강수량 10.0mm의 비 날씨로 재분석됩니다. 1924년 6월 8일, 에베레스트 북릉의 높은 하늘 아래 말로리와 어바인이 마지막으로 올라섰다.",
+      "significance": "인류 첫 에베레스트 정상 도전의 상징이 된 실종으로, 등반사 최대의 미스터리가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1924 British Mount Everest expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "everest",
+      "1924",
+      "mallory",
+      "irvine",
+      "climbing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%27Tabloid%27_medicine_chest_used_on_1924_Mount_Everest_Expediti_Wellcome_L0059097.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/%27Tabloid%27_medicine_chest_used_on_1924_Mount_Everest_Expediti_Wellcome_L0059097.jpg/1280px-%27Tabloid%27_medicine_chest_used_on_1924_Mount_Everest_Expediti_Wellcome_L0059097.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%27Tabloid%27_medicine_chest_used_on_1924_Mount_Everest_Expediti_Wellcome_L0059097.jpg",
+      "title": "File:'Tabloid' medicine chest used on 1924 Mount Everest Expediti Wellcome L0059097.jpg",
+      "dateLabel": "1924년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "'탭로이드' 구급 상자 — 1924년 영국 에베레스트 원정대가 지니고 간 의약품 상자 (웰컴 컬렉션 소장)",
+      "verified": true
+    },
+    "whyThisDaySky": "1924년 6월 8일, 에베레스트의 높은 하늘 아래 말로리와 어바인이 사라졌다."
+  },
+  {
+    "id": "world-topeka-tornado-1966",
+    "slug": "topeka-tornado-1966",
+    "mmdd": "06-08",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 6월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "토피카 F5 토네이도 — 1966년 캔자스의 저녁",
+    "one_liner": "1966년 6월 8일 저녁, 캔자스주 토피카를 F5 토네이도가 덮쳐 17명이 숨지고 450명이 다쳤습니다.",
+    "location": {
+      "name": "미국 캔자스주 토피카",
+      "country": "미국",
+      "lat": 39.0473,
+      "lng": -95.6752
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 20.8,
+      "temp_min_c": 16.5,
+      "temp_max_c": 25.9,
+      "precip_mm": 23.1,
+      "wind_kmh_max": 26.6,
+      "station_distance_km": 0.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0473&longitude=-95.6752&start_date=1966-06-08&end_date=1966-06-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 6월 8일 저녁, 캔자스주 토피카를 F5 토네이도가 강타했다. 6월 2일부터 12일까지 이어진 대발생에서 토네이도 57개가 발생해 18명이 숨졌는데, 그중 17명이 토피카의 이 토네이도에서 나왔다. 회오리는 도시 남서쪽에서 북동쪽으로 가로지르며 주택가와 학교를 무너뜨렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캔자스주 토피카 격자는 비(WMO 63)에 최저 16.5°C·최고 25.9°C(일평균 20.8°C)였고, 강수량 23.1mm, 최대 풍속 26.6km/h였습니다. 1966년 6월 8일 저녁, 캔자스의 뇌우가 토피카 시내를 남서쪽에서 북동쪽으로 가로질렀다.",
+      "significance": "미국 역대 최악의 토네이도 중 하나로, 도시 방재와 기상 감시망을 강화하는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tornado outbreak sequence of June 1966 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_sequence_of_June_1966"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "1966",
+      "kansas",
+      "topeka",
+      "f5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Topeka_tornado_1966.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Topeka_tornado_1966.jpg/1280px-Topeka_tornado_1966.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Topeka_tornado_1966.jpg",
+      "title": "File:Topeka tornado 1966.jpg",
+      "dateLabel": "1966-06-08 (확정)",
+      "credit": "Perry Riddle (d. 2017) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1966년 6월 8일 저녁, 토피카 시내로 접근하는 F5 토네이도 (페리 리들 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1966년 6월 8일 저녁, 토피카의 하늘에서 F5 토네이도가 내려와 도시를 갈랐다.",
+    "time_of_day": "dusk"
+  }
+]

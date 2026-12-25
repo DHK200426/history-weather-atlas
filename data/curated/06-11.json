@@ -1,0 +1,235 @@
+[
+  {
+    "id": "kr-jeonju-treaty-1894",
+    "slug": "jeonju-treaty-1894",
+    "mmdd": "06-11",
+    "year": 1894,
+    "solar_year": 1894,
+    "display_date": "1894년 6월 11일 (음력 5월 8일)",
+    "calendar_type": "lunar",
+    "calendar_note": "동학농민혁명 참여자 명예회복 심의위원회 일지에 따라 음력 5월 8일을 양력 1894년 6월 11일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "전주 화약 — 동학농민군, 폐정개혁을 약속받다",
+    "one_liner": "1894년 6월 11일(음력 5월 8일), 동학농민군과 조선 정부가 전주에서 화약을 맺고 농민군이 전주성을 떠났습니다.",
+    "location": {
+      "name": "조선 전주성",
+      "country": "조선",
+      "lat": 35.8136,
+      "lng": 127.153
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.7,
+      "temp_min_c": 13.7,
+      "temp_max_c": 25.7,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1894_TMIN_2m.nc?var=tmin&latitude=35.8136&longitude=127.1530&time_start=1894-06-11T00:00:00Z&time_end=1894-06-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1894년 6월 11일(음력 5월 8일), 전주성을 점령한 동학농민군과 조선 정부가 전주화약을 맺었다. 정부는 폐정개혁안을 시행하기로 약속했고 농민군은 전주성을 떠나 각 고을에 집강소를 두고 지방 개혁을 맡았다. 그러나 청군과 일본군의 개입으로 정세가 바뀌며 갈등은 다시 무장 충돌로 번졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 전주성 격자는 최저 13.7°C·최고 25.7°C, 강수량 0.8mm의 비 없음 날씨로 재분석됩니다. 1894년 6월 11일, 초여름 전주성의 성문이 열리고 농민군이 성 밖으로 나갔다.",
+      "significance": "동학농민혁명이 전라도 각지에 집강소를 세워 농민 자치를 시도하는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 전주 화약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC%ED%99%94%EC%95%BD"
+        },
+        {
+          "title": "동학농민혁명 참여자 명예회복 심의위원회 — 주요 활동일지",
+          "url": "https://cdpr.go.kr/commit/?menu=223"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1894",
+      "donghak",
+      "jeonju",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jeon_Bong-jun.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jeon_Bong-jun.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeon_Bong-jun.JPG",
+      "title": "File:Jeon Bong-jun.JPG",
+      "dateLabel": "1895년",
+      "credit": "Murakami Tenshin (村上天眞) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "체포된 동학농민군 지휘관 전봉준(가운데)과 전라도 관찰사 박제순 일행 — 1895년 체포 당시 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1894년 6월 11일, 전주성에서 동학농민군과 정부가 손을 잡고 개혁을 약속했다."
+  },
+  {
+    "id": "world-alcatraz-escape-1962",
+    "slug": "alcatraz-escape-1962",
+    "mmdd": "06-11",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 6월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알카트레이즈 탈옥 — 종이 인형을 남기고 사라진 세 사람",
+    "one_liner": "1962년 6월 11일 밤, 프랭크 모리스와 앵글린 형제가 알카트레이즈 연방교도소를 빠져나갔습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 알카트레이즈섬",
+      "country": "미국",
+      "lat": 37.8267,
+      "lng": -122.4233
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.6,
+      "temp_min_c": 9.8,
+      "temp_max_c": 16.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.4,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.8267&longitude=-122.4233&start_date=1962-06-11&end_date=1962-06-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 6월 11일 밤, 프랭크 모리스와 존·클래런스 앵글린 형제가 알카트레이즈 연방교도소에서 탈옥했다. 세 사람은 6개월에 걸쳐 환풍구를 파내고 종이 반죽으로 만든 머리 모형을 침대에 얹어 두었다. 침대 시트로 만든 뗏목으로 섬을 떠난 뒤 이들은 다시 발견되지 않았고, 오늘날까지 생존 여부가 확인되지 않았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 알카트레이즈섬 격자는 흐림(WMO 3)에 최저 9.8°C·최고 16.7°C(일평균 12.6°C)였고, 강수량 0.0mm, 최대 풍속 19.4km/h였습니다. 1962년 6월 11일 밤, 샌프란시스코만의 어둠 속으로 알카트레이즈의 탈옥자들이 배를 띄웠다.",
+      "significance": "미국 최고 보안 교도소에서 실제로 일어난 탈옥으로, 이후 교도소 보안 체계가 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — June 1962 Alcatraz escape (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/June_1962_Alcatraz_escape"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "alcatraz",
+      "1962",
+      "escape",
+      "san-francisco",
+      "prison"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg/1280px-Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+      "title": "File:Dummy head made by Frank Morris to facilitate his escape from Alcatraz in 1962.jpg",
+      "dateLabel": "1962년",
+      "credit": "FBI / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1962년, 탈옥을 꾸민 프랭크 모리스의 감방에서 발견된 종이 반죽 머리 모형 (FBI)",
+      "verified": true
+    },
+    "whyThisDaySky": "1962년 6월 11일 밤, 샌프란시스코만의 어둠이 알카트레이즈의 탈옥을 감췄다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-chittagong-mudslides-2007",
+    "slug": "chittagong-mudslides-2007",
+    "mmdd": "06-11",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 6월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "치타공 산사태 — 몬순의 비가 언덕의 흙을 쓸어내리다",
+    "one_liner": "2007년 6월 11일, 방글라데시 치타공에 몬순 폭우가 쏟아져 산사태가 슬럼가를 덮치며 128명이 숨졌습니다.",
+    "location": {
+      "name": "방글라데시 치타공",
+      "country": "방글라데시",
+      "lat": 22.3569,
+      "lng": 91.7832
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.3,
+      "temp_min_c": 25.8,
+      "temp_max_c": 26.8,
+      "precip_mm": 33.0,
+      "wind_kmh_max": 28.3,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.3569&longitude=91.7832&start_date=2007-06-11&end_date=2007-06-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 6월 11일, 방글라데시 남동부 항구도시 치타공에 몬순 폭우가 쏟아져 언덕 곳곳에서 산사태가 났다. 흙과 무너진 건물이 언덕 아래 판잣집들을 덮쳐 최소 128명이 숨지고 150명 넘게 다쳤으며, 6월 초에는 도시의 3분의 1이 물에 잠겼다. 정부는 피해가 큰 지역에서 8,000명을 대피시켰다.",
+      "weather_context": "ERA5 재분석에서 이날 방글라데시 치타공 격자는 비(WMO 63)에 최저 25.8°C·최고 26.8°C(일평균 26.3°C)였고, 강수량 33.0mm, 최대 풍속 28.3km/h였습니다. 2007년 6월 11일, 몬순의 비구름이 치타공 상공에 머물며 언덕의 흙을 씻어 내렸다.",
+      "significance": "몬순 폭우와 무분별한 언덕 깎기가 겹친 재해로, 방글라데시 도시 개발과 재해 대비의 문제를 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2007 Chittagong mudslides (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2007_Chittagong_mudslides"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "bangladesh",
+      "2007",
+      "monsoon",
+      "landslide",
+      "chittagong"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/2007_Bangladesh_mudslides_TRMM.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/2007_Bangladesh_mudslides_TRMM.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2007_Bangladesh_mudslides_TRMM.jpg",
+      "title": "File:2007 Bangladesh mudslides TRMM.jpg",
+      "dateLabel": "2007-06-12 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2007년 6월 12일 방글라데시 치타공 일대의 폭우를 담은 TRMM 위성 이미지 (NASA)",
+      "verified": true
+    },
+    "whyThisDaySky": "2007년 6월 11일, 몬순의 폭우가 치타공의 언덕을 무너뜨리며 마을을 삼켰다."
+  }
+]

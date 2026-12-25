@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-pow-release-1953",
+    "slug": "pow-release-1953",
+    "mmdd": "06-18",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 6월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "반공포로 석방 — 휴전을 앞두고 2만 7천 명을 풀어주다",
+    "one_liner": "1953년 6월 18일, 이승만 대통령이 유엔군 동의 없이 반공포로 2만 7천여 명을 석방했습니다.",
+    "location": {
+      "name": "대한민국 경상남도 거제도",
+      "country": "대한민국",
+      "lat": 34.88,
+      "lng": 128.622
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 20.9,
+      "temp_min_c": 19.4,
+      "temp_max_c": 23.0,
+      "precip_mm": 17.9,
+      "wind_kmh_max": 22.3,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8800&longitude=128.6220&start_date=1953-06-18&end_date=1953-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 6월 18일, 휴전 협상이 진행되던 가운데 이승만 대통령은 원용덕 헌병총사령관에게 송환을 거부하는 반공포로를 풀어주도록 지시했다. 자정을 전후해 부산·마산·대구·거제 등 수용소에서 2만 7천여 명이 석방됐고, 탈출 과정에서 61명이 희생됐다. 이 사건으로 휴전 협상은 다시 흔들렸고, 이승만은 미국에 한미상호방위조약을 약속받았다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 경상남도 거제도 격자는 비(WMO 63)에 최저 19.4°C·최고 23.0°C(일평균 20.9°C)였고, 강수량 17.9mm, 최대 풍속 22.3km/h였습니다. 1953년 6월 18일 자정을 전후해 거제도 수용소의 문이 열리고 포로들이 밤길로 나섰다.",
+      "significance": "휴전 협상을 흔들어 한미상호방위조약을 이끌어낸 사건으로, 전쟁 직후 한미 동맹의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 반공포로 석방사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%98%EA%B3%B5%ED%8F%AC%EB%A1%9C_%EC%84%9D%EB%B0%A9%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1953",
+      "korean-war",
+      "pow",
+      "armistice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Geoje-POW_Camp_entrance.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Geoje-POW_Camp_entrance.jpg/1280px-Geoje-POW_Camp_entrance.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Geoje-POW_Camp_entrance.jpg",
+      "title": "File:Geoje-POW Camp entrance.jpg",
+      "dateLabel": "2010-07-23 (확정)",
+      "credit": "Kang Byeong Kee / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "captionKo": "거제포로수용소 유적공원 입구 (2010년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1953년 6월 18일 자정, 거제도 수용소의 문이 열리며 2만 7천 명이 밤길로 나섰다.",
+    "time_of_day": "night",
+    "local_time_label": "자정 전후"
+  },
+  {
+    "id": "world-waterloo-1815",
+    "slug": "waterloo-1815",
+    "mmdd": "06-18",
+    "year": 1815,
+    "solar_year": 1815,
+    "display_date": "1815년 6월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "워털루 — 비에 젖은 땅이 지연시킨 공격",
+    "one_liner": "1815년 6월 18일, 나폴레옹은 전날 밤부터 내린 비로 질척한 땅 때문에 공격을 늦췄고 웰링턴에게 패했습니다.",
+    "location": {
+      "name": "벨기에 워털루",
+      "country": "벨기에",
+      "lat": 50.6781,
+      "lng": 4.4122
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "비 · 질척한 땅",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "19세기 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "the horrible weather, that had softened the ground, and rendered the offensive movements so toilsome, and retarded till one o'clock the attack that should have been made in the morning",
+      "hanja_seal": "雨",
+      "source_name": "Wikipedia — Battle of Waterloo",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+    },
+    "editorial": {
+      "summary": "1815년 6월 18일, 나폴레옹의 프랑스군이 벨기에 워털루에서 웰링턴의 영국·네덜란드 연합군과 블뤼허의 프로이센군에게 패했다. 전날 밤부터 내린 비로 땅이 질척해져 포병과 보병의 움직임이 둔해졌고, 나폴레옹은 공격을 늦게 시작해야 했다. 이날의 패배로 나폴레옹은 다시 황제 자리에서 물러났다.",
+      "weather_context": "1815년 6월 18일, 밤새 내린 비로 워털루의 밀밭이 질척해지며 프랑스군의 공격이 미뤄졌다.",
+      "significance": "나폴레옹 시대를 끝낸 전투로, 유럽의 세력 균형을 다시 짰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Waterloo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "napoleon",
+      "1815",
+      "waterloo",
+      "belgium",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1815년 6월 18일, 비에 젖어 미끄러운 워털루의 땅이 나폴레옹의 공격을 늦췄다."
+  },
+  {
+    "id": "world-sally-ride-1983",
+    "slug": "sally-ride-1983",
+    "mmdd": "06-18",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 6월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "샐리 라이드 — 미국 여성 최초로 우주에 오르다",
+    "one_liner": "1983년 6월 18일, 챌린저호 STS-7 임무에 탑승한 샐리 라이드가 미국 여성 최초로 우주에 올랐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 25.4,
+      "temp_min_c": 23.7,
+      "temp_max_c": 27.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.6,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1983-06-18&end_date=1983-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 6월 18일, 우주왕복선 챌린저호가 STS-7 임무로 발사돼 샐리 라이드가 미국 여성 최초로 우주에 올랐다. 그녀는 32세로 당시 미국 최연소 우주비행사였고, 로봇 팔을 조작해 위성을 배치했다. 임무는 닷새간 이어졌고, 1995년에는 우주왕복선 임무를 지휘하는 첫 여성이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 23.7°C·최고 27.1°C(일평균 25.4°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다. 1983년 6월 18일, 챌린저호가 플로리다의 아침 하늘을 가르며 샐리 라이드를 궤도로 올렸다.",
+      "significance": "미국 여성 최초의 우주비행으로, 이후 여성 우주비행사의 길을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sally Ride (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sally_Ride"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "1983",
+      "sally-ride",
+      "sts-7",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/STS-7_-_Sally_Ride%2C_first_American_woman_in_space%2C_during_STS-7_mission_%28s07-31-1603%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/STS-7_-_Sally_Ride%2C_first_American_woman_in_space%2C_during_STS-7_mission_%28s07-31-1603%29.jpg/1280px-STS-7_-_Sally_Ride%2C_first_American_woman_in_space%2C_during_STS-7_mission_%28s07-31-1603%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-7_-_Sally_Ride,_first_American_woman_in_space,_during_STS-7_mission_(s07-31-1603).jpg",
+      "title": "File:STS-7 - Sally Ride, first American woman in space, during STS-7 mission (s07-31-1603).jpg",
+      "dateLabel": "1983년 6월 (확정)",
+      "credit": "NASA Johnson Space Center / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1983년 6월 STS-7 임무 중 우주왕복선 챌린저호 안의 샐리 라이드 (NASA)",
+      "verified": true
+    },
+    "whyThisDaySky": "1983년 6월 18일, 플로리다의 하늘을 가른 챌린저호에 미국 여성 최초의 우주비행사가 탔다."
+  }
+]

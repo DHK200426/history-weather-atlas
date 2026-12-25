@@ -1,0 +1,232 @@
+[
+  {
+    "id": "kr-lee-han-yeol-1987",
+    "slug": "lee-han-yeol-1987",
+    "mmdd": "06-09",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 6월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "이한열, 최루탄을 맞고 쓰러지다",
+    "one_liner": "1987년 6월 9일, 연세대학교에서 시위에 참가한 이한열이 경찰이 쏜 최루탄을 머리에 맞고 쓰러졌습니다.",
+    "location": {
+      "name": "대한민국 서울 연세대학교",
+      "country": "대한민국",
+      "lat": 37.5572,
+      "lng": 126.937
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 19.3,
+      "temp_min_c": 13.6,
+      "temp_max_c": 24.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.2,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5572&longitude=126.9370&start_date=1987-06-09&end_date=1987-06-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 6월 9일, 다음 날로 예정된 '고문살인 은폐 규탄 및 호헌 철폐 국민대회'를 앞두고 연세대에서 열린 출정 결의대회 뒤 시위 도중 이한열이 경찰이 쏜 최루탄에 뒷머리를 맞아 쓰러졌다. 그는 한 달 동안 사경을 헤매다 7월 5일 스무 살의 나이로 숨졌다. 피를 흘리며 부축받는 사진이 널리 퍼지며 6월 민주항쟁의 도화선이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 연세대학교 격자는 구름 조금(WMO 1)에 최저 13.6°C·최고 24.4°C(일평균 19.3°C)였고, 강수량 0.0mm, 최대 풍속 10.2km/h였습니다. 1987년 6월 9일, 초여름 서울의 거리에서 이한열이 최루탄을 맞고 쓰러졌다.",
+      "significance": "6월 민주항쟁을 전국으로 번지게 한 계기로, 6·29 선언으로 이어지는 흐름을 만들었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 이한열 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%9C%EC%97%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1987",
+      "lee-han-yeol",
+      "june-struggle",
+      "yonsei"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lee_han_yeol_memorial.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lee_han_yeol_memorial.JPG/1280px-Lee_han_yeol_memorial.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lee_han_yeol_memorial.JPG",
+      "title": "File:Lee han yeol memorial.JPG",
+      "dateLabel": "2009-02-02 (확정)",
+      "credit": "Thinkinglex / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "연세대학교 신촌캠퍼스에 세워진 이한열 추모비 (2009년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1987년 6월 9일, 연세대 거리에서 최루탄에 쓰러진 이한열의 모습이 6월 항쟁을 불렀다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-black-hills-flood-1972",
+    "slug": "black-hills-flood-1972",
+    "mmdd": "06-09",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 6월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "블랙힐스 홍수 — 래피드시티를 덮친 밤의 폭우",
+    "one_liner": "1972년 6월 9~10일, 사우스다코타주 블랙힐스에 380mm 넘는 비가 쏟아져 래피드시티에 홍수가 나 238명이 숨졌습니다.",
+    "location": {
+      "name": "미국 사우스다코타주 래피드시티",
+      "country": "미국",
+      "lat": 44.0578,
+      "lng": -103.2868
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 19.3,
+      "temp_min_c": 15.3,
+      "temp_max_c": 26.0,
+      "precip_mm": 47.1,
+      "wind_kmh_max": 21.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.0578&longitude=-103.2868&start_date=1972-06-09&end_date=1972-06-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 6월 9일 밤부터 10일 새벽 사이, 사우스다코타주 블랙힐스 동쪽에 15인치(약 380mm)의 비가 좁은 지역에 쏟아졌다. 래피드크리크 등의 물길이 넘쳐 래피드시티가 물에 잠겼고 238명이 숨졌다. 그날 밤 시내를 찾았던 사람들과 반지하 주택의 주민들이 특히 큰 피해를 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 사우스다코타주 래피드시티 격자는 폭우(WMO 65)에 최저 15.3°C·최고 26.0°C(일평균 19.3°C)였고, 강수량 47.1mm, 최대 풍속 21.2km/h였습니다. 1972년 6월 9일 밤, 블랙힐스 상공에 멈춘 뇌우가 래피드시티에 기습적인 폭우를 쏟았다.",
+      "significance": "미국 역사상 가장 치명적인 홍수 중 하나로, 도시 하천 정비와 홍수 예보 체계에 큰 영향을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1972 Black Hills flood (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1972_Black_Hills_flood"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "flood",
+      "1972",
+      "south-dakota",
+      "rapid-city",
+      "rain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Rapid_City_SD_wea00703.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rapid_City_SD_wea00703.jpg/1280px-Rapid_City_SD_wea00703.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rapid_City_SD_wea00703.jpg",
+      "title": "File:Rapid City SD wea00703.jpg",
+      "dateLabel": "1972년 6월 (확정)",
+      "credit": "NOAA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 6월 9~10일 홍수 이후 폐허가 된 래피드시티 (NOAA)",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 6월 9일 밤, 블랙힐스에 쏟아진 폭우가 래피드시티의 골짜기를 물로 채웠다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-kingsford-smith-1928",
+    "slug": "kingsford-smith-1928",
+    "mmdd": "06-09",
+    "year": 1928,
+    "solar_year": 1928,
+    "display_date": "1928년 6월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "서던 크로스 — 태평양을 처음 건넌 비행기",
+    "one_liner": "1928년 6월 9일, 찰스 킹스퍼드 스미스가 조종한 '서던 크로스'가 미국에서 브리즈번까지 태평양 첫 비행을 마쳤습니다.",
+    "location": {
+      "name": "호주 브리즈번",
+      "country": "호주",
+      "lat": -27.47,
+      "lng": 153.03
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.4,
+      "temp_min_c": 11.7,
+      "temp_max_c": 19.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=-27.4700&longitude=153.0300&time_start=1928-06-09T00:00:00Z&time_end=1928-06-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1928년 5월 31일 미국 캘리포니아를 출발한 '서던 크로스'는 하와이와 피지를 거치는 세 구간 비행 끝에 6월 9일 호주 브리즈번에 도착했다. 조종사 찰스 킹스퍼드 스미스와 부조종사 찰스 울름은 태평양을 처음으로 비행기로 건넜다. 8,300km가 넘는 항로는 구름과 뇌우, 야간 비행을 넘어야 하는 항해였다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 브리즈번 격자는 최저 11.7°C·최고 19.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1928년 6월 9일, 태평양의 거대한 하늘을 건넌 '서던 크로스'가 브리즈번 상공에 나타났다.",
+      "significance": "태평양 횡단 시대를 연 비행으로, 이후 남태평양 항공로의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Charles Kingsford Smith (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Charles_Kingsford_Smith"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1928",
+      "transpacific",
+      "kingsford-smith",
+      "australia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/StateLibQld_1_107640_Southern_Cross%2C_a_Fokker_F.VII_3m_aeroplane%2C_on_display_in_an_enclosure_at_the_airfield%2C_June_1928.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/StateLibQld_1_107640_Southern_Cross%2C_a_Fokker_F.VII_3m_aeroplane%2C_on_display_in_an_enclosure_at_the_airfield%2C_June_1928.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_107640_Southern_Cross,_a_Fokker_F.VII_3m_aeroplane,_on_display_in_an_enclosure_at_the_airfield,_June_1928.jpg",
+      "title": "File:StateLibQld 1 107640 Southern Cross, a Fokker F.VII 3m aeroplane, on display in an enclosure at the airfield, June 1928.jpg",
+      "dateLabel": "1928년 6월 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1928년 6월, 브리즈번 비행장에 전시된 '서던 크로스' 호 (포커 F.VII 3m)",
+      "verified": true
+    },
+    "whyThisDaySky": "1928년 6월 9일, '서던 크로스'가 태평양의 하늘을 처음 건너 브리즈번에 닿았다."
+  }
+]

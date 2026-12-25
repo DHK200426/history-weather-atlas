@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kr-shinmiyangyo-1871",
+    "slug": "shinmiyangyo-1871",
+    "mmdd": "06-01",
+    "year": 1871,
+    "solar_year": 1871,
+    "display_date": "1871년 6월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "신미양요 — 강화도 초지진에 미군이 상륙하다",
+    "one_liner": "1871년 6월 1일, 미국 아시아 함대가 강화도 초지진을 포격하고 상륙하며 조선과 무력으로 처음 맞붙었습니다.",
+    "location": {
+      "name": "조선 강화도 초지진",
+      "country": "조선",
+      "lat": 37.746,
+      "lng": 126.492
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.2,
+      "temp_min_c": 14.9,
+      "temp_max_c": 17.6,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1871_TMIN_2m.nc?var=tmin&latitude=37.7460&longitude=126.4920&time_start=1871-06-01T00:00:00Z&time_end=1871-06-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1871년 6월 1일(음력 4월 14일), 제너럴 셔먼호 사건의 책임 추궁과 통상 교섭을 명분으로 미국 아시아 함대가 강화해협으로 들어와 초지진을 포격하고 상륙했다. 사흘간의 교전 끝에 광성보가 함락되고 어재연을 비롯한 수비 병력 대부분이 숨졌다. 미군은 20일 가까이 머물며 통상을 요구했으나 끝내 철수했고, 조선은 이후 척화비를 세우고 쇄국을 더욱 굳혔다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 강화도 초지진 격자는 최저 14.9°C·최고 17.6°C, 강수량 0.8mm의 비 없음 날씨로 재분석됩니다. 1871년 6월 1일, 강화도 초지진 앞바다로 들어온 미군 함대가 이른 시간부터 포를 쏘기 시작했다.",
+      "significance": "조선이 서양 열강과 무력으로 처음 충돌한 사건으로, 이후 척화비가 세워지고 쇄국 정책이 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 신미양요 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%AF%B8%EC%96%91%EC%9A%94"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1871",
+      "ganghwa",
+      "chojijin",
+      "shinmiyangyo"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ganghwa_3-edit.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Ganghwa_3-edit.jpg/1280px-Ganghwa_3-edit.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ganghwa_3-edit.jpg",
+      "title": "File:Ganghwa 3-edit.jpg",
+      "dateLabel": "1871년 6월 (확정)",
+      "credit": "Felice Beato / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1871년 6월, 강화도 덕진진을 점령 후 진지에 오른 미국 해병대 — 펠리스 비아토 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1871년 6월 1일, 강화도 초지진의 하늘 아래에서 조선과 미국이 처음으로 포를 맞섰다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-chinchaga-fire-1950",
+    "slug": "chinchaga-fire-1950",
+    "mmdd": "06-01",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 6월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "친차가 산불 — 북미 최대 산불의 시작",
+    "one_liner": "1950년 6월 1일, 캐나다 앨버타 북부에서 시작된 산불이 10월까지 번지며 북미 역사상 최대 산불이 됐습니다.",
+    "location": {
+      "name": "캐나다 앨버타주 친차가강 북부",
+      "country": "캐나다",
+      "lat": 57.42,
+      "lng": -119.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.0,
+      "temp_min_c": 2.5,
+      "temp_max_c": 15.9,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 14.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=57.4200&longitude=-119.8000&start_date=1950-06-01&end_date=1950-06-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 6월 1일, 브리티시컬럼비아와 앨버타 북부의 친차가강 일대에서 산불이 시작됐다. 사람이 거의 없는 지역이었기에 당국은 불을 자연스럽게 타게 두었고, 불은 10월 말까지 이어지며 1만 4천~1만 7천 제곱킬로미터를 태워 북미에서 기록된 최대 규모의 산불이 됐다. 짙은 연기는 '1950년 대연무'를 만들어 북미 동부와 유럽 상공까지 하늘을 덮었다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 앨버타주 친차가강 북부 격자는 이슬비(WMO 51)에 최저 2.5°C·최고 15.9°C(일평균 9.0°C)였고, 강수량 0.3mm, 최대 풍속 14.0km/h였습니다. 1950년 6월 1일, 친차가강 북쪽 숲에서 오른 불이 여름 내내 하늘을 덮는 연기를 뿜었다.",
+      "significance": "북미 최대 산불로, 그해 여름 대륙을 건너 유럽 하늘까지 붉게 물들인 대연무를 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Chinchaga fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Chinchaga_fire"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "canada",
+      "1950",
+      "wildfire",
+      "smoke",
+      "chinchaga"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 6월 1일, 친차가 숲에서 시작된 불이 대륙을 건너 하늘을 덮는 연무가 됐다."
+  },
+  {
+    "id": "world-springfield-tornado-2011",
+    "slug": "springfield-tornado-2011",
+    "mmdd": "06-01",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 6월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스프링필드 EF3 토네이도 — 뉴잉글랜드 오후의 회오리",
+    "one_liner": "2011년 6월 1일 오후, 매사추세츠주 스프링필드를 EF3 토네이도가 덮쳐 4명이 숨지고 500여 가구가 집을 잃었습니다.",
+    "location": {
+      "name": "미국 매사추세츠주 스프링필드",
+      "country": "미국",
+      "lat": 42.1015,
+      "lng": -72.5898
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 21.5,
+      "temp_min_c": 17.3,
+      "temp_max_c": 26.2,
+      "precip_mm": 8.0,
+      "wind_kmh_max": 19.1,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.1015&longitude=-72.5898&start_date=2011-06-01&end_date=2011-06-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 6월 1일 오후, 매사추세츠주 서부와 중부에 강력한 토네이도가 잇따라 발생했다. 그중 하나는 스프링필드 시내를 관통했고 최종 등급은 EF3, 최대 풍속은 약 260km/h로 추정됐다. 이날 토네이도로 3명이 현장에서, 1명이 간접적으로 숨지고 200명 이상이 다쳤으며 500가구 넘게 집을 잃었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 스프링필드 격자는 비(WMO 63)에 최저 17.3°C·최고 26.2°C(일평균 21.5°C)였고, 강수량 8.0mm, 최대 풍속 19.1km/h였습니다. 2011년 6월 1일 오후, 불안정한 공기 위로 뇌우가 자라며 스프링필드 상공에 회오리를 만들었다.",
+      "significance": "뉴잉글랜드에서는 드문 강한 토네이도로, 이날 대발생은 여러 도시에 희생을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2011 Springfield tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2011_Springfield_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tornado",
+      "2011",
+      "massachusetts",
+      "springfield",
+      "ef3"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/West_Springfield_2011_tornado_damage_at_MAC_15.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/West_Springfield_2011_tornado_damage_at_MAC_15.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Springfield_2011_tornado_damage_at_MAC_15.jpg",
+      "title": "File:West Springfield 2011 tornado damage at MAC 15.jpg",
+      "dateLabel": "2011-06-02 (확정)",
+      "credit": "Massachusetts Deptartment of Environmental Protection / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2011년 6월 2일, 토네이도에 부서진 웨스트스프링필드의 차량검사소 건물 (매사추세츠 환경보호부)",
+      "verified": true
+    },
+    "whyThisDaySky": "2011년 6월 1일 오후, 뇌우가 자란 뉴잉글랜드의 하늘에서 스프링필드로 토네이도가 내려왔다.",
+    "time_of_day": "afternoon"
+  }
+]

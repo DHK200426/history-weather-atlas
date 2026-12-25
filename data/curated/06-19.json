@@ -1,0 +1,214 @@
+[
+  {
+    "id": "kr-eisenhower-visit-1960",
+    "slug": "eisenhower-visit-1960",
+    "mmdd": "06-19",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 6월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "아이젠하워 방한 — 미국 현직 대통령의 첫 서울 방문",
+    "one_liner": "1960년 6월 19일 오후, 아이젠하워 미국 대통령이 김포공항에 도착해 서울 시민의 환영을 받았습니다.",
+    "location": {
+      "name": "대한민국 김포국제공항",
+      "country": "대한민국",
+      "lat": 37.5586,
+      "lng": 126.7906
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.3,
+      "temp_min_c": 15.8,
+      "temp_max_c": 24.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.4,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-06-19&end_date=1960-06-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 6월 19일 오후 3시 45분경, 아이젠하워 미국 대통령이 전용기로 김포공항에 도착했다. 현직 미국 대통령의 첫 한국 방문이었다. 그는 용산과 서울역, 남대문, 시청을 거쳐 경무대로 향하는 길에 시민들의 환영을 받았고, 20일 오후 떠나기 전까지 28시간 남짓 한국에 머물렀다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 김포국제공항 격자는 흐림(WMO 3)에 최저 15.8°C·최고 24.7°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 1960년 6월 19일, 안개가 걷힌 김포공항의 푸른 하늘 아래 아이젠하워가 내려섰다.",
+      "significance": "현직 미국 대통령의 첫 방한으로, 4·19 혁명 직후 한국과 미국의 관계를 보여준 장면이 됐다.",
+      "sources": [
+        {
+          "title": "부산일보 — 웰컴·아이크 (1960-06-19)",
+          "url": "https://www.busan.com/view/busan/view.php?code=19600619000054"
+        },
+        {
+          "title": "Wikipedia — 드와이트 D. 아이젠하워 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%93%9C%EC%99%80%EC%9D%B4%ED%8A%B8_D._%EC%95%84%EC%9D%B4%EC%A0%A0%ED%95%98%EC%9B%8C"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1960",
+      "eisenhower",
+      "gimpo",
+      "visit"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1960년 6월 19일, 안개가 걷힌 김포의 하늘 아래 미국 대통령이 처음으로 서울에 내려섰다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 3시 45분경"
+  },
+  {
+    "id": "world-juneteenth-1865",
+    "slug": "juneteenth-1865",
+    "mmdd": "06-19",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 6월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "주닌스 — 갤버스턴에 도착한 자유의 소식",
+    "one_liner": "1865년 6월 19일, 고든 그레인저 소장이 텍사스주 갤버스턴에서 남은 노예들에게 자유를 선포했습니다.",
+    "location": {
+      "name": "미국 텍사스주 갤버스턴",
+      "country": "미국",
+      "lat": 29.3013,
+      "lng": -94.7977
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 27.1,
+      "temp_min_c": 26.2,
+      "temp_max_c": 28.1,
+      "precip_mm": 7.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=29.3013&longitude=265.2023&time_start=1865-06-19T00:00:00Z&time_end=1865-06-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 6월 19일, 연방군 고든 그레인저 소장이 텍사스주 갤버스턴에 들어와 남북전쟁 종전과 노예해방을 알리는 명령을 읽었다. 남부의 마지막 항전지 중 한 곳이던 텍사스의 노예들은 이날 비로소 자유를 공식적으로 통고받았다. 이날은 '주닌스(Juneteenth)'로 불리며 2021년 미국 연방 공휴일이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 텍사스주 갤버스턴 격자는 최저 26.2°C·최고 28.1°C, 강수량 7.6mm의 비 날씨로 재분석됩니다. 1865년 6월 19일, 멕시코만의 더운 하늘 아래 갤버스턴 항구에 연방군의 깃발이 걸렸다.",
+      "significance": "미국 노예제 종식의 상징적 날로, 2021년 연방 공휴일이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Juneteenth (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Juneteenth"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1865",
+      "juneteenth",
+      "galveston",
+      "emancipation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/General_Gordon_Granger%2C_The_Galveston_Daily_News_%28June_21%2C_1865%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/General_Gordon_Granger%2C_The_Galveston_Daily_News_%28June_21%2C_1865%29.jpg/1280px-General_Gordon_Granger%2C_The_Galveston_Daily_News_%28June_21%2C_1865%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:General_Gordon_Granger,_The_Galveston_Daily_News_(June_21,_1865).jpg",
+      "title": "File:General Gordon Granger, The Galveston Daily News (June 21, 1865).jpg",
+      "dateLabel": "1865-06-21 (확정)",
+      "credit": "The Galveston Daily News / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1865년 6월 21일 《갤버스턴 데일리 뉴스》에 실린 고든 그레인저 장군의 자유 선포 기사",
+      "verified": true
+    },
+    "whyThisDaySky": "1865년 6월 19일, 갤버스턴의 하늘 아래에서 마지막까지 자유를 모르던 이들에게 그 소식이 전해졌다."
+  },
+  {
+    "id": "world-tongwei-earthquake-1718",
+    "slug": "tongwei-earthquake-1718",
+    "mmdd": "06-19",
+    "year": 1718,
+    "solar_year": 1718,
+    "display_date": "1718년 6월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "퉁웨이 대지진 — 산이 무너져 마을을 덮다",
+    "one_liner": "1718년 6월 19일, 청나라 간쑤성 퉁웨이현에 규모 7.5의 지진이 일어나 산사태와 함께 7만 3천 명이 숨졌습니다.",
+    "location": {
+      "name": "청 간쑤성 퉁웨이현 (현 중국 간쑤성)",
+      "country": "청",
+      "lat": 35.0,
+      "lng": 105.2
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "산사태 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "18세기 역사 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "An earthquake occurred on June 19, 1718, in Tongwei County, Gansu Province, Qing dynasty, present-day China. The estimated surface wave magnitude (Ms) 7.5 earthquake was designated a maximum Modified Mercalli intensity of X (Extreme), causing tremendous damage and killing 73,000 people.",
+      "hanja_seal": "震",
+      "source_name": "Wikipedia — 1718 Tongwei–Gansu earthquake",
+      "source_url": "https://en.wikipedia.org/wiki/1718_Tongwei%E2%80%93Gansu_earthquake"
+    },
+    "editorial": {
+      "summary": "1718년 6월 19일, 청나라 간쑤성 퉁웨이현 일대에 추정 규모 7.5의 지진이 일어났다. 수천 건의 산사태가 함께 일어나 50×60km 범위의 땅을 덮쳤고, 이 지진으로 7만 3천 명이 숨진 것으로 기록됐다. 산사태는 전체 피해의 70% 이상을 차지한 것으로 추정된다.",
+      "weather_context": "1718년 6월 19일, 간쑤의 황토 언덕들이 흔들리며 무너져 내려 마을을 삼켰다.",
+      "significance": "청대 최악의 지진 재해 중 하나로, 황토 고원의 산사태가 피해를 키운 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1718 Tongwei–Gansu earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1718_Tongwei%E2%80%93Gansu_earthquake"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "china",
+      "1718",
+      "earthquake",
+      "gansu",
+      "landslide"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1718년 6월 19일, 간쑤의 황토 언덕이 무너져 내리며 7만여 명이 목숨을 잃었다."
+  }
+]

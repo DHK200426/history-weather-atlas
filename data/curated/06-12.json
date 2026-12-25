@@ -1,0 +1,231 @@
+[
+  {
+    "id": "world-reagan-brandenburg-1987",
+    "slug": "reagan-brandenburg-1987",
+    "mmdd": "06-12",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 6월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레이건, 브란덴부르크 문에서 — '이 벽을 허무시오'",
+    "one_liner": "1987년 6월 12일, 레이건 미국 대통령이 베를린 브란덴부르크 문 앞에서 고르바초프에게 '이 벽을 허무시오'라고 외쳤습니다.",
+    "location": {
+      "name": "독일 베를린 브란덴부르크 문",
+      "country": "독일",
+      "lat": 52.5163,
+      "lng": 13.3777
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 15.4,
+      "temp_min_c": 11.9,
+      "temp_max_c": 19.9,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 12.1,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5163&longitude=13.3777&start_date=1987-06-12&end_date=1987-06-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 6월 12일, 레이건 미국 대통령은 베를린 서쪽의 브란덴부르크 문 앞 광장에서 연설하며 고르바초프 소련 공산당 서기장에게 '이 벽을 허무시오(Tear down this wall!)'라고 요구했다. 베를린 장벽이 세워진 지 26년 만이었다. 이 문장은 냉전 종식의 상징이 됐고, 2년 반 뒤 장벽은 무너졌다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 베를린 브란덴부르크 문 격자는 이슬비(WMO 53)에 최저 11.9°C·최고 19.9°C(일평균 15.4°C)였고, 강수량 3.3mm, 최대 풍속 12.1km/h였습니다. 1987년 6월 12일, 베를린 브란덴부르크 문 앞의 하늘 아래 레이건이 '이 벽을 허무시오'라고 외쳤다.",
+      "significance": "냉전 종식의 대표 연설로, 베를린 장벽 붕괴를 앞둔 서방의 메시지가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tear down this wall! (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tear_down_this_wall!"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "cold-war",
+      "1987",
+      "reagan",
+      "berlin",
+      "speech"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/President_Reagan_giving_a_speech_at_the_Berlin_Wall%2C_Brandenburg_Gate%2C_Federal_Republic_of_Germany._June_12%2C_1987.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/President_Reagan_giving_a_speech_at_the_Berlin_Wall%2C_Brandenburg_Gate%2C_Federal_Republic_of_Germany._June_12%2C_1987.jpg/1280px-President_Reagan_giving_a_speech_at_the_Berlin_Wall%2C_Brandenburg_Gate%2C_Federal_Republic_of_Germany._June_12%2C_1987.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:President_Reagan_giving_a_speech_at_the_Berlin_Wall,_Brandenburg_Gate,_Federal_Republic_of_Germany._June_12,_1987.jpg",
+      "title": "File:President Reagan giving a speech at the Berlin Wall, Brandenburg Gate, Federal Republic of Germany. June 12, 1987.jpg",
+      "dateLabel": "1987-06-12 (확정)",
+      "credit": "Reagan White House Photographs / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1987년 6월 12일, 베를린 브란덴부르크 문 앞에서 연설하는 레이건 미국 대통령 (백악관 사진)",
+      "verified": true
+    },
+    "whyThisDaySky": "1987년 6월 12일, 베를린의 하늘 아래에서 '이 벽을 허무시오'라는 말이 울렸다."
+  },
+  {
+    "id": "world-gossamer-albatross-1979",
+    "slug": "gossamer-albatross-1979",
+    "mmdd": "06-12",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 6월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "고서머 알바트로스 — 페달 힘으로 영국해협을 건너다",
+    "one_liner": "1979년 6월 12일, 폴 맥크레디의 인간동력 비행기 '고서머 알바트로스'가 영국해협을 건너 크레머상을 탔습니다.",
+    "location": {
+      "name": "영국해협",
+      "country": "영국 · 프랑스",
+      "lat": 50.8,
+      "lng": 1.5
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 13.0,
+      "temp_min_c": 9.8,
+      "temp_max_c": 16.2,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 10.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 10.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1979_TMIN_2m.nc?var=tmin&latitude=50.8000&longitude=1.5000&time_start=1979-06-12T00:00:00Z&time_end=1979-06-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1979년 6월 12일, 폴 맥크레디가 만든 인간동력 비행기 고서머 알바트로스가 영국 쪽에서 프랑스까지 영국해협을 비행해 두 번째 크레머상을 받았다. 조종사 브라이언 앨런은 페달을 밟아 35km를 건넜다. 비행기는 아주 가벼운 골격과 필름 날개로 만들어졌고, 낮고 느리게 날아야 했다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국해협 격자는 최저 9.8°C·최고 16.2°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1979년 6월 12일, 바닷바람 위로 날아오른 필름 날개 비행기가 사람의 힘만으로 해협을 건넜다.",
+      "significance": "인간의 힘만으로 영국해협을 건넌 첫 비행으로, 초경량 항공기의 가능성을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — MacCready Gossamer Albatross (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/MacCready_Gossamer_Albatross"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aviation",
+      "1979",
+      "human-powered",
+      "english-channel",
+      "gossamer"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/MacCready_Gossamer_Albatross_%E2%80%93_NASM_Udvar_Hazy_Center_%2851227263311%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MacCready_Gossamer_Albatross_%E2%80%93_NASM_Udvar_Hazy_Center_%2851227263311%29.jpg/1280px-MacCready_Gossamer_Albatross_%E2%80%93_NASM_Udvar_Hazy_Center_%2851227263311%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MacCready_Gossamer_Albatross_%E2%80%93_NASM_Udvar_Hazy_Center_(51227263311).jpg",
+      "title": "File:MacCready Gossamer Albatross – NASM Udvar Hazy Center (51227263311).jpg",
+      "dateLabel": "2015-05-07 (확정)",
+      "credit": "Alan Wilson from Peterborough, Cambs, UK / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "워싱턴 우드바 하지 센터에 전시된 고서머 알바트로스 — 1979년 6월 12일 영국해협을 건넌 기체, 투명한 필름 날개 (2015년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1979년 6월 12일, 사람의 페달 힘으로 움직인 날개가 영국해협의 하늘을 건넜다."
+  },
+  {
+    "id": "world-new-richmond-tornado-1899",
+    "slug": "new-richmond-tornado-1899",
+    "mmdd": "06-12",
+    "year": 1899,
+    "solar_year": 1899,
+    "display_date": "1899년 6월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴리치먼드 토네이도 — 위스콘신을 덮친 1899년의 회오리",
+    "one_liner": "1899년 6월 12일 저녁, 위스콘신주 뉴리치먼드를 F5 토네이도가 덮쳐 117명이 숨지고 마을 절반이 무너졌습니다.",
+    "location": {
+      "name": "미국 위스콘신주 뉴리치먼드",
+      "country": "미국",
+      "lat": 45.123,
+      "lng": -92.5327
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 21.2,
+      "temp_min_c": 18.7,
+      "temp_max_c": 23.8,
+      "precip_mm": 18.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1899_TMIN_2m.nc?var=tmin&latitude=45.1230&longitude=267.4673&time_start=1899-06-12T00:00:00Z&time_end=1899-06-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1899년 6월 12일 이른 저녁, 위스콘신주 세인트크루아 카운티에 F5로 추정되는 토네이도가 발생해 뉴리치먼드를 곧장 덮쳤다. 회오리는 72km를 이동하며 117명의 목숨을 앗아가고 마을의 절반 넘게를 폐허로 만들었다. 미국 역사상 손꼽히게 치명적인 토네이도로 남아 있다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 위스콘신주 뉴리치먼드 격자는 최저 18.7°C·최고 23.8°C, 강수량 18.5mm의 강한 비 날씨로 재분석됩니다. 1899년 6월 12일 저녁, 위스콘신의 서쪽 하늘에서 초록빛 깔때기 구름이 내려와 뉴리치먼드로 향했다.",
+      "significance": "미국 토네이도 역사에 남은 참사로, 20세기 초 소규모 마을의 기상 대비를 돌아보게 했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1899 New Richmond tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1899_New_Richmond_tornado"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "tornado",
+      "1899",
+      "wisconsin",
+      "new-richmond",
+      "f5"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/New_Richmond_Tornado_panorama.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/New_Richmond_Tornado_panorama.jpg/1280px-New_Richmond_Tornado_panorama.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Richmond_Tornado_panorama.jpg",
+      "title": "File:New Richmond Tornado panorama.jpg",
+      "dateLabel": "1899-06-13 (확정)",
+      "credit": "Holcombe, Fred E., copyright claimant / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1899년 6월 12일 토네이도 다음 날, 폐허가 된 뉴리치먼드 시내 파노라마 (프레드 홀컴)",
+      "verified": true
+    },
+    "whyThisDaySky": "1899년 6월 12일 저녁, 위스콘신의 하늘에서 내려온 회오리가 뉴리치먼드를 반쯤 지웠다.",
+    "time_of_day": "dusk"
+  }
+]

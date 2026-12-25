@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-statue-liberty-1885",
+    "slug": "statue-liberty-1885",
+    "mmdd": "06-17",
+    "year": 1885,
+    "solar_year": 1885,
+    "display_date": "1885년 6월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자유의 여신상, 뉴욕항에 도착하다",
+    "one_liner": "1885년 6월 17일, 프랑스가 보낸 자유의 여신상이 200여 상자가 되어 뉴욕항에 도착했습니다.",
+    "location": {
+      "name": "미국 뉴욕항 자유의 섬",
+      "country": "미국",
+      "lat": 40.6892,
+      "lng": -74.0444
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 19.9,
+      "temp_min_c": 16.7,
+      "temp_max_c": 23.2,
+      "precip_mm": 3.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 41.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 41.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1885_TMIN_2m.nc?var=tmin&latitude=40.6892&longitude=285.9556&time_start=1885-06-17T00:00:00Z&time_end=1885-06-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1885년 6월 17일, 프랑스가 미국 독립 100주년 선물로 보낸 자유의 여신상이 배에 실려 뉴욕항에 도착했다. 상은 200개가 넘는 상자로 분해돼 운반됐고, 받침대 위에 세워지는 데 1년여가 더 걸려 1886년 10월 제막됐다. 상의 금속 골격은 에펠이 설계했다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕항 자유의 섬 격자는 최저 16.7°C·최고 23.2°C, 강수량 3.1mm의 비 날씨로 재분석됩니다. 1885년 6월 17일, 대서양을 건너온 배가 뉴욕항에 닿으며 자유의 여신상 상자들이 부두에 내려졌다.",
+      "significance": "미국과 프랑스의 우정을 상징하는 선물로, 뉴욕항의 상징적 풍경이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Statue of Liberty (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1885",
+      "statue-of-liberty",
+      "new-york",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/New_York_-_arrival_of_the_French_transport_steamer_Isere_with_the_Bartholdi_statue_on_board%2C_at_the_base_of_the_pedestal%2C_Bedloe%27s_Island%2C_Friday%2C_June_19th_-_the_salute_of_welcome_by_the_LCCN2001696549.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/New_York_-_arrival_of_the_French_transport_steamer_Isere_with_the_Bartholdi_statue_on_board%2C_at_the_base_of_the_pedestal%2C_Bedloe%27s_Island%2C_Friday%2C_June_19th_-_the_salute_of_welcome_by_the_LCCN2001696549.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:New_York_-_arrival_of_the_French_transport_steamer_Isere_with_the_Bartholdi_statue_on_board,_at_the_base_of_the_pedestal,_Bedloe%27s_Island,_Friday,_June_19th_-_the_salute_of_welcome_by_the_LCCN2001696549.jpg",
+      "title": "File:New York - arrival of the French transport steamer Isere with the Bartholdi statue on board, at the base of the pedestal, Bedloe's Island, Friday, June 19th - the salute of welcome by the LCCN2001696549.jpg",
+      "dateLabel": "1885년",
+      "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1885년, 자유의 여신상을 싣고 베들로섬에 도착한 프랑스 수송선 이제르호 — 《프랭크 레슬리 일러스트레이티드 뉴스페이퍼》 삽화",
+      "verified": true
+    },
+    "whyThisDaySky": "1885년 6월 17일, 자유의 여신상이 상자 200여 개로 뉴욕항에 도착했다."
+  },
+  {
+    "id": "world-portugal-wildfires-2017",
+    "slug": "portugal-wildfires-2017",
+    "mmdd": "06-17",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 6월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "페드로그랑드 대화재 — 폭염의 포르투갈 밤",
+    "one_liner": "2017년 6월 17일 오후, 포르투갈 중부에서 산불 여러 건이 동시에 번져 66명이 숨지고 200여 명이 다쳤습니다.",
+    "location": {
+      "name": "포르투갈 페드로그랑드그란드",
+      "country": "포르투갈",
+      "lat": 39.9494,
+      "lng": -8.2456
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 29.3,
+      "temp_min_c": 22.0,
+      "temp_max_c": 35.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9494&longitude=-8.2456&start_date=2017-06-17&end_date=2017-06-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 6월 17일 오후, 포르투갈 중부에서 산불 네 건이 거의 동시에 시작됐다. 폭염과 마른 숲이 불을 키웠고, 페드로그랑드그란드에서는 대피하던 차량들이 불길에 휩싸여 가장 많은 희생이 나왔다. 이날 산불로 66명 이상이 숨지고 200명 넘게 다쳤다.",
+      "weather_context": "ERA5 재분석에서 이날 포르투갈 페드로그랑드그란드 격자는 흐림(WMO 3)에 최저 22.0°C·최고 35.5°C(일평균 29.3°C)였고, 강수량 0.0mm, 최대 풍속 14.5km/h였습니다. 2017년 6월 17일 오후, 더위에 마른 포르투갈의 숲에 불이 붙어 하늘이 검게 덮였다.",
+      "significance": "포르투갈 현대사 최악의 산불 중 하나로, 기후 변화와 산림 관리의 위험을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — June 2017 Portugal wildfires (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/June_2017_Portugal_wildfires"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "portugal",
+      "2017",
+      "wildfire",
+      "heat",
+      "pedrogao-grande"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/18_June_2017_Portugal_Wildfires.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/18_June_2017_Portugal_Wildfires.png/1280px-18_June_2017_Portugal_Wildfires.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:18_June_2017_Portugal_Wildfires.png",
+      "title": "File:18 June 2017 Portugal Wildfires.png",
+      "dateLabel": "2017-06-18 (확정)",
+      "credit": "NASA, MODIS / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2017년 6월 18일, 포르투갈 중부 산불의 연기를 담은 NASA MODIS 위성 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 6월 17일, 폭염으로 바싹 마른 포르투갈의 숲에서 하늘을 태우는 산불이 번졌다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-murchison-earthquake-1929",
+    "slug": "murchison-earthquake-1929",
+    "mmdd": "06-17",
+    "year": 1929,
+    "solar_year": 1929,
+    "display_date": "1929년 6월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "머치슨 지진 — 남섬의 아침을 흔든 7.3",
+    "one_liner": "1929년 6월 17일 오전, 뉴질랜드 남섬 머치슨 일대에 규모 7.3의 지진이 일어나 산사태로 17명이 숨졌습니다.",
+    "location": {
+      "name": "뉴질랜드 남섬 머치슨",
+      "country": "뉴질랜드",
+      "lat": -41.55,
+      "lng": 172.25
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 3.9,
+      "temp_min_c": 0.8,
+      "temp_max_c": 7.0,
+      "precip_mm": 1.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=-41.5500&longitude=172.2500&time_start=1929-06-17T00:00:00Z&time_end=1929-06-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1929년 6월 17일 오전 10시 17분, 뉴질랜드 남섬 머치슨 일대에 규모 7.3의 지진이 일어났다. 진동은 북섬의 뉴플리머스까지 들릴 정도로 컸고, 이 지진으로 수많은 산사태가 촉발돼 17명이 숨졌다. 당시 뉴질랜드에서 가장 큰 자연재해로 기록됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 뉴질랜드 남섬 머치슨 격자는 최저 0.8°C·최고 7.0°C, 강수량 1.6mm의 비 날씨로 재분석됩니다. 1929년 6월 17일 오전, 머치슨의 굽은 산등성이에서 흙이 무너져 내리며 마을을 덮쳤다.",
+      "significance": "뉴질랜드 최초의 대규모 지진 피해로, 산사태 재해의 위험을 널리 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1929 Murchison earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1929_Murchison_earthquake"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "earthquake",
+      "1929",
+      "new-zealand",
+      "murchison",
+      "landslide"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nelson_College_after_Murchison_earthquake_1929_%28cropped%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nelson_College_after_Murchison_earthquake_1929_%28cropped%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nelson_College_after_Murchison_earthquake_1929_(cropped).jpg",
+      "title": "File:Nelson College after Murchison earthquake 1929 (cropped).jpg",
+      "dateLabel": "1929-06-17 (확정)",
+      "credit": "Auckland Weekly News, photographer - A. R. Kingsford / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1929년 6월 17일 머치슨 지진으로 무너진 넬슨 칼리지 본관 탑 (오클랜드 위클리 뉴스)",
+      "verified": true
+    },
+    "whyThisDaySky": "1929년 6월 17일 오전, 흔들린 남섬의 산이 무너져 내리며 머치슨을 덮쳤다.",
+    "time_of_day": "morning"
+  }
+]

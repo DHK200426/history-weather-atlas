@@ -1,0 +1,222 @@
+[
+  {
+    "id": "kr-june-3-protest-1964",
+    "slug": "june-3-protest-1964",
+    "mmdd": "06-03",
+    "year": 1964,
+    "solar_year": 1964,
+    "display_date": "1964년 6월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6·3 항쟁 — 한일회담 반대의 함성이 계엄으로 덮이다",
+    "one_liner": "1964년 6월 3일, 한일회담 반대 시위가 절정에 이르자 박정희 정부가 계엄령을 선포해 시위를 무력으로 진압했습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.57,
+      "lng": 126.977
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 15.4,
+      "temp_min_c": 14.3,
+      "temp_max_c": 16.6,
+      "precip_mm": 8.7,
+      "wind_kmh_max": 21.0,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9770&start_date=1964-06-03&end_date=1964-06-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1964년 6월 3일, 비밀리에 서두르던 한일 국교 정상화 회담에 반대하는 학생과 시민의 시위가 서울 도심에서 절정에 이르렀다. 정부는 이날 밤 10시 계엄령을 선포하고 시위를 무력으로 진압했으며, 계엄은 7월 29일 해제됐다. 이 항쟁은 6·3 시위 또는 한일협상 반대 운동으로 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 비(WMO 61)에 최저 14.3°C·최고 16.6°C(일평균 15.4°C)였고, 강수량 8.7mm, 최대 풍속 21.0km/h였습니다. 1964년 6월 3일, 초여름 서울 도심의 거리가 한일회담 반대 구호로 메워졌다.",
+      "significance": "한일 국교 정상화를 둘러싼 대중적 반대가 정면으로 표출된 사건으로, 계엄으로 진압됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 6·3 항쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6%C2%B73_%ED%95%AD%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1964",
+      "june-3",
+      "protest",
+      "korea-japan-talks"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1964년 6월 3일, 한일회담 반대의 함성이 서울 거리를 메우자 정부는 계엄으로 답했다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 10시 계엄 선포"
+  },
+  {
+    "id": "world-gemini-4-1965",
+    "slug": "gemini-4-1965",
+    "mmdd": "06-03",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 6월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제미니 4호 — 에드 화이트, 미국 첫 우주유영",
+    "one_liner": "1965년 6월 3일, 제미니 4호가 발사돼 에드 화이트가 미국인으로는 처음 우주선 밖으로 나왔습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.572,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 24.2,
+      "temp_min_c": 19.0,
+      "temp_max_c": 27.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.9,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1965-06-03&end_date=1965-06-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 6월 3일, 제미니 4호가 플로리다의 케네디 우주센터에서 발사됐다. 제임스 맥디비트와 에드 화이트는 나흘 동안 지구를 66바퀴 돌았고, 임무 중 화이트는 약 23분 동안 우주선 밖에 떠서 미국인 첫 우주유영을 했다. 이 임무는 미국 우주비행으로는 처음으로 장기 비행에 가까운 체류를 시도한 것이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 구름 조금(WMO 2)에 최저 19.0°C·최고 27.4°C(일평균 24.2°C)였고, 강수량 0.0mm, 최대 풍속 14.9km/h였습니다. 1965년 6월 3일, 제미니 4호가 플로리다의 아침 하늘을 가르며 두 우주비행사를 궤도로 올렸다.",
+      "significance": "미국 첫 우주유영을 낳은 임무로, 이후 아폴로 달 착륙을 위한 우주선 밖 활동의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gemini 4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gemini_4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "gemini",
+      "1965",
+      "nasa",
+      "spacewalk",
+      "ed-white"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gemini_4_launch.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gemini_4_launch.jpg/1280px-Gemini_4_launch.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gemini_4_launch.jpg",
+      "title": "File:Gemini 4 launch.jpg",
+      "dateLabel": "1965-06-03 (확정)",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1965년 6월 3일, 케네디 우주센터 19번 패드에서 발사되는 제미니-티탄 4호",
+      "verified": true
+    },
+    "whyThisDaySky": "1965년 6월 3일, 제미니 4호가 플로리다의 하늘을 가르며 미국 첫 우주유영을 예고했다."
+  },
+  {
+    "id": "world-grand-island-tornado-1980",
+    "slug": "grand-island-tornado-1980",
+    "mmdd": "06-03",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 6월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그랜드아일랜드의 회오리 밤 — 한 도시를 일곱 번 덮친 토네이도",
+    "one_liner": "1980년 6월 3일 밤, 네브래스카주 그랜드아일랜드에 토네이도 7개가 잇달아 덮쳐 5명이 숨지고 200명이 다쳤습니다.",
+    "location": {
+      "name": "미국 네브래스카주 그랜드아일랜드",
+      "country": "미국",
+      "lat": 40.925,
+      "lng": -98.342
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 21.6,
+      "temp_min_c": 15.2,
+      "temp_max_c": 28.7,
+      "precip_mm": 18.2,
+      "wind_kmh_max": 31.3,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.9250&longitude=-98.3420&start_date=1980-06-03&end_date=1980-06-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 6월 3일 저녁부터 밤사이, 네브래스카주 그랜드아일랜드 시내와 주변에 토네이도 7개가 잇달아 지나갔다. 회오리들은 예측하기 어렵게 꺾이고 되돌아오며 같은 구역을 여러 번 덮쳤다. 이날 밤 토네이도로 5명이 숨지고 200명이 다쳤으며, '회오리의 밤(The Night of the Twisters)'으로 불리게 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 네브래스카주 그랜드아일랜드 격자는 폭우(WMO 65)에 최저 15.2°C·최고 28.7°C(일평균 21.6°C)였고, 강수량 18.2mm, 최대 풍속 31.3km/h였습니다. 1980년 6월 3일 밤, 네브래스카의 뇌우가 그랜드아일랜드 상공을 여러 번 되돌아 지나갔다.",
+      "significance": "한 도시에 짧은 시간 여러 토네이도가 겹쳐 지나간 사례로, 토네이도 예보와 대피의 어려움을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1980 Grand Island tornado outbreak (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1980_Grand_Island_tornado_outbreak"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "tornado",
+      "1980",
+      "nebraska",
+      "grand-island",
+      "night"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Photo_of_2_of_the_tornadoes_that_struck_Grand_Island_on_June_3%2C_1980.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Photo_of_2_of_the_tornadoes_that_struck_Grand_Island_on_June_3%2C_1980.jpg/1280px-Photo_of_2_of_the_tornadoes_that_struck_Grand_Island_on_June_3%2C_1980.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_2_of_the_tornadoes_that_struck_Grand_Island_on_June_3,_1980.jpg",
+      "title": "File:Photo of 2 of the tornadoes that struck Grand Island on June 3, 1980.jpg",
+      "dateLabel": "1980-06-03 (확정)",
+      "credit": "Rod Gartner / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1980년 6월 3일 그랜드아일랜드를 덮친 토네이도 7개 가운데 두 번째와 세 번째 회오리 (로드 가트너 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1980년 6월 3일 밤, 그랜드아일랜드의 하늘에서 토네이도 일곱 개가 같은 도시를 거듭 덮쳤다.",
+    "time_of_day": "night"
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-bocheonbo-raid-1937",
+    "slug": "bocheonbo-raid-1937",
+    "mmdd": "06-04",
+    "year": 1937,
+    "solar_year": 1937,
+    "display_date": "1937년 6월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "보천보 습격 — 백두산 자락에서 울린 총성",
+    "one_liner": "1937년 6월 4일, 보천보에서 항일 무장부대가 일본 경찰 주재소를 습격하고 면사무소를 불태웠습니다.",
+    "location": {
+      "name": "조선 함경남도 갑산군 보천면 (현 량강도 보천군)",
+      "country": "일제강점기 조선",
+      "lat": 41.5253,
+      "lng": 128.3049
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 14.9,
+      "temp_min_c": 9.2,
+      "temp_max_c": 20.7,
+      "precip_mm": 5.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 37.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 37.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1937_TMIN_2m.nc?var=tmin&latitude=41.5253&longitude=128.3049&time_start=1937-06-04T00:00:00Z&time_end=1937-06-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1937년 6월 4일, 보천보에서 항일 무장부대가 일본 경찰 주재소와 면사무소를 습격하고 면사무소를 불태웠다. 습격은 백두산 자락에서 더운 여름에 벌어졌고, 일본군과 경찰이 뒤쫓았으나 부대는 이동하며 자취를 감췄다. 이 사건은 동아일보 등 국내 신문에도 보도되며 식민지 조선에서 큰 화제가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 함경남도 갑산군 보천면 격자는 최저 9.2°C·최고 20.7°C, 강수량 5.1mm의 비 날씨로 재분석됩니다. 1937년 6월 4일, 백두산 자락 보천보의 산마을에 총성이 울리고 면사무소 지붕으로 연기가 올랐다.",
+      "significance": "식민지 시기 무장 독립투쟁이 국내 신문에까지 알려진 사건으로, 항일 무장활동의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 보천보 습격 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%B2%9C%EB%B3%B4_%EC%8A%B5%EA%B2%A9"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1937",
+      "bocheonbo",
+      "independence",
+      "baekdu"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bocheonbo_Battle_in_dongailbo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bocheonbo_Battle_in_dongailbo.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bocheonbo_Battle_in_dongailbo.jpg",
+      "title": "File:Bocheonbo Battle in dongailbo.jpg",
+      "dateLabel": "1937-06-05 (확정)",
+      "credit": "Dongailbo / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "보천보 습격을 보도한 동아일보 호외 (1937년 6월 5일)",
+      "verified": true
+    },
+    "whyThisDaySky": "1937년 6월 4일, 백두산 자락 보천보의 하늘 아래에서 항일 무장부대가 총을 쏘았다."
+  },
+  {
+    "id": "world-midway-1942",
+    "slug": "midway-1942",
+    "mmdd": "06-04",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 6월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미드웨이 해전 — 태평양의 판도를 뒤집은 나흘",
+    "one_liner": "1942년 6월 4일, 미드웨이 환초 부근에서 미 해군 항공대가 일본 항공모함을 공격하며 해전의 물꼬를 텄습니다.",
+    "location": {
+      "name": "태평양 미드웨이 환초",
+      "country": "미국",
+      "lat": 28.21,
+      "lng": -177.37
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.6,
+      "temp_min_c": 21.8,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.3,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.2100&longitude=-177.3700&start_date=1942-06-04&end_date=1942-06-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 6월 4일 아침, 미드웨이 환초를 노린 일본 연합함대에 맞서 미 해군 항공기가 일본 항공모함을 공격을 시작으로 미드웨이 해전이 열렸다. 미군은 첫 공격에서 일본의 정예 항공모함들을 잇달아 불태우고, 6월 7일까지 벌어진 전투에서 일본 항공모함 네 척을 잃었다. 이 해전으로 태평양 전쟁의 주도권이 일본에서 미국으로 넘어갔다.",
+      "weather_context": "ERA5 재분석에서 이날 태평양 미드웨이 환초 격자는 흐림(WMO 3)에 최저 21.8°C·최고 23.2°C(일평균 22.6°C)였고, 강수량 0.0mm, 최대 풍속 21.3km/h였습니다. 1942년 6월 4일, 미드웨이 환초 상공의 구름 사이로 급강하 폭격기가 내리꽂으며 해전이 바뀌었다.",
+      "significance": "전쟁의 흐름을 뒤집은 해전으로, 일본의 태평양 항공모함 전력이 결정적으로 꺾였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Midway (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ww2",
+      "1942",
+      "midway",
+      "pacific",
+      "naval-battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Aerial_view_of_the_Japanese_aircraft_carrier_Akagi_maneuvering_on_4_June_1942_%28USAF-57576%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Aerial_view_of_the_Japanese_aircraft_carrier_Akagi_maneuvering_on_4_June_1942_%28USAF-57576%29.jpg/1280px-Aerial_view_of_the_Japanese_aircraft_carrier_Akagi_maneuvering_on_4_June_1942_%28USAF-57576%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Japanese_aircraft_carrier_Akagi_maneuvering_on_4_June_1942_(USAF-57576).jpg",
+      "title": "File:Aerial view of the Japanese aircraft carrier Akagi maneuvering on 4 June 1942 (USAF-57576).jpg",
+      "dateLabel": "1942-06-04 (확정)",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 6월 4일, 미 육군 항공대의 고고도 폭격을 피해 기동하는 일본 항공모함 아카기 (미국 공군 자료)",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 6월 4일, 미드웨이 상공의 구름 사이로 급강하 폭격기가 내려앉으며 태평양의 판도가 뒤집혔다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-st-pauls-lightning-1561",
+    "slug": "st-pauls-lightning-1561",
+    "mmdd": "06-04",
+    "year": 1561,
+    "solar_year": 1561,
+    "display_date": "1561년 6월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "옛 성 바울 성당의 첨탑 — 벼락이 꺾어 내린 런던의 하늘",
+    "one_liner": "1561년 6월 4일, 런던 옛 성 바울 성당의 첨탑에 벼락이 떨어져 불이 붙고 첨탑이 무너져 지붕을 뚫었습니다.",
+    "location": {
+      "name": "영국 런던 옛 성 바울 성당",
+      "country": "잉글랜드",
+      "lat": 51.5138,
+      "lng": -0.0983
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "thunderstorm",
+      "label": "벼락 · 화재",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "16세기 런던의 뉴스시트에 근거한 정성 기록 (계측 수치 없음)",
+      "raw_text": "On 4 June 1561, the spire caught fire and crashed through the nave roof. According to a newsheet published days after the fire, the cause was a lightning strike.",
+      "hanja_seal": "雷",
+      "source_name": "Wikipedia — Old St Paul's Cathedral",
+      "source_url": "https://en.wikipedia.org/wiki/Old_St_Paul%27s_Cathedral"
+    },
+    "editorial": {
+      "summary": "1561년 6월 4일, 런던 옛 성 바울 성당의 높은 첨탑에 불이 붙어 무너져 내리며 본당 지붕을 뚫고 떨어졌다. 사흘 뒤 발간된 뉴스시트는 원인을 벼락으로 전했고, 성당은 이후에도 쓰임을 이어갔지만 첨탑은 다시 세워지지 않았다. 1666년 런던 대화재로 피해를 입은 뒤 현재의 성당이 크리스토퍼 렌의 설계로 지어졌다.",
+      "weather_context": "1561년 6월 4일, 런던의 여름 하늘에서 떨어진 벼락이 옛 성 바울 성당의 첨탑에 불을 붙였다.",
+      "significance": "런던에서 가장 상징적인 성당의 첨탑이 벼락으로 사라진 사건으로, 당시 뉴스시트가 '천벌'로 전하며 큰 반향을 일으켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Old St Paul's Cathedral (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Old_St_Paul%27s_Cathedral"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "london",
+      "1561",
+      "st-pauls",
+      "lightning",
+      "fire"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1561년 6월 4일, 런던의 여름 벼락이 옛 성 바울 성당의 첨탑을 꺾어 내렸다."
+  }
+]

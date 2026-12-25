@@ -1,0 +1,210 @@
+[
+  {
+    "id": "kr-june-29-declaration-1987",
+    "slug": "june-29-declaration-1987",
+    "mmdd": "06-29",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 6월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6·29 선언 — 직선제 개헌을 약속하다",
+    "one_liner": "1987년 6월 29일, 민주정의당 노태우 대표가 직선제 개헌과 김대중 사면 복권 등을 담은 6·29 민주화 선언을 발표했습니다.",
+    "location": {
+      "name": "대한민국 서울 여의도",
+      "country": "대한민국",
+      "lat": 37.526,
+      "lng": 126.929
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.1,
+      "temp_min_c": 17.7,
+      "temp_max_c": 26.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5260&longitude=126.9290&start_date=1987-06-29&end_date=1987-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 6월 29일, 민주정의당 노태우 대표가 6월 항쟁의 요구를 받아들여 대통령 직선제 개헌, 김대중 사면·복권, 유신 잔재 청산 등을 담은 특별 선언을 발표했다. 이 선언으로 같은 해 10월 개정 헌법이 국민투표를 통과했고, 12월 직선제 대선이 치러졌다. 6월 민주항쟁은 이 선언으로 일단락됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 여의도 격자는 흐림(WMO 3)에 최저 17.7°C·최고 26.6°C(일평균 22.1°C)였고, 강수량 0.0mm, 최대 풍속 12.3km/h였습니다. 1987년 6월 29일, 서울 여의도의 하늘 아래에서 직선제 개헌이 약속됐다.",
+      "significance": "대통령 직선제를 되찾은 6월 민주항쟁의 결실로, 한국 민주화의 이정표가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 6.29 선언 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6.29_%EC%84%A0%EC%96%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1987",
+      "june-29",
+      "democracy",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1987년 6월 29일, 서울에서 6월 항쟁의 함성이 직선제 개헌이라는 약속으로 돌아왔다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-derecho-2012",
+    "slug": "derecho-2012",
+    "mmdd": "06-29",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 6월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "2012년 6월 데레초 — 폭염의 하늘에서 내려온 직선 폭풍",
+    "one_liner": "2012년 6월 29일, 중서부에서 대서양까지 빠르게 달린 거대한 뇌우가 시속 100km가 넘는 바람을 뿜어 22명이 숨졌습니다.",
+    "location": {
+      "name": "미국 인디애나주 포트웨인",
+      "country": "미국",
+      "lat": 41.08,
+      "lng": -85.14
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 29.7,
+      "temp_min_c": 25.5,
+      "temp_max_c": 33.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.0800&longitude=-85.1400&start_date=2012-06-29&end_date=2012-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 6월 29일 오후부터 30일 새벽까지, 아이오와와 일리노이에서 시작된 거대한 뇌우 복합체가 인디애나·오하이오·버지니아·메릴랜드·워싱턴DC까지 빠르게 이동했다. 포트웨인에서는 돌풍이 시속 91마일(약 147km)까지 불었고, 이 직선 폭풍(데레초)으로 22명이 숨지고 수백만 가구가 전기를 잃었다. 폭염으로 뜨거워진 공기가 뇌우를 키웠다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 인디애나주 포트웨인 격자는 흐림(WMO 3)에 최저 25.5°C·최고 33.5°C(일평균 29.7°C)였고, 강수량 0.0mm, 최대 풍속 17.0km/h였습니다. 2012년 6월 29일, 37도를 넘는 폭염 속에서 자란 뇌우가 시카고에서 포트웨인으로 달려갔다.",
+      "significance": "미국 역사상 가장 파괴적인 데레초 중 하나로, 폭염과 직선 폭풍의 위험을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — June 2012 North American derecho (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/June_2012_North_American_derecho"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "storm",
+      "2012",
+      "derecho",
+      "heat-wave",
+      "usa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Derecho_dc_woodley_park.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Derecho_dc_woodley_park.jpeg/1280px-Derecho_dc_woodley_park.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Derecho_dc_woodley_park.jpeg",
+      "title": "File:Derecho dc woodley park.jpeg",
+      "dateLabel": "2012-06-30 (확정)",
+      "credit": "woodleywonderworks / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "captionKo": "2012년 6월 30일, 데레초가 지나간 뒤 워싱턴DC 우들리파크에 쓰러진 나무와 전선",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 6월 29일, 폭염이 부른 거대한 뇌우가 중서부의 하늘을 가르며 시속 100km의 바람을 뿜었다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-woldegk-tornado-1764",
+    "slug": "woldegk-tornado-1764",
+    "mmdd": "06-29",
+    "year": 1764,
+    "solar_year": 1764,
+    "display_date": "1764년 6월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "볼데크 토네이도 — 1764년 독일을 덮친 극단적 회오리",
+    "one_liner": "1764년 6월 29일, 독일 볼데크 마을에 유럽 기록상 가장 강한 토네이도가 덮쳐 저택들이 무너지고 1명이 숨졌습니다.",
+    "location": {
+      "name": "신성 로마 제국 볼데크 (현 독일 메클렌부르크포어폼메른주)",
+      "country": "신성 로마 제국 (현 독일)",
+      "lat": 53.45,
+      "lng": 13.58
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "극단적 회오리",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "18세기 기록 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "On June 29, 1764, an extremely violent IF5 tornado struck the town of Woldegk, Holy Roman Empire (modern day Germany.)",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — 1764 Woldegk tornado",
+      "source_url": "https://en.wikipedia.org/wiki/1764_Woldegk_tornado"
+    },
+    "editorial": {
+      "summary": "1764년 6월 29일, 신성 로마 제국 볼데크 마을에 극단적으로 강력한 토네이도가 덮쳤다. 마을의 큰 저택 여러 채가 무너졌고 1명이 숨졌으며, 당시 관측 기록을 바탕으로 한 평가에서는 풍속 480km/h 이상으로 추정됐다. 이 토네이도는 유럽 토네이도 기록 가운데 가장 강한 사례로 남아 있다.",
+      "weather_context": "1764년 6월 29일, 볼데크 마을의 하늘에서 강력한 회오리가 마을을 휩쓸었다.",
+      "significance": "유럽에서 기록된 가장 강한 토네이도로, 18세기 기상 기록의 가치를 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1764 Woldegk tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1764_Woldegk_tornado"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "tornado",
+      "1764",
+      "germany",
+      "woldegk",
+      "wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1764년 6월 29일, 독일 볼데크의 하늘에서 유럽 기록상 가장 강한 회오리가 내려왔다."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-sukjong-drought-1718",
+    "slug": "sukjong-drought-1718",
+    "mmdd": "06-05",
+    "year": 1718,
+    "solar_year": 1718,
+    "display_date": "1718년 6월 5일 (음력 5월 7일)",
+    "calendar_type": "lunar",
+    "calendar_note": "숙종실록 44년 음력 5월 7일 을묘 기사를 양력 1718년 6월 5일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "숙종 44년 가뭄 — 팔도에서 잇달아 올라온 장계",
+    "one_liner": "1718년 6월 5일(음력 5월 7일), 숙종실록에 여러 도의 도신이 가뭄이 심하다고 잇따라 장계를 올렸다고 적혔습니다.",
+    "location": {
+      "name": "조선 한양",
+      "country": "조선",
+      "lat": 37.566,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "가뭄 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "조선왕조실록 기사 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "○諸道道臣, 以旱甚, 相繼狀聞。",
+      "hanja_seal": "旱",
+      "source_name": "조선왕조실록 — 숙종실록 61권, 숙종 44년 5월 7일 을묘",
+      "source_url": "https://sillok.history.go.kr/id/ksa_14405007_002"
+    },
+    "editorial": {
+      "summary": "1718년 6월 5일(음력 5월 7일), 숙종실록에는 여러 도의 도신이 가뭄이 심하다는 내용으로 잇따라 장계를 올렸다고 적고 있다. 같은 날 강원도 횡성·원주 등의 고을에 서리가 내렸다는 기록도 함께 실렸다. 가뭄과 늦서리가 겹친 기록은 그해 초여름의 농사 형편을 보여준다.",
+      "weather_context": "1718년 6월 5일, 숙종실록에 여러 도의 도신이 가뭄이 심하다고 잇달아 장계를 올렸다는 기록이 남았다.",
+      "significance": "조선 왕조가 지방의 가뭄을 실록에 날짜별로 남긴 사료로, 1718년 초여름의 기상과 농정을 보여준다.",
+      "sources": [
+        {
+          "title": "조선왕조실록 — 숙종실록 61권, 숙종 44년 5월 7일 을묘",
+          "url": "https://sillok.history.go.kr/id/ksa_14405007_002"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1718",
+      "drought",
+      "sukjong",
+      "sillok"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1718년 6월 5일, 숙종실록에 팔도의 가뭄이 심하다는 장계가 잇달아 올라왔다."
+  },
+  {
+    "id": "world-teton-dam-1976",
+    "slug": "teton-dam-1976",
+    "mmdd": "06-05",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 6월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "티턴댐 붕괴 — 처음 물을 채우던 저수지가 무너지다",
+    "one_liner": "1976년 6월 5일, 미국 아이다호주의 티턴댐이 처음 물을 채우던 중 무너져 11명이 숨지고 거대한 홍수가 났습니다.",
+    "location": {
+      "name": "미국 아이다호주 티턴댐",
+      "country": "미국",
+      "lat": 43.9097,
+      "lng": -111.5392
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.8,
+      "temp_min_c": 4.9,
+      "temp_max_c": 23.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.9097&longitude=-111.5392&start_date=1976-06-05&end_date=1976-06-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 6월 5일, 미국 아이다호주의 흙댐 티턴댐이 처음으로 저수지를 채우던 중 무너졌다. 저수지의 물이 순식간에 쏟아져 내려가 하류 계곡의 마을들을 덮쳤고 11명이 숨지고 가축 1만 6천 마리가 잃었다. 붕괴 원인은 설계와 건설·관리의 문제로 조사됐고, 이 사건 이후 미국의 댐 안전 제도가 강화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아이다호주 티턴댐 격자는 흐림(WMO 3)에 최저 4.9°C·최고 23.8°C(일평균 14.8°C)였고, 강수량 0.0mm, 최대 풍속 12.3km/h였습니다. 1976년 6월 5일, 봄의 눈 녹은 물로 불어난 티턴강을 막아 둔 티턴댐이 무너져 내렸다.",
+      "significance": "준공된 지 얼마 안 된 연방 댐이 붕괴한 사건으로, 미국 댐 안전 기준과 감시 제도를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Teton Dam (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Teton_Dam"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "dam",
+      "1976",
+      "idaho",
+      "flood",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Teton_Dam_failure.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Teton_Dam_failure.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Teton_Dam_failure.jpg",
+      "title": "File:Teton Dam failure.jpg",
+      "dateLabel": "1976-06-05 (확정)",
+      "credit": "U.S. Department of the Interior, Bureau of Reclamation / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1976년 6월 5일, 붕괴한 티턴댐의 저수지에서 쏟아져 나오는 물 (미국 개척국)",
+      "verified": true
+    },
+    "whyThisDaySky": "1976년 6월 5일, 처음 물을 채우던 티턴댐이 무너지며 아이다호의 계곡이 통째로 물에 잠겼다."
+  },
+  {
+    "id": "world-tropical-storm-allison-2001",
+    "slug": "tropical-storm-allison-2001",
+    "mmdd": "06-05",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 6월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "열대폭풍 앨리슨 — 휴스턴을 적신 열여드레의 비",
+    "one_liner": "2001년 6월 5일, 멕시코만에서 발달한 열대폭풍 앨리슨이 텍사스 해안에 상륙해 휴스턴에 며칠간 폭우를 쏟았습니다.",
+    "location": {
+      "name": "미국 텍사스주 휴스턴",
+      "country": "미국",
+      "lat": 29.7604,
+      "lng": -95.3698
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 23.7,
+      "temp_min_c": 22.1,
+      "temp_max_c": 26.4,
+      "precip_mm": 26.9,
+      "wind_kmh_max": 28.6,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.7604&longitude=-95.3698&start_date=2001-06-05&end_date=2001-06-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 6월 5일, 멕시코만 북부에서 발달한 열대폭풍 앨리슨이 텍사스 상부 해안에 상륙했다. 앨리슨은 상륙 뒤에도 느리게 움직이며 휴스턴 일대에 기록적인 폭우를 쏟았고, 이후 루이지애나와 남동부를 거쳐 대서양으로 나가기까지 16일 가까이 열대·아열대 폭풍으로 남아 있었다. 6월에 발생한 열대폭풍 가운데 드물게 긴 생애로, 휴스턴에 큰 홍수를 냈다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 비(WMO 63)에 최저 22.1°C·최고 26.4°C(일평균 23.7°C)였고, 강수량 26.9mm, 최대 풍속 28.6km/h였습니다. 2001년 6월 5일, 멕시코만에서 올라온 열대폭풍 앨리슨이 텍사스 해안에 상륙해 휴스턴에 비를 퍼붓기 시작했다.",
+      "significance": "6월 발생 열대폭풍 가운데 이례적으로 오래 살아남아, 상륙 후에도 계속된 폭우가 도시 홍수의 위험을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tropical Storm Allison (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Allison"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "hurricane",
+      "2001",
+      "texas",
+      "houston",
+      "flood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Allison_Flood_Houston.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Allison_Flood_Houston.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Allison_Flood_Houston.jpg",
+      "title": "File:Allison Flood Houston.jpg",
+      "dateLabel": "2001-06-09 (확정)",
+      "credit": "NOAA employee / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2001년 6월 9일, 열대폭풍 앨리슨으로 물에 잠긴 휴스턴의 버펄로·화이트오크 바이유 합류 지점 (NOAA)",
+      "verified": true
+    },
+    "whyThisDaySky": "2001년 6월 5일, 열대폭풍 앨리슨이 멕시코만을 건너 텍사스 해안에 상륙하며 휴스턴에 비구름을 풀었다."
+  }
+]

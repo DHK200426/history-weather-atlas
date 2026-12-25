@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-haeyuryeong-1592",
+    "slug": "haeyuryeong-1592",
+    "mmdd": "06-25",
+    "year": 1592,
+    "solar_year": 1592,
+    "display_date": "1592년 6월 25일 (음력 5월 16일)",
+    "calendar_type": "lunar",
+    "calendar_note": "해유령 전투는 선조 25년 음력 5월 16일에 벌어졌으며, 양력 1592년 6월 25일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "해유령 전투 — 신각, 조선 육군의 첫 승리를 거두다",
+    "one_liner": "1592년 6월 25일(음력 5월 16일), 신각이 이끄는 조선군이 양주 해유령에서 일본군 선발대 70명을 모두 무찔렀습니다.",
+    "location": {
+      "name": "조선 경기도 양주 해유령",
+      "country": "조선",
+      "lat": 37.83,
+      "lng": 127.0
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "당일 기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "해유령 전투 당일의 날씨 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "해유령 전투(蟹踰嶺戰鬪)는 임진왜란 초기 조선의 부원수 신각이 경기도 양주에서 조선 육군 최초로 승리를 거둔 전투였으나 작은 전투이고 이치 전투에 밀려 잘 조명되지 않고 있다.",
+      "hanja_seal": "嶺",
+      "source_name": "Wikipedia — 해유령 전투",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9C%A0%EB%A0%B9_%EC%A0%84%ED%88%AC"
+    },
+    "editorial": {
+      "summary": "1592년 6월 25일(음력 5월 16일), 부원수 신각이 이끄는 조선군이 경기도 양주 해유령에서 일본군 선발대 70명을 모두 무찔렀다. 일본군은 한양을 점령한 뒤 개성으로 피란 가는 선조를 쫓기 위해 선발대를 보냈고, 선발대는 무장이 허술한 채 고개에 올랐다. 해유령 전투는 조선 육군의 첫 승리로 기록됐다.",
+      "weather_context": "1592년 6월 25일, 양주 해유령 고개 위에서 조선군의 활이 일본군 선발대를 향해 날아갔다.",
+      "significance": "임진왜란 초기 육전에서 드문 승리로, 신각의 이름을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 해유령 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9C%A0%EB%A0%B9_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1592",
+      "haeyuryeong",
+      "imjin-war",
+      "sin-gak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1592년 6월 25일, 양주 해유령의 고개에서 조선 육군이 첫 승리를 거뒀다."
+  },
+  {
+    "id": "world-little-bighorn-1876",
+    "slug": "little-bighorn-1876",
+    "mmdd": "06-25",
+    "year": 1876,
+    "solar_year": 1876,
+    "display_date": "1876년 6월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리틀빅혼 — 커스터의 7기병연대가 무너진 언덕",
+    "one_liner": "1876년 6월 25일, 앉은황소가 이끄는 라코타·셰이엔·아라파호 연합이 커스터의 미군 7기병연대를 섬멸했습니다.",
+    "location": {
+      "name": "미국 몬태나주 리틀빅혼강",
+      "country": "미국",
+      "lat": 45.565,
+      "lng": -107.4289
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 18.8,
+      "temp_min_c": 12.2,
+      "temp_max_c": 25.4,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 35.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 35.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1876_TMIN_2m.nc?var=tmin&latitude=45.5650&longitude=252.5711&time_start=1876-06-25T00:00:00Z&time_end=1876-06-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1876년 6월 25일, 리틀빅혼강 골짜기에서 앉은황소와 크레이지 호스가 이끄는 라코타·셰이엔·아라파호 연합이 커스터 중령의 미군 7기병연대를 공격했다. 연합군은 수적으로 우세했고, 커스터가 이끈 부대는 하루 만에 전멸했다. 이 전투는 그레이트그래스 전투라고도 불리며, 미국 인디언 전쟁의 상징적 장면이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 몬태나주 리틀빅혼강 격자는 최저 12.2°C·최고 25.4°C, 강수량 0.9mm의 비 없음 날씨로 재분석됩니다. 1876년 6월 25일, 몬태나의 뜨거운 하늘 아래 리틀빅혼 골짜기에서 전투가 시작됐다.",
+      "significance": "미국 인디언 전쟁 최대의 패배 중 하나로, 원주민 연합의 힘을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Little Bighorn (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1876",
+      "little-bighorn",
+      "custer",
+      "native-american"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Schlacht_am_Little_Bighorn_-_Bild_von_Kicking_Bear.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Schlacht_am_Little_Bighorn_-_Bild_von_Kicking_Bear.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Schlacht_am_Little_Bighorn_-_Bild_von_Kicking_Bear.jpg",
+      "title": "File:Schlacht am Little Bighorn - Bild von Kicking Bear.jpg",
+      "dateLabel": "1898년",
+      "credit": "Kicking Bear (1846–1904) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1898년, 라코타족 추장 키킹 베어가 그린 리틀빅혼 전투도",
+      "verified": true
+    },
+    "whyThisDaySky": "1876년 6월 25일, 리틀빅혼 골짜기의 하늘 아래에서 커스터의 부대가 무너졌다."
+  },
+  {
+    "id": "world-dunhuang-1900",
+    "slug": "dunhuang-1900",
+    "mmdd": "06-25",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 6월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "막고굴 — 오래 잠들어 있던 문서 창고가 열리다",
+    "one_liner": "1900년 6월 25일, 도교 승려 왕원록이 둔황 막고굴에서 수만 점의 고문서가 든 석굴을 발견했습니다.",
+    "location": {
+      "name": "청 간쑤성 둔황 막고굴",
+      "country": "청",
+      "lat": 40.0372,
+      "lng": 94.8042
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 24.4,
+      "temp_min_c": 19.5,
+      "temp_max_c": 29.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=40.0372&longitude=94.8042&time_start=1900-06-25T00:00:00Z&time_end=1900-06-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 6월 25일, 둔황 막고굴을 정비하던 도교 승려 왕원록이 어느 석굴의 벽 뒤에서 수만 점의 문서와 그림이 든 작은 방을 발견했다. 이 문서들은 불교 경전과 계약서, 편지 등으로 중국어·티베트어 등 여러 언어로 쓰여 있었다. 둔황 문서는 이후 연구자들의 손을 거치며 세계적 유산이 됐고, 일부는 해외로 반출됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 청 간쑤성 둔황 막고굴 격자는 최저 19.5°C·최고 29.4°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1900년 6월 25일, 사막의 둔황 막고굴 안에서 오래 닫혀 있던 문서 방의 벽이 드러났다.",
+      "significance": "둔황 문서는 중앙아시아와 실크로드 연구의 보고로, 세계 기록유산으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dunhuang manuscripts (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dunhuang_manuscripts"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "china",
+      "1900",
+      "dunhuang",
+      "mogao-caves",
+      "manuscripts"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Dunhuang_Cave_16.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Dunhuang_Cave_16.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dunhuang_Cave_16.jpg",
+      "title": "File:Dunhuang Cave 16.jpg",
+      "dateLabel": "1907년",
+      "credit": "Aurel Stein / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1907년, 둔황 막고굴 16굴과 17굴 입구에 쌓아 둔 문서들 (오렐 스타인 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1900년 6월 25일, 사막의 동굴에서 수만 점의 고문서가 세상 밖으로 나왔다."
+  }
+]

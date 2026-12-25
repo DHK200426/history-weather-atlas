@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-june-26-march-1987",
+    "slug": "june-26-march-1987",
+    "mmdd": "06-26",
+    "year": 1987,
+    "solar_year": 1987,
+    "display_date": "1987년 6월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "6·26 국민평화대행진 — 전국 37개 도시가 거리로 나오다",
+    "one_liner": "1987년 6월 26일, 민주헌법쟁취국민운동본부가 부른 국민평화대행진이 서울과 전국 37개 도시에서 열렸습니다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.566,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 24.7,
+      "temp_min_c": 17.9,
+      "temp_max_c": 30.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=1987-06-26&end_date=1987-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1987년 6월 26일, 민주헌법쟁취국민운동본부가 '민주헌법 쟁취를 위한 국민평화대행진'을 부르자 서울과 광주·부산·대구·전주 등 전국 37개 시·군에서 집회와 행진이 열렸다. 경찰은 5만 6천여 명을 배치해 막으려 했지만 시위는 밤까지 이어졌고, 이날 전국에서 3,467명이 연행됐다. 3일 뒤 노태우의 6·29 선언이 나왔다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 2)에 최저 17.9°C·최고 30.7°C(일평균 24.7°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1987년 6월 26일, 초여름 서울과 전국의 거리에서 시민들이 대행진에 나섰다.",
+      "significance": "6월 민주항쟁의 마지막 전국 동시 집회로, 6·29 선언을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 6·26 국민평화대행진 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/6%C2%B726_%EA%B5%AD%EB%AF%BC%ED%8F%89%ED%99%94%EB%8C%80%ED%96%89%EC%A7%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1987",
+      "june-struggle",
+      "protest",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_leaflet_for_National_Peace_March_against_Jeon_Du-hwan_Government.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_leaflet_for_National_Peace_March_against_Jeon_Du-hwan_Government.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A_leaflet_for_National_Peace_March_against_Jeon_Du-hwan_Government.jpg",
+      "title": "File:A leaflet for National Peace March against Jeon Du-hwan Government.jpg",
+      "dateLabel": "2016-04-15 (확정)",
+      "credit": "Motoko C. K. / Wikimedia Commons",
+      "license": "CC0",
+      "captionKo": "대한민국역사박물관에 전시된 1987년 6월 26일 국민평화대행진 전단 (2016년 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "1987년 6월 26일, 서울과 전국 37개 도시의 거리에서 민주헌법을 외치는 함성이 터졌다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-un-charter-1945",
+    "slug": "un-charter-1945",
+    "mmdd": "06-26",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 6월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "국제연합 헌장 서명 — 샌프란시스코의 6월",
+    "one_liner": "1945년 6월 26일, 샌프란시스코에서 50개 나라 대표가 국제연합 헌장에 서명했습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코",
+      "country": "미국",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.3,
+      "temp_min_c": 11.7,
+      "temp_max_c": 24.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.0,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=1945-06-26&end_date=1945-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 6월 26일, 샌프란시스코에서 열린 국제연합 헌장 회의에 참석한 50개 나라 대표가 유엔 헌장에 서명했다. 헌장은 2차 세계대전의 참상을 되풀이하지 않기 위해 국제 평화와 안전을 지키는 기구를 만들도록 했고, 같은 해 10월 24일 발효됐다. 폴란드는 뒤에 서명해 가입국은 51개국이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 흐림(WMO 3)에 최저 11.7°C·최고 24.9°C(일평균 17.3°C)였고, 강수량 0.0mm, 최대 풍속 20.0km/h였습니다. 1945년 6월 26일, 샌프란시스코의 여름 하늘 아래 50개 나라가 유엔 헌장에 서명했다.",
+      "significance": "전후 국제질서의 법적 기초로, 오늘날 유엔과 국제기구들의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Charter of the United Nations (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Charter_of_the_United_Nations"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "un",
+      "1945",
+      "charter",
+      "san-francisco",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1945년 6월 26일, 샌프란시스코에서 50개 나라가 전쟁을 막을 새 기구를 약속했다."
+  },
+  {
+    "id": "world-berlin-airlift-1948",
+    "slug": "berlin-airlift-1948",
+    "mmdd": "06-26",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 6월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베를린 공수작전 — 봉쇄된 도시에 하늘길을 열다",
+    "one_liner": "1948년 6월 26일, 소련의 베를린 봉쇄 이틀 뒤 서방 연합국이 첫 공수 보급 비행을 시작했습니다.",
+    "location": {
+      "name": "독일 베를린 템펠호프 공항",
+      "country": "독일",
+      "lat": 52.473,
+      "lng": 13.403
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.6,
+      "temp_min_c": 10.6,
+      "temp_max_c": 20.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 25.3,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4730&longitude=13.4030&start_date=1948-06-26&end_date=1948-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 6월 24일 소련이 베를린 서부로 이어지는 육로를 막은 뒤, 6월 26일 서방 연합국이 베를린으로 첫 보급 비행을 보냈다. 이어진 베를린 공수작전으로 1949년 5월 봉쇄가 풀릴 때까지 하늘길로 식량과 연료가 날라졌다. 비행은 안개와 악천후 속에서도 이어져, 서베를린 시민들은 수송기 소리를 들으며 살아남았다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 베를린 템펠호프 공항 격자는 흐림(WMO 3)에 최저 10.6°C·최고 20.6°C(일평균 15.6°C)였고, 강수량 0.0mm, 최대 풍속 25.3km/h였습니다. 1948년 6월 26일, 베를린 상공에 첫 보급 수송기가 나타나며 봉쇄된 도시에 하늘길이 열렸다.",
+      "significance": "냉전 초기 서방의 결의를 보여준 공수작전으로, 서베를린이 버틸 수 있게 한 밑거름이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Berlin Blockade (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Berlin_Blockade"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "cold-war",
+      "1948",
+      "berlin",
+      "airlift",
+      "blockade"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Germans-airlift-1948.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Germans-airlift-1948.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Germans-airlift-1948.jpg",
+      "title": "File:Germans-airlift-1948.jpg",
+      "dateLabel": "1948년",
+      "credit": "USAF / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년, 템펠호프 공항에 착륙하는 수송기를 지켜보는 베를린 시민들 (미 공군)",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 6월 26일, 봉쇄된 베를린의 하늘에 첫 보급 수송기가 나타났다."
+  }
+]

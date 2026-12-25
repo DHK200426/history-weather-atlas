@@ -1,0 +1,230 @@
+[
+  {
+    "id": "kr-yeongbyeon-tower-2008",
+    "slug": "yeongbyeon-tower-2008",
+    "mmdd": "06-27",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 6월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "영변 냉각탑 폭파 — 핵시설의 상징을 무너뜨리다",
+    "one_liner": "2008년 6월 27일, 조선민주주의인민공화국이 영변 원자력 연구소의 냉각탑을 폭파했습니다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평안북도 영변",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.7887,
+      "lng": 125.7621
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 22.0,
+      "temp_min_c": 17.1,
+      "temp_max_c": 26.8,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 11.8,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.7887&longitude=125.7621&start_date=2008-06-27&end_date=2008-06-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 6월 27일, 조선민주주의인민공화국은 6자 회담 합의에 따라 영변 원자력 연구소의 냉각탑을 폭파했다. 폭파 현장에는 외국 언론인과 외교관들이 참석해 장면을 지켜봤다. 이에 앞서 조선민주주의인민공화국은 핵 신고서를 제출했고, 미국은 테러지원국 해제 절차를 밟았지만 비핵화 협상은 이후 다시 교착됐다.",
+      "weather_context": "ERA5 재분석에서 이날 조선민주주의인민공화국 평안북도 영변 격자는 이슬비(WMO 55)에 최저 17.1°C·최고 26.8°C(일평균 22.0°C)였고, 강수량 3.3mm, 최대 풍속 11.8km/h였습니다. 2008년 6월 27일, 영변의 초여름 하늘 아래 굴뚝처럼 서 있던 냉각탑이 무너져 내렸다.",
+      "significance": "6자 회담 비핵화 합의가 이행되던 상징적 장면으로, 이후 협상의 기준점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 녕변 원자력 연구소 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%85%95%EB%B3%80_%EC%9B%90%EC%9E%90%EB%A0%A5_%EC%97%B0%EA%B5%AC%EC%86%8C"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "2008",
+      "yongbyon",
+      "nuclear",
+      "six-party-talks"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cooling_Tower_%28Before_destruction%29_-_panoramio.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cooling_Tower_%28Before_destruction%29_-_panoramio.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cooling_Tower_(Before_destruction)_-_panoramio.jpg",
+      "title": "File:Cooling Tower (Before destruction) - panoramio.jpg",
+      "dateLabel": "2006년",
+      "credit": "eric_ho / Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "captionKo": "폭파 전 영변 냉각탑 (2000년대 촬영)",
+      "verified": true
+    },
+    "whyThisDaySky": "2008년 6월 27일, 영변의 하늘 아래에서 핵시설의 상징인 냉각탑이 무너졌다."
+  },
+  {
+    "id": "world-hurricane-audrey-1957",
+    "slug": "hurricane-audrey-1957",
+    "mmdd": "06-27",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 6월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 오드리 — 6월의 카테고리 3, 루이지애나를 덮치다",
+    "one_liner": "1957년 6월 27일, 허리케인 오드리가 루이지애나주 캐머런 부근에 상륙해 해안 마을을 휩쓸고 400명 넘게 숨졌습니다.",
+    "location": {
+      "name": "미국 루이지애나주 캐머런",
+      "country": "미국",
+      "lat": 29.8,
+      "lng": -93.33
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.8,
+      "temp_min_c": 24.5,
+      "temp_max_c": 27.7,
+      "precip_mm": 51.6,
+      "wind_kmh_max": 59.3,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.8000&longitude=-93.3300&start_date=1957-06-27&end_date=1957-06-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 6월 27일, 허리케인 오드리가 루이지애나주 남서부 해안 캐머런 부근에 카테고리 3의 세력으로 상륙했다. 6월의 허리케인으로는 이례적으로 강력했고, 폭풍 해일과 강풍이 해안 마을들을 휩쓸어 400명 넘게 숨졌다. 피해자 대부분은 당시 경보를 미처 믿지 못한 해안 주민들이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 루이지애나주 캐머런 격자는 비(WMO 63)에 최저 24.5°C·최고 27.7°C(일평균 25.8°C)였고, 강수량 51.6mm, 최대 풍속 59.3km/h였습니다. 1957년 6월 27일, 멕시코만에서 키워진 허리케인 오드리가 루이지애나 해안으로 밀려들었다.",
+      "significance": "6월에 발생한 가장 강력한 허리케인 중 하나로, 허리케인 경보와 대피의 문제를 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Audrey (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Audrey"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "hurricane",
+      "1957",
+      "louisiana",
+      "audrey",
+      "landfall"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hurricane_Audrey_radar_BPT.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hurricane_Audrey_radar_BPT.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Audrey_radar_BPT.jpg",
+      "title": "File:Hurricane Audrey radar BPT.jpg",
+      "dateLabel": "1957-06-27 (확정)",
+      "credit": "Donovan Landreneau, Meteorologist, National Weather Service / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1957년 6월 27일, 텍사스 보몬트 레이더에 잡힌 허리케인 오드리의 눈 (미 국립기상청)",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 6월 27일, 6월의 허리케인이 루이지애나 해안을 덮치며 400명 넘는 목숨을 앗았다."
+  },
+  {
+    "id": "world-potemkin-1905",
+    "slug": "potemkin-1905",
+    "mmdd": "06-27",
+    "year": 1905,
+    "solar_year": 1905,
+    "display_date": "1905년 6월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포템킨호 반란 — 전함 위에서 시작된 혁명",
+    "one_liner": "1905년 6월 27일, 러시아 흑해함대 전함 포템킨호의 수병들이 장교들에 반란을 일으켰습니다.",
+    "location": {
+      "name": "러시아 제국 오데사",
+      "country": "러시아 제국",
+      "lat": 46.49,
+      "lng": 30.73
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 23.2,
+      "temp_min_c": 17.0,
+      "temp_max_c": 29.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1905_TMIN_2m.nc?var=tmin&latitude=46.4900&longitude=30.7300&time_start=1905-06-27T00:00:00Z&time_end=1905-06-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1905년 6월 27일, 러시아 흑해함대의 전함 포템킨호 수병들이 상한 고기를 먹게 한 장교들에 반발해 반란을 일으켰고, 지도부가 처형당하자 배를 장악했다. 반란 소식은 오데사로 퍼져 시민들의 시위와 겹쳤다. 포템킨호는 루마니아 콘스탄차로 가서 망명했고, 이 사건은 1905년 혁명과 에이젠슈타인의 영화로 이름을 남겼다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 제국 오데사 격자는 최저 17.0°C·최고 29.5°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1905년 6월 27일, 오데사 앞바다에 정박한 전함 포템킨호 위로 붉은 깃발이 올랐다.",
+      "significance": "러시아 1905년 혁명의 상징으로, 군대 안에서도 혁명의 불씨가 번질 수 있음을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Russian battleship Potemkin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "russia",
+      "1905",
+      "potemkin",
+      "mutiny",
+      "revolution"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Potemkin_in_Constantza.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Potemkin_in_Constantza.JPG/1280px-Potemkin_in_Constantza.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Potemkin_in_Constantza.JPG",
+      "title": "File:Potemkin in Constantza.JPG",
+      "dateLabel": "1905년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1905년, 반란 뒤 루마니아 콘스탄차에 정박한 전함 포템킨호",
+      "verified": true
+    },
+    "whyThisDaySky": "1905년 6월 27일, 흑해의 전함 위에서 수병들이 반란의 깃발을 올렸다."
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "kr-myeoncheon-hail-1515",
+    "slug": "myeoncheon-hail-1515",
+    "mmdd": "06-24",
+    "year": 1515,
+    "solar_year": 1515,
+    "display_date": "1515년 6월 24일 (음력 5월 3일)",
+    "calendar_type": "lunar",
+    "calendar_note": "중종실록 10년 음력 5월 3일 기축 기사를 양력 1515년 6월 24일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "중종 10년 면천 우박 — 초여름 하늘에서 떨어진 얼음",
+    "one_liner": "1515년 6월 24일(음력 5월 3일), 충청도 면천에 우박이 내렸다고 중종실록이 적었고, 다음 날부터 조정이 이를 재변으로 논했습니다.",
+    "location": {
+      "name": "조선 충청도 면천현 (현 충청남도 당진시)",
+      "country": "조선",
+      "lat": 36.81,
+      "lng": 126.65
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "우박",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "조선왕조실록 기사 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "○忠淸道 沔川雨雹。",
+      "hanja_seal": "雹",
+      "source_name": "조선왕조실록 — 중종실록 22권, 중종 10년 5월 3일 기축",
+      "source_url": "https://sillok.history.go.kr/id/kka_11005003_005"
+    },
+    "editorial": {
+      "summary": "1515년 6월 24일(음력 5월 3일), 중종실록에는 충청도 면천에 우박이 내렸다는 기사가 실렸다. 이튿날부터 이틀간 조정에서는 우박을 재변으로 여겨 경계하라는 말이 이어졌다. 그해 초여름에 내린 우박은 농작물의 피해를 걱정하게 하는 일이었다.",
+      "weather_context": "1515년 6월 24일, 충청도 면천의 하늘에서 우박이 떨어졌고 조정은 이를 재변으로 받아들였다.",
+      "significance": "중종실록이 지방의 우박까지 날짜와 함께 남긴 기상 기록으로, 당시 하늘 변화를 재이로 읽던 시각을 보여준다.",
+      "sources": [
+        {
+          "title": "조선왕조실록 — 중종실록 22권, 중종 10년 5월 3일 기축",
+          "url": "https://sillok.history.go.kr/id/kka_11005003_005"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1515",
+      "hail",
+      "myeoncheon",
+      "sillok"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1515년 6월 24일, 면천의 하늘에서 우박이 쏟아지고 조정이 재변으로 경계했다."
+  },
+  {
+    "id": "world-ba009-1982",
+    "slug": "ba009-1982",
+    "mmdd": "06-24",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 6월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자카르타 사건 — 여객기가 화산재 구름을 만나다",
+    "one_liner": "1982년 6월 24일, 런던발 영국항공 009편이 인도네시아 갈룽궁산의 화산재 구름을 만나 엔진 네 개가 모두 꺼졌습니다.",
+    "location": {
+      "name": "인도네시아 자바섬 남쪽 상공",
+      "country": "인도네시아",
+      "lat": -7.2567,
+      "lng": 108.0769
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.4,
+      "temp_min_c": 16.1,
+      "temp_max_c": 23.5,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 9.5,
+      "station_distance_km": 6.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.2567&longitude=108.0769&start_date=1982-06-24&end_date=1982-06-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 6월 24일, 런던을 떠난 영국항공 009편(보잉 747)이 인도네시아 자카르타 남동쪽 상공에서 갈룽궁산이 뿜은 화산재 구름을 만났다. 엔진 네 개가 모두 멈추고 조종석 앞은 번개 같은 빛으로 덮였지만, 기장들은 활공하며 엔진을 다시 살려 자카르타에 비상 착륙했다. 탑승자 263명 전원이 살아남았다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 자바섬 남쪽 상공 격자는 이슬비(WMO 51)에 최저 16.1°C·최고 23.5°C(일평균 19.4°C)였고, 강수량 1.2mm, 최대 풍속 9.5km/h였습니다. 1982년 6월 24일 저녁, 갈룽궁산이 뿜은 화산재 구름 속으로 여객기가 들어가며 엔진이 꺼졌다.",
+      "significance": "화산재가 항공기에 미치는 위험을 세계에 알린 사건으로, 이후 항공 화산재 감시 체계가 만들어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — British Airways Flight 009 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/British_Airways_Flight_009"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "aviation",
+      "1982",
+      "volcanic-ash",
+      "galunggung",
+      "incident"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/BA_747-200_G-BDXH_at_LHR_%2816748337441%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/BA_747-200_G-BDXH_at_LHR_%2816748337441%29.jpg/1280px-BA_747-200_G-BDXH_at_LHR_%2816748337441%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:BA_747-200_G-BDXH_at_LHR_(16748337441).jpg",
+      "title": "File:BA 747-200 G-BDXH at LHR (16748337441).jpg",
+      "dateLabel": "1982-01-23 (확정)",
+      "credit": "G B_NZ / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1982년 1월, 런던 히스로 공항의 영국항공 보잉 747-200 G-BDXH — 같은 해 6월 자카르타 사건 당시의 기체",
+      "verified": true
+    },
+    "whyThisDaySky": "1982년 6월 24일, 화산재로 하늘이 뿌옇던 자바 상공에서 여객기의 엔진 네 개가 멎었다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-solferino-1859",
+    "slug": "solferino-1859",
+    "mmdd": "06-24",
+    "year": 1859,
+    "solar_year": 1859,
+    "display_date": "1859년 6월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "솔페리노 전투 — 하루에 4만 명이 쓰러지다",
+    "one_liner": "1859년 6월 24일, 이탈리아 솔페리노에서 프랑스·사르데냐 연합군과 오스트리아군이 맞붙어 약 4만 명의 사상자가 났습니다.",
+    "location": {
+      "name": "이탈리아 롬바르디아 솔페리노",
+      "country": "이탈리아",
+      "lat": 45.3672,
+      "lng": 10.5664
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 21.1,
+      "temp_min_c": 14.7,
+      "temp_max_c": 27.5,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1859_TMIN_2m.nc?var=tmin&latitude=45.3672&longitude=10.5664&time_start=1859-06-24T00:00:00Z&time_end=1859-06-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1859년 6월 24일, 제2차 이탈리아 독립전쟁의 결정적 싸움인 솔페리노 전투가 이탈리아 북부에서 벌어졌다. 나폴레옹 3세의 프랑스군과 사르데냐군이 오스트리아군을 꺾었고, 하루 동안 약 4만 명의 사상자가 나왔다. 현장을 본 스위스인 앙리 뒤낭은 이 참상을 계기로 적십자 운동을 시작했다.",
+      "weather_context": "20CRv3 재분석에서 이날 이탈리아 롬바르디아 솔페리노 격자는 최저 14.7°C·최고 27.5°C, 강수량 1.0mm의 비 없음 날씨로 재분석됩니다. 1859년 6월 24일, 여름 이탈리아의 하늘 아래에서 19세기 최대 규모의 전투가 벌어졌다.",
+      "significance": "단 하루 최대 규모의 전투로, 적십자와 국제 인도법의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Solferino (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Solferino"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "italy",
+      "1859",
+      "solferino",
+      "battle",
+      "red-cross"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_Battle_of_Solferino%2C_24th_June_1859.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_Battle_of_Solferino%2C_24th_June_1859.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Solferino,_24th_June_1859.jpg",
+      "title": "File:The Battle of Solferino, 24th June 1859.jpg",
+      "dateLabel": "19세기",
+      "credit": "Alexandre Protais / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "알렉상드르 프로테가 그린 《솔페리노 전투, 1859년 6월 24일》",
+      "verified": true
+    },
+    "whyThisDaySky": "1859년 6월 24일, 솔페리노의 하늘 아래에서 하루 만에 4만 명이 쓰러졌다."
+  }
+]
