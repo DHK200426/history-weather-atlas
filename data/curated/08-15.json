@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-republic-korea-founding-1948",
+    "slug": "republic-korea-founding-1948",
+    "mmdd": "08-15",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대한민국 정부 수립 — 중앙청 광장의 선포",
+    "one_liner": "1948년 8월 15일, 서울 중앙청 광장에서 대한민국 정부 수립이 국내외에 선포됐습니다.",
+    "location": {
+      "name": "대한민국 서울 중앙청",
+      "country": "대한민국",
+      "lat": 37.575,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 26.7,
+      "temp_min_c": 23.3,
+      "temp_max_c": 30.8,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 8.9,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5750&longitude=126.9780&start_date=1948-08-15&end_date=1948-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 8월 15일, 대한민국 정부 수립이 서울 중앙청 광장에서 선포됐다. 5월 10일 총선거로 구성된 제헌국회가 헌법을 공포하고 이승만을 초대 대통령으로 선출한 뒤였다. 같은 날 맥아더 장군과 유엔 한국위원단도 참석했고, 그해 12월 유엔 총회는 대한민국 정부를 한반도의 유일한 합법 정부로 승인했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 중앙청 격자는 이슬비(WMO 51)에 최저 23.3°C·최고 30.8°C(일평균 26.7°C)였고, 강수량 0.8mm, 최대 풍속 8.9km/h였습니다. 1948년 8월 15일, 이슬비가 내리는 서울 중앙청 광장의 하늘 아래에서 대한민국 정부 수립이 선포됐다.",
+      "significance": "대한민국 헌정 체제의 출발점으로, 분단 한반도에서 남한 단독 정부의 수립을 알린 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대한민국 정부 수립 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%95%EB%B6%80_%EC%88%98%EB%A6%BD"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1948",
+      "government",
+      "seoul",
+      "foundation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/19480815_%EC%A4%91%EC%95%99%EC%B2%AD_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%95%EB%B6%80_%EC%88%98%EB%A6%BD_%EA%B8%B0%EB%85%90%EC%8B%9D.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/19480815_%EC%A4%91%EC%95%99%EC%B2%AD_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%95%EB%B6%80_%EC%88%98%EB%A6%BD_%EA%B8%B0%EB%85%90%EC%8B%9D.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:19480815_%EC%A4%91%EC%95%99%EC%B2%AD_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%95%EB%B6%80_%EC%88%98%EB%A6%BD_%EA%B8%B0%EB%85%90%EC%8B%9D.jpg",
+      "title": "File:19480815 중앙청 대한민국 정부 수립 기념식.jpg",
+      "dateLabel": "1948년 8월 15일",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1948년 8월 15일 서울 중앙청에서 열린 대한민국 정부 수립 기념식",
+      "verified": true
+    },
+    "whyThisDaySky": "1948년 8월 15일, 이슬비 내리는 서울 중앙청 광장의 하늘 아래에서 대한민국 정부가 선포됐다."
+  },
+  {
+    "id": "world-panama-canal-opens-1914",
+    "slug": "panama-canal-opens-1914",
+    "mmdd": "08-15",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파나마 운하 개통 — 대서양과 태평양을 잇다",
+    "one_liner": "1914년 8월 15일, 파나마 운하가 개통되어 화물선 앤콘호가 대서양에서 태평양으로 통과했습니다.",
+    "location": {
+      "name": "파나마 운하",
+      "country": "파나마",
+      "lat": 9.12,
+      "lng": -79.75
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 26.9,
+      "temp_min_c": 25.9,
+      "temp_max_c": 27.9,
+      "precip_mm": 13.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 50.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 50.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=9.1200&longitude=280.2500&time_start=1914-08-15T00:00:00Z&time_end=1914-08-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 8월 15일, 파나마 운하가 개통되며 화물선 SS 앤콘호가 첫 통항을 했다. 운하는 대서양과 태평양을 82km로 이어 남아메리카 남단을 돌아가는 항로를 크게 줄였다. 1881년 프랑스가 시작한 공사는 1904년 미국이 이어받아 완성했다.",
+      "weather_context": "20CRv3 재분석에서 이날 파나마 운하 격자는 최저 25.9°C·최고 27.9°C, 강수량 13.4mm의 비 날씨로 재분석됩니다. 1914년 8월 15일, 비가 내리는 파나마의 하늘 아래로 앤콘호가 갓 뚫린 운하에 들어섰다.",
+      "significance": "두 대양을 잇는 운하의 개통으로, 세계 해운과 무역의 항로가 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Panama Canal (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "panama",
+      "1914",
+      "panama-canal",
+      "shipping",
+      "engineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15%2C_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15%2C_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg/1280px-Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15%2C_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15,_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg",
+      "title": "File:Opening of the Panama Canal SS Ancon approaching Gamboa Looking north Aug 15, 1914 - DPLA - 0c0baedc6b427a89406d5779c16b4205.jpg",
+      "dateLabel": "1914년 8월 15일",
+      "credit": "Panama Canal Company. 7/1/1951-10/1/1979 / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1914년 8월 15일 파나마 운하를 여는 화물선 SS 앤콘호",
+      "verified": true
+    },
+    "whyThisDaySky": "1914년 8월 15일, 비 내리는 파나마의 하늘 아래로 앤콘호가 대서양과 태평양을 잇는 운하를 통과했다."
+  },
+  {
+    "id": "world-mongol-typhoon-1281",
+    "slug": "mongol-typhoon-1281",
+    "mmdd": "08-15",
+    "year": 1281,
+    "solar_year": 1281,
+    "display_date": "1281년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "가마쿠라 대풍 — 몽골 함대를 삼킨 태풍",
+    "one_liner": "1281년 8월 15일, 일본 하카타만에 정박한 원·고려 함대가 큰 태풍을 맞아 궤멸했습니다.",
+    "location": {
+      "name": "일본 하카타만",
+      "country": "일본",
+      "lat": 33.62,
+      "lng": 130.4
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "큰 태풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1281년 8월 15일 하카타만의 태풍 기록 (계측 수치 없음)",
+      "raw_text": "On 15 August, a great typhoon, known in Japanese as kamikaze, struck the fleet at anchor from the west and devastated it.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Mongol invasions of Japan",
+      "source_url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan"
+    },
+    "editorial": {
+      "summary": "1281년 8월 15일, 일본 정벌에 나선 원나라와 고려의 연합 함대가 하카타만에 정박한 채 큰 태풍을 맞았다. 함대는 큰 피해를 입고 철수했고, 이 태풍은 일본에서 '가미카제(신풍)'라 불렸다. 고려는 원의 침공에 동원되며 큰 인력·물자 손실을 냈다.",
+      "weather_context": "1281년 8월 15일, 하카타만의 하늘에서 일어난 큰 태풍이 정박 중이던 원·고려 함대를 덮쳤다.",
+      "significance": "몽골의 일본 침공을 좌절시킨 태풍으로, '신풍'이라는 이름으로 일본 전쟁 기억에 오래 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mongol invasions of Japan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "japan",
+      "1281",
+      "mongol",
+      "typhoon",
+      "kamikaze"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1281년 8월 15일, 하카타만의 하늘에서 일어난 태풍이 몽골 함대를 삼켜 일본 침공을 멈췄다."
+  }
+]

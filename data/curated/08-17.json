@@ -1,0 +1,234 @@
+[
+  {
+    "id": "world-indonesia-independence-1945",
+    "slug": "indonesia-independence-1945",
+    "mmdd": "08-17",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 8월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "인도네시아 독립 선언 — 자카르타의 오전 10시",
+    "one_liner": "1945년 8월 17일, 수카르노와 하타가 자카르타에서 인도네시아 독립을 선언했습니다.",
+    "location": {
+      "name": "인도네시아 자카르타",
+      "country": "인도네시아",
+      "lat": -6.175,
+      "lng": 106.827
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.7,
+      "temp_min_c": 21.8,
+      "temp_max_c": 29.3,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 8.8,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.1750&longitude=106.8270&start_date=1945-08-17&end_date=1945-08-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 8월 17일 오전 10시, 수카르노와 모하마드 하타가 자카르타에서 인도네시아 독립을 선언했다. 일본이 항복한 지 이틀 뒤로, 네덜란드 식민 통치에 맞선 독립 전쟁의 출발점이 됐다. 선언문은 자카르타의 한 집 앞에서 낭독됐다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 자카르타 격자는 이슬비(WMO 51)에 최저 21.8°C·최고 29.3°C(일평균 25.7°C)였고, 강수량 0.7mm, 최대 풍속 8.8km/h였습니다. 1945년 8월 17일, 이슬비가 흩날리는 자카르타의 하늘 아래에서 독립 선언이 낭독됐다.",
+      "significance": "네덜란드 동인도 식민지가 독립국으로 가는 출발점으로, 아시아 탈식민화의 물결을 대표한다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Proclamation of Indonesian Independence (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Proclamation_of_Indonesian_Independence"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "indonesia",
+      "1945",
+      "independence",
+      "sukarno",
+      "decolonization"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg/1280px-Indonesia_declaration_of_independence_17_August_1945.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Indonesia_declaration_of_independence_17_August_1945.jpg",
+      "title": "File:Indonesia declaration of independence 17 August 1945.jpg",
+      "dateLabel": "1945년 8월 17일",
+      "credit": "Frans Mendur (also Frans Mendoer) (1913 – 1971) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 8월 17일 자카르타에서 독립 선언문을 낭독하는 수카르노와 하타",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 8월 17일, 이슬비 내리는 자카르타의 하늘 아래에서 인도네시아 독립이 선언됐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시"
+  },
+  {
+    "id": "world-double-eagle2-1978",
+    "slug": "double-eagle2-1978",
+    "mmdd": "08-17",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 8월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "더블 이글 2호 — 기구로 대서양을 건너다",
+    "one_liner": "1978년 8월 17일, 벤 애브루조 등 세 명의 기구가 대서양을 횡단해 프랑스 미즈리에 착륙했습니다.",
+    "location": {
+      "name": "프랑스 미즈리",
+      "country": "프랑스",
+      "lat": 49.03,
+      "lng": 1.27
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
+      "temp_min_c": 11.2,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 14.1,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.0300&longitude=1.2700&start_date=1978-08-17&end_date=1978-08-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 8월 17일, 벤 애브루조와 맥시 앤더슨, 래리 뉴먼이 탄 헬륨 기구 더블 이글 2호가 프랑스 미즈리에 착륙했다. 미국 메인주 프레스크아일을 떠난 지 137시간 만이었다. 기구가 대서양을 건넌 첫 비행이었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 미즈리 격자는 이슬비(WMO 51)에 최저 11.2°C·최고 19.0°C(일평균 14.9°C)였고, 강수량 0.3mm, 최대 풍속 14.1km/h였습니다. 1978년 8월 17일, 이슬비가 내리는 프랑스 미즈리의 하늘 아래로 더블 이글 2호가 내려앉았다.",
+      "significance": "인류 첫 대서양 기구 횡단으로, 장거리 기구 비행의 가능성을 증명했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Double Eagle II (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Double_Eagle_II"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "france",
+      "1978",
+      "double-eagle",
+      "balloon",
+      "atlantic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/DoubleEagleIIgondola.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/DoubleEagleIIgondola.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:DoubleEagleIIgondola.jpg",
+      "title": "File:DoubleEagleIIgondola.jpg",
+      "dateLabel": "1978년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "대서양 횡단 기구 더블 이글 2호의 곤돌라 — 박물관에 전시된 실물",
+      "verified": true
+    },
+    "whyThisDaySky": "1978년 8월 17일, 프랑스 미즈리의 하늘 아래로 대서양을 건넌 기구가 내려앉았다."
+  },
+  {
+    "id": "world-hurricane-camille-1969",
+    "slug": "hurricane-camille-1969",
+    "mmdd": "08-17",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 8월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 카밀 — 미시시피 해안의 밤",
+    "one_liner": "1969년 8월 17일 밤, 5등급 허리케인 카밀이 미시시피주 웨이블랜드에 상륙해 큰 피해를 냈습니다.",
+    "location": {
+      "name": "미국 미시시피주 웨이블랜드",
+      "country": "미국",
+      "lat": 30.29,
+      "lng": -89.38
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.1,
+      "temp_min_c": 22.9,
+      "temp_max_c": 27.4,
+      "precip_mm": 87.7,
+      "wind_kmh_max": 47.2,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.2900&longitude=-89.3800&start_date=1969-08-17&end_date=1969-08-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 8월 17일 밤, 허리케인 카밀이 미시시피주 웨이블랜드 부근에 상륙했다. 상륙 당시 최대 풍속이 시속 280km 수준이었던 5등급 허리케인이었다. 미시시피 해안은 큰 피해를 입었고, 이후 허리케인 재해 대비가 바뀌었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미시시피주 웨이블랜드 격자는 폭우(WMO 65)에 최저 22.9°C·최고 27.4°C(일평균 25.1°C)였고, 강수량 87.7mm, 최대 풍속 47.2km/h였습니다. 1969년 8월 17일 밤, 폭우와 강풍이 몰아치는 미시시피 해안의 하늘 아래로 카밀의 눈벽이 밀려왔다.",
+      "significance": "미국 역대 최강급 상륙 허리케인 중 하나로, 멕시코만 연안의 재난 대비와 건축 기준을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Camille (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Camille"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "1969",
+      "hurricane-camille",
+      "mississippi",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Camille_Biloxi_Car.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Camille_Biloxi_Car.jpg/1280px-Camille_Biloxi_Car.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camille_Biloxi_Car.jpg",
+      "title": "File:Camille Biloxi Car.jpg",
+      "dateLabel": "1969년 8월 (확정)",
+      "credit": "NOAA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969년 8월 허리케인 카밀 상륙 뒤 빌록시 해안도로에 내동댕이쳐진 차량",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 8월 17일 밤, 미시시피 해안의 하늘 아래로 5등급 허리케인 카밀이 상륙했다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 11시 30분 무렵"
+  }
+]

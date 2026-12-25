@@ -1,0 +1,212 @@
+[
+  {
+    "id": "world-vasa-sinks-1628",
+    "slug": "vasa-sinks-1628",
+    "mmdd": "08-10",
+    "year": 1628,
+    "solar_year": 1628,
+    "display_date": "1628년 8월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바사호 침몰 — 잔잔한 날의 돌풍",
+    "one_liner": "1628년 8월 10일, 스웨덴의 거대 전함 바사호가 첫 항해에서 약 1,300m를 가고 스톡홀름 항에 가라앉았습니다.",
+    "location": {
+      "name": "스웨덴 스톡홀름 항",
+      "country": "스웨덴 제국",
+      "lat": 59.33,
+      "lng": 18.09
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "돌풍",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1628년 8월 10일 스톡홀름 항의 바람 기록 (계측 수치 없음)",
+      "raw_text": "The day was calm, and the only wind was a light breeze from the southwest... sank only a few minutes after encountering a wind stronger than a breeze.",
+      "hanja_seal": "風",
+      "source_name": "Wikipedia — Vasa (ship)",
+      "source_url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
+    },
+    "editorial": {
+      "summary": "1628년 8월 10일, 스웨덴 전함 바사호가 첫 항해에 나섰다. 그날 항구는 잔잔했고 남서쪽에서 약한 바람만 불었는데, 배는 조금 더 센 바람을 만나자 몇 분 만에 기울어 가라앉았다. 뒤에 인양된 배체는 스톡홀름의 박물관에 전시되고 있다.",
+      "weather_context": "1628년 8월 10일은 잔잔했지만, 남서쪽에서 약한 바람이 불던 스톡홀름 항에서 바사호는 뜻밖의 돌풍을 만나 가라앉았다.",
+      "significance": "당대 최대급 군함의 첫 항해 침몰로, 17세기 스웨덴 해군력과 조선 기술의 한계를 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vasa (ship) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "sweden",
+      "1628",
+      "vasa",
+      "stockholm",
+      "shipwreck"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1628년 8월 10일, 잔잔하던 스톡홀름 항에 뜻밖의 바람이 불자 바사호가 첫 항해에서 가라앉았다."
+  },
+  {
+    "id": "world-midwest-derecho-2020",
+    "slug": "midwest-derecho-2020",
+    "mmdd": "08-10",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 8월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아이오와 데레초 — 예고 없이 온 폭풍",
+    "one_liner": "2020년 8월 10일, 강력한 직선형 바람 폭풍 '데레초'가 미국 중서부를 강타해 농작물과 전선을 초토화했습니다.",
+    "location": {
+      "name": "미국 아이오와주",
+      "country": "미국",
+      "lat": 42.0,
+      "lng": -93.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 23.2,
+      "temp_min_c": 17.3,
+      "temp_max_c": 26.9,
+      "precip_mm": 17.0,
+      "wind_kmh_max": 30.0,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.0000&longitude=-93.6000&start_date=2020-08-10&end_date=2020-08-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 8월 10일, 아이오와를 중심으로 미국 중서부에 대규모 직선형 바람 폭풍(데레초)이 몰아쳤다. 폭풍은 예보도 없이 빠르게 발달해 강풍과 큰 우박, 토네이도를 동반했다. 농작물과 송전선, 건물이 큰 피해를 입었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아이오와주 격자는 폭우(WMO 65)에 최저 17.3°C·최고 26.9°C(일평균 23.2°C)였고, 강수량 17.0mm, 최대 풍속 30.0km/h였습니다. 2020년 8월 10일, 맑다가 갑자기 검게 변한 아이오와의 하늘 아래로 거대한 바람 벽이 밀려왔다.",
+      "significance": "미국 역사상 가장 많은 피해를 남긴 뇌우 재난으로 꼽히며, 중서부 농업과 전력망의 취약성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2020 Midwest derecho (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2020_Midwest_derecho"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2020",
+      "derecho",
+      "iowa",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/2020aug10-derecho-damage-AAnsorge-MerleHay-DSM.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2020aug10-derecho-damage-AAnsorge-MerleHay-DSM.jpg/1280px-2020aug10-derecho-damage-AAnsorge-MerleHay-DSM.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2020aug10-derecho-damage-AAnsorge-MerleHay-DSM.jpg",
+      "title": "File:2020aug10-derecho-damage-AAnsorge-MerleHay-DSM.jpg",
+      "dateLabel": "2020년 8월 11일",
+      "credit": "Andrew Ansorge, NWS Des Moines meteorologist / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2020년 8월 데레초가 지나간 뒤 쓰러진 나무가 길을 막은 아이오와주 데스모인 거리",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 8월 10일, 예고 없이 발달한 바람 폭풍이 아이오와의 하늘 아래를 휩쓸었다."
+  },
+  {
+    "id": "world-magellan-departs-1519",
+    "slug": "magellan-departs-1519",
+    "mmdd": "08-10",
+    "year": 1519,
+    "solar_year": 1519,
+    "display_date": "1519년 8월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마젤란, 세비야를 떠나다",
+    "one_liner": "1519년 8월 10일, 페르디난드 마젤란이 이끄는 다섯 척의 함대가 세비야를 떠나 세계 일주 항해에 나섰습니다.",
+    "location": {
+      "name": "스페인 세비야",
+      "country": "스페인 제국",
+      "lat": 37.39,
+      "lng": -5.98
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "출항 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1519년 8월 10일 세비야의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "On 10 August 1519, the five ships under Magellan's command left Seville and descended the Guadalquivir River to Sanlúcar de Barrameda, at the mouth of the river.",
+      "hanja_seal": "航",
+      "source_name": "Wikipedia — Magellan expedition",
+      "source_url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+    },
+    "editorial": {
+      "summary": "1519년 8월 10일, 마젤란이 이끄는 다섯 척의 함대가 세비야를 떠나 과달키비르강을 따라 산루카르 데 바라메다로 내려갔다. 이 함대는 그해 9월 20일 스페인을 출항해 1522년 빅토리아호가 귀환하며 인류 첫 세계 일주를 완성했다. 마젤란은 항해 도중 필리핀에서 목숨을 잃었다.",
+      "weather_context": "1519년 8월 10일, 세비야의 여름 하늘 아래에서 다섯 척의 배가 세계 일주를 향한 긴 항해를 시작했다.",
+      "significance": "인류 최초의 세계 일주 항해의 출발점으로, 지구가 하나의 바다로 이어져 있음을 증명한 탐험이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Magellan expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+        },
+        {
+          "title": "Wikipedia — Ferdinand Magellan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "spain",
+      "1519",
+      "magellan",
+      "circumnavigation",
+      "age-of-discovery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1519년 8월 10일, 세비야의 여름 하늘 아래에서 다섯 척의 배가 세계 일주 항해에 올랐다."
+  }
+]

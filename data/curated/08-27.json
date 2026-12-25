@@ -1,0 +1,226 @@
+[
+  {
+    "id": "kr-chilcheollyang-1597",
+    "slug": "chilcheollyang-1597",
+    "mmdd": "08-27",
+    "year": 1597,
+    "solar_year": 1597,
+    "display_date": "1597년 8월 27일 (음력 7월 15일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1597년 7월 15일을 그레고리력으로 환산한 8월 27일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "칠천량 해전 — 밤바다에 무너진 조선 수군",
+    "one_liner": "1597년 8월 27일, 칠천도 앞바다에서 일본 수군의 야습을 받은 조선 수군이 거의 전멸했습니다.",
+    "location": {
+      "name": "조선 경상도 칠천도 앞바다",
+      "country": "조선",
+      "lat": 34.88,
+      "lng": 128.55
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "밤바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1597년 음력 7월 15일 밤 칠천도 앞바다의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "1597년 8월 26일(음력 7월 14일) ... 원균은 부산포 인근에서 바람과 파도를 고려하지 않고 적을 추격하다가 ... 거제도 서쪽의 작은 섬 칠천도 남쪽에 정박했던 조선 수군은 일본 수군에 야습을 당한 이후 제대로 싸워보지도 못하고 계속 퇴각한다.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — 칠천량 해전",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B9%A0%EC%B2%9C%EB%9F%89_%ED%95%B4%EC%A0%84"
+    },
+    "editorial": {
+      "summary": "1597년 8월 27일(음력 7월 15일), 정유재란 중 조선 삼도수군통제사 원균의 함대가 거제도 서쪽 칠천도 앞바다에서 일본 수군의 야습을 받았다. 조선 수군은 제대로 싸워 보지도 못한 채 무너졌고, 원균은 도주 중 전사했다. 이 패배로 조선 수군은 거의 궤멸했고, 이듬해 이순신이 다시 수군을 일으켰다.",
+      "weather_context": "1597년 8월 27일 밤, 칠천도 앞바다의 어두운 하늘 아래에서 일본 수군의 야습이 시작됐다.",
+      "significance": "조선 수군이 거의 전멸한 대패로, 정유재란의 위기를 깊게 만든 전투였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 칠천량 해전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%A0%EC%B2%9C%EB%9F%89_%ED%95%B4%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1597",
+      "chilcheollyang",
+      "imjin-war",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1597년 8월 27일 밤, 칠천도 앞바다의 어두운 하늘 아래에서 조선 수군이 야습에 무너졌다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-krakatoa-1883",
+    "slug": "krakatoa-1883",
+    "mmdd": "08-27",
+    "year": 1883,
+    "solar_year": 1883,
+    "display_date": "1883년 8월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "크라카토아 대분화 — 역사상 가장 큰 소리",
+    "one_liner": "1883년 8월 27일, 크라카토아섬의 대폭발이 4,800km 밖까지 들릴 만큼 커 역사상 가장 큰 소리를 냈습니다.",
+    "location": {
+      "name": "인도네시아 순다해협 크라카토아",
+      "country": "네덜란드령 동인도",
+      "lat": -6.1,
+      "lng": 105.42
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 27.4,
+      "temp_min_c": 26.6,
+      "temp_max_c": 28.2,
+      "precip_mm": 2.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 16.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 16.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1883_TMIN_2m.nc?var=tmin&latitude=-6.1000&longitude=105.4200&time_start=1883-08-27T00:00:00Z&time_end=1883-08-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1883년 8월 27일, 순다해협의 크라카토아섬이 대분화하며 섬의 70% 이상이 붕괴됐다. 오전 10시 2분의 폭발은 역사상 가장 큰 소리로 기록됐고, 폭발음은 4,800km 떨어진 로드리게스섬에서도 들렸다. 분화와 쓰나미로 3만 6천 명 이상이 숨진 것으로 알려져 있다.",
+      "weather_context": "20CRv3 재분석에서 이날 인도네시아 순다해협 크라카토아 격자는 최저 26.6°C·최고 28.2°C, 강수량 2.9mm의 비 날씨로 재분석됩니다. 1883년 8월 27일, 비가 내리는 순다해협의 하늘 아래에서 크라카토아의 대폭발이 일어났다.",
+      "significance": "근대 기상 관측과 전 세계 일몰 이상 현상을 남긴 대분화로, 화산학과 기후학의 중요한 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1883 eruption of Krakatoa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "indonesia",
+      "1883",
+      "krakatoa",
+      "volcano",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Krakatoa_eruption_lithograph.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Krakatoa_eruption_lithograph.jpg/1280px-Krakatoa_eruption_lithograph.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg",
+      "title": "File:Krakatoa eruption lithograph.jpg",
+      "dateLabel": "1888년",
+      "credit": "Lithograph: Parker & Coward, Britain; / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1883년 크라카토아 대분화를 그린 1888년 석판화(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1883년 8월 27일, 순다해협의 하늘 아래에서 크라카토아의 대폭발이 역사상 가장 큰 소리를 냈다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 10시 2분"
+  },
+  {
+    "id": "world-mars-closest-2003",
+    "slug": "mars-closest-2003",
+    "mmdd": "08-27",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 8월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "화성 대접근 — 6만 년 만의 밤하늘",
+    "one_liner": "2003년 8월 27일, 화성이 지구에 5,575만 8,006km까지 다가와 밤하늘에 붉게 빛났습니다.",
+    "location": {
+      "name": "미국 애리조나주 플래그스태프",
+      "country": "미국",
+      "lat": 35.2,
+      "lng": -111.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 16.7,
+      "temp_min_c": 14.6,
+      "temp_max_c": 19.3,
+      "precip_mm": 28.3,
+      "wind_kmh_max": 8.1,
+      "station_distance_km": 6.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.2000&longitude=-111.6500&start_date=2003-08-27&end_date=2003-08-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 8월 27일, 화성이 지구에서 5,575만 8,006km 떨어진 곳까지 다가왔다. 약 6만 년 만에 가장 가까운 대접근이었고, 화성은 금성과 달을 제외한 밤하늘의 어떤 별보다 밝게 빛났다. 세계 곳곳의 천문대와 아마추어 천문인들이 화성을 관측했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 애리조나주 플래그스태프 격자는 비(WMO 63)에 최저 14.6°C·최고 19.3°C(일평균 16.7°C)였고, 강수량 28.3mm, 최대 풍속 8.1km/h였습니다. 2003년 8월 27일, 비가 내리는 플래그스태프의 하늘 아래에서도 화성은 밤하늘의 붉은 점으로 떠올랐다.",
+      "significance": "역대급 대접근으로, 행성 관측과 천문학 대중화의 큰 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mars (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mars"
+        },
+        {
+          "title": "ESA — Close encounters with Mars (2003)",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/close-encounters-with-mars"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "2003",
+      "mars",
+      "closest-approach",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hubble%27s_Closest_View_of_Mars_%E2%80%94_August_27%2C_2003_%282003-22-1383%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Hubble%27s_Closest_View_of_Mars_%E2%80%94_August_27%2C_2003_%282003-22-1383%29.jpg/1280px-Hubble%27s_Closest_View_of_Mars_%E2%80%94_August_27%2C_2003_%282003-22-1383%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hubble%27s_Closest_View_of_Mars_%E2%80%94_August_27,_2003_(2003-22-1383).jpg",
+      "title": "File:Hubble's Closest View of Mars — August 27, 2003 (2003-22-1383).jpg",
+      "dateLabel": "2003년 8월 27일",
+      "credit": "NASA, J. Bell (Cornell U.) and M. Wolff (SSI); Additional image processing and analysis support from: K. Noll and A. Lubenow (STScI); M. Hub",
+      "license": "Public Domain",
+      "captionKo": "2003년 8월 27일 대접근 당시 허블 우주망원경이 촬영한 화성",
+      "verified": true
+    },
+    "whyThisDaySky": "2003년 8월 27일, 6만 년 만에 가장 가까워진 화성이 밤하늘에 붉게 빛났다."
+  }
+]

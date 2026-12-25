@@ -1,0 +1,215 @@
+[
+  {
+    "id": "kr-ganghwa-uprising-1907",
+    "slug": "ganghwa-uprising-1907",
+    "mmdd": "08-11",
+    "year": 1907,
+    "solar_year": 1907,
+    "display_date": "1907년 8월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "강화진위대 봉기 — 강화성의 사흘",
+    "one_liner": "1907년 8월 11일 새벽, 일본군이 기관총으로 강화성을 공격해 함락했고, 봉기한 강화진위대는 내륙 의병으로 향했습니다.",
+    "location": {
+      "name": "대한제국 강화도 강화읍",
+      "country": "대한제국",
+      "lat": 37.71,
+      "lng": 126.49
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 25.5,
+      "temp_min_c": 24.1,
+      "temp_max_c": 26.9,
+      "precip_mm": 1.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1907_TMIN_2m.nc?var=tmin&latitude=37.7100&longitude=126.4900&time_start=1907-08-11T00:00:00Z&time_end=1907-08-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1907년 8월 9일, 군대 해산에 반대한 강화진위대 분견대가 무기고를 장악하고 봉기했다. 일본군은 10일 갑곶에 상륙했으나 매복한 병사들의 사격에 사상자를 냈고, 11일 새벽 기관총을 앞세워 강화읍을 공격해 오전에 성을 점령했다. 살아남은 병사 600여 명은 바다를 건너 해주·통진 방면 의병에 합류했다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 강화도 강화읍 격자는 최저 24.1°C·최고 26.9°C, 강수량 1.4mm의 비 없음 날씨로 재분석됩니다. 1907년 8월 11일 새벽, 구름 조금 낀 강화도의 하늘 아래에서 일본군의 기관총이 강화성을 향해 불을 뿜었다.",
+      "significance": "대한제국 군대 해산에 맞선 대표적 무장 항쟁으로, 정미의병 확산에 불을 붙였다.",
+      "sources": [
+        {
+          "title": "한국 근대 사료 DB — 한민족독립운동사: 진위대의 항쟁 (국사편찬위원회)",
+          "url": "https://db.history.go.kr/id/hdsr_001_0020_0070_0020"
+        },
+        {
+          "title": "경인일보 — 구한말 강화 의병운동 (2019)",
+          "url": "https://www.kyeongin.com/article/1384185"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1907",
+      "ganghwa",
+      "righteous-army",
+      "japanese-occupation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1907년 8월 11일 새벽, 강화도의 하늘 아래에서 강화진위대와 일본군의 마지막 전투가 벌어졌다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽"
+  },
+  {
+    "id": "world-solar-eclipse-1999",
+    "slug": "solar-eclipse-1999",
+    "mmdd": "08-11",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 8월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "20세기 마지막 개기일식 — 유럽을 덮은 달의 그림자",
+    "one_liner": "1999년 8월 11일, 20세기의 마지막 개기일식이 유럽과 아시아를 가로지르며 낮을 어둠으로 바꿨습니다.",
+    "location": {
+      "name": "튀르키예 엘라즈이",
+      "country": "튀르키예",
+      "lat": 38.68,
+      "lng": 39.22
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 28.5,
+      "temp_min_c": 23.5,
+      "temp_max_c": 33.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.3,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6800&longitude=39.2200&start_date=1999-08-11&end_date=1999-08-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 8월 11일, 달의 본그림자가 대서양에서 유럽·튀르키예·인도까지 이어지며 20세기의 마지막 개기일식이 일어났다. 최대 식은 루마니아 람니쿠 블체아 부근에서 관측됐고, 유럽에서는 1990년 이후 처음으로 개기일식이 보였다. 많은 사람이 개기식을 지켜봤다.",
+      "weather_context": "ERA5 재분석에서 이날 튀르키예 엘라즈이 격자는 구름 조금(WMO 1)에 최저 23.5°C·최고 33.9°C(일평균 28.5°C)였고, 강수량 0.0mm, 최대 풍속 9.3km/h였습니다. 1999년 8월 11일, 구름 조금 낀 튀르키예 엘라즈이의 하늘에서 해가 달 뒤로 완전히 숨었다.",
+      "significance": "20세기 마지막 개기일식으로, 수백만 명이 관측하며 대중 천문학의 상징적 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of August 11, 1999 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_11,_1999"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "turkey",
+      "1999",
+      "solar-eclipse",
+      "astronomy",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Total_Solar_Eclipse_%28ann17032a%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Total_Solar_Eclipse_%28ann17032a%29.jpg/1280px-Total_Solar_Eclipse_%28ann17032a%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_(ann17032a).jpg",
+      "title": "File:Total Solar Eclipse (ann17032a).jpg",
+      "dateLabel": "1999년 8월 11일",
+      "credit": "Luc Viatour / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "captionKo": "1999년 8월 11일 개기일식 당시의 태양 홍염 — ESA 관측 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1999년 8월 11일, 튀르키예 상공의 하늘에서 달이 해를 완전히 가리며 낮이 어둠으로 바뀌었다.",
+    "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-eiger-first-ascent-1858",
+    "slug": "eiger-first-ascent-1858",
+    "mmdd": "08-11",
+    "year": 1858,
+    "solar_year": 1858,
+    "display_date": "1858년 8월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에이거 첫 등정 — 비 내리는 서쪽 능선",
+    "one_liner": "1858년 8월 11일, 찰스 배링턴과 스위스 가이드 두 명이 에이거 서쪽 능선으로 처음 정상에 올랐습니다.",
+    "location": {
+      "name": "스위스 베르너 알프스 에이거",
+      "country": "스위스",
+      "lat": 46.58,
+      "lng": 8.01
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 12.9,
+      "temp_min_c": 7.2,
+      "temp_max_c": 18.7,
+      "precip_mm": 5.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1858_TMIN_2m.nc?var=tmin&latitude=46.5800&longitude=8.0100&time_start=1858-08-11T00:00:00Z&time_end=1858-08-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1858년 8월 11일, 아일랜드인 찰스 배링턴과 스위스 가이드 크리스티안 알머, 페터 보렌이 에이거 서쪽 능선을 타고 처음 정상에 올랐다. 에이거 북벽은 이후에도 '알프스의 마지막 문제'로 남아 1938년에야 처음 등반됐다. 첫 등정은 알프스 등반 경쟁에서 중요한 이정표가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 스위스 베르너 알프스 에이거 격자는 최저 7.2°C·최고 18.7°C, 강수량 5.2mm의 비 날씨로 재분석됩니다. 1858년 8월 11일, 비가 내리는 베르너 알프스의 하늘 아래에서 세 사람이 에이거의 첫 정상에 섰다.",
+      "significance": "에이거 첫 등정으로, 알프스 주요 봉우리 등반 경쟁과 산악 관광의 확산을 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eiger (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eiger"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "switzerland",
+      "1858",
+      "eiger",
+      "alps",
+      "mountaineering"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1858년 8월 11일, 비 내리는 베르너 알프스의 하늘 아래에 사람이 에이거 정상에 처음 섰다."
+  }
+]

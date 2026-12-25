@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-berlin-wall-1961",
+    "slug": "berlin-wall-1961",
+    "mmdd": "08-13",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 8월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베를린 장벽 — 일요일 아침의 철조망",
+    "one_liner": "1961년 8월 13일, 동독 정부가 베를린 동서 경계를 봉쇄하고 장벽 공사를 시작했습니다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일민주공화국",
+      "lat": 52.52,
+      "lng": 13.405
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.8,
+      "temp_min_c": 9.9,
+      "temp_max_c": 16.4,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 16.9,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5200&longitude=13.4050&start_date=1961-08-13&end_date=1961-08-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 8월 13일, 동독은 베를린 동서 구역의 경계를 철조망으로 막고 장벽 건설을 시작했다. '철조망 일요일'로 불린 이날 사이에 경계가 봉쇄됐고, 이후 콘크리트 장벽으로 굳어졌다. 베를린 장벽은 1989년 11월 9일까지 28년 동안 도시를 갈랐다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 베를린 격자는 이슬비(WMO 51)에 최저 9.9°C·최고 16.4°C(일평균 13.8°C)였고, 강수량 0.1mm, 최대 풍속 16.9km/h였습니다. 1961년 8월 13일, 이슬비가 내리는 베를린의 하늘 아래에서 철조망이 도시를 가로질렀다.",
+      "significance": "냉전 분단의 상징이 된 장벽으로, 동독 주민의 탈출을 막고 유럽의 냉전 질서를 굳혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Berlin Wall (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Berlin_Wall"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "germany",
+      "1961",
+      "berlin-wall",
+      "cold-war",
+      "division"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Berlin_Wall_1961-11-20.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Berlin_Wall_1961-11-20.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg",
+      "title": "File:Berlin Wall 1961-11-20.jpg",
+      "dateLabel": "1961년 11월 20일",
+      "credit": "National Archives / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1961년 11월 베를린 장벽 건설 현장에서 작업하는 동독 노동자들",
+      "verified": true
+    },
+    "whyThisDaySky": "1961년 8월 13일, 이슬비 내리는 베를린의 하늘 아래에서 철조망이 도시를 둘로 갈랐다."
+  },
+  {
+    "id": "world-tenochtitlan-falls-1521",
+    "slug": "tenochtitlan-falls-1521",
+    "mmdd": "08-13",
+    "year": 1521,
+    "solar_year": 1521,
+    "display_date": "1521년 8월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "테노치티틀란 함락 — 아즈텍 제국의 마지막 날",
+    "one_liner": "1521년 8월 13일, 코르테스의 군대가 아즈텍 수도 테노치티틀란을 함락하고 황제 쿠아우테목을 사로잡았습니다.",
+    "location": {
+      "name": "멕시코 테노치티틀란 (현 멕시코시티)",
+      "country": "아즈텍 제국",
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "여름 장마",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1521년 8월 13일의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Spanish campaign against the Aztec Empire had its final victory on 13 August 1521, when a coalition army of Spanish Armed forces under Cortés and Tlaxcalan Indian warriors led by Indian commander Chichimecatecuhtli captured the Aztec emperor Cuauhtémoc and the Aztec capital Tenochtitlan.",
+      "hanja_seal": "陷",
+      "source_name": "Wikipedia — Spanish conquest of the Aztec Empire",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire"
+    },
+    "editorial": {
+      "summary": "1521년 8월 13일, 에르난 코르테스의 스페인군과 틀락스칼라 원주민 연합군이 아즈텍 수도 테노치티틀란을 함락했다. 마지막 황제 쿠아우테목은 호수 위 배를 타고 도망치다 사로잡혔다. 이날 아즈텍 제국은 무너졌고, 스페인은 그 자리에 멕시코시티를 세웠다.",
+      "weather_context": "1521년 8월 13일, 테노치티틀란의 하늘 아래에서 아즈텍의 마지막 항전이 끝났다.",
+      "significance": "아즈텍 제국의 멸망과 신스페인 식민지의 성립을 연 사건으로, 라틴아메리카 식민사가 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fall of Tenochtitlan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
+        },
+        {
+          "title": "Wikipedia — Spanish conquest of the Aztec Empire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "mexico",
+      "1521",
+      "aztec",
+      "tenochtitlan",
+      "cortes"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1521년 8월 13일, 테노치티틀란의 하늘 아래에서 아즈텍 제국의 마지막 항전이 끝났다."
+  },
+  {
+    "id": "world-apollo11-parade-1969",
+    "slug": "apollo11-parade-1969",
+    "mmdd": "08-13",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 8월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 11호 시가행진 — 뉴욕을 메운 종이 테이프",
+    "one_liner": "1969년 8월 13일, 달에서 돌아온 아폴로 11호 승무원 세 명이 뉴욕에서 시가행진으로 환영받았습니다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.712,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.0,
+      "temp_min_c": 18.2,
+      "temp_max_c": 27.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.9,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7120&longitude=-74.0060&start_date=1969-08-13&end_date=1969-08-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 8월 13일, 닐 암스트롱, 버즈 올드린, 마이클 콜린스가 뉴욕에서 시가행진을 받았다. 7월 24일 귀환 뒤 격리에서 풀린 세 사람은 맨해튼의 테이프 행렬 속을 지나갔다. 같은 날 저녁 로스앤젤레스에서 닉슨 대통령에게 대통령 자유훈장을 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 흐림(WMO 3)에 최저 18.2°C·최고 27.5°C(일평균 23.0°C)였고, 강수량 0.0mm, 최대 풍속 11.9km/h였습니다. 1969년 8월 13일, 구름이 깔린 뉴욕의 하늘 아래로 아폴로 11호 승무원의 시가행진이 이어졌다.",
+      "significance": "달 착륙의 성공을 전 세계가 환호한 날로, 우주 개발 시대의 대중적 정점을 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 11 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_11"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1969",
+      "apollo-11",
+      "parade",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/New_York_City_Welcomes_the_Apollo_11_Astronauts_-_GPN-2002-000034.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/New_York_City_Welcomes_the_Apollo_11_Astronauts_-_GPN-2002-000034.jpg/1280px-New_York_City_Welcomes_the_Apollo_11_Astronauts_-_GPN-2002-000034.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_Welcomes_the_Apollo_11_Astronauts_-_GPN-2002-000034.jpg",
+      "title": "File:New York City Welcomes the Apollo 11 Astronauts - GPN-2002-000034.jpg",
+      "dateLabel": "1969년 8월 13일",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1969년 8월 13일 뉴욕에서 열린 아폴로 11호 승무원 시가행진",
+      "verified": true
+    },
+    "whyThisDaySky": "1969년 8월 13일, 뉴욕의 하늘 아래로 달에서 돌아온 세 사람의 테이프 행진이 이어졌다."
+  }
+]

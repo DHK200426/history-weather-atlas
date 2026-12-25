@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kr-dabudong-battle-1950",
+    "slug": "dabudong-battle-1950",
+    "mmdd": "08-03",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 8월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "다부동 전투 — 낙동강 방어선의 시작",
+    "one_liner": "1950년 8월 3일, 국군과 유엔군이 칠곡 다부동 일대에서 낙동강 방어선을 펼치며 북한군의 대공세를 막기 시작했습니다.",
+    "location": {
+      "name": "대한민국 경상북도 칠곡 다부동",
+      "country": "대한민국",
+      "lat": 35.86,
+      "lng": 128.5
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 25.4,
+      "temp_min_c": 20.9,
+      "temp_max_c": 29.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.8,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8600&longitude=128.5000&start_date=1950-08-03&end_date=1950-08-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 8월 3일, 유엔군은 마산-왜관-영덕을 잇는 낙동강 방어선을 형성하고 북한군의 남진에 맞섰다. 칠곡 다부동 일대에서는 국군 제1사단이 북한군의 대공세를 막아냈고, 이날 왜관 철교도 폭파됐다. 다부동 전투는 대구로 향하던 북한군의 진출을 꺾은 격전으로 꼽힌다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 경상북도 칠곡 다부동 격자는 흐림(WMO 3)에 최저 20.9°C·최고 29.8°C(일평균 25.4°C)였고, 강수량 0.0mm, 최대 풍속 13.8km/h였습니다. 1950년 8월 3일, 흐린 여름 하늘 아래 낙동강 방어선의 다부동에서 국군과 북한군이 맞붙었다.",
+      "significance": "낙동강 방어선을 지켜낸 대표 전투로, 인천상륙작전과 반격의 발판이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 다부동 전투 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8B%A4%EB%B6%80%EB%8F%99_%EC%A0%84%ED%88%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "1950",
+      "korean-war",
+      "dabudong",
+      "nakdong"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1950년 8월 3일, 흐린 여름 하늘 아래 다부동에서 낙동강 방어선이 세워졌다."
+  },
+  {
+    "id": "world-nautilus-north-pole-1958",
+    "slug": "nautilus-north-pole-1958",
+    "mmdd": "08-03",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 8월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노틸러스호 북극점 — 얼음 아래 통과",
+    "one_liner": "1958년 8월 3일, 세계 첫 원자력 잠수함 USS 노틸러스가 북극점을 얼음 밑으로 통과했습니다.",
+    "location": {
+      "name": "북극점 (북극해)",
+      "country": "국제 수역",
+      "lat": 90.0,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -0.3,
+      "temp_min_c": -1.2,
+      "temp_max_c": 1.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.3,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=90.0000&longitude=0.0000&start_date=1958-08-03&end_date=1958-08-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 8월 3일, 미국 해군의 원자력 잠수함 USS 노틸러스가 북극점 수중 통과에 성공했다. 윌리엄 앤더슨 함장의 지휘 아래 수면 아래로 북극 얼음 밑을 지나간 첫 배였다. 이 항해는 원자력 추진의 항속력과 잠항 능력을 보여줬다.",
+      "weather_context": "ERA5 재분석에서 이날 북극점 격자는 흐림(WMO 3)에 최저 -1.2°C·최고 1.1°C(일평균 -0.3°C)였고, 강수량 0.0mm, 최대 풍속 10.3km/h였습니다. 1958년 8월 3일, 구름 낀 북극의 하늘 아래 얼음 바다를 수면 밑에서 노틸러스호가 지나갔다.",
+      "significance": "원자력 추진 잠수함이 극지 해저를 가로지른 첫 사례로, 냉전기 해군 전략과 잠항 기술의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Nautilus (SSN-571) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "arctic",
+      "1958",
+      "nautilus",
+      "nuclear",
+      "submarine"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/USS_Nautilus_SSN-571_-_0857108.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/USS_Nautilus_SSN-571_-_0857108.jpg/1280px-USS_Nautilus_SSN-571_-_0857108.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Nautilus_SSN-571_-_0857108.jpg",
+      "title": "File:USS Nautilus SSN-571 - 0857108.jpg",
+      "dateLabel": "1958년 8월 25일",
+      "credit": "U.S. Navy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "북극점 통과 뒤인 1958년 8월 25일 뉴욕항에 들어오는 원자력 잠수함 USS 노틸러스",
+      "verified": true
+    },
+    "whyThisDaySky": "1958년 8월 3일, 북극의 하늘 아래 얼음 밑을 원자력 잠수함 노틸러스호가 처음 지나갔다."
+  },
+  {
+    "id": "world-messenger-launch-2004",
+    "slug": "messenger-launch-2004",
+    "mmdd": "08-03",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 8월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "메신저호 발사 — 수성으로 가는 길",
+    "one_liner": "2004년 8월 3일, NASA의 수성 탐사선 메신저호가 델타 II 로켓을 타고 케이프커내버럴을 떠났습니다.",
+    "location": {
+      "name": "미국 플로리다주 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.47,
+      "lng": -80.56
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.9,
+      "temp_min_c": 25.5,
+      "temp_max_c": 29.0,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 21.7,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=2004-08-03&end_date=2004-08-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 8월 3일, NASA의 메신저(MESSENGER) 탐사선이 플로리다주 케이프커내버럴에서 델타 II 로켓으로 발사됐다. 메신저호는 지구·금성·수성을 여러 번 돌며 속도를 줄인 끝에 2011년 수성 궤도에 진입했다. 수성의 지질·자기장·대기를 조사한 첫 궤도 탐사 임무였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 53)에 최저 25.5°C·최고 29.0°C(일평균 26.9°C)였고, 강수량 0.9mm, 최대 풍속 21.7km/h였습니다. 2004년 8월 3일, 이슬비가 내리는 케이프커내버럴의 하늘로 메신저호가 떠올랐다.",
+      "significance": "수성 궤도에 들어간 첫 탐사선으로, 태양계 안쪽 행성 연구의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — MESSENGER (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/MESSENGER"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "2004",
+      "messenger",
+      "mercury",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/MESSENGER_launch_on_Delta_7925_rocket.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/MESSENGER_launch_on_Delta_7925_rocket.jpg/1280px-MESSENGER_launch_on_Delta_7925_rocket.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MESSENGER_launch_on_Delta_7925_rocket.jpg",
+      "title": "File:MESSENGER launch on Delta 7925 rocket.jpg",
+      "dateLabel": "2004년 8월 3일",
+      "credit": "NASA/KSC / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2004년 8월 3일 델타 II 로켓으로 발사되는 수성 탐사선 메신저호",
+      "verified": true
+    },
+    "whyThisDaySky": "2004년 8월 3일, 이슬비 내리는 플로리다 하늘을 수성 탐사선 메신저호가 가르며 올랐다."
+  }
+]

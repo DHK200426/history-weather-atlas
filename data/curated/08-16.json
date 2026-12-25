@@ -1,0 +1,215 @@
+[
+  {
+    "id": "kr-hamel-shipwreck-1653",
+    "slug": "hamel-shipwreck-1653",
+    "mmdd": "08-16",
+    "year": 1653,
+    "solar_year": 1653,
+    "display_date": "1653년 8월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "하멜 일행의 표류 — 제주 해안의 난파",
+    "one_liner": "1653년 8월 16일, 네덜란드 선원 하멜을 태운 스페르베르호가 제주도 해안에 난파되어 13년 억류가 시작됐습니다.",
+    "location": {
+      "name": "조선 제주도 가파도",
+      "country": "조선",
+      "lat": 33.17,
+      "lng": 126.27
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "wind",
+      "label": "큰 바람",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1653년 8월 16일 제주도 해역의 바람 기록 (계측 수치 없음)",
+      "raw_text": "On the fifteenth the wind was so fierce that we couldn't speak with each other above the roaring of the sea... In a short while we hit the coast with three jolts so that the ship was completely smashed to smithereens.",
+      "hanja_seal": "風",
+      "source_name": "Hamel's Journal — The shipwreck (1653)",
+      "source_url": "https://hendrick-hamel.henny-savenije.pe.kr/holland5.htm"
+    },
+    "editorial": {
+      "summary": "1653년 8월 16일, 네덜란드 동인도회사 선박 스페르베르호가 제주도 남쪽 가파도 앞바다에서 난파됐다. 선원 64명 가운데 36명이 살아남았고, 서기 헨드릭 하멜도 그중 한 명이었다. 그는 이후 13년 동안 조선에 억류되며 보고 들은 것을 기록해 《하멜표류기》를 남겼다.",
+      "weather_context": "1653년 8월 16일, 며칠째 몰아친 큰 바람과 파도에 스페르베르호가 제주도 해안에서 산산조각 났다.",
+      "significance": "조선 시대 외국인 표류의 대표 사례이자, 유럽에 조선을 소개한 《하멜표류기》가 탄생한 계기였다.",
+      "sources": [
+        {
+          "title": "Hamel's Journal — The shipwreck (1653)",
+          "url": "https://hendrick-hamel.henny-savenije.pe.kr/holland5.htm"
+        },
+        {
+          "title": "Wikipedia — 헨드릭 하멜 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%97%A8%EB%93%9C%EB%A6%AD_%ED%95%98%EB%A9%9C"
+        }
+      ]
+    },
+    "card_tone": "wind",
+    "tags": [
+      "korea",
+      "1653",
+      "hamel",
+      "jeju",
+      "shipwreck"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1653년 8월 16일, 제주 해안의 거친 하늘 아래에서 스페르베르호가 난파하고 하멜의 조선 생활이 시작됐다.",
+    "time_of_day": "night"
+  },
+  {
+    "id": "world-kittinger-jump-1960",
+    "slug": "kittinger-jump-1960",
+    "mmdd": "08-16",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 8월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "킷팅어의 강하 — 성층권 31km에서 뛰어내리다",
+    "one_liner": "1960년 8월 16일, 미 공군 조지프 킷팅어가 31.3km 상공의 기구에서 낙하산으로 뛰어내려 최고 기록을 세웠습니다.",
+    "location": {
+      "name": "미국 뉴멕시코주 툴라로사 계곡",
+      "country": "미국",
+      "lat": 32.9,
+      "lng": -106.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 24.6,
+      "temp_min_c": 16.7,
+      "temp_max_c": 30.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.8,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.9000&longitude=-106.1100&start_date=1960-08-16&end_date=1960-08-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 8월 16일, 미 공군 대위 조지프 킷팅어가 뉴멕시코주 상공 31.3km에 뜬 헬륨 기구에서 뛰어내렸다. 4분 36초 동안 자유낙하해 시속 988km에 이르렀고, 이후 낙하산을 펴 무사히 착지했다. 이 기록은 2012년까지 최고 고도 낙하산 강하로 남았다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 툴라로사 계곡 격자는 구름 조금(WMO 2)에 최저 16.7°C·최고 30.3°C(일평균 24.6°C)였고, 강수량 0.0mm, 최대 풍속 12.8km/h였습니다. 1960년 8월 16일, 기구의 문이 열린 31.3km 상공의 검푸른 하늘 앞에 킷팅어가 서 있었다.",
+      "significance": "우주 시대 초입의 고고도 탈출 실험으로, 이후 우주비행사의 생환 기술에 밑거름이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Joseph Kittinger (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Kittinger"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1960",
+      "kittinger",
+      "parachute",
+      "altitude"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kittinger-jump.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Kittinger-jump.jpg/1280px-Kittinger-jump.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kittinger-jump.jpg",
+      "title": "File:Kittinger-jump.jpg",
+      "dateLabel": "1960년 8월 16일",
+      "credit": "U.S. Air Force/Volkmar Wentzel / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1960년 8월 16일 성층권 기구에서 뛰어내리기 직전의 조지프 킷팅어 — 자동 카메라 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 8월 16일, 31.3km 상공의 성층권 하늘 아래에서 킷팅어가 기구 밖으로 몸을 던졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 7시 12분"
+  },
+  {
+    "id": "world-peterloo-1819",
+    "slug": "peterloo-1819",
+    "mmdd": "08-16",
+    "year": 1819,
+    "solar_year": 1819,
+    "display_date": "1819년 8월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "피털루 학살 — 맨체스터 광장의 기병 돌격",
+    "one_liner": "1819년 8월 16일, 맨체스터 성 피터 광장에 모인 6만 군중에게 기병대가 돌격해 18명이 숨졌습니다.",
+    "location": {
+      "name": "잉글랜드 맨체스터 성 피터 광장",
+      "country": "영국",
+      "lat": 53.48,
+      "lng": -2.25
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "여름의 집회",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1819년 8월 16일 맨체스터의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Peterloo Massacre took place at St Peter's Field, Manchester, England, on Monday 16 August 1819. An estimated eighteen people were killed and 400–700 were injured when the cavalry of the Yeomanry charged into a crowd of around 60,000 people who had gathered to demand the reform of parliamentary representation.",
+      "hanja_seal": "群",
+      "source_name": "Wikipedia — Peterloo Massacre",
+      "source_url": "https://en.wikipedia.org/wiki/Peterloo_Massacre"
+    },
+    "editorial": {
+      "summary": "1819년 8월 16일, 맨체스터 성 피터 광장에서 의회 개혁을 요구하는 약 6만 명의 군중이 모였다. 정부는 예오먼리 기병대를 투입해 군중을 돌격했고, 18명이 숨지고 400~700명이 다쳤다. 이 사건은 '피털루'라 불리며 영국 의회 개혁 운동의 상징이 됐다.",
+      "weather_context": "1819년 8월 16일, 맨체스터 성 피터 광장의 여름 하늘 아래에서 기병대가 군중을 향해 돌진했다.",
+      "significance": "영국 민주화 운동의 대표적 비극으로, 이후 의회 개혁과 대중 정치의 흐름을 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Peterloo Massacre (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Peterloo_Massacre"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "britain",
+      "1819",
+      "peterloo",
+      "manchester",
+      "reform"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1819년 8월 16일, 맨체스터 광장의 여름 하늘 아래에서 기병대가 개혁을 외치는 군중을 덮쳤다."
+  }
+]

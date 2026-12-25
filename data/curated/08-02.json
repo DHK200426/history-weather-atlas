@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-cannae-216bc",
+    "slug": "cannae-216bc",
+    "mmdd": "08-02",
+    "year": -216,
+    "solar_year": -216,
+    "display_date": "기원전 216년 8월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-ancient",
+    "region": "world",
+    "scope": "global",
+    "title": "칸나에 전투 — 여름 벌판의 포위",
+    "one_liner": "기원전 216년 8월 2일, 한니발이 칸나에에서 로마군을 포위해 거의 전멸시켰습니다.",
+    "location": {
+      "name": "이탈리아 아풀리아 칸나에",
+      "country": "고대 카르타고·로마",
+      "lat": 41.31,
+      "lng": 16.13
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "여름 벌판",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "기원전 216년의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The Battle of Cannae was a key engagement of the Second Punic War between the Roman Republic and Carthage, fought on 2 August 216 BC near the ancient village of Cannae in Apulia, southeast Italy.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Cannae",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+    },
+    "editorial": {
+      "summary": "기원전 216년 8월 2일, 한니발이 이끄는 카르타고군이 이탈리아 남부 칸나에에서 로마군과 맞붙었다. 병력이 적었던 카르타고군은 중앙을 내주며 양익으로 로마군을 포위하는 전술로 거의 전멸시켰다. 이날의 패배는 로마가 겪은 최악의 패전 중 하나로 꼽힌다.",
+      "weather_context": "기원전 216년 8월 2일, 아풀리아 평원의 한여름 하늘 아래에서 로마군이 포위망에 갇혔다.",
+      "significance": "고대 전술사에서 양익 포위의 전형으로 남은 전투로, 제2차 포에니 전쟁의 흐름을 뒤흔들었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Cannae (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "italy",
+      "carthage",
+      "cannae",
+      "hannibal",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "기원전 216년 8월 2일, 아풀리아 여름 벌판의 하늘 아래에서 한니발이 로마군을 둘러쌌다."
+  },
+  {
+    "id": "world-pt109-1943",
+    "slug": "pt109-1943",
+    "mmdd": "08-02",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 8월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "PT-109 침몰 — 검은 밤바다의 충돌",
+    "one_liner": "1943년 8월 2일 새벽, 존 F. 케네디가 지휘하던 미 해군 어뢰정 PT-109가 일본 구축함에 들이받혀 침몰했습니다.",
+    "location": {
+      "name": "솔로몬제도 블래킷 해협",
+      "country": "솔로몬 제도",
+      "lat": -8.1,
+      "lng": 157.05
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 25.4,
+      "temp_min_c": 24.4,
+      "temp_max_c": 26.3,
+      "precip_mm": 6.7,
+      "wind_kmh_max": 21.4,
+      "station_distance_km": 9.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.1000&longitude=157.0500&start_date=1943-08-02&end_date=1943-08-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 8월 2일 새벽, 미 해군 어뢰정 PT-109가 솔로몬제도 블래킷 해협에서 일본 구축함 아마기리에 들이받혀 침몰했다. 지휘관 존 F. 케네디는 부상한 승조원들을 이끌고 가까운 섬까지 헤엄쳐 생존자를 구했고, 이 공로로 해군 훈장을 받았다. 케네디는 훗날 미국 대통령이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 솔로몬제도 블래킷 해협 격자는 비(WMO 61)에 최저 24.4°C·최고 26.3°C(일평균 25.4°C)였고, 강수량 6.7mm, 최대 풍속 21.4km/h였습니다. 1943년 8월 2일 새벽, 비가 내리는 솔로몬제도의 어두운 바다 위에서 PT-109가 구축함과 부딪혔다.",
+      "significance": "케네디의 전시 지휘 경험을 만든 사건으로, 태평양 전선 어뢰정 작전의 위험을 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Patrol torpedo boat PT-109 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Patrol_torpedo_boat_PT-109"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "pacific",
+      "1943",
+      "pt-109",
+      "kennedy",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Lt._John_F._Kennedy_with_other_crewmen_on_board_USS_PT-109.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Lt._John_F._Kennedy_with_other_crewmen_on_board_USS_PT-109.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lt._John_F._Kennedy_with_other_crewmen_on_board_USS_PT-109.jpg",
+      "title": "File:Lt. John F. Kennedy with other crewmen on board USS PT-109.jpg",
+      "dateLabel": "1943년",
+      "credit": "This file is a work of a sailor or employee of the U.S. Navy , taken or made as part of that person's official duties. As a work of the U.S.",
+      "license": "Public Domain",
+      "captionKo": "1943년 어뢰정 PT-109 갑판에서 승조원들과 함께한 존 F. 케네디 중위(오른쪽) — 침몰 전 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1943년 8월 2일 새벽, 비 내리는 솔로몬제도의 밤바다에서 PT-109가 일본 구축함에 들이받혔다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 2시 무렵"
+  },
+  {
+    "id": "world-sts43-atlantis-1991",
+    "slug": "sts43-atlantis-1991",
+    "mmdd": "08-02",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 8월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애틀랜티스 STS-43 — 8월의 발사",
+    "one_liner": "1991년 8월 2일, 우주왕복선 애틀랜티스가 케네디 우주센터에서 TDRS-5 위성을 싣고 발사됐습니다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터",
+      "country": "미국",
+      "lat": 28.57,
+      "lng": -80.65
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 26.9,
+      "temp_min_c": 24.8,
+      "temp_max_c": 29.8,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1991-08-02&end_date=1991-08-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 8월 2일 현지시간 오전 11시 2분, 우주왕복선 애틀랜티스가 STS-43 임무로 케네디 우주센터를 떠났다. 주요 목표는 추적·데이터 중계 위성 TDRS-5를 궤도에 올리는 것이었다. 임무는 약 9일 동안 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 55)에 최저 24.8°C·최고 29.8°C(일평균 26.9°C)였고, 강수량 1.8mm, 최대 풍속 16.6km/h였습니다. 1991년 8월 2일, 이슬비가 흩날리는 플로리다 하늘을 애틀랜티스가 가르며 올랐다.",
+      "significance": "TDRS 위성망을 확장한 임무로, 1990년대 우주왕복선 운영과 지구궤도 통신 인프라를 이어갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-43 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-43"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "space",
+      "1991",
+      "sts-43",
+      "atlantis",
+      "nasa"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/STS-43_Launch_-_GPN-2000-000731.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/STS-43_Launch_-_GPN-2000-000731.jpg/1280px-STS-43_Launch_-_GPN-2000-000731.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:STS-43_Launch_-_GPN-2000-000731.jpg",
+      "title": "File:STS-43 Launch - GPN-2000-000731.jpg",
+      "dateLabel": "1991년 8월 2일",
+      "credit": "NASA / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1991년 8월 2일 STS-43 임무로 케네디 우주센터를 이륙하는 우주왕복선 애틀랜티스",
+      "verified": true
+    },
+    "whyThisDaySky": "1991년 8월 2일, 이슬비 내리는 플로리다의 하늘을 우주왕복선 애틀랜티스가 가르며 올랐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 2분"
+  }
+]

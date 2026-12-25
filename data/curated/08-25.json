@@ -1,0 +1,214 @@
+[
+  {
+    "id": "kr-naro-first-launch-2009",
+    "slug": "naro-first-launch-2009",
+    "mmdd": "08-25",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "나로호 첫 발사 — 대한민국 첫 우주발사체",
+    "one_liner": "2009년 8월 25일, 대한민국 최초의 우주발사체 나로호가 나로우주센터에서 첫 발사에 나섰습니다.",
+    "location": {
+      "name": "대한민국 전남 고흥 나로우주센터",
+      "country": "대한민국",
+      "lat": 34.43,
+      "lng": 127.53
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 23.1,
+      "temp_min_c": 22.5,
+      "temp_max_c": 23.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.5,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.4300&longitude=127.5300&start_date=2009-08-25&end_date=2009-08-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 8월 25일 오후 5시, 대한민국 최초의 우주발사체 나로호(KSLV-I)가 고흥 나로우주센터에서 첫 발사에 나섰다. 이륙에는 성공했지만 위성을 보호하는 페어링 한쪽이 분리되지 않아 과학기술위성 2호는 목표 궤도에 오르지 못했다. 나로호는 2013년 1월 30일 세 번째 시도에서야 위성을 궤도에 올렸다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 전남 고흥 나로우주센터 격자는 구름 조금(WMO 1)에 최저 22.5°C·최고 23.5°C(일평균 23.1°C)였고, 강수량 0.0mm, 최대 풍속 20.5km/h였습니다. 2009년 8월 25일, 구름 조금 낀 고흥의 하늘로 나로호가 첫 불꽃을 뿜으며 올랐다.",
+      "significance": "국내 기술로 우주발사체를 만들려는 첫 시도로, 한국 우주개발 역사의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 나로호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%A1%9C%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korea",
+      "2009",
+      "naro",
+      "rocket",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "2009년 8월 25일, 고흥의 하늘로 대한민국 첫 우주발사체 나로호가 떠올랐다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 5시"
+  },
+  {
+    "id": "world-paris-liberated-1944",
+    "slug": "paris-liberated-1944",
+    "mmdd": "08-25",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파리 해방 — 종소리가 울린 8월의 하루",
+    "one_liner": "1944년 8월 25일, 독일 수비대가 항복하며 4년 점령 끝에 파리가 해방됐습니다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.87,
+      "lng": 2.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 21.7,
+      "temp_min_c": 15.6,
+      "temp_max_c": 27.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8700&longitude=2.3000&start_date=1944-08-25&end_date=1944-08-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 8월 25일, 프랑스 제2기갑사단과 레지스탕스가 파리에 들어와 독일 수비대의 항복을 받아냈다. 1940년 6월 점령 이후 4년 만의 해방이었다. 샤를 드골은 이날 파리에 들어가 임시정부를 세웠다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 격자는 구름 조금(WMO 2)에 최저 15.6°C·최고 27.2°C(일평균 21.7°C)였고, 강수량 0.0mm, 최대 풍속 12.0km/h였습니다. 1944년 8월 25일, 구름 조금 낀 파리의 하늘 아래로 종소리와 환호가 울려 퍼졌다.",
+      "significance": "나치 점령에서 프랑스를 해방한 상징적 날로, 전후 프랑스 임시정부의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Liberation of Paris (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Liberation_of_Paris"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "france",
+      "1944",
+      "paris",
+      "liberation",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Liberation_of_Paris%2C_25_-_26_August_1944_HU66477.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Liberation_of_Paris%2C_25_-_26_August_1944_HU66477.jpg/1280px-The_Liberation_of_Paris%2C_25_-_26_August_1944_HU66477.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Liberation_of_Paris,_25_-_26_August_1944_HU66477.jpg",
+      "title": "File:The Liberation of Paris, 25 - 26 August 1944 HU66477.jpg",
+      "dateLabel": "1944년 8월 25일",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 8월 25~26일 파리 해방 직후 샹젤리제를 행진하는 드골 장군과 대열",
+      "verified": true
+    },
+    "whyThisDaySky": "1944년 8월 25일, 구름 조금 낀 파리의 하늘 아래로 4년 점령이 끝나고 종소리가 울렸다."
+  },
+  {
+    "id": "world-galileo-telescope-1609",
+    "slug": "galileo-telescope-1609",
+    "mmdd": "08-25",
+    "year": 1609,
+    "solar_year": 1609,
+    "display_date": "1609년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갈릴레오, 베네치아 의회에 망원경을 보이다",
+    "one_liner": "1609년 8월 25일, 갈릴레오 갈릴레이가 베네치아 의원들 앞에서 직접 만든 망원경을 처음 선보였습니다.",
+    "location": {
+      "name": "베네치아 공화국 베네치아",
+      "country": "베네치아 공화국",
+      "lat": 45.44,
+      "lng": 12.33
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "광장의 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1609년 8월 25일 베네치아의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "On August 25, 1609, Galileo Galilei publicly demonstrated his newly built telescope to Venetian lawmakers.",
+      "hanja_seal": "鏡",
+      "source_name": "MacTutor — Galileo Galilei and his Telescope",
+      "source_url": "https://mathshistory.st-andrews.ac.uk/SH/galileo_3_sh.pdf"
+    },
+    "editorial": {
+      "summary": "1609년 8월 25일, 갈릴레오 갈릴레이는 베네치아의 의원들을 성 마르코 광장의 종탑으로 이끌고 자신이 개량한 망원경을 선보였다. 의원들은 멀리 있는 배까지 보이는 것을 확인하고 감탄했고, 파도바 대학의 종신 교수직과 봉급 인상을 약속받았다. 이 망원경은 이듬해 《별의 소식(시데레우스 눈티우스)》 같은 천문 관측으로 이어졌다.",
+      "weather_context": "1609년 8월 25일, 베네치아 성 마르코 광장의 하늘 아래에서 갈릴레오의 망원경이 처음 공개됐다.",
+      "significance": "망원경의 실용성과 천문학적 가능성을 공개적으로 알린 사건으로, 근대 관측 천문학의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "MacTutor — Galileo Galilei and his Telescope",
+          "url": "https://mathshistory.st-andrews.ac.uk/SH/galileo_3_sh.pdf"
+        },
+        {
+          "title": "Physics World — The day Galileo brought astronomy to the masses (2009)",
+          "url": "https://physicsworld.com/a/the-day-galileo-brought-astron/"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "italy",
+      "1609",
+      "galileo",
+      "telescope",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1609년 8월 25일, 베네치아 광장의 하늘 아래에서 갈릴레오가 망원경을 처음 공개했다."
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "kr-gyeongsul-gukshi-1910",
+    "slug": "gyeongsul-gukshi-1910",
+    "mmdd": "08-29",
+    "year": 1910,
+    "solar_year": 1910,
+    "display_date": "1910년 8월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "경술국치 — 8월 29일, 국권을 잃다",
+    "one_liner": "1910년 8월 29일, 한일병합조약이 공포되며 대한제국이 일본 제국의 식민지가 됐습니다.",
+    "location": {
+      "name": "대한제국 한성부 (현 서울)",
+      "country": "대한제국",
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 20.9,
+      "temp_min_c": 18.2,
+      "temp_max_c": 23.5,
+      "precip_mm": 1.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1910_TMIN_2m.nc?var=tmin&latitude=37.5700&longitude=126.9800&time_start=1910-08-29T00:00:00Z&time_end=1910-08-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1910년 8월 29일, 이완용과 데라우치 마사타케가 8월 22일 조인한 한일병합조약이 공포됐다. 이날 일본 천황이 한국 병합에 관한 조서를 발표하며 대한제국은 일본 제국의 식민지가 됐다. 한국에서는 이날을 경술국치라 부르며 국권 피탈의 날로 기억한다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 한성부 격자는 최저 18.2°C·최고 23.5°C, 강수량 1.5mm의 비 날씨로 재분석됩니다. 1910년 8월 29일, 비가 내리는 한성의 하늘 아래에서 대한제국의 국권이 넘어갔다.",
+      "significance": "조선 왕조와 대한제국의 역사가 끊기고 35년 일제강점기가 시작된 날로, 한국 근현대사의 가장 무거운 날 중 하나다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한일병합조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9D%BC%EB%B3%91%ED%95%A9%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "korea",
+      "1910",
+      "annexation",
+      "daehanjeguk",
+      "japanese-occupation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Japan%E2%80%93Korea_Annexation_Treaty_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Japan%E2%80%93Korea_Annexation_Treaty_2.jpg/1280px-Japan%E2%80%93Korea_Annexation_Treaty_2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Japan%E2%80%93Korea_Annexation_Treaty_2.jpg",
+      "title": "File:Japan–Korea Annexation Treaty 2.jpg",
+      "dateLabel": "1910년",
+      "credit": "Empire of Japan, Korean Empire / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1910년 8월 22일 조인된 한일병합조약 문서 — 8월 29일 공포",
+      "verified": true
+    },
+    "whyThisDaySky": "1910년 8월 29일, 비 내리는 한성의 하늘 아래에서 대한제국이 일본에 병합됐다."
+  },
+  {
+    "id": "world-katrina-landfall-2005",
+    "slug": "katrina-landfall-2005",
+    "mmdd": "08-29",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 8월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허리케인 카트리나 — 뉴올리언스를 덮친 물",
+    "one_liner": "2005년 8월 29일, 허리케인 카트리나가 루이지애나에 상륙해 뉴올리언스 제방이 무너지고 1,392명이 숨졌습니다.",
+    "location": {
+      "name": "미국 루이지애나주 뉴올리언스",
+      "country": "미국",
+      "lat": 29.95,
+      "lng": -90.07
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.7,
+      "temp_min_c": 24.6,
+      "temp_max_c": 27.6,
+      "precip_mm": 196.9,
+      "wind_kmh_max": 117.9,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.9500&longitude=-90.0700&start_date=2005-08-29&end_date=2005-08-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 8월 29일, 허리케인 카트리나가 루이지애나 남동부에 상륙했다. 카트리나는 3등급으로 약화된 상태였지만 폭풍 해일이 제방을 무너뜨려 뉴올리언스가 물에 잠겼다. 재난으로 1,392명이 숨었고, 미국 역사상 가장 큰 피해를 남긴 자연재해 중 하나가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 루이지애나주 뉴올리언스 격자는 폭우(WMO 65)에 최저 24.6°C·최고 27.6°C(일평균 25.7°C)였고, 강수량 196.9mm, 최대 풍속 117.9km/h였습니다. 2005년 8월 29일, 폭우와 해일이 몰아치는 뉴올리언스의 하늘 아래에서 도시가 물에 잠기기 시작했다.",
+      "significance": "미국 재난 대응과 인종·빈곤 문제를 드러낸 대형 재난으로, 연방 재난 관리 체계가 재편됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hurricane Katrina (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Katrina"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "usa",
+      "2005",
+      "hurricane-katrina",
+      "new-orleans",
+      "storm"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/KatrinaNewOrleansFlooded_edit2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/KatrinaNewOrleansFlooded_edit2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:KatrinaNewOrleansFlooded_edit2.jpg",
+      "title": "File:KatrinaNewOrleansFlooded edit2.jpg",
+      "dateLabel": "2005년 8월 29일",
+      "credit": "AP Photo/U.S. Coast Guard, Petty Officer 2nd Class Kyle Niemi / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2005년 8월 29일 허리케인 카트리나로 물에 잠긴 뉴올리언스 고속도로 — 위성 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2005년 8월 29일, 폭우와 해일이 몰아친 뉴올리언스의 하늘 아래에서 도시가 물에 잠겼다."
+  },
+  {
+    "id": "world-graf-zeppelin-1929",
+    "slug": "graf-zeppelin-1929",
+    "mmdd": "08-29",
+    "year": 1929,
+    "solar_year": 1929,
+    "display_date": "1929년 8월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그라프 체펠린호, 세계 일주를 마치다",
+    "one_liner": "1929년 8월 29일, 독일 비행선 그라프 체펠린호가 뉴저지 레이크허스트에 돌아오며 사상 첫 비행선 세계 일주를 마쳤습니다.",
+    "location": {
+      "name": "미국 뉴저지주 레이크허스트",
+      "country": "미국",
+      "lat": 40.03,
+      "lng": -74.35
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 18.4,
+      "temp_min_c": 11.8,
+      "temp_max_c": 25.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=40.0300&longitude=285.6500&time_start=1929-08-29T00:00:00Z&time_end=1929-08-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1929년 8월 29일 오전 8시 13분, 독일 비행선 LZ 127 그라프 체펠린호가 뉴저지주 레이크허스트에 착륙하며 세계 일주를 마쳤다. 8월 7일 출발해 프리드리히스하펜, 도쿄, 로스앤젤레스를 거쳐 돌아온 21일의 항해였다. 실제 비행 시간은 12일 정도였고, 비행선으로 세계를 한 바퀴 돈 첫 사례였다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴저지주 레이크허스트 격자는 최저 11.8°C·최고 25.0°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1929년 8월 29일, 구름 조금 낀 레이크허스트의 하늘에서 그라프 체펠린호가 21일 만에 내려앉았다.",
+      "significance": "비행선 시대의 정점을 보여준 세계 일주로, 장거리 항공 여행의 가능성을 널리 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — LZ 127 Graf Zeppelin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/LZ_127_Graf_Zeppelin"
+        },
+        {
+          "title": "The American Presidency Project — Message on the Completion of the Round-the-World Flight (1929)",
+          "url": "https://www.presidency.ucsb.edu/documents/message-hugo-eckener-the-completion-the-round-the-world-flight-the-graf-zeppelin"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "germany",
+      "1929",
+      "graf-zeppelin",
+      "airship",
+      "circumnavigation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/LZ_127_Graf_Zeppelin_arriving_in_Kasumi-ga-Ura.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/LZ_127_Graf_Zeppelin_arriving_in_Kasumi-ga-Ura.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LZ_127_Graf_Zeppelin_arriving_in_Kasumi-ga-Ura.jpg",
+      "title": "File:LZ 127 Graf Zeppelin arriving in Kasumi-ga-Ura.jpg",
+      "dateLabel": "1929년 8월 (확정)",
+      "credit": "文藝春秋 / Bungei Shunjū / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1929년 세계 일주 도중 일본 가스미가우라에 도착한 그라프 체펠린호",
+      "verified": true
+    },
+    "whyThisDaySky": "1929년 8월 29일, 레이크허스트의 하늘 아래에 21일간 세계를 돈 비행선이 내려앉았다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 13분"
+  }
+]

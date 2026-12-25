@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-mayflower-sails-1620",
+    "slug": "mayflower-sails-1620",
+    "mmdd": "08-05",
+    "year": 1620,
+    "solar_year": 1620,
+    "display_date": "1620년 8월 5일 (율리우스력 7월 26일)",
+    "calendar_type": "julian",
+    "calendar_note": "잉글랜드가 율리우스력을 쓰던 시기로, 원기록 7월 26일(율리우스력)을 그레고리력 8월 5일로 환산했습니다.",
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "메이플라워 출항 — 사우샘프턴의 여름 아침",
+    "one_liner": "1620년 8월 5일, 메이플라워호와 스피드웰호가 잉글랜드 사우샘프턴을 떠나 아메리카로 향했습니다.",
+    "location": {
+      "name": "잉글랜드 사우샘프턴",
+      "country": "잉글랜드 왕국",
+      "lat": 50.9,
+      "lng": -1.4
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "출항 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1620년 8월 5일 사우샘프턴의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The ships set sail for America around 5 August, but Speedwell sprang another leak shortly after, necessitating the ships' return to Dartmouth for repairs.",
+      "hanja_seal": "帆",
+      "source_name": "Wikipedia — Mayflower",
+      "source_url": "https://en.wikipedia.org/wiki/Mayflower"
+    },
+    "editorial": {
+      "summary": "1620년 8월 5일(율리우스력 7월 26일), 청교도 일행을 태운 메이플라워호가 사우샘프턴에서 출항했다. 동행한 스피드웰호가 잇달아 새어 나오자 두 배는 다트머스와 플리머스를 거쳐 9월에야 본 항해에 나섰다. 메이플라워호는 그해 11월 매사추세츠 케이프코드에 닿았다.",
+      "weather_context": "1620년 8월 5일, 사우샘프턴 항의 여름 하늘 아래에서 메이플라워호가 아메리카로 향하는 첫 출항에 나섰다.",
+      "significance": "청교도 정착민들을 실은 항해로, 뉴잉글랜드 식민지와 미국 건국의 출발점으로 기억된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mayflower (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mayflower"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "england",
+      "1620",
+      "mayflower",
+      "pilgrims",
+      "atlantic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1620년 8월 5일, 사우샘프턴의 여름 하늘 아래에서 메이플라워호가 아메리카로 향했다."
+  },
+  {
+    "id": "world-bertha-benz-drive-1888",
+    "slug": "bertha-benz-drive-1888",
+    "mmdd": "08-05",
+    "year": 1888,
+    "solar_year": 1888,
+    "display_date": "1888년 8월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베르타 벤츠의 105km — 비 오는 첫 장거리 운전",
+    "one_liner": "1888년 8월 5일, 베르타 벤츠가 남편의 자동차를 몰고 만하임에서 포르츠하임까지 105km를 달렸습니다.",
+    "location": {
+      "name": "독일 만하임",
+      "country": "독일 제국",
+      "lat": 49.49,
+      "lng": 8.47
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 12.6,
+      "temp_min_c": 8.9,
+      "temp_max_c": 16.2,
+      "precip_mm": 10.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 3.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 3.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1888_TMIN_2m.nc?var=tmin&latitude=49.4900&longitude=8.4700&time_start=1888-08-05T00:00:00Z&time_end=1888-08-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1888년 8월 5일, 베르타 벤츠는 벤츠 특허 모터바겐을 몰고 만하임에서 포르츠하임까지 105km를 달렸다. 남편 카를 벤츠 몰래 두 아들과 함께 떠난 이 여행은 내연기관 자동차의 첫 장거리 주행으로 기록됐다. 도중에 연료를 보충하고 브레이크 라이닝 아이디어를 떠올리는 등 실용적 문제도 풀어냈다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 만하임 격자는 최저 8.9°C·최고 16.2°C, 강수량 10.5mm의 비 날씨로 재분석됩니다. 1888년 8월 5일, 비가 내리는 독일 남부의 하늘 아래로 베르타 벤츠와 모터바겐이 달렸다.",
+      "significance": "자동차가 실생활의 교통수단이 될 수 있음을 보여준 첫 장거리 운전으로, 자동차 보급의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bertha Benz (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bertha_Benz"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "germany",
+      "1888",
+      "bertha-benz",
+      "automobile",
+      "road-trip"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg/1280px-Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+      "title": "File:Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
+      "dateLabel": "1888년",
+      "credit": "G. Franz / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "베르타 벤츠의 장거리 운전을 다룬 1888년 《일루스트리어테 차이퉁》 잡지 삽화(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1888년 8월 5일, 비 내리는 독일 남부의 하늘 아래에서 베르타 벤츠가 자동차로 105km를 달렸다."
+  },
+  {
+    "id": "world-mann-gulch-fire-1949",
+    "slug": "mann-gulch-fire-1949",
+    "mmdd": "08-05",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 8월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "만 굴치 화재 — 갑자기 바뀐 바람",
+    "one_liner": "1949년 8월 5일, 몬태나주 만 굴치에서 산불이 돌풍을 타고 번져 소방대원 13명이 숨졌습니다.",
+    "location": {
+      "name": "미국 몬태나주 만 굴치",
+      "country": "미국",
+      "lat": 46.88,
+      "lng": -111.9
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 26.5,
+      "temp_min_c": 13.6,
+      "temp_max_c": 35.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.6,
+      "station_distance_km": 11.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 11.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.8800&longitude=-111.9000&start_date=1949-08-05&end_date=1949-08-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 8월 5일, 몬태나주 헬레나 국유림 만 굴치에서 산불이 일어났다. 낙하산 소방대 15명이 투입됐지만, 불길이 방향을 바꾸며 계곡을 빠르게 타고 올라와 대원 12명과 현장 안내원 1명이 숨졌다. 이 재난은 이후 소방대 안전 수칙과 산불 행동 연구를 바꾸는 계기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 몬태나주 만 굴치 격자는 구름 조금(WMO 2)에 최저 13.6°C·최고 35.6°C(일평균 26.5°C)였고, 강수량 0.0mm, 최대 풍속 12.6km/h였습니다. 1949년 8월 5일, 건조하고 무더운 몬태나의 하늘 아래에서 산불이 순식간에 번졌다.",
+      "significance": "미국 산불 소방 역사의 대표적 비극으로, 돌풍이 소방대의 운명을 바꾼 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mann Gulch fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mann_Gulch_fire"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1949",
+      "wildfire",
+      "montana",
+      "smokejumpers"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/MannGulchFire.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/MannGulchFire.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MannGulchFire.jpg",
+      "title": "File:MannGulchFire.jpg",
+      "dateLabel": "1949년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1949년 만 굴치 산불 현장을 조사 중인 대원들 — 화재 직후 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1949년 8월 5일, 무더위 속 몬태나의 하늘 아래에서 돌풍을 탄 산불이 소방대를 덮쳤다."
+  }
+]

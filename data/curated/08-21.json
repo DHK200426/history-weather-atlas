@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-us-eclipse-2017",
+    "slug": "us-eclipse-2017",
+    "mmdd": "08-21",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 8월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국 횡단 개기일식 — 해안에서 해안으로",
+    "one_liner": "2017년 8월 21일, 개기일식이 미국 대륙을 태평양에서 대서양까지 가로질러 수백만 명이 지켜봤습니다.",
+    "location": {
+      "name": "미국 켄터키주",
+      "country": "미국",
+      "lat": 36.97,
+      "lng": -87.66
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 28.0,
+      "temp_min_c": 21.5,
+      "temp_max_c": 34.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.9700&longitude=-87.6600&start_date=2017-08-21&end_date=2017-08-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 8월 21일, 달의 본그림자가 미국 대륙의 서쪽에서 동쪽까지 이어지며 개기일식이 일어났다. 1918년 이후 처음으로 미국 본토 전체를 가로지르는 개기일식이었다. 14개 주에 걸친 개기 경로를 따라 수백만 명이 관측에 나섰다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 켄터키주 격자는 흐림(WMO 3)에 최저 21.5°C·최고 34.8°C(일평균 28.0°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다. 2017년 8월 21일, 구름이 덮인 켄터키의 하늘에서 해가 달 뒤로 숨었다.",
+      "significance": "미국 전역을 가로지른 세기의 개기일식으로, 대중 천문학과 과학 교육의 큰 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of August 21, 2017 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_21,_2017"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2017",
+      "solar-eclipse",
+      "great-american-eclipse",
+      "sky"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Totality_over_Newberry%2C_South_Carolina.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Totality_over_Newberry%2C_South_Carolina.jpg/1280px-Totality_over_Newberry%2C_South_Carolina.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Totality_over_Newberry,_South_Carolina.jpg",
+      "title": "File:Totality over Newberry, South Carolina.jpg",
+      "dateLabel": "2017년 8월 21일",
+      "credit": "Michael Roudabush / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "2017년 8월 21일 사우스캐롤라이나주 뉴베리에서 본 개기일식",
+      "verified": true
+    },
+    "whyThisDaySky": "2017년 8월 21일, 달의 그림자가 미국 대륙을 가로지르며 낮 하늘을 어둠으로 바꿨다."
+  },
+  {
+    "id": "world-rochester-tornado-1883",
+    "slug": "rochester-tornado-1883",
+    "mmdd": "08-21",
+    "year": 1883,
+    "solar_year": 1883,
+    "display_date": "1883년 8월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로체스터 토네이도 — 메이요 클리닉을 낳은 폭풍",
+    "one_liner": "1883년 8월 21일, 미네소타주 로체스터를 강타한 F5급 토네이도로 37명 이상이 숨졌습니다.",
+    "location": {
+      "name": "미국 미네소타주 로체스터",
+      "country": "미국",
+      "lat": 44.02,
+      "lng": -92.46
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 21.6,
+      "temp_min_c": 16.1,
+      "temp_max_c": 27.2,
+      "precip_mm": 4.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 33.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 33.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1883_TMIN_2m.nc?var=tmin&latitude=44.0200&longitude=267.5400&time_start=1883-08-21T00:00:00Z&time_end=1883-08-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1883년 8월 21일, 미네소타주 로체스터를 강한 토네이도가 덮쳤다. 이 재난으로 37명 이상이 숨지고 200명 넘게 다쳤으며, 마을 상당 부분이 파괴됐다. 피해자 구호 과정에서 세인트메리 병원의 수녀들과 지역 의사들이 함께한 일이 메이요 클리닉으로 이어졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 미네소타주 로체스터 격자는 최저 16.1°C·최고 27.2°C, 강수량 4.2mm의 비 날씨로 재분석됩니다. 1883년 8월 21일, 비가 내리는 로체스터의 하늘 아래에서 거대한 토네이도가 마을을 휩쓸었다.",
+      "significance": "메이요 클리닉의 탄생 계기로 알려진 재난으로, 미국 중서부 토네이도 연구와 의료 협력의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1883 Rochester tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1883_Rochester_tornado"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1883",
+      "rochester",
+      "tornado",
+      "mayo-clinic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Rochester_tornado_damage_1883.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Rochester_tornado_damage_1883.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rochester_tornado_damage_1883.jpg",
+      "title": "File:Rochester tornado damage 1883.jpg",
+      "dateLabel": "1883년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1883년 토네이도가 지나간 뒤 로체스터 주택가의 폐허",
+      "verified": true
+    },
+    "whyThisDaySky": "1883년 8월 21일, 비 내리는 로체스터의 하늘 아래에서 거대한 토네이도가 마을을 덮쳤다."
+  },
+  {
+    "id": "world-latvia-independence-1991",
+    "slug": "latvia-independence-1991",
+    "mmdd": "08-21",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 8월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "라트비아 독립 회복 — 발트의 노래",
+    "one_liner": "1991년 8월 21일, 라트비아가 소련으로부터의 독립 회복을 선언했습니다.",
+    "location": {
+      "name": "라트비아 리가",
+      "country": "라트비아",
+      "lat": 56.95,
+      "lng": 24.11
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 16.3,
+      "temp_min_c": 14.1,
+      "temp_max_c": 18.8,
+      "precip_mm": 3.7,
+      "wind_kmh_max": 17.8,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.9500&longitude=24.1100&start_date=1991-08-21&end_date=1991-08-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 8월 21일, 라트비아 의회는 1940년 소련에 합병된 이래의 지배를 끝내고 독립을 회복한다고 선언했다. 모스크바의 8월 쿠데타가 실패로 기울던 시점이었다. 같은 달 23일 발트 3국의 '발트의 길' 시위가 이어졌고, 라트비아의 독립은 국제적으로 승인됐다.",
+      "weather_context": "ERA5 재분석에서 이날 라트비아 리가 격자는 이슬비(WMO 53)에 최저 14.1°C·최고 18.8°C(일평균 16.3°C)였고, 강수량 3.7mm, 최대 풍속 17.8km/h였습니다. 1991년 8월 21일, 이슬비가 내리는 리가의 하늘 아래에서 라트비아의 독립 회복이 선언됐다.",
+      "significance": "소련 붕괴와 발트 3국의 독립을 이끈 사건으로, 냉전 종식기의 민족 자결 흐름을 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Latvia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Latvia"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "latvia",
+      "1991",
+      "independence",
+      "baltic",
+      "soviet-union"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1991년 8월 21일, 이슬비 내리는 리가의 하늘 아래에서 라트비아가 독립 회복을 선언했다."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-warsaw-uprising-1944",
+    "slug": "warsaw-uprising-1944",
+    "mmdd": "08-01",
+    "year": 1944,
+    "solar_year": 1944,
+    "display_date": "1944년 8월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바르샤바 봉기 — 오후 5시, 여름 저녁의 신호총",
+    "one_liner": "1944년 8월 1일 오후 5시, 폴란드 지하군이 바르샤바에서 독일군에 맞서 무장 봉기를 시작했습니다.",
+    "location": {
+      "name": "폴란드 바르샤바",
+      "country": "폴란드",
+      "lat": 52.23,
+      "lng": 20.98
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 18.2,
+      "temp_min_c": 16.6,
+      "temp_max_c": 20.5,
+      "precip_mm": 13.9,
+      "wind_kmh_max": 7.6,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.2300&longitude=20.9800&start_date=1944-08-01&end_date=1944-08-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1944년 8월 1일 오후 5시, 폴란드 국내군(아르미아 크라요바)이 바르샤바에서 봉기를 일으켰다. 소련군의 루블린-브레스트 공세가 다가오는 가운데 도시를 먼저 해방하려는 '템페스트 작전'의 일환이었다. 봉기는 63일 동안 이어졌고, 그 사이 도시는 크게 파괴됐다.",
+      "weather_context": "ERA5 재분석에서 이날 폴란드 바르샤바 격자는 비(WMO 61)에 최저 16.6°C·최고 20.5°C(일평균 18.2°C)였고, 강수량 13.9mm, 최대 풍속 7.6km/h였습니다. 1944년 8월 1일 저녁, 비가 내리는 바르샤바의 하늘 아래에서 봉기의 신호가 울렸다.",
+      "significance": "제2차 세계대전 중 폴란드 지하 저항의 최대 규모 무장 봉기로, 바르샤바 해방을 둘러싼 소련과 폴란드 망명정부의 갈등이 드러난 사건이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Warsaw Uprising (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Warsaw_Uprising"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "poland",
+      "1944",
+      "warsaw-uprising",
+      "wwii",
+      "resistance"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/AK-soldiers_Parasol_Regiment_Warsaw_Uprising_1944.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/AK-soldiers_Parasol_Regiment_Warsaw_Uprising_1944.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:AK-soldiers_Parasol_Regiment_Warsaw_Uprising_1944.jpg",
+      "title": "File:AK-soldiers Parasol Regiment Warsaw Uprising 1944.jpg",
+      "dateLabel": "1944년 8월 5일",
+      "credit": "Juliusz Bogdan Deczkowski / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1944년 8월 5일 바르샤바 봉기 당시 폴란드 국내군 병사들 — 봉기 중 촬영된 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1944년 8월 1일 저녁, 비 내리는 바르샤바의 하늘 아래에서 63일 항전이 시작됐다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 5시"
+  },
+  {
+    "id": "world-nile-battle-1798",
+    "slug": "nile-battle-1798",
+    "mmdd": "08-01",
+    "year": 1798,
+    "solar_year": 1798,
+    "display_date": "1798년 8월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "나일 해전 — 아부키르만의 여름밤",
+    "one_liner": "1798년 8월 1일, 넬슨의 영국 함대가 아부키르만에서 프랑스 함대를 기습해 나폴레옹의 이집트 원정을 고립시켰습니다.",
+    "location": {
+      "name": "이집트 아부키르만",
+      "country": "오스만 제국(이집트)",
+      "lat": 31.33,
+      "lng": 30.12
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "여름밤",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1798년 8월 1일 아부키르만의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The British fleet arrived off Egypt on 1 August and discovered Brueys' dispositions, and Nelson ordered an immediate attack.",
+      "hanja_seal": "海",
+      "source_name": "Wikipedia — Battle of the Nile",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile"
+    },
+    "editorial": {
+      "summary": "1798년 8월 1일, 허레이쇼 넬슨의 영국 함대가 이집트 아부키르만에 정박한 프랑스 함대를 발견하고 곧바로 공격에 나섰다. 얕은 물과 해안 포대를 등진 프랑스 함대는 이어진 전투에서 큰 타격을 입었다. 이 패배로 나폴레옹의 이집트 원정군은 지중해의 보급로를 잃었다.",
+      "weather_context": "1798년 8월 1일 오후, 아부키르만의 지중해 하늘 아래에서 영국 함대가 프랑스 함대를 덮쳤다.",
+      "significance": "나폴레옹의 이집트 원정을 고립시킨 해전으로, 넬슨과 영국 해군의 지중해 패권이 굳어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of the Nile (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "egypt",
+      "1798",
+      "nile",
+      "nelson",
+      "naval"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1798년 8월 1일, 아부키르만의 지중해 하늘 아래에서 넬슨의 함대가 프랑스 함대를 습격했다.",
+    "time_of_day": "dusk"
+  },
+  {
+    "id": "world-mississippi-flood-peak-1993",
+    "slug": "mississippi-flood-peak-1993",
+    "mmdd": "08-01",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 8월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미시시피 대홍수 — 세인트루이스 최고 수위",
+    "one_liner": "1993년 8월 1일, 미시시피강이 세인트루이스에서 49.6피트까지 불어나 근대 최악의 범람을 기록했습니다.",
+    "location": {
+      "name": "미국 미주리주 세인트루이스",
+      "country": "미국",
+      "lat": 38.63,
+      "lng": -90.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 26.2,
+      "temp_min_c": 23.2,
+      "temp_max_c": 31.4,
+      "precip_mm": 7.9,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6300&longitude=-90.2000&start_date=1993-08-01&end_date=1993-08-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 8월 1일, 미시시피강이 세인트루이스에서 49.6피트(15.1m)까지 불어나 역대 최고 수위를 기록했다. 그해 봄부터 이어진 집중 호우로 미주리강·미시시피강 유역이 오랫동안 범람했고, 일리노이주 컬럼비아 부근의 제방이 무너지며 발마이어 등 마을이 물에 잠겼다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미주리주 세인트루이스 격자는 비(WMO 61)에 최저 23.2°C·최고 31.4°C(일평균 26.2°C)였고, 강수량 7.9mm, 최대 풍속 10.7km/h였습니다. 1993년 8월 1일, 장마와 폭우로 부푼 미시시피강이 세인트루이스의 하늘 아래로 넘실거렸다.",
+      "significance": "1993년 미주리·미시시피강 대홍수는 미국 근대사에서 가장 큰 범람 중 하나로, 제방과 하천 관리, 재해 대응 논의를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Flood of 1993 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1993"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "usa",
+      "1993",
+      "flood",
+      "mississippi",
+      "st-louis"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/1993_view_of_St._Louis_riverfront.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/1993_view_of_St._Louis_riverfront.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1993_view_of_St._Louis_riverfront.jpg",
+      "title": "File:1993 view of St. Louis riverfront.jpg",
+      "dateLabel": "1993년 여름",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1993년 대홍수 때 미시시피강이 불어난 세인트루이스 강변 — 당시 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1993년 8월 1일, 미시시피강이 세인트루이스에서 최고 수위에 이르며 여름 장마의 위력을 남겼다."
+  }
+]

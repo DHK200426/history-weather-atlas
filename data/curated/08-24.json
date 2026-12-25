@@ -1,0 +1,199 @@
+[
+  {
+    "id": "kr-ukishima-maru-1945",
+    "slug": "ukishima-maru-1945",
+    "mmdd": "08-24",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 8월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "우키시마호 침몰 — 마이즈루 항의 폭발",
+    "one_liner": "1945년 8월 24일, 한국인 피징용자 수천 명을 태운 우키시마호가 마이즈루 항에서 폭발해 침몰했습니다.",
+    "location": {
+      "name": "일본 교토부 마이즈루 항",
+      "country": "일본",
+      "lat": 35.5,
+      "lng": 135.36
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.9,
+      "temp_min_c": 23.2,
+      "temp_max_c": 31.3,
+      "precip_mm": 2.1,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.5000&longitude=135.3600&start_date=1945-08-24&end_date=1945-08-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 8월 24일, 한국인 피징용자 3,725명을 태운 일본 해군 수송선 우키시마호가 마이즈루 항에서 원인 모를 폭발로 침몰했다. 공식 집계로 한국인 524명과 일본 승무원 25명이 숨졌으나, 사망자가 더 많았다는 주장도 있다. 원인을 두고 기뢰 충돌설과 고의 폭침설이 맞서고 있다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 교토부 마이즈루 항 격자는 이슬비(WMO 53)에 최저 23.2°C·최고 31.3°C(일평균 26.9°C)였고, 강수량 2.1mm, 최대 풍속 18.4km/h였습니다. 1945년 8월 24일, 이슬비가 내리는 마이즈루 항의 하늘 아래에서 우키시마호가 폭발과 함께 가라앉았다.",
+      "significance": "해방 직후 한국인 강제동원 피해가 드러난 대표 사건으로, 한일 간 과거사 논쟁의 한 축이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 우키시마호 침몰 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%ED%82%A4%EC%8B%9C%EB%A7%88%ED%98%B8_%EC%B9%A8%EB%AA%B0_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1945",
+      "ukishima-maru",
+      "maizuru",
+      "forced-labor"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1945년 8월 24일, 마이즈루 항의 하늘 아래에서 한국인 피징용자를 태운 우키시마호가 폭발해 가라앉았다."
+  },
+  {
+    "id": "world-vesuvius-79",
+    "slug": "vesuvius-79",
+    "mmdd": "08-24",
+    "year": 79,
+    "solar_year": 79,
+    "display_date": "79년 8월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-ancient",
+    "region": "world",
+    "scope": "global",
+    "title": "베수비오 분화 — 검은 구름이 덮은 폼페이",
+    "one_liner": "79년 8월 24일, 베수비오산이 폭발해 폼페이와 헤르쿨라네움을 화산재로 덮었습니다.",
+    "location": {
+      "name": "로마 제국 폼페이",
+      "country": "로마 제국",
+      "lat": 40.82,
+      "lng": 14.44
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "overcast",
+      "label": "검은 화산구름",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "79년 8월 24일의 기상 기록은 플리니우스의 서한에 남은 정성 기록 (계측 수치 없음)",
+      "raw_text": "A black cloud obscured the early light through which shone flashes, which Pliny likens to sheet lightning, but more extensive.",
+      "hanja_seal": "雲",
+      "source_name": "Wikipedia — Eruption of Mount Vesuvius in 79 AD",
+      "source_url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    },
+    "editorial": {
+      "summary": "79년 8월 24일, 이탈리아 베수비오산이 폭발해 검은 화산재 구름이 하늘을 덮었다. 폼페이와 헤르쿨라네움 등 로마 도시들이 화산재와 화쇄류에 묻혔고, 소(小)플리니우스는 미세눔에서 이를 목격해 편지로 남겼다. 최근 연구에서는 발화 시기를 8월 24일보다 늦은 가을로 보는 견해도 제기된다.",
+      "weather_context": "79년 8월 24일, 폼페이의 하늘 위로 검은 화산구름이 밀려와 낮빛을 가렸다.",
+      "significance": "고대 로마 도시를 순식간에 멈춘 대분화로, 플리니우스의 기록은 후대 화산학의 소중한 사료가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eruption of Mount Vesuvius in 79 AD (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "italy",
+      "79",
+      "vesuvius",
+      "pompeii",
+      "volcano"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "79년 8월 24일, 폼페이의 하늘을 검은 화산구름이 덮으며 도시가 화산재 속에 멈췄다."
+  },
+  {
+    "id": "world-earhart-transcontinental-1932",
+    "slug": "earhart-transcontinental-1932",
+    "mmdd": "08-24",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 8월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에어하트, 밤하늘을 가로질러 뉴저지로",
+    "one_liner": "1932년 8월 24일 저녁, 아멜리아 에어하트가 로스앤젤레스를 떠나 여성 최초로 무착륙 대륙 횡단 비행에 나섰습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 27.4,
+      "temp_min_c": 17.9,
+      "temp_max_c": 37.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 10.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 10.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=34.0500&longitude=241.7600&time_start=1932-08-24T00:00:00Z&time_end=1932-08-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 8월 24일 저녁, 아멜리아 에어하트는 로스앤젤레스 공항을 떠나 19시간 5분 만에 뉴저지주 뉴어크에 착륙했다. 여성 최초의 무착륙 대륙 횡단 비행이었다. 그해 5월 여성 최초로 대서양 단독 무착륙 비행을 한 데 이은 기록이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 로스앤젤레스 격자는 최저 17.9°C·최고 37.0°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1932년 8월 24일, 37도의 무더위가 남은 로스앤젤레스의 저녁 하늘로 에어하트의 비행기가 떠올랐다.",
+      "significance": "여성 최초의 무착륙 대륙 횡단 비행으로, 20세기 여성 항공사들의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Amelia Earhart (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1932",
+      "amelia-earhart",
+      "aviation",
+      "transcontinental"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1932년 8월 24일 저녁, 무더운 로스앤젤레스의 하늘로 에어하트가 대륙 횡단 비행에 올랐다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 7시 26분"
+  }
+]

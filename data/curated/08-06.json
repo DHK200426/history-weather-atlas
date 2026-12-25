@@ -1,0 +1,212 @@
+[
+  {
+    "id": "world-hiroshima-1945",
+    "slug": "hiroshima-1945",
+    "mmdd": "08-06",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 8월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "히로시마 — 8시 15분, 여름 아침 하늘",
+    "one_liner": "1945년 8월 6일 오전 8시 15분, 미국 B-29 엔올라 게이가 히로시마에 원자폭탄 '리틀 보이'를 투하했습니다.",
+    "location": {
+      "name": "일본 히로시마",
+      "country": "일본",
+      "lat": 34.395,
+      "lng": 132.454
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 27.7,
+      "temp_min_c": 23.8,
+      "temp_max_c": 32.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.1,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.3950&longitude=132.4540&start_date=1945-08-06&end_date=1945-08-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 8월 6일 오전 8시 15분, 미국 B-29 폭격기 엔올라 게이가 히로시마 상공에서 원자폭탄 '리틀 보이'를 떨어뜨렸다. 폭발은 도시를 순식간에 파괴했고, 그해 말까지 9만~16만 6천 명이 숨진 것으로 추정된다. 세계에서 처음 실전에 쓰인 핵무기였다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 히로시마 격자는 구름 조금(WMO 2)에 최저 23.8°C·최고 32.1°C(일평균 27.7°C)였고, 강수량 0.0mm, 최대 풍속 7.1km/h였습니다. 1945년 8월 6일 아침, 구름이 조금 낀 히로시마의 하늘에 원자폭탄이 떨어졌다.",
+      "significance": "인류 첫 핵무기 실전 사용으로, 이후 핵 억지와 냉전 질서의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Atomic bombings of Hiroshima and Nagasaki (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "japan",
+      "1945",
+      "hiroshima",
+      "atomic-bomb",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg/1280px-Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg",
+      "title": "File:Atomic cloud over Hiroshima - NARA 542192 - Edit.jpg",
+      "dateLabel": "1945년 8월 6일",
+      "credit": "George R. Caron / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 8월 6일 히로시마 상공에 솟은 원자폭탄 버섯구름 — 미군 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 8월 6일 아침, 히로시마의 하늘에 인류 첫 핵무기가 떨어졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8시 15분"
+  },
+  {
+    "id": "world-kal801-guam-1997",
+    "slug": "kal801-guam-1997",
+    "mmdd": "08-06",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 8월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "대한항공 801편 — 괌의 폭우와 활주로",
+    "one_liner": "1997년 8월 6일 새벽, 대한항공 801편이 폭우와 낮은 시야 속에 괌 니미츠힐에 추락해 229명이 숨졌습니다.",
+    "location": {
+      "name": "괌 니미츠힐",
+      "country": "미국령 괌",
+      "lat": 13.46,
+      "lng": 144.73
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.9,
+      "temp_min_c": 24.3,
+      "temp_max_c": 27.1,
+      "precip_mm": 10.7,
+      "wind_kmh_max": 18.2,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.4600&longitude=144.7300&start_date=1997-08-06&end_date=1997-08-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 8월 6일 오전 1시 42분 무렵, 서울발 대한항공 801편 보잉 747-300이 괌 국제공항 접근 중 니미츠힐에 추락했다. 당시 괌에는 폭우가 쏟아져 시야가 나빴고, 활공각 유도장치(ILS)가 작동하지 않는 상태였다. 이 사고로 탑승자 254명 가운데 229명이 숨졌다.",
+      "weather_context": "ERA5 재분석에서 이날 괌 니미츠힐 격자는 비(WMO 63)에 최저 24.3°C·최고 27.1°C(일평균 25.9°C)였고, 강수량 10.7mm, 최대 풍속 18.2km/h였습니다. 1997년 8월 6일 새벽, 폭우로 시야가 가려진 괌의 하늘 아래에서 801편이 산에 부딪혔다.",
+      "significance": "괌 최악의 항공 참사이자 대한항공의 대표적 안전 사고로, 조종실 자원 관리와 공항 시설 점검 논의를 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Korean Air Flight 801 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Korean_Air_Flight_801"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "guam",
+      "1997",
+      "korean-air",
+      "aviation",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1997년 8월 6일 새벽, 폭우 내리는 괌의 하늘 아래에서 대한항공 801편이 추락했다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 1시 40분 무렵"
+  },
+  {
+    "id": "world-jamaica-independence-1962",
+    "slug": "jamaica-independence-1962",
+    "mmdd": "08-06",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 8월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자메이카 독립 — 8월의 국기 게양",
+    "one_liner": "1962년 8월 6일, 자메이카가 영국에서 독립해 카리브해의 새 국가가 됐습니다.",
+    "location": {
+      "name": "자메이카 킹스턴",
+      "country": "자메이카",
+      "lat": 17.98,
+      "lng": -76.8
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 28.1,
+      "temp_min_c": 25.1,
+      "temp_max_c": 31.9,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 8.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=17.9800&longitude=-76.8000&start_date=1962-08-06&end_date=1962-08-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 8월 6일, 자메이카가 300년 넘게 이어진 영국 통치를 끝내고 독립했다. 킹스턴의 국립경기장에서 열린 독립식에서는 영국 국기가 내려가고 새 국기가 게양됐다. 자메이카는 영연방의 입헌군주국으로 출발했다.",
+      "weather_context": "ERA5 재분석에서 이날 자메이카 킹스턴 격자는 이슬비(WMO 51)에 최저 25.1°C·최고 31.9°C(일평균 28.1°C)였고, 강수량 1.2mm, 최대 풍속 15.3km/h였습니다. 1962년 8월 6일, 이슬비가 내리는 킹스턴의 하늘 아래에서 자메이카의 새 국기가 올라갔다.",
+      "significance": "카리브해 영국 식민지의 독립 물결을 대표하는 날로, 자메이카의 민족 국가 형성의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Jamaica (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Jamaica"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "caribbean",
+      "1962",
+      "jamaica",
+      "independence",
+      "britain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1962년 8월 6일, 이슬비 내리는 킹스턴의 하늘 아래에서 자메이카의 새 국기가 올라갔다."
+  }
+]

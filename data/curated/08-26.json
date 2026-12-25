@@ -1,0 +1,208 @@
+[
+  {
+    "id": "world-endeavour-departs-1768",
+    "slug": "endeavour-departs-1768",
+    "mmdd": "08-26",
+    "year": 1768,
+    "solar_year": 1768,
+    "display_date": "1768년 8월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엔데버호 출항 — 금성 통과를 보러 태평양으로",
+    "one_liner": "1768년 8월 26일, 제임스 쿡이 지휘하는 HMS 엔데버호가 플리머스를 떠나 남태평양으로 향했습니다.",
+    "location": {
+      "name": "잉글랜드 플리머스",
+      "country": "영국",
+      "lat": 50.37,
+      "lng": -4.14
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "출항 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1768년 8월 26일 플리머스의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Endeavour departed Plymouth on 26 August 1768, carrying 18 months of provisions for 94 people.",
+      "hanja_seal": "航",
+      "source_name": "Wikipedia — HMS Endeavour",
+      "source_url": "https://en.wikipedia.org/wiki/HMS_Endeavour"
+    },
+    "editorial": {
+      "summary": "1768년 8월 26일, 제임스 쿡이 지휘하는 HMS 엔데버호가 94명과 18개월 치 식량을 싣고 플리머스를 떠났다. 항해의 첫 목표는 1769년 6월 금성의 태양 통과를 타히티에서 관측하는 것이었다. 쿡은 이후 뉴질랜드를 측량하고 호주 동부 해안을 탐사했다.",
+      "weather_context": "1768년 8월 26일, 플리머스 항의 여름 하늘 아래에서 엔데버호가 돛을 올렸다.",
+      "significance": "태평양 과학 탐험과 영국의 호주·뉴질랜드 탐사를 이끈 항해의 출발점이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — HMS Endeavour (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Endeavour"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "britain",
+      "1768",
+      "endeavour",
+      "james-cook",
+      "pacific"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1768년 8월 26일, 플리머스 항의 하늘 아래에서 엔데버호가 금성 통과를 보러 태평양으로 떠났다."
+  },
+  {
+    "id": "world-munich-olympics-open-1972",
+    "slug": "munich-olympics-open-1972",
+    "mmdd": "08-26",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 8월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뮌헨 올림픽 개막 — 올림픽 공원의 비",
+    "one_liner": "1972년 8월 26일, 제20회 뮌헨 하계 올림픽이 개막했습니다.",
+    "location": {
+      "name": "서독 뮌헨",
+      "country": "서독",
+      "lat": 48.17,
+      "lng": 11.55
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.4,
+      "temp_min_c": 10.4,
+      "temp_max_c": 17.8,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 6.9,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1700&longitude=11.5500&start_date=1972-08-26&end_date=1972-08-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 8월 26일, 제20회 하계 올림픽이 서독 뮌헨의 올림픽 경기장에서 개막했다. 1936년 베를린 대회 이후 독일에서 열린 두 번째 하계 올림픽이었다. 대회는 9월 11일까지 이어졌으나, 9월 5일 팔레스타인 무장단체의 이스라엘 선수단 인질 사건으로 비극을 겪었다.",
+      "weather_context": "ERA5 재분석에서 이날 서독 뮌헨 격자는 이슬비(WMO 51)에 최저 10.4°C·최고 17.8°C(일평균 14.4°C)였고, 강수량 0.2mm, 최대 풍속 6.9km/h였습니다. 1972년 8월 26일, 이슬비가 내리는 뮌헨 올림픽 공원의 하늘 아래에서 개회식이 열렸다.",
+      "significance": "전후 독일의 민주적 이미지를 보여주려던 대회로, 스포츠와 국제 정치의 어두운 측면을 함께 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1972 Summer Olympics (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1972_Summer_Olympics"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "germany",
+      "1972",
+      "munich-olympics",
+      "olympics",
+      "opening"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1972_Summer_Olympics_opening_ceremony_Romania.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1972_Summer_Olympics_opening_ceremony_Romania.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1972_Summer_Olympics_opening_ceremony_Romania.jpg",
+      "title": "File:1972 Summer Olympics opening ceremony Romania.jpg",
+      "dateLabel": "1972년 8월 26일",
+      "credit": "Radu Cristescu (Agrepress.ro/Comitetul Olimpic si Sportiv Roman) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1972년 8월 26일 뮌헨 올림픽 개회식 입장 행렬",
+      "verified": true
+    },
+    "whyThisDaySky": "1972년 8월 26일, 이슬비 내리는 뮌헨의 하늘 아래에서 제20회 올림픽이 개막했다."
+  },
+  {
+    "id": "world-crecy-1346",
+    "slug": "crecy-1346",
+    "mmdd": "08-26",
+    "year": 1346,
+    "solar_year": 1346,
+    "display_date": "1346년 8월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "크레시 전투 — 비에 젖은 진창의 패배",
+    "one_liner": "1346년 8월 26일, 잉글랜드군이 크레시에서 프랑스군을 꺾었고, 젖은 땅이 프랑스 기병의 돌격을 막았습니다.",
+    "location": {
+      "name": "프랑스 크레시앙퐁티외",
+      "country": "프랑스",
+      "lat": 50.26,
+      "lng": 1.89
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "rain",
+      "label": "비 온 뒤 진창",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1346년 8월 26일 크레시의 기상 기록 (계측 수치 없음)",
+      "raw_text": "These were disordered by their impromptu nature, by having to force their way through the fleeing crossbowmen, by the muddy ground, by having to charge uphill, and by the pits dug by the English.",
+      "hanja_seal": "泥",
+      "source_name": "Wikipedia — Battle of Crécy",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy"
+    },
+    "editorial": {
+      "summary": "1346년 8월 26일, 백년전쟁 중 에드워드 3세의 잉글랜드군이 프랑스 북부 크레시에서 필리프 6세의 프랑스군을 꺾었다. 프랑스 기병대의 돌격은 젖은 진창과 영어 궁병의 포화에 무너졌다. 이 승리로 잉글랜드군은 칼레로 향하는 길을 열었다.",
+      "weather_context": "1346년 8월 26일, 비에 젖은 크레시 벌판의 하늘 아래에서 프랑스 기병의 돌격이 진창에 막혔다.",
+      "significance": "백년전쟁 초기의 대승으로, 장궁과 보병이 서유럽 기사 전술을 꺾을 수 있음을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Crécy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "france",
+      "1346",
+      "crecy",
+      "hundred-years-war",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1346년 8월 26일, 비에 젖은 진창의 크레시 하늘 아래에서 프랑스 기병의 돌격이 멈춰 섰다."
+  }
+]

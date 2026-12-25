@@ -1,0 +1,228 @@
+[
+  {
+    "id": "kr-hansan-island-1592",
+    "slug": "hansan-island-1592",
+    "mmdd": "08-14",
+    "year": 1592,
+    "solar_year": 1592,
+    "display_date": "1592년 8월 14일 (음력 7월 8일)",
+    "calendar_type": "lunar",
+    "calendar_note": "음력 1592년 7월 8일을 그레고리력으로 환산한 8월 14일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "한산도 대첩 — 학익진, 한산 앞바다를 펼치다",
+    "one_liner": "1592년 8월 14일, 이순신의 조선 수군이 한산도 앞바다에서 학익진으로 일본 수군을 크게 무찔렀습니다.",
+    "location": {
+      "name": "조선 경상도 한산도 앞바다",
+      "country": "조선",
+      "lat": 34.76,
+      "lng": 128.5
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "여름 바다",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1592년 음력 7월 8일 한산도 앞바다의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "初八日 舟師至中洋 賊見我軍盛 促櫓而歸 諸軍追至 則賊船七十餘艘 列陣於內洋 ... 我軍進退誘引 賊果悉衆追之 引出于閑山前洋 我軍擺列爲鶴翼陣 揮旗鼓譟 一時齊進 ... 焚賊船六十三艘",
+      "hanja_seal": "海",
+      "source_name": "선조실록 — 선조 25년 6월 21일 계사 (국사편찬위원회)",
+      "source_url": "https://sillok.history.go.kr/id/kna_12506021_004"
+    },
+    "editorial": {
+      "summary": "1592년 8월 14일(음력 7월 8일), 이순신과 이억기, 원균의 조선 수군이 거제도 견내량에서 한산도 앞바다로 일본 수군을 유인해 무찔렀다. 조선 함대는 학익진을 펼쳐 총통과 화살을 쏟아부었고, 적선 60여 척을 불태웠다. 한산도 대첩은 임진왜란 3대 대첩 중 하나로 남해 제해권을 지켜냈다.",
+      "weather_context": "1592년 8월 14일, 한산도 앞바다의 여름 하늘 아래에서 조선 수군의 학익진이 펼쳐졌다.",
+      "significance": "임진왜란 초기 해전의 대승으로, 일본 수군의 수륙병진 작전을 좌절시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한산도 대첩 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%82%B0%EB%8F%84_%EB%8C%80%EC%B2%A9"
+        },
+        {
+          "title": "선조실록 — 선조 25년 6월 21일 계사 (국사편찬위원회)",
+          "url": "https://sillok.history.go.kr/id/kna_12506021_004"
+        },
+        {
+          "title": "한국민족문화대백과사전 — 한산도대첩",
+          "url": "https://encykorea.aks.ac.kr/Article/E0061676"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "korea",
+      "1592",
+      "hansan",
+      "yi-sun-sin",
+      "imjin-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1592년 8월 14일, 한산도 앞바다의 하늘 아래에서 이순신의 학익진이 일본 수군을 에워쌌다.",
+    "time_of_day": "morning"
+  },
+  {
+    "id": "world-pakistan-independence-1947",
+    "slug": "pakistan-independence-1947",
+    "mmdd": "08-14",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 8월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파키스탄 독립 — 카라치의 8월 14일",
+    "one_liner": "1947년 8월 14일, 인도 분할과 함께 파키스탄이 영국에서 독립했습니다.",
+    "location": {
+      "name": "파키스탄 카라치",
+      "country": "파키스탄",
+      "lat": 24.86,
+      "lng": 67.01
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 29.0,
+      "temp_min_c": 26.8,
+      "temp_max_c": 32.2,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 21.2,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.8600&longitude=67.0100&start_date=1947-08-14&end_date=1947-08-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 8월 14일, 영국의 인도 분할 결정에 따라 파키스탄이 독립국으로 성립했다. 무슬림이 다수인 동벵골과 서북 지역을 합쳐 만들어진 나라로, 진나가 초대 총독이 취임했다. 분할 과정에서 대규모 이동과 희생이 뒤따랐다.",
+      "weather_context": "ERA5 재분석에서 이날 파키스탄 카라치 격자는 이슬비(WMO 51)에 최저 26.8°C·최고 32.2°C(일평균 29.0°C)였고, 강수량 0.3mm, 최대 풍속 21.2km/h였습니다. 1947년 8월 14일, 이슬비가 흩날리는 카라치의 하늘 아래에서 파키스탄의 독립이 선포됐다.",
+      "significance": "남아시아의 식민 질서가 무너지고 두 개의 독립국이 탄생한 계기로, 인도 아대륙의 정치 지형을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pakistan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pakistan"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "pakistan",
+      "1947",
+      "independence",
+      "partition",
+      "britain"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Lord_Mountbatten_and_his_wife_Advena_in_Karachi_14_August_1947.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Lord_Mountbatten_and_his_wife_Advena_in_Karachi_14_August_1947.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_and_his_wife_Advena_in_Karachi_14_August_1947.jpg",
+      "title": "File:Lord Mountbatten and his wife Advena in Karachi 14 August 1947.jpg",
+      "dateLabel": "1947년 8월 14일",
+      "credit": "BBC Urdu / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1947년 8월 14일 카라치에서 독립 기념 행사에 참석한 마운트배튼 총독 부부",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 8월 14일, 이슬비 내리는 카라치의 하늘 아래에서 파키스탄의 독립이 선포됐다."
+  },
+  {
+    "id": "world-tillamook-burn-1933",
+    "slug": "tillamook-burn-1933",
+    "mmdd": "08-14",
+    "year": 1933,
+    "solar_year": 1933,
+    "display_date": "1933년 8월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "틸러무크 산불 — 오리건 원시림이 타다",
+    "one_liner": "1933년 8월 14일, 오리건 북부 해안산맥에서 시작된 산불이 24만 에이커의 원시림을 태웠습니다.",
+    "location": {
+      "name": "미국 오리건주 틸러무크",
+      "country": "미국",
+      "lat": 45.54,
+      "lng": -123.29
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 22.6,
+      "temp_min_c": 12.1,
+      "temp_max_c": 33.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=45.5400&longitude=236.7100&time_start=1933-08-14T00:00:00Z&time_end=1933-08-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1933년 8월 14일, 오리건 북부 해안산맥의 틸러무크 지역에서 산불이 시작됐다. 불길은 오래된 원시림을 태우며 며칠 동안 번졌고, 이날의 화재는 이후 1958년까지 네 차례 이어진 '틸러무크 번' 산불 시리즈의 첫 번째였다. 벌목 작업 중 시작된 것으로 전해진다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 오리건주 틸러무크 격자는 최저 12.1°C·최고 33.1°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1933년 8월 14일, 33도를 넘는 무더위에 비가 내리지 않은 오리건의 하늘 아래에서 산불이 일어났다.",
+      "significance": "미국 북서부 산림 역사를 바꾼 대화재로, 산불 진화와 조림 정책의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tillamook Burn (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tillamook_Burn"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1933",
+      "tillamook-burn",
+      "wildfire",
+      "oregon"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/View_of_Tillamook_Fire%2C_Oregon_from_airplane_-_NARA_-_299308.tif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/View_of_Tillamook_Fire%2C_Oregon_from_airplane_-_NARA_-_299308.tif/1280px-View_of_Tillamook_Fire%2C_Oregon_from_airplane_-_NARA_-_299308.tif",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Tillamook_Fire,_Oregon_from_airplane_-_NARA_-_299308.tif",
+      "title": "File:View of Tillamook Fire, Oregon from airplane - NARA - 299308.tif",
+      "dateLabel": "1933년 8월 (확정)",
+      "credit": "Unknown author or not provided / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1933년 8월 항공기에서 내려다본 오리건 틸러무크 산불의 연기",
+      "verified": true
+    },
+    "whyThisDaySky": "1933년 8월 14일, 무더위 속 건조한 오리건의 하늘 아래에서 틸러무크 산불이 시작됐다."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-petit-twin-towers-1974",
+    "slug": "petit-twin-towers-1974",
+    "mmdd": "08-07",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 8월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세계무역센터 두 탑 사이 — 400m 허공의 45분",
+    "one_liner": "1974년 8월 7일, 프랑스의 줄타기 곡예사 필리프 프티가 세계무역센터 두 탑 사이를 줄 위로 걸었습니다.",
+    "location": {
+      "name": "미국 뉴욕 세계무역센터",
+      "country": "미국",
+      "lat": 40.712,
+      "lng": -74.013
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 20.8,
+      "temp_min_c": 17.8,
+      "temp_max_c": 22.0,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7120&longitude=-74.0130&start_date=1974-08-07&end_date=1974-08-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 8월 7일, 필리프 프티는 뉴욕 세계무역센터의 두 탑 지붕 사이에 설치한 강철 줄 위를 걸었다. 지상 400m 높이에서 45분 동안 왕복 8차례를 오가며 걷고 춤추고 눕기도 했다. 무허가 도전이었고 체포됐지만, 공중 퍼포먼스의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 세계무역센터 격자는 이슬비(WMO 53)에 최저 17.8°C·최고 22.0°C(일평균 20.8°C)였고, 강수량 2.5mm, 최대 풍속 10.8km/h였습니다. 1974년 8월 7일, 이슬비가 흩뿌리는 뉴욕의 하늘 아래 400m 허공에 줄 하나가 놓였다.",
+      "significance": "뉴욕의 하늘을 무대로 삼은 무허가 퍼포먼스로, 세계무역센터가 상징이 되기 전의 도시 문화를 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Philippe Petit (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Philippe_Petit"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1974",
+      "philippe-petit",
+      "world-trade-center",
+      "highwire"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1974년 8월 7일, 이슬비 내리는 뉴욕의 하늘 아래 400m 높이에서 필리프 프티가 줄 위를 걸었다."
+  },
+  {
+    "id": "world-kontiki-raroia-1947",
+    "slug": "kontiki-raroia-1947",
+    "mmdd": "08-07",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 8월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콘티키호, 라로이아 환초에 닿다",
+    "one_liner": "1947년 8월 7일, 토르 헤위에르달의 뗏목 콘티키호가 101일 만에 남태평양 라로이아 환초의 산호초에 부딪히며 항해를 마쳤습니다.",
+    "location": {
+      "name": "프랑스령 폴리네시아 라로이아 환초",
+      "country": "프랑스령 폴리네시아",
+      "lat": -16.02,
+      "lng": -142.43
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 25.0,
+      "temp_min_c": 24.3,
+      "temp_max_c": 25.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.2,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.0200&longitude=-142.4300&start_date=1947-08-07&end_date=1947-08-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 4월 28일 페루를 떠난 콘티키호는 101일 동안 약 6,900km를 건너 8월 7일 투아모투 제도의 라로이아 환초 산호초에 부딪혔다. 헤위에르달과 다섯 동료는 무사히 상륙했다. 이 항해는 남아메리카 사람들이 태평양을 건너 폴리네시아에 정착했을 수 있다는 주장을 시험하려는 것이었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스령 폴리네시아 라로이아 환초 격자는 구름 조금(WMO 2)에 최저 24.3°C·최고 25.7°C(일평균 25.0°C)였고, 강수량 0.0mm, 최대 풍속 28.2km/h였습니다. 1947년 8월 7일, 남태평양 라로이아의 하늘 아래 101일 표류한 뗏목이 산호초에 닿았다.",
+      "significance": "대양 항해와 폴리네시아 기원 논쟁을 대중화한 탐험으로, 태평양 문화사 연구에 오래 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kon-Tiki expedition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "pacific",
+      "1947",
+      "kon-tiki",
+      "heyerdahl",
+      "raft"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Letter_from_Thor_Heyerdahl_%281947%29_%2819534796483%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Letter_from_Thor_Heyerdahl_%281947%29_%2819534796483%29.jpg/1280px-Letter_from_Thor_Heyerdahl_%281947%29_%2819534796483%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Letter_from_Thor_Heyerdahl_(1947)_(19534796483).jpg",
+      "title": "File:Letter from Thor Heyerdahl (1947) (19534796483).jpg",
+      "dateLabel": "1947년(편지) / 2015년 촬영",
+      "credit": "Archives New Zealand from New Zealand / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "captionKo": "1947년 라로이아 상륙을 알린 토르 헤위에르달의 편지 — 2015년에 촬영한 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1947년 8월 7일, 101일을 태평양을 떠돌던 콘티키호가 라로이아의 하늘 아래 산호초에 닿았다."
+  },
+  {
+    "id": "world-guadalcanal-landings-1942",
+    "slug": "guadalcanal-landings-1942",
+    "mmdd": "08-07",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 8월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "과달카날 상륙 — 태평양 첫 반격",
+    "one_liner": "1942년 8월 7일, 미 해병대가 솔로몬제도 과달카날과 툴라기에 상륙해 일본군에 대한 첫 대규모 반격을 시작했습니다.",
+    "location": {
+      "name": "솔로몬제도 과달카날",
+      "country": "솔로몬 제도",
+      "lat": -9.45,
+      "lng": 160.02
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.5,
+      "temp_min_c": 25.4,
+      "temp_max_c": 27.8,
+      "precip_mm": 2.3,
+      "wind_kmh_max": 20.2,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.4500&longitude=160.0200&start_date=1942-08-07&end_date=1942-08-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 8월 7일, 미 해병대가 솔로몬제도 과달카날과 툴라기, 플로리다섬에 상륙했다. 작전명 '워치타워'는 태평양 전쟁에서 연합군의 첫 대규모 상륙 작전이었다. 이날 상륙을 계기로 과달카날 전투는 이듬해 2월까지 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 솔로몬제도 과달카날 격자는 이슬비(WMO 53)에 최저 25.4°C·최고 27.8°C(일평균 26.5°C)였고, 강수량 2.3mm, 최대 풍속 20.2km/h였습니다. 1942년 8월 7일, 이슬비가 내리는 과달카날의 하늘 아래로 미 해병대의 상륙정이 밀려들었다.",
+      "significance": "연합군이 태평양에서 처음 공세로 돌아선 날로, 일본의 남태평양 확장을 꺾는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Guadalcanal campaign (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "pacific",
+      "1942",
+      "guadalcanal",
+      "marines",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/U.S._Marines_storm_ashore_on_Guadalcanal%2C_7_August_1942_%2880-CF-112-5-3%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/U.S._Marines_storm_ashore_on_Guadalcanal%2C_7_August_1942_%2880-CF-112-5-3%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:U.S._Marines_storm_ashore_on_Guadalcanal,_7_August_1942_(80-CF-112-5-3).jpg",
+      "title": "File:U.S. Marines storm ashore on Guadalcanal, 7 August 1942 (80-CF-112-5-3).jpg",
+      "dateLabel": "1942년 8월 7일",
+      "credit": "U.S. Marine Corps / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 8월 7일 과달카날 해안에 상륙하는 미 해병대",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 8월 7일, 이슬비 내리는 과달카날의 하늘 아래로 미 해병대가 상륙했다."
+  }
+]

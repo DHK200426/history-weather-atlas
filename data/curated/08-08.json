@@ -1,0 +1,219 @@
+[
+  {
+    "id": "world-mont-blanc-ascent-1786",
+    "slug": "mont-blanc-ascent-1786",
+    "mmdd": "08-08",
+    "year": 1786,
+    "solar_year": 1786,
+    "display_date": "1786년 8월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "몽블랑 첫 등정 — 알프스의 꼭대기에서",
+    "one_liner": "1786년 8월 8일, 자크 발마와 미셸 파카르가 서유럽 최고봉 몽블랑에 처음 올랐습니다.",
+    "location": {
+      "name": "프랑스·이탈리아 국경 몽블랑",
+      "country": "프랑스·이탈리아",
+      "lat": 45.83,
+      "lng": 6.87
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "등정 기록",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1786년 8월 8일 몽블랑의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "The first recorded ascent of Mont Blanc (at the time neither within Italy nor France) was on 8 August 1786 by Jacques Balmat and the doctor Michel-Gabriel Paccard.",
+      "hanja_seal": "山",
+      "source_name": "Wikipedia — Mont Blanc",
+      "source_url": "https://en.wikipedia.org/wiki/Mont_Blanc"
+    },
+    "editorial": {
+      "summary": "1786년 8월 8일, 산악인 자크 발마와 의사 미셸 가브리엘 파카르가 몽블랑 정상에 처음 올랐다. 오라스 베네딕트 드 소쉬르가 현상금을 걸며 추진한 등정이었다. 이날은 현대 등산의 출발점으로 여겨진다.",
+      "weather_context": "1786년 8월 8일, 서유럽 최고봉 몽블랑의 하늘 아래에서 두 사람이 처음 정상에 섰다.",
+      "significance": "서유럽 최고봉의 첫 등정으로, 알프스 탐험과 현대 등산의 시초로 기록된다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mont Blanc (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mont_Blanc"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "alps",
+      "1786",
+      "mont-blanc",
+      "mountaineering",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1786년 8월 8일, 서유럽 최고봉 몽블랑의 하늘 아래에 사람이 처음으로 올라섰다."
+  },
+  {
+    "id": "world-wilbur-lemans-1908",
+    "slug": "wilbur-lemans-1908",
+    "mmdd": "08-08",
+    "year": 1908,
+    "solar_year": 1908,
+    "display_date": "1908년 8월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "윌버 라이트, 르망 하늘에 오르다",
+    "one_liner": "1908년 8월 8일, 윌버 라이트가 프랑스 르망의 경마장에서 처음으로 공개 비행을 선보였습니다.",
+    "location": {
+      "name": "프랑스 르망 위노디에르 경마장",
+      "country": "프랑스",
+      "lat": 47.95,
+      "lng": 0.22
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.2,
+      "temp_min_c": 10.6,
+      "temp_max_c": 21.8,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1908_TMIN_2m.nc?var=tmin&latitude=47.9500&longitude=0.2200&time_start=1908-08-08T00:00:00Z&time_end=1908-08-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1908년 8월 8일, 윌버 라이트는 프랑스 르망 근처 위노디에르 경마장에서 라이트 플라이어를 조종해 공개 비행을 했다. 첫 비행은 1분 45초에 그쳤지만, 부드러운 선회를 선보이며 유럽 항공계의 의심을 씻었다. 이는 라이트 형제가 유럽에서 한 첫 공식 시연이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 르망 위노디에르 경마장 격자는 최저 10.6°C·최고 21.8°C, 강수량 0.3mm의 비 없음 날씨로 재분석됩니다. 1908년 8월 8일, 구름 조금 낀 르망의 하늘 아래에서 윌버 라이트의 비행기가 미끄러지듯 날았다.",
+      "significance": "라이트 형제의 유럽 첫 공개 비행으로, 유럽의 초기 항공 개발 경쟁에 불을 붙였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wright brothers (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "france",
+      "1908",
+      "wright-brothers",
+      "aviation",
+      "le-mans"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Wilbur_Wright_Le_Mans_1908.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Wilbur_Wright_Le_Mans_1908.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright_Le_Mans_1908.jpg",
+      "title": "File:Wilbur Wright Le Mans 1908.jpg",
+      "dateLabel": "1908년 6월 (확정)",
+      "credit": "Léon Bollée / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1908년 6월 르망 위노디에르에서 모습을 드러낸 윌버 라이트의 플라이어 — 공개 비행 직전",
+      "verified": true
+    },
+    "whyThisDaySky": "1908년 8월 8일, 르망의 하늘 아래에서 윌버 라이트가 유럽의 의심을 날개로 날려버렸다."
+  },
+  {
+    "id": "world-hawaii-wildfires-2023",
+    "slug": "hawaii-wildfires-2023",
+    "mmdd": "08-08",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 8월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마우이 산불 — 허리케인과 맞물린 불길",
+    "one_liner": "2023년 8월 8일, 하와이 마우이섬 라하이나에서 강풍을 탄 산불이 마을을 삼켜 102명 이상이 숨졌습니다.",
+    "location": {
+      "name": "미국 하와이주 마우이 라하이나",
+      "country": "미국",
+      "lat": 20.88,
+      "lng": -156.68
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 27.1,
+      "temp_min_c": 24.2,
+      "temp_max_c": 30.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 33.7,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.8800&longitude=-156.6800&start_date=2023-08-08&end_date=2023-08-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 8월 8일, 하와이 마우이섬 라하이나에서 센 바람을 타고 산불이 번졌다. 건조하고 강한 바람은 하와이 북쪽 고기압과 남쪽 허리케인 도라의 영향으로 만들어진 것으로 분석됐다. 라하이나는 대부분 불에 타 102명 이상이 숨지고 2명이 실종된 것으로 집계됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 하와이주 마우이 라하이나 격자는 흐림(WMO 3)에 최저 24.2°C·최고 30.7°C(일평균 27.1°C)였고, 강수량 0.0mm, 최대 풍속 33.7km/h였습니다. 2023년 8월 8일, 구름이 낀 무더운 마우이의 하늘 아래에서 강풍을 탄 불길이 라하이나를 덮쳤다.",
+      "significance": "하와이 역사상 최악의 산불 재난으로, 기후 변화와 해안가 화재 대비 논의를 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2023 Hawaii wildfires (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "2023",
+      "hawaii",
+      "wildfire",
+      "lahaina"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Os-lahaina-town-fire.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Os-lahaina-town-fire.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Os-lahaina-town-fire.jpg",
+      "title": "File:Os-lahaina-town-fire.jpg",
+      "dateLabel": "2023년 8월 9일",
+      "credit": "US Civil Air Patrol / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2023년 8월 라하이나 산불로 불탄 차량과 건물 잔해 — 8월 9일 항공 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2023년 8월 8일, 강풍이 몰아친 마우이의 하늘 아래에서 라하이나가 불길에 휩싸였다."
+  }
+]

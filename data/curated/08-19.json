@@ -1,0 +1,232 @@
+[
+  {
+    "id": "world-pan-european-picnic-1989",
+    "slug": "pan-european-picnic-1989",
+    "mmdd": "08-19",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 8월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "범유럽 피크닉 — 국경선에 열린 작은 문",
+    "one_liner": "1989년 8월 19일, 헝가리-오스트리아 국경의 솝론 근처에서 철의 장막에 작은 문이 열렸습니다.",
+    "location": {
+      "name": "헝가리 솝론",
+      "country": "헝가리",
+      "lat": 47.76,
+      "lng": 16.62
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 20.5,
+      "temp_min_c": 18.1,
+      "temp_max_c": 23.5,
+      "precip_mm": 6.4,
+      "wind_kmh_max": 14.5,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.7600&longitude=16.6200&start_date=1989-08-19&end_date=1989-08-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 8월 19일, 헝가리 서부 솝론 근처 오스트리아 국경에서 '범유럽 피크닉'이 열렸다. 국경 검문소를 상징적으로 개방한 이날 수백 명의 동독인들이 오스트리아로 넘어갔다. 이 사건은 베를린 장벽 붕괴로 가는 동유럽 탈출 물결의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 헝가리 솝론 격자는 비(WMO 61)에 최저 18.1°C·최고 23.5°C(일평균 20.5°C)였고, 강수량 6.4mm, 최대 풍속 14.5km/h였습니다. 1989년 8월 19일, 비가 내리는 헝가리-오스트리아 국경의 하늘 아래에서 철조망 문이 열렸다.",
+      "significance": "냉전의 철의 장막에 처음 큰 균열이 난 사건으로, 1989년 동유럽 혁명의 물꼬를 텄다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pan-European Picnic (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pan-European_Picnic"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "hungary",
+      "1989",
+      "pan-european-picnic",
+      "cold-war",
+      "border"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Paneur_grenz%C3%BCbergang_130609.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Paneur_grenz%C3%BCbergang_130609.JPG",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Paneur_grenz%C3%BCbergang_130609.JPG",
+      "title": "File:Paneur grenzübergang 130609.JPG",
+      "dateLabel": "2009년 6월 13일",
+      "credit": "Cuchulainn 17:15, 20. Jun. 2009 (CEST) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1989년 범유럽 피크닉이 열린 헝가리-오스트리아 국경 검문소 자리에 세운 기념비 — 2009년 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1989년 8월 19일, 비 내리는 헝가리 국경의 하늘 아래에서 철의 장막에 작은 문이 열렸다."
+  },
+  {
+    "id": "world-dieppe-raid-1942",
+    "slug": "dieppe-raid-1942",
+    "mmdd": "08-19",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 8월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "디에프 기습 — 해안을 덮친 새벽",
+    "one_liner": "1942년 8월 19일, 캐나다군 주도의 연합군이 프랑스 디에프항에 상륙했지만 큰 피해를 입고 물러났습니다.",
+    "location": {
+      "name": "프랑스 디에프",
+      "country": "프랑스",
+      "lat": 49.93,
+      "lng": 1.08
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.3,
+      "temp_min_c": 15.9,
+      "temp_max_c": 22.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.9300&longitude=1.0800&start_date=1942-08-19&end_date=1942-08-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 8월 19일, 캐나다 제2보병사단을 주축으로 한 연합군이 프랑스 디에프항에 기습 상륙했다. 작전명 '쥬빌리'는 해안 방어와 상륙 작전을 시험하려는 시도였지만, 상륙 부대는 큰 피해를 입고 철수했다. 이날의 교훈은 훗날 노르망디 상륙작전 계획에 반영됐다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 디에프 격자는 흐림(WMO 3)에 최저 15.9°C·최고 22.2°C(일평균 19.3°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다. 1942년 8월 19일, 흐린 하늘 아래 프랑스 디에프 해안으로 연합군 상륙정이 밀려들었다.",
+      "significance": "상륙 작전의 한계를 확인한 실패였지만, 노르망디 상륙작전을 준비한 값진 교훈으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dieppe Raid (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dieppe_Raid"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "france",
+      "1942",
+      "dieppe",
+      "canada",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/The_Dieppe_Raid%2C_19_August_1942_H22637.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Dieppe_Raid%2C_19_August_1942_H22637.jpg/1280px-The_Dieppe_Raid%2C_19_August_1942_H22637.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Dieppe_Raid,_19_August_1942_H22637.jpg",
+      "title": "File:The Dieppe Raid, 19 August 1942 H22637.jpg",
+      "dateLabel": "1942년 8월 19일",
+      "credit": "War Office official photographer, Wooldridge A W P (Sgt) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 8월 19일 디에프 기습 이후 부상한 캐나다군 병사를 옮기는 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 8월 19일 새벽, 흐린 디에프 해안의 하늘 아래에서 연합군의 상륙 작전이 시작됐다.",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽"
+  },
+  {
+    "id": "world-sputnik5-1960",
+    "slug": "sputnik5-1960",
+    "mmdd": "08-19",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 8월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스푸트니크 5호 — 벨카와 스트렐카, 궤도를 돌다",
+    "one_liner": "1960년 8월 19일, 소련이 개 두 마리를 태운 스푸트니크 5호를 발사해 궤도 비행 후 무사히 귀환시켰습니다.",
+    "location": {
+      "name": "소련 바이코누르 우주기지",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 27.9,
+      "temp_min_c": 20.3,
+      "temp_max_c": 34.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1960-08-19&end_date=1960-08-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 8월 19일, 소련은 개 두 마리 벨카와 스트렐카를 태운 스푸트니크 5호를 바이코누르에서 발사했다. 이 비행은 생명체를 궤도에 보내고 무사히 귀환시킨 첫 사례였다. 불과 8개월 뒤 첫 유인 우주비행 보스토크 1호가 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 바이코누르 우주기지 격자는 구름 조금(WMO 2)에 최저 20.3°C·최고 34.2°C(일평균 27.9°C)였고, 강수량 0.0mm, 최대 풍속 17.6km/h였습니다. 1960년 8월 19일, 구름 조금 낀 카자흐스탄 초원의 하늘로 스푸트니크 5호가 올라갔다.",
+      "significance": "유인 우주비행 직전의 핵심 시험으로, 생명체의 궤도 비행과 귀환이 가능함을 증명했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Korabl-Sputnik 2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Korabl-Sputnik_2"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ussr",
+      "1960",
+      "sputnik-5",
+      "belka-strelka",
+      "space"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/1960_CPA_2473.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/1960_CPA_2473.jpg/1280px-1960_CPA_2473.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1960_CPA_2473.jpg",
+      "title": "File:1960 CPA 2473.jpg",
+      "dateLabel": "1960년",
+      "credit": "Post of USSR / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "개 두 마리 벨카와 스트렐카를 그린 1960년 소련 기념 우표(재현 도판)",
+      "verified": true
+    },
+    "whyThisDaySky": "1960년 8월 19일, 카자흐스탄 초원의 하늘로 개 두 마리를 태운 스푸트니크 5호가 올라갔다."
+  }
+]

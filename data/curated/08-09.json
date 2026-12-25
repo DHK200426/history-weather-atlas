@@ -1,0 +1,222 @@
+[
+  {
+    "id": "world-nagasaki-1945",
+    "slug": "nagasaki-1945",
+    "mmdd": "08-09",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 8월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "나가사키 — 11시 2분, 두 번째 원자폭탄",
+    "one_liner": "1945년 8월 9일 오전 11시 2분, 미국 B-29 박스카가 나가사키에 원자폭탄 '팻 맨'을 투하했습니다.",
+    "location": {
+      "name": "일본 나가사키",
+      "country": "일본",
+      "lat": 32.77,
+      "lng": 129.86
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.6,
+      "temp_min_c": 26.0,
+      "temp_max_c": 29.1,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 13.5,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7700&longitude=129.8600&start_date=1945-08-09&end_date=1945-08-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 8월 9일 오전 11시 2분, 미국 B-29 폭격기 박스카가 나가사키 상공에서 플루토늄 원자폭탄 '팻 맨'을 떨어뜨렸다. 폭발은 나가사키의 계곡과 시가지를 파괴했고, 그해 말까지 6만~8만 명이 숨진 것으로 추정된다. 히로시마에 이은 두 번째 핵무기 실전 사용이었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 나가사키 격자는 이슬비(WMO 51)에 최저 26.0°C·최고 29.1°C(일평균 27.6°C)였고, 강수량 0.1mm, 최대 풍속 13.5km/h였습니다. 1945년 8월 9일 오전, 이슬비가 흩날리는 나가사키의 하늘에 원자폭탄이 떨어졌다.",
+      "significance": "두 번째이자 마지막 핵무기 실전 사용으로, 일본 항복과 냉전 핵 질서의 형성에 결정적 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Atomic bombings of Hiroshima and Nagasaki (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "japan",
+      "1945",
+      "nagasaki",
+      "atomic-bomb",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nagasakibomb.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Nagasakibomb.jpg/1280px-Nagasakibomb.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+      "title": "File:Nagasakibomb.jpg",
+      "dateLabel": "1945년 8월 9일",
+      "credit": "Charles Levy / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1945년 8월 9일 나가사키 상공의 원자폭탄 버섯구름 — 미군 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1945년 8월 9일 오전, 나가사키의 하늘 아래에 두 번째 원자폭탄이 터졌다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시 2분"
+  },
+  {
+    "id": "world-singapore-independence-1965",
+    "slug": "singapore-independence-1965",
+    "mmdd": "08-09",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 8월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "싱가포르 독립 — 8월의 선언",
+    "one_liner": "1965년 8월 9일, 싱가포르가 말레이시아에서 분리되어 독립국이 됐습니다.",
+    "location": {
+      "name": "싱가포르",
+      "country": "싱가포르",
+      "lat": 1.29,
+      "lng": 103.85
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 25.3,
+      "temp_min_c": 24.0,
+      "temp_max_c": 26.1,
+      "precip_mm": 11.1,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.2900&longitude=103.8500&start_date=1965-08-09&end_date=1965-08-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 8월 9일, 싱가포르가 말레이시아 연방에서 분리되어 독립을 선언했다. 인종 정책과 정치 갈등이 충돌한 결과였고, 리콴유 총리는 방송을 통해 눈물로 독립을 알렸다. 이후 싱가포르는 작은 도시국가에서 동남아의 경제 중심지로 성장했다.",
+      "weather_context": "ERA5 재분석에서 이날 싱가포르 격자는 비(WMO 61)에 최저 24.0°C·최고 26.1°C(일평균 25.3°C)였고, 강수량 11.1mm, 최대 풍속 10.7km/h였습니다. 1965년 8월 9일, 비가 내리는 적도 싱가포르의 하늘 아래에서 새 국가가 출범했다.",
+      "significance": "식민 도시국가에서 현대 국가로 가는 출발점으로, 동남아 냉전 질서와 도시국가 모델의 대표 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Singapore (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Singapore"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "singapore",
+      "1965",
+      "independence",
+      "malaysia",
+      "southeast-asia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1965년 8월 9일, 비 내리는 싱가포르의 하늘 아래에서 말레이시아와 결별한 새 국가가 출범했다."
+  },
+  {
+    "id": "world-savo-island-1942",
+    "slug": "savo-island-1942",
+    "mmdd": "08-09",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 8월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사보섬 해전 — 달 없는 밤의 기습",
+    "one_liner": "1942년 8월 9일, 일본 함대가 과달카날 앞 사보섬 해협에서 미·연합 함대를 야습해 큰 승리를 거뒀습니다.",
+    "location": {
+      "name": "솔로몬제도 사보섬 해협",
+      "country": "솔로몬 제도",
+      "lat": -9.13,
+      "lng": 159.82
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 23.7,
+      "temp_min_c": 22.5,
+      "temp_max_c": 25.4,
+      "precip_mm": 4.4,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.1300&longitude=159.8200&start_date=1942-08-09&end_date=1942-08-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 8월 8일 밤부터 9일 새벽까지, 일본 제국 해군의 순양함 부대가 과달카날 앞 사보섬 해협에서 연합군 순양함 부대를 기습했다. 연합군은 순양함 4척이 침몰하는 큰 손실을 입었다. 이 해전은 과달카날 전역 초기 일본의 야간 해전 우위를 보여줬다.",
+      "weather_context": "ERA5 재분석에서 이날 솔로몬제도 사보섬 해협 격자는 이슬비(WMO 53)에 최저 22.5°C·최고 25.4°C(일평균 23.7°C)였고, 강수량 4.4mm, 최대 풍속 16.6km/h였습니다. 1942년 8월 9일 새벽, 이슬비가 내리는 사보섬 해협의 어두운 바다에서 일본 순양함이 연합군 함대를 덮쳤다.",
+      "significance": "태평양 전쟁 초기 야간 해전의 대표적 패배로, 연합군의 해상 교통로 보호와 야간 훈련의 필요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Savo Island (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Savo_Island"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "pacific",
+      "1942",
+      "savo-island",
+      "naval",
+      "wwii"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Night_Operations_of_the_Battle_of_Savo_Island%2C_Japanese_painting%2C_1942.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Night_Operations_of_the_Battle_of_Savo_Island%2C_Japanese_painting%2C_1942.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Night_Operations_of_the_Battle_of_Savo_Island,_Japanese_painting,_1942.jpg",
+      "title": "File:Night Operations of the Battle of Savo Island, Japanese painting, 1942.jpg",
+      "dateLabel": "1942년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1942년 8월 9일 사보섬 야간 해전을 그린 일본군 전투화(재현 그림)",
+      "verified": true
+    },
+    "whyThisDaySky": "1942년 8월 9일 새벽, 어두운 사보섬 해협의 하늘 아래에서 일본 순양함이 연합군 함대를 기습했다.",
+    "time_of_day": "dawn"
+  }
+]

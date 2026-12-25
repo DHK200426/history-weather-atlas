@@ -1,0 +1,203 @@
+[
+  {
+    "id": "world-bosworth-1485",
+    "slug": "bosworth-1485",
+    "mmdd": "08-22",
+    "year": 1485,
+    "solar_year": 1485,
+    "display_date": "1485년 8월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "보즈워스 전투 — 장미전쟁의 마지막 하루",
+    "one_liner": "1485년 8월 22일, 헨리 튜더가 보즈워스에서 리처드 3세를 꺾고 튜더 왕조를 열었습니다.",
+    "location": {
+      "name": "잉글랜드 레스터셔 보즈워스",
+      "country": "잉글랜드 왕국",
+      "lat": 52.59,
+      "lng": -1.41
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "여름 벌판",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1485년 8월 22일 보즈워스의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Fought on 22 August 1485, the battle was won by an alliance of Lancastrians and disaffected Yorkists.",
+      "hanja_seal": "戰",
+      "source_name": "Wikipedia — Battle of Bosworth Field",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+    },
+    "editorial": {
+      "summary": "1485년 8월 22일, 랭커스터파의 헨리 튜더가 보즈워스 들판에서 요크 왕조의 리처드 3세와 맞붙었다. 리처드 3세는 전투에서 목숨을 잃었고, 헨리 튜더가 헨리 7세로 즉위하며 튜더 왕조가 시작됐다. 이 전투는 장미전쟁의 마지막 주요 전투로 꼽힌다.",
+      "weather_context": "1485년 8월 22일, 보즈워스 들판의 여름 하늘 아래에서 장미전쟁의 마지막 승부가 벌어졌다.",
+      "significance": "튜더 왕조의 출발점이자 잉글랜드 중세 왕권 경쟁의 종결로, 잉글랜드 역사의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Bosworth Field (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "england",
+      "1485",
+      "bosworth",
+      "wars-of-the-roses",
+      "tudor"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1485년 8월 22일, 보즈워스 들판의 여름 하늘 아래에서 장미전쟁의 마지막 승부가 갈렸다."
+  },
+  {
+    "id": "world-cook-possession-1770",
+    "slug": "cook-possession-1770",
+    "mmdd": "08-22",
+    "year": 1770,
+    "solar_year": 1770,
+    "display_date": "1770년 8월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쿡, 포제션섬에서 호주 동부를 선언하다",
+    "one_liner": "1770년 8월 22일, 제임스 쿡이 토러스해협의 포제션섬에 올라 호주 동부 해안을 영국 영토로 선언했습니다.",
+    "location": {
+      "name": "오스트레일리아 퀸즐랜드 포제션섬",
+      "country": "오스트레일리아",
+      "lat": -10.73,
+      "lng": 142.4
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "해질녘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1770년 8월 22일 포제션섬의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Notwithstanding I had in the Name of his Majesty taken posession of several places upon this coast I now once more hoisted English Coulers and in the Name of His Majesty King George the Third took posession of the whole Eastern Coast ... by the Name of New South Wales ... after which we fired three Volleys of small Arms",
+      "hanja_seal": "旗",
+      "source_name": "National Museum of Australia — Cook claims Australia",
+      "source_url": "https://www.nma.gov.au/defining-moments/resources/cook-claims-australia"
+    },
+    "editorial": {
+      "summary": "1770년 8월 22일, 제임스 쿡은 배 엔데버호를 타고 토러스해협의 포제션섬에 올라 호주 동부 해안 전체를 조지 3세의 이름으로 '뉴사우스웨일스'라 선언했다. 그는 해안 곳곳에서 연기가 오르는 것을 보고 사람들이 살고 있음을 알면서도 영국 영토를 선언했다. 이 선언은 18년 뒤 영국의 호주 식민지 건설의 근거가 됐다.",
+      "weather_context": "1770년 8월 22일 해질녘, 포제션섬의 하늘 아래에서 쿡이 영국 국기를 올리고 호주 동부 해안을 선언했다.",
+      "significance": "영국의 호주 대륙 식민화를 정당화한 선언으로, 원주민의 땅과 주권을 부정한 역사적 사건이 됐다.",
+      "sources": [
+        {
+          "title": "National Museum of Australia — Cook claims Australia",
+          "url": "https://www.nma.gov.au/defining-moments/resources/cook-claims-australia"
+        },
+        {
+          "title": "Wikipedia — James Cook (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/James_Cook"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "australia",
+      "1770",
+      "james-cook",
+      "possession-island",
+      "colonial"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1770년 8월 22일 해질녘, 포제션섬의 하늘 아래에서 쿡이 호주 동부 해안을 영국 영토로 선언했다.",
+    "time_of_day": "dusk",
+    "local_time_label": "해질녘"
+  },
+  {
+    "id": "world-x15-flight91-1963",
+    "slug": "x15-flight91-1963",
+    "mmdd": "08-22",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 8월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "X-15 91번 비행 — 우주 경계 107.96km",
+    "one_liner": "1963년 8월 22일, 조지프 워커가 X-15로 107.96km까지 올라가 우주비행사 기준을 넘었습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 에드워즈 공군기지",
+      "country": "미국",
+      "lat": 34.9,
+      "lng": -117.88
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 21.6,
+      "temp_min_c": 14.7,
+      "temp_max_c": 29.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 29.7,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=-117.8800&start_date=1963-08-22&end_date=1963-08-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1963년 8월 22일, 미 공군의 조지프 워커가 X-15 로켓 비행기 91번 비행으로 고도 107.96km에 올랐다. 이는 X-15 프로그램의 최고 고도이자 카르만 선(100km)을 넘은 두 번째 비행이었다. 워커는 같은 기체로 재사용 우주비행을 한 첫 사례가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 에드워즈 공군기지 격자는 맑음(WMO 0)에 최저 14.7°C·최고 29.0°C(일평균 21.6°C)였고, 강수량 0.0mm, 최대 풍속 29.7km/h였습니다. 1963년 8월 22일, 맑은 캘리포니아 사막의 하늘 위로 X-15가 107.96km까지 솟구쳤다.",
+      "significance": "우주 경계를 넘은 유인 로켓 비행으로, 우주왕복선으로 이어지는 재사용 우주선 기술을 시험했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — X-15 Flight 91 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/X-15_Flight_91"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "usa",
+      "1963",
+      "x-15",
+      "spaceplane",
+      "edwards"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1963년 8월 22일, 캘리포니아 사막의 맑은 하늘 위로 X-15가 우주 경계 107.96km까지 솟구쳤다."
+  }
+]

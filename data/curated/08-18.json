@@ -1,0 +1,223 @@
+[
+  {
+    "id": "kr-panmunjom-axe-1976",
+    "slug": "panmunjom-axe-1976",
+    "mmdd": "08-18",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 8월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "판문점 도끼 만행 — 미루나무 아래의 총성",
+    "one_liner": "1976년 8월 18일, 판문점 공동경비구역에서 북한군이 도끼를 휘둘러 미군 장교 2명을 살해했습니다.",
+    "location": {
+      "name": "판문점 공동경비구역",
+      "country": "대한민국·미군",
+      "lat": 37.956,
+      "lng": 126.677
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 24.9,
+      "temp_min_c": 21.5,
+      "temp_max_c": 29.2,
+      "precip_mm": 1.3,
+      "wind_kmh_max": 9.5,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9560&longitude=126.6770&start_date=1976-08-18&end_date=1976-08-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 8월 18일, 판문점 공동경비구역 안에서 미루나무 가지치기 작업을 감독하던 미군 장교 2명이 북한군의 도끼 공격으로 숨졌다. 북한군은 작업을 막으며 도끼를 휘둘렀고, 같은 구역에 있던 미군과 국군 병력도 위협받았다. 유엔군사령부는 사흘 뒤 '폴 버니언 작전'으로 해당 나무를 베어냈다.",
+      "weather_context": "ERA5 재분석에서 이날 판문점 공동경비구역 격자는 이슬비(WMO 51)에 최저 21.5°C·최고 29.2°C(일평균 24.9°C)였고, 강수량 1.3mm, 최대 풍속 9.5km/h였습니다. 1976년 8월 18일, 이슬비가 내리는 판문점의 하늘 아래 미루나무에서 도끼 공격이 벌어졌다.",
+      "significance": "한반도 휴전선의 긴장을 보여준 대표 사건으로, 판문점 공동경비구역의 경비 체계가 강화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 판문점 도끼 만행 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8C%90%EB%AC%B8%EC%A0%90_%EB%8F%84%EB%81%BC_%EB%A7%8C%ED%96%89_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "korea",
+      "1976",
+      "panmunjom",
+      "dmz",
+      "axe-incident"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/North_Korean_Axe_Murderers_at_DMZ_-_1976.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/North_Korean_Axe_Murderers_at_DMZ_-_1976.jpg/1280px-North_Korean_Axe_Murderers_at_DMZ_-_1976.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:North_Korean_Axe_Murderers_at_DMZ_-_1976.jpg",
+      "title": "File:North Korean Axe Murderers at DMZ - 1976.jpg",
+      "dateLabel": "1976년 8월 18일",
+      "credit": "Originally uploaded by DoubleBlue (Transferred by Grondemar ) / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1976년 8월 18일 판문점 미루나무 현장에서 벌어진 충돌 — 당시 신문에 실린 사진",
+      "verified": true
+    },
+    "whyThisDaySky": "1976년 8월 18일, 이슬비 내리는 판문점의 하늘 아래 미루나무에서 도끼 공격이 벌어졌다."
+  },
+  {
+    "id": "world-helium-discovery-1868",
+    "slug": "helium-discovery-1868",
+    "mmdd": "08-18",
+    "year": 1868,
+    "solar_year": 1868,
+    "display_date": "1868년 8월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "헬륨의 발견 — 개기일식 속 노란 선",
+    "one_liner": "1868년 8월 18일, 프랑스 천문학자 장센이 인도 구룬툰트의 개기일식에서 태양 스펙트럼의 노란 선을 새 원소로 기록했습니다.",
+    "location": {
+      "name": "인도 구룬툰트",
+      "country": "인도",
+      "lat": 16.31,
+      "lng": 80.44
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 28.4,
+      "temp_min_c": 25.7,
+      "temp_max_c": 31.2,
+      "precip_mm": 8.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1868_TMIN_2m.nc?var=tmin&latitude=16.3100&longitude=80.4400&time_start=1868-08-18T00:00:00Z&time_end=1868-08-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1868년 8월 18일, 프랑스 천문학자 피에르 장센은 인도 구룬툰트에서 개기일식을 관측하며 태양 홍염의 스펙트럼에서 587nm 부근의 노란 선을 발견했다. 이 선은 알려진 원소와 맞지 않았고, 영국의 노먼 로키어가 같은 선을 확인해 태양의 이름을 딴 '헬륨'이라 불렀다. 헬륨은 이후 지구에서도 확인됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 인도 구룬툰트 격자는 최저 25.7°C·최고 31.2°C, 강수량 8.4mm의 비 날씨로 재분석됩니다. 1868년 8월 18일, 인도 구룬툰트의 개기일식 하늘 아래에서 장센이 태양 스펙트럼의 노란 선을 포착했다.",
+      "significance": "태양에서 먼저 발견된 첫 원소로, 분광학과 천체물리학의 출발을 알린 발견이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pierre Janssen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Janssen"
+        },
+        {
+          "title": "American Physical Society — Discovery of Helium (1868)",
+          "url": "https://www.aps.org/apsnews/2014/08/discovery-of-helium-1868"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "india",
+      "1868",
+      "helium",
+      "solar-eclipse",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1868년 8월 18일, 인도 구룬툰트의 개기일식 하늘에서 태양 속 새 원소 헬륨의 노란 선이 포착됐다."
+  },
+  {
+    "id": "world-thessaloniki-fire-1917",
+    "slug": "thessaloniki-fire-1917",
+    "mmdd": "08-18",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 8월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "테살로니키 대화재 — 32시간의 불길",
+    "one_liner": "1917년 8월 18일, 그리스 테살로니키에서 큰불이 나 도시의 3분의 2가 파괴되고 7만여 명이 집을 잃었습니다.",
+    "location": {
+      "name": "그리스 테살로니키",
+      "country": "그리스",
+      "lat": 40.63,
+      "lng": 22.94
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 27.1,
+      "temp_min_c": 20.9,
+      "temp_max_c": 33.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=40.6300&longitude=22.9400&time_start=1917-08-18T00:00:00Z&time_end=1917-08-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 8월 18일, 그리스 테살로니키의 한 집 부엌에서 시작된 불이 도시 전체로 번졌다. 불은 32시간 동안 타올라 도시의 약 3분의 2를 파괴하고 7만여 명이 집을 잃게 했다. 당시 연합군이 주둔하던 항구 도시의 대규모 재난이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 그리스 테살로니키 격자는 최저 20.9°C·최고 33.2°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1917년 8월 18일, 33도를 넘는 무더위에 비도 없이 건조했던 테살로니키의 하늘 아래에서 불길이 번졌다.",
+      "significance": "도시 재건과 근대 도시 계획을 불러온 대화재로, 20세기 초 발칸 도시의 변혁을 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Thessaloniki Fire of 1917 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Thessaloniki_Fire_of_1917"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "greece",
+      "1917",
+      "thessaloniki",
+      "fire",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Thessaloniki_fire-center.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Thessaloniki_fire-center.png",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Thessaloniki_fire-center.png",
+      "title": "File:Thessaloniki fire-center.png",
+      "dateLabel": "1917년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1917년 대화재로 불타는 테살로니키 시내 — 당시 항공 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "1917년 8월 18일, 무더위에 건조했던 테살로니키의 하늘 아래에서 불길이 32시간 타올랐다."
+  }
+]

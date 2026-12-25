@@ -1,0 +1,223 @@
+[
+  {
+    "id": "world-beirut-explosion-2020",
+    "slug": "beirut-explosion-2020",
+    "mmdd": "08-04",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 8월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베이루트 항 폭발 — 여름 저녁의 버섯구름",
+    "one_liner": "2020년 8월 4일 저녁, 베이루트 항에 보관된 2,750톤의 질산암모늄이 폭발해 218명이 숨지고 도시가 크게 파괴됐습니다.",
+    "location": {
+      "name": "레바논 베이루트 항",
+      "country": "레바논",
+      "lat": 33.9,
+      "lng": 35.52
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 28.5,
+      "temp_min_c": 26.3,
+      "temp_max_c": 31.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.9,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.9000&longitude=35.5200&start_date=2020-08-04&end_date=2020-08-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 8월 4일 저녁, 레바논 베이루트 항 창고에 6년간 보관돼 있던 질산암모늄 약 2,750톤이 폭발했다. 최소 218명이 숨지고 7,000여 명이 다쳤으며, 항만과 시내 곳곳이 파괴됐다. 주변 창고에서 시작된 화재가 번진 뒤 큰 폭발이 일어난 것으로 조사됐다.",
+      "weather_context": "ERA5 재분석에서 이날 레바논 베이루트 항 격자는 맑음(WMO 0)에 최저 26.3°C·최고 31.6°C(일평균 28.5°C)였고, 강수량 0.0mm, 최대 풍속 17.9km/h였습니다. 2020년 8월 4일, 맑고 무더운 여름 저녁 하늘 아래 베이루트 항에서 거대한 폭발이 일어났다.",
+      "significance": "도시 전체를 뒤흔든 대형 산업 재난으로, 베이루트의 사회·경제 위기와 항만 관리 책임 논쟁을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2020 Beirut explosion (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2020_Beirut_explosion"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "lebanon",
+      "2020",
+      "beirut",
+      "explosion",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Port_of_Beirut_explosion_aftermath_4_August_2020.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Port_of_Beirut_explosion_aftermath_4_August_2020.jpg/1280px-Port_of_Beirut_explosion_aftermath_4_August_2020.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Port_of_Beirut_explosion_aftermath_4_August_2020.jpg",
+      "title": "File:Port of Beirut explosion aftermath 4 August 2020.jpg",
+      "dateLabel": "2020년 8월 4일",
+      "credit": "Anchal Vohra / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2020년 8월 4일 대폭발 직후의 베이루트 항 모습",
+      "verified": true
+    },
+    "whyThisDaySky": "2020년 8월 4일, 맑은 여름 저녁 하늘 아래 베이루트 항에서 거대한 폭발이 도시를 덮쳤다.",
+    "time_of_day": "dusk",
+    "local_time_label": "저녁 6시 무렵"
+  },
+  {
+    "id": "world-spokane-fire-1889",
+    "slug": "spokane-fire-1889",
+    "mmdd": "08-04",
+    "year": 1889,
+    "solar_year": 1889,
+    "display_date": "1889년 8월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스포캔 대화재 — 여름 저녁의 불길",
+    "one_liner": "1889년 8월 4일 저녁, 워싱턴주 스포캔 시내에 큰불이 나 상업 지구가 거의 재가 됐습니다.",
+    "location": {
+      "name": "미국 워싱턴주 스포캔",
+      "country": "미국",
+      "lat": 47.66,
+      "lng": -117.42
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 18.1,
+      "temp_min_c": 10.0,
+      "temp_max_c": 26.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 32.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 32.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1889_TMIN_2m.nc?var=tmin&latitude=47.6600&longitude=242.5800&time_start=1889-08-04T00:00:00Z&time_end=1889-08-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1889년 8월 4일 오후 6시 무렵, 워싱턴주 스포캔폴스(현 스포캔) 시내에서 큰불이 시작됐다. 마침 펌프장 고장으로 수압이 없었던 탓에 불길은 상업 지구를 빠르게 삼켰다. 화재로 시내 중심부가 대부분 파괴됐고, 도시는 이후 벽돌 건물로 재건됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴주 스포캔 격자는 최저 10.0°C·최고 26.1°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1889년 8월 4일, 구름 조금 낀 늦여름 저녁 하늘 아래 스포캔 시내가 불길에 휩싸였다.",
+      "significance": "스포캔을 벽돌 도시로 다시 세우게 한 대화재로, 미 서부 도시 재건의 한 장면이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Spokane Fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Spokane_Fire"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "usa",
+      "1889",
+      "spokane",
+      "fire",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Spokane-chronicle-great-fire-1889.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Spokane-chronicle-great-fire-1889.jpg/1280px-Spokane-chronicle-great-fire-1889.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Spokane-chronicle-great-fire-1889.jpg",
+      "title": "File:Spokane-chronicle-great-fire-1889.jpg",
+      "dateLabel": "1889년",
+      "credit": "Unknown author / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1889년 대화재 뒤 천막으로 차린 스포캔 데일리 크로니클 임시 사무소",
+      "verified": true
+    },
+    "whyThisDaySky": "1889년 8월 4일 늦여름 저녁, 스포캔의 하늘 아래에서 시내 중심부가 불길에 휩싸였다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 6시 무렵"
+  },
+  {
+    "id": "world-ariane3-first-launch-1984",
+    "slug": "ariane3-first-launch-1984",
+    "mmdd": "08-04",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 8월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아리안 3호 첫 발사 — 적도 위의 화염",
+    "one_liner": "1984년 8월 4일, 유럽 우주선 아리안 3호가 프랑스령 기아나 쿠루에서 첫 발사에 성공했습니다.",
+    "location": {
+      "name": "프랑스령 기아나 쿠루",
+      "country": "프랑스",
+      "lat": 5.24,
+      "lng": -52.77
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.3,
+      "temp_min_c": 23.0,
+      "temp_max_c": 28.3,
+      "precip_mm": 8.9,
+      "wind_kmh_max": 15.5,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.2400&longitude=-52.7700&start_date=1984-08-04&end_date=1984-08-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 8월 4일, 유럽 우주국이 개발한 아리안 3호 로켓이 프랑스령 기아나의 쿠루 우주센터에서 첫 발사에 성공했다. 아리안 3호는 두 위성을 함께 올릴 수 있게 설계된 유럽의 상업용 발사체로, 이날 첫 비행에서 통신위성 2기를 궤도에 올렸다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스령 기아나 쿠루 격자는 비(WMO 63)에 최저 23.0°C·최고 28.3°C(일평균 25.3°C)였고, 강수량 8.9mm, 최대 풍속 15.5km/h였습니다. 1984년 8월 4일, 비가 내리는 적도 하늘 아래 쿠루 우주센터에서 아리안 3호가 첫 불꽃을 뿜었다.",
+      "significance": "유럽 상업 발사체 시대를 연 로켓으로, 아리안 계열의 시장 경쟁력을 확립했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ariane 3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ariane_3"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "space",
+      "1984",
+      "ariane",
+      "kourou",
+      "europe"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1984년 8월 4일, 비 내리는 적도 하늘 아래 쿠루에서 아리안 3호가 첫 비행을 시작했다."
+  }
+]

@@ -1,0 +1,228 @@
+[
+  {
+    "id": "kr-typhoon-bolaven-2012",
+    "slug": "typhoon-bolaven-2012",
+    "mmdd": "08-28",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 8월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "태풍 볼라벤 — 바람이 더 무서웠던 태풍",
+    "one_liner": "2012년 8월 28일, 제15호 태풍 볼라벤이 한반도를 관통하며 완도에 초속 51.8m의 강풍을 몰고 왔습니다.",
+    "location": {
+      "name": "대한민국 전남 완도",
+      "country": "대한민국",
+      "lat": 34.31,
+      "lng": 126.75
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.9,
+      "temp_min_c": 24.4,
+      "temp_max_c": 27.1,
+      "precip_mm": 40.7,
+      "wind_kmh_max": 83.6,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.3100&longitude=126.7500&start_date=2012-08-28&end_date=2012-08-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 8월 28일, 제15호 태풍 볼라벤이 제주 서쪽을 지나 한반도를 관통했다. 완도에서는 순간 최대 풍속 초속 51.8m를 기록했고, 강풍으로 10명이 숨지고 전국 131만 가구가 정전됐다. 비보다 바람 피해가 컸던 태풍으로, 천연기념물 소나무들이 부러지기도 했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 전남 완도 격자는 폭우(WMO 65)에 최저 24.4°C·최고 27.1°C(일평균 25.9°C)였고, 강수량 40.7mm, 최대 풍속 83.6km/h였습니다. 2012년 8월 28일, 강풍과 폭우가 몰아치는 완도의 하늘 아래에서 태풍 볼라벤이 한반도를 가로질렀다.",
+      "significance": "초속 50m가 넘는 강풍을 몰고 온 태풍으로, 한반도 태풍 대비와 풍속 기준의 중요성을 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Typhoon Bolaven (2012) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Bolaven_(2012)"
+        },
+        {
+          "title": "연합뉴스 — 태풍 볼라벤, 비보다 강풍이 무서웠다 (2012-08-28)",
+          "url": "https://www.yna.co.kr/view/AKR20120828130351054"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "2012",
+      "typhoon-bolaven",
+      "typhoon",
+      "jeonnam"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bolaven_2012-08-28_0455Z_%28gallery%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bolaven_2012-08-28_0455Z_%28gallery%29.jpg/1280px-Bolaven_2012-08-28_0455Z_%28gallery%29.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bolaven_2012-08-28_0455Z_(gallery).jpg",
+      "title": "File:Bolaven 2012-08-28 0455Z (gallery).jpg",
+      "dateLabel": "2012년 8월 28일",
+      "credit": "NASA image courtesy Jeff Schmaltz, LANCE MODIS Rapid Response Team at NASA GSFC. Caption by Michon Scott. / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2012년 8월 28일 한반도를 지나는 태풍 볼라벤 — 기상위성 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2012년 8월 28일, 강풍이 몰아친 완도의 하늘 아래로 태풍 볼라벤이 한반도를 가로질렀다."
+  },
+  {
+    "id": "world-plainfield-tornado-1990",
+    "slug": "plainfield-tornado-1990",
+    "mmdd": "08-28",
+    "year": 1990,
+    "solar_year": 1990,
+    "display_date": "1990년 8월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "플레인필드 토네이도 — 8월의 F5",
+    "one_liner": "1990년 8월 28일 오후, 일리노이주 플레인필드를 강타한 F5급 토네이도로 29명이 숨졌습니다.",
+    "location": {
+      "name": "미국 일리노이주 플레인필드",
+      "country": "미국",
+      "lat": 41.62,
+      "lng": -88.2
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 27.2,
+      "temp_min_c": 22.2,
+      "temp_max_c": 31.7,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 19.8,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.6200&longitude=-88.2000&start_date=1990-08-28&end_date=1990-08-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1990년 8월 28일 오후, 일리노이주 플레인필드에 강력한 토네이도가 상륙했다. 이 토네이도는 29명이 숨지고 353명이 다쳤으며, 미국에서 8월에 공식 기록된 유일한 F5급 토네이도로 남았다. 시카고 지역을 강타한 유일한 F5 토네이도였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 플레인필드 격자는 이슬비(WMO 53)에 최저 22.2°C·최고 31.7°C(일평균 27.2°C)였고, 강수량 0.9mm, 최대 풍속 19.8km/h였습니다. 1990년 8월 28일, 이슬비가 흩날리는 일리노이의 하늘 아래에서 F5 토네이도가 플레인필드를 덮쳤다.",
+      "significance": "8월에 발생한 이례적인 F5 토네이도로, 중서부 토네이도 예보와 건물 안전 기준에 영향을 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1990 Plainfield tornado (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1990_Plainfield_tornado"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "usa",
+      "1990",
+      "plainfield",
+      "tornado",
+      "illinois"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Aug1990dmg2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Aug1990dmg2.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aug1990dmg2.jpg",
+      "title": "File:Aug1990dmg2.jpg",
+      "dateLabel": "1990년 8월 (확정)",
+      "credit": "NWS Chicago / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "1990년 8월 28일 F5 토네이도가 지나간 일리노이주 플레인필드의 잔해",
+      "verified": true
+    },
+    "whyThisDaySky": "1990년 8월 28일, 이슬비 흩날리는 일리노이의 하늘 아래에서 F5 토네이도가 플레인필드를 덮쳤다."
+  },
+  {
+    "id": "world-enceladus-discovery-1789",
+    "slug": "enceladus-discovery-1789",
+    "mmdd": "08-28",
+    "year": 1789,
+    "solar_year": 1789,
+    "display_date": "1789년 8월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엔켈라두스 발견 — 토성의 새 달",
+    "one_liner": "1789년 8월 28일 밤, 윌리엄 허셜이 40피트 망원경으로 토성의 위성 엔켈라두스를 처음 관측했습니다.",
+    "location": {
+      "name": "잉글랜드 슬라우",
+      "country": "영국",
+      "lat": 51.51,
+      "lng": -0.59
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "밤하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "1789년 8월 28일 슬라우의 기상 기록은 전하지 않음 (계측 수치 없음)",
+      "raw_text": "Enceladus was discovered on August 28, 1789, by William Herschel, during the first use of his new 1.2 m (47 in) 40-foot telescope, then the largest in the world, at Observatory House in Slough, England.",
+      "hanja_seal": "星",
+      "source_name": "Wikipedia — Enceladus",
+      "source_url": "https://en.wikipedia.org/wiki/Enceladus"
+    },
+    "editorial": {
+      "summary": "1789년 8월 28일 밤, 윌리엄 허셜은 잉글랜드 슬라우의 천문대에서 새로 만든 40피트 망원경으로 토성 곁의 작은 빛점을 발견했다. 이 위성은 훗날 그의 아들 존이 그리스 신화의 거인 이름을 따 '엔켈라두스'라 불렀다. 허셜은 같은 해 9월 미마스도 발견했다.",
+      "weather_context": "1789년 8월 28일 밤, 슬라우의 하늘 아래에서 허셜의 40피트 망원경이 토성 곁의 작은 점을 잡아냈다.",
+      "significance": "토성의 위성 체계를 밝힌 발견으로, 근대 행성 천문학과 망원경 기술의 성과를 보여준다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Enceladus (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Enceladus"
+        },
+        {
+          "title": "NASA — 235 Years Ago: Herschel Discovers Saturn's Moon Enceladus",
+          "url": "https://www.nasa.gov/history/235-years-ago-herschel-discovers-saturns-moon-enceladus/"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "britain",
+      "1789",
+      "enceladus",
+      "herschel",
+      "astronomy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1789년 8월 28일 밤, 슬라우의 하늘 아래에서 허셜이 토성의 새 위성 엔켈라두스를 처음 잡아냈다.",
+    "time_of_day": "night"
+  }
+]

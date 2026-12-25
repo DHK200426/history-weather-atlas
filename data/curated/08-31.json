@@ -1,0 +1,233 @@
+[
+  {
+    "id": "kr-typhoon-rusa-2002",
+    "slug": "typhoon-rusa-2002",
+    "mmdd": "08-31",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 8월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "태풍 루사 — 하루 870.5mm의 비",
+    "one_liner": "2002년 8월 31일, 태풍 루사가 한반도에 상륙해 강릉에 하루 870.5mm를 쏟아붓고 246명이 숨지거나 실종됐습니다.",
+    "location": {
+      "name": "대한민국 전남 고흥",
+      "country": "대한민국",
+      "lat": 34.6,
+      "lng": 127.28
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 24.2,
+      "temp_min_c": 23.6,
+      "temp_max_c": 24.8,
+      "precip_mm": 167.5,
+      "wind_kmh_max": 54.4,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6000&longitude=127.2800&start_date=2002-08-31&end_date=2002-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 8월 31일, 태풍 루사가 전남 고흥 부근에 상륙해 한반도를 가로질렀다. 강릉에서는 하루 강수량 870.5mm를 기록해 대한민국 일강수량 최고 기록이 됐다. 이 태풍으로 사망·실종 246명과 5조 원이 넘는 재산 피해가 났다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 전남 고흥 격자는 폭우(WMO 65)에 최저 23.6°C·최고 24.8°C(일평균 24.2°C)였고, 강수량 167.5mm, 최대 풍속 54.4km/h였습니다. 2002년 8월 31일, 폭우가 쏟아지는 고흥의 하늘 아래로 태풍 루사가 상륙했다.",
+      "significance": "한국 기상 관측 사상 최고의 일강수량을 남긴 태풍으로, 집중호우 대응과 재난 예보 체계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 태풍 루사 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%92%8D_%EB%A3%A8%EC%82%AC"
+        },
+        {
+          "title": "Wikipedia — Typhoon Rusa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Typhoon_Rusa"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "korea",
+      "2002",
+      "typhoon-rusa",
+      "typhoon",
+      "gangneung"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Rusa_2002-08-31_0505Z.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Rusa_2002-08-31_0505Z.jpg/1280px-Rusa_2002-08-31_0505Z.jpg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rusa_2002-08-31_0505Z.jpg",
+      "title": "File:Rusa 2002-08-31 0505Z.jpg",
+      "dateLabel": "2002년 8월 31일",
+      "credit": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC / Wikimedia Commons",
+      "license": "Public Domain",
+      "captionKo": "2002년 8월 31일 한반도에 상륙한 태풍 루사 — 기상위성 촬영",
+      "verified": true
+    },
+    "whyThisDaySky": "2002년 8월 31일, 폭우가 쏟아지는 고흥의 하늘 아래로 태풍 루사가 상륙해 하루 870.5mm의 비를 남겼다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 5시 무렵"
+  },
+  {
+    "id": "world-solidarity-gdansk-1980",
+    "slug": "solidarity-gdansk-1980",
+    "mmdd": "08-31",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 8월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그단스크 협정 — 연대의 출발점",
+    "one_liner": "1980년 8월 31일, 폴란드 그단스크 조선소에서 정부와 파업위원회가 협정을 맺어 자유 노조 '연대'의 길을 열었습니다.",
+    "location": {
+      "name": "폴란드 그단스크 조선소",
+      "country": "폴란드",
+      "lat": 54.4,
+      "lng": 18.67
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 16.0,
+      "temp_min_c": 13.7,
+      "temp_max_c": 19.2,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 17.1,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.4000&longitude=18.6700&start_date=1980-08-31&end_date=1980-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 8월 31일, 폴란드 그단스크의 레닌 조선소에서 정부 대표와 연합파업위원회가 그단스크 협정에 서명했다. 협정은 자유 노조 결성 권리를 인정했고, 이는 9월 독립자치노동조합 '연대'(솔리다르노시치)의 창설로 이어졌다. 1980년 여름 파업 물결의 절정이었다.",
+      "weather_context": "ERA5 재분석에서 이날 폴란드 그단스크 조선소 격자는 이슬비(WMO 55)에 최저 13.7°C·최고 19.2°C(일평균 16.0°C)였고, 강수량 2.2mm, 최대 풍속 17.1km/h였습니다. 1980년 8월 31일, 이슬비가 흩날리는 그단스크의 하늘 아래에서 정부와 노동자 대표가 서명했다.",
+      "significance": "동유럽 공산권에서 처음 자유 노조가 인정된 날로, 폴란드 민주화와 냉전 종식의 물꼬를 텄다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solidarity (Polish trade union) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solidarity_(Polish_trade_union)"
+        },
+        {
+          "title": "Instytut Pamięci Narodowej — 31 August 1980: the birth of Solidarity",
+          "url": "https://eng.ipn.gov.pl/en/news/4490,31-August-1980-the-birth-of-quotSolidarityquot.html"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "poland",
+      "1980",
+      "solidarity",
+      "gdansk",
+      "cold-war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "whyThisDaySky": "1980년 8월 31일, 이슬비 내리는 그단스크의 하늘 아래에서 자유 노조 '연대'의 길이 열렸다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 4시 40분"
+  },
+  {
+    "id": "world-malaya-independence-1957",
+    "slug": "malaya-independence-1957",
+    "mmdd": "08-31",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 8월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "말라야 독립 — 메르데카, 자유의 함성",
+    "one_liner": "1957년 8월 31일, 말라야 연방이 영국에서 독립해 동남아의 새 국가가 됐습니다.",
+    "location": {
+      "name": "말라야 쿠알라룸푸르",
+      "country": "말라야 연방",
+      "lat": 3.139,
+      "lng": 101.687
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 25.3,
+      "temp_min_c": 22.4,
+      "temp_max_c": 28.4,
+      "precip_mm": 4.1,
+      "wind_kmh_max": 8.4,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=3.1390&longitude=101.6870&start_date=1957-08-31&end_date=1957-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 8월 31일, 말라야 연방이 영국 식민 통치에서 독립했다. 쿠알라룸푸르의 메르데카 경기장에서 자정 무렵 영국 국기가 내려가고 새 국가의 국기가 게양됐다. 초대 총리 툰쿠 압둘 라만이 '메르데카(독립)'를 세 번 외친 순간은 말레이시아 국가 형성의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 말라야 쿠알라룸푸르 격자는 비(WMO 61)에 최저 22.4°C·최고 28.4°C(일평균 25.3°C)였고, 강수량 4.1mm, 최대 풍속 8.4km/h였습니다. 1957년 8월 31일, 비가 흩날리는 쿠알라룸푸르의 밤하늘 아래에서 말라야의 새 국기가 올라갔다.",
+      "significance": "영국 식민지 동남아의 독립을 대표하는 날로, 훗날 말레이시아 연방의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Federation of Malaya (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "malaysia",
+      "1957",
+      "malaya",
+      "independence",
+      "merdeka"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-25",
+    "archivalPhoto": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pemasyhuran_Kemerdekaan_Malaya_1957.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Pemasyhuran_Kemerdekaan_Malaya_1957.jpeg/1280px-Pemasyhuran_Kemerdekaan_Malaya_1957.jpeg",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pemasyhuran_Kemerdekaan_Malaya_1957.jpeg",
+      "title": "File:Pemasyhuran Kemerdekaan Malaya 1957.jpeg",
+      "dateLabel": "1957년",
+      "credit": "Orhanghazi / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "captionKo": "1957년 말라야 독립 선언 문서 — 자위(Jawi) 문자로 적힌 독립 선언문",
+      "verified": true
+    },
+    "whyThisDaySky": "1957년 8월 31일, 쿠알라룸푸르의 밤하늘 아래에서 말라야의 새 국기가 올라갔다.",
+    "time_of_day": "night",
+    "local_time_label": "자정 무렵"
+  }
+]
