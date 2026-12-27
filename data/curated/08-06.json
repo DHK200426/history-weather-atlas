@@ -208,5 +208,138 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1962년 8월 6일, 이슬비 내리는 킹스턴의 하늘 아래에서 자메이카의 새 국기가 올라갔다."
+  },
+  {
+    "id": "world-voting-rights-act-1965",
+    "slug": "voting-rights-act-1965",
+    "mmdd": "08-06",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 8월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "투표권법 서명",
+    "one_liner": "1965년 8월 6일, 흑인 투표권 침해를 연방 차원에서 금지해 시민권 운동의 정점이 됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 백악관",
+      "country": "미국",
+      "lat": 38.8977,
+      "lng": -77.0365
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.5,
+      "temp_min_c": 20.4,
+      "temp_max_c": 31.6,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 10.5,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1965-08-06&end_date=1965-08-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 8월 6일, 미국 워싱턴 D.C. 백악관에서 '투표권법 서명'의 장면이 펼쳐졌습니다. 흑인 투표권 침해를 연방 차원에서 금지해 시민권 운동의 정점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 백악관 격자는 이슬비(WMO 51)에 최저 20.4°C·최고 31.6°C(일평균 25.5°C)였고, 강수량 0.5mm, 최대 풍속 10.5km/h였습니다.",
+      "significance": "흑인 투표권 침해를 연방 차원에서 금지해 시민권 운동의 정점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1965년 선거권법 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1965%EB%85%84_%EC%84%A0%EA%B1%B0%EA%B6%8C%EB%B2%95"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1965",
+      "voting",
+      "rights",
+      "act"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1965년 8월 6일, 미국 워싱턴 D.C. 백악관의 하늘은 ERA5 재분석 최저 20.4°C·최고 31.6°C의 이슬비 날씨였다. 그 하늘 아래 '투표권법 서명'의 장면이 남았다."
+  },
+  {
+    "id": "world-www-public-1991",
+    "slug": "www-public-1991",
+    "mmdd": "08-06",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 8월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "월드와이드웹 대중 공개",
+    "one_liner": "1991년 8월 6일, CERN이 웹을 세상에 공개해 인터넷 대중화의 물꼬가 트였다.",
+    "location": {
+      "name": "스위스 제네바 CERN",
+      "country": "스위스",
+      "lat": 46.233,
+      "lng": 6.055
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.9,
+      "temp_min_c": 15.2,
+      "temp_max_c": 28.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.6,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2330&longitude=6.0550&start_date=1991-08-06&end_date=1991-08-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 8월 6일, 스위스 제네바 CERN에서 '월드와이드웹 대중 공개'의 장면이 펼쳐졌습니다. CERN이 웹을 세상에 공개해 인터넷 대중화의 물꼬가 트였다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 CERN 격자는 흐림(WMO 3)에 최저 15.2°C·최고 28.6°C(일평균 22.9°C)였고, 강수량 0.0mm, 최대 풍속 9.6km/h였습니다.",
+      "significance": "CERN이 웹을 세상에 공개해 인터넷 대중화의 물꼬가 트였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 월드 와이드 웹의 역사 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C_%EC%99%80%EC%9D%B4%EB%93%9C_%EC%9B%B9%EC%9D%98_%EC%97%AD%EC%82%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1991",
+      "www",
+      "public"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1991년 8월 6일, 스위스 제네바 CERN의 하늘은 ERA5 재분석 최저 15.2°C·최고 28.6°C의 흐림 날씨였다. 그 하늘 아래 '월드와이드웹 대중 공개'의 장면이 남았다."
   }
 ]

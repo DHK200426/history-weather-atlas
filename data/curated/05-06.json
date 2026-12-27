@@ -228,5 +228,72 @@
       "verified": true
     },
     "whyThisDaySky": "1942년 5월 6일, 마닐라만의 섬 하늘 아래에서 코레히도르 수비대가 무기를 내려놓았다."
+  },
+  {
+    "id": "world-bannister-four-minute-mile-1954",
+    "slug": "bannister-four-minute-mile-1954",
+    "mmdd": "05-06",
+    "year": 1954,
+    "solar_year": 1954,
+    "display_date": "1954년 5월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "배니스터 4분 1마일 돌파",
+    "one_liner": "1954년 5월 6일, 옥스퍼드 트랙에서 인간이 처음으로 1마일을 4분 안에 뛰었다.",
+    "location": {
+      "name": "영국 옥스퍼드 이플리 로드 트랙",
+      "country": "영국",
+      "lat": 51.745,
+      "lng": -1.24
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 8.7,
+      "temp_min_c": 5.2,
+      "temp_max_c": 12.4,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 37.5,
+      "station_distance_km": 6.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.7450&longitude=-1.2400&start_date=1954-05-06&end_date=1954-05-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1954년 5월 6일, 영국 옥스퍼드 이플리 로드 트랙에서 '배니스터 4분 1마일 돌파'의 장면이 펼쳐졌습니다. 옥스퍼드 트랙에서 인간이 처음으로 1마일을 4분 안에 뛰었다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 옥스퍼드 이플리 로드 트랙 격자는 이슬비(WMO 51)에 최저 5.2°C·최고 12.4°C(일평균 8.7°C)였고, 강수량 0.4mm, 최대 풍속 37.5km/h였습니다.",
+      "significance": "옥스퍼드 트랙에서 인간이 처음으로 1마일을 4분 안에 뛰었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Roger Bannister (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1954",
+      "bannister",
+      "four",
+      "minute"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1954년 5월 6일, 영국 옥스퍼드 이플리 로드 트랙의 하늘은 ERA5 재분석 최저 5.2°C·최고 12.4°C의 이슬비 날씨였다. 그 하늘 아래 '배니스터 4분 1마일 돌파'의 장면이 남았다."
   }
 ]

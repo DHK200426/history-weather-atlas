@@ -132,5 +132,72 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "whyThisDaySky": "1979년 3월 5일, 보이저 1호가 목성 곁을 처음 스쳐 지나갔다. 구름 낀 캘리포니아의 봄날, 관제실이 목성의 고리와 화산을 받아 들였다."
+  },
+  {
+    "id": "world-iron-curtain-speech-1946",
+    "slug": "iron-curtain-speech-1946",
+    "mmdd": "03-05",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 3월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "처칠의 철의 장막 연설",
+    "one_liner": "1946년 3월 5일, 소련의 팽창을 경고하며 냉전의 언어와 구도를 사실상 선포했다.",
+    "location": {
+      "name": "미국 미주리 풀턴 웨스트민스터 칼리지",
+      "country": "미국",
+      "lat": 38.847,
+      "lng": -91.948
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 15.3,
+      "temp_min_c": 12.0,
+      "temp_max_c": 19.2,
+      "precip_mm": 18.2,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8470&longitude=-91.9480&start_date=1946-03-05&end_date=1946-03-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 3월 5일, 미국 미주리 풀턴 웨스트민스터 칼리지에서 '처칠의 철의 장막 연설'의 장면이 펼쳐졌습니다. 소련의 팽창을 경고하며 냉전의 언어와 구도를 사실상 선포했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미주리 풀턴 웨스트민스터 칼리지 격자는 비(WMO 63)에 최저 12.0°C·최고 19.2°C(일평균 15.3°C)였고, 강수량 18.2mm, 최대 풍속 20.9km/h였습니다.",
+      "significance": "소련의 팽창을 경고하며 냉전의 언어와 구도를 사실상 선포했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 철의 장막 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B2%A0%EC%9D%98_%EC%9E%A5%EB%A7%89"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1946",
+      "iron",
+      "curtain",
+      "speech"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1946년 3월 5일, 미국 미주리 풀턴 웨스트민스터 칼리지의 하늘은 ERA5 재분석 최저 12.0°C·최고 19.2°C의 비 날씨였다. 그 하늘 아래 '처칠의 철의 장막 연설'의 장면이 남았다."
   }
 ]

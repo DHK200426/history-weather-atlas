@@ -139,5 +139,72 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1991년 8월 21일, 이슬비 내리는 리가의 하늘 아래에서 라트비아가 독립 회복을 선언했다."
+  },
+  {
+    "id": "world-prague-spring-ended-1968",
+    "slug": "prague-spring-ended-1968",
+    "mmdd": "08-21",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 8월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프라하의 봄 종식",
+    "one_liner": "1968년 8월 21일, 바르샤바 조약군이 체코슬로바키아를 침공해 개혁이 좌절됐다.",
+    "location": {
+      "name": "체코슬로바키아 프라하",
+      "country": "체코슬로바키아",
+      "lat": 50.0755,
+      "lng": 14.4378
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 14.9,
+      "temp_min_c": 11.5,
+      "temp_max_c": 18.2,
+      "precip_mm": 1.7,
+      "wind_kmh_max": 6.6,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0755&longitude=14.4378&start_date=1968-08-21&end_date=1968-08-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 8월 21일, 체코슬로바키아 프라하에서 '프라하의 봄 종식'의 장면이 펼쳐졌습니다. 바르샤바 조약군이 체코슬로바키아를 침공해 개혁이 좌절됐다.",
+      "weather_context": "ERA5 재분석에서 이날 체코슬로바키아 프라하 격자는 이슬비(WMO 55)에 최저 11.5°C·최고 18.2°C(일평균 14.9°C)였고, 강수량 1.7mm, 최대 풍속 6.6km/h였습니다.",
+      "significance": "바르샤바 조약군이 체코슬로바키아를 침공해 개혁이 좌절됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 프라하의 봄 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%9D%BC%ED%95%98%EC%9D%98_%EB%B4%84"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1968",
+      "prague",
+      "spring",
+      "ended"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1968년 8월 21일, 체코슬로바키아 프라하의 하늘은 ERA5 재분석 최저 11.5°C·최고 18.2°C의 이슬비 날씨였다. 그 하늘 아래 '프라하의 봄 종식'의 장면이 남았다."
   }
 ]

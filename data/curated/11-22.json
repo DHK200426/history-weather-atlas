@@ -215,5 +215,71 @@
       "verified": true
     },
     "whyThisDaySky": "1869년 11월 22일, 덤바턴 조선소의 하늘 아래에서 커티 사크호가 물에 내려졌다."
+  },
+  {
+    "id": "world-kennedy-assassination-1963",
+    "slug": "kennedy-assassination-1963",
+    "mmdd": "11-22",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 11월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존 F. 케네디 암살",
+    "one_liner": "1963년 11월 22일, 미국 대통령이 공개 행사에서 피살되며 1960년대 미국의 풍경이 바뀌었다.",
+    "location": {
+      "name": "미국 텍사스 댈러스 딜리 플라자",
+      "country": "미국",
+      "lat": 32.7789,
+      "lng": -96.8083
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 16.9,
+      "temp_min_c": 9.4,
+      "temp_max_c": 21.1,
+      "precip_mm": 9.1,
+      "wind_kmh_max": 29.7,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7789&longitude=-96.8083&start_date=1963-11-22&end_date=1963-11-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1963년 11월 22일, 미국 텍사스 댈러스 딜리 플라자에서 '존 F. 케네디 암살'의 장면이 펼쳐졌습니다. 미국 대통령이 공개 행사에서 피살되며 1960년대 미국의 풍경이 바뀌었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스 댈러스 딜리 플라자 격자는 비(WMO 63)에 최저 9.4°C·최고 21.1°C(일평균 16.9°C)였고, 강수량 9.1mm, 최대 풍속 29.7km/h였습니다.",
+      "significance": "미국 대통령이 공개 행사에서 피살되며 1960년대 미국의 풍경이 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 존 F. 케네디 암살 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A1%B4_F._%EC%BC%80%EB%84%A4%EB%94%94_%EC%95%94%EC%82%B4_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1963",
+      "kennedy",
+      "assassination"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1963년 11월 22일, 미국 텍사스 댈러스 딜리 플라자의 하늘은 ERA5 재분석 최저 9.4°C·최고 21.1°C의 비 날씨였다. 그 하늘 아래 '존 F. 케네디 암살'의 장면이 남았다."
   }
 ]

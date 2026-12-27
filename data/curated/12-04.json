@@ -150,5 +150,71 @@
       "verified": true
     },
     "whyThisDaySky": "1872년 12월 4일, 아조레스와 포르투갈 사이 잔잔한 대서양에 돛을 반쯤 올린 채 홀로 떠다니던 메리 셀레스트호가 발견됐다."
+  },
+  {
+    "id": "kr-gapsin-coup-1884",
+    "slug": "gapsin-coup-1884",
+    "mmdd": "12-04",
+    "year": 1884,
+    "solar_year": 1884,
+    "display_date": "1884년 12월 4일 (음력 10월 17일)",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 음력 1884년 10월 17일이며, 이를 양력(그레고리력) 1884년 12월 4일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "갑신정변",
+    "one_liner": "1884년 12월 4일 (음력 10월 17일), 김옥균 등 급진 개화파가 우정총국 개국 축하연에서 정변을 일으켰다.",
+    "location": {
+      "name": "조선 한양 우정총국",
+      "country": "조선",
+      "lat": 37.571,
+      "lng": 126.985
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -1.7,
+      "temp_min_c": -4.2,
+      "temp_max_c": 0.8,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1884_TMIN_2m.nc?var=tmin&latitude=37.5710&longitude=126.9850&time_start=1884-12-04T00:00:00Z&time_end=1884-12-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1884년 12월 4일 (음력 10월 17일), 조선 한양 우정총국에서 '갑신정변'의 장면이 펼쳐졌습니다. 김옥균 등 급진 개화파가 우정총국 개국 축하연에서 정변을 일으켰다. 원기록은 음력 1884년 10월 17일이며, 이를 양력(그레고리력) 1884년 12월 4일로 환산했습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 한양 우정총국 격자는 최저 -4.2°C·최고 0.8°C, 강수량 0.4mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "significance": "김옥균 등 급진 개화파가 우정총국 개국 축하연에서 정변을 일으켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 갑신정변 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B0%91%EC%8B%A0%EC%A0%95%EB%B3%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "kr",
+      "overcast",
+      "1884",
+      "gapsin",
+      "coup"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1884년 12월 4일 (음력 10월 17일), 조선 한양 우정총국의 하늘은 20CRv3 재분석 최저 -4.2°C·최고 0.8°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '갑신정변'의 장면이 남았다."
   }
 ]

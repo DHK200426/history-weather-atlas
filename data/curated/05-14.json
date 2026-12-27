@@ -227,5 +227,71 @@
     },
     "whyThisDaySky": "1940년 5월 14일, 로테르담의 하늘이 폭격과 검은 연기로 덮이며 네덜란드의 항복이 이어졌다.",
     "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-warsaw-pact-1955",
+    "slug": "warsaw-pact-1955",
+    "mmdd": "05-14",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 5월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바르샤바 조약",
+    "one_liner": "1955년 5월 14일, 동유럽 군사동맹이 창설돼 유럽이 양대 진영으로 갈렸다.",
+    "location": {
+      "name": "폴란드 바르샤바",
+      "country": "폴란드",
+      "lat": 52.2297,
+      "lng": 21.0122
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.1,
+      "temp_min_c": 9.0,
+      "temp_max_c": 22.1,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 21.4,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.2297&longitude=21.0122&start_date=1955-05-14&end_date=1955-05-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 5월 14일, 폴란드 바르샤바에서 '바르샤바 조약'의 장면이 펼쳐졌습니다. 동유럽 군사동맹이 창설돼 유럽이 양대 진영으로 갈렸다.",
+      "weather_context": "ERA5 재분석에서 이날 폴란드 바르샤바 격자는 이슬비(WMO 51)에 최저 9.0°C·최고 22.1°C(일평균 16.1°C)였고, 강수량 0.2mm, 최대 풍속 21.4km/h였습니다.",
+      "significance": "동유럽 군사동맹이 창설돼 유럽이 양대 진영으로 갈렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 바르샤바 조약 기구 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B4%EC%83%A4%EB%B0%94_%EC%A1%B0%EC%95%BD_%EA%B8%B0%EA%B5%AC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1955",
+      "warsaw",
+      "pact"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1955년 5월 14일, 폴란드 바르샤바의 하늘은 ERA5 재분석 최저 9.0°C·최고 22.1°C의 이슬비 날씨였다. 그 하늘 아래 '바르샤바 조약'의 장면이 남았다."
   }
 ]

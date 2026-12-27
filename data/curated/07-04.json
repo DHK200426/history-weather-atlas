@@ -151,5 +151,209 @@
     },
     "whyThisDaySky": "1997년 7월 4일, NASA 제트추진연구소의 하늘 아래에서 화성 로버의 첫 신호가 울렸다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-us-declaration-independence-1776",
+    "slug": "us-declaration-independence-1776",
+    "mmdd": "07-04",
+    "year": 1776,
+    "solar_year": 1776,
+    "display_date": "1776년 7월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국 독립선언서 채택",
+    "one_liner": "1776년 7월 4일, 모든 인간은 평등하게 태어났다는 선언이 근대 민주주의의 상징이 됐다.",
+    "location": {
+      "name": "미국 펜실베이니아 필라델피아 독립기념관",
+      "country": "미국",
+      "lat": 39.9489,
+      "lng": -75.15
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "partly-cloudy",
+      "label": "맑다가 구름 늘어남",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "토머스 제퍼슨 기상일지 인용 (화씨 관측 기록, 계측값은 원문 표기 그대로)",
+      "raw_text": "6 a.m.: 68 degrees; 9 a.m.: 72.25 degrees; 1 p.m.: 76 degrees; 9 p.m.: 73.5 degrees (Thomas Jefferson weather record, Philadelphia, July 4, 1776; clear dawn, clouds increasing by afternoon).",
+      "hanja_seal": null,
+      "source_name": "토머스 제퍼슨 기상일지 — 필라델피아 (1776년 7월 4일)",
+      "source_url": "https://www.capitalweather.com/july-4-weather-1776/"
+    },
+    "editorial": {
+      "summary": "1776년 7월 4일, 미국 펜실베이니아 필라델피아 독립기념관에서 '미국 독립선언서 채택'의 장면이 펼쳐졌습니다. 모든 인간은 평등하게 태어났다는 선언이 근대 민주주의의 상징이 됐다.",
+      "weather_context": "토머스 제퍼슨의 기상일지에 따르면 1776년 7월 4일 필라델피아는 아침 6시 화씨 68도의 맑은 하늘로 시작해 낮 1시 화씨 76도까지 오르는 온화한 여름날이었고, 오후에는 구름이 늘었습니다. 그날 대륙회의가 독립선언서를 채택했습니다.",
+      "significance": "모든 인간은 평등하게 태어났다는 선언이 근대 민주주의의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "토머스 제퍼슨 기상일지 — 필라델피아 (1776년 7월 4일)",
+          "url": "https://www.capitalweather.com/july-4-weather-1776/"
+        },
+        {
+          "title": "Wikipedia — 미국 독립선언 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EA%B5%AD_%EB%8F%85%EB%A6%BD%EC%84%A0%EC%96%B8"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1776",
+      "us",
+      "declaration",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1776년 7월 4일, 필라델피아는 아침 맑은 하늘로 시작해 온화한 여름날이었다. 그 하늘 아래 대륙회의가 독립선언서를 채택했다."
+  },
+  {
+    "id": "kr-july-4-joint-statement-1972",
+    "slug": "july-4-joint-statement-1972",
+    "mmdd": "07-04",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 7월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "7·4 남북공동성명",
+    "one_liner": "1972년 7월 4일, 남북 당국이 국토 분단 이후 처음으로 통일 원칙에 합의해 발표했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 22.9,
+      "temp_min_c": 21.2,
+      "temp_max_c": 25.3,
+      "precip_mm": 6.7,
+      "wind_kmh_max": 21.1,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1972-07-04&end_date=1972-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 7월 4일, 대한민국 서울에서 '7·4 남북공동성명'의 장면이 펼쳐졌습니다. 남북 당국이 국토 분단 이후 처음으로 통일 원칙에 합의해 발표했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 55)에 최저 21.2°C·최고 25.3°C(일평균 22.9°C)였고, 강수량 6.7mm, 최대 풍속 21.1km/h였습니다.",
+      "significance": "남북 당국이 국토 분단 이후 처음으로 통일 원칙에 합의해 발표했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 7·4 남북 공동 성명 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/7%C2%B74_%EB%82%A8%EB%B6%81_%EA%B3%B5%EB%8F%99_%EC%84%B1%EB%AA%85"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "kr",
+      "drizzle",
+      "1972",
+      "july",
+      "4",
+      "joint"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1972년 7월 4일, 대한민국 서울의 하늘은 ERA5 재분석 최저 21.2°C·최고 25.3°C의 이슬비 날씨였다. 그 하늘 아래 '7·4 남북공동성명'의 장면이 남았다."
+  },
+  {
+    "id": "world-higgs-boson-2012",
+    "slug": "higgs-boson-2012",
+    "mmdd": "07-04",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 7월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "힉스 보손 발견",
+    "one_liner": "2012년 7월 4일, LHC 실험으로 힉스 보손이 확인돼 물질 질량의 기원에 다가갔다.",
+    "location": {
+      "name": "스위스 제네바 CERN",
+      "country": "스위스",
+      "lat": 46.233,
+      "lng": 6.055
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.3,
+      "temp_min_c": 14.1,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.0,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2330&longitude=6.0550&start_date=2012-07-04&end_date=2012-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 7월 4일, 스위스 제네바 CERN에서 '힉스 보손 발견'의 장면이 펼쳐졌습니다. LHC 실험으로 힉스 보손이 확인돼 물질 질량의 기원에 다가갔다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 CERN 격자는 흐림(WMO 3)에 최저 14.1°C·최고 25.1°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 7.0km/h였습니다.",
+      "significance": "LHC 실험으로 힉스 보손이 확인돼 물질 질량의 기원에 다가갔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 힉스 보손 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%9E%89%EC%8A%A4_%EB%B3%B4%EC%86%90"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "2012",
+      "higgs",
+      "boson"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 7월 4일, 스위스 제네바 CERN의 하늘은 ERA5 재분석 최저 14.1°C·최고 25.1°C의 흐림 날씨였다. 그 하늘 아래 '힉스 보손 발견'의 장면이 남았다."
   }
 ]

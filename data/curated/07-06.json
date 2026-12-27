@@ -226,5 +226,72 @@
       "verified": true
     },
     "whyThisDaySky": "1998년 7월 6일, 비 내리는 첵랍콕의 하늘에서 홍콩의 새 항공 시대가 열렸다."
+  },
+  {
+    "id": "world-pasteur-rabies-vaccine-1885",
+    "slug": "pasteur-rabies-vaccine-1885",
+    "mmdd": "07-06",
+    "year": 1885,
+    "solar_year": 1885,
+    "display_date": "1885년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파스퇴르 광견병 백신",
+    "one_liner": "1885년 7월 6일, 광견병에 걸린 소년을 살려내 백신 치료의 가능성을 열었다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 16.0,
+      "temp_min_c": 11.5,
+      "temp_max_c": 20.5,
+      "precip_mm": 2.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1885_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1885-07-06T00:00:00Z&time_end=1885-07-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1885년 7월 6일, 프랑스 파리에서 '파스퇴르 광견병 백신'의 장면이 펼쳐졌습니다. 광견병에 걸린 소년을 살려내 백신 치료의 가능성을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 격자는 최저 11.5°C·최고 20.5°C, 강수량 2.6mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "광견병에 걸린 소년을 살려내 백신 치료의 가능성을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 광견병 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EA%B2%AC%EB%B3%91"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1885",
+      "pasteur",
+      "rabies",
+      "vaccine"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1885년 7월 6일, 프랑스 파리의 하늘은 20CRv3 재분석 최저 11.5°C·최고 20.5°C의 비 내리는 날씨였다. 그 하늘 아래 '파스퇴르 광견병 백신'의 장면이 남았다."
   }
 ]

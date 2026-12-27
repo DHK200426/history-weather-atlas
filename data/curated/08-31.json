@@ -229,5 +229,72 @@
     "whyThisDaySky": "1957년 8월 31일, 쿠알라룸푸르의 밤하늘 아래에서 말라야의 새 국기가 올라갔다.",
     "time_of_day": "night",
     "local_time_label": "자정 무렵"
+  },
+  {
+    "id": "kr-bts-billboard-hot100-2020",
+    "slug": "bts-billboard-hot100-2020",
+    "mmdd": "08-31",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 8월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "BTS 빌보드 핫100 1위",
+    "one_liner": "2020년 8월 31일, 한국 가수로는 처음으로 빌보드 싱글 차트 정상에 올라 K팝의 세계적 확산을 보여줬다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 26.3,
+      "temp_min_c": 24.0,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 16.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2020-08-31&end_date=2020-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 8월 31일, 대한민국 서울에서 'BTS 빌보드 핫100 1위'의 장면이 펼쳐졌습니다. 한국 가수로는 처음으로 빌보드 싱글 차트 정상에 올라 K팝의 세계적 확산을 보여줬다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 51)에 최저 24.0°C·최고 29.7°C(일평균 26.3°C)였고, 강수량 0.5mm, 최대 풍속 16.3km/h였습니다.",
+      "significance": "한국 가수로는 처음으로 빌보드 싱글 차트 정상에 올라 K팝의 세계적 확산을 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dynamite (BTS song) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dynamite_%28BTS_song%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "kr",
+      "drizzle",
+      "2020",
+      "bts",
+      "billboard",
+      "hot100"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2020년 8월 31일, 대한민국 서울의 하늘은 ERA5 재분석 최저 24.0°C·최고 29.7°C의 이슬비 날씨였다. 그 하늘 아래 'BTS 빌보드 핫100 1위'의 장면이 남았다."
   }
 ]

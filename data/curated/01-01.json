@@ -210,5 +210,138 @@
     "whyThisDaySky": "1959년 1월 1일, 새해 첫 새벽의 하바나 하늘 아래에서 바티스타가 도망쳤다. 흐린 열대의 아침이 쿠바 혁명의 승리로 밝았다.",
     "time_of_day": "dawn",
     "local_time_label": "1월 1일 새벽"
+  },
+  {
+    "id": "world-euro-launched-1999",
+    "slug": "euro-launched-1999",
+    "mmdd": "01-01",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 1월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유로화 출범",
+    "one_liner": "1999년 1월 1일, 유럽 11개국이 유로를 단일 통화로 도입해 유럽 통합의 새 단계가 열렸다.",
+    "location": {
+      "name": "벨기에 브뤼셀",
+      "country": "유럽연합",
+      "lat": 50.8503,
+      "lng": 4.3517
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.7,
+      "temp_min_c": 6.1,
+      "temp_max_c": 10.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.0,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8503&longitude=4.3517&start_date=1999-01-01&end_date=1999-01-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 1월 1일, 벨기에 브뤼셀에서 '유로화 출범'의 장면이 펼쳐졌습니다. 유럽 11개국이 유로를 단일 통화로 도입해 유럽 통합의 새 단계가 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 벨기에 브뤼셀 격자는 흐림(WMO 3)에 최저 6.1°C·최고 10.3°C(일평균 7.7°C)였고, 강수량 0.0mm, 최대 풍속 22.0km/h였습니다.",
+      "significance": "유럽 11개국이 유로를 단일 통화로 도입해 유럽 통합의 새 단계가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 유로 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%A1%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1999",
+      "euro",
+      "launched"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1999년 1월 1일, 벨기에 브뤼셀의 하늘은 ERA5 재분석 최저 6.1°C·최고 10.3°C의 흐림 날씨였다. 그 하늘 아래 '유로화 출범'의 장면이 남았다."
+  },
+  {
+    "id": "world-euro-cash-circulation-2002",
+    "slug": "euro-cash-circulation-2002",
+    "mmdd": "01-01",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 1월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유로화 실물 유통",
+    "one_liner": "2002년 1월 1일, 유로 지폐와 동전이 유럽 시중에 유통되기 시작했다.",
+    "location": {
+      "name": "벨기에 브뤼셀",
+      "country": "유럽연합",
+      "lat": 50.8503,
+      "lng": 4.3517
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -2.1,
+      "temp_min_c": -3.7,
+      "temp_max_c": -0.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.0,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8503&longitude=4.3517&start_date=2002-01-01&end_date=2002-01-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 1월 1일, 벨기에 브뤼셀에서 '유로화 실물 유통'의 장면이 펼쳐졌습니다. 유로 지폐와 동전이 유럽 시중에 유통되기 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 벨기에 브뤼셀 격자는 흐림(WMO 3)에 최저 -3.7°C·최고 -0.3°C(일평균 -2.1°C)였고, 강수량 0.0mm, 최대 풍속 11.0km/h였습니다.",
+      "significance": "유로 지폐와 동전이 유럽 시중에 유통되기 시작했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 유로 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%A1%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "2002",
+      "euro",
+      "cash",
+      "circulation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2002년 1월 1일, 벨기에 브뤼셀의 하늘은 ERA5 재분석 최저 -3.7°C·최고 -0.3°C의 흐림 날씨였다. 그 하늘 아래 '유로화 실물 유통'의 장면이 남았다."
   }
 ]

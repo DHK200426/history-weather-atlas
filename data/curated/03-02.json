@@ -154,5 +154,72 @@
     "whyThisDaySky": "1969년 3월 2일, 툴루즈의 봄 하늘을 콩코드가 처음 가르며 초음속 여객 시대를 앞당겼다.",
     "time_of_day": "afternoon",
     "local_time_label": "오후 3시 38분 (CET)"
+  },
+  {
+    "id": "world-king-kong-premiere-1933",
+    "slug": "king-kong-premiere-1933",
+    "mmdd": "03-02",
+    "year": 1933,
+    "solar_year": 1933,
+    "display_date": "1933년 3월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영화 《킹콩》 개봉",
+    "one_liner": "1933년 3월 2일, 뉴욕에서 개봉한 괴수 영화가 특수효과와 대중문화의 전설이 됐다.",
+    "location": {
+      "name": "미국 뉴욕 라디오 시티 뮤직홀",
+      "country": "미국",
+      "lat": 40.7594,
+      "lng": -73.9795
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.2,
+      "temp_min_c": -1.3,
+      "temp_max_c": 3.8,
+      "precip_mm": 4.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=40.7594&longitude=286.0205&time_start=1933-03-02T00:00:00Z&time_end=1933-03-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1933년 3월 2일, 미국 뉴욕 라디오 시티 뮤직홀에서 '영화 《킹콩》 개봉'의 장면이 펼쳐졌습니다. 뉴욕에서 개봉한 괴수 영화가 특수효과와 대중문화의 전설이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 라디오 시티 뮤직홀 격자는 최저 -1.3°C·최고 3.8°C, 강수량 4.2mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "뉴욕에서 개봉한 괴수 영화가 특수효과와 대중문화의 전설이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 킹콩 (1933년 영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%82%B9%EC%BD%A9_%281933%EB%85%84_%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1933",
+      "king",
+      "kong",
+      "premiere"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1933년 3월 2일, 미국 뉴욕 라디오 시티 뮤직홀의 하늘은 20CRv3 재분석 최저 -1.3°C·최고 3.8°C의 비 내리는 날씨였다. 그 하늘 아래 '영화 《킹콩》 개봉'의 장면이 남았다."
   }
 ]

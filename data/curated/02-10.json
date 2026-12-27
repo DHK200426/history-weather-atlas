@@ -74,5 +74,72 @@
       "verified": true
     },
     "whyThisDaySky": "1920년 2월 10일, 발트해의 차가운 겨울 하늘 아래에서 폴란드가 다시 바다와 맺어졌다는 '결혼식'이 열렸다."
+  },
+  {
+    "id": "world-deep-blue-chess-1996",
+    "slug": "deep-blue-chess-1996",
+    "mmdd": "02-10",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 2월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "딥 블루 체스 첫 승",
+    "one_liner": "1996년 2월 10일, IBM 딥 블루가 세계 챔피언 카스파로프를 꺾어 인공지능 논쟁을 촉발했다.",
+    "location": {
+      "name": "미국 펜실베이니아 필라델피아",
+      "country": "미국",
+      "lat": 39.9526,
+      "lng": -75.1652
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 3.0,
+      "temp_min_c": -1.0,
+      "temp_max_c": 7.5,
+      "precip_mm": 1.8,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9526&longitude=-75.1652&start_date=1996-02-10&end_date=1996-02-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 2월 10일, 미국 펜실베이니아 필라델피아에서 '딥 블루 체스 첫 승'의 장면이 펼쳐졌습니다. IBM 딥 블루가 세계 챔피언 카스파로프를 꺾어 인공지능 논쟁을 촉발했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아 필라델피아 격자는 이슬비(WMO 53)에 최저 -1.0°C·최고 7.5°C(일평균 3.0°C)였고, 강수량 1.8mm, 최대 풍속 15.3km/h였습니다.",
+      "significance": "IBM 딥 블루가 세계 챔피언 카스파로프를 꺾어 인공지능 논쟁을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Deep Blue versus Garry Kasparov (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1996",
+      "deep",
+      "blue",
+      "chess"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 2월 10일, 미국 펜실베이니아 필라델피아의 하늘은 ERA5 재분석 최저 -1.0°C·최고 7.5°C의 이슬비 날씨였다. 그 하늘 아래 '딥 블루 체스 첫 승'의 장면이 남았다."
   }
 ]

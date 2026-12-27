@@ -139,5 +139,71 @@
       "verified": true
     },
     "whyThisDaySky": "1998년 1월 4일, 비가 얼어붙는 얼음비가 몬트리올에 쏟아지기 시작했다. 나무도 전선도 얼음 껍질에 갇혔다."
+  },
+  {
+    "id": "world-burma-independence-1948",
+    "slug": "burma-independence-1948",
+    "mmdd": "01-04",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 1월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "버마 독립",
+    "one_liner": "1948년 1월 4일, 영국 식민지 버마가 독립해 아시아 탈식민화의 물결을 이었다.",
+    "location": {
+      "name": "미얀마 양곤",
+      "country": "미얀마",
+      "lat": 16.8409,
+      "lng": 96.1735
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.8,
+      "temp_min_c": 17.4,
+      "temp_max_c": 28.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.0,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.8409&longitude=96.1735&start_date=1948-01-04&end_date=1948-01-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 1월 4일, 미얀마 양곤에서 '버마 독립'의 장면이 펼쳐졌습니다. 영국 식민지 버마가 독립해 아시아 탈식민화의 물결을 이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미얀마 양곤 격자는 흐림(WMO 3)에 최저 17.4°C·최고 28.1°C(일평균 22.8°C)였고, 강수량 0.0mm, 최대 풍속 18.0km/h였습니다.",
+      "significance": "영국 식민지 버마가 독립해 아시아 탈식민화의 물결을 이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Myanmar (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Myanmar"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1948",
+      "burma",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1948년 1월 4일, 미얀마 양곤의 하늘은 ERA5 재분석 최저 17.4°C·최고 28.1°C의 흐림 날씨였다. 그 하늘 아래 '버마 독립'의 장면이 남았다."
   }
 ]

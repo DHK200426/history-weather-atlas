@@ -151,5 +151,71 @@
       "verified": true
     },
     "whyThisDaySky": "1940년 11월 7일, 타코마 내로즈 해협의 강한 바람이 현수교를 비틀어 무너뜨렸다."
+  },
+  {
+    "id": "world-moma-opens-1929",
+    "slug": "moma-opens-1929",
+    "mmdd": "11-07",
+    "year": 1929,
+    "solar_year": 1929,
+    "display_date": "1929년 11월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "MoMA 개관",
+    "one_liner": "1929년 11월 7일, 뉴욕 현대미술관이 문을 열어 20세기 현대미술의 중심 기관이 됐다.",
+    "location": {
+      "name": "미국 뉴욕 현대미술관",
+      "country": "미국",
+      "lat": 40.7614,
+      "lng": -73.9776
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 7.8,
+      "temp_min_c": 3.8,
+      "temp_max_c": 11.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=40.7614&longitude=286.0224&time_start=1929-11-07T00:00:00Z&time_end=1929-11-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1929년 11월 7일, 미국 뉴욕 현대미술관에서 'MoMA 개관'의 장면이 펼쳐졌습니다. 뉴욕 현대미술관이 문을 열어 20세기 현대미술의 중심 기관이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 현대미술관 격자는 최저 3.8°C·최고 11.7°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "뉴욕 현대미술관이 문을 열어 20세기 현대미술의 중심 기관이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 뉴욕 근대미술관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%89%B4%EC%9A%95_%EA%B7%BC%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1929",
+      "moma",
+      "opens"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1929년 11월 7일, 미국 뉴욕 현대미술관의 하늘은 20CRv3 재분석 최저 3.8°C·최고 11.7°C의 구름 조금 낀 날씨였다. 그 하늘 아래 'MoMA 개관'의 장면이 남았다."
   }
 ]

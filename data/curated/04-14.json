@@ -151,5 +151,138 @@
       "verified": true
     },
     "whyThisDaySky": "1931년 4월 14일, 마드리드의 봄 하늘 아래 군주제가 끝나고 스페인 제2공화국이 선포됐다."
+  },
+  {
+    "id": "world-lincoln-assassination-1865",
+    "slug": "lincoln-assassination-1865",
+    "mmdd": "04-14",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "링컨 대통령 암살",
+    "one_liner": "1865년 4월 14일, 노예제를 끝낸 직후 링컨이 암살되며 남부 재건의 방향이 흔들렸다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 포드 극장",
+      "country": "미국",
+      "lat": 38.8966,
+      "lng": -77.0263
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 6.9,
+      "temp_min_c": 0.8,
+      "temp_max_c": 12.9,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 28.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 28.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=38.8966&longitude=282.9737&time_start=1865-04-14T00:00:00Z&time_end=1865-04-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 4월 14일, 미국 워싱턴 D.C. 포드 극장에서 '링컨 대통령 암살'의 장면이 펼쳐졌습니다. 노예제를 끝낸 직후 링컨이 암살되며 남부 재건의 방향이 흔들렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 포드 극장 격자는 최저 0.8°C·최고 12.9°C, 강수량 0.8mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "노예제를 끝낸 직후 링컨이 암살되며 남부 재건의 방향이 흔들렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 에이브러햄 링컨 암살 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%9D%B4%EB%B8%8C%EB%9F%AC%ED%96%84_%EB%A7%81%EC%BB%A8_%EC%95%94%EC%82%B4_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1865",
+      "lincoln",
+      "assassination"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1865년 4월 14일, 미국 워싱턴 D.C. 포드 극장의 하늘은 20CRv3 재분석 최저 0.8°C·최고 12.9°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '링컨 대통령 암살'의 장면이 남았다."
+  },
+  {
+    "id": "world-human-genome-project-complete-2003",
+    "slug": "human-genome-project-complete-2003",
+    "mmdd": "04-14",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "인간게놈프로젝트 완료",
+    "one_liner": "2003년 4월 14일, 인간 유전체 염기서열 해독이 완료돼 맞춤의학의 길이 열렸다.",
+    "location": {
+      "name": "미국 메릴랜드 베데스다 NIH",
+      "country": "미국",
+      "lat": 38.995,
+      "lng": -77.097
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 12.2,
+      "temp_min_c": 4.2,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.0,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9950&longitude=-77.0970&start_date=2003-04-14&end_date=2003-04-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 4월 14일, 미국 메릴랜드 베데스다 NIH에서 '인간게놈프로젝트 완료'의 장면이 펼쳐졌습니다. 인간 유전체 염기서열 해독이 완료돼 맞춤의학의 길이 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 메릴랜드 베데스다 NIH 격자는 구름 조금(WMO 1)에 최저 4.2°C·최고 19.9°C(일평균 12.2°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
+      "significance": "인간 유전체 염기서열 해독이 완료돼 맞춤의학의 길이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 인간 유전체 프로젝트 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B0%84_%EC%9C%A0%EC%A0%84%EC%B2%B4_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "2003",
+      "human",
+      "genome",
+      "project"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2003년 4월 14일, 미국 메릴랜드 베데스다 NIH의 하늘은 ERA5 재분석 최저 4.2°C·최고 19.9°C의 구름 조금 날씨였다. 그 하늘 아래 '인간게놈프로젝트 완료'의 장면이 남았다."
   }
 ]

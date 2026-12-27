@@ -208,5 +208,138 @@
     "whyThisDaySky": "1859년 9월 1일, 태양이 뿜어낸 빛이 지구의 밤하늘을 온통 오로라로 물들였다.",
     "time_of_day": "morning",
     "local_time_label": "오전 11시 18분"
+  },
+  {
+    "id": "world-great-kanto-earthquake-1923",
+    "slug": "great-kanto-earthquake-1923",
+    "mmdd": "09-01",
+    "year": 1923,
+    "solar_year": 1923,
+    "display_date": "1923년 9월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "관동 대지진",
+    "one_liner": "1923년 9월 1일, 정오 무렵 간토 지방을 강진과 화재가 덮쳐 10만 명 이상이 희생됐다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 24.5,
+      "temp_min_c": 22.4,
+      "temp_max_c": 26.6,
+      "precip_mm": 24.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1923_TMIN_2m.nc?var=tmin&latitude=35.6762&longitude=139.6503&time_start=1923-09-01T00:00:00Z&time_end=1923-09-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1923년 9월 1일, 일본 도쿄에서 '관동 대지진'의 장면이 펼쳐졌습니다. 정오 무렵 간토 지방을 강진과 화재가 덮쳐 10만 명 이상이 희생됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 일본 도쿄 격자는 최저 22.4°C·최고 26.6°C, 강수량 24.3mm의 강한 비가 내리는 날씨로 재분석됩니다.",
+      "significance": "정오 무렵 간토 지방을 강진과 화재가 덮쳐 10만 명 이상이 희생됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 간토 대지진 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B0%84%ED%86%A0_%EB%8C%80%EC%A7%80%EC%A7%84"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "world",
+      "heavy-rain",
+      "1923",
+      "great",
+      "kanto",
+      "earthquake"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1923년 9월 1일, 일본 도쿄의 하늘은 20CRv3 재분석 최저 22.4°C·최고 26.6°C의 강한 비가 내리는 날씨였다. 그 하늘 아래 '관동 대지진'의 장면이 남았다."
+  },
+  {
+    "id": "world-invasion-poland-1939",
+    "slug": "invasion-poland-1939",
+    "mmdd": "09-01",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 9월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일의 폴란드 침공",
+    "one_liner": "1939년 9월 1일, 제2차 세계대전이 시작돼 6년간 6천만 명 이상의 희생을 낳았다.",
+    "location": {
+      "name": "폴란드 그단스크 베스테르플라테",
+      "country": "폴란드",
+      "lat": 54.4078,
+      "lng": 18.6717
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 19.2,
+      "temp_min_c": 17.1,
+      "temp_max_c": 21.4,
+      "precip_mm": 1.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=54.4078&longitude=18.6717&time_start=1939-09-01T00:00:00Z&time_end=1939-09-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 9월 1일, 폴란드 그단스크 베스테르플라테에서 '독일의 폴란드 침공'의 장면이 펼쳐졌습니다. 제2차 세계대전이 시작돼 6년간 6천만 명 이상의 희생을 낳았다.",
+      "weather_context": "20CRv3 재분석에서 이날 폴란드 그단스크 베스테르플라테 격자는 최저 17.1°C·최고 21.4°C, 강수량 1.9mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "제2차 세계대전이 시작돼 6년간 6천만 명 이상의 희생을 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 폴란드 침공 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8F%B4%EB%9E%80%EB%93%9C_%EC%B9%A8%EA%B3%B5"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1939",
+      "invasion",
+      "poland"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1939년 9월 1일, 폴란드 그단스크 베스테르플라테의 하늘은 20CRv3 재분석 최저 17.1°C·최고 21.4°C의 비 내리는 날씨였다. 그 하늘 아래 '독일의 폴란드 침공'의 장면이 남았다."
   }
 ]

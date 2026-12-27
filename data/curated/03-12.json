@@ -283,5 +283,204 @@
     "sensitive": true,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "봄비가 하루 만에 영하 13.3°C 폭설로 돌변하며 뉴욕을 멈춰 세운 '백색 허리케인'이 덮쳤다."
+  },
+  {
+    "id": "world-truman-doctrine-1947",
+    "slug": "truman-doctrine-1947",
+    "mmdd": "03-12",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "트루먼 독트린",
+    "one_liner": "1947년 3월 12일, 공산주의 확산을 막는 봉쇄 정책을 천명해 냉전 대결이 본격화됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 국회의사당",
+      "country": "미국",
+      "lat": 38.8899,
+      "lng": -77.0091
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.9,
+      "temp_min_c": -3.4,
+      "temp_max_c": 10.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.4,
+      "station_distance_km": 5.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8899&longitude=-77.0091&start_date=1947-03-12&end_date=1947-03-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 3월 12일, 미국 워싱턴 D.C. 국회의사당에서 '트루먼 독트린'의 장면이 펼쳐졌습니다. 공산주의 확산을 막는 봉쇄 정책을 천명해 냉전 대결이 본격화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 흐림(WMO 3)에 최저 -3.4°C·최고 10.6°C(일평균 2.9°C)였고, 강수량 0.0mm, 최대 풍속 10.4km/h였습니다.",
+      "significance": "공산주의 확산을 막는 봉쇄 정책을 천명해 냉전 대결이 본격화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 트루먼 독트린 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%A3%A8%EB%A8%BC_%EB%8F%85%ED%8A%B8%EB%A6%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1947",
+      "truman",
+      "doctrine"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1947년 3월 12일, 미국 워싱턴 D.C. 국회의사당의 하늘은 ERA5 재분석 최저 -3.4°C·최고 10.6°C의 흐림 날씨였다. 그 하늘 아래 '트루먼 독트린'의 장면이 남았다."
+  },
+  {
+    "id": "world-www-proposal-1989",
+    "slug": "www-proposal-1989",
+    "mmdd": "03-12",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "월드와이드웹 제안",
+    "one_liner": "1989년 3월 12일, 버너스-리가 정보관리 제안서로 인터넷 위의 웹을 구상했다.",
+    "location": {
+      "name": "스위스 제네바 CERN",
+      "country": "스위스",
+      "lat": 46.233,
+      "lng": 6.055
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.9,
+      "temp_min_c": 3.5,
+      "temp_max_c": 19.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.6,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2330&longitude=6.0550&start_date=1989-03-12&end_date=1989-03-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 3월 12일, 스위스 제네바 CERN에서 '월드와이드웹 제안'의 장면이 펼쳐졌습니다. 버너스-리가 정보관리 제안서로 인터넷 위의 웹을 구상했다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 CERN 격자는 흐림(WMO 3)에 최저 3.5°C·최고 19.1°C(일평균 10.9°C)였고, 강수량 0.0mm, 최대 풍속 11.6km/h였습니다.",
+      "significance": "버너스-리가 정보관리 제안서로 인터넷 위의 웹을 구상했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 월드 와이드 웹의 역사 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C_%EC%99%80%EC%9D%B4%EB%93%9C_%EC%9B%B9%EC%9D%98_%EC%97%AD%EC%82%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1989",
+      "www",
+      "proposal"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1989년 3월 12일, 스위스 제네바 CERN의 하늘은 ERA5 재분석 최저 3.5°C·최고 19.1°C의 흐림 날씨였다. 그 하늘 아래 '월드와이드웹 제안'의 장면이 남았다."
+  },
+  {
+    "id": "kr-roh-moo-hyun-impeached-2004",
+    "slug": "roh-moo-hyun-impeached-2004",
+    "mmdd": "03-12",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 3월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "노무현 대통령 탄핵소추 가결",
+    "one_liner": "2004년 3월 12일, 국회가 사상 처음으로 현직 대통령 탄핵소추안을 가결했다.",
+    "location": {
+      "name": "대한민국 서울 국회의사당",
+      "country": "대한민국",
+      "lat": 37.532,
+      "lng": 126.914
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 4.8,
+      "temp_min_c": -0.4,
+      "temp_max_c": 10.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.8,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=2004-03-12&end_date=2004-03-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 3월 12일, 대한민국 서울 국회의사당에서 '노무현 대통령 탄핵소추 가결'의 장면이 펼쳐졌습니다. 국회가 사상 처음으로 현직 대통령 탄핵소추안을 가결했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 국회의사당 격자는 흐림(WMO 3)에 최저 -0.4°C·최고 10.3°C(일평균 4.8°C)였고, 강수량 0.0mm, 최대 풍속 18.8km/h였습니다.",
+      "significance": "국회가 사상 처음으로 현직 대통령 탄핵소추안을 가결했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 노무현 대통령 탄핵소추 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%AC%B4%ED%98%84_%EB%8C%80%ED%86%B5%EB%A0%B9_%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "overcast",
+      "2004",
+      "roh",
+      "moo",
+      "hyun"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2004년 3월 12일, 대한민국 서울 국회의사당의 하늘은 ERA5 재분석 최저 -0.4°C·최고 10.3°C의 흐림 날씨였다. 그 하늘 아래 '노무현 대통령 탄핵소추 가결'의 장면이 남았다."
   }
 ]

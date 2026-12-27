@@ -292,5 +292,138 @@
     "time_of_day": "dawn",
     "local_time_label": "새벽 06:33 월미도 상륙",
     "whyThisDaySky": "태풍이 지나간 뒤 흐린 인천 앞바다, 조수 간만의 차가 가장 커지는 만조 시각에 맞춰 상륙이 감행됐다."
+  },
+  {
+    "id": "world-fleming-penicillin-1928",
+    "slug": "fleming-penicillin-1928",
+    "mmdd": "09-15",
+    "year": 1928,
+    "solar_year": 1928,
+    "display_date": "1928년 9월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "플레밍 페니실린 발견",
+    "one_liner": "1928년 9월 15일, 곰팡이가 세균을 죽이는 것을 발견해 항생제 시대를 열었다.",
+    "location": {
+      "name": "영국 런던 세인트메리병원",
+      "country": "영국",
+      "lat": 51.5173,
+      "lng": -0.173
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 14.7,
+      "temp_min_c": 9.8,
+      "temp_max_c": 19.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 13.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 13.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=51.5173&longitude=0.0000&time_start=1928-09-15T00:00:00Z&time_end=1928-09-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1928년 9월 15일, 영국 런던 세인트메리병원에서 '플레밍 페니실린 발견'의 장면이 펼쳐졌습니다. 곰팡이가 세균을 죽이는 것을 발견해 항생제 시대를 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 세인트메리병원 격자는 최저 9.8°C·최고 19.5°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "곰팡이가 세균을 죽이는 것을 발견해 항생제 시대를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 페니실린 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%EB%8B%88%EC%8B%A4%EB%A6%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1928",
+      "fleming",
+      "penicillin"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1928년 9월 15일, 영국 런던 세인트메리병원의 하늘은 20CRv3 재분석 최저 9.8°C·최고 19.5°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '플레밍 페니실린 발견'의 장면이 남았다."
+  },
+  {
+    "id": "world-lehman-brothers-collapse-2008",
+    "slug": "lehman-brothers-collapse-2008",
+    "mmdd": "09-15",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 9월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리먼 브러더스 파산",
+    "one_liner": "2008년 9월 15일, 세계 4위 투자은행이 파산하며 세계 금융위기가 본격화됐다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼 리먼 브러더스",
+      "country": "미국",
+      "lat": 40.7606,
+      "lng": -73.9844
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.0,
+      "temp_min_c": 18.4,
+      "temp_max_c": 26.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 6.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7606&longitude=-73.9844&start_date=2008-09-15&end_date=2008-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 9월 15일, 미국 뉴욕 맨해튼 리먼 브러더스에서 '리먼 브러더스 파산'의 장면이 펼쳐졌습니다. 세계 4위 투자은행이 파산하며 세계 금융위기가 본격화됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 맨해튼 리먼 브러더스 격자는 흐림(WMO 3)에 최저 18.4°C·최고 26.6°C(일평균 24.0°C)였고, 강수량 0.0mm, 최대 풍속 23.4km/h였습니다.",
+      "significance": "세계 4위 투자은행이 파산하며 세계 금융위기가 본격화됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 리먼 브라더스의 파산 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%A8%BC_%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EC%9D%98_%ED%8C%8C%EC%82%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "2008",
+      "lehman",
+      "brothers",
+      "collapse"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 9월 15일, 미국 뉴욕 맨해튼 리먼 브러더스의 하늘은 ERA5 재분석 최저 18.4°C·최고 26.6°C의 흐림 날씨였다. 그 하늘 아래 '리먼 브러더스 파산'의 장면이 남았다."
   }
 ]

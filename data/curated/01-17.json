@@ -208,5 +208,139 @@
     "sensitive": false,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "1773년 1월 17일, 쿡의 배가 처음으로 남극권을 넘었다. 돛대 위에서 본 남쪽 하늘 아래에는 끝없는 얼음만 펼쳐져 있었다."
+  },
+  {
+    "id": "world-gulf-war-airstrikes-1991",
+    "slug": "gulf-war-airstrikes-1991",
+    "mmdd": "01-17",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 1월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "걸프전 공습 개시",
+    "one_liner": "1991년 1월 17일, 미국 주도 연합군이 이라크 공습을 시작하며 사막의 폭풍 작전이 개시됐다.",
+    "location": {
+      "name": "이라크 바그다드",
+      "country": "이라크",
+      "lat": 33.3152,
+      "lng": 44.3661
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.7,
+      "temp_min_c": 7.7,
+      "temp_max_c": 17.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3152&longitude=44.3661&start_date=1991-01-17&end_date=1991-01-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 1월 17일, 이라크 바그다드에서 '걸프전 공습 개시'의 장면이 펼쳐졌습니다. 미국 주도 연합군이 이라크 공습을 시작하며 사막의 폭풍 작전이 개시됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이라크 바그다드 격자는 흐림(WMO 3)에 최저 7.7°C·최고 17.0°C(일평균 11.7°C)였고, 강수량 0.0mm, 최대 풍속 17.6km/h였습니다.",
+      "significance": "미국 주도 연합군이 이라크 공습을 시작하며 사막의 폭풍 작전이 개시됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 걸프 전쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B1%B8%ED%94%84_%EC%A0%84%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1991",
+      "gulf",
+      "war",
+      "airstrikes"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1991년 1월 17일, 이라크 바그다드의 하늘은 ERA5 재분석 최저 7.7°C·최고 17.0°C의 흐림 날씨였다. 그 하늘 아래 '걸프전 공습 개시'의 장면이 남았다."
+  },
+  {
+    "id": "world-hanshin-awaji-earthquake-1995",
+    "slug": "hanshin-awaji-earthquake-1995",
+    "mmdd": "01-17",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 1월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "한신·아와지 대지진",
+    "one_liner": "1995년 1월 17일, 고베를 덮친 규모 7.3 지진으로 6천 명 이상이 희생되고 도시 기반이 마비됐다.",
+    "location": {
+      "name": "일본 효고현 고베",
+      "country": "일본",
+      "lat": 34.6901,
+      "lng": 135.1955
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.6,
+      "temp_min_c": -0.0,
+      "temp_max_c": 6.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.3,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6901&longitude=135.1955&start_date=1995-01-17&end_date=1995-01-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 1월 17일, 일본 효고현 고베에서 '한신·아와지 대지진'의 장면이 펼쳐졌습니다. 고베를 덮친 규모 7.3 지진으로 6천 명 이상이 희생되고 도시 기반이 마비됐다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 효고현 고베 격자는 흐림(WMO 3)에 최저 -0.0°C·최고 6.4°C(일평균 2.6°C)였고, 강수량 0.0mm, 최대 풍속 16.3km/h였습니다.",
+      "significance": "고베를 덮친 규모 7.3 지진으로 6천 명 이상이 희생되고 도시 기반이 마비됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 효고현 남부 지진 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%9A%A8%EA%B3%A0%ED%98%84_%EB%82%A8%EB%B6%80_%EC%A7%80%EC%A7%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1995",
+      "hanshin",
+      "awaji",
+      "earthquake"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1995년 1월 17일, 일본 효고현 고베의 하늘은 ERA5 재분석 최저 -0.0°C·최고 6.4°C의 흐림 날씨였다. 그 하늘 아래 '한신·아와지 대지진'의 장면이 남았다."
   }
 ]

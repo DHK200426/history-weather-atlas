@@ -127,5 +127,72 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "whyThisDaySky": "1997년 2월 22일, 바람 센 스코틀랜드의 겨울 하늘 아래 로슬린 연구소가 복제양 돌리를 세상에 알렸다."
+  },
+  {
+    "id": "world-miracle-on-ice-1980",
+    "slug": "miracle-on-ice-1980",
+    "mmdd": "02-22",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 2월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레이크 플래시드의 기적",
+    "one_liner": "1980년 2월 22일, 미국 대학 아이스하키팀이 소련을 꺾어 냉전 시대 스포츠의 상징이 됐다.",
+    "location": {
+      "name": "미국 뉴욕 레이크플래시드 올림픽 센터",
+      "country": "미국",
+      "lat": 44.2833,
+      "lng": -73.9833
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -8.8,
+      "temp_min_c": -16.5,
+      "temp_max_c": -2.1,
+      "precip_mm": 9.7,
+      "wind_kmh_max": 17.3,
+      "station_distance_km": 6.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.2833&longitude=-73.9833&start_date=1980-02-22&end_date=1980-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 2월 22일, 미국 뉴욕 레이크플래시드 올림픽 센터에서 '레이크 플래시드의 기적'의 장면이 펼쳐졌습니다. 미국 대학 아이스하키팀이 소련을 꺾어 냉전 시대 스포츠의 상징이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 레이크플래시드 올림픽 센터 격자는 눈(WMO 75)에 최저 -16.5°C·최고 -2.1°C(일평균 -8.8°C)였고, 강수량 9.7mm, 최대 풍속 17.3km/h였습니다.",
+      "significance": "미국 대학 아이스하키팀이 소련을 꺾어 냉전 시대 스포츠의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Miracle on Ice (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Miracle_on_Ice"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "world",
+      "snow",
+      "1980",
+      "miracle",
+      "on",
+      "ice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1980년 2월 22일, 미국 뉴욕 레이크플래시드 올림픽 센터의 하늘은 ERA5 재분석 최저 -16.5°C·최고 -2.1°C의 눈 날씨였다. 그 하늘 아래 '레이크 플래시드의 기적'의 장면이 남았다."
   }
 ]

@@ -303,5 +303,139 @@
     "time_of_day": "morning",
     "local_time_label": "오전 10:30 개막",
     "whyThisDaySky": "28.4°C의 따스한 초가을 햇살이 비친 잠실 주경기장 위에서 동서 진영이 12년 만에 한자리에 모였다."
+  },
+  {
+    "id": "kr-korean-liberation-army-1940",
+    "slug": "korean-liberation-army-1940",
+    "mmdd": "09-17",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한국광복군 창설",
+    "one_liner": "1940년 9월 17일, 대한민국 임시정부가 충칭에서 광복군 창설식을 열어 정규군 체제를 갖췄다.",
+    "location": {
+      "name": "중국 충칭 대한민국 임시정부",
+      "country": "중화민국",
+      "lat": 29.563,
+      "lng": 106.5516
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 26.4,
+      "temp_min_c": 21.5,
+      "temp_max_c": 31.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.3,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5630&longitude=106.5516&start_date=1940-09-17&end_date=1940-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 9월 17일, 중국 충칭 대한민국 임시정부에서 '한국광복군 창설'의 장면이 펼쳐졌습니다. 대한민국 임시정부가 충칭에서 광복군 창설식을 열어 정규군 체제를 갖췄다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 충칭 대한민국 임시정부 격자는 구름 조금(WMO 2)에 최저 21.5°C·최고 31.5°C(일평균 26.4°C)였고, 강수량 0.0mm, 최대 풍속 9.3km/h였습니다.",
+      "significance": "대한민국 임시정부가 충칭에서 광복군 창설식을 열어 정규군 체제를 갖췄다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한국 광복군 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD_%EA%B4%91%EB%B3%B5%EA%B5%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "partly-cloudy",
+      "1940",
+      "korean",
+      "liberation",
+      "army"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1940년 9월 17일, 중국 충칭 대한민국 임시정부의 하늘은 ERA5 재분석 최저 21.5°C·최고 31.5°C의 구름 조금 날씨였다. 그 하늘 아래 '한국광복군 창설'의 장면이 남았다."
+  },
+  {
+    "id": "kr-un-both-koreas-1991",
+    "slug": "un-both-koreas-1991",
+    "mmdd": "09-17",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "남북 유엔 동시 가입",
+    "one_liner": "1991년 9월 17일, 남한과 북한이 같은 날 유엔 회원국이 돼 국제사회 진출의 물꼬가 트였다.",
+    "location": {
+      "name": "미국 뉴욕 유엔 본부",
+      "country": "미국",
+      "lat": 40.7489,
+      "lng": -73.968
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 27.4,
+      "temp_min_c": 23.7,
+      "temp_max_c": 32.7,
+      "precip_mm": 0.8,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1991-09-17&end_date=1991-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 9월 17일, 미국 뉴욕 유엔 본부에서 '남북 유엔 동시 가입'의 장면이 펼쳐졌습니다. 남한과 북한이 같은 날 유엔 회원국이 돼 국제사회 진출의 물꼬가 트였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 유엔 본부 격자는 이슬비(WMO 53)에 최저 23.7°C·최고 32.7°C(일평균 27.4°C)였고, 강수량 0.8mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "남한과 북한이 같은 날 유엔 회원국이 돼 국제사회 진출의 물꼬가 트였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — United Nations Security Council Resolution 702 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_702"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "kr",
+      "drizzle",
+      "1991",
+      "un",
+      "both",
+      "koreas"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1991년 9월 17일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 23.7°C·최고 32.7°C의 이슬비 날씨였다. 그 하늘 아래 '남북 유엔 동시 가입'의 장면이 남았다."
   }
 ]

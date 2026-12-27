@@ -139,5 +139,137 @@
       "verified": false
     },
     "whyThisDaySky": "1923년 1월 9일, 마드리드의 겨울 하늘 아래에서 바람을 받아 스스로 도는 날개를 단 오토자이로가 처음으로 떠올랐다."
+  },
+  {
+    "id": "world-daguerreotype-announced-1839",
+    "slug": "daguerreotype-announced-1839",
+    "mmdd": "01-09",
+    "year": 1839,
+    "solar_year": 1839,
+    "display_date": "1839년 1월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "다게르 사진술 공표",
+    "one_liner": "1839년 1월 9일, 은판에 영상을 새기는 다게로타이프가 사진술의 시작이 됐다.",
+    "location": {
+      "name": "프랑스 파리 프랑스 학술원",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.9,
+      "temp_min_c": -2.4,
+      "temp_max_c": 6.2,
+      "precip_mm": 8.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1839_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1839-01-09T00:00:00Z&time_end=1839-01-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1839년 1월 9일, 프랑스 파리 프랑스 학술원에서 '다게르 사진술 공표'의 장면이 펼쳐졌습니다. 은판에 영상을 새기는 다게로타이프가 사진술의 시작이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 프랑스 학술원 격자는 최저 -2.4°C·최고 6.2°C, 강수량 8.8mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "은판에 영상을 새기는 다게로타이프가 사진술의 시작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 다게레오타이프 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8B%A4%EA%B2%8C%EB%A0%88%EC%98%A4%ED%83%80%EC%9D%B4%ED%94%84"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1839",
+      "daguerreotype",
+      "announced"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1839년 1월 9일, 프랑스 파리 프랑스 학술원의 하늘은 20CRv3 재분석 최저 -2.4°C·최고 6.2°C의 비 내리는 날씨였다. 그 하늘 아래 '다게르 사진술 공표'의 장면이 남았다."
+  },
+  {
+    "id": "world-iphone-announced-2007",
+    "slug": "iphone-announced-2007",
+    "mmdd": "01-09",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 1월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애플 아이폰 발표",
+    "one_liner": "2007년 1월 9일, 멀티터치 스마트폰이 등장해 모바일 인터넷 시대가 열렸다.",
+    "location": {
+      "name": "미국 캘리포니아 샌프란시스코 모스콘 센터",
+      "country": "미국",
+      "lat": 37.7841,
+      "lng": -122.4015
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 9.1,
+      "temp_min_c": 3.5,
+      "temp_max_c": 16.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 0.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7841&longitude=-122.4015&start_date=2007-01-09&end_date=2007-01-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 1월 9일, 미국 캘리포니아 샌프란시스코 모스콘 센터에서 '애플 아이폰 발표'의 장면이 펼쳐졌습니다. 멀티터치 스마트폰이 등장해 모바일 인터넷 시대가 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 샌프란시스코 모스콘 센터 격자는 맑음(WMO 0)에 최저 3.5°C·최고 16.0°C(일평균 9.1°C)였고, 강수량 0.0mm, 최대 풍속 12.7km/h였습니다.",
+      "significance": "멀티터치 스마트폰이 등장해 모바일 인터넷 시대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 아이폰 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B4%ED%8F%B0"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "clear",
+      "2007",
+      "iphone",
+      "announced"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2007년 1월 9일, 미국 캘리포니아 샌프란시스코 모스콘 센터의 하늘은 ERA5 재분석 최저 3.5°C·최고 16.0°C의 맑음 날씨였다. 그 하늘 아래 '애플 아이폰 발표'의 장면이 남았다."
   }
 ]

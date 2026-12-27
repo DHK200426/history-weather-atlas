@@ -228,5 +228,71 @@
       "verified": true
     },
     "whyThisDaySky": "1988년 11월 15일, 바이코누르의 하늘을 뚫고 부란이 무인으로 떠올라 스스로 돌아왔다."
+  },
+  {
+    "id": "world-intel-4004-1971",
+    "slug": "intel-4004-1971",
+    "mmdd": "11-15",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 11월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "인텔 4004 마이크로프로세서",
+    "one_liner": "1971년 11월 15일, 한 칩에 CPU를 담아 마이크로컴퓨터 시대를 열었다.",
+    "location": {
+      "name": "미국 캘리포니아 마운틴뷰 인텔",
+      "country": "미국",
+      "lat": 37.3861,
+      "lng": -122.0839
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 10.0,
+      "temp_min_c": 6.3,
+      "temp_max_c": 14.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.9,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3861&longitude=-122.0839&start_date=1971-11-15&end_date=1971-11-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 11월 15일, 미국 캘리포니아 마운틴뷰 인텔에서 '인텔 4004 마이크로프로세서'의 장면이 펼쳐졌습니다. 한 칩에 CPU를 담아 마이크로컴퓨터 시대를 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 마운틴뷰 인텔 격자는 맑음(WMO 0)에 최저 6.3°C·최고 14.9°C(일평균 10.0°C)였고, 강수량 0.0mm, 최대 풍속 23.9km/h였습니다.",
+      "significance": "한 칩에 CPU를 담아 마이크로컴퓨터 시대를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 인텔 4004 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_4004"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "clear",
+      "1971",
+      "intel",
+      "4004"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1971년 11월 15일, 미국 캘리포니아 마운틴뷰 인텔의 하늘은 ERA5 재분석 최저 6.3°C·최고 14.9°C의 맑음 날씨였다. 그 하늘 아래 '인텔 4004 마이크로프로세서'의 장면이 남았다."
   }
 ]

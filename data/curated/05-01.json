@@ -216,5 +216,72 @@
       "verified": true
     },
     "whyThisDaySky": "1931년 5월 1일, 102층 타워가 맨해튼의 하늘에 떠오르며 세계에서 가장 높은 건물이 됐다."
+  },
+  {
+    "id": "world-great-exhibition-opening-1851",
+    "slug": "great-exhibition-opening-1851",
+    "mmdd": "05-01",
+    "year": 1851,
+    "solar_year": 1851,
+    "display_date": "1851년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "런던 만국박람회 개막",
+    "one_liner": "1851년 5월 1일, 유리궁전에서 열린 첫 세계 박람회가 산업혁명의 성과를 한자리에 모았다.",
+    "location": {
+      "name": "영국 런던 하이드파크 크리스털 팰리스",
+      "country": "영국",
+      "lat": 51.503,
+      "lng": -0.16
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.2,
+      "temp_min_c": 2.1,
+      "temp_max_c": 10.4,
+      "precip_mm": 4.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 13.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 13.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1851_TMIN_2m.nc?var=tmin&latitude=51.5030&longitude=0.0000&time_start=1851-05-01T00:00:00Z&time_end=1851-05-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1851년 5월 1일, 영국 런던 하이드파크 크리스털 팰리스에서 '런던 만국박람회 개막'의 장면이 펼쳐졌습니다. 유리궁전에서 열린 첫 세계 박람회가 산업혁명의 성과를 한자리에 모았다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 하이드파크 크리스털 팰리스 격자는 최저 2.1°C·최고 10.4°C, 강수량 4.5mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "유리궁전에서 열린 첫 세계 박람회가 산업혁명의 성과를 한자리에 모았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Great Exhibition (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Great_Exhibition"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1851",
+      "great",
+      "exhibition",
+      "opening"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1851년 5월 1일, 영국 런던 하이드파크 크리스털 팰리스의 하늘은 20CRv3 재분석 최저 2.1°C·최고 10.4°C의 비 내리는 날씨였다. 그 하늘 아래 '런던 만국박람회 개막'의 장면이 남았다."
   }
 ]

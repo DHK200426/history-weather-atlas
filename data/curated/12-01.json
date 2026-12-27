@@ -221,5 +221,72 @@
     "whyThisDaySky": "2020년 12월 1일 아침, 푸에르토리코 계곡 위 하늘에 매달려 있던 아레시보의 수신기가 끊어진 케이블과 함께 305m 접시로 무너져 내렸다.",
     "time_of_day": "morning",
     "local_time_label": "오전 07:55 (현지 시간)"
+  },
+  {
+    "id": "world-rosa-parks-bus-boycott-1955",
+    "slug": "rosa-parks-bus-boycott-1955",
+    "mmdd": "12-01",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 12월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로자 파크스 버스 승차 거부",
+    "one_liner": "1955년 12월 1일, 흑인 여성의 거부가 몽고메리 버스 보이콧으로 번져 시민권 운동을 촉발했다.",
+    "location": {
+      "name": "미국 앨라배마 몽고메리",
+      "country": "미국",
+      "lat": 32.3668,
+      "lng": -86.3
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 5.6,
+      "temp_min_c": -0.1,
+      "temp_max_c": 10.7,
+      "precip_mm": 2.1,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.3668&longitude=-86.3000&start_date=1955-12-01&end_date=1955-12-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 12월 1일, 미국 앨라배마 몽고메리에서 '로자 파크스 버스 승차 거부'의 장면이 펼쳐졌습니다. 흑인 여성의 거부가 몽고메리 버스 보이콧으로 번져 시민권 운동을 촉발했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 앨라배마 몽고메리 격자는 이슬비(WMO 53)에 최저 -0.1°C·최고 10.7°C(일평균 5.6°C)였고, 강수량 2.1mm, 최대 풍속 18.9km/h였습니다.",
+      "significance": "흑인 여성의 거부가 몽고메리 버스 보이콧으로 번져 시민권 운동을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 로자 파크스 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EC%9E%90_%ED%8C%8C%ED%81%AC%EC%8A%A4"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1955",
+      "rosa",
+      "parks",
+      "bus"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1955년 12월 1일, 미국 앨라배마 몽고메리의 하늘은 ERA5 재분석 최저 -0.1°C·최고 10.7°C의 이슬비 날씨였다. 그 하늘 아래 '로자 파크스 버스 승차 거부'의 장면이 남았다."
   }
 ]

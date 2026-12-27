@@ -151,5 +151,70 @@
       "verified": true
     },
     "whyThisDaySky": "1904년 4월 8일, 런던에서 서명된 한 문서가 영국과 프랑스의 백년 경쟁을 마감했다."
+  },
+  {
+    "id": "world-superconductivity-1911",
+    "slug": "superconductivity-1911",
+    "mmdd": "04-08",
+    "year": 1911,
+    "solar_year": 1911,
+    "display_date": "1911년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "초전도 현상 발견",
+    "one_liner": "1911년 4월 8일, 영하 270도 부근에서 전기저항이 사라지는 현상을 찾았다.",
+    "location": {
+      "name": "네덜란드 라이덴",
+      "country": "네덜란드",
+      "lat": 52.1601,
+      "lng": 4.497
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 5.2,
+      "temp_min_c": 3.7,
+      "temp_max_c": 6.8,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 23.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 23.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1911_TMIN_2m.nc?var=tmin&latitude=52.1601&longitude=4.4970&time_start=1911-04-08T00:00:00Z&time_end=1911-04-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1911년 4월 8일, 네덜란드 라이덴에서 '초전도 현상 발견'의 장면이 펼쳐졌습니다. 영하 270도 부근에서 전기저항이 사라지는 현상을 찾았다.",
+      "weather_context": "20CRv3 재분석에서 이날 네덜란드 라이덴 격자는 최저 3.7°C·최고 6.8°C의 구름 조금 낀 날씨로 재분석됐으며, 강수량 자료는 제공되지 않았습니다.",
+      "significance": "영하 270도 부근에서 전기저항이 사라지는 현상을 찾았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 초전도 현상 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%A0%84%EB%8F%84_%ED%98%84%EC%83%81"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1911",
+      "superconductivity"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1911년 4월 8일, 네덜란드 라이덴의 하늘은 20CRv3 재분석 최저 3.7°C·최고 6.8°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '초전도 현상 발견'의 장면이 남았다."
   }
 ]

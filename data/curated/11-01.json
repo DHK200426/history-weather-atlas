@@ -220,5 +220,141 @@
       "verified": true
     },
     "whyThisDaySky": "1952년 11월 1일, 에니웨톡 환초의 하늘 아래에서 첫 수소폭탄이 1,040만 톤의 불덩이로 터졌다."
+  },
+  {
+    "id": "world-lisbon-earthquake-1755",
+    "slug": "lisbon-earthquake-1755",
+    "mmdd": "11-01",
+    "year": 1755,
+    "solar_year": 1755,
+    "display_date": "1755년 11월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리스본 대지진",
+    "one_liner": "1755년 11월 1일, 모든 성인의 날 아침 지진과 쓰나미·화재가 리스본을 덮쳐 계몽사상가들의 신정론 논쟁을 촉발했다.",
+    "location": {
+      "name": "포르투갈 리스본",
+      "country": "포르투갈",
+      "lat": 38.7223,
+      "lng": -9.1393
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑고 고요한 아침",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 정성 기록 — 기온·강수 계측 수치 없음",
+      "raw_text": "There never was a finer morning than the 1st of November; the sun shone out in its full luster; the whole face of the sky was perfectly serene and clear... (Rev. Charles Davy, The Earthquake at Lisbon, 1755)",
+      "hanja_seal": null,
+      "source_name": "Rev. Charles Davy — The Earthquake at Lisbon, 1755 (Fordham Modern History Sourcebook)",
+      "source_url": "https://sourcebooks.web.fordham.edu/mod/1755lisbonquake.asp"
+    },
+    "editorial": {
+      "summary": "1755년 11월 1일, 포르투갈 리스본에서 '리스본 대지진'의 장면이 펼쳐졌습니다. 모든 성인의 날 아침 지진과 쓰나미·화재가 리스본을 덮쳐 계몽사상가들의 신정론 논쟁을 촉발했다.",
+      "weather_context": "당시 리스본에 있던 찰스 데이비 목사의 기록에 따르면 1755년 11월 1일은 '그보다 더 좋은 아침이 없을 만큼' 하늘이 온통 고요하고 맑았고, 바람 한 점 없었다고 합니다. 그 맑은 아침 9시 40분경 대지진이 리스본을 덮쳤습니다.",
+      "significance": "모든 성인의 날 아침 지진과 쓰나미·화재가 리스본을 덮쳐 계몽사상가들의 신정론 논쟁을 촉발했다.",
+      "sources": [
+        {
+          "title": "Rev. Charles Davy — The Earthquake at Lisbon, 1755 (Fordham Modern History Sourcebook)",
+          "url": "https://sourcebooks.web.fordham.edu/mod/1755lisbonquake.asp"
+        },
+        {
+          "title": "Wikipedia — 1755년 리스본 지진 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1755%EB%85%84_%EB%A6%AC%EC%8A%A4%EB%B3%B8_%EC%A7%80%EC%A7%84"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "world",
+      "clear",
+      "1755",
+      "lisbon",
+      "earthquake"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1755년 11월 1일 아침, 리스본의 하늘은 구름 한 점 없이 맑고 고요했다. 그 하늘 아래 대지진이 도시를 덮쳤다."
+  },
+  {
+    "id": "world-maastricht-treaty-1993",
+    "slug": "maastricht-treaty-1993",
+    "mmdd": "11-01",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 11월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스트리흐트 조약 발효",
+    "one_liner": "1993년 11월 1일, 유럽연합이 공식 출범해 단일시장과 정치 통합이 시작됐다.",
+    "location": {
+      "name": "네덜란드 마스트리흐트",
+      "country": "유럽연합",
+      "lat": 50.8514,
+      "lng": 5.691
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.8,
+      "temp_min_c": -0.4,
+      "temp_max_c": 6.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.4,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8514&longitude=5.6910&start_date=1993-11-01&end_date=1993-11-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 11월 1일, 네덜란드 마스트리흐트에서 '마스트리흐트 조약 발효'의 장면이 펼쳐졌습니다. 유럽연합이 공식 출범해 단일시장과 정치 통합이 시작됐다.",
+      "weather_context": "ERA5 재분석에서 이날 네덜란드 마스트리흐트 격자는 흐림(WMO 3)에 최저 -0.4°C·최고 6.4°C(일평균 2.8°C)였고, 강수량 0.0mm, 최대 풍속 8.4km/h였습니다.",
+      "significance": "유럽연합이 공식 출범해 단일시장과 정치 통합이 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 마스트리흐트 조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC%ED%9D%90%ED%8A%B8_%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1993",
+      "maastricht",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1993년 11월 1일, 네덜란드 마스트리흐트의 하늘은 ERA5 재분석 최저 -0.4°C·최고 6.4°C의 흐림 날씨였다. 그 하늘 아래 '마스트리흐트 조약 발효'의 장면이 남았다."
   }
 ]

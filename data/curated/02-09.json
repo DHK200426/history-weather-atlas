@@ -213,5 +213,72 @@
     "verified_date": "2026-12-24",
     "whyThisDaySky": "1913년 2월 9일 밤, 북미의 밤하늘에 별똥별들이 줄줄이 이어져 떨어졌다. 100년이 지나도 설명이 쉽지 않은 하늘의 장관이었다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-beatles-ed-sullivan-1964",
+    "slug": "beatles-ed-sullivan-1964",
+    "mmdd": "02-09",
+    "year": 1964,
+    "solar_year": 1964,
+    "display_date": "1964년 2월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비틀즈 에드 설리번 쇼 데뷔",
+    "one_liner": "1964년 2월 9일, 비틀즈가 미국 TV에 처음 나와 7천만 명이 시청하며 브리티시 인베이전을 촉발했다.",
+    "location": {
+      "name": "미국 뉴욕 에드 설리번 극장",
+      "country": "미국",
+      "lat": 40.7637,
+      "lng": -73.9824
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -3.5,
+      "temp_min_c": -6.2,
+      "temp_max_c": 0.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.9,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7637&longitude=-73.9824&start_date=1964-02-09&end_date=1964-02-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1964년 2월 9일, 미국 뉴욕 에드 설리번 극장에서 '비틀즈 에드 설리번 쇼 데뷔'의 장면이 펼쳐졌습니다. 비틀즈가 미국 TV에 처음 나와 7천만 명이 시청하며 브리티시 인베이전을 촉발했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 에드 설리번 극장 격자는 흐림(WMO 3)에 최저 -6.2°C·최고 0.4°C(일평균 -3.5°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다.",
+      "significance": "비틀즈가 미국 TV에 처음 나와 7천만 명이 시청하며 브리티시 인베이전을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 비틀즈 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%ED%8B%80%EC%A6%88"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1964",
+      "beatles",
+      "ed",
+      "sullivan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1964년 2월 9일, 미국 뉴욕 에드 설리번 극장의 하늘은 ERA5 재분석 최저 -6.2°C·최고 0.4°C의 흐림 날씨였다. 그 하늘 아래 '비틀즈 에드 설리번 쇼 데뷔'의 장면이 남았다."
   }
 ]

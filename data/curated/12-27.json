@@ -141,5 +141,75 @@
     "whyThisDaySky": "1968년 12월 27일 새벽, 하와이 남서쪽 태평양에 비가 내리는 가운데 달에서 돌아온 아폴로 8호가 바다에 내렸다.",
     "time_of_day": "dawn",
     "local_time_label": "새벽 04:51 (UTC−11)"
+  },
+  {
+    "id": "world-beagle-departs-1831",
+    "slug": "beagle-departs-1831",
+    "mmdd": "12-27",
+    "year": 1831,
+    "solar_year": 1831,
+    "display_date": "1831년 12월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "비글호 항해 출항",
+    "one_liner": "1831년 12월 27일, 다윈이 탑승한 비글호가 플리머스에서 출항해 진화론의 토대가 된 5년 항해를 시작했다.",
+    "location": {
+      "name": "영국 플리머스 데본포트",
+      "country": "영국",
+      "lat": 50.37,
+      "lng": -4.14
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑고 바람 좋은 겨울날",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 정성 기록 — 기온·강수 계측 수치 없음",
+      "raw_text": "A beautiful day, accompanied by the long wished for E wind. Weighed anchor at 11 o'clock... (Charles Darwin, Beagle Diary, 27 December 1831)",
+      "hanja_seal": null,
+      "source_name": "찰스 다윈 비글호 일기 (1831년 12월 27일, Darwin Online)",
+      "source_url": "https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=365&itemID=EH88202366&viewtype=side"
+    },
+    "editorial": {
+      "summary": "1831년 12월 27일, 영국 플리머스 데본포트에서 '비글호 항해 출항'의 장면이 펼쳐졌습니다. 다윈이 탑승한 비글호가 플리머스에서 출항해 진화론의 토대가 된 5년 항해를 시작했다.",
+      "weather_context": "다윈의 비글호 일기에는 1831년 12월 27일이 '오랫동안 기다린 동풍과 함께한 아름다운 날'이었다고 적혀 있습니다. 두 차례 남서풍 폭풍에 밀려났던 비글호는 이날 플리머스에서 출항했습니다.",
+      "significance": "다윈이 탑승한 비글호가 플리머스에서 출항해 진화론의 토대가 된 5년 항해를 시작했다.",
+      "sources": [
+        {
+          "title": "찰스 다윈 비글호 일기 (1831년 12월 27일, Darwin Online)",
+          "url": "https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=365&itemID=EH88202366&viewtype=side"
+        },
+        {
+          "title": "Wikipedia — HMS 비글 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/HMS_%EB%B9%84%EA%B8%80"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "world",
+      "clear",
+      "1831",
+      "beagle",
+      "departs"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1831년 12월 27일, 오랫동안 기다린 동풍이 부는 맑은 겨울날 비글호가 플리머스를 떠났다."
   }
 ]

@@ -204,5 +204,72 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1346년 8월 26일, 비에 젖은 진창의 크레시 하늘 아래에서 프랑스 기병의 돌격이 멈춰 섰다."
+  },
+  {
+    "id": "world-19th-amendment-certified-1920",
+    "slug": "19th-amendment-certified-1920",
+    "mmdd": "08-26",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 8월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "여성참정권 수정헌법 인증",
+    "one_liner": "1920년 8월 26일, 미국 헌법 19조가 인증돼 여성의 투표권이 연방 차원에서 보장됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.895,
+      "lng": -77.032
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.2,
+      "temp_min_c": 13.6,
+      "temp_max_c": 24.9,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=38.8950&longitude=282.9680&time_start=1920-08-26T00:00:00Z&time_end=1920-08-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1920년 8월 26일, 미국 워싱턴 D.C.에서 '여성참정권 수정헌법 인증'의 장면이 펼쳐졌습니다. 미국 헌법 19조가 인증돼 여성의 투표권이 연방 차원에서 보장됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 격자는 최저 13.6°C·최고 24.9°C, 강수량 0.4mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "미국 헌법 19조가 인증돼 여성의 투표권이 연방 차원에서 보장됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 미국 수정 헌법 제19조 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EA%B5%AD_%EC%88%98%EC%A0%95_%ED%97%8C%EB%B2%95_%EC%A0%9C19%EC%A1%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1920",
+      "19th",
+      "amendment",
+      "certified"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1920년 8월 26일, 미국 워싱턴 D.C.의 하늘은 20CRv3 재분석 최저 13.6°C·최고 24.9°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '여성참정권 수정헌법 인증'의 장면이 남았다."
   }
 ]

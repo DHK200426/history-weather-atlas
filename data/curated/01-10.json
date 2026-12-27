@@ -152,5 +152,71 @@
       "verified": false
     },
     "whyThisDaySky": "1917년 1월 10일, 남극의 여름 하늘 아래 오로라호가 얼음에 갇혀 있던 로스해 파티를 찾아냈다."
+  },
+  {
+    "id": "world-league-of-nations-1920",
+    "slug": "league-of-nations-1920",
+    "mmdd": "01-10",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 1월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "국제연맹 창설",
+    "one_liner": "1920년 1월 10일, 세계 최초의 상설 국제기구로 집단안전보장과 국제협력의 원형을 만들었다.",
+    "location": {
+      "name": "스위스 제네바",
+      "country": "스위스",
+      "lat": 46.2044,
+      "lng": 6.1432
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": -2.9,
+      "temp_min_c": -7.5,
+      "temp_max_c": 1.7,
+      "precip_mm": 8.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 30.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 30.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=46.2044&longitude=6.1432&time_start=1920-01-10T00:00:00Z&time_end=1920-01-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1920년 1월 10일, 스위스 제네바에서 '국제연맹 창설'의 장면이 펼쳐졌습니다. 세계 최초의 상설 국제기구로 집단안전보장과 국제협력의 원형을 만들었다.",
+      "weather_context": "20CRv3 재분석에서 이날 스위스 제네바 격자는 최저 -7.5°C·최고 1.7°C, 강수량 8.7mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "세계 최초의 상설 국제기구로 집단안전보장과 국제협력의 원형을 만들었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 국제연맹 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C%EC%97%B0%EB%A7%B9"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1920",
+      "league",
+      "nations"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1920년 1월 10일, 스위스 제네바의 하늘은 20CRv3 재분석 최저 -7.5°C·최고 1.7°C의 비 내리는 날씨였다. 그 하늘 아래 '국제연맹 창설'의 장면이 남았다."
   }
 ]

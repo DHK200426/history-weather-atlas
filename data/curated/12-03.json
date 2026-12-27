@@ -134,5 +134,138 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "whyThisDaySky": "1967년 12월 3일, 이슬비가 내리는 케이프타운의 아침에 세계 첫 사람 심장 이식이 이뤄졌다."
+  },
+  {
+    "id": "world-bhopal-disaster-1984",
+    "slug": "bhopal-disaster-1984",
+    "mmdd": "12-03",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 12월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보팔 가스 유출 참사",
+    "one_liner": "1984년 12월 3일, 미국계 화학공장에서 유독가스가 누출돼 수십만 명이 피해를 입어 세계 최악의 산업재해가 됐다.",
+    "location": {
+      "name": "인도 마디아프라데시 보팔",
+      "country": "인도",
+      "lat": 23.28,
+      "lng": 77.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.3,
+      "temp_min_c": 14.4,
+      "temp_max_c": 27.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.8,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.2800&longitude=77.3400&start_date=1984-12-03&end_date=1984-12-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 12월 3일, 인도 마디아프라데시 보팔에서 '보팔 가스 유출 참사'의 장면이 펼쳐졌습니다. 미국계 화학공장에서 유독가스가 누출돼 수십만 명이 피해를 입어 세계 최악의 산업재해가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 인도 마디아프라데시 보팔 격자는 흐림(WMO 3)에 최저 14.4°C·최고 27.3°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 11.8km/h였습니다.",
+      "significance": "미국계 화학공장에서 유독가스가 누출돼 수십만 명이 피해를 입어 세계 최악의 산업재해가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 보팔 가스 누출 사고 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%ED%8C%94_%EA%B0%80%EC%8A%A4_%EB%88%84%EC%B6%9C_%EC%82%AC%EA%B3%A0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1984",
+      "bhopal",
+      "disaster"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1984년 12월 3일, 인도 마디아프라데시 보팔의 하늘은 ERA5 재분석 최저 14.4°C·최고 27.3°C의 흐림 날씨였다. 그 하늘 아래 '보팔 가스 유출 참사'의 장면이 남았다."
+  },
+  {
+    "id": "kr-yoon-martial-law-2024",
+    "slug": "yoon-martial-law-2024",
+    "mmdd": "12-03",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 12월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "비상계엄 선포",
+    "one_liner": "2024년 12월 3일, 윤석열 대통령이 심야에 비상계엄을 선포했고 국회가 즉시 해제 요구 결의로 맞섰다.",
+    "location": {
+      "name": "대한민국 서울 용산 대통령실",
+      "country": "대한민국",
+      "lat": 37.5324,
+      "lng": 126.9757
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -0.8,
+      "temp_min_c": -4.0,
+      "temp_max_c": 2.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.0,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5324&longitude=126.9757&start_date=2024-12-03&end_date=2024-12-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 12월 3일, 대한민국 서울 용산 대통령실에서 '비상계엄 선포'의 장면이 펼쳐졌습니다. 윤석열 대통령이 심야에 비상계엄을 선포했고 국회가 즉시 해제 요구 결의로 맞섰다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 용산 대통령실 격자는 흐림(WMO 3)에 최저 -4.0°C·최고 2.6°C(일평균 -0.8°C)였고, 강수량 0.0mm, 최대 풍속 11.0km/h였습니다.",
+      "significance": "윤석열 대통령이 심야에 비상계엄을 선포했고 국회가 즉시 해제 요구 결의로 맞섰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 12.3 내란 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/12.3_%EB%82%B4%EB%9E%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "kr",
+      "overcast",
+      "2024",
+      "yoon",
+      "martial",
+      "law"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2024년 12월 3일, 대한민국 서울 용산 대통령실의 하늘은 ERA5 재분석 최저 -4.0°C·최고 2.6°C의 흐림 날씨였다. 그 하늘 아래 '비상계엄 선포'의 장면이 남았다."
   }
 ]

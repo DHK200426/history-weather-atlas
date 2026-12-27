@@ -219,5 +219,76 @@
       "verified": true
     },
     "whyThisDaySky": "1940년 1월 7일, 라테 도로의 숲은 깊은 눈에 파묻혀 있었다. 그 눈과 혹한 속에서 핀란드군이 소련군 종대를 무너뜨렸다."
+  },
+  {
+    "id": "world-galileo-jupiter-moons-1610",
+    "slug": "galileo-jupiter-moons-1610",
+    "mmdd": "01-07",
+    "year": 1610,
+    "solar_year": 1610,
+    "display_date": "1610년 1월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "갈릴레오, 목성의 위성 발견",
+    "one_liner": "1610년 1월 7일, 망원경으로 목성 주위의 위성을 관측해 지구 중심 우주관에 결정적 반증을 댔다.",
+    "location": {
+      "name": "이탈리아 파도바",
+      "country": "베네치아 공화국",
+      "lat": 45.4064,
+      "lng": 11.8768
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑은 밤하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 정성 기록 — 기온·강수 계측 수치 없음",
+      "raw_text": "On the 7th day of January in the present year, 1610, in the first hour of the following night, when I was viewing the constellations of the heavens through a telescope, the planet Jupiter presented itself to my view... (Galileo Galilei, Sidereus Nuncius)",
+      "hanja_seal": null,
+      "source_name": "갈릴레오 《별들의 전령》(Sidereus Nuncius, 1610) — NASA JPL 인용",
+      "source_url": "https://www.jpl.nasa.gov/blog/2010/1/400th-anniversary-of-galileos-discovery"
+    },
+    "editorial": {
+      "summary": "1610년 1월 7일, 이탈리아 파도바에서 '갈릴레오, 목성의 위성 발견'의 장면이 펼쳐졌습니다. 망원경으로 목성 주위의 위성을 관측해 지구 중심 우주관에 결정적 반증을 댔다.",
+      "weather_context": "갈릴레오는 《별들의 전령》에서 1610년 1월 7일 밤 처음으로 망원경으로 하늘의 별자리를 살피다 목성 곁에서 밝은 작은 별 셋을 보았다고 적었습니다. 별을 관측할 수 있을 만큼 하늘이 열린 밤이었음이 원문의 관측 기록으로 확인됩니다.",
+      "significance": "망원경으로 목성 주위의 위성을 관측해 지구 중심 우주관에 결정적 반증을 댔다.",
+      "sources": [
+        {
+          "title": "갈릴레오 《별들의 전령》(Sidereus Nuncius, 1610) — NASA JPL 인용",
+          "url": "https://www.jpl.nasa.gov/blog/2010/1/400th-anniversary-of-galileos-discovery"
+        },
+        {
+          "title": "Wikipedia — 목성의 위성 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AA%A9%EC%84%B1%EC%9D%98_%EC%9C%84%EC%84%B1"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "world",
+      "clear",
+      "1610",
+      "galileo",
+      "jupiter",
+      "moons"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1610년 1월 7일 밤, 갈릴레오가 망원경으로 목성 곁의 작은 별 셋을 처음 본 맑은 밤하늘이었다."
   }
 ]

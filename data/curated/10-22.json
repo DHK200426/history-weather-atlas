@@ -197,5 +197,71 @@
     "whyThisDaySky": "2008년 10월 22일, 벵골만의 새벽 하늘을 찬드라얀 1호가 달을 향해 떠올랐다.",
     "time_of_day": "dawn",
     "local_time_label": "오전 6시 22분 (IST)"
+  },
+  {
+    "id": "world-edison-lightbulb-1879",
+    "slug": "edison-lightbulb-1879",
+    "mmdd": "10-22",
+    "year": 1879,
+    "solar_year": 1879,
+    "display_date": "1879년 10월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에디슨 전구 실험 성공",
+    "one_liner": "1879년 10월 22일, 탄소 필라멘트 전구가 오래 빛나 전등의 실용화를 앞당겼다.",
+    "location": {
+      "name": "미국 뉴저지 멘로파크",
+      "country": "미국",
+      "lat": 40.5187,
+      "lng": -74.4121
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.9,
+      "temp_min_c": 10.2,
+      "temp_max_c": 17.6,
+      "precip_mm": 5.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1879_TMIN_2m.nc?var=tmin&latitude=40.5187&longitude=285.5879&time_start=1879-10-22T00:00:00Z&time_end=1879-10-22T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1879년 10월 22일, 미국 뉴저지 멘로파크에서 '에디슨 전구 실험 성공'의 장면이 펼쳐졌습니다. 탄소 필라멘트 전구가 오래 빛나 전등의 실용화를 앞당겼다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴저지 멘로파크 격자는 최저 10.2°C·최고 17.6°C, 강수량 5.0mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "탄소 필라멘트 전구가 오래 빛나 전등의 실용화를 앞당겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 토머스 에디슨 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A8%B8%EC%8A%A4_%EC%97%90%EB%94%94%EC%8A%A8"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1879",
+      "edison",
+      "lightbulb"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1879년 10월 22일, 미국 뉴저지 멘로파크의 하늘은 20CRv3 재분석 최저 10.2°C·최고 17.6°C의 비 내리는 날씨였다. 그 하늘 아래 '에디슨 전구 실험 성공'의 장면이 남았다."
   }
 ]

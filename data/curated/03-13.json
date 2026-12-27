@@ -216,5 +216,75 @@
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1888년 3월 13일, 리터섬 화산의 한쪽이 바다로 무너지며 15m의 쓰나미가 주변 섬들을 삼켰다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-herschel-uranus-1781",
+    "slug": "herschel-uranus-1781",
+    "mmdd": "03-13",
+    "year": 1781,
+    "solar_year": 1781,
+    "display_date": "1781년 3월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허셜 천왕성 발견",
+    "one_liner": "1781년 3월 13일, 망원경으로 태양계의 일곱 번째 행성 천왕성을 찾아냈다.",
+    "location": {
+      "name": "영국 배스 뉴킹스트리트",
+      "country": "영국",
+      "lat": 51.3811,
+      "lng": -2.359
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "clear",
+      "label": "맑은 저녁 하늘",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 정성 기록 — 기온·강수 계측 수치 없음",
+      "raw_text": "on the clear Tuesday evening of March 13, 1781, as 42-year-old William Herschel hunkered down at the eyepiece of his 6.2-inch Newtonian reflector, he saw something he did not expect. (Astronomy Magazine)",
+      "hanja_seal": null,
+      "source_name": "Astronomy Magazine — William Herschel and the discovery of Uranus (2021)",
+      "source_url": "https://www.astronomy.com/science/march-13-marks-240-years-since-william-herschel-discovered-uranus/"
+    },
+    "editorial": {
+      "summary": "1781년 3월 13일, 영국 배스 뉴킹스트리트에서 '허셜 천왕성 발견'의 장면이 펼쳐졌습니다. 망원경으로 태양계의 일곱 번째 행성 천왕성을 찾아냈다.",
+      "weather_context": "천문학 저널 Astronomy의 기록에 따르면 1781년 3월 13일 화요일 저녁 영국 배스의 하늘은 맑았고, 허셜은 6.2인치 반사망원경으로 천왕성을 처음 발견했습니다.",
+      "significance": "망원경으로 태양계의 일곱 번째 행성 천왕성을 찾아냈다.",
+      "sources": [
+        {
+          "title": "Astronomy Magazine — William Herschel and the discovery of Uranus (2021)",
+          "url": "https://www.astronomy.com/science/march-13-marks-240-years-since-william-herschel-discovered-uranus/"
+        },
+        {
+          "title": "Wikipedia — 천왕성 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%99%95%EC%84%B1"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "world",
+      "clear",
+      "1781",
+      "herschel",
+      "uranus"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1781년 3월 13일 저녁, 배스의 맑은 하늘 아래에서 허셜이 천왕성을 발견했다."
   }
 ]

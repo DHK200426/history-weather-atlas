@@ -231,5 +231,71 @@
     "whyThisDaySky": "1969년 10월 29일 밤, UCLA의 컴퓨터가 첫 메시지를 보내다 두 글자 만에 멈춰 섰다.",
     "time_of_day": "night",
     "local_time_label": "밤 10시 30분 (PST)"
+  },
+  {
+    "id": "kr-itaewon-crush-2022",
+    "slug": "itaewon-crush-2022",
+    "mmdd": "10-29",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 10월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "이태원 참사",
+    "one_liner": "2022년 10월 29일, 핼러윈 인파가 몰린 이태원 골목에서 대규모 압사 참사가 일어났다.",
+    "location": {
+      "name": "대한민국 서울 용산구 이태원",
+      "country": "대한민국",
+      "lat": 37.5345,
+      "lng": 126.9946
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.0,
+      "temp_min_c": 6.2,
+      "temp_max_c": 18.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5345&longitude=126.9946&start_date=2022-10-29&end_date=2022-10-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 10월 29일, 대한민국 서울 용산구 이태원에서 '이태원 참사'의 장면이 펼쳐졌습니다. 핼러윈 인파가 몰린 이태원 골목에서 대규모 압사 참사가 일어났다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 용산구 이태원 격자는 흐림(WMO 3)에 최저 6.2°C·최고 18.3°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 9.8km/h였습니다.",
+      "significance": "핼러윈 인파가 몰린 이태원 골목에서 대규모 압사 참사가 일어났다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 이태원 참사 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%9C%EC%9B%90_%EC%B0%B8%EC%82%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "overcast",
+      "2022",
+      "itaewon",
+      "crush"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2022년 10월 29일, 대한민국 서울 용산구 이태원의 하늘은 ERA5 재분석 최저 6.2°C·최고 18.3°C의 흐림 날씨였다. 그 하늘 아래 '이태원 참사'의 장면이 남았다."
   }
 ]

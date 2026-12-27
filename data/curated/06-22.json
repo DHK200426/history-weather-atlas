@@ -151,5 +151,71 @@
     },
     "whyThisDaySky": "1941년 6월 22일 새벽, 소련 서부의 하늘 아래로 380만 병력이 밀려들었다.",
     "time_of_day": "dawn"
+  },
+  {
+    "id": "world-france-armistice-1940",
+    "slug": "france-armistice-1940",
+    "mmdd": "06-22",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프랑스 항복",
+    "one_liner": "1940년 6월 22일, 독일이 서유럽을 제압하며 전쟁의 판도가 나치 우세로 기울었다.",
+    "location": {
+      "name": "프랑스 콩피에뉴",
+      "country": "프랑스",
+      "lat": 49.4147,
+      "lng": 2.8261
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 17.9,
+      "temp_min_c": 11.3,
+      "temp_max_c": 24.5,
+      "precip_mm": 2.9,
+      "wind_kmh_max": 14.2,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4147&longitude=2.8261&start_date=1940-06-22&end_date=1940-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 6월 22일, 프랑스 콩피에뉴에서 '프랑스 항복'의 장면이 펼쳐졌습니다. 독일이 서유럽을 제압하며 전쟁의 판도가 나치 우세로 기울었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 콩피에뉴 격자는 비(WMO 61)에 최저 11.3°C·최고 24.5°C(일평균 17.9°C)였고, 강수량 2.9mm, 최대 풍속 14.2km/h였습니다.",
+      "significance": "독일이 서유럽을 제압하며 전쟁의 판도가 나치 우세로 기울었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Armistice of 22 June 1940 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Armistice_of_22_June_1940"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1940",
+      "france",
+      "armistice"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1940년 6월 22일, 프랑스 콩피에뉴의 하늘은 ERA5 재분석 최저 11.3°C·최고 24.5°C의 비 날씨였다. 그 하늘 아래 '프랑스 항복'의 장면이 남았다."
   }
 ]

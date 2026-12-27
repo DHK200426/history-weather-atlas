@@ -150,5 +150,205 @@
       "verified": true
     },
     "whyThisDaySky": "1968년 5월 25일, 192m의 강철 아치가 미시시피강변의 하늘을 향해 서며 서부 개척을 기렸다."
+  },
+  {
+    "id": "world-star-wars-premiere-1977",
+    "slug": "star-wars-premiere-1977",
+    "mmdd": "05-25",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 5월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스타워즈 개봉",
+    "one_liner": "1977년 5월 25일, 조지 루카스의 SF 영화가 개봉해 블록버스터 시대와 대중문화의 새 지형을 열었다.",
+    "location": {
+      "name": "미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장",
+      "country": "미국",
+      "lat": 34.1022,
+      "lng": -118.3406
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
+      "temp_min_c": 11.0,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 15.2,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3406&start_date=1977-05-25&end_date=1977-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 5월 25일, 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장에서 '스타워즈 개봉'의 장면이 펼쳐졌습니다. 조지 루카스의 SF 영화가 개봉해 블록버스터 시대와 대중문화의 새 지형을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장 격자는 이슬비(WMO 51)에 최저 11.0°C·최고 20.5°C(일평균 14.9°C)였고, 강수량 0.1mm, 최대 풍속 15.2km/h였습니다.",
+      "significance": "조지 루카스의 SF 영화가 개봉해 블록버스터 시대와 대중문화의 새 지형을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 스타워즈 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%80%EC%9B%8C%EC%A6%88"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1977",
+      "star",
+      "wars",
+      "premiere"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1977년 5월 25일, 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장의 하늘은 ERA5 재분석 최저 11.0°C·최고 20.5°C의 이슬비 날씨였다. 그 하늘 아래 '스타워즈 개봉'의 장면이 남았다."
+  },
+  {
+    "id": "world-phoenix-landing-2008",
+    "slug": "phoenix-landing-2008",
+    "mmdd": "05-25",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 5월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "피닉스 화성 착륙",
+    "one_liner": "2008년 5월 25일, 화성 극지방에 내려 얼음과 토양을 분석해 물의 흔적을 확인했다.",
+    "location": {
+      "name": "미국 애리조나 투손 애리조나대 (관제)",
+      "country": "미국",
+      "lat": 32.2319,
+      "lng": -110.9536
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 21.1,
+      "temp_min_c": 12.3,
+      "temp_max_c": 30.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.9,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.2319&longitude=-110.9536&start_date=2008-05-25&end_date=2008-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 5월 25일, 미국 애리조나 투손 애리조나대 (관제)에서 '피닉스 화성 착륙'의 장면이 펼쳐졌습니다. 화성 극지방에 내려 얼음과 토양을 분석해 물의 흔적을 확인했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 애리조나 투손 애리조나대 (관제) 격자는 맑음(WMO 0)에 최저 12.3°C·최고 30.0°C(일평균 21.1°C)였고, 강수량 0.0mm, 최대 풍속 22.9km/h였습니다.",
+      "significance": "화성 극지방에 내려 얼음과 토양을 분석해 물의 흔적을 확인했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Phoenix (spacecraft) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Phoenix_%28spacecraft%29"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "clear",
+      "2008",
+      "phoenix",
+      "landing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 5월 25일, 미국 애리조나 투손 애리조나대 (관제)의 하늘은 ERA5 재분석 최저 12.3°C·최고 30.0°C의 맑음 날씨였다. 그 하늘 아래 '피닉스 화성 착륙'의 장면이 남았다."
+  },
+  {
+    "id": "world-dragon-iss-docking-2012",
+    "slug": "dragon-iss-docking-2012",
+    "mmdd": "05-25",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 5월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "드래곤 우주선 ISS 도킹",
+    "one_liner": "2012년 5월 25일, 민간 우주선이 처음으로 국제우주정거장에 도킹해 민간 우주 운송 시대가 열렸다.",
+    "location": {
+      "name": "미국 텍사스 휴스턴 NASA 존슨 우주센터 (관제)",
+      "country": "미국",
+      "lat": 29.55,
+      "lng": -95.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 26.9,
+      "temp_min_c": 24.5,
+      "temp_max_c": 29.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 26.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5500&longitude=-95.0900&start_date=2012-05-25&end_date=2012-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 5월 25일, 미국 텍사스 휴스턴 NASA 존슨 우주센터 (관제)에서 '드래곤 우주선 ISS 도킹'의 장면이 펼쳐졌습니다. 민간 우주선이 처음으로 국제우주정거장에 도킹해 민간 우주 운송 시대가 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스 휴스턴 NASA 존슨 우주센터 (관제) 격자는 흐림(WMO 3)에 최저 24.5°C·최고 29.9°C(일평균 26.9°C)였고, 강수량 0.0mm, 최대 풍속 26.9km/h였습니다.",
+      "significance": "민간 우주선이 처음으로 국제우주정거장에 도킹해 민간 우주 운송 시대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dragon C2+ (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dragon_C2%2B"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "2012",
+      "dragon",
+      "iss",
+      "docking"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 5월 25일, 미국 텍사스 휴스턴 NASA 존슨 우주센터 (관제)의 하늘은 ERA5 재분석 최저 24.5°C·최고 29.9°C의 흐림 날씨였다. 그 하늘 아래 '드래곤 우주선 ISS 도킹'의 장면이 남았다."
   }
 ]

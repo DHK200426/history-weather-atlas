@@ -217,5 +217,72 @@
       "verified": true
     },
     "whyThisDaySky": "1989년 12월 10일, 울란바토르의 매서운 겨울 하늘 아래 광장에 모인 사람들이 몽골 최초의 공개 민주화 시위를 열었다."
+  },
+  {
+    "id": "world-universal-declaration-human-rights-1948",
+    "slug": "universal-declaration-human-rights-1948",
+    "mmdd": "12-10",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 12월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세계인권선언 채택",
+    "one_liner": "1948년 12월 10일, 제2차 세계대전 참화 뒤 모든 사람의 권리를 국제적으로 선언했다.",
+    "location": {
+      "name": "프랑스 파리 샤요궁",
+      "country": "프랑스",
+      "lat": 48.8625,
+      "lng": 2.2878
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 6.9,
+      "temp_min_c": 4.8,
+      "temp_max_c": 8.4,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 20.2,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8625&longitude=2.2878&start_date=1948-12-10&end_date=1948-12-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 12월 10일, 프랑스 파리 샤요궁에서 '세계인권선언 채택'의 장면이 펼쳐졌습니다. 제2차 세계대전 참화 뒤 모든 사람의 권리를 국제적으로 선언했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 샤요궁 격자는 이슬비(WMO 53)에 최저 4.8°C·최고 8.4°C(일평균 6.9°C)였고, 강수량 0.9mm, 최대 풍속 20.2km/h였습니다.",
+      "significance": "제2차 세계대전 참화 뒤 모든 사람의 권리를 국제적으로 선언했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 세계 인권 선언 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84_%EC%9D%B8%EA%B6%8C_%EC%84%A0%EC%96%B8"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1948",
+      "universal",
+      "declaration",
+      "human"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1948년 12월 10일, 프랑스 파리 샤요궁의 하늘은 ERA5 재분석 최저 4.8°C·최고 8.4°C의 이슬비 날씨였다. 그 하늘 아래 '세계인권선언 채택'의 장면이 남았다."
   }
 ]

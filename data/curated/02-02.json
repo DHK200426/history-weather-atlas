@@ -141,5 +141,71 @@
     "whyThisDaySky": "1925년 2월 2일, 영하의 알래스카 하늘 아래를 5일 반 동안 달려온 개썰매가 디프테리아 혈청을 노움에 전했다.",
     "time_of_day": "dawn",
     "local_time_label": "새벽 5시 30분경 (AKT)"
+  },
+  {
+    "id": "world-ulysses-published-1922",
+    "slug": "ulysses-published-1922",
+    "mmdd": "02-02",
+    "year": 1922,
+    "solar_year": 1922,
+    "display_date": "1922년 2월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "율리시스 출간",
+    "one_liner": "1922년 2월 2일, 제임스 조이스의 소설이 40세 생일에 파리에서 출간돼 현대주의 문학의 정점이 됐다.",
+    "location": {
+      "name": "프랑스 파리 셰익스피어 앤 컴퍼니",
+      "country": "프랑스",
+      "lat": 48.8508,
+      "lng": 2.3386
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "강한 비",
+      "wmo_code": null,
+      "temp_c": 7.8,
+      "temp_min_c": 4.4,
+      "temp_max_c": 11.2,
+      "precip_mm": 16.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1922_TMIN_2m.nc?var=tmin&latitude=48.8508&longitude=2.3386&time_start=1922-02-02T00:00:00Z&time_end=1922-02-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1922년 2월 2일, 프랑스 파리 셰익스피어 앤 컴퍼니에서 '율리시스 출간'의 장면이 펼쳐졌습니다. 제임스 조이스의 소설이 40세 생일에 파리에서 출간돼 현대주의 문학의 정점이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 셰익스피어 앤 컴퍼니 격자는 최저 4.4°C·최고 11.2°C, 강수량 16.1mm의 강한 비가 내리는 날씨로 재분석됩니다.",
+      "significance": "제임스 조이스의 소설이 40세 생일에 파리에서 출간돼 현대주의 문학의 정점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ulysses (novel) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ulysses_%28novel%29"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "world",
+      "heavy-rain",
+      "1922",
+      "ulysses",
+      "published"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1922년 2월 2일, 프랑스 파리 셰익스피어 앤 컴퍼니의 하늘은 20CRv3 재분석 최저 4.4°C·최고 11.2°C의 강한 비가 내리는 날씨였다. 그 하늘 아래 '율리시스 출간'의 장면이 남았다."
   }
 ]

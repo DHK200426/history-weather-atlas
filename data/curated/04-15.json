@@ -304,5 +304,71 @@
     "time_of_day": "night",
     "local_time_label": "새벽 02:20 침몰 (북대서양)",
     "whyThisDaySky": "달빛도 파도도 없이 잔잔하고 차가운 북대서양의 밤, 타이타닉호가 빙산과 충돌했다."
+  },
+  {
+    "id": "world-paris-exposition-1900",
+    "slug": "paris-exposition-1900",
+    "mmdd": "04-15",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파리 만국박람회 개막",
+    "one_liner": "1900년 4월 15일, 에펠탑을 상징으로 한 세기말 박람회가 산업·문화의 새로운 세기를 예고했다.",
+    "location": {
+      "name": "프랑스 파리 샹드마르스·그랑 팔레",
+      "country": "프랑스",
+      "lat": 48.866,
+      "lng": 2.313
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.4,
+      "temp_min_c": 6.7,
+      "temp_max_c": 18.1,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=48.8660&longitude=2.3130&time_start=1900-04-15T00:00:00Z&time_end=1900-04-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 4월 15일, 프랑스 파리 샹드마르스·그랑 팔레에서 '파리 만국박람회 개막'의 장면이 펼쳐졌습니다. 에펠탑을 상징으로 한 세기말 박람회가 산업·문화의 새로운 세기를 예고했다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 샹드마르스·그랑 팔레 격자는 최저 6.7°C·최고 18.1°C, 강수량 0.3mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "에펠탑을 상징으로 한 세기말 박람회가 산업·문화의 새로운 세기를 예고했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Exposition Universelle (1900) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_%281900%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1900",
+      "paris",
+      "exposition"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1900년 4월 15일, 프랑스 파리 샹드마르스·그랑 팔레의 하늘은 20CRv3 재분석 최저 6.7°C·최고 18.1°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '파리 만국박람회 개막'의 장면이 남았다."
   }
 ]

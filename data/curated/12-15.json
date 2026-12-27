@@ -152,5 +152,139 @@
       "verified": true
     },
     "whyThisDaySky": "1965년 12월 15일, 케이프케네디의 하늘을 가른 제미니 6A가 궤도에서 제미니 7호를 만나 인류 첫 우주 랑데부를 이뤘다."
+  },
+  {
+    "id": "world-gone-with-the-wind-premiere-1939",
+    "slug": "gone-with-the-wind-premiere-1939",
+    "mmdd": "12-15",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 12월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바람과 함께 사라지다 초연",
+    "one_liner": "1939년 12월 15일, 애틀랜타에서 초연된 영화가 할리우드 고전기의 대표작이 됐다.",
+    "location": {
+      "name": "미국 조지아 애틀랜타 로우스 그랜드 극장",
+      "country": "미국",
+      "lat": 33.757,
+      "lng": -84.385
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 5.5,
+      "temp_min_c": 1.1,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 30.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 30.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=33.7570&longitude=275.6150&time_start=1939-12-15T00:00:00Z&time_end=1939-12-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 12월 15일, 미국 조지아 애틀랜타 로우스 그랜드 극장에서 '바람과 함께 사라지다 초연'의 장면이 펼쳐졌습니다. 애틀랜타에서 초연된 영화가 할리우드 고전기의 대표작이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 조지아 애틀랜타 로우스 그랜드 극장 격자는 최저 1.1°C·최고 10.0°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "애틀랜타에서 초연된 영화가 할리우드 고전기의 대표작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Gone with the Wind (film) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_%28film%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1939",
+      "gone",
+      "with",
+      "wind"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1939년 12월 15일, 미국 조지아 애틀랜타 로우스 그랜드 극장의 하늘은 20CRv3 재분석 최저 1.1°C·최고 10.0°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '바람과 함께 사라지다 초연'의 장면이 남았다."
+  },
+  {
+    "id": "world-venera-7-venus-landing-1970",
+    "slug": "venera-7-venus-landing-1970",
+    "mmdd": "12-15",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 12월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베네라 7호 금성 착륙",
+    "one_liner": "1970년 12월 15일, 인류의 탐사선이 처음으로 다른 행성 표면에 연착륙해 자료를 보냈다.",
+    "location": {
+      "name": "소련 카자흐스탄 바이코누르 우주기지 (베네라 7호 관제)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -11.6,
+      "temp_min_c": -15.1,
+      "temp_max_c": -8.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.2,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1970-12-15&end_date=1970-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 12월 15일, 소련 카자흐스탄 바이코누르 우주기지 (베네라 7호 관제)에서 '베네라 7호 금성 착륙'의 장면이 펼쳐졌습니다. 인류의 탐사선이 처음으로 다른 행성 표면에 연착륙해 자료를 보냈다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 카자흐스탄 바이코누르 우주기지 (베네라 7호 관제) 격자는 흐림(WMO 3)에 최저 -15.1°C·최고 -8.1°C(일평균 -11.6°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다.",
+      "significance": "인류의 탐사선이 처음으로 다른 행성 표면에 연착륙해 자료를 보냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 베네라 7호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%84%A4%EB%9D%BC_7%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1970",
+      "venera",
+      "7",
+      "venus"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1970년 12월 15일, 소련 카자흐스탄 바이코누르 우주기지 (베네라 7호 관제)의 하늘은 ERA5 재분석 최저 -15.1°C·최고 -8.1°C의 흐림 날씨였다. 그 하늘 아래 '베네라 7호 금성 착륙'의 장면이 남았다."
   }
 ]

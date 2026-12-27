@@ -74,5 +74,71 @@
       "verified": true
     },
     "whyThisDaySky": "1996년 2월 29일, 1,425일 동안 이어진 사라예보 포위전이 끝났다. 도시의 하늘이 다시 열렸다."
+  },
+  {
+    "id": "world-agadir-earthquake-1960",
+    "slug": "agadir-earthquake-1960",
+    "mmdd": "02-29",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 2월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아가디르 대지진",
+    "one_liner": "1960년 2월 29일, 모로코 항구도시 아가디르를 강진이 덮쳐 1만 명 이상이 희생됐다.",
+    "location": {
+      "name": "모로코 아가디르",
+      "country": "모로코",
+      "lat": 30.4278,
+      "lng": -9.5981
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.4,
+      "temp_min_c": 13.4,
+      "temp_max_c": 27.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.6,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.4278&longitude=-9.5981&start_date=1960-02-29&end_date=1960-02-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 2월 29일, 모로코 아가디르에서 '아가디르 대지진'의 장면이 펼쳐졌습니다. 모로코 항구도시 아가디르를 강진이 덮쳐 1만 명 이상이 희생됐다.",
+      "weather_context": "ERA5 재분석에서 이날 모로코 아가디르 격자는 흐림(WMO 3)에 최저 13.4°C·최고 27.8°C(일평균 20.4°C)였고, 강수량 0.0mm, 최대 풍속 8.6km/h였습니다.",
+      "significance": "모로코 항구도시 아가디르를 강진이 덮쳐 1만 명 이상이 희생됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1960 Agadir earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1960_Agadir_earthquake"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1960",
+      "agadir",
+      "earthquake"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1960년 2월 29일, 모로코 아가디르의 하늘은 ERA5 재분석 최저 13.4°C·최고 27.8°C의 흐림 날씨였다. 그 하늘 아래 '아가디르 대지진'의 장면이 남았다."
   }
 ]

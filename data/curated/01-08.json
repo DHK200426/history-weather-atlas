@@ -204,5 +204,72 @@
     "sensitive": false,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "1815년 1월 8일, 영군은 짙은 안개 속에서 뉴올리언스의 미군 진지로 다가갔다. 그러나 진지 앞에서 안개가 걷히며 그들을 집중 사격에 노출시켰다."
+  },
+  {
+    "id": "world-wilson-fourteen-points-1918",
+    "slug": "wilson-fourteen-points-1918",
+    "mmdd": "01-08",
+    "year": 1918,
+    "solar_year": 1918,
+    "display_date": "1918년 1월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "윌슨의 14개조 평화 원칙",
+    "one_liner": "1918년 1월 8일, 민족자결과 국제연맹 구상을 제시해 1차대전 후 국제 질서의 청사진이 됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 국회의사당",
+      "country": "미국",
+      "lat": 38.8899,
+      "lng": -77.0091
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -2.8,
+      "temp_min_c": -7.1,
+      "temp_max_c": 1.4,
+      "precip_mm": 0.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1918_TMIN_2m.nc?var=tmin&latitude=38.8899&longitude=282.9909&time_start=1918-01-08T00:00:00Z&time_end=1918-01-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1918년 1월 8일, 미국 워싱턴 D.C. 국회의사당에서 '윌슨의 14개조 평화 원칙'의 장면이 펼쳐졌습니다. 민족자결과 국제연맹 구상을 제시해 1차대전 후 국제 질서의 청사진이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 -7.1°C·최고 1.4°C, 강수량 0.7mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "significance": "민족자결과 국제연맹 구상을 제시해 1차대전 후 국제 질서의 청사진이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 14개조 평화 원칙 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/14%EA%B0%9C%EC%A1%B0_%ED%8F%89%ED%99%94_%EC%9B%90%EC%B9%99"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1918",
+      "wilson",
+      "fourteen",
+      "points"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1918년 1월 8일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 -7.1°C·최고 1.4°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '윌슨의 14개조 평화 원칙'의 장면이 남았다."
   }
 ]

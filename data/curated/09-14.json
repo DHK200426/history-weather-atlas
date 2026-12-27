@@ -194,5 +194,71 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "2015년 9월 14일, 두 블랙홀이 보낸 시공간의 물결이 지구의 하늘 아래에서 처음으로 잡혔다."
+  },
+  {
+    "id": "world-capital-volume1-1867",
+    "slug": "capital-volume1-1867",
+    "mmdd": "09-14",
+    "year": 1867,
+    "solar_year": 1867,
+    "display_date": "1867년 9월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자본론 1권 출간",
+    "one_liner": "1867년 9월 14일, 마르크스가 자본주의 체계를 분석한 책을 내놓아 사회주의 운동의 이론적 토대가 됐다.",
+    "location": {
+      "name": "독일 함부르크",
+      "country": "독일",
+      "lat": 53.5511,
+      "lng": 9.9937
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.3,
+      "temp_min_c": 12.9,
+      "temp_max_c": 17.7,
+      "precip_mm": 4.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1867_TMIN_2m.nc?var=tmin&latitude=53.5511&longitude=9.9937&time_start=1867-09-14T00:00:00Z&time_end=1867-09-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1867년 9월 14일, 독일 함부르크에서 '자본론 1권 출간'의 장면이 펼쳐졌습니다. 마르크스가 자본주의 체계를 분석한 책을 내놓아 사회주의 운동의 이론적 토대가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 함부르크 격자는 최저 12.9°C·최고 17.7°C, 강수량 4.1mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "마르크스가 자본주의 체계를 분석한 책을 내놓아 사회주의 운동의 이론적 토대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 카를 마르크스 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A5%BC_%EB%A7%88%EB%A5%B4%ED%81%AC%EC%8A%A4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1867",
+      "capital",
+      "volume1"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1867년 9월 14일, 독일 함부르크의 하늘은 20CRv3 재분석 최저 12.9°C·최고 17.7°C의 비 내리는 날씨였다. 그 하늘 아래 '자본론 1권 출간'의 장면이 남았다."
   }
 ]

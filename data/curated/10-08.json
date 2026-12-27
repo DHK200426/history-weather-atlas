@@ -223,5 +223,71 @@
       "verified": true
     },
     "whyThisDaySky": "1951년 10월 8일, 널문리 콩밭 위 하늘 아래로 휴전회담의 무대가 옮겨졌다."
+  },
+  {
+    "id": "kr-eulmi-incident-1895",
+    "slug": "eulmi-incident-1895",
+    "mmdd": "10-08",
+    "year": 1895,
+    "solar_year": 1895,
+    "display_date": "1895년 10월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "을미사변",
+    "one_liner": "1895년 10월 8일, 일본 공사 미우라의 지휘 아래 경복궁에 난입한 자객들이 명성황후를 시해했다.",
+    "location": {
+      "name": "조선 한양 경복궁",
+      "country": "조선",
+      "lat": 37.5796,
+      "lng": 126.977
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.6,
+      "temp_min_c": 12.4,
+      "temp_max_c": 18.7,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1895_TMIN_2m.nc?var=tmin&latitude=37.5796&longitude=126.9770&time_start=1895-10-08T00:00:00Z&time_end=1895-10-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1895년 10월 8일, 조선 한양 경복궁에서 '을미사변'의 장면이 펼쳐졌습니다. 일본 공사 미우라의 지휘 아래 경복궁에 난입한 자객들이 명성황후를 시해했다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 한양 경복궁 격자는 최저 12.4°C·최고 18.7°C, 강수량 0.1mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "일본 공사 미우라의 지휘 아래 경복궁에 난입한 자객들이 명성황후를 시해했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 을미사변 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%84%EB%AF%B8%EC%82%AC%EB%B3%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "partly-cloudy",
+      "1895",
+      "eulmi",
+      "incident"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1895년 10월 8일, 조선 한양 경복궁의 하늘은 20CRv3 재분석 최저 12.4°C·최고 18.7°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '을미사변'의 장면이 남았다."
   }
 ]

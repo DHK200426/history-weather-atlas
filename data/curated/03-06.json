@@ -218,5 +218,72 @@
       "verified": true
     },
     "whyThisDaySky": "1945년 3월 6일, 라인강 서쪽의 쾰른이 미군 손에 넘어갔다. 전쟁의 끝이 가까워지고 있었다."
+  },
+  {
+    "id": "world-mendeleev-periodic-table-1869",
+    "slug": "mendeleev-periodic-table-1869",
+    "mmdd": "03-06",
+    "year": 1869,
+    "solar_year": 1869,
+    "display_date": "1869년 3월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "멘델레예프 주기율표",
+    "one_liner": "1869년 3월 6일, 원소를 원자량 순으로 배열해 화학 원소 체계의 청사진을 그렸다.",
+    "location": {
+      "name": "러시아 상트페테르부르크",
+      "country": "러시아 제국",
+      "lat": 59.9343,
+      "lng": 30.3351
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -3.7,
+      "temp_min_c": -4.9,
+      "temp_max_c": -2.5,
+      "precip_mm": 4.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 9.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 9.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1869_TMIN_2m.nc?var=tmin&latitude=59.9343&longitude=30.3351&time_start=1869-03-06T00:00:00Z&time_end=1869-03-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1869년 3월 6일, 러시아 상트페테르부르크에서 '멘델레예프 주기율표'의 장면이 펼쳐졌습니다. 원소를 원자량 순으로 배열해 화학 원소 체계의 청사진을 그렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 상트페테르부르크 격자는 최저 -4.9°C·최고 -2.5°C, 강수량 4.3mm의 눈 내리는 추운 날씨로 재분석됩니다.",
+      "significance": "원소를 원자량 순으로 배열해 화학 원소 체계의 청사진을 그렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 주기율표 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A3%BC%EA%B8%B0%EC%9C%A8%ED%91%9C"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "world",
+      "snow",
+      "1869",
+      "mendeleev",
+      "periodic",
+      "table"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1869년 3월 6일, 러시아 상트페테르부르크의 하늘은 20CRv3 재분석 최저 -4.9°C·최고 -2.5°C의 눈 내리는 추운 날씨였다. 그 하늘 아래 '멘델레예프 주기율표'의 장면이 남았다."
   }
 ]

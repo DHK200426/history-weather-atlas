@@ -152,5 +152,71 @@
       "verified": true
     },
     "whyThisDaySky": "1985년 7월 13일, 이슬비 내리는 웸블리의 하늘 아래에서 세계가 한 무대를 함께 지켜봤다."
+  },
+  {
+    "id": "world-first-world-cup-1930",
+    "slug": "first-world-cup-1930",
+    "mmdd": "07-13",
+    "year": 1930,
+    "solar_year": 1930,
+    "display_date": "1930년 7월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 월드컵 개막",
+    "one_liner": "1930년 7월 13일, 몬테비데오에서 첫 FIFA 월드컵이 열려 세계 최대의 축구 축제가 시작됐다.",
+    "location": {
+      "name": "우루과이 몬테비데오 에스타디오 센테나리오",
+      "country": "우루과이",
+      "lat": -34.8944,
+      "lng": -56.1539
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.9,
+      "temp_min_c": 7.7,
+      "temp_max_c": 10.1,
+      "precip_mm": 2.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1930_TMIN_2m.nc?var=tmin&latitude=-34.8944&longitude=303.8461&time_start=1930-07-13T00:00:00Z&time_end=1930-07-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1930년 7월 13일, 우루과이 몬테비데오 에스타디오 센테나리오에서 '제1회 월드컵 개막'의 장면이 펼쳐졌습니다. 몬테비데오에서 첫 FIFA 월드컵이 열려 세계 최대의 축구 축제가 시작됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 우루과이 몬테비데오 에스타디오 센테나리오 격자는 최저 7.7°C·최고 10.1°C, 강수량 2.3mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "몬테비데오에서 첫 FIFA 월드컵이 열려 세계 최대의 축구 축제가 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — FIFA 월드컵 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/FIFA_%EC%9B%94%EB%93%9C%EC%BB%B5"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1930",
+      "first",
+      "cup"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1930년 7월 13일, 우루과이 몬테비데오 에스타디오 센테나리오의 하늘은 20CRv3 재분석 최저 7.7°C·최고 10.1°C의 비 내리는 날씨였다. 그 하늘 아래 '제1회 월드컵 개막'의 장면이 남았다."
   }
 ]

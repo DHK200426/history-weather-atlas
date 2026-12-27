@@ -141,5 +141,72 @@
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1120년 11월 25일 밤, 영국 해협의 어두운 하늘 아래에서 왕세자를 태운 화이트십이 암초에 부딪혀 가라앉았다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-einstein-general-relativity-1915",
+    "slug": "einstein-general-relativity-1915",
+    "mmdd": "11-25",
+    "year": 1915,
+    "solar_year": 1915,
+    "display_date": "1915년 11월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아인슈타인 일반상대성이론 발표",
+    "one_liner": "1915년 11월 25일, 중력을 시공간의 휘어짐으로 설명해 현대 우주론의 토대가 됐다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.52,
+      "lng": 13.405
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.5,
+      "temp_min_c": -0.6,
+      "temp_max_c": 3.6,
+      "precip_mm": 4.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1915_TMIN_2m.nc?var=tmin&latitude=52.5200&longitude=13.4050&time_start=1915-11-25T00:00:00Z&time_end=1915-11-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1915년 11월 25일, 독일 베를린에서 '아인슈타인 일반상대성이론 발표'의 장면이 펼쳐졌습니다. 중력을 시공간의 휘어짐으로 설명해 현대 우주론의 토대가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자는 최저 -0.6°C·최고 3.6°C, 강수량 4.0mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "중력을 시공간의 휘어짐으로 설명해 현대 우주론의 토대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 일반 상대성이론 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%B0%98_%EC%83%81%EB%8C%80%EC%84%B1%EC%9D%B4%EB%A1%A0"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1915",
+      "einstein",
+      "general",
+      "relativity"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1915년 11월 25일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -0.6°C·최고 3.6°C의 비 내리는 날씨였다. 그 하늘 아래 '아인슈타인 일반상대성이론 발표'의 장면이 남았다."
   }
 ]

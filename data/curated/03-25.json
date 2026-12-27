@@ -75,5 +75,71 @@
     },
     "whyThisDaySky": "1965년 3월 25일, 2만 5천 명의 행진대가 몽고메리의 하늘 아래에 닿았다. 유권자권리법을 불러낸 행진의 끝이었다.",
     "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-treaty-rome-1957",
+    "slug": "treaty-rome-1957",
+    "mmdd": "03-25",
+    "year": 1957,
+    "solar_year": 1957,
+    "display_date": "1957년 3월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "로마 조약",
+    "one_liner": "1957년 3월 25일, 유럽경제공동체가 출범해 오늘날 유럽연합의 토대가 놓였다.",
+    "location": {
+      "name": "이탈리아 로마 카피톨리노 언덕",
+      "country": "이탈리아",
+      "lat": 41.8933,
+      "lng": 12.4829
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 12.6,
+      "temp_min_c": 9.7,
+      "temp_max_c": 18.8,
+      "precip_mm": 14.7,
+      "wind_kmh_max": 12.3,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.8933&longitude=12.4829&start_date=1957-03-25&end_date=1957-03-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1957년 3월 25일, 이탈리아 로마 카피톨리노 언덕에서 '로마 조약'의 장면이 펼쳐졌습니다. 유럽경제공동체가 출범해 오늘날 유럽연합의 토대가 놓였다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 로마 카피톨리노 언덕 격자는 비(WMO 63)에 최저 9.7°C·최고 18.8°C(일평균 12.6°C)였고, 강수량 14.7mm, 최대 풍속 12.3km/h였습니다.",
+      "significance": "유럽경제공동체가 출범해 오늘날 유럽연합의 토대가 놓였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 로마 조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%A7%88_%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1957",
+      "treaty",
+      "rome"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1957년 3월 25일, 이탈리아 로마 카피톨리노 언덕의 하늘은 ERA5 재분석 최저 9.7°C·최고 18.8°C의 비 날씨였다. 그 하늘 아래 '로마 조약'의 장면이 남았다."
   }
 ]

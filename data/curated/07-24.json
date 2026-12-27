@@ -74,5 +74,139 @@
       "verified": true
     },
     "whyThisDaySky": "1911년 7월 24일, 안데스의 구름 낀 하늘 아래에서 잉카의 도시 마추픽추가 세상에 알려졌다."
+  },
+  {
+    "id": "kr-japanese-protectorate-treaty-1907",
+    "slug": "japanese-protectorate-treaty-1907",
+    "mmdd": "07-24",
+    "year": 1907,
+    "solar_year": 1907,
+    "display_date": "1907년 7월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "정미7조약",
+    "one_liner": "1907년 7월 24일, 헤이그 특사 파견을 빌미로 고종을 퇴위시키고 군대 해산의 근거를 삼은 조약이다.",
+    "location": {
+      "name": "대한제국 한성부 덕수궁",
+      "country": "대한제국",
+      "lat": 37.5658,
+      "lng": 126.9748
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 20.7,
+      "temp_min_c": 16.9,
+      "temp_max_c": 24.5,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1907_TMIN_2m.nc?var=tmin&latitude=37.5658&longitude=126.9748&time_start=1907-07-24T00:00:00Z&time_end=1907-07-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1907년 7월 24일, 대한제국 한성부 덕수궁에서 '정미7조약'의 장면이 펼쳐졌습니다. 헤이그 특사 파견을 빌미로 고종을 퇴위시키고 군대 해산의 근거를 삼은 조약이다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 한성부 덕수궁 격자는 최저 16.9°C·최고 24.5°C, 강수량 0.1mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "헤이그 특사 파견을 빌미로 고종을 퇴위시키고 군대 해산의 근거를 삼은 조약이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 한일신협약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%9D%BC%EC%8B%A0%ED%98%91%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "partly-cloudy",
+      "1907",
+      "japanese",
+      "protectorate",
+      "treaty"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1907년 7월 24일, 대한제국 한성부 덕수궁의 하늘은 20CRv3 재분석 최저 16.9°C·최고 24.5°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '정미7조약'의 장면이 남았다."
+  },
+  {
+    "id": "world-apollo-11-splashdown-1969",
+    "slug": "apollo-11-splashdown-1969",
+    "mmdd": "07-24",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 7월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 11호 귀환",
+    "one_liner": "1969년 7월 24일, 달 착륙을 마친 세 우주인이 태평양에 무사히 귀환했다.",
+    "location": {
+      "name": "태평양 하와이 남서쪽 해상",
+      "country": "태평양",
+      "lat": 13.317,
+      "lng": -169.15
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.0,
+      "temp_min_c": 25.9,
+      "temp_max_c": 27.4,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 31.1,
+      "station_distance_km": 0.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.3170&longitude=-169.1500&start_date=1969-07-24&end_date=1969-07-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 7월 24일, 태평양 하와이 남서쪽 해상에서 '아폴로 11호 귀환'의 장면이 펼쳐졌습니다. 달 착륙을 마친 세 우주인이 태평양에 무사히 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 태평양 하와이 남서쪽 해상 격자는 이슬비(WMO 51)에 최저 25.9°C·최고 27.4°C(일평균 27.0°C)였고, 강수량 0.4mm, 최대 풍속 31.1km/h였습니다.",
+      "significance": "달 착륙을 마친 세 우주인이 태평양에 무사히 귀환했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 아폴로 11호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%8F%B4%EB%A1%9C_11%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1969",
+      "apollo",
+      "11",
+      "splashdown"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1969년 7월 24일, 태평양 하와이 남서쪽 해상의 하늘은 ERA5 재분석 최저 25.9°C·최고 27.4°C의 이슬비 날씨였다. 그 하늘 아래 '아폴로 11호 귀환'의 장면이 남았다."
   }
 ]

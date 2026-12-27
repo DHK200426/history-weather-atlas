@@ -130,5 +130,71 @@
     "whyThisDaySky": "2004년 12월 26일 아침, 무더운 인도양 앞바다에서 규모 9.1의 지진이 일어나 거대한 해일이 해안을 덮쳤다.",
     "time_of_day": "morning",
     "local_time_label": "오전 7시 58분 (현지)"
+  },
+  {
+    "id": "world-curies-radium-1898",
+    "slug": "curies-radium-1898",
+    "mmdd": "12-26",
+    "year": 1898,
+    "solar_year": 1898,
+    "display_date": "1898년 12월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "퀴리 부부 라듐 발견",
+    "one_liner": "1898년 12월 26일, 폴로늄에 이어 라듐을 분리해 방사선 연구와 의학 응용의 길을 열었다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 0.4,
+      "temp_min_c": -2.5,
+      "temp_max_c": 3.2,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1898_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1898-12-26T00:00:00Z&time_end=1898-12-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1898년 12월 26일, 프랑스 파리에서 '퀴리 부부 라듐 발견'의 장면이 펼쳐졌습니다. 폴로늄에 이어 라듐을 분리해 방사선 연구와 의학 응용의 길을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 격자는 최저 -2.5°C·최고 3.2°C의 쌀쌀하고 흐린 날씨로 재분석됐으며, 강수량 자료는 제공되지 않았습니다.",
+      "significance": "폴로늄에 이어 라듐을 분리해 방사선 연구와 의학 응용의 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 마리 퀴리 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A6%AC_%ED%80%B4%EB%A6%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1898",
+      "curies",
+      "radium"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1898년 12월 26일, 프랑스 파리의 하늘은 20CRv3 재분석 최저 -2.5°C·최고 3.2°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '퀴리 부부 라듐 발견'의 장면이 남았다."
   }
 ]

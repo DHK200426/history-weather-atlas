@@ -210,5 +210,72 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1609년 8월 25일, 베네치아 광장의 하늘 아래에서 갈릴레오가 망원경을 처음 공개했다."
+  },
+  {
+    "id": "world-voyager-2-neptune-1989",
+    "slug": "voyager-2-neptune-1989",
+    "mmdd": "08-25",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보이저 2호 해왕성 통과",
+    "one_liner": "1989년 8월 25일, 인류의 탐사선이 처음이자 마지막으로 해왕성을 근접 관측했다.",
+    "location": {
+      "name": "미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)",
+      "country": "미국",
+      "lat": 34.201,
+      "lng": -118.172
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 19.8,
+      "temp_min_c": 14.4,
+      "temp_max_c": 26.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.8,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2010&longitude=-118.1720&start_date=1989-08-25&end_date=1989-08-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 8월 25일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)에서 '보이저 2호 해왕성 통과'의 장면이 펼쳐졌습니다. 인류의 탐사선이 처음이자 마지막으로 해왕성을 근접 관측했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제) 격자는 구름 조금(WMO 2)에 최저 14.4°C·최고 26.4°C(일평균 19.8°C)였고, 강수량 0.0mm, 최대 풍속 12.8km/h였습니다.",
+      "significance": "인류의 탐사선이 처음이자 마지막으로 해왕성을 근접 관측했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 보이저 2호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%9D%B4%EC%A0%80_2%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1989",
+      "voyager",
+      "2",
+      "neptune"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1989년 8월 25일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)의 하늘은 ERA5 재분석 최저 14.4°C·최고 26.4°C의 구름 조금 날씨였다. 그 하늘 아래 '보이저 2호 해왕성 통과'의 장면이 남았다."
   }
 ]

@@ -208,5 +208,71 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1918년 10월 30일, 에게해 무드로스항의 하늘 아래에서 오스만의 600년 제국이 막을 내렸다."
+  },
+  {
+    "id": "world-gatt-signed-1947",
+    "slug": "gatt-signed-1947",
+    "mmdd": "10-30",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 10월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "GATT 협정 체결",
+    "one_liner": "1947년 10월 30일, 관세 인하와 무역 자유화의 다자 규범이 처음 세워져 WTO 체제의 토대가 됐다.",
+    "location": {
+      "name": "스위스 제네바",
+      "country": "스위스",
+      "lat": 46.2044,
+      "lng": 6.1432
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 10.7,
+      "temp_min_c": 4.4,
+      "temp_max_c": 16.6,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 4.6,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2044&longitude=6.1432&start_date=1947-10-30&end_date=1947-10-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 10월 30일, 스위스 제네바에서 'GATT 협정 체결'의 장면이 펼쳐졌습니다. 관세 인하와 무역 자유화의 다자 규범이 처음 세워져 WTO 체제의 토대가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 격자는 이슬비(WMO 51)에 최저 4.4°C·최고 16.6°C(일평균 10.7°C)였고, 강수량 0.5mm, 최대 풍속 4.6km/h였습니다.",
+      "significance": "관세 인하와 무역 자유화의 다자 규범이 처음 세워져 WTO 체제의 토대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 관세 무역 일반 협정 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8_%EB%AC%B4%EC%97%AD_%EC%9D%BC%EB%B0%98_%ED%98%91%EC%A0%95"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1947",
+      "gatt",
+      "signed"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1947년 10월 30일, 스위스 제네바의 하늘은 ERA5 재분석 최저 4.4°C·최고 16.6°C의 이슬비 날씨였다. 그 하늘 아래 'GATT 협정 체결'의 장면이 남았다."
   }
 ]

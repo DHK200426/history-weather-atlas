@@ -143,5 +143,71 @@
       "verified": true
     },
     "whyThisDaySky": "2011년 11월 26일, 케이프커내버럴의 하늘을 뚫고 큐리오시티를 실은 로켓이 화성으로 향했다."
+  },
+  {
+    "id": "world-alice-in-wonderland-1865",
+    "slug": "alice-in-wonderland-1865",
+    "mmdd": "11-26",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 11월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이상한 나라의 앨리스 출간",
+    "one_liner": "1865년 11월 26일, 루이스 캐럴의 동화가 출간돼 환상문학과 대중문화에 깊은 흔적을 남겼다.",
+    "location": {
+      "name": "영국 옥스퍼드",
+      "country": "영국",
+      "lat": 51.752,
+      "lng": -1.2577
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.5,
+      "temp_min_c": 4.0,
+      "temp_max_c": 9.0,
+      "precip_mm": 3.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=51.7520&longitude=358.7423&time_start=1865-11-26T00:00:00Z&time_end=1865-11-26T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 11월 26일, 영국 옥스퍼드에서 '이상한 나라의 앨리스 출간'의 장면이 펼쳐졌습니다. 루이스 캐럴의 동화가 출간돼 환상문학과 대중문화에 깊은 흔적을 남겼다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 옥스퍼드 격자는 최저 4.0°C·최고 9.0°C, 강수량 3.3mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "루이스 캐럴의 동화가 출간돼 환상문학과 대중문화에 깊은 흔적을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 이상한 나라의 앨리스 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%83%81%ED%95%9C_%EB%82%98%EB%9D%BC%EC%9D%98_%EC%95%A8%EB%A6%AC%EC%8A%A4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1865",
+      "alice",
+      "wonderland"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1865년 11월 26일, 영국 옥스퍼드의 하늘은 20CRv3 재분석 최저 4.0°C·최고 9.0°C의 비 내리는 날씨였다. 그 하늘 아래 '이상한 나라의 앨리스 출간'의 장면이 남았다."
   }
 ]

@@ -154,5 +154,71 @@
     "whyThisDaySky": "1856년 2월 20일, 뉴펀들랜드 앞바다에서 뉴욕행 범선이 빙산과 부딪혀 침몰했다. 구조된 사람은 단 한 명이었다.",
     "time_of_day": "morning",
     "local_time_label": "오전 9~10시경"
+  },
+  {
+    "id": "world-mir-launched-1986",
+    "slug": "mir-launched-1986",
+    "mmdd": "02-20",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 2월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미르 우주정거장 발사",
+    "one_liner": "1986년 2월 20일, 모듈형 우주정거장 미르가 발사돼 15년간 장기 우주 체류의 무대가 됐다.",
+    "location": {
+      "name": "소련 카자흐스탄 바이코누르 우주기지",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": -2.7,
+      "temp_min_c": -12.0,
+      "temp_max_c": 4.4,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 33.5,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1986-02-20&end_date=1986-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 2월 20일, 소련 카자흐스탄 바이코누르 우주기지에서 '미르 우주정거장 발사'의 장면이 펼쳐졌습니다. 모듈형 우주정거장 미르가 발사돼 15년간 장기 우주 체류의 무대가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 카자흐스탄 바이코누르 우주기지 격자는 이슬비(WMO 51)에 최저 -12.0°C·최고 4.4°C(일평균 -2.7°C)였고, 강수량 0.4mm, 최대 풍속 33.5km/h였습니다.",
+      "significance": "모듈형 우주정거장 미르가 발사돼 15년간 장기 우주 체류의 무대가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 미르 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%A5%B4"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1986",
+      "mir",
+      "launched"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1986년 2월 20일, 소련 카자흐스탄 바이코누르 우주기지의 하늘은 ERA5 재분석 최저 -12.0°C·최고 4.4°C의 이슬비 날씨였다. 그 하늘 아래 '미르 우주정거장 발사'의 장면이 남았다."
   }
 ]

@@ -216,5 +216,71 @@
     },
     "whyThisDaySky": "1961년 4월 17일, 피그스만의 새벽 하늘 아래에서 쿠바를 둘러싼 냉전의 전선이 열렸다.",
     "time_of_day": "dawn"
+  },
+  {
+    "id": "kr-treaty-shimonoseki-1895",
+    "slug": "treaty-shimonoseki-1895",
+    "mmdd": "04-17",
+    "year": 1895,
+    "solar_year": 1895,
+    "display_date": "1895년 4월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "시모노세키 조약",
+    "one_liner": "1895년 4월 17일, 청일전쟁을 끝낸 조약으로 청은 조선의 독립을 인정했지만 일본의 간섭이 커졌다.",
+    "location": {
+      "name": "일본 시모노세키 아카마 신궁",
+      "country": "일본",
+      "lat": 33.959,
+      "lng": 130.941
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.3,
+      "temp_min_c": 14.0,
+      "temp_max_c": 16.7,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 17.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 17.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1895_TMIN_2m.nc?var=tmin&latitude=33.9590&longitude=130.9410&time_start=1895-04-17T00:00:00Z&time_end=1895-04-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1895년 4월 17일, 일본 시모노세키 아카마 신궁에서 '시모노세키 조약'의 장면이 펼쳐졌습니다. 청일전쟁을 끝낸 조약으로 청은 조선의 독립을 인정했지만 일본의 간섭이 커졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 일본 시모노세키 아카마 신궁 격자는 최저 14.0°C·최고 16.7°C, 강수량 0.3mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "청일전쟁을 끝낸 조약으로 청은 조선의 독립을 인정했지만 일본의 간섭이 커졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 시모노세키 조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%AA%A8%EB%85%B8%EC%84%B8%ED%82%A4_%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "partly-cloudy",
+      "1895",
+      "treaty",
+      "shimonoseki"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1895년 4월 17일, 일본 시모노세키 아카마 신궁의 하늘은 20CRv3 재분석 최저 14.0°C·최고 16.7°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '시모노세키 조약'의 장면이 남았다."
   }
 ]

@@ -215,5 +215,139 @@
       "verified": true
     },
     "whyThisDaySky": "2023년 8월 8일, 강풍이 몰아친 마우이의 하늘 아래에서 라하이나가 불길에 휩싸였다."
+  },
+  {
+    "id": "kr-kim-dae-jung-abduction-1973",
+    "slug": "kim-dae-jung-abduction-1973",
+    "mmdd": "08-08",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 8월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김대중 납치 사건",
+    "one_liner": "1973년 8월 8일, 도쿄 호텔에서 중앙정보부 요원들에게 납치된 김대중이 5일 만에 서울에 나타났다.",
+    "location": {
+      "name": "일본 도쿄 호텔 그랜드팰리스",
+      "country": "일본",
+      "lat": 35.6873,
+      "lng": 139.7572
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 27.7,
+      "temp_min_c": 24.2,
+      "temp_max_c": 31.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6873&longitude=139.7572&start_date=1973-08-08&end_date=1973-08-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 8월 8일, 일본 도쿄 호텔 그랜드팰리스에서 '김대중 납치 사건'의 장면이 펼쳐졌습니다. 도쿄 호텔에서 중앙정보부 요원들에게 납치된 김대중이 5일 만에 서울에 나타났다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 호텔 그랜드팰리스 격자는 흐림(WMO 3)에 최저 24.2°C·최고 31.6°C(일평균 27.7°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "도쿄 호텔에서 중앙정보부 요원들에게 납치된 김대중이 5일 만에 서울에 나타났다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 김대중 납치 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%8C%80%EC%A4%91_%EB%82%A9%EC%B9%98_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "overcast",
+      "1973",
+      "kim",
+      "dae",
+      "jung"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1973년 8월 8일, 일본 도쿄 호텔 그랜드팰리스의 하늘은 ERA5 재분석 최저 24.2°C·최고 31.6°C의 흐림 날씨였다. 그 하늘 아래 '김대중 납치 사건'의 장면이 남았다."
+  },
+  {
+    "id": "world-beijing-olympics-opening-2008",
+    "slug": "beijing-olympics-opening-2008",
+    "mmdd": "08-08",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 8월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베이징 올림픽 개막",
+    "one_liner": "2008년 8월 8일, 중국이 첫 하계 올림픽을 열어 세계의 이목을 집중시켰다.",
+    "location": {
+      "name": "중국 베이징 국가체육장",
+      "country": "중국",
+      "lat": 39.9929,
+      "lng": 116.3965
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 29.4,
+      "temp_min_c": 24.8,
+      "temp_max_c": 35.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.5,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9929&longitude=116.3965&start_date=2008-08-08&end_date=2008-08-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 8월 8일, 중국 베이징 국가체육장에서 '베이징 올림픽 개막'의 장면이 펼쳐졌습니다. 중국이 첫 하계 올림픽을 열어 세계의 이목을 집중시켰다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 국가체육장 격자는 흐림(WMO 3)에 최저 24.8°C·최고 35.0°C(일평균 29.4°C)였고, 강수량 0.0mm, 최대 풍속 12.5km/h였습니다.",
+      "significance": "중국이 첫 하계 올림픽을 열어 세계의 이목을 집중시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2008년 하계 올림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2008%EB%85%84_%ED%95%98%EA%B3%84_%EC%98%AC%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "2008",
+      "beijing",
+      "olympics",
+      "opening"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 8월 8일, 중국 베이징 국가체육장의 하늘은 ERA5 재분석 최저 24.8°C·최고 35.0°C의 흐림 날씨였다. 그 하늘 아래 '베이징 올림픽 개막'의 장면이 남았다."
   }
 ]

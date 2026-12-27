@@ -152,5 +152,71 @@
       "verified": true
     },
     "whyThisDaySky": "1957년 12월 6일, 케이프커내버럴의 하늘로 1.2m 솟았던 뱅가드 TV-3가 발사대에서 폭발하며 미국의 첫 위성 도전이 물거품이 됐다."
+  },
+  {
+    "id": "world-13th-amendment-1865",
+    "slug": "13th-amendment-1865",
+    "mmdd": "12-06",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 12월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "헌법 13조 비준",
+    "one_liner": "1865년 12월 6일, 미국 헌법 수정 13조가 비준돼 노예제가 연방 차원에서 폐지됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 국회의사당",
+      "country": "미국",
+      "lat": 38.8899,
+      "lng": -77.0091
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 1.6,
+      "temp_min_c": -1.5,
+      "temp_max_c": 4.8,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=38.8899&longitude=282.9909&time_start=1865-12-06T00:00:00Z&time_end=1865-12-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 12월 6일, 미국 워싱턴 D.C. 국회의사당에서 '헌법 13조 비준'의 장면이 펼쳐졌습니다. 미국 헌법 수정 13조가 비준돼 노예제가 연방 차원에서 폐지됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 -1.5°C·최고 4.8°C, 강수량 0.9mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "significance": "미국 헌법 수정 13조가 비준돼 노예제가 연방 차원에서 폐지됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 미국 수정 헌법 제13조 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EA%B5%AD_%EC%88%98%EC%A0%95_%ED%97%8C%EB%B2%95_%EC%A0%9C13%EC%A1%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1865",
+      "13th",
+      "amendment"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1865년 12월 6일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 -1.5°C·최고 4.8°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '헌법 13조 비준'의 장면이 남았다."
   }
 ]

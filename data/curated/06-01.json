@@ -75,5 +75,71 @@
     },
     "whyThisDaySky": "1871년 6월 1일, 강화도 초지진의 하늘 아래에서 조선과 미국이 처음으로 포를 맞섰다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-cnn-launched-1980",
+    "slug": "cnn-launched-1980",
+    "mmdd": "06-01",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 6월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "CNN 개국",
+    "one_liner": "1980년 6월 1일, 세계 첫 24시간 뉴스 전문 채널이 개국해 뉴스 보도의 방식을 바꿨다.",
+    "location": {
+      "name": "미국 조지아 애틀랜타 CNN 센터",
+      "country": "미국",
+      "lat": 33.7578,
+      "lng": -84.3944
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.9,
+      "temp_min_c": 15.8,
+      "temp_max_c": 27.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.7578&longitude=-84.3944&start_date=1980-06-01&end_date=1980-06-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 6월 1일, 미국 조지아 애틀랜타 CNN 센터에서 'CNN 개국'의 장면이 펼쳐졌습니다. 세계 첫 24시간 뉴스 전문 채널이 개국해 뉴스 보도의 방식을 바꿨다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 조지아 애틀랜타 CNN 센터 격자는 흐림(WMO 3)에 최저 15.8°C·최고 27.9°C(일평균 22.9°C)였고, 강수량 0.0mm, 최대 풍속 12.7km/h였습니다.",
+      "significance": "세계 첫 24시간 뉴스 전문 채널이 개국해 뉴스 보도의 방식을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — CNN (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/CNN"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1980",
+      "cnn",
+      "launched"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1980년 6월 1일, 미국 조지아 애틀랜타 CNN 센터의 하늘은 ERA5 재분석 최저 15.8°C·최고 27.9°C의 흐림 날씨였다. 그 하늘 아래 'CNN 개국'의 장면이 남았다."
   }
 ]

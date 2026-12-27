@@ -286,5 +286,71 @@
     "time_of_day": "night",
     "local_time_label": "밤 22:00 개시",
     "whyThisDaySky": "ERA5 재분석 최저 −21.9°C의 눈보라가 개마고원 장진호를 덮친 밤, 한국전쟁 최악의 겨울 전투가 시작됐다."
+  },
+  {
+    "id": "kr-cairo-declaration-1943",
+    "slug": "cairo-declaration-1943",
+    "mmdd": "11-27",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 11월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "카이로 선언",
+    "one_liner": "1943년 11월 27일, 미·영·중이 발표한 선언으로 연합국이 한국의 독립을 약속했다.",
+    "location": {
+      "name": "이집트 카이로",
+      "country": "이집트",
+      "lat": 30.0444,
+      "lng": 31.2357
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.9,
+      "temp_min_c": 14.8,
+      "temp_max_c": 23.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0444&longitude=31.2357&start_date=1943-11-27&end_date=1943-11-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 11월 27일, 이집트 카이로에서 '카이로 선언'의 장면이 펼쳐졌습니다. 미·영·중이 발표한 선언으로 연합국이 한국의 독립을 약속했다.",
+      "weather_context": "ERA5 재분석에서 이날 이집트 카이로 격자는 흐림(WMO 3)에 최저 14.8°C·최고 23.6°C(일평균 18.9°C)였고, 강수량 0.0mm, 최대 풍속 18.4km/h였습니다.",
+      "significance": "미·영·중이 발표한 선언으로 연합국이 한국의 독립을 약속했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 카이로 선언 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%9D%B4%EB%A1%9C_%EC%84%A0%EC%96%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "overcast",
+      "1943",
+      "cairo",
+      "declaration"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1943년 11월 27일, 이집트 카이로의 하늘은 ERA5 재분석 최저 14.8°C·최고 23.6°C의 흐림 날씨였다. 그 하늘 아래 '카이로 선언'의 장면이 남았다."
   }
 ]

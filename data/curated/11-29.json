@@ -210,5 +210,72 @@
       "verified": true
     },
     "whyThisDaySky": "1961년 11월 29일, 케이프커내버럴의 하늘을 엔노스를 태운 머큐리 우주선이 뚫고 올랐다."
+  },
+  {
+    "id": "world-un-palestine-partition-1947",
+    "slug": "un-palestine-partition-1947",
+    "mmdd": "11-29",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 11월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유엔 팔레스타인 분할 결의",
+    "one_liner": "1947년 11월 29일, 유대인·아랍인 두 국가 구상이 이스라엘 건국과 중동 분쟁의 씨앗이 됐다.",
+    "location": {
+      "name": "미국 뉴욕 유엔 본부",
+      "country": "미국",
+      "lat": 40.7489,
+      "lng": -73.968
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 1.5,
+      "temp_min_c": -1.7,
+      "temp_max_c": 4.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.1,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1947-11-29&end_date=1947-11-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 11월 29일, 미국 뉴욕 유엔 본부에서 '유엔 팔레스타인 분할 결의'의 장면이 펼쳐졌습니다. 유대인·아랍인 두 국가 구상이 이스라엘 건국과 중동 분쟁의 씨앗이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 유엔 본부 격자는 구름 조금(WMO 2)에 최저 -1.7°C·최고 4.7°C(일평균 1.5°C)였고, 강수량 0.0mm, 최대 풍속 14.1km/h였습니다.",
+      "significance": "유대인·아랍인 두 국가 구상이 이스라엘 건국과 중동 분쟁의 씨앗이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — United Nations Partition Plan for Palestine (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Partition_Plan_for_Palestine"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1947",
+      "un",
+      "palestine",
+      "partition"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1947년 11월 29일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 -1.7°C·최고 4.7°C의 구름 조금 날씨였다. 그 하늘 아래 '유엔 팔레스타인 분할 결의'의 장면이 남았다."
   }
 ]

@@ -141,5 +141,71 @@
       "verified": true
     },
     "whyThisDaySky": "1982년 2월 15일, 대서양의 겨울 폭풍이 오션 레인저호를 덮쳤다. 30m의 파도 앞에서 84명이 바다에 남았다."
+  },
+  {
+    "id": "kr-singanhoe-founded-1927",
+    "slug": "singanhoe-founded-1927",
+    "mmdd": "02-15",
+    "year": 1927,
+    "solar_year": 1927,
+    "display_date": "1927년 2월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "신간회 창립",
+    "one_liner": "1927년 2월 15일, 사회주의·민족주의 세력이 결집해 항일 민족협동전선을 세웠다.",
+    "location": {
+      "name": "일제강점기 조선 경성부",
+      "country": "일제강점기 조선",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": 1.2,
+      "temp_min_c": -1.6,
+      "temp_max_c": 4.1,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1927_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1927-02-15T00:00:00Z&time_end=1927-02-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1927년 2월 15일, 일제강점기 조선 경성부에서 '신간회 창립'의 장면이 펼쳐졌습니다. 사회주의·민족주의 세력이 결집해 항일 민족협동전선을 세웠다.",
+      "weather_context": "20CRv3 재분석에서 이날 일제강점기 조선 경성부 격자는 최저 -1.6°C·최고 4.1°C, 강수량 0.2mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "significance": "사회주의·민족주의 세력이 결집해 항일 민족협동전선을 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 신간회 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EA%B0%84%ED%9A%8C"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "kr",
+      "overcast",
+      "1927",
+      "singanhoe",
+      "founded"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1927년 2월 15일, 일제강점기 조선 경성부의 하늘은 20CRv3 재분석 최저 -1.6°C·최고 4.1°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '신간회 창립'의 장면이 남았다."
   }
 ]

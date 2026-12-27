@@ -226,5 +226,72 @@
       "verified": true
     },
     "whyThisDaySky": "1989년 10월 18일, 케네디 우주센터의 하늘에서 아틀란티스호가 갈릴레오호를 싣고 떠올랐다."
+  },
+  {
+    "id": "world-guggenheim-bilbao-opens-1997",
+    "slug": "guggenheim-bilbao-opens-1997",
+    "mmdd": "10-18",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 10월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "빌바오 구겐하임 미술관 개관",
+    "one_liner": "1997년 10월 18일, 프랭크 게리가 설계한 미술관이 개관해 낙후 도시를 문화도시로 바꾼 대표 사례가 됐다.",
+    "location": {
+      "name": "스페인 빌바오 구겐하임 미술관",
+      "country": "스페인",
+      "lat": 43.268,
+      "lng": -2.934
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.7,
+      "temp_min_c": 17.6,
+      "temp_max_c": 23.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 32.8,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.2680&longitude=-2.9340&start_date=1997-10-18&end_date=1997-10-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 10월 18일, 스페인 빌바오 구겐하임 미술관에서 '빌바오 구겐하임 미술관 개관'의 장면이 펼쳐졌습니다. 프랭크 게리가 설계한 미술관이 개관해 낙후 도시를 문화도시로 바꾼 대표 사례가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 스페인 빌바오 구겐하임 미술관 격자는 흐림(WMO 3)에 최저 17.6°C·최고 23.8°C(일평균 20.7°C)였고, 강수량 0.0mm, 최대 풍속 32.8km/h였습니다.",
+      "significance": "프랭크 게리가 설계한 미술관이 개관해 낙후 도시를 문화도시로 바꾼 대표 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Guggenheim Museum Bilbao (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1997",
+      "guggenheim",
+      "bilbao",
+      "opens"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1997년 10월 18일, 스페인 빌바오 구겐하임 미술관의 하늘은 ERA5 재분석 최저 17.6°C·최고 23.8°C의 흐림 날씨였다. 그 하늘 아래 '빌바오 구겐하임 미술관 개관'의 장면이 남았다."
   }
 ]

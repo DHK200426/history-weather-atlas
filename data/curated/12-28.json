@@ -152,5 +152,72 @@
       "verified": false
     },
     "whyThisDaySky": "1943년 12월 28일, 이슬비와 진창, 추위가 감도는 오르토나에서 캐나다군이 '작은 스탈린그라드'라 불린 시가전을 끝냈다."
+  },
+  {
+    "id": "world-lumiere-first-screening-1895",
+    "slug": "lumiere-first-screening-1895",
+    "mmdd": "12-28",
+    "year": 1895,
+    "solar_year": 1895,
+    "display_date": "1895년 12월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뤼미에르 형제 첫 영화 상영",
+    "one_liner": "1895년 12월 28일, 파리의 그랑 카페에서 첫 유료 영화 상영이 이뤄져 영화 시대가 열렸다.",
+    "location": {
+      "name": "프랑스 파리 그랑 카페",
+      "country": "프랑스",
+      "lat": 48.871,
+      "lng": 2.3316
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 1.4,
+      "temp_min_c": 0.1,
+      "temp_max_c": 2.7,
+      "precip_mm": 4.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 19.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 19.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1895_TMIN_2m.nc?var=tmin&latitude=48.8710&longitude=2.3316&time_start=1895-12-28T00:00:00Z&time_end=1895-12-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1895년 12월 28일, 프랑스 파리 그랑 카페에서 '뤼미에르 형제 첫 영화 상영'의 장면이 펼쳐졌습니다. 파리의 그랑 카페에서 첫 유료 영화 상영이 이뤄져 영화 시대가 열렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 그랑 카페 격자는 최저 0.1°C·최고 2.7°C, 강수량 4.6mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "파리의 그랑 카페에서 첫 유료 영화 상영이 이뤄져 영화 시대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 뤼미에르 형제 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A4%BC%EB%AF%B8%EC%97%90%EB%A5%B4_%ED%98%95%EC%A0%9C"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1895",
+      "lumiere",
+      "first",
+      "screening"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1895년 12월 28일, 프랑스 파리 그랑 카페의 하늘은 20CRv3 재분석 최저 0.1°C·최고 2.7°C의 비 내리는 날씨였다. 그 하늘 아래 '뤼미에르 형제 첫 영화 상영'의 장면이 남았다."
   }
 ]

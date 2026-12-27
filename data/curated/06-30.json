@@ -141,5 +141,138 @@
     "whyThisDaySky": "1908년 6월 30일 아침, 시베리아의 하늘에서 거대한 불덩이가 터지며 숲이 쓰러졌다.",
     "time_of_day": "morning",
     "local_time_label": "아침 7시 14분경"
+  },
+  {
+    "id": "world-einstein-special-relativity-1905",
+    "slug": "einstein-special-relativity-1905",
+    "mmdd": "06-30",
+    "year": 1905,
+    "solar_year": 1905,
+    "display_date": "1905년 6월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아인슈타인 특수상대성이론",
+    "one_liner": "1905년 6월 30일, 시간과 공간이 절대적이지 않다는 혁명적 물리학을 내놓았다.",
+    "location": {
+      "name": "스위스 베른",
+      "country": "스위스",
+      "lat": 46.948,
+      "lng": 7.4474
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 16.9,
+      "temp_min_c": 11.5,
+      "temp_max_c": 22.4,
+      "precip_mm": 10.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 38.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 38.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1905_TMIN_2m.nc?var=tmin&latitude=46.9480&longitude=7.4474&time_start=1905-06-30T00:00:00Z&time_end=1905-06-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1905년 6월 30일, 스위스 베른에서 '아인슈타인 특수상대성이론'의 장면이 펼쳐졌습니다. 시간과 공간이 절대적이지 않다는 혁명적 물리학을 내놓았다.",
+      "weather_context": "20CRv3 재분석에서 이날 스위스 베른 격자는 최저 11.5°C·최고 22.4°C, 강수량 10.3mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "시간과 공간이 절대적이지 않다는 혁명적 물리학을 내놓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 특수 상대성이론 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8A%B9%EC%88%98_%EC%83%81%EB%8C%80%EC%84%B1%EC%9D%B4%EB%A1%A0"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1905",
+      "einstein",
+      "special",
+      "relativity"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1905년 6월 30일, 스위스 베른의 하늘은 20CRv3 재분석 최저 11.5°C·최고 22.4°C의 비 내리는 날씨였다. 그 하늘 아래 '아인슈타인 특수상대성이론'의 장면이 남았다."
+  },
+  {
+    "id": "world-congo-independence-1960",
+    "slug": "congo-independence-1960",
+    "mmdd": "06-30",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 6월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "콩고 독립",
+    "one_liner": "1960년 6월 30일, 벨기에 식민지가 독립하며 아프리카 17개국 독립의 물결이 거세졌다.",
+    "location": {
+      "name": "콩고 레오폴드빌(킨샤사)",
+      "country": "콩고",
+      "lat": -4.4419,
+      "lng": 15.2663
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.6,
+      "temp_min_c": 18.0,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 6.8,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.4419&longitude=15.2663&start_date=1960-06-30&end_date=1960-06-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 6월 30일, 콩고 레오폴드빌(킨샤사)에서 '콩고 독립'의 장면이 펼쳐졌습니다. 벨기에 식민지가 독립하며 아프리카 17개국 독립의 물결이 거세졌다.",
+      "weather_context": "ERA5 재분석에서 이날 콩고 레오폴드빌(킨샤사) 격자는 이슬비(WMO 51)에 최저 18.0°C·최고 29.7°C(일평균 23.6°C)였고, 강수량 0.1mm, 최대 풍속 6.8km/h였습니다.",
+      "significance": "벨기에 식민지가 독립하며 아프리카 17개국 독립의 물결이 거세졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 콩고 민주 공화국 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BD%A9%EA%B3%A0_%EB%AF%BC%EC%A3%BC_%EA%B3%B5%ED%99%94%EA%B5%AD"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1960",
+      "congo",
+      "independence"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1960년 6월 30일, 콩고 레오폴드빌(킨샤사)의 하늘은 ERA5 재분석 최저 18.0°C·최고 29.7°C의 이슬비 날씨였다. 그 하늘 아래 '콩고 독립'의 장면이 남았다."
   }
 ]

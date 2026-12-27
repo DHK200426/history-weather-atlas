@@ -74,5 +74,71 @@
       "verified": true
     },
     "whyThisDaySky": "2006년 1월 19일, 케이프커내버럴의 겨울 하늘을 뚫고 뉴 호라이즌스호가 명왕성을 향해 떠났다."
+  },
+  {
+    "id": "world-neon-patent-1915",
+    "slug": "neon-patent-1915",
+    "mmdd": "01-19",
+    "year": 1915,
+    "solar_year": 1915,
+    "display_date": "1915년 1월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "조지 클로드, 네온사인 특허",
+    "one_liner": "1915년 1월 19일, 네온 방전관으로 빛나는 간판을 만드는 기술이 특허를 받아 도시 야경을 바꿨다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 미국특허청",
+      "country": "미국",
+      "lat": 38.8986,
+      "lng": -77.0298
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 8.1,
+      "temp_min_c": 1.8,
+      "temp_max_c": 14.4,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1915_TMIN_2m.nc?var=tmin&latitude=38.8986&longitude=282.9702&time_start=1915-01-19T00:00:00Z&time_end=1915-01-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1915년 1월 19일, 미국 워싱턴 D.C. 미국특허청에서 '조지 클로드, 네온사인 특허'의 장면이 펼쳐졌습니다. 네온 방전관으로 빛나는 간판을 만드는 기술이 특허를 받아 도시 야경을 바꿨다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 미국특허청 격자는 최저 1.8°C·최고 14.4°C의 구름 조금 낀 날씨로 재분석됐으며, 강수량 자료는 제공되지 않았습니다.",
+      "significance": "네온 방전관으로 빛나는 간판을 만드는 기술이 특허를 받아 도시 야경을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Georges Claude (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Georges_Claude"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1915",
+      "neon",
+      "patent"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1915년 1월 19일, 미국 워싱턴 D.C. 미국특허청의 하늘은 20CRv3 재분석 최저 1.8°C·최고 14.4°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '조지 클로드, 네온사인 특허'의 장면이 남았다."
   }
 ]

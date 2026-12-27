@@ -217,5 +217,71 @@
       "verified": true
     },
     "whyThisDaySky": "2022년 1월 15일, 남태평양의 작은 화산섬이 하늘로 거대한 화산재 구름을 뿜어 올려 지구의 대기까지 흔들었다."
+  },
+  {
+    "id": "world-wikipedia-launched-2001",
+    "slug": "wikipedia-launched-2001",
+    "mmdd": "01-15",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 1월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "위키백과 출범",
+    "one_liner": "2001년 1월 15일, 누구나 편집하는 온라인 백과사전이 지식 공유의 방식을 바꿨다.",
+    "location": {
+      "name": "미국 캘리포니아 샌디에이고",
+      "country": "미국",
+      "lat": 32.7157,
+      "lng": -117.1611
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 10.6,
+      "temp_min_c": 7.9,
+      "temp_max_c": 13.4,
+      "precip_mm": 1.9,
+      "wind_kmh_max": 18.5,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7157&longitude=-117.1611&start_date=2001-01-15&end_date=2001-01-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 1월 15일, 미국 캘리포니아 샌디에이고에서 '위키백과 출범'의 장면이 펼쳐졌습니다. 누구나 편집하는 온라인 백과사전이 지식 공유의 방식을 바꿨다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 샌디에이고 격자는 이슬비(WMO 51)에 최저 7.9°C·최고 13.4°C(일평균 10.6°C)였고, 강수량 1.9mm, 최대 풍속 18.5km/h였습니다.",
+      "significance": "누구나 편집하는 온라인 백과사전이 지식 공유의 방식을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 위키백과 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "2001",
+      "wikipedia",
+      "launched"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2001년 1월 15일, 미국 캘리포니아 샌디에이고의 하늘은 ERA5 재분석 최저 7.9°C·최고 13.4°C의 이슬비 날씨였다. 그 하늘 아래 '위키백과 출범'의 장면이 남았다."
   }
 ]

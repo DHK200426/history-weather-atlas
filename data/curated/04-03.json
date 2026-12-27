@@ -227,5 +227,72 @@
     },
     "whyThisDaySky": "1860년 4월 3일, 대륙을 가로지르는 3,100km의 우편 길에서 말발굽이 처음 울렸다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-first-mobile-phone-call-1973",
+    "slug": "first-mobile-phone-call-1973",
+    "mmdd": "04-03",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 4월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "첫 휴대전화 통화",
+    "one_liner": "1973년 4월 3일, 마틴 쿱이 뉴욕 거리에서 첫 휴대전화 통화에 성공해 이동통신 시대가 시작됐다.",
+    "location": {
+      "name": "미국 뉴욕 맨해튼 6번가",
+      "country": "미국",
+      "lat": 40.7561,
+      "lng": -73.986
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 8.9,
+      "temp_min_c": 5.2,
+      "temp_max_c": 13.0,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 13.7,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7561&longitude=-73.9860&start_date=1973-04-03&end_date=1973-04-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 4월 3일, 미국 뉴욕 맨해튼 6번가에서 '첫 휴대전화 통화'의 장면이 펼쳐졌습니다. 마틴 쿱이 뉴욕 거리에서 첫 휴대전화 통화에 성공해 이동통신 시대가 시작됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 맨해튼 6번가 격자는 비(WMO 61)에 최저 5.2°C·최고 13.0°C(일평균 8.9°C)였고, 강수량 2.5mm, 최대 풍속 13.7km/h였습니다.",
+      "significance": "마틴 쿱이 뉴욕 거리에서 첫 휴대전화 통화에 성공해 이동통신 시대가 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 휴대 전화 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%9C%B4%EB%8C%80_%EC%A0%84%ED%99%94"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1973",
+      "first",
+      "mobile",
+      "phone"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1973년 4월 3일, 미국 뉴욕 맨해튼 6번가의 하늘은 ERA5 재분석 최저 5.2°C·최고 13.0°C의 비 날씨였다. 그 하늘 아래 '첫 휴대전화 통화'의 장면이 남았다."
   }
 ]

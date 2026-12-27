@@ -226,5 +226,72 @@
       "verified": true
     },
     "whyThisDaySky": "1911년 1월 18일, 샌프란시스코만의 겨울 하늘을 낮게 날아 배 갑판 위에 처음으로 바퀴를 내렸다."
+  },
+  {
+    "id": "world-german-empire-proclaimed-1871",
+    "slug": "german-empire-proclaimed-1871",
+    "mmdd": "01-18",
+    "year": 1871,
+    "solar_year": 1871,
+    "display_date": "1871년 1월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일 제국 선포",
+    "one_liner": "1871년 1월 18일, 프로이센 주도의 독일 통일이 완성돼 유럽 세력균형이 크게 바뀌었다.",
+    "location": {
+      "name": "프랑스 베르사유 궁전 거울의 방",
+      "country": "독일 제국",
+      "lat": 48.8049,
+      "lng": 2.1204
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 3.2,
+      "temp_min_c": 1.6,
+      "temp_max_c": 4.9,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 3.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 3.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1871_TMIN_2m.nc?var=tmin&latitude=48.8049&longitude=2.1204&time_start=1871-01-18T00:00:00Z&time_end=1871-01-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1871년 1월 18일, 프랑스 베르사유 궁전 거울의 방에서 '독일 제국 선포'의 장면이 펼쳐졌습니다. 프로이센 주도의 독일 통일이 완성돼 유럽 세력균형이 크게 바뀌었다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 베르사유 궁전 거울의 방 격자는 최저 1.6°C·최고 4.9°C의 구름 조금 낀 날씨로 재분석됐으며, 강수량 자료는 제공되지 않았습니다.",
+      "significance": "프로이센 주도의 독일 통일이 완성돼 유럽 세력균형이 크게 바뀌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 독일 제국 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8F%85%EC%9D%BC_%EC%A0%9C%EA%B5%AD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1871",
+      "german",
+      "empire",
+      "proclaimed"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1871년 1월 18일, 프랑스 베르사유 궁전 거울의 방의 하늘은 20CRv3 재분석 최저 1.6°C·최고 4.9°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '독일 제국 선포'의 장면이 남았다."
   }
 ]

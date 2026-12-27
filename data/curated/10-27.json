@@ -140,5 +140,72 @@
     },
     "whyThisDaySky": "1948년 10월 27일, 도노라 계곡의 하늘에 안개가 뚜껑처럼 덮이며 공기가 독해졌다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-nyc-subway-opened-1904",
+    "slug": "nyc-subway-opened-1904",
+    "mmdd": "10-27",
+    "year": 1904,
+    "solar_year": 1904,
+    "display_date": "1904년 10월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뉴욕 지하철 개통",
+    "one_liner": "1904년 10월 27일, 맨해튼 지하철이 처음 문을 열어 대도시 대중교통의 새 시대를 열었다.",
+    "location": {
+      "name": "미국 뉴욕 시청역",
+      "country": "미국",
+      "lat": 40.7132,
+      "lng": -74.0062
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 6.5,
+      "temp_min_c": 2.4,
+      "temp_max_c": 10.6,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1904_TMIN_2m.nc?var=tmin&latitude=40.7132&longitude=285.9938&time_start=1904-10-27T00:00:00Z&time_end=1904-10-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1904년 10월 27일, 미국 뉴욕 시청역에서 '뉴욕 지하철 개통'의 장면이 펼쳐졌습니다. 맨해튼 지하철이 처음 문을 열어 대도시 대중교통의 새 시대를 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 시청역 격자는 최저 2.4°C·최고 10.6°C, 강수량 0.4mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "맨해튼 지하철이 처음 문을 열어 대도시 대중교통의 새 시대를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 뉴욕 지하철 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%89%B4%EC%9A%95_%EC%A7%80%ED%95%98%EC%B2%A0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1904",
+      "nyc",
+      "subway",
+      "opened"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1904년 10월 27일, 미국 뉴욕 시청역의 하늘은 20CRv3 재분석 최저 2.4°C·최고 10.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '뉴욕 지하철 개통'의 장면이 남았다."
   }
 ]

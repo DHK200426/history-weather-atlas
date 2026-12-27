@@ -219,5 +219,72 @@
       "verified": true
     },
     "whyThisDaySky": "1945년 9월 2일, 이슬비 내리는 하노이 바딘 광장의 하늘 아래에서 호찌민이 독립을 선언했다."
+  },
+  {
+    "id": "kr-general-sherman-incident-1866",
+    "slug": "general-sherman-incident-1866",
+    "mmdd": "09-02",
+    "year": 1866,
+    "solar_year": 1866,
+    "display_date": "1866년 9월 2일 (음력 7월 24일)",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 음력 1866년 7월 24일이며, 이를 양력(그레고리력) 1866년 9월 2일로 환산했습니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "제너럴 셔먼호 사건",
+    "one_liner": "1866년 9월 2일 (음력 7월 24일), 미국 상선 제너럴 셔먼호가 대동강을 거슬러 올라와 통상을 요구하다 평양 관민의 공격으로 불탔다.",
+    "location": {
+      "name": "조선 평양 대동강",
+      "country": "조선",
+      "lat": 39.019,
+      "lng": 125.752
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 21.1,
+      "temp_min_c": 16.8,
+      "temp_max_c": 25.5,
+      "precip_mm": 5.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1866_TMIN_2m.nc?var=tmin&latitude=39.0190&longitude=125.7520&time_start=1866-09-02T00:00:00Z&time_end=1866-09-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1866년 9월 2일 (음력 7월 24일), 조선 평양 대동강에서 '제너럴 셔먼호 사건'의 장면이 펼쳐졌습니다. 미국 상선 제너럴 셔먼호가 대동강을 거슬러 올라와 통상을 요구하다 평양 관민의 공격으로 불탔다. 원기록은 음력 1866년 7월 24일이며, 이를 양력(그레고리력) 1866년 9월 2일로 환산했습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 평양 대동강 격자는 최저 16.8°C·최고 25.5°C, 강수량 5.3mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "미국 상선 제너럴 셔먼호가 대동강을 거슬러 올라와 통상을 요구하다 평양 관민의 공격으로 불탔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 제너럴셔먼호 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%84%88%EB%9F%B4%EC%85%94%EB%A8%BC%ED%98%B8_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "kr",
+      "rain",
+      "1866",
+      "general",
+      "sherman",
+      "incident"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1866년 9월 2일 (음력 7월 24일), 조선 평양 대동강의 하늘은 20CRv3 재분석 최저 16.8°C·최고 25.5°C의 비 내리는 날씨였다. 그 하늘 아래 '제너럴 셔먼호 사건'의 장면이 남았다."
   }
 ]

@@ -347,5 +347,71 @@
     "time_of_day": "dawn",
     "local_time_label": "새벽 06:45 (현지시각)",
     "whyThisDaySky": "태평양 무역풍이 불던 이른 아침, 비키니 환초 하늘 아래서 15메가톤급 수소폭탄이 터졌다."
+  },
+  {
+    "id": "world-becquerel-radioactivity-1896",
+    "slug": "becquerel-radioactivity-1896",
+    "mmdd": "03-01",
+    "year": 1896,
+    "solar_year": 1896,
+    "display_date": "1896년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베크렐 방사선 발견",
+    "one_liner": "1896년 3월 1일, 우라늄에서 스스로 나오는 방사선을 찾아 핵물리학의 문을 열었다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.8,
+      "temp_min_c": 7.2,
+      "temp_max_c": 10.4,
+      "precip_mm": 5.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1896_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1896-03-01T00:00:00Z&time_end=1896-03-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1896년 3월 1일, 프랑스 파리에서 '베크렐 방사선 발견'의 장면이 펼쳐졌습니다. 우라늄에서 스스로 나오는 방사선을 찾아 핵물리학의 문을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 격자는 최저 7.2°C·최고 10.4°C, 강수량 5.4mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "우라늄에서 스스로 나오는 방사선을 찾아 핵물리학의 문을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 방사선 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%A9%EC%82%AC%EC%84%A0"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1896",
+      "becquerel",
+      "radioactivity"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1896년 3월 1일, 프랑스 파리의 하늘은 20CRv3 재분석 최저 7.2°C·최고 10.4°C의 비 내리는 날씨였다. 그 하늘 아래 '베크렐 방사선 발견'의 장면이 남았다."
   }
 ]

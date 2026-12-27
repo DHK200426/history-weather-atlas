@@ -142,5 +142,205 @@
     "whyThisDaySky": "1978년 10월 16일 저녁, 시스티나 예배당 굴뚝에서 오른 흰 연기가 새 교황의 탄생을 하늘에 알렸다.",
     "time_of_day": "dusk",
     "local_time_label": "오후 6시 19분 (CET)"
+  },
+  {
+    "id": "world-ether-anesthesia-1846",
+    "slug": "ether-anesthesia-1846",
+    "mmdd": "10-16",
+    "year": 1846,
+    "solar_year": 1846,
+    "display_date": "1846년 10월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에테르 마취 첫 성공",
+    "one_liner": "1846년 10월 16일, 치과 수술에 에테르를 써 마취 없는 수술 시대를 끝냈다.",
+    "location": {
+      "name": "미국 매사추세츠 보스턴 매스제너럴병원",
+      "country": "미국",
+      "lat": 42.3631,
+      "lng": -71.0686
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 11.8,
+      "temp_min_c": 8.5,
+      "temp_max_c": 15.2,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1846_TMIN_2m.nc?var=tmin&latitude=42.3631&longitude=288.9314&time_start=1846-10-16T00:00:00Z&time_end=1846-10-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1846년 10월 16일, 미국 매사추세츠 보스턴 매스제너럴병원에서 '에테르 마취 첫 성공'의 장면이 펼쳐졌습니다. 치과 수술에 에테르를 써 마취 없는 수술 시대를 끝냈다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠 보스턴 매스제너럴병원 격자는 최저 8.5°C·최고 15.2°C, 강수량 0.6mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "치과 수술에 에테르를 써 마취 없는 수술 시대를 끝냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 마취 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%B7%A8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1846",
+      "ether",
+      "anesthesia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1846년 10월 16일, 미국 매사추세츠 보스턴 매스제너럴병원의 하늘은 20CRv3 재분석 최저 8.5°C·최고 15.2°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '에테르 마취 첫 성공'의 장면이 남았다."
+  },
+  {
+    "id": "world-cuban-missile-crisis-1962",
+    "slug": "cuban-missile-crisis-1962",
+    "mmdd": "10-16",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 10월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "쿠바 미사일 위기",
+    "one_liner": "1962년 10월 16일, 소련 미사일 기지 발견으로 핵전쟁 직전까지 갔던 13일의 위기가 시작됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 백악관",
+      "country": "미국",
+      "lat": 38.8977,
+      "lng": -77.0365
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 20.7,
+      "temp_min_c": 15.8,
+      "temp_max_c": 26.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.9,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1962-10-16&end_date=1962-10-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 10월 16일, 미국 워싱턴 D.C. 백악관에서 '쿠바 미사일 위기'의 장면이 펼쳐졌습니다. 소련 미사일 기지 발견으로 핵전쟁 직전까지 갔던 13일의 위기가 시작됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 백악관 격자는 구름 조금(WMO 2)에 최저 15.8°C·최고 26.3°C(일평균 20.7°C)였고, 강수량 0.0mm, 최대 풍속 14.9km/h였습니다.",
+      "significance": "소련 미사일 기지 발견으로 핵전쟁 직전까지 갔던 13일의 위기가 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 쿠바 미사일 위기 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%EB%B0%94_%EB%AF%B8%EC%82%AC%EC%9D%BC_%EC%9C%84%EA%B8%B0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1962",
+      "cuban",
+      "missile",
+      "crisis"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1962년 10월 16일, 미국 워싱턴 D.C. 백악관의 하늘은 ERA5 재분석 최저 15.8°C·최고 26.3°C의 구름 조금 날씨였다. 그 하늘 아래 '쿠바 미사일 위기'의 장면이 남았다."
+  },
+  {
+    "id": "world-black-power-salute-1968",
+    "slug": "black-power-salute-1968",
+    "mmdd": "10-16",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 10월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "흑인 파워 경례",
+    "one_liner": "1968년 10월 16일, 멕시코시티 올림픽 시상식에서 톰미 스미스와 존 카를로스가 주먹을 들어 인종차별에 항의했다.",
+    "location": {
+      "name": "멕시코 멕시코시티 올림픽 스타디움",
+      "country": "멕시코",
+      "lat": 19.3029,
+      "lng": -99.1505
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.9,
+      "temp_min_c": 8.9,
+      "temp_max_c": 22.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.4,
+      "station_distance_km": 6.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3029&longitude=-99.1505&start_date=1968-10-16&end_date=1968-10-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 10월 16일, 멕시코 멕시코시티 올림픽 스타디움에서 '흑인 파워 경례'의 장면이 펼쳐졌습니다. 멕시코시티 올림픽 시상식에서 톰미 스미스와 존 카를로스가 주먹을 들어 인종차별에 항의했다.",
+      "weather_context": "ERA5 재분석에서 이날 멕시코 멕시코시티 올림픽 스타디움 격자는 흐림(WMO 3)에 최저 8.9°C·최고 22.1°C(일평균 14.9°C)였고, 강수량 0.0mm, 최대 풍속 8.4km/h였습니다.",
+      "significance": "멕시코시티 올림픽 시상식에서 톰미 스미스와 존 카를로스가 주먹을 들어 인종차별에 항의했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1968 Olympics Black Power salute (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1968_Olympics_Black_Power_salute"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1968",
+      "black",
+      "power",
+      "salute"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1968년 10월 16일, 멕시코 멕시코시티 올림픽 스타디움의 하늘은 ERA5 재분석 최저 8.9°C·최고 22.1°C의 흐림 날씨였다. 그 하늘 아래 '흑인 파워 경례'의 장면이 남았다."
   }
 ]

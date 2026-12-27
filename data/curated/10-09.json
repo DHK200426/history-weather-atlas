@@ -206,5 +206,72 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1967년 10월 9일, 볼리비아 안데스 산골 학교의 하늘 아래에서 체 게바라의 생이 끝났다."
+  },
+  {
+    "id": "world-vajont-dam-landslide-1963",
+    "slug": "vajont-dam-landslide-1963",
+    "mmdd": "10-09",
+    "year": 1963,
+    "solar_year": 1963,
+    "display_date": "1963년 10월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바이온트 댐 산사태",
+    "one_liner": "1963년 10월 9일, 댐 저수지 산사태로 밀려온 물이 마을을 덮쳐 2천 명 가까이 희생됐다.",
+    "location": {
+      "name": "이탈리아 롱가로네 (바이온트 댐)",
+      "country": "이탈리아",
+      "lat": 46.266,
+      "lng": 12.339
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.9,
+      "temp_min_c": 2.2,
+      "temp_max_c": 17.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.7,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2660&longitude=12.3390&start_date=1963-10-09&end_date=1963-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1963년 10월 9일, 이탈리아 롱가로네 (바이온트 댐)에서 '바이온트 댐 산사태'의 장면이 펼쳐졌습니다. 댐 저수지 산사태로 밀려온 물이 마을을 덮쳐 2천 명 가까이 희생됐다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 롱가로네 (바이온트 댐) 격자는 흐림(WMO 3)에 최저 2.2°C·최고 17.0°C(일평균 9.9°C)였고, 강수량 0.0mm, 최대 풍속 7.7km/h였습니다.",
+      "significance": "댐 저수지 산사태로 밀려온 물이 마을을 덮쳐 2천 명 가까이 희생됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vajont Dam (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vajont_Dam"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1963",
+      "vajont",
+      "dam",
+      "landslide"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1963년 10월 9일, 이탈리아 롱가로네 (바이온트 댐)의 하늘은 ERA5 재분석 최저 2.2°C·최고 17.0°C의 흐림 날씨였다. 그 하늘 아래 '바이온트 댐 산사태'의 장면이 남았다."
   }
 ]

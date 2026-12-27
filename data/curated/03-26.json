@@ -152,5 +152,71 @@
     },
     "whyThisDaySky": "1971년 3월 26일, 동파키스탄의 밤하늘 아래에서 방글라데시 독립 선언이 터져 나왔다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "kr-cheonanham-sinking-2010",
+    "slug": "cheonanham-sinking-2010",
+    "mmdd": "03-26",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 3월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "천안함 침몰",
+    "one_liner": "2010년 3월 26일, 백령도 서남방 해역에서 천안함이 침몰해 46명이 전사했다.",
+    "location": {
+      "name": "백령도 서남방 해역",
+      "country": "대한민국",
+      "lat": 37.93,
+      "lng": 124.6
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 2.7,
+      "temp_min_c": 1.6,
+      "temp_max_c": 3.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 30.2,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9300&longitude=124.6000&start_date=2010-03-26&end_date=2010-03-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 3월 26일, 백령도 서남방 해역에서 '천안함 침몰'의 장면이 펼쳐졌습니다. 백령도 서남방 해역에서 천안함이 침몰해 46명이 전사했다.",
+      "weather_context": "ERA5 재분석에서 이날 백령도 서남방 해역 격자는 맑음(WMO 0)에 최저 1.6°C·최고 3.8°C(일평균 2.7°C)였고, 강수량 0.0mm, 최대 풍속 30.2km/h였습니다.",
+      "significance": "백령도 서남방 해역에서 천안함이 침몰해 46명이 전사했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 천안함 피격 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%95%88%ED%95%A8_%ED%94%BC%EA%B2%A9_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "kr",
+      "clear",
+      "2010",
+      "cheonanham",
+      "sinking"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 3월 26일, 백령도 서남방 해역의 하늘은 ERA5 재분석 최저 1.6°C·최고 3.8°C의 맑음 날씨였다. 그 하늘 아래 '천안함 침몰'의 장면이 남았다."
   }
 ]

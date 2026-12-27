@@ -201,5 +201,72 @@
     "sensitive": false,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "1886년 1월 6일 늦은 밤, 대평원에 다시 눈보라가 몰아쳤다. 바람에 실린 눈과 혹한이 들판의 소떼를 얼려 세웠다."
+  },
+  {
+    "id": "world-wegener-continental-drift-1912",
+    "slug": "wegener-continental-drift-1912",
+    "mmdd": "01-06",
+    "year": 1912,
+    "solar_year": 1912,
+    "display_date": "1912년 1월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베게너 대륙이동설 발표",
+    "one_liner": "1912년 1월 6일, 대륙이 움직인다는 가설을 내놓아 지질학계의 오랜 논쟁을 촉발했다.",
+    "location": {
+      "name": "독일 프랑크푸르트",
+      "country": "독일",
+      "lat": 50.1109,
+      "lng": 8.6821
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 4.7,
+      "temp_min_c": 2.8,
+      "temp_max_c": 6.6,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1912_TMIN_2m.nc?var=tmin&latitude=50.1109&longitude=8.6821&time_start=1912-01-06T00:00:00Z&time_end=1912-01-06T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1912년 1월 6일, 독일 프랑크푸르트에서 '베게너 대륙이동설 발표'의 장면이 펼쳐졌습니다. 대륙이 움직인다는 가설을 내놓아 지질학계의 오랜 논쟁을 촉발했다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 프랑크푸르트 격자는 최저 2.8°C·최고 6.6°C의 구름 조금 낀 날씨로 재분석됐으며, 강수량 자료는 제공되지 않았습니다.",
+      "significance": "대륙이 움직인다는 가설을 내놓아 지질학계의 오랜 논쟁을 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 대륙 이동설 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EB%A5%99_%EC%9D%B4%EB%8F%99%EC%84%A4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1912",
+      "wegener",
+      "continental",
+      "drift"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1912년 1월 6일, 독일 프랑크푸르트의 하늘은 20CRv3 재분석 최저 2.8°C·최고 6.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '베게너 대륙이동설 발표'의 장면이 남았다."
   }
 ]

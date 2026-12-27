@@ -130,5 +130,139 @@
     "whyThisDaySky": "1909년 10월 26일, 하얼빈역 플랫폼의 차가운 하늘 아래에서 총성이 울렸다.",
     "time_of_day": "morning",
     "local_time_label": "오전 9시 무렵"
+  },
+  {
+    "id": "kr-october-26-assassination-1979",
+    "slug": "october-26-assassination-1979",
+    "mmdd": "10-26",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 10월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "10·26 사건",
+    "one_liner": "1979년 10월 26일, 김재규 중앙정보부장이 박정희 대통령을 저격해 유신 체제가 막을 내렸다.",
+    "location": {
+      "name": "대한민국 서울 궁정동 안가",
+      "country": "대한민국",
+      "lat": 37.595,
+      "lng": 126.977
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.5,
+      "temp_min_c": 8.2,
+      "temp_max_c": 17.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5950&longitude=126.9770&start_date=1979-10-26&end_date=1979-10-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 10월 26일, 대한민국 서울 궁정동 안가에서 '10·26 사건'의 장면이 펼쳐졌습니다. 김재규 중앙정보부장이 박정희 대통령을 저격해 유신 체제가 막을 내렸다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 궁정동 안가 격자는 흐림(WMO 3)에 최저 8.2°C·최고 17.7°C(일평균 12.5°C)였고, 강수량 0.0mm, 최대 풍속 12.0km/h였습니다.",
+      "significance": "김재규 중앙정보부장이 박정희 대통령을 저격해 유신 체제가 막을 내렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 10·26 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/10%C2%B726_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "overcast",
+      "1979",
+      "october",
+      "26",
+      "assassination"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1979년 10월 26일, 대한민국 서울 궁정동 안가의 하늘은 ERA5 재분석 최저 8.2°C·최고 17.7°C의 흐림 날씨였다. 그 하늘 아래 '10·26 사건'의 장면이 남았다."
+  },
+  {
+    "id": "world-israel-jordan-peace-treaty-1994",
+    "slug": "israel-jordan-peace-treaty-1994",
+    "mmdd": "10-26",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 10월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이스라엘-요르단 평화조약",
+    "one_liner": "1994년 10월 26일, 중동 평화의 또 다른 축이 세워져 양국이 46년 만에 국교를 정상화했다.",
+    "location": {
+      "name": "요르단 와디 아라바",
+      "country": "요르단",
+      "lat": 29.55,
+      "lng": 35.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 26.2,
+      "temp_min_c": 21.6,
+      "temp_max_c": 31.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5500&longitude=35.0000&start_date=1994-10-26&end_date=1994-10-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 10월 26일, 요르단 와디 아라바에서 '이스라엘-요르단 평화조약'의 장면이 펼쳐졌습니다. 중동 평화의 또 다른 축이 세워져 양국이 46년 만에 국교를 정상화했다.",
+      "weather_context": "ERA5 재분석에서 이날 요르단 와디 아라바 격자는 맑음(WMO 0)에 최저 21.6°C·최고 31.7°C(일평균 26.2°C)였고, 강수량 0.0mm, 최대 풍속 17.7km/h였습니다.",
+      "significance": "중동 평화의 또 다른 축이 세워져 양국이 46년 만에 국교를 정상화했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Israel–Jordan peace treaty (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Jordan_peace_treaty"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "clear",
+      "1994",
+      "israel",
+      "jordan",
+      "peace"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1994년 10월 26일, 요르단 와디 아라바의 하늘은 ERA5 재분석 최저 21.6°C·최고 31.7°C의 맑음 날씨였다. 그 하늘 아래 '이스라엘-요르단 평화조약'의 장면이 남았다."
   }
 ]

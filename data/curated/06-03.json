@@ -141,5 +141,72 @@
       "verified": true
     },
     "whyThisDaySky": "1965년 6월 3일, 제미니 4호가 플로리다의 하늘을 가르며 미국 첫 우주유영을 예고했다."
+  },
+  {
+    "id": "world-earth-summit-rio-1992",
+    "slug": "earth-summit-rio-1992",
+    "mmdd": "06-03",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 6월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유엔 환경개발회의 개막",
+    "one_liner": "1992년 6월 3일, 리우에서 178개국이 모여 지속가능한 발전과 기후변화 협약의 틀을 논의했다.",
+    "location": {
+      "name": "브라질 리우데자네이루",
+      "country": "브라질",
+      "lat": -22.9068,
+      "lng": -43.1729
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.8,
+      "temp_min_c": 20.6,
+      "temp_max_c": 29.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.7,
+      "station_distance_km": 6.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9068&longitude=-43.1729&start_date=1992-06-03&end_date=1992-06-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 6월 3일, 브라질 리우데자네이루에서 '유엔 환경개발회의 개막'의 장면이 펼쳐졌습니다. 리우에서 178개국이 모여 지속가능한 발전과 기후변화 협약의 틀을 논의했다.",
+      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 격자는 맑음(WMO 0)에 최저 20.6°C·최고 29.0°C(일평균 23.8°C)였고, 강수량 0.0mm, 최대 풍속 7.7km/h였습니다.",
+      "significance": "리우에서 178개국이 모여 지속가능한 발전과 기후변화 협약의 틀을 논의했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Earth Summit (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Earth_Summit"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "clear",
+      "1992",
+      "earth",
+      "summit",
+      "rio"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1992년 6월 3일, 브라질 리우데자네이루의 하늘은 ERA5 재분석 최저 20.6°C·최고 29.0°C의 맑음 날씨였다. 그 하늘 아래 '유엔 환경개발회의 개막'의 장면이 남았다."
   }
 ]

@@ -207,5 +207,139 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1848년 3월 15일, 페슈트의 거리를 청년들과 시민들이 채우며 합스부르크에 맞서 자유를 외쳤다."
+  },
+  {
+    "id": "world-hubble-expanding-universe-1929",
+    "slug": "hubble-expanding-universe-1929",
+    "mmdd": "03-15",
+    "year": 1929,
+    "solar_year": 1929,
+    "display_date": "1929년 3월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "허블 우주팽창 발표",
+    "one_liner": "1929년 3월 15일, 먼 은하일수록 빠르게 멀어진다는 관측으로 우주팽창론을 세웠다.",
+    "location": {
+      "name": "미국 캘리포니아 마운트윌슨 천문대",
+      "country": "미국",
+      "lat": 34.2258,
+      "lng": -118.0574
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.5,
+      "temp_min_c": 5.4,
+      "temp_max_c": 19.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=34.2258&longitude=241.9426&time_start=1929-03-15T00:00:00Z&time_end=1929-03-15T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1929년 3월 15일, 미국 캘리포니아 마운트윌슨 천문대에서 '허블 우주팽창 발표'의 장면이 펼쳐졌습니다. 먼 은하일수록 빠르게 멀어진다는 관측으로 우주팽창론을 세웠다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아 마운트윌슨 천문대 격자는 최저 5.4°C·최고 19.6°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "먼 은하일수록 빠르게 멀어진다는 관측으로 우주팽창론을 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 에드윈 허블 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%93%9C%EC%9C%88_%ED%97%88%EB%B8%94"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1929",
+      "hubble",
+      "expanding",
+      "universe"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1929년 3월 15일, 미국 캘리포니아 마운트윌슨 천문대의 하늘은 20CRv3 재분석 최저 5.4°C·최고 19.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '허블 우주팽창 발표'의 장면이 남았다."
+  },
+  {
+    "id": "world-syrian-civil-war-2011",
+    "slug": "syrian-civil-war-2011",
+    "mmdd": "03-15",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 3월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "시리아 내전 발발",
+    "one_liner": "2011년 3월 15일, 정부의 시위 진압으로 내전이 시작돼 중동 최대의 난민 위기가 됐다.",
+    "location": {
+      "name": "시리아 다라",
+      "country": "시리아",
+      "lat": 32.6189,
+      "lng": 36.1021
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 11.2,
+      "temp_min_c": 2.5,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.5,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6189&longitude=36.1021&start_date=2011-03-15&end_date=2011-03-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 3월 15일, 시리아 다라에서 '시리아 내전 발발'의 장면이 펼쳐졌습니다. 정부의 시위 진압으로 내전이 시작돼 중동 최대의 난민 위기가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 시리아 다라 격자는 맑음(WMO 0)에 최저 2.5°C·최고 19.0°C(일평균 11.2°C)였고, 강수량 0.0mm, 최대 풍속 13.5km/h였습니다.",
+      "significance": "정부의 시위 진압으로 내전이 시작돼 중동 최대의 난민 위기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 시리아 내전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%A6%AC%EC%95%84_%EB%82%B4%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world",
+      "clear",
+      "2011",
+      "syrian",
+      "civil",
+      "war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2011년 3월 15일, 시리아 다라의 하늘은 ERA5 재분석 최저 2.5°C·최고 19.0°C의 맑음 날씨였다. 그 하늘 아래 '시리아 내전 발발'의 장면이 남았다."
   }
 ]

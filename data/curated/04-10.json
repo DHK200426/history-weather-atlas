@@ -130,5 +130,72 @@
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1815년 4월 10일, 탐보라에서 오른 재구름이 이듬해 지구의 하늘을 가려 여름을 빼앗았다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-m87-black-hole-image-2019",
+    "slug": "m87-black-hole-image-2019",
+    "mmdd": "04-10",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 4월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "M87 블랙홀 첫 영상",
+    "one_liner": "2019년 4월 10일, 사건지평선망원경이 인류 최초로 블랙홀 그림자를 촬영했다.",
+    "location": {
+      "name": "미국 매사추세츠 케임브리지 사건지평선망원경 관제",
+      "country": "미국",
+      "lat": 42.3736,
+      "lng": -71.1097
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 4.5,
+      "temp_min_c": 0.0,
+      "temp_max_c": 9.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.8,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3736&longitude=-71.1097&start_date=2019-04-10&end_date=2019-04-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 4월 10일, 미국 매사추세츠 케임브리지 사건지평선망원경 관제에서 'M87 블랙홀 첫 영상'의 장면이 펼쳐졌습니다. 사건지평선망원경이 인류 최초로 블랙홀 그림자를 촬영했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠 케임브리지 사건지평선망원경 관제 격자는 흐림(WMO 3)에 최저 0.0°C·최고 9.6°C(일평균 4.5°C)였고, 강수량 0.0mm, 최대 풍속 22.8km/h였습니다.",
+      "significance": "사건지평선망원경이 인류 최초로 블랙홀 그림자를 촬영했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Messier 87 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Messier_87"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "2019",
+      "m87",
+      "black",
+      "hole"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2019년 4월 10일, 미국 매사추세츠 케임브리지 사건지평선망원경 관제의 하늘은 ERA5 재분석 최저 0.0°C·최고 9.6°C의 흐림 날씨였다. 그 하늘 아래 'M87 블랙홀 첫 영상'의 장면이 남았다."
   }
 ]

@@ -359,5 +359,137 @@
     "time_of_day": "dusk",
     "local_time_label": "오후 17:07 (EDT)",
     "whyThisDaySky": "이슬비가 내리기 시작한 뉴욕주 베델 목장의 초원이 사흘간의 '진흙 속 음악 축제'로 바뀌었다."
+  },
+  {
+    "id": "world-nixon-shock-1971",
+    "slug": "nixon-shock-1971",
+    "mmdd": "08-15",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "닉슨 쇼크",
+    "one_liner": "1971년 8월 15일, 미국이 달러의 금 태환을 중단해 브레턴우즈 체제가 무너지고 변동환율 시대가 열렸다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.8977,
+      "lng": -77.0365
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 24.2,
+      "temp_min_c": 16.2,
+      "temp_max_c": 31.4,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 12.6,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1971-08-15&end_date=1971-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 8월 15일, 미국 워싱턴 D.C.에서 '닉슨 쇼크'의 장면이 펼쳐졌습니다. 미국이 달러의 금 태환을 중단해 브레턴우즈 체제가 무너지고 변동환율 시대가 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 격자는 이슬비(WMO 51)에 최저 16.2°C·최고 31.4°C(일평균 24.2°C)였고, 강수량 0.4mm, 최대 풍속 12.6km/h였습니다.",
+      "significance": "미국이 달러의 금 태환을 중단해 브레턴우즈 체제가 무너지고 변동환율 시대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 닉슨 충격 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1971",
+      "nixon",
+      "shock"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1971년 8월 15일, 미국 워싱턴 D.C.의 하늘은 ERA5 재분석 최저 16.2°C·최고 31.4°C의 이슬비 날씨였다. 그 하늘 아래 '닉슨 쇼크'의 장면이 남았다."
+  },
+  {
+    "id": "world-taliban-kabul-2021",
+    "slug": "taliban-kabul-2021",
+    "mmdd": "08-15",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "탈레반의 카불 재장악",
+    "one_liner": "2021년 8월 15일, 20년 미군 주도 전쟁이 끝나고 탈레반이 다시 집권했다.",
+    "location": {
+      "name": "아프가니스탄 카불",
+      "country": "아프가니스탄",
+      "lat": 34.5553,
+      "lng": 69.2075
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 22.5,
+      "temp_min_c": 14.7,
+      "temp_max_c": 31.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 29.2,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5553&longitude=69.2075&start_date=2021-08-15&end_date=2021-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 8월 15일, 아프가니스탄 카불에서 '탈레반의 카불 재장악'의 장면이 펼쳐졌습니다. 20년 미군 주도 전쟁이 끝나고 탈레반이 다시 집권했다.",
+      "weather_context": "ERA5 재분석에서 이날 아프가니스탄 카불 격자는 구름 조금(WMO 1)에 최저 14.7°C·최고 31.3°C(일평균 22.5°C)였고, 강수량 0.0mm, 최대 풍속 29.2km/h였습니다.",
+      "significance": "20년 미군 주도 전쟁이 끝나고 탈레반이 다시 집권했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 아프가니스탄 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%94%84%EA%B0%80%EB%8B%88%EC%8A%A4%ED%83%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "2021",
+      "taliban",
+      "kabul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2021년 8월 15일, 아프가니스탄 카불의 하늘은 ERA5 재분석 최저 14.7°C·최고 31.3°C의 구름 조금 날씨였다. 그 하늘 아래 '탈레반의 카불 재장악'의 장면이 남았다."
   }
 ]

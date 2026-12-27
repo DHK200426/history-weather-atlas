@@ -152,5 +152,71 @@
       "verified": true
     },
     "whyThisDaySky": "1914년 9월 5일, 마른강의 하늘 아래에서 파리 함락을 막은 반격이 시작됐다."
+  },
+  {
+    "id": "world-treaty-portsmouth-1905",
+    "slug": "treaty-portsmouth-1905",
+    "mmdd": "09-05",
+    "year": 1905,
+    "solar_year": 1905,
+    "display_date": "1905년 9월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포츠머스 조약",
+    "one_liner": "1905년 9월 5일, 러일전쟁을 끝낸 조약으로 일본의 한국 지배가 국제적으로 인정되는 길이 열렸다.",
+    "location": {
+      "name": "미국 뉴햄프셔 포츠머스",
+      "country": "미국",
+      "lat": 43.0718,
+      "lng": -70.7626
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 18.4,
+      "temp_min_c": 15.5,
+      "temp_max_c": 21.2,
+      "precip_mm": 7.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1905_TMIN_2m.nc?var=tmin&latitude=43.0718&longitude=289.2374&time_start=1905-09-05T00:00:00Z&time_end=1905-09-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1905년 9월 5일, 미국 뉴햄프셔 포츠머스에서 '포츠머스 조약'의 장면이 펼쳐졌습니다. 러일전쟁을 끝낸 조약으로 일본의 한국 지배가 국제적으로 인정되는 길이 열렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴햄프셔 포츠머스 격자는 최저 15.5°C·최고 21.2°C, 강수량 7.1mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "러일전쟁을 끝낸 조약으로 일본의 한국 지배가 국제적으로 인정되는 길이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 포츠머스 조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%B8%A0%EB%A8%B8%EC%8A%A4_%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1905",
+      "treaty",
+      "portsmouth"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1905년 9월 5일, 미국 뉴햄프셔 포츠머스의 하늘은 20CRv3 재분석 최저 15.5°C·최고 21.2°C의 비 내리는 날씨였다. 그 하늘 아래 '포츠머스 조약'의 장면이 남았다."
   }
 ]

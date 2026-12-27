@@ -136,5 +136,71 @@
     "sensitive": true,
     "verified_date": "2026-12-27",
     "whyThisDaySky": "1904년 2월 8일 밤, 흐린 겨울 하늘 아래에서 일본 함대가 뤼순항의 러시아 함대를 기습했다. 러일전쟁의 첫 불꽃이었다."
+  },
+  {
+    "id": "world-mendel-genetics-1865",
+    "slug": "mendel-genetics-1865",
+    "mmdd": "02-08",
+    "year": 1865,
+    "solar_year": 1865,
+    "display_date": "1865년 2월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "멘델 유전법칙 발표",
+    "one_liner": "1865년 2월 8일, 완두콩 실험으로 유전 법칙을 밝혀 현대 유전학의 출발점이 됐다.",
+    "location": {
+      "name": "오스트리아 브르노",
+      "country": "오스트리아-헝가리",
+      "lat": 49.1951,
+      "lng": 16.6068
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈 · 추위",
+      "wmo_code": null,
+      "temp_c": -11.4,
+      "temp_min_c": -15.1,
+      "temp_max_c": -7.8,
+      "precip_mm": 1.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 36.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1865_TMIN_2m.nc?var=tmin&latitude=49.1951&longitude=16.6068&time_start=1865-02-08T00:00:00Z&time_end=1865-02-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1865년 2월 8일, 오스트리아 브르노에서 '멘델 유전법칙 발표'의 장면이 펼쳐졌습니다. 완두콩 실험으로 유전 법칙을 밝혀 현대 유전학의 출발점이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 오스트리아 브르노 격자는 최저 -15.1°C·최고 -7.8°C, 강수량 1.5mm의 눈 내리는 추운 날씨로 재분석됩니다.",
+      "significance": "완두콩 실험으로 유전 법칙을 밝혀 현대 유전학의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 멘델의 유전법칙 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A9%98%EB%8D%B8%EC%9D%98_%EC%9C%A0%EC%A0%84%EB%B2%95%EC%B9%99"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "world",
+      "snow",
+      "1865",
+      "mendel",
+      "genetics"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1865년 2월 8일, 오스트리아 브르노의 하늘은 20CRv3 재분석 최저 -15.1°C·최고 -7.8°C의 눈 내리는 추운 날씨였다. 그 하늘 아래 '멘델 유전법칙 발표'의 장면이 남았다."
   }
 ]

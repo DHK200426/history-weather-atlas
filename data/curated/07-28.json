@@ -152,5 +152,71 @@
     "whyThisDaySky": "1976년 7월 28일 새벽, 탕산의 하늘 아래에서 도시를 무너뜨린 대지진이 일어났다.",
     "time_of_day": "dawn",
     "local_time_label": "새벽 3시 42분"
+  },
+  {
+    "id": "world-wwi-outbreak-1914",
+    "slug": "wwi-outbreak-1914",
+    "mmdd": "07-28",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 7월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1차 세계대전 발발",
+    "one_liner": "1914년 7월 28일, 오스트리아-헝가리가 세르비아에 선전포고하며 유럽 대전이 시작됐다.",
+    "location": {
+      "name": "오스트리아-헝가리 빈",
+      "country": "오스트리아-헝가리",
+      "lat": 48.2082,
+      "lng": 16.3738
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 13.6,
+      "temp_min_c": 9.4,
+      "temp_max_c": 17.9,
+      "precip_mm": 4.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=48.2082&longitude=16.3738&time_start=1914-07-28T00:00:00Z&time_end=1914-07-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 7월 28일, 오스트리아-헝가리 빈에서 '제1차 세계대전 발발'의 장면이 펼쳐졌습니다. 오스트리아-헝가리가 세르비아에 선전포고하며 유럽 대전이 시작됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 오스트리아-헝가리 빈 격자는 최저 9.4°C·최고 17.9°C, 강수량 4.1mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "오스트리아-헝가리가 세르비아에 선전포고하며 유럽 대전이 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 제1차 세계 대전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C1%EC%B0%A8_%EC%84%B8%EA%B3%84_%EB%8C%80%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1914",
+      "wwi",
+      "outbreak"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1914년 7월 28일, 오스트리아-헝가리 빈의 하늘은 20CRv3 재분석 최저 9.4°C·최고 17.9°C의 비 내리는 날씨였다. 그 하늘 아래 '제1차 세계대전 발발'의 장면이 남았다."
   }
 ]

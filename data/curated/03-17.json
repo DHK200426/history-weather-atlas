@@ -150,5 +150,71 @@
       "verified": true
     },
     "whyThisDaySky": "1966년 3월 17일, 스페인 앞바다 780m 깊이에서 알빈호가 석 달 전 떨어진 수소폭탄을 찾아냈다."
+  },
+  {
+    "id": "world-italy-kingdom-1861",
+    "slug": "italy-kingdom-1861",
+    "mmdd": "03-17",
+    "year": 1861,
+    "solar_year": 1861,
+    "display_date": "1861년 3월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이탈리아 왕국 선포",
+    "one_liner": "1861년 3월 17일, 비토리오 에마누엘레 2세가 이탈리아 국왕으로 선포돼 리소르지멘토가 완성됐다.",
+    "location": {
+      "name": "이탈리아 토리노",
+      "country": "이탈리아",
+      "lat": 45.0703,
+      "lng": 7.6869
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 4.8,
+      "temp_min_c": 0.1,
+      "temp_max_c": 9.6,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1861_TMIN_2m.nc?var=tmin&latitude=45.0703&longitude=7.6869&time_start=1861-03-17T00:00:00Z&time_end=1861-03-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1861년 3월 17일, 이탈리아 토리노에서 '이탈리아 왕국 선포'의 장면이 펼쳐졌습니다. 비토리오 에마누엘레 2세가 이탈리아 국왕으로 선포돼 리소르지멘토가 완성됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 이탈리아 토리노 격자는 최저 0.1°C·최고 9.6°C, 강수량 0.4mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "비토리오 에마누엘레 2세가 이탈리아 국왕으로 선포돼 리소르지멘토가 완성됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 이탈리아 왕국 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84_%EC%99%95%EA%B5%AD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1861",
+      "italy",
+      "kingdom"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1861년 3월 17일, 이탈리아 토리노의 하늘은 20CRv3 재분석 최저 0.1°C·최고 9.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '이탈리아 왕국 선포'의 장면이 남았다."
   }
 ]

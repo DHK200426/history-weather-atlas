@@ -74,5 +74,137 @@
       "verified": true
     },
     "whyThisDaySky": "1990년 2월 14일, 보이저 1호가 60억km 밖에서 지구를 찍었다. 사진 속 지구는 한 줄기 빛 안의 작은 푸른 점이었다."
+  },
+  {
+    "id": "world-ibm-founded-1924",
+    "slug": "ibm-founded-1924",
+    "mmdd": "02-14",
+    "year": 1924,
+    "solar_year": 1924,
+    "display_date": "1924년 2월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "IBM 창립",
+    "one_liner": "1924년 2월 14일, 계산기 회사 CTR이 IBM으로 이름을 바꾸며 컴퓨팅 산업을 이끌 기업이 출범했다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -8.9,
+      "temp_min_c": -14.0,
+      "temp_max_c": -3.8,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1924_TMIN_2m.nc?var=tmin&latitude=40.7128&longitude=285.9940&time_start=1924-02-14T00:00:00Z&time_end=1924-02-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1924년 2월 14일, 미국 뉴욕에서 'IBM 창립'의 장면이 펼쳐졌습니다. 계산기 회사 CTR이 IBM으로 이름을 바꾸며 컴퓨팅 산업을 이끌 기업이 출범했다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 격자는 최저 -14.0°C·최고 -3.8°C, 강수량 0.6mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "significance": "계산기 회사 CTR이 IBM으로 이름을 바꾸며 컴퓨팅 산업을 이끌 기업이 출범했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — IBM (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/IBM"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "1924",
+      "ibm",
+      "founded"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1924년 2월 14일, 미국 뉴욕의 하늘은 20CRv3 재분석 최저 -14.0°C·최고 -3.8°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 'IBM 창립'의 장면이 남았다."
+  },
+  {
+    "id": "world-eniac-unveiled-1946",
+    "slug": "eniac-unveiled-1946",
+    "mmdd": "02-14",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 2월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "ENIAC 공개",
+    "one_liner": "1946년 2월 14일, 최초의 범용 전자식 컴퓨터가 공개돼 전자 컴퓨팅 시대가 열렸다.",
+    "location": {
+      "name": "미국 펜실베이니아 필라델피아",
+      "country": "미국",
+      "lat": 39.9526,
+      "lng": -75.1652
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 10.2,
+      "temp_min_c": 0.2,
+      "temp_max_c": 17.7,
+      "precip_mm": 9.4,
+      "wind_kmh_max": 37.8,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9526&longitude=-75.1652&start_date=1946-02-14&end_date=1946-02-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 2월 14일, 미국 펜실베이니아 필라델피아에서 'ENIAC 공개'의 장면이 펼쳐졌습니다. 최초의 범용 전자식 컴퓨터가 공개돼 전자 컴퓨팅 시대가 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아 필라델피아 격자는 비(WMO 63)에 최저 0.2°C·최고 17.7°C(일평균 10.2°C)였고, 강수량 9.4mm, 최대 풍속 37.8km/h였습니다.",
+      "significance": "최초의 범용 전자식 컴퓨터가 공개돼 전자 컴퓨팅 시대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 에니악 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%8B%88%EC%95%85"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1946",
+      "eniac",
+      "unveiled"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1946년 2월 14일, 미국 펜실베이니아 필라델피아의 하늘은 ERA5 재분석 최저 0.2°C·최고 17.7°C의 비 날씨였다. 그 하늘 아래 'ENIAC 공개'의 장면이 남았다."
   }
 ]

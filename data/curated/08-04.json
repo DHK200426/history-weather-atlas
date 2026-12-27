@@ -154,5 +154,72 @@
     "whyThisDaySky": "1889년 8월 4일 늦여름 저녁, 스포캔의 하늘 아래에서 시내 중심부가 불길에 휩싸였다.",
     "time_of_day": "dusk",
     "local_time_label": "오후 6시 무렵"
+  },
+  {
+    "id": "world-uk-declares-war-1914",
+    "slug": "uk-declares-war-1914",
+    "mmdd": "08-04",
+    "year": 1914,
+    "solar_year": 1914,
+    "display_date": "1914년 8월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영국, 독일 선전포고",
+    "one_liner": "1914년 8월 4일, 독일의 벨기에 침공에 영국이 참전하며 1차 세계대전이 전 세계로 번졌다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 14.8,
+      "temp_min_c": 11.7,
+      "temp_max_c": 17.9,
+      "precip_mm": 4.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=51.5074&longitude=0.0000&time_start=1914-08-04T00:00:00Z&time_end=1914-08-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1914년 8월 4일, 영국 런던에서 '영국, 독일 선전포고'의 장면이 펼쳐졌습니다. 독일의 벨기에 침공에 영국이 참전하며 1차 세계대전이 전 세계로 번졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 격자는 최저 11.7°C·최고 17.9°C, 강수량 4.5mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "독일의 벨기에 침공에 영국이 참전하며 1차 세계대전이 전 세계로 번졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — British entry into World War I (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/British_entry_into_World_War_I"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1914",
+      "uk",
+      "declares",
+      "war"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1914년 8월 4일, 영국 런던의 하늘은 20CRv3 재분석 최저 11.7°C·최고 17.9°C의 비 내리는 날씨였다. 그 하늘 아래 '영국, 독일 선전포고'의 장면이 남았다."
   }
 ]

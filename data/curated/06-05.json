@@ -139,5 +139,71 @@
       "verified": true
     },
     "whyThisDaySky": "1976년 6월 5일, 처음 물을 채우던 티턴댐이 무너지며 아이다호의 계곡이 통째로 물에 잠겼다."
+  },
+  {
+    "id": "world-marshall-plan-1947",
+    "slug": "marshall-plan-1947",
+    "mmdd": "06-05",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 6월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마셜 플랜",
+    "one_liner": "1947년 6월 5일, 유럽 재건 지원으로 전후 서유럽 경제 부흥과 미국 주도 질서를 세웠다.",
+    "location": {
+      "name": "미국 매사추세츠 케임브리지 하버드대",
+      "country": "미국",
+      "lat": 42.377,
+      "lng": -71.1167
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.6,
+      "temp_min_c": 10.0,
+      "temp_max_c": 18.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.1,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3770&longitude=-71.1167&start_date=1947-06-05&end_date=1947-06-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 6월 5일, 미국 매사추세츠 케임브리지 하버드대에서 '마셜 플랜'의 장면이 펼쳐졌습니다. 유럽 재건 지원으로 전후 서유럽 경제 부흥과 미국 주도 질서를 세웠다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠 케임브리지 하버드대 격자는 흐림(WMO 3)에 최저 10.0°C·최고 18.7°C(일평균 14.6°C)였고, 강수량 0.0mm, 최대 풍속 24.1km/h였습니다.",
+      "significance": "유럽 재건 지원으로 전후 서유럽 경제 부흥과 미국 주도 질서를 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 마셜 플랜 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%85%9C_%ED%94%8C%EB%9E%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1947",
+      "marshall",
+      "plan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1947년 6월 5일, 미국 매사추세츠 케임브리지 하버드대의 하늘은 ERA5 재분석 최저 10.0°C·최고 18.7°C의 흐림 날씨였다. 그 하늘 아래 '마셜 플랜'의 장면이 남았다."
   }
 ]

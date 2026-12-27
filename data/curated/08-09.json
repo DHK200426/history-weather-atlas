@@ -218,5 +218,72 @@
     },
     "whyThisDaySky": "1942년 8월 9일 새벽, 어두운 사보섬 해협의 하늘 아래에서 일본 순양함이 연합군 함대를 기습했다.",
     "time_of_day": "dawn"
+  },
+  {
+    "id": "kr-son-kee-chung-berlin-marathon-1936",
+    "slug": "son-kee-chung-berlin-marathon-1936",
+    "mmdd": "08-09",
+    "year": 1936,
+    "solar_year": 1936,
+    "display_date": "1936년 8월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "손기정 베를린 마라톤 우승",
+    "one_liner": "1936년 8월 9일, 일장기를 달고 출전한 손기정이 마라톤에서 금메달을 목에 걸었다.",
+    "location": {
+      "name": "독일 베를린 올림피아슈타디온",
+      "country": "나치 독일",
+      "lat": 52.5147,
+      "lng": 13.2394
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 18.2,
+      "temp_min_c": 12.1,
+      "temp_max_c": 24.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 27.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 27.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1936_TMIN_2m.nc?var=tmin&latitude=52.5147&longitude=13.2394&time_start=1936-08-09T00:00:00Z&time_end=1936-08-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1936년 8월 9일, 독일 베를린 올림피아슈타디온에서 '손기정 베를린 마라톤 우승'의 장면이 펼쳐졌습니다. 일장기를 달고 출전한 손기정이 마라톤에서 금메달을 목에 걸었다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 올림피아슈타디온 격자는 최저 12.1°C·최고 24.4°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "일장기를 달고 출전한 손기정이 마라톤에서 금메달을 목에 걸었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 손기정 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%86%90%EA%B8%B0%EC%A0%95"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "partly-cloudy",
+      "1936",
+      "son",
+      "kee",
+      "chung"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1936년 8월 9일, 독일 베를린 올림피아슈타디온의 하늘은 20CRv3 재분석 최저 12.1°C·최고 24.4°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '손기정 베를린 마라톤 우승'의 장면이 남았다."
   }
 ]

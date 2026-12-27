@@ -224,5 +224,204 @@
     "time_of_day": "afternoon",
     "local_time_label": "오후 16:14 (SAST)",
     "whyThisDaySky": "남반구 한여름 32.4°C의 눈부신 맑은 하늘 아래, 만델라가 27년 수감 생활을 마치고 교도소 문을 걸어 나왔다."
+  },
+  {
+    "id": "world-meiji-constitution-1889",
+    "slug": "meiji-constitution-1889",
+    "mmdd": "02-11",
+    "year": 1889,
+    "solar_year": 1889,
+    "display_date": "1889년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "메이지 헌법 반포",
+    "one_liner": "1889년 2월 11일, 아시아에서 처음으로 근대 입헌제를 도입해 메이지 국가 체제를 완성했다.",
+    "location": {
+      "name": "일본 도쿄 황거",
+      "country": "일본",
+      "lat": 35.6852,
+      "lng": 139.7528
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 5.8,
+      "temp_min_c": 2.7,
+      "temp_max_c": 9.0,
+      "precip_mm": 2.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1889_TMIN_2m.nc?var=tmin&latitude=35.6852&longitude=139.7528&time_start=1889-02-11T00:00:00Z&time_end=1889-02-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1889년 2월 11일, 일본 도쿄 황거에서 '메이지 헌법 반포'의 장면이 펼쳐졌습니다. 아시아에서 처음으로 근대 입헌제를 도입해 메이지 국가 체제를 완성했다.",
+      "weather_context": "20CRv3 재분석에서 이날 일본 도쿄 황거 격자는 최저 2.7°C·최고 9.0°C, 강수량 2.0mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "아시아에서 처음으로 근대 입헌제를 도입해 메이지 국가 체제를 완성했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 일본 제국 헌법 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%B3%B8_%EC%A0%9C%EA%B5%AD_%ED%97%8C%EB%B2%95"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1889",
+      "meiji",
+      "constitution"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1889년 2월 11일, 일본 도쿄 황거의 하늘은 20CRv3 재분석 최저 2.7°C·최고 9.0°C의 비 내리는 날씨였다. 그 하늘 아래 '메이지 헌법 반포'의 장면이 남았다."
+  },
+  {
+    "id": "kr-gojong-russian-legation-1896",
+    "slug": "gojong-russian-legation-1896",
+    "mmdd": "02-11",
+    "year": 1896,
+    "solar_year": 1896,
+    "display_date": "1896년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "아관파천",
+    "one_liner": "1896년 2월 11일, 고종이 경복궁을 떠나 러시아 공사관으로 거처를 옮기며 친러 내각이 들어섰다.",
+    "location": {
+      "name": "조선 한양 러시아공사관",
+      "country": "조선",
+      "lat": 37.5645,
+      "lng": 126.9749
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -2.0,
+      "temp_min_c": -4.8,
+      "temp_max_c": 0.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1896_TMIN_2m.nc?var=tmin&latitude=37.5645&longitude=126.9749&time_start=1896-02-11T00:00:00Z&time_end=1896-02-11T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1896년 2월 11일, 조선 한양 러시아공사관에서 '아관파천'의 장면이 펼쳐졌습니다. 고종이 경복궁을 떠나 러시아 공사관으로 거처를 옮기며 친러 내각이 들어섰다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 한양 러시아공사관 격자는 최저 -4.8°C·최고 0.8°C, 강수량 0.0mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "significance": "고종이 경복궁을 떠나 러시아 공사관으로 거처를 옮기며 친러 내각이 들어섰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 아관파천 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EA%B4%80%ED%8C%8C%EC%B2%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "kr",
+      "overcast",
+      "1896",
+      "gojong",
+      "russian",
+      "legation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1896년 2월 11일, 조선 한양 러시아공사관의 하늘은 20CRv3 재분석 최저 -4.8°C·최고 0.8°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '아관파천'의 장면이 남았다."
+  },
+  {
+    "id": "world-mubarak-resigns-2011",
+    "slug": "mubarak-resigns-2011",
+    "mmdd": "02-11",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무바라크 정권 붕괴",
+    "one_liner": "2011년 2월 11일, 아랍의 봄이 이집트로 번져 30년 독재 정권이 무너졌다.",
+    "location": {
+      "name": "이집트 카이로 타흐리르 광장",
+      "country": "이집트",
+      "lat": 30.0444,
+      "lng": 31.2357
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.7,
+      "temp_min_c": 10.0,
+      "temp_max_c": 20.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.9,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0444&longitude=31.2357&start_date=2011-02-11&end_date=2011-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 2월 11일, 이집트 카이로 타흐리르 광장에서 '무바라크 정권 붕괴'의 장면이 펼쳐졌습니다. 아랍의 봄이 이집트로 번져 30년 독재 정권이 무너졌다.",
+      "weather_context": "ERA5 재분석에서 이날 이집트 카이로 타흐리르 광장 격자는 흐림(WMO 3)에 최저 10.0°C·최고 20.0°C(일평균 14.7°C)였고, 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
+      "significance": "아랍의 봄이 이집트로 번져 30년 독재 정권이 무너졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 호스니 무바라크 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%98%B8%EC%8A%A4%EB%8B%88_%EB%AC%B4%EB%B0%94%EB%9D%BC%ED%81%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "2011",
+      "mubarak",
+      "resigns"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2011년 2월 11일, 이집트 카이로 타흐리르 광장의 하늘은 ERA5 재분석 최저 10.0°C·최고 20.0°C의 흐림 날씨였다. 그 하늘 아래 '무바라크 정권 붕괴'의 장면이 남았다."
   }
 ]

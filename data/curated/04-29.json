@@ -228,5 +228,72 @@
       "verified": true
     },
     "whyThisDaySky": "1916년 4월 29일, 더블린의 총성이 멎고 봉기는 끝났지만 아일랜드 독립의 불씨는 남았다."
+  },
+  {
+    "id": "kr-yun-bonggil-attack-1932",
+    "slug": "yun-bonggil-attack-1932",
+    "mmdd": "04-29",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 4월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "윤봉길 의거",
+    "one_liner": "1932년 4월 29일, 윤봉길이 상하이 훙커우 공원에서 폭탄을 던져 일본군 장성을 살해했다.",
+    "location": {
+      "name": "중국 상하이 훙커우 공원",
+      "country": "중화민국",
+      "lat": 31.269,
+      "lng": 121.483
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.4,
+      "temp_min_c": 12.0,
+      "temp_max_c": 18.8,
+      "precip_mm": 6.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 15.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 15.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=31.2690&longitude=121.4830&time_start=1932-04-29T00:00:00Z&time_end=1932-04-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 4월 29일, 중국 상하이 훙커우 공원에서 '윤봉길 의거'의 장면이 펼쳐졌습니다. 윤봉길이 상하이 훙커우 공원에서 폭탄을 던져 일본군 장성을 살해했다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 상하이 훙커우 공원 격자는 최저 12.0°C·최고 18.8°C, 강수량 6.5mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "윤봉길이 상하이 훙커우 공원에서 폭탄을 던져 일본군 장성을 살해했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 훙커우 공원 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%9B%99%EC%BB%A4%EC%9A%B0_%EA%B3%B5%EC%9B%90_%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "kr",
+      "rain",
+      "1932",
+      "yun",
+      "bonggil",
+      "attack"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1932년 4월 29일, 중국 상하이 훙커우 공원의 하늘은 20CRv3 재분석 최저 12.0°C·최고 18.8°C의 비 내리는 날씨였다. 그 하늘 아래 '윤봉길 의거'의 장면이 남았다."
   }
 ]

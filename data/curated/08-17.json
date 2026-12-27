@@ -230,5 +230,71 @@
     "whyThisDaySky": "1969년 8월 17일 밤, 미시시피 해안의 하늘 아래로 5등급 허리케인 카밀이 상륙했다.",
     "time_of_day": "night",
     "local_time_label": "밤 11시 30분 무렵"
+  },
+  {
+    "id": "world-izmit-earthquake-1999",
+    "slug": "izmit-earthquake-1999",
+    "mmdd": "08-17",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 8월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이즈미트 대지진",
+    "one_liner": "1999년 8월 17일, 튀르키예 서북부를 덮친 강진으로 1만 7천 명 이상이 희생됐다.",
+    "location": {
+      "name": "튀르키예 이즈미트",
+      "country": "튀르키예",
+      "lat": 40.7654,
+      "lng": 29.9408
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 23.6,
+      "temp_min_c": 19.1,
+      "temp_max_c": 28.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.5,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7654&longitude=29.9408&start_date=1999-08-17&end_date=1999-08-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 8월 17일, 튀르키예 이즈미트에서 '이즈미트 대지진'의 장면이 펼쳐졌습니다. 튀르키예 서북부를 덮친 강진으로 1만 7천 명 이상이 희생됐다.",
+      "weather_context": "ERA5 재분석에서 이날 튀르키예 이즈미트 격자는 구름 조금(WMO 2)에 최저 19.1°C·최고 28.5°C(일평균 23.6°C)였고, 강수량 0.0mm, 최대 풍속 10.5km/h였습니다.",
+      "significance": "튀르키예 서북부를 덮친 강진으로 1만 7천 명 이상이 희생됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1999 İzmit earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1999",
+      "izmit",
+      "earthquake"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1999년 8월 17일, 튀르키예 이즈미트의 하늘은 ERA5 재분석 최저 19.1°C·최고 28.5°C의 구름 조금 날씨였다. 그 하늘 아래 '이즈미트 대지진'의 장면이 남았다."
   }
 ]

@@ -140,5 +140,139 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1961년 12월 9일, 인도양을 마주한 다르에스살람의 하늘 위로 독립한 탕가니카의 새 국기가 올랐다."
+  },
+  {
+    "id": "world-mother-of-all-demos-1968",
+    "slug": "mother-of-all-demos-1968",
+    "mmdd": "12-09",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 12월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엥겔바트 모든 악마의 어머니 시연",
+    "one_liner": "1968년 12월 9일, 마우스·하이퍼텍스트·화상회의를 선보여 개인용 컴퓨터의 미래를 보여줬다.",
+    "location": {
+      "name": "미국 캘리포니아 샌프란시스코 시빅 오디토리엄",
+      "country": "미국",
+      "lat": 37.7793,
+      "lng": -122.4192
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 13.3,
+      "temp_min_c": 10.9,
+      "temp_max_c": 16.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7793&longitude=-122.4192&start_date=1968-12-09&end_date=1968-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 12월 9일, 미국 캘리포니아 샌프란시스코 시빅 오디토리엄에서 '엥겔바트 모든 악마의 어머니 시연'의 장면이 펼쳐졌습니다. 마우스·하이퍼텍스트·화상회의를 선보여 개인용 컴퓨터의 미래를 보여줬다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 샌프란시스코 시빅 오디토리엄 격자는 흐림(WMO 3)에 최저 10.9°C·최고 16.1°C(일평균 13.3°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "마우스·하이퍼텍스트·화상회의를 선보여 개인용 컴퓨터의 미래를 보여줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Mother of All Demos (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1968",
+      "mother",
+      "all",
+      "demos"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1968년 12월 9일, 미국 캘리포니아 샌프란시스코 시빅 오디토리엄의 하늘은 ERA5 재분석 최저 10.9°C·최고 16.1°C의 흐림 날씨였다. 그 하늘 아래 '엥겔바트 모든 악마의 어머니 시연'의 장면이 남았다."
+  },
+  {
+    "id": "kr-park-hee-impeachment-vote-2016",
+    "slug": "park-hee-impeachment-vote-2016",
+    "mmdd": "12-09",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 12월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "박근혜 대통령 탄핵소추 가결",
+    "one_liner": "2016년 12월 9일, 촛불 시민운동 끝에 국회가 박근혜 대통령 탄핵소추안을 가결했다.",
+    "location": {
+      "name": "대한민국 서울 국회의사당",
+      "country": "대한민국",
+      "lat": 37.532,
+      "lng": 126.914
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": 1.2,
+      "temp_min_c": -3.5,
+      "temp_max_c": 3.3,
+      "precip_mm": 1.9,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=2016-12-09&end_date=2016-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 12월 9일, 대한민국 서울 국회의사당에서 '박근혜 대통령 탄핵소추 가결'의 장면이 펼쳐졌습니다. 촛불 시민운동 끝에 국회가 박근혜 대통령 탄핵소추안을 가결했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 국회의사당 격자는 눈(WMO 71)에 최저 -3.5°C·최고 3.3°C(일평균 1.2°C)였고, 강수량 1.9mm, 최대 풍속 16.6km/h였습니다.",
+      "significance": "촛불 시민운동 끝에 국회가 박근혜 대통령 탄핵소추안을 가결했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 박근혜 대통령 탄핵 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EA%B7%BC%ED%98%9C_%EB%8C%80%ED%86%B5%EB%A0%B9_%ED%83%84%ED%95%B5"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "kr",
+      "snow",
+      "2016",
+      "park",
+      "hee",
+      "impeachment"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 12월 9일, 대한민국 서울 국회의사당의 하늘은 ERA5 재분석 최저 -3.5°C·최고 3.3°C의 눈 날씨였다. 그 하늘 아래 '박근혜 대통령 탄핵소추 가결'의 장면이 남았다."
   }
 ]

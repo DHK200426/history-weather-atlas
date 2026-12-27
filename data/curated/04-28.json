@@ -226,5 +226,75 @@
       "verified": true
     },
     "whyThisDaySky": "1969년 4월 28일, 국민투표의 심판을 받은 드골이 10년의 집권을 접고 엘리제궁을 떠났다."
+  },
+  {
+    "id": "world-bounty-mutiny-1789",
+    "slug": "bounty-mutiny-1789",
+    "mmdd": "04-28",
+    "year": 1789,
+    "solar_year": 1789,
+    "display_date": "1789년 4월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바운티호 반란",
+    "one_liner": "1789년 4월 28일, 남태평양에서 선원들이 윌리엄 블라이 선장에 반란을 일으켜 배를 탈취했다.",
+    "location": {
+      "name": "남태평양 토푸아 섬 남쪽 해상",
+      "country": "태평양",
+      "lat": -19.75,
+      "lng": -174.75
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많고 바람 약함",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 정성 기록 — 기온·강수 계측 수치 없음",
+      "raw_text": "Remarks Tuesday 28th April 1789 at Sea — Light Winds and Cloudy Wr. Wind NE, E and ESE. (William Bligh, HMS Bounty logbook)",
+      "hanja_seal": null,
+      "source_name": "윌리엄 블라이 HMS 바운티 항해일지 (1789년 4월 28일)",
+      "source_url": "https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890428.html"
+    },
+    "editorial": {
+      "summary": "1789년 4월 28일, 남태평양 토푸아 섬 남쪽 해상에서 '바운티호 반란'의 장면이 펼쳐졌습니다. 남태평양에서 선원들이 윌리엄 블라이 선장에 반란을 일으켜 배를 탈취했다.",
+      "weather_context": "블라이 선장의 1789년 4월 28일 항해일지에는 '바람이 약하고 날씨가 흐림, 바람은 북동·동·동남동'이라고 적혀 있습니다. 남태평양 토푸아섬 남쪽 해상의 구름 낀 바다 위에서 반란이 일어났습니다.",
+      "significance": "남태평양에서 선원들이 윌리엄 블라이 선장에 반란을 일으켜 배를 탈취했다.",
+      "sources": [
+        {
+          "title": "윌리엄 블라이 HMS 바운티 항해일지 (1789년 4월 28일)",
+          "url": "https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890428.html"
+        },
+        {
+          "title": "Wikipedia — 바운티 호의 반란 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EC%9A%B4%ED%8B%B0_%ED%98%B8%EC%9D%98_%EB%B0%98%EB%9E%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1789",
+      "bounty",
+      "mutiny"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1789년 4월 28일 남태평양 토푸아섬 앞바다는 바람이 약하고 구름이 낀 날이었다. 그 바다 위에서 바운티호 반란이 일어났다."
   }
 ]

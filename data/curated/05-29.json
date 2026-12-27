@@ -300,5 +300,72 @@
     "time_of_day": "afternoon",
     "local_time_label": "오후 14:15 개기일식",
     "whyThisDaySky": "열대 폭우가 쏟아지던 프린시페섬의 하늘이 개기일식 순간 잠깐 열리며 상대성이론이 입증됐다."
+  },
+  {
+    "id": "world-rite-of-spring-premiere-1913",
+    "slug": "rite-of-spring-premiere-1913",
+    "mmdd": "05-29",
+    "year": 1913,
+    "solar_year": 1913,
+    "display_date": "1913년 5월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "봄의 제전 초연",
+    "one_liner": "1913년 5월 29일, 스트라빈스키의 발레가 파리에서 초연돼 격렬한 소동과 함께 현대 음악의 분수령이 됐다.",
+    "location": {
+      "name": "프랑스 파리 테아트르 데 샹젤리제",
+      "country": "프랑스",
+      "lat": 48.8665,
+      "lng": 2.3127
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 19.4,
+      "temp_min_c": 13.4,
+      "temp_max_c": 25.5,
+      "precip_mm": 0.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 18.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 18.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1913_TMIN_2m.nc?var=tmin&latitude=48.8665&longitude=2.3127&time_start=1913-05-29T00:00:00Z&time_end=1913-05-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1913년 5월 29일, 프랑스 파리 테아트르 데 샹젤리제에서 '봄의 제전 초연'의 장면이 펼쳐졌습니다. 스트라빈스키의 발레가 파리에서 초연돼 격렬한 소동과 함께 현대 음악의 분수령이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 테아트르 데 샹젤리제 격자는 최저 13.4°C·최고 25.5°C, 강수량 0.2mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "스트라빈스키의 발레가 파리에서 초연돼 격렬한 소동과 함께 현대 음악의 분수령이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 봄의 제전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B4%84%EC%9D%98_%EC%A0%9C%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1913",
+      "rite",
+      "spring",
+      "premiere"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1913년 5월 29일, 프랑스 파리 테아트르 데 샹젤리제의 하늘은 20CRv3 재분석 최저 13.4°C·최고 25.5°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '봄의 제전 초연'의 장면이 남았다."
   }
 ]

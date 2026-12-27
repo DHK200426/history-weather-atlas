@@ -226,5 +226,71 @@
       "verified": true
     },
     "whyThisDaySky": "1962년 5월 24일, 오로라 7호가 플로리다의 하늘을 가르며 미국의 두 번째 궤도 비행에 올랐다."
+  },
+  {
+    "id": "world-morse-telegraph-1844",
+    "slug": "morse-telegraph-1844",
+    "mmdd": "05-24",
+    "year": 1844,
+    "solar_year": 1844,
+    "display_date": "1844년 5월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "모스 전신 첫 전송",
+    "one_liner": "1844년 5월 24일, 워싱턴에서 볼티모어로 첫 전보가 오가 전신 통신 시대가 열렸다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 국회의사당",
+      "country": "미국",
+      "lat": 38.8899,
+      "lng": -77.0091
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 15.7,
+      "temp_min_c": 8.7,
+      "temp_max_c": 22.6,
+      "precip_mm": 0.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1844_TMIN_2m.nc?var=tmin&latitude=38.8899&longitude=282.9909&time_start=1844-05-24T00:00:00Z&time_end=1844-05-24T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1844년 5월 24일, 미국 워싱턴 D.C. 국회의사당에서 '모스 전신 첫 전송'의 장면이 펼쳐졌습니다. 워싱턴에서 볼티모어로 첫 전보가 오가 전신 통신 시대가 열렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 8.7°C·최고 22.6°C, 강수량 0.9mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "워싱턴에서 볼티모어로 첫 전보가 오가 전신 통신 시대가 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 모스 부호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AA%A8%EC%8A%A4_%EB%B6%80%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1844",
+      "morse",
+      "telegraph"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1844년 5월 24일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 8.7°C·최고 22.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '모스 전신 첫 전송'의 장면이 남았다."
   }
 ]

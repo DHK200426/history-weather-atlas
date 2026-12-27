@@ -206,5 +206,137 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1778년 6월 28일, 32도를 넘는 폭염이 몬머스의 전장에서 양군을 쓰러뜨렸다."
+  },
+  {
+    "id": "world-treaty-versailles-1919",
+    "slug": "treaty-versailles-1919",
+    "mmdd": "06-28",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 6월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베르사유 조약",
+    "one_liner": "1919년 6월 28일, 제1차 세계대전을 공식 종결하고 독일에 배상과 영토 할양을 강요했다.",
+    "location": {
+      "name": "프랑스 베르사유 궁전",
+      "country": "프랑스",
+      "lat": 48.8049,
+      "lng": 2.1204
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 12.9,
+      "temp_min_c": 7.9,
+      "temp_max_c": 18.0,
+      "precip_mm": 0.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 3.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 3.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=48.8049&longitude=2.1204&time_start=1919-06-28T00:00:00Z&time_end=1919-06-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 6월 28일, 프랑스 베르사유 궁전에서 '베르사유 조약'의 장면이 펼쳐졌습니다. 제1차 세계대전을 공식 종결하고 독일에 배상과 영토 할양을 강요했다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 베르사유 궁전 격자는 최저 7.9°C·최고 18.0°C, 강수량 0.7mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "significance": "제1차 세계대전을 공식 종결하고 독일에 배상과 영토 할양을 강요했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 베르사유 조약 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A5%B4%EC%82%AC%EC%9C%A0_%EC%A1%B0%EC%95%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "partly-cloudy",
+      "1919",
+      "treaty",
+      "versailles"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1919년 6월 28일, 프랑스 베르사유 궁전의 하늘은 20CRv3 재분석 최저 7.9°C·최고 18.0°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '베르사유 조약'의 장면이 남았다."
+  },
+  {
+    "id": "world-stonewall-riots-1969",
+    "slug": "stonewall-riots-1969",
+    "mmdd": "06-28",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 6월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스톤월 항쟁",
+    "one_liner": "1969년 6월 28일, 경찰 단속에 맞선 항쟁으로 현대 LGBTQ+ 권리 운동이 시작됐다.",
+    "location": {
+      "name": "미국 뉴욕 스톤월 인",
+      "country": "미국",
+      "lat": 40.7336,
+      "lng": -74.0027
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 26.8,
+      "temp_min_c": 21.1,
+      "temp_max_c": 33.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.0,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7336&longitude=-74.0027&start_date=1969-06-28&end_date=1969-06-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 6월 28일, 미국 뉴욕 스톤월 인에서 '스톤월 항쟁'의 장면이 펼쳐졌습니다. 경찰 단속에 맞선 항쟁으로 현대 LGBTQ+ 권리 운동이 시작됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 스톤월 인 격자는 흐림(WMO 3)에 최저 21.1°C·최고 33.1°C(일평균 26.8°C)였고, 강수량 0.0mm, 최대 풍속 17.0km/h였습니다.",
+      "significance": "경찰 단속에 맞선 항쟁으로 현대 LGBTQ+ 권리 운동이 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 스톤월 항쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%86%A4%EC%9B%94_%ED%95%AD%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world",
+      "overcast",
+      "1969",
+      "stonewall",
+      "riots"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1969년 6월 28일, 미국 뉴욕 스톤월 인의 하늘은 ERA5 재분석 최저 21.1°C·최고 33.1°C의 흐림 날씨였다. 그 하늘 아래 '스톤월 항쟁'의 장면이 남았다."
   }
 ]

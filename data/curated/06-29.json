@@ -64,5 +64,72 @@
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1987년 6월 29일, 서울에서 6월 항쟁의 함성이 직선제 개헌이라는 약속으로 돌아왔다.",
     "time_of_day": "afternoon"
+  },
+  {
+    "id": "kr-second-yeonyeong-battle-2002",
+    "slug": "second-yeonyeong-battle-2002",
+    "mmdd": "06-29",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 6월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "제2연평해전",
+    "one_liner": "2002년 6월 29일, 연평도 앞바다에서 남북 해군이 교전해 참수리 357호가 침몰하고 6명이 전사했다.",
+    "location": {
+      "name": "연평도 앞바다",
+      "country": "대한민국",
+      "lat": 37.66,
+      "lng": 125.7
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 19.8,
+      "temp_min_c": 18.7,
+      "temp_max_c": 21.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.4,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6600&longitude=125.7000&start_date=2002-06-29&end_date=2002-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 6월 29일, 연평도 앞바다에서 '제2연평해전'의 장면이 펼쳐졌습니다. 연평도 앞바다에서 남북 해군이 교전해 참수리 357호가 침몰하고 6명이 전사했다.",
+      "weather_context": "ERA5 재분석에서 이날 연평도 앞바다 격자는 구름 조금(WMO 2)에 최저 18.7°C·최고 21.0°C(일평균 19.8°C)였고, 강수량 0.0mm, 최대 풍속 17.4km/h였습니다.",
+      "significance": "연평도 앞바다에서 남북 해군이 교전해 참수리 357호가 침몰하고 6명이 전사했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 제2연평해전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C2%EC%97%B0%ED%8F%89%ED%95%B4%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kr",
+      "partly-cloudy",
+      "2002",
+      "second",
+      "yeonyeong",
+      "battle"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2002년 6월 29일, 연평도 앞바다의 하늘은 ERA5 재분석 최저 18.7°C·최고 21.0°C의 구름 조금 날씨였다. 그 하늘 아래 '제2연평해전'의 장면이 남았다."
   }
 ]

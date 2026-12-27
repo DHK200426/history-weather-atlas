@@ -152,5 +152,138 @@
       "verified": true
     },
     "whyThisDaySky": "1981년 4월 12일, 20년 전 가가린이 날아오른 같은 날, 컬럼비아호가 우주왕복선의 첫 궤도 비행을 시작했다."
+  },
+  {
+    "id": "world-fort-sumter-1861",
+    "slug": "fort-sumter-1861",
+    "mmdd": "04-12",
+    "year": 1861,
+    "solar_year": 1861,
+    "display_date": "1861년 4월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "포트섬터 포격",
+    "one_liner": "1861년 4월 12일, 남부 연방군이 연방 요새를 공격하며 미국 남북전쟁이 시작됐다.",
+    "location": {
+      "name": "미국 사우스캐롤라이나 찰스턴항 포트섬터",
+      "country": "미국",
+      "lat": 32.7522,
+      "lng": -79.8747
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.6,
+      "temp_min_c": 11.4,
+      "temp_max_c": 19.7,
+      "precip_mm": 13.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 29.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 29.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1861_TMIN_2m.nc?var=tmin&latitude=32.7522&longitude=280.1253&time_start=1861-04-12T00:00:00Z&time_end=1861-04-12T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1861년 4월 12일, 미국 사우스캐롤라이나 찰스턴항 포트섬터에서 '포트섬터 포격'의 장면이 펼쳐졌습니다. 남부 연방군이 연방 요새를 공격하며 미국 남북전쟁이 시작됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 사우스캐롤라이나 찰스턴항 포트섬터 격자는 최저 11.4°C·최고 19.7°C, 강수량 13.0mm의 비 내리는 날씨로 재분석됩니다.",
+      "significance": "남부 연방군이 연방 요새를 공격하며 미국 남북전쟁이 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 남북 전쟁 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EB%B6%81_%EC%A0%84%EC%9F%81"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world",
+      "rain",
+      "1861",
+      "fort",
+      "sumter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1861년 4월 12일, 미국 사우스캐롤라이나 찰스턴항 포트섬터의 하늘은 20CRv3 재분석 최저 11.4°C·최고 19.7°C의 비 내리는 날씨였다. 그 하늘 아래 '포트섬터 포격'의 장면이 남았다."
+  },
+  {
+    "id": "world-salk-polio-vaccine-1955",
+    "slug": "salk-polio-vaccine-1955",
+    "mmdd": "04-12",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 4월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "소크 소아마비 백신 발표",
+    "one_liner": "1955년 4월 12일, 소아마비 백신이 효과를 인정받아 대유행을 막는 길이 열렸다.",
+    "location": {
+      "name": "미국 미시간 앤아버",
+      "country": "미국",
+      "lat": 42.2808,
+      "lng": -83.743
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.2,
+      "temp_min_c": 9.1,
+      "temp_max_c": 19.1,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2808&longitude=-83.7430&start_date=1955-04-12&end_date=1955-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 4월 12일, 미국 미시간 앤아버에서 '소크 소아마비 백신 발표'의 장면이 펼쳐졌습니다. 소아마비 백신이 효과를 인정받아 대유행을 막는 길이 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미시간 앤아버 격자는 이슬비(WMO 51)에 최저 9.1°C·최고 19.1°C(일평균 13.2°C)였고, 강수량 1.5mm, 최대 풍속 15.0km/h였습니다.",
+      "significance": "소아마비 백신이 효과를 인정받아 대유행을 막는 길이 열렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 소아마비 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%86%8C%EC%95%84%EB%A7%88%EB%B9%84"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1955",
+      "salk",
+      "polio",
+      "vaccine"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1955년 4월 12일, 미국 미시간 앤아버의 하늘은 ERA5 재분석 최저 9.1°C·최고 19.1°C의 이슬비 날씨였다. 그 하늘 아래 '소크 소아마비 백신 발표'의 장면이 남았다."
   }
 ]

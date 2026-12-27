@@ -204,5 +204,72 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1964년 9월 13일, 발트뷔네의 하늘 아래에서 킹 목사가 장벽 너머의 자유를 외쳤다."
+  },
+  {
+    "id": "world-luna-2-impact-1959",
+    "slug": "luna-2-impact-1959",
+    "mmdd": "09-13",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 9월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루나 2호 달 충돌",
+    "one_liner": "1959년 9월 13일, 인류의 물체가 처음으로 달 표면에 닿았다.",
+    "location": {
+      "name": "소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제)",
+      "country": "소련",
+      "lat": 45.92,
+      "lng": 63.34
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.9,
+      "temp_min_c": 13.6,
+      "temp_max_c": 27.9,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 19.1,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1959-09-13&end_date=1959-09-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 9월 13일, 소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제)에서 '루나 2호 달 충돌'의 장면이 펼쳐졌습니다. 인류의 물체가 처음으로 달 표면에 닿았다.",
+      "weather_context": "ERA5 재분석에서 이날 소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제) 격자는 이슬비(WMO 51)에 최저 13.6°C·최고 27.9°C(일평균 20.9°C)였고, 강수량 0.1mm, 최대 풍속 19.1km/h였습니다.",
+      "significance": "인류의 물체가 처음으로 달 표면에 닿았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 루나 2호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A3%A8%EB%82%98_2%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1959",
+      "luna",
+      "2",
+      "impact"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1959년 9월 13일, 소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제)의 하늘은 ERA5 재분석 최저 13.6°C·최고 27.9°C의 이슬비 날씨였다. 그 하늘 아래 '루나 2호 달 충돌'의 장면이 남았다."
   }
 ]

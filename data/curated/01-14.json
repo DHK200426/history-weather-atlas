@@ -63,5 +63,138 @@
     "sensitive": false,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "1911년 1월 14일, 아문센의 배가 남극의 거대한 얼음벽 로스빙붕 끝에 닿았다. 남극점을 향한 백야의 여정이 그곳에서 시작됐다."
+  },
+  {
+    "id": "world-casablanca-conference-1943",
+    "slug": "casablanca-conference-1943",
+    "mmdd": "01-14",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카사블랑카 회의",
+    "one_liner": "1943년 1월 14일, 루스벨트와 처칠이 만나 무조건 항복 원칙을 천명하며 2차대전 후반 연합국의 전략을 조율했다.",
+    "location": {
+      "name": "모로코 카사블랑카",
+      "country": "모로코",
+      "lat": 33.5731,
+      "lng": -7.5898
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.7,
+      "temp_min_c": 10.6,
+      "temp_max_c": 17.0,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 0.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5731&longitude=-7.5898&start_date=1943-01-14&end_date=1943-01-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 1월 14일, 모로코 카사블랑카에서 '카사블랑카 회의'의 장면이 펼쳐졌습니다. 루스벨트와 처칠이 만나 무조건 항복 원칙을 천명하며 2차대전 후반 연합국의 전략을 조율했다.",
+      "weather_context": "ERA5 재분석에서 이날 모로코 카사블랑카 격자는 이슬비(WMO 51)에 최저 10.6°C·최고 17.0°C(일평균 13.7°C)였고, 강수량 0.1mm, 최대 풍속 13.4km/h였습니다.",
+      "significance": "루스벨트와 처칠이 만나 무조건 항복 원칙을 천명하며 2차대전 후반 연합국의 전략을 조율했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Casablanca Conference (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Casablanca_Conference"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1943",
+      "casablanca",
+      "conference"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1943년 1월 14일, 모로코 카사블랑카의 하늘은 ERA5 재분석 최저 10.6°C·최고 17.0°C의 이슬비 날씨였다. 그 하늘 아래 '카사블랑카 회의'의 장면이 남았다."
+  },
+  {
+    "id": "world-huygens-titan-landing-2005",
+    "slug": "huygens-titan-landing-2005",
+    "mmdd": "01-14",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "하위헌스 타이탄 착륙",
+    "one_liner": "2005년 1월 14일, 인류의 탐사선이 처음으로 토성의 위성 타이탄 표면에 내려앉았다.",
+    "location": {
+      "name": "독일 다름슈타트 ESA 유럽우주작전센터 (관제)",
+      "country": "독일",
+      "lat": 49.871,
+      "lng": 8.651
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 1.9,
+      "temp_min_c": -0.1,
+      "temp_max_c": 4.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.8710&longitude=8.6510&start_date=2005-01-14&end_date=2005-01-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 1월 14일, 독일 다름슈타트 ESA 유럽우주작전센터 (관제)에서 '하위헌스 타이탄 착륙'의 장면이 펼쳐졌습니다. 인류의 탐사선이 처음으로 토성의 위성 타이탄 표면에 내려앉았다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 다름슈타트 ESA 유럽우주작전센터 (관제) 격자는 흐림(WMO 3)에 최저 -0.1°C·최고 4.7°C(일평균 1.9°C)였고, 강수량 0.0mm, 최대 풍속 9.7km/h였습니다.",
+      "significance": "인류의 탐사선이 처음으로 토성의 위성 타이탄 표면에 내려앉았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 카시니-하위헌스 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%8B%9C%EB%8B%88-%ED%95%98%EC%9C%84%ED%97%8C%EC%8A%A4"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "world",
+      "overcast",
+      "2005",
+      "huygens",
+      "titan",
+      "landing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2005년 1월 14일, 독일 다름슈타트 ESA 유럽우주작전센터 (관제)의 하늘은 ERA5 재분석 최저 -0.1°C·최고 4.7°C의 흐림 날씨였다. 그 하늘 아래 '하위헌스 타이탄 착륙'의 장면이 남았다."
   }
 ]

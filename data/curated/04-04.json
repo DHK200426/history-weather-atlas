@@ -222,5 +222,71 @@
       "verified": true
     },
     "whyThisDaySky": "1968년 4월 4일, 111m 새턴 V가 케네디 우주센터의 아침 하늘을 가르며 달을 향한 마지막 시험에 나섰다."
+  },
+  {
+    "id": "world-nato-founded-1949",
+    "slug": "nato-founded-1949",
+    "mmdd": "04-04",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 4월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "NATO 창설",
+    "one_liner": "1949년 4월 4일, 소련에 맞선 집단방위 동맹이 탄생해 냉전의 군사 양극 체제가 굳어졌다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9072,
+      "lng": -77.0369
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 10.1,
+      "temp_min_c": 4.2,
+      "temp_max_c": 15.7,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 22.6,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9072&longitude=-77.0369&start_date=1949-04-04&end_date=1949-04-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 4월 4일, 미국 워싱턴 D.C.에서 'NATO 창설'의 장면이 펼쳐졌습니다. 소련에 맞선 집단방위 동맹이 탄생해 냉전의 군사 양극 체제가 굳어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 격자는 이슬비(WMO 51)에 최저 4.2°C·최고 15.7°C(일평균 10.1°C)였고, 강수량 0.5mm, 최대 풍속 22.6km/h였습니다.",
+      "significance": "소련에 맞선 집단방위 동맹이 탄생해 냉전의 군사 양극 체제가 굳어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 북대서양 조약 기구 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B6%81%EB%8C%80%EC%84%9C%EC%96%91_%EC%A1%B0%EC%95%BD_%EA%B8%B0%EA%B5%AC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world",
+      "drizzle",
+      "1949",
+      "nato",
+      "founded"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1949년 4월 4일, 미국 워싱턴 D.C.의 하늘은 ERA5 재분석 최저 4.2°C·최고 15.7°C의 이슬비 날씨였다. 그 하늘 아래 'NATO 창설'의 장면이 남았다."
   }
 ]
