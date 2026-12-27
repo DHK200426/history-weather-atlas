@@ -61,8 +61,18 @@ npm run build:data
 # [웹 OG용 경량 이미지] 1200×630 JPEG/WebP → public/cards/{MM-DD}/{slug}-og.jpg
 python3 scripts/render.py --mode og --all --format jpg
 
-# [SNS 캐러셀용 고화질 PNG] 1080×1350 2장 PNG + caption.txt → out/cards/{MM-DD}/
-python3 scripts/render.py --mode sns --date 03-01
+# [SNS 3장 캐러셀 고화질 PNG + caption.txt] 1080×1350 → out/cards/{MM-DD}/{slug}/
+# - archivalPhoto.verified === true 실제 PD/CC 사진이 있으면 3장(01-weather / 02-photo / 03-story)
+# - 검증된 사진이 없으면 자동으로 2장 세트(01-weather / 02-story)로 폴백
+# - 같은 폴더에 X용 짧은 훅 + 인스타용 3~4줄 설명 + 출처 + 해시태그를 담은 caption.txt 함께 생성
+# - public/data/ko/days/{MM-DD}.json 또는 data/curated/{MM-DD}.json 직접 지원 (--source auto|public|curated, --input)
+python3 scripts/render.py --mode sns --date 12-24
+python3 scripts/render.py --mode sns --date 12-24 --source curated
+python3 scripts/render.py --mode sns --date 01-02 --source curated
+
+# 일일 자동 회전 시 민감 사건(sensitive: true)을 제외하려면 --exclude-sensitive 사용
+# (미지정 시 자극적 문구 없이 차분한 추모·기록 톤으로 렌더링)
+python3 scripts/render.py --mode sns --date 12-24 --source curated --exclude-sensitive
 ```
 
 ---

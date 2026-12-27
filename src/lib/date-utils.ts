@@ -2,6 +2,28 @@ export const DAYS_IN_MONTH: readonly number[] = [
   31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31,
 ];
 
+export const ALL_366_MMDD: readonly string[] = (() => {
+  const list: string[] = [];
+  for (let m = 1; m <= 12; m++) {
+    const days = DAYS_IN_MONTH[m - 1] ?? 31;
+    const mm = String(m).padStart(2, '0');
+    for (let d = 1; d <= days; d++) {
+      list.push(`${mm}-${String(d).padStart(2, '0')}`);
+    }
+  }
+  return list;
+})();
+
+export function formatSolarYearKo(year: number): string {
+  if (year <= 0) return `기원전 ${Math.abs(year)}년`;
+  return `${year}년`;
+}
+
+export function formatSolarYearShort(year: number): string {
+  if (year <= 0) return `BC ${Math.abs(year)}`;
+  return String(year);
+}
+
 export function isValidMmdd(mmdd: string): boolean {
   if (!/^\d{2}-\d{2}$/.test(mmdd)) return false;
   const month = Number.parseInt(mmdd.slice(0, 2), 10);

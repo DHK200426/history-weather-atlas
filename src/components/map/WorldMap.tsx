@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import maplibregl, { type GeoJSONSource, type Map as MapLibreMap } from 'maplibre-gl';
 import type { HistoricalEvent } from '@/types/event';
 import { createDarkEditorialStyle } from '@/lib/map-style';
-import { getGradeToken } from '@/lib/theme';
+import { formatSolarYearShort } from '@/lib/date-utils';
+import { getWeatherEmoji } from '@/lib/theme';
 
 export interface WorldMapProps {
   events: HistoricalEvent[];
@@ -17,10 +18,10 @@ function getSafeViewportPadding(): { top: number; bottom: number; left: number; 
   }
   const isSmall = window.innerWidth < 640;
   return {
-    top: isSmall ? 168 : 132,
-    bottom: isSmall ? 268 : 238,
-    left: isSmall ? 36 : 84,
-    right: isSmall ? 36 : 84,
+    top: isSmall ? 108 : 130,
+    bottom: isSmall ? 156 : 230,
+    left: isSmall ? 24 : 84,
+    right: isSmall ? 24 : 84,
   };
 }
 
@@ -56,50 +57,47 @@ function buildMapPointCardEl(
   onSelect: (id: string) => void,
   onOpen: (ev: HistoricalEvent) => void,
 ): HTMLDivElement {
-  const gt = getGradeToken(event.weather.grade);
   const regionColor = event.region === 'kr' ? '#e07a5f' : '#60a5fa';
   const isDoc = event.weather.measurement === 'documentary';
 
   const wrap = document.createElement('div');
   wrap.className = `hwa-point-card-wrap${isActive ? ' is-active' : ''}`;
-  wrap.style.setProperty('--pin-color', gt.color);
-  wrap.style.setProperty('--pin-glow', gt.glow);
+  wrap.style.setProperty('--pin-color', regionColor);
+  wrap.style.setProperty('--pin-glow', event.region === 'kr' ? 'rgba(224, 122, 95, 0.42)' : 'rgba(96, 165, 250, 0.42)');
 
   const card = document.createElement('button');
   card.type = 'button';
   card.className = `hwa-point-card${isActive ? ' is-active' : ''}`;
   card.setAttribute('aria-label', `${event.title} (${event.location.name}) — ${isActive ? '상세 보기' : '선택'}`);
 
-  // Top row: grade badge + year + weather metric
+  // Top row: clean region dot + year + weather metric (no technical grade letters cluttering map)
   const topRow = document.createElement('div');
   topRow.className = 'hwa-point-card-top';
 
   const leftMeta = document.createElement('div');
   leftMeta.className = 'hwa-point-card-meta';
 
-  const gradeBadge = document.createElement('span');
-  gradeBadge.className = 'hwa-point-card-grade';
-  gradeBadge.textContent = event.weather.grade;
-  gradeBadge.style.color = gt.color;
-  gradeBadge.style.background = gt.bg;
-  gradeBadge.style.borderColor = gt.border;
+  const dotBadge = document.createElement('span');
+  dotBadge.className = 'hwa-point-card-region-dot';
+  dotBadge.style.background = regionColor;
 
   const yearSpan = document.createElement('span');
   yearSpan.className = 'hwa-point-card-year';
-  yearSpan.textContent = String(event.solar_year);
+  yearSpan.textContent = formatSolarYearShort(event.solar_year);
 
-  leftMeta.append(gradeBadge, yearSpan);
+  leftMeta.append(dotBadge, yearSpan);
 
   const metricSpan = document.createElement('span');
   metricSpan.className = `hwa-point-card-metric${isDoc ? ' is-doc' : ''}`;
+  const emoji = getWeatherEmoji(event.weather.condition_code);
   if (isDoc) {
-    metricSpan.textContent = `${event.weather.hanja_seal ?? '史'} ${event.weather.label}`;
+    metricSpan.textContent = `${emoji} ${event.weather.label}`;
   } else if (event.weather.temp_c !== null) {
-    metricSpan.textContent = `${event.weather.temp_c.toFixed(1)}°C`;
+    metricSpan.textContent = `${emoji} ${event.weather.temp_c.toFixed(1)}°`;
   } else if (event.weather.temp_min_c !== null && event.weather.temp_max_c !== null) {
-    metricSpan.textContent = `${event.weather.temp_min_c.toFixed(0)}°~${event.weather.temp_max_c.toFixed(0)}°`;
+    metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(0)}°~${event.weather.temp_max_c.toFixed(0)}°`;
   } else {
-    metricSpan.textContent = event.weather.label;
+    metricSpan.textContent = `${emoji} ${event.weather.label}`;
   }
 
   topRow.append(leftMeta, metricSpan);
@@ -222,7 +220,7 @@ export function WorldMap({
         compact: true,
         customAttribution: 'OpenFreeMap · OpenMapTiles',
       }),
-      'top-right',
+      'bottom-right',
     );
 
     map.on('load', () => {

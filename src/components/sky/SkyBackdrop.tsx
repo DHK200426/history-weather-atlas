@@ -27,7 +27,7 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   clear_cold: {
     id: 'clear_cold',
     text: '#FFFFFF',
-    accent: '#FFD9A0',
+    accent: '#BAE6FD',
     panelTintRgb: '204, 229, 255',
     panelDarkAlpha: 80 / 255,
     storyDarkAlpha: 106 / 255,
@@ -37,7 +37,7 @@ export const SKY_PLATE_THEMES: Record<SkyPlateId, SkyPlateTheme> = {
   partly_cloudy_freezing: {
     id: 'partly_cloudy_freezing',
     text: '#FFFFFF',
-    accent: '#FFC28A',
+    accent: '#CBD5E1',
     panelTintRgb: '206, 228, 242',
     panelDarkAlpha: 68 / 255,
     storyDarkAlpha: 94 / 255,

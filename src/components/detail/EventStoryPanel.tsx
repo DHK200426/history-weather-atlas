@@ -1,6 +1,5 @@
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
-import { getGradeToken } from '@/lib/theme';
 import { resolveSkyPlate } from '@/components/sky/SkyBackdrop';
 import { getSupportUrl } from '@/lib/support';
 import type { ComparisonWeatherResult } from '@/lib/weather-compare';
@@ -36,10 +35,14 @@ export function EventStoryPanel({
 }: EventStoryPanelProps) {
   const t = getMessages(locale);
   const supportUrl = getSupportUrl(locale);
-  const gradeToken = getGradeToken(event.weather.grade);
-  const gradeCopy = t.weather.grades[event.weather.grade];
   const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era);
   const isDoc = event.weather.measurement === 'documentary';
+  const sourcePillLabel =
+    event.weather.measurement === 'documentary'
+      ? '사료 원문 기록'
+      : event.weather.measurement === 'instrumental'
+        ? '관측소 실측'
+        : '역사 기상 재분석';
 
   // docs/DESIGN.md §12.2 frosted story glass with guaranteed >=4.5:1 contrast
   const panelStyle = {
@@ -87,14 +90,10 @@ export function EventStoryPanel({
           <button
             type="button"
             onClick={onOpenTrust}
-            class="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full px-3 text-[11px] font-bold transition hover:brightness-110"
-            style={{
-              color: gradeToken.color,
-              background: gradeToken.bg,
-              border: `1px solid ${gradeToken.border}`,
-            }}
+            class="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border border-white/20 bg-white/[0.07] px-3 text-[11px] font-medium text-slate-200 transition hover:border-white/40 hover:text-white"
           >
-            <span>✓ {gradeCopy.badge}</span>
+            <span>{sourcePillLabel}</span>
+            <span class="text-slate-400" aria-hidden="true">ⓘ</span>
           </button>
         </div>
 
@@ -145,7 +144,7 @@ export function EventStoryPanel({
             {event.editorial.weather_context}
           </p>
           {event.weather.uncertainty && (
-            <p class="break-keep rounded-xl border border-amber-300/25 bg-slate-950/65 px-3.5 py-2.5 text-xs leading-relaxed text-slate-200">
+            <p class="break-keep rounded-xl border border-white/15 bg-slate-950/65 px-3.5 py-2.5 text-xs leading-relaxed text-slate-300">
               {event.weather.grade === 'B' ? '± ' : 'ⓘ '}
               {event.weather.uncertainty}
             </p>
@@ -167,8 +166,8 @@ export function EventStoryPanel({
         </div>
 
         {event.weather.raw_text && (
-          <div class="rounded-2xl border border-amber-300/30 bg-amber-950/38 p-5">
-            <p class="text-[11px] font-medium tracking-[0.14em] text-amber-200 uppercase">
+          <div class="rounded-2xl border border-white/18 bg-white/[0.05] p-5">
+            <p class="text-[11px] font-medium tracking-[0.14em] text-slate-300 uppercase">
               {t.weather.rawTextHeading}
             </p>
             <p class="font-editorial mt-2 break-keep text-base leading-relaxed text-[#F7EFE2]">
@@ -191,12 +190,8 @@ export function EventStoryPanel({
             onClick={onOpenTrust}
             class="inline-flex h-10 items-center gap-2 rounded-full border border-white/20 bg-slate-950/65 px-4 text-xs font-medium text-white transition hover:border-white/40"
           >
-            <span
-              class="h-2 w-2 rounded-full"
-              style={{ background: gradeToken.color }}
-              aria-hidden="true"
-            />
             <span>{t.detail.openTrustDrawer}</span>
+            <span class="text-slate-400" aria-hidden="true">ⓘ</span>
           </button>
 
           <div class="flex flex-wrap items-center gap-2">
@@ -210,7 +205,7 @@ export function EventStoryPanel({
             <button
               type="button"
               onClick={onDownloadCard}
-              class="h-10 rounded-full border border-amber-300/40 bg-amber-400/18 px-4 text-xs font-medium text-amber-100 transition hover:bg-amber-400/28"
+              class="h-10 rounded-full border border-white/25 bg-white/16 px-4 text-xs font-medium text-white transition hover:bg-white/26"
             >
               {t.detail.downloadCard}
             </button>
@@ -258,7 +253,7 @@ export function EventStoryPanel({
               href={supportUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/18 bg-slate-950/60 px-3.5 text-xs font-medium text-slate-200 transition hover:border-amber-300/55 hover:bg-amber-400/15 hover:text-amber-100"
+              class="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/18 bg-slate-950/60 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/12 hover:text-white"
             >
               <span aria-hidden="true">☕</span>
               <span>{t.about.supportLabel}</span>

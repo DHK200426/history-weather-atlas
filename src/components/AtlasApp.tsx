@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import type { AtlasIndex, HistoricalEvent, Locale, RegionCode, WeatherGrade } from '@/types/event';
+import type { AtlasIndex, HistoricalEvent, Locale, RegionCode } from '@/types/event';
 import { getMessages, buildDataUrl, buildDayPath, buildEventPath } from '@/i18n';
-import { pickRandomActiveDay, stepMmdd } from '@/lib/date-utils';
-import { getGradeToken } from '@/lib/theme';
+import { ALL_366_MMDD, pickRandomActiveDay, stepMmdd } from '@/lib/date-utils';
+import { getWeatherEmoji } from '@/lib/theme';
 import {
   fetchComparisonWeather,
   getHistoricalNumericTemp,
@@ -19,8 +19,22 @@ import { DatePickerModal } from '@/components/layout/DatePickerModal';
 export interface AtlasAppProps {
   initialMmdd: string;
   initialEvents: HistoricalEvent[];
-  atlasIndex: AtlasIndex;
+  /** Optional preloaded index; omitted in SSG HTML to keep pages light & lazy-load index.json once */
+  atlasIndex?: AtlasIndex | null;
+  activeDaysCount?: number;
+  totalEvents?: number;
   locale?: Locale;
+}
+
+const indexPromiseCache: Partial<Record<Locale, Promise<AtlasIndex | null>>> = {};
+
+function fetchAtlasIndexOnce(locale: Locale): Promise<AtlasIndex | null> {
+  if (!indexPromiseCache[locale]) {
+    indexPromiseCache[locale] = fetch(buildDataUrl('index.json', locale))
+      .then((res) => (res.ok ? (res.json() as Promise<AtlasIndex>) : null))
+      .catch(() => null);
+  }
+  return indexPromiseCache[locale]!;
 }
 
 function formatKoreanMmdd(mmdd: string): string {
@@ -32,7 +46,8 @@ function formatKoreanMmdd(mmdd: string): string {
 export function AtlasApp({
   initialMmdd,
   initialEvents,
-  atlasIndex,
+  atlasIndex: initialAtlasIndex = null,
+  activeDaysCount = 366,
   locale = 'ko',
 }: AtlasAppProps) {
   const t = getMessages(locale);
@@ -40,13 +55,13 @@ export function AtlasApp({
     [initialMmdd]: initialEvents,
   });
 
+  const [atlasIndex, setAtlasIndex] = useState<AtlasIndex | null>(initialAtlasIndex);
   const [mmdd, setMmdd] = useState(initialMmdd);
   const [dayEvents, setDayEvents] = useState<HistoricalEvent[]>(initialEvents);
   const [loadingDay, setLoadingDay] = useState(false);
   const [fetchError, setFetchError] = useState<string | null>(null);
 
   const [regionFilter, setRegionFilter] = useState<'all' | RegionCode>('all');
-  const [gradeFilter, setGradeFilter] = useState<'all' | WeatherGrade>('all');
 
   const [activeEventId, setActiveEventId] = useState<string | null>(initialEvents[0]?.id ?? null);
   const [openEvent, setOpenEvent] = useState<HistoricalEvent | null>(null);
@@ -57,15 +72,34 @@ export function AtlasApp({
   const [liveCompare, setLiveCompare] = useState<ComparisonWeatherResult | null>(null);
 
   const todayKst = useMemo(() => getKstTodayParts(), []);
-  const activeDays = useMemo(() => Object.keys(atlasIndex.days).sort(), [atlasIndex]);
+  const activeDays = useMemo(
+    () => (atlasIndex ? Object.keys(atlasIndex.days).sort() : [...ALL_366_MMDD]),
+    [atlasIndex],
+  );
+
+  // Lazy-fetch index.json once when DatePicker opens or during idle time
+  useEffect(() => {
+    if (atlasIndex) return;
+    if (pickerOpen) {
+      void fetchAtlasIndexOnce(locale).then((idx) => {
+        if (idx) setAtlasIndex(idx);
+      });
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      void fetchAtlasIndexOnce(locale).then((idx) => {
+        if (idx) setAtlasIndex(idx);
+      });
+    }, 900);
+    return () => window.clearTimeout(timer);
+  }, [atlasIndex, pickerOpen, locale]);
 
   const filteredEvents = useMemo(() => {
     return dayEvents.filter((ev) => {
       if (regionFilter !== 'all' && ev.region !== regionFilter) return false;
-      if (gradeFilter !== 'all' && ev.weather.grade !== gradeFilter) return false;
       return true;
     });
-  }, [dayEvents, regionFilter, gradeFilter]);
+  }, [dayEvents, regionFilter]);
 
   useEffect(() => {
     if (filteredEvents.length === 0) {
@@ -82,11 +116,11 @@ export function AtlasApp({
     if (typeof window === 'undefined') return;
     const isRoot = window.location.pathname === '/' || window.location.pathname === '';
     setIsHomeMode(isRoot);
-    // On root landing page, if today's actual KST date has events and differs from static initialMmdd, switch to today
-    if (isRoot && atlasIndex.days[todayKst.mmdd] && todayKst.mmdd !== initialMmdd) {
+    // On root landing page, switch to actual KST today across all 366 days
+    if (isRoot && todayKst.mmdd !== initialMmdd) {
       void loadDate(todayKst.mmdd, false);
     }
-  }, [atlasIndex, initialMmdd, todayKst.mmdd]);
+  }, [initialMmdd, todayKst.mmdd]);
 
   const activeEvent = useMemo(
     () => filteredEvents.find((e) => e.id === activeEventId) ?? filteredEvents[0] ?? null,
@@ -135,7 +169,7 @@ export function AtlasApp({
       return;
     }
 
-    if (!atlasIndex.days[targetMmdd]) {
+    if (atlasIndex && !atlasIndex.days[targetMmdd]) {
       cacheRef.current[targetMmdd] = [];
       setDayEvents([]);
       setActiveEventId(null);
@@ -145,6 +179,12 @@ export function AtlasApp({
     setLoadingDay(true);
     try {
       const res = await fetch(buildDataUrl(`days/${targetMmdd}.json`, locale));
+      if (res.status === 404) {
+        cacheRef.current[targetMmdd] = [];
+        setDayEvents([]);
+        setActiveEventId(null);
+        return;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = (await res.json()) as HistoricalEvent[];
       cacheRef.current[targetMmdd] = data;
@@ -187,7 +227,6 @@ export function AtlasApp({
         return;
       }
 
-      // Only step days via arrow keys when exploring the map (no modal/detail open)
       if (openEvent || pickerOpen || aboutOpen || trustEvent) return;
       if (e.key === 'ArrowLeft') {
         e.preventDefault();
@@ -251,32 +290,35 @@ export function AtlasApp({
         onOpenEvent={handleOpenEvent}
       />
 
-      {/* Minimal Floating Top Header (safe-area aware) */}
-      <header class="pointer-events-none fixed inset-x-0 top-0 z-20 px-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:px-5 sm:pt-4">
-        <div class="mx-auto flex max-w-6xl flex-col gap-2">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            {/* Brand + Calendar Date Switcher */}
-            <div class="pointer-events-auto flex flex-wrap items-center gap-2">
+      {/* Compact 2-row Floating Top Header (safe-area aware, zero mobile wrap clutter) */}
+      <header class="pointer-events-none fixed inset-x-0 top-0 z-20 px-2.5 pt-[max(0.5rem,env(safe-area-inset-top))] sm:px-5 sm:pt-4">
+        <div class="mx-auto flex max-w-6xl flex-col gap-1.5 sm:gap-2">
+          {/* Row 1: Single non-wrapping row on mobile & desktop */}
+          <div class="flex flex-nowrap items-center justify-between gap-1.5 sm:gap-2">
+            <div class="pointer-events-auto flex min-w-0 items-center gap-1.5 sm:gap-2">
               <a
                 href="/"
                 onClick={(e) => {
                   e.preventDefault();
-                  void loadDate(initialMmdd, true);
+                  void loadDate(todayKst.mmdd, true);
                 }}
-                class="flex h-10 items-center gap-2 rounded-full border border-slate-700/70 bg-[#0b101b]/90 px-3.5 backdrop-blur-xl transition hover:border-slate-500"
+                class="flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-slate-700/70 bg-[#0b101b]/92 px-2.5 backdrop-blur-xl transition hover:border-slate-500 sm:h-10 sm:gap-2 sm:px-3.5"
+                title={t.site.name}
               >
-                <span class="h-2 w-2 rounded-full bg-amber-300 shadow-[0_0_8px_rgba(216,180,108,0.85)]" />
-                <span class="font-editorial text-sm font-semibold tracking-tight text-white">
+                <span class="shrink-0 text-sm leading-none" aria-hidden="true">
+                  {getWeatherEmoji(activeEvent?.weather.condition_code)}
+                </span>
+                <span class="font-editorial whitespace-nowrap text-xs font-semibold tracking-tight text-white sm:text-sm">
                   {t.site.name}
                 </span>
               </a>
 
               {/* Prev / Calendar Picker / Next Day Stepper */}
-              <div class="flex h-10 items-center rounded-full border border-slate-700/75 bg-[#0b101b]/90 p-1 backdrop-blur-xl">
+              <div class="flex h-9 shrink-0 items-center rounded-full border border-slate-700/75 bg-[#0b101b]/92 p-0.5 backdrop-blur-xl sm:h-10 sm:p-1">
                 <button
                   type="button"
                   onClick={() => void loadDate(stepMmdd(mmdd, -1))}
-                  class="flex h-8 w-8 items-center justify-center rounded-full text-base text-slate-300 transition hover:bg-slate-800 hover:text-white"
+                  class="flex h-7 w-7 items-center justify-center rounded-full text-sm text-slate-300 transition hover:bg-slate-800 hover:text-white sm:h-8 sm:w-8 sm:text-base"
                   aria-label={t.nav.prevDay}
                   title="이전 날 (←)"
                 >
@@ -285,11 +327,11 @@ export function AtlasApp({
                 <button
                   type="button"
                   onClick={() => setPickerOpen(true)}
-                  class="flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-semibold text-white transition hover:bg-slate-800/80"
+                  class="flex h-7 items-center gap-1 rounded-full px-1.5 text-xs font-semibold text-white transition hover:bg-slate-800/80 sm:h-8 sm:gap-1.5 sm:px-3"
                   aria-label={t.nav.selectDate}
                 >
                   <svg
-                    class="h-3.5 w-3.5 text-amber-300/90"
+                    class="hidden h-3.5 w-3.5 shrink-0 text-slate-300 sm:block"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -303,7 +345,9 @@ export function AtlasApp({
                     <line x1="8" y1="2" x2="8" y2="6" />
                     <line x1="3" y1="10" x2="21" y2="10" />
                   </svg>
-                  <span class="font-editorial text-sm tabular-nums">{formatKoreanMmdd(mmdd)}</span>
+                  <span class="font-editorial whitespace-nowrap text-xs tabular-nums sm:text-sm">
+                    {formatKoreanMmdd(mmdd)}
+                  </span>
                   <span class="hidden font-mono text-[10px] tabular-nums text-slate-400 sm:inline">
                     {mmdd}
                   </span>
@@ -311,7 +355,7 @@ export function AtlasApp({
                 <button
                   type="button"
                   onClick={() => void loadDate(stepMmdd(mmdd, 1))}
-                  class="flex h-8 w-8 items-center justify-center rounded-full text-base text-slate-300 transition hover:bg-slate-800 hover:text-white"
+                  class="flex h-7 w-7 items-center justify-center rounded-full text-sm text-slate-300 transition hover:bg-slate-800 hover:text-white sm:h-8 sm:w-8 sm:text-base"
                   aria-label={t.nav.nextDay}
                   title="다음 날 (→)"
                 >
@@ -320,35 +364,37 @@ export function AtlasApp({
               </div>
             </div>
 
-            {/* Right action buttons: Random Date & About/Sources */}
-            <div class="pointer-events-auto flex items-center gap-1.5 sm:gap-2">
+            {/* Right action buttons */}
+            <div class="pointer-events-auto flex shrink-0 items-center gap-1 sm:gap-2">
               <button
                 type="button"
                 onClick={() => void loadDate(pickRandomActiveDay(activeDays, mmdd))}
-                class="flex h-10 items-center gap-1 rounded-full border border-slate-700/75 bg-[#0b101b]/90 px-3.5 text-xs font-medium text-slate-200 backdrop-blur-xl transition hover:border-amber-300/60 hover:text-amber-100"
+                class="flex h-9 shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-slate-700/75 bg-[#0b101b]/92 px-2.5 text-[11px] font-medium text-slate-200 backdrop-blur-xl transition hover:border-slate-500 hover:text-white sm:h-10 sm:px-3.5 sm:text-xs"
+                title={t.nav.randomDate}
               >
-                <span aria-hidden="true">✦</span>
-                <span>{t.nav.randomDate}</span>
+                <span class="hidden sm:inline">{t.nav.randomDate}</span>
+                <span class="sm:hidden">랜덤</span>
               </button>
               <button
                 type="button"
                 onClick={() => setAboutOpen(true)}
-                class="flex h-10 items-center rounded-full border border-slate-700/75 bg-[#0b101b]/90 px-3.5 text-xs font-medium text-slate-300 backdrop-blur-xl transition hover:border-slate-500 hover:text-white"
+                class="flex h-9 shrink-0 items-center whitespace-nowrap rounded-full border border-slate-700/75 bg-[#0b101b]/92 px-2.5 text-[11px] font-medium text-slate-300 backdrop-blur-xl transition hover:border-slate-500 hover:text-white sm:h-10 sm:px-3.5 sm:text-xs"
               >
-                {t.nav.about}
+                <span class="hidden sm:inline">{t.nav.about}</span>
+                <span class="sm:hidden">소개</span>
               </button>
             </div>
           </div>
 
-          {/* Compact Filter & Live Event Counter Strip */}
-          <div class="pointer-events-auto flex flex-wrap items-center gap-1.5">
-            <div class="flex items-center rounded-full border border-slate-800/90 bg-[#0b101b]/84 p-0.5 text-[11px] backdrop-blur-xl">
+          {/* Row 2: Single horizontally-scrollable filter strip (never wraps into 3~4 rows on mobile) */}
+          <div class="no-scrollbar pointer-events-auto flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5">
+            <div class="flex shrink-0 items-center rounded-full border border-slate-800/90 bg-[#0b101b]/88 p-0.5 text-[11px] backdrop-blur-xl">
               {(['all', 'kr', 'world'] as const).map((r) => (
                 <button
                   key={r}
                   type="button"
                   onClick={() => setRegionFilter(r)}
-                  class={`rounded-full px-2.5 py-1 font-medium transition ${
+                  class={`whitespace-nowrap rounded-full px-2.5 py-1 font-medium transition ${
                     regionFilter === r
                       ? 'bg-slate-200 text-slate-950'
                       : 'text-slate-300 hover:text-white'
@@ -359,45 +405,14 @@ export function AtlasApp({
               ))}
             </div>
 
-            <div class="flex items-center gap-1 rounded-full border border-slate-800/90 bg-[#0b101b]/84 px-1.5 py-0.5 text-[11px] backdrop-blur-xl">
-              <button
-                type="button"
-                onClick={() => setGradeFilter('all')}
-                class={`rounded-full px-2 py-0.5 font-medium transition ${
-                  gradeFilter === 'all' ? 'bg-slate-700 text-white' : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                {t.filters.gradePrefix} {t.filters.all}
-              </button>
-              {(['S', 'A', 'B', 'C'] as const).map((g) => {
-                const gt = getGradeToken(g);
-                const selected = gradeFilter === g;
-                return (
-                  <button
-                    key={g}
-                    type="button"
-                    onClick={() => setGradeFilter(selected ? 'all' : g)}
-                    class="rounded-full px-2 py-0.5 font-semibold transition"
-                    style={
-                      selected
-                        ? { color: gt.color, background: gt.bg, border: `1px solid ${gt.border}` }
-                        : { color: '#94a3b8', border: '1px solid transparent' }
-                    }
-                  >
-                    {g}
-                  </button>
-                );
-              })}
-            </div>
-
             <span
-              class="rounded-full border border-slate-800/80 bg-[#0b101b]/78 px-2.5 py-1 text-[11px] tabular-nums text-slate-300 backdrop-blur-md"
+              class="shrink-0 whitespace-nowrap rounded-full border border-slate-800/80 bg-[#0b101b]/82 px-2.5 py-1 text-[11px] tabular-nums text-slate-300 backdrop-blur-md"
               aria-live="polite"
             >
               {loadingDay ? '불러오는 중…' : `${filteredEvents.length}${t.map.eventsOnDay}`}
             </span>
 
-            {/* Live Today (on home) or This-Year/Last-Year comparison pill for active pin */}
+            {/* Live Today / Same-Day comparison pill */}
             {activeEvent && liveCompare && liveCompare.tempMeanC !== null && (() => {
               const histTemp = getHistoricalNumericTemp(activeEvent);
               const diff = histTemp !== null ? Number((liveCompare.tempMeanC - histTemp).toFixed(1)) : null;
@@ -405,29 +420,29 @@ export function AtlasApp({
                 liveCompare.mode === 'today'
                   ? `오늘 ${activeEvent.location.name}`
                   : liveCompare.mode === 'this-year'
-                    ? `올해 같은 날`
+                    ? '올해 같은 날'
                     : liveCompare.mode === 'last-year'
-                      ? `작년 같은 날`
+                      ? '작년 같은 날'
                       : `${liveCompare.targetYear}년`;
               return (
                 <button
                   type="button"
                   onClick={() => handleOpenEvent(activeEvent)}
-                  class="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-950/70 px-2.5 py-1 text-[11px] tabular-nums text-sky-100 backdrop-blur-md transition hover:border-sky-300/60"
+                  class="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-sky-400/30 bg-sky-950/75 px-2.5 py-1 text-[11px] tabular-nums text-sky-100 backdrop-blur-md transition hover:border-sky-300/60"
                   title={`${liveCompare.labelKo} · ${activeEvent.location.name} 기상 비교`}
                 >
                   <span
-                    class={`h-1.5 w-1.5 rounded-full ${
+                    class={`h-1.5 w-1.5 shrink-0 rounded-full ${
                       liveCompare.isCurrentLive ? 'bg-emerald-300' : 'bg-sky-300'
                     }`}
                   />
-                  <span class="max-w-[110px] truncate text-sky-200/90">{prefix}</span>
+                  <span class="max-w-[96px] truncate text-sky-200/90 sm:max-w-[130px]">{prefix}</span>
                   <strong class="font-mono font-semibold text-white">
                     {liveCompare.tempMeanC.toFixed(1)}°C
                   </strong>
                   <span class="hidden text-slate-300 sm:inline">{liveCompare.conditionLabel}</span>
                   {diff !== null && Math.abs(diff) >= 0.2 && (
-                    <span class={`font-mono text-[10px] ${diff > 0 ? 'text-amber-300' : 'text-sky-300'}`}>
+                    <span class={`font-mono text-[10px] ${diff > 0 ? 'text-rose-300' : 'text-sky-300'}`}>
                       ({diff > 0 ? `+${diff.toFixed(1)}°` : `${diff.toFixed(1)}°`})
                     </span>
                   )}
@@ -450,27 +465,24 @@ export function AtlasApp({
           onOpenTrust={(ev) => setTrustEvent(ev)}
         />
       ) : (
-        <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-4 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-          <div class="pointer-events-auto w-full max-w-md rounded-2xl border border-slate-700/80 bg-[#0b101b]/94 p-5 text-center shadow-2xl backdrop-blur-xl">
-            <p class="font-editorial break-keep text-base font-semibold text-white">
+        <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
+          <div class="pointer-events-auto w-full max-w-md rounded-2xl border border-slate-700/80 bg-[#0b101b]/94 p-4 text-center shadow-2xl backdrop-blur-xl sm:p-5">
+            <p class="font-editorial break-keep text-sm font-semibold text-white sm:text-base">
               {fetchError ? '날짜 스냅샷을 불러오지 못했습니다' : t.map.emptyTitle}
             </p>
             <p class="mt-1.5 break-keep text-xs leading-relaxed text-slate-400">
               {fetchError ?? t.map.emptyDescription}
             </p>
-            {dayEvents.length > 0 && (regionFilter !== 'all' || gradeFilter !== 'all') ? (
+            {dayEvents.length > 0 && regionFilter !== 'all' ? (
               <button
                 type="button"
-                onClick={() => {
-                  setRegionFilter('all');
-                  setGradeFilter('all');
-                }}
-                class="mt-3.5 rounded-full border border-sky-400/50 bg-sky-400/15 px-4 py-2 text-xs font-medium text-sky-100 transition hover:bg-sky-400/25"
+                onClick={() => setRegionFilter('all')}
+                class="mt-3 rounded-full border border-sky-400/50 bg-sky-400/15 px-4 py-2 text-xs font-medium text-sky-100 transition hover:bg-sky-400/25"
               >
                 필터 초기화 ({dayEvents.length}건 보기)
               </button>
             ) : (
-              <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
+              <div class="mt-3.5 flex flex-wrap items-center justify-center gap-2">
                 <button
                   type="button"
                   onClick={() => setPickerOpen(true)}
@@ -481,9 +493,9 @@ export function AtlasApp({
                 <button
                   type="button"
                   onClick={() => void loadDate(pickRandomActiveDay(activeDays, mmdd))}
-                  class="rounded-full border border-amber-300/40 bg-amber-400/15 px-4 py-2 text-xs font-medium text-amber-100 transition hover:bg-amber-400/25"
+                  class="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-white transition hover:bg-white/20"
                 >
-                  ✦ {t.nav.randomDate}
+                  {t.nav.randomDate}
                 </button>
               </div>
             )}
@@ -491,7 +503,7 @@ export function AtlasApp({
         </div>
       )}
 
-      {/* Immersive 1-Slide -> 2-Slide Detail View Overlay */}
+      {/* Immersive 1-Slide -> [2-Photo] -> 3-Story Detail View Overlay */}
       {openEvent && (
         <EventDetailView
           event={openEvent}
@@ -512,6 +524,7 @@ export function AtlasApp({
         open={pickerOpen}
         currentMmdd={mmdd}
         atlasIndex={atlasIndex}
+        activeDaysCount={activeDaysCount}
         locale={locale}
         onSelect={(target) => void loadDate(target)}
         onClose={() => setPickerOpen(false)}

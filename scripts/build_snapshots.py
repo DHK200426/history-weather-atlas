@@ -20,10 +20,12 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import math
 import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED_DIR = ROOT / "data" / "curated"
@@ -239,13 +241,38 @@ def load_source_events(input_path: Path | None) -> list[dict]:
     return sources
 
 
+def _haversine_km(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
+    r = 6371.0088
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lng2 - lng1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2.0 * r * math.asin(min(1.0, math.sqrt(a)))
+
+
+def _norm_source_urls(ev: dict) -> set[str]:
+    urls: set[str] = set()
+    for src in (ev.get("editorial", {}).get("sources") or []):
+        raw = str(src.get("url") or "").strip()
+        if not raw:
+            continue
+        parsed = urlparse(raw)
+        host = parsed.netloc.lower().removeprefix("www.")
+        path = unquote(parsed.path or "").rstrip("/").lower()
+        if host and path:
+            urls.add(f"{host}{path}")
+    return urls
+
+
 def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]]:
-    """Verify required fields, documentary null-temp rule, and deduplicate."""
+    """Verify required fields, documentary null-temp rule, and deduplicate exact + semantic duplicates."""
     clean: list[dict] = []
     warnings: list[str] = []
     seen_ids: set[str] = set()
     seen_slugs: set[tuple[str, str]] = set()
     seen_triples: set[tuple[int, str, str]] = set()
+    kept_by_day_year: dict[tuple[str, int], list[tuple[str, float, float, set[str]]]] = defaultdict(list)
+    dup_dropped = 0
 
     for idx, ev in enumerate(events):
         if not isinstance(ev, dict):
@@ -273,11 +300,29 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
         slug_key = (ev["mmdd"], ev["slug"])
         triple_key = (ev["solar_year"], ev["mmdd"], ev["title"])
         if eid in seen_ids or slug_key in seen_slugs or triple_key in seen_triples:
+            dup_dropped += 1
+            continue
+
+        # Semantic duplicate check: same (mmdd, solar_year) + overlapping source URL or within 50km
+        loc = ev.get("location", {})
+        lat = float(loc.get("lat", 0.0))
+        lng = float(loc.get("lng", 0.0))
+        src_urls = _norm_source_urls(ev)
+        day_year_key = (ev["mmdd"], int(ev["solar_year"]))
+        semantic_dup_of: str | None = None
+        for prev_id, prev_lat, prev_lng, prev_urls in kept_by_day_year[day_year_key]:
+            if (src_urls and prev_urls and (src_urls & prev_urls)) or _haversine_km(lat, lng, prev_lat, prev_lng) <= 50.0:
+                semantic_dup_of = prev_id
+                break
+        if semantic_dup_of is not None:
+            dup_dropped += 1
+            warnings.append(f"중복 제거: {eid} (기존 {semantic_dup_of}와 동일 날짜·연도·현장)")
             continue
 
         seen_ids.add(eid)
         seen_slugs.add(slug_key)
         seen_triples.add(triple_key)
+        kept_by_day_year[day_year_key].append((eid, lat, lng, src_urls))
 
         ev_copy = json.loads(json.dumps(ev, ensure_ascii=False))
         day_card_dir = PUBLIC_CARDS_ROOT / ev_copy["mmdd"]
@@ -296,16 +341,31 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
 
         clean.append(ev_copy)
 
+    if dup_dropped:
+        print(f"   🧹 중복 사건 {dup_dropped}건 자동 제거 완료")
     return clean, warnings
 
 
+def _has_verified_photo(ev: dict) -> bool:
+    ap = ev.get("archivalPhoto")
+    return isinstance(ap, dict) and ap.get("verified") is True
+
+
 def sort_day_events(events: list[dict]) -> list[dict]:
+    """Deterministic representative-event ordering:
+    1. non-sensitive first
+    2. Korean history first
+    3. weather confidence grade (S > A > B > C)
+    4. verified archival photo preferred as tie-breaker
+    5. newer solar_year, then id
+    """
     return sorted(
         events,
         key=lambda e: (
             1 if e.get("sensitive") else 0,
             0 if e["region"] == "kr" else 1,
             GRADE_PRIORITY.get(e["weather"]["grade"], 9),
+            0 if _has_verified_photo(e) else 1,
             -e["solar_year"],
             e["id"],
         ),
@@ -335,7 +395,7 @@ def build_snapshots(events: list[dict], lang: str) -> None:
         sorted_events = sort_day_events(by_day[mmdd])
         day_file = out_days_dir / f"{mmdd}.json"
         day_file.write_text(
-            json.dumps(sorted_events, ensure_ascii=False, indent=2) + "\n",
+            json.dumps(sorted_events, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
 
@@ -365,7 +425,7 @@ def build_snapshots(events: list[dict], lang: str) -> None:
         "days": days_index,
     }
     (out_lang_dir / "index.json").write_text(
-        json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(index_payload, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
 

@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { AtlasIndex, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
-import { DAYS_IN_MONTH, getTodayKstMmdd, pickRandomActiveDay } from '@/lib/date-utils';
+import { ALL_366_MMDD, DAYS_IN_MONTH, getTodayKstMmdd, pickRandomActiveDay } from '@/lib/date-utils';
 import { getGradeToken } from '@/lib/theme';
 
 export interface DatePickerModalProps {
   open: boolean;
   currentMmdd: string;
-  atlasIndex: AtlasIndex;
+  atlasIndex: AtlasIndex | null;
+  activeDaysCount?: number;
   locale?: Locale;
   onSelect: (mmdd: string) => void;
   onClose: () => void;
@@ -22,6 +23,7 @@ export function DatePickerModal({
   open,
   currentMmdd,
   atlasIndex,
+  activeDaysCount = 366,
   locale = 'ko',
   onSelect,
   onClose,
@@ -54,7 +56,10 @@ export function DatePickerModal({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [open, onClose]);
 
-  const activeDays = useMemo(() => Object.keys(atlasIndex.days).sort(), [atlasIndex]);
+  const activeDays = useMemo(
+    () => (atlasIndex ? Object.keys(atlasIndex.days).sort() : [...ALL_366_MMDD]),
+    [atlasIndex],
+  );
 
   const monthActiveCount = useMemo(() => {
     const prefix = `${String(viewMonth).padStart(2, '0')}-`;
@@ -84,7 +89,7 @@ export function DatePickerModal({
 
   const weekdays = locale === 'ko' ? WEEKDAYS_KO : WEEKDAYS_EN;
   const todayMmdd = getTodayKstMmdd();
-  const currentDayInfo = atlasIndex.days[currentMmdd];
+  const currentDayInfo = atlasIndex?.days[currentMmdd];
 
   const handlePick = (targetMmdd: string) => {
     onSelect(targetMmdd);
@@ -107,7 +112,7 @@ export function DatePickerModal({
         {/* Header */}
         <div class="flex items-center justify-between gap-2">
           <div>
-            <p class="text-[10px] font-semibold tracking-[0.2em] text-amber-300/80 uppercase">
+            <p class="text-[10px] font-semibold tracking-[0.2em] text-slate-400 uppercase">
               HISTORY CALENDAR
             </p>
             <h2 class="font-editorial mt-0.5 text-lg font-semibold text-white">
@@ -152,7 +157,7 @@ export function DatePickerModal({
                 {countInMonth > 0 && (
                   <span
                     class={`absolute top-1 right-1 h-1.5 w-1.5 rounded-full ${
-                      isActiveMonth ? 'bg-sky-300' : 'bg-amber-300/85'
+                      isActiveMonth ? 'bg-sky-300' : 'bg-slate-400/80'
                     }`}
                     aria-hidden="true"
                   />
@@ -216,7 +221,7 @@ export function DatePickerModal({
             if (!cell.day || !cell.mmdd) {
               return <div key={`empty-${idx}`} class="h-[42px]" aria-hidden="true" />;
             }
-            const dayInfo = atlasIndex.days[cell.mmdd];
+            const dayInfo = atlasIndex?.days[cell.mmdd];
             const isSelected = cell.mmdd === currentMmdd;
             const isToday = cell.mmdd === todayMmdd;
             const gradeColor = dayInfo ? getGradeToken(dayInfo.featured_grade).color : undefined;
@@ -237,7 +242,7 @@ export function DatePickerModal({
                   isSelected
                     ? 'bg-sky-400/24 font-semibold text-white ring-1.5 ring-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.28)]'
                     : dayInfo
-                      ? 'border border-amber-300/30 bg-amber-400/[0.08] font-medium text-amber-50 hover:border-amber-300/70 hover:bg-amber-400/18'
+                      ? 'border border-white/10 bg-white/[0.05] font-medium text-slate-100 hover:border-sky-300/50 hover:bg-white/[0.10]'
                       : 'border border-transparent bg-slate-900/35 text-slate-500 hover:border-slate-700/80 hover:bg-slate-800/50 hover:text-slate-200'
                 }`}
               >
@@ -289,9 +294,9 @@ export function DatePickerModal({
 
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-[11px] text-slate-400">
-              <span class="inline-flex items-center gap-1">
-                <span class="h-2 w-2 rounded-full bg-amber-300/90" />
-                검증 기록 {activeDays.length}일
+              <span class="inline-flex items-center gap-1.5">
+                <span class="h-1.5 w-1.5 rounded-full bg-sky-300/85" />
+                검증 기록 {atlasIndex ? activeDays.length : activeDaysCount}일
               </span>
             </div>
 
@@ -306,9 +311,9 @@ export function DatePickerModal({
               <button
                 type="button"
                 onClick={() => handlePick(pickRandomActiveDay(activeDays, currentMmdd))}
-                class="rounded-full border border-amber-300/40 bg-amber-400/15 px-3 py-1.5 text-xs font-medium text-amber-100 transition hover:border-amber-300/75 hover:bg-amber-400/25"
+                class="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-medium text-white transition hover:border-white/40 hover:bg-white/20"
               >
-                ✦ {t.nav.randomDate}
+                {t.nav.randomDate}
               </button>
             </div>
           </div>

@@ -30,7 +30,8 @@ const dayLabel = formatMmddKo(mmdd);
       client:only="preact"
       initialMmdd={mmdd}
       initialEvents={events}
-      atlasIndex={atlasIndex}
+      activeDaysCount={atlasIndex.active_days}
+      totalEvents={atlasIndex.total_events}
       locale="ko"
     />
     <noscript>

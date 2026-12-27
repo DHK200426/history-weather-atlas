@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages, buildDayPath, buildEventPath } from '@/i18n';
-import { getGradeToken } from '@/lib/theme';
 import { SkyBackdrop, getTimeOfDayBadge, resolveSkyPlate } from '@/components/sky/SkyBackdrop';
+import { getWeatherEmoji } from '@/lib/theme';
 import { TrustDrawer } from '@/components/detail/TrustDrawer';
 import { EventStoryPanel } from '@/components/detail/EventStoryPanel';
+import { downloadEventCardPng } from '@/lib/card-export';
 import {
   fetchComparisonWeather,
   getHistoricalNumericTemp,
@@ -60,15 +61,19 @@ export function EventDetailView({
 
   const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era, event.time_of_day);
   const timeBadge = getTimeOfDayBadge(event.time_of_day);
-  const gradeToken = getGradeToken(event.weather.grade);
-  const gradeCopy = t.weather.grades[event.weather.grade];
   const isDocumentary = event.weather.measurement === 'documentary';
+  const sourceKindLabel =
+    event.weather.measurement === 'documentary'
+      ? '사료 원문'
+      : event.weather.measurement === 'instrumental'
+        ? '기상 관측'
+        : '역사 기상';
   const primaryTemp = formatPrimaryTemp(event);
   const resolvedBackHref = backHref ?? buildDayPath(event.mmdd, locale);
 
   const photo = event.archivalPhoto ?? null;
-  const isDev = Boolean(typeof import.meta !== 'undefined' && import.meta.env?.DEV);
-  const hasPhotoSlide = Boolean(photo && !photoFailed && (photo.verified || isDev));
+  // Strictly expose ONLY verified archival photos (verified === true)
+  const hasPhotoSlide = Boolean(photo && !photoFailed && photo.verified === true);
   const totalSlides = hasPhotoSlide ? 3 : 2;
 
   useEffect(() => {
@@ -161,19 +166,14 @@ export function EventDetailView({
     }
   };
 
-  const handleDownloadCard = () => {
-    if (!event.assets.card_slide1) {
-      showToast(t.detail.cardComingSoon);
-      return;
+  const handleDownloadCard = async () => {
+    try {
+      showToast('고화질 공유 카드를 생성하는 중…');
+      await downloadEventCardPng(event);
+      showToast('1080×1350 공유 카드 PNG를 저장했어요');
+    } catch {
+      showToast('카드 이미지를 생성하지 못했습니다');
     }
-    const ext = event.assets.card_slide1.split('.').pop() || 'jpg';
-    const a = document.createElement('a');
-    a.href = event.assets.card_slide1;
-    a.download = `${event.mmdd}-${event.slug}.${ext}`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    showToast('카드 이미지를 저장했어요');
   };
 
   const scrollToNext = () => {
@@ -267,22 +267,11 @@ export function EventDetailView({
             <button
               type="button"
               onClick={() => setTrustOpen(true)}
-              class="inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold backdrop-blur-md transition hover:brightness-110"
-              style={{
-                color: gradeToken.color,
-                background: gradeToken.bg,
-                border: `1px solid ${gradeToken.border}`,
-                boxShadow: `0 0 20px ${gradeToken.glow}`,
-              }}
+              class="inline-flex h-10 items-center gap-1.5 rounded-full border border-white/20 bg-slate-950/60 px-3.5 text-xs font-medium text-slate-100 backdrop-blur-md transition hover:border-white/40 hover:bg-slate-950/80"
               title={t.detail.openTrustDrawer}
             >
-              <span
-                class="h-2 w-2 rounded-full"
-                style={{ background: gradeToken.color }}
-                aria-hidden="true"
-              />
-              <span>{gradeCopy.badge}</span>
-              <span class="opacity-80" aria-hidden="true">ⓘ</span>
+              <span>{sourceKindLabel} 출처</span>
+              <span class="text-slate-400" aria-hidden="true">ⓘ</span>
             </button>
           </div>
         </header>
@@ -297,7 +286,7 @@ export function EventDetailView({
               </span>
               {(event.local_time_label || timeBadge) && (
                 <span
-                  class="inline-flex items-center gap-1 rounded-full border border-amber-200/30 bg-slate-950/52 px-3 py-1 font-medium tabular-nums text-amber-100 backdrop-blur-md"
+                  class="inline-flex items-center gap-1 rounded-full border border-white/20 bg-slate-950/52 px-3 py-1 font-medium tabular-nums text-slate-100 backdrop-blur-md"
                 >
                   {timeBadge && <span aria-hidden="true">{timeBadge.icon}</span>}
                   <span>{event.local_time_label ?? timeBadge?.label}</span>
@@ -367,10 +356,10 @@ export function EventDetailView({
               <div class="space-y-2.5 pt-1">
                 <div class="flex flex-wrap items-baseline gap-x-5 gap-y-2">
                   <p
-                    class={`whitespace-nowrap font-bold leading-none tracking-tight tabular-nums drop-shadow-[0_8px_20px_rgba(0,0,0,0.55)] ${
+                    class={`whitespace-nowrap font-light leading-none tracking-tighter tabular-nums drop-shadow-[0_8px_20px_rgba(0,0,0,0.55)] ${
                       primaryTemp?.includes('/')
                         ? 'text-[2.75rem] sm:text-[4rem]'
-                        : 'text-[4.25rem] sm:text-[5.25rem]'
+                        : 'text-[4.5rem] sm:text-[5.5rem]'
                     }`}
                     style={{ color: plate.text }}
                   >
@@ -378,6 +367,7 @@ export function EventDetailView({
                   </p>
                   <div class="space-y-1">
                     <p class="text-xl font-semibold text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] sm:text-2xl">
+                      <span class="mr-1.5" aria-hidden="true">{getWeatherEmoji(event.weather.condition_code)}</span>
                       {event.weather.label}
                     </p>
                     {event.weather.temp_min_c !== null && event.weather.temp_max_c !== null && (
@@ -390,7 +380,7 @@ export function EventDetailView({
                       <button
                         type="button"
                         onClick={() => setTrustOpen(true)}
-                        class="inline-flex items-center gap-1 rounded-full border border-amber-300/45 bg-amber-950/65 px-2.5 py-0.5 text-[11px] font-medium text-amber-100 backdrop-blur-sm transition hover:border-amber-300/80"
+                        class="inline-flex items-center gap-1 rounded-full border border-white/20 bg-slate-950/60 px-2.5 py-0.5 text-[11px] font-medium text-slate-200 backdrop-blur-sm transition hover:border-white/40"
                       >
                         <span>± 광역 재분석(~75km 격자 오차)</span>
                       </button>
@@ -419,30 +409,30 @@ export function EventDetailView({
             </div>
 
             {/* 3 Frosted-Glass Metric Cards (docs/DESIGN.md §5 & §6.2) */}
-            <div class="grid grid-cols-3 gap-2.5 pt-1 sm:gap-3">
+            <div class="grid grid-cols-3 gap-2 pt-1 sm:gap-3">
               {isDocumentary ? (
                 <>
-                  <div class="rounded-2xl p-3 sm:p-4" style={metricGlassStyle}>
-                    <p class="text-[10px] font-semibold tracking-wider text-white/65 uppercase">
+                  <div class="min-w-0 rounded-2xl p-2.5 sm:p-4" style={metricGlassStyle}>
+                    <p class="truncate text-[10px] font-semibold tracking-wider text-white/65 uppercase">
                       기록 유형
                     </p>
-                    <p class="mt-1.5 text-sm font-bold text-white sm:text-base">
+                    <p class="mt-1 truncate text-xs font-bold text-white sm:mt-1.5 sm:text-base">
                       {event.weather.grade === 'S' ? '직접 관측 사료' : '정성 기상 사료'}
                     </p>
                   </div>
-                  <div class="rounded-2xl p-3 sm:p-4" style={metricGlassStyle}>
-                    <p class="text-[10px] font-semibold tracking-wider text-white/65 uppercase">
+                  <div class="min-w-0 rounded-2xl p-2.5 sm:p-4" style={metricGlassStyle}>
+                    <p class="truncate text-[10px] font-semibold tracking-wider text-white/65 uppercase">
                       원문 낙관
                     </p>
-                    <p class="font-editorial mt-1.5 truncate text-sm font-bold text-amber-100 sm:text-base">
+                    <p class="font-editorial mt-1 truncate text-xs font-bold text-slate-100 sm:mt-1.5 sm:text-base">
                       {event.weather.hanja_seal ?? '史'} · {event.weather.label}
                     </p>
                   </div>
-                  <div class="rounded-2xl p-3 sm:p-4" style={metricGlassStyle}>
-                    <p class="text-[10px] font-semibold tracking-wider text-white/65 uppercase">
+                  <div class="min-w-0 rounded-2xl p-2.5 sm:p-4" style={metricGlassStyle}>
+                    <p class="truncate text-[10px] font-semibold tracking-wider text-white/65 uppercase">
                       비교 기준
                     </p>
-                    <p class="mt-1.5 truncate font-mono text-xs font-semibold tabular-nums text-sky-200 sm:text-sm">
+                    <p class="mt-1 truncate font-mono text-[11px] font-semibold tabular-nums text-sky-200 sm:mt-1.5 sm:text-sm">
                       {comparison && comparison.tempMeanC !== null
                         ? `${comparison.mode === 'today' ? '오늘' : `${comparison.targetYear}년`} ${comparison.tempMeanC.toFixed(1)}°C`
                         : '계측 이전'}
@@ -451,19 +441,19 @@ export function EventDetailView({
                 </>
               ) : (
                 <>
-                  <div class="rounded-2xl p-3 sm:p-4" style={metricGlassStyle}>
-                    <p class="text-[10px] font-semibold tracking-wider text-white/65 uppercase">
+                  <div class="min-w-0 rounded-2xl p-2.5 sm:p-4" style={metricGlassStyle}>
+                    <p class="truncate text-[10px] font-semibold tracking-wider text-white/65 uppercase">
                       {t.weather.precip}
                     </p>
-                    <p class="mt-1.5 font-mono text-base font-bold tabular-nums text-white sm:text-lg">
+                    <p class="mt-1 truncate font-mono text-sm font-bold tabular-nums text-white sm:mt-1.5 sm:text-lg">
                       {event.weather.precip_mm !== null ? `${event.weather.precip_mm.toFixed(1)}mm` : '—'}
                     </p>
                   </div>
-                  <div class="rounded-2xl p-3 sm:p-4" style={metricGlassStyle}>
-                    <p class="text-[10px] font-semibold tracking-wider text-white/65 uppercase">
+                  <div class="min-w-0 rounded-2xl p-2.5 sm:p-4" style={metricGlassStyle}>
+                    <p class="truncate text-[10px] font-semibold tracking-wider text-white/65 uppercase">
                       {event.weather.wind_kmh_max !== null ? t.weather.windMax : t.weather.stationDistance}
                     </p>
-                    <p class="mt-1.5 font-mono text-base font-bold tabular-nums text-white sm:text-lg">
+                    <p class="mt-1 truncate font-mono text-sm font-bold tabular-nums text-white sm:mt-1.5 sm:text-lg">
                       {event.weather.wind_kmh_max !== null
                         ? `${event.weather.wind_kmh_max.toFixed(1)}km/h`
                         : event.weather.station_distance_km !== null
@@ -474,10 +464,10 @@ export function EventDetailView({
                   <button
                     type="button"
                     onClick={scrollToStory}
-                    class="rounded-2xl p-3 text-left transition hover:brightness-110 sm:p-4"
+                    class="min-w-0 rounded-2xl p-2.5 text-left transition hover:brightness-110 sm:p-4"
                     style={metricGlassStyle}
                   >
-                    <p class="text-[10px] font-semibold tracking-wider text-sky-200/80 uppercase">
+                    <p class="truncate text-[10px] font-semibold tracking-wider text-sky-200/80 uppercase">
                       {comparison?.mode === 'today'
                         ? '오늘 같은 곳'
                         : comparison?.mode === 'this-year'
@@ -490,11 +480,11 @@ export function EventDetailView({
                       const histTemp = getHistoricalNumericTemp(event);
                       const diff = histTemp !== null ? Number((comparison.tempMeanC - histTemp).toFixed(1)) : null;
                       return (
-                        <p class="mt-1.5 truncate font-mono text-base font-bold tabular-nums text-white sm:text-lg">
+                        <p class="mt-1 truncate font-mono text-sm font-bold tabular-nums text-white sm:mt-1.5 sm:text-lg">
                           {comparison.tempMeanC.toFixed(1)}°
                           {diff !== null && Math.abs(diff) >= 0.2 && (
                             <span
-                              class={`ml-1 text-[11px] ${diff > 0 ? 'text-amber-300' : 'text-sky-300'}`}
+                              class={`ml-1 text-[10px] sm:text-[11px] ${diff > 0 ? 'text-rose-300' : 'text-sky-300'}`}
                             >
                               {diff > 0 ? `+${diff.toFixed(1)}` : diff.toFixed(1)}
                             </span>
@@ -502,7 +492,7 @@ export function EventDetailView({
                         </p>
                       );
                     })() : (
-                      <p class="mt-1.5 font-mono text-xs text-white/60">
+                      <p class="mt-1 truncate font-mono text-xs text-white/60 sm:mt-1.5">
                         {comparisonLoading ? '조회 중…' : '—'}
                       </p>
                     )}
@@ -578,13 +568,8 @@ export function EventDetailView({
                     loading="lazy"
                     decoding="async"
                     onError={() => setPhotoFailed(true)}
-                    class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.015] sm:aspect-[5735/4537]"
+                    class="max-h-[60dvh] w-full bg-slate-950/60 object-contain"
                   />
-                  {!photo.verified && isDev && (
-                    <span class="absolute top-3 left-3 rounded-full border border-amber-300/60 bg-amber-950/90 px-2.5 py-0.5 text-[10px] font-semibold text-amber-200 backdrop-blur-md">
-                      DEV · 수동 검수 대기 (verified: false)
-                    </span>
-                  )}
                 </a>
 
                 <figcaption class="mt-4 space-y-1.5 px-1">

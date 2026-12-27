@@ -3,7 +3,7 @@ import {
   getHistoricalNumericTemp,
   type ComparisonWeatherResult,
 } from '@/lib/weather-compare';
-import { getGradeToken } from '@/lib/theme';
+import { formatSolarYearKo } from '@/lib/date-utils';
 
 export interface WeatherComparisonCardProps {
   event: HistoricalEvent;
@@ -23,7 +23,12 @@ export function WeatherComparisonCard({
 }: WeatherComparisonCardProps) {
   const isDoc = event.weather.measurement === 'documentary';
   const histTemp = getHistoricalNumericTemp(event);
-  const gradeToken = getGradeToken(event.weather.grade);
+  const histKindLabel =
+    event.weather.measurement === 'documentary'
+      ? '사료 기록'
+      : event.weather.measurement === 'instrumental'
+        ? '관측 실측'
+        : '기상 재분석';
 
   const deltaC =
     !isDoc && histTemp !== null && comparison && comparison.tempMeanC !== null
@@ -63,17 +68,10 @@ export function WeatherComparisonCard({
         <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5">
           <div class="flex items-center justify-between gap-2">
             <span class="text-[11px] font-medium tabular-nums text-slate-400">
-              {event.solar_year}년 {Number(event.mmdd.slice(0, 2))}월 {Number(event.mmdd.slice(3, 5))}일
+              {formatSolarYearKo(event.solar_year)} {Number(event.mmdd.slice(0, 2))}월 {Number(event.mmdd.slice(3, 5))}일
             </span>
-            <span
-              class="rounded-full px-2 py-0.5 text-[10px] font-semibold"
-              style={{
-                color: gradeToken.color,
-                background: gradeToken.bg,
-                border: `1px solid ${gradeToken.border}`,
-              }}
-            >
-              {event.weather.grade}등급
+            <span class="rounded-full border border-white/15 bg-white/[0.06] px-2 py-0.5 text-[10px] font-medium text-slate-300">
+              {histKindLabel}
             </span>
           </div>
 
@@ -85,8 +83,8 @@ export function WeatherComparisonCard({
                 </span>
               )}
               <div>
-                <p class="text-base font-semibold text-amber-100">{event.weather.label}</p>
-                <p class="text-[11px] text-amber-200/75">기온 미측정 (사료 원문)</p>
+                <p class="text-base font-semibold text-white">{event.weather.label}</p>
+                <p class="text-[11px] text-slate-400">기온 미측정 (사료 원문)</p>
               </div>
             </div>
           ) : (
@@ -160,20 +158,20 @@ export function WeatherComparisonCard({
             <p class="break-keep text-slate-200">
               {Math.abs(deltaC) < 0.2 ? (
                 <span>
-                  <strong class="font-semibold text-white">{event.solar_year}년 그날</strong>과{' '}
+                  <strong class="font-semibold text-white">{formatSolarYearKo(event.solar_year)} 그날</strong>과{' '}
                   <strong class="font-semibold text-sky-200">{comparisonShortLabel}</strong>의 기온이 거의 같습니다.
                 </span>
               ) : deltaC > 0 ? (
                 <span>
-                  {event.solar_year}년 그날보다 {comparisonShortLabel}이{' '}
-                  <strong class="rounded-md bg-amber-400/18 px-1.5 py-0.5 font-mono font-semibold tabular-nums text-amber-200">
+                  {formatSolarYearKo(event.solar_year)} 그날보다 {comparisonShortLabel}이{' '}
+                  <strong class="rounded-md bg-rose-400/18 px-1.5 py-0.5 font-mono font-semibold tabular-nums text-rose-200">
                     +{deltaC.toFixed(1)}°C 더 따뜻
                   </strong>
                   합니다.
                 </span>
               ) : (
                 <span>
-                  {event.solar_year}년 그날보다 {comparisonShortLabel}이{' '}
+                  {formatSolarYearKo(event.solar_year)} 그날보다 {comparisonShortLabel}이{' '}
                   <strong class="rounded-md bg-sky-400/18 px-1.5 py-0.5 font-mono font-semibold tabular-nums text-sky-200">
                     {deltaC.toFixed(1)}°C 더 쌀쌀
                   </strong>

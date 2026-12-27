@@ -49,7 +49,7 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
 
         <div class="flex items-start justify-between gap-4">
           <div>
-            <p class="text-[11px] font-medium tracking-[0.2em] text-amber-300/80 uppercase">
+            <p class="text-[11px] font-medium tracking-[0.2em] text-sky-300/85 uppercase">
               {t.site.englishName}
             </p>
             <h2 id="about-modal-title" class="font-editorial mt-1 text-xl font-semibold text-white">
@@ -74,7 +74,7 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
           <ul class="space-y-2 text-xs leading-relaxed text-slate-300">
             {t.about.principles.map((rule) => (
               <li key={rule} class="flex gap-2">
-                <span class="text-amber-300/80" aria-hidden="true">•</span>
+                <span class="text-sky-300/80" aria-hidden="true">•</span>
                 <span>{rule}</span>
               </li>
             ))}
@@ -114,7 +114,7 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
               href={supportUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/80 px-3.5 text-xs font-medium text-slate-200 transition hover:border-amber-300/50 hover:bg-amber-400/10 hover:text-amber-100"
+              class="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/80 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/10 hover:text-white"
             >
               <span aria-hidden="true">☕</span>
               <span>{t.about.supportLabel}</span>

@@ -21,7 +21,8 @@ const initialEvents = loadDayEventsSync(initialMmdd, 'ko');
       client:only="preact"
       initialMmdd={initialMmdd}
       initialEvents={initialEvents}
-      atlasIndex={atlasIndex}
+      activeDaysCount={atlasIndex.active_days}
+      totalEvents={atlasIndex.total_events}
       locale="ko"
     />
     <noscript>
