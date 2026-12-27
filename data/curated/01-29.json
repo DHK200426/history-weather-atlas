@@ -128,5 +128,140 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "whyThisDaySky": "1845년 1월 29일, 눈 내리는 뉴욕의 신문에 《갈가마귀》가 처음 실렸다. 영하의 겨울 하늘 아래에서 '다시는 없으리라'는 후렴이 울려 퍼졌다."
+  },
+  {
+    "id": "kr-gyeongjong-funeral-rain-1724",
+    "slug": "gyeongjong-funeral-rain-1724",
+    "mmdd": "01-29",
+    "year": 1724,
+    "solar_year": 1725,
+    "display_date": "영조 즉위년(1724) 음력 12월 16일 · 양력 1725년 1월 29일",
+    "calendar_type": "lunar",
+    "calendar_note": "원기록은 영조 즉위년(갑진년, 1724) 음력 12월 16일이며, 1724년 윤4월을 반영해 그레고리력으로 환산하면 양력 1725년 1월 29일입니다.",
+    "era": "joseon",
+    "region": "kr",
+    "scope": "global",
+    "title": "영조 즉위년, 경종 발인(發靷) 날의 겨울 폭우",
+    "one_liner": "비가 동이를 붓듯 쏟아져 흥인문 아래 물이 한 자 넘게 찼고, 백관들이 빗속에서 예를 올렸습니다.",
+    "location": {
+      "name": "한양 흥인문 ~ 의릉 (서울)",
+      "country": "조선(한양)",
+      "lat": 37.5712,
+      "lng": 127.0095
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "documentary",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "승정원일기 당일 한양 도심 직접 기록 (기온 계측 수치 없음)",
+      "raw_text": "門底水深，已尺許 … 留都百官進香時，雨如翻盆，百官雨立，進香僅如儀",
+      "hanja_seal": "雨",
+      "source_name": "국사편찬위원회 승정원일기 (영조 즉위년 12월 16일)",
+      "source_url": "https://sjw.history.go.kr/id/SJW-F00120160-02500"
+    },
+    "editorial": {
+      "summary": "영조 즉위년(1724) 음력 12월 16일, 선왕 경종의 대여(大轝)가 한양 흥인문을 나서 양주 천장산 의릉으로 향하는 국장 발인 의식이 거행되었습니다. 상여가 문에 걸려 지체되는 가운데 한겨울답지 않은 폭우가 쏟아졌습니다.",
+      "weather_context": "승정원일기는 문 아래 물이 한 자(약 30cm)가량 고였고 백관들이 진향할 때 '비가 동이를 엎은 듯 쏟아졌다(雨如翻盆)'고 기록했습니다. 온도계 계측 이전의 사료이므로 기온 수치는 병기하지 않습니다.",
+      "significance": "조선 국장의 의례 절차와 더불어 한겨울 한양의 이례적 호우를 당일 목격 기록으로 생생하게 전하는 1차 기상 사료입니다.",
+      "sources": [
+        {
+          "title": "국사편찬위원회 승정원일기 — 영조 즉위년 12월 16일 (공공누리 제1유형)",
+          "url": "https://sjw.history.go.kr/id/SJW-F00120160-02500"
+        },
+        {
+          "title": "국사편찬위원회 조선왕조실록 — 영조실록 즉위년 12월 16일",
+          "url": "https://sillok.history.go.kr/id/kua_10012016_001"
+        }
+      ]
+    },
+    "card_tone": "joseon-ink",
+    "tags": [
+      "joseon",
+      "seungjeongwon-ilgi",
+      "heavy-rain",
+      "funeral",
+      "hanyang"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 발인(發靷)",
+    "whyThisDaySky": "승정원일기에 '雨如翻盆(비가 동이를 붓듯)'이라 적힌 겨울 폭우 속에서 경종의 발인이 치러졌다."
+  },
+  {
+    "id": "world-george-iii-death-1820",
+    "slug": "george-iii-death-1820",
+    "mmdd": "01-29",
+    "year": 1820,
+    "solar_year": 1820,
+    "display_date": "1820년 1월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영국 국왕 조지 3세 서거",
+    "one_liner": "약 60년 재위를 마치고 윈저성에서 조지 3세가 눈을 감은 날, 잉글랜드 중부 일평균 기온은 3.8°C였습니다.",
+    "location": {
+      "name": "영국 윈저성",
+      "country": "영국",
+      "lat": 51.4839,
+      "lng": -0.6044
+    },
+    "weather": {
+      "grade": "S",
+      "measurement": "instrumental",
+      "condition_code": "cold",
+      "label": "겨울 한기",
+      "wmo_code": null,
+      "temp_c": 3.8,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": 39.6,
+      "uncertainty": "Met Office HadCET 영국 중부 일평균 기온 단일 계열 (최저·최고·강수 미제공)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Met Office HadCET (영국 중부 일평균 기온 관측 계열)",
+      "source_url": "https://www.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt"
+    },
+    "editorial": {
+      "summary": "1760년 즉위해 미국 독립전쟁과 나폴레옹 전쟁기를 거친 영국 국왕 조지 3세가 1820년 1월 29일 밤 윈저성에서 81세로 서거했습니다. 섭정이던 장남이 조지 4세로 왕위를 이었습니다.",
+      "weather_context": "세계에서 가장 오래된 연속 기온 관측 계열인 영국 기상청 HadCET 일별 기록에 따르면 1820년 1월 29일 잉글랜드 중부의 일평균 기온은 3.8°C였습니다.",
+      "significance": "조지 시대(Georgian era)의 핵심 전환점이자, 19세기 초반 영국 기상 관측 기록이 일 단위로 남아 있는 초기 계측 시대의 단면을 보여줍니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — George III (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/George_III"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "britain",
+      "monarchy",
+      "hadcet",
+      "winter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-24",
+    "whyThisDaySky": "잉글랜드 중부 일평균 3.8°C의 차가운 겨울날, 약 60년 재위를 마친 조지 3세가 윈저성에서 눈을 감았다."
   }
 ]
