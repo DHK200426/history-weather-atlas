@@ -1,154 +1,88 @@
 [
   {
-    "id": "kr-daejeon-snow-2004",
-    "slug": "daejeon-snow-2004",
+    "id": "kr-chosun-ilbo-founding-1920",
+    "slug": "chosun-ilbo-founding-1920",
     "mmdd": "03-05",
-    "year": 2004,
-    "solar_year": 2004,
-    "display_date": "2004년 3월 5일",
+    "year": 1920,
+    "solar_year": 1920,
+    "display_date": "1920년 3월 5일",
     "calendar_type": "gregorian",
     "calendar_note": null,
     "era": "korean-modern",
     "region": "kr",
     "scope": "global",
-    "title": "2004년 3월 대전 폭설 — 하루 49cm의 눈",
-    "one_liner": "2004년 3월 5일, 대전에 49cm의 폭설이 내려 기상청 관측 이래 3월 하루 적설 최고 기록을 갈아치웠습니다.",
+    "title": "《조선일보》 창간 — 3·1 운동 이듬해의 첫 신문",
+    "one_liner": "1920년 3월 5일, 3·1 운동 이후 민족지 《조선일보》가 창간되어 한국 근대 언론의 한 축이 시작됐습니다.",
     "location": {
-      "name": "대전광역시",
-      "country": "대한민국",
-      "lat": 36.35,
-      "lng": 127.38
+      "name": "조선 경성부 (현 서울)",
+      "country": "일제강점기 조선",
+      "lat": 37.5665,
+      "lng": 126.978
     },
     "weather": {
-      "grade": "A",
+      "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 73,
-      "temp_c": 0.7,
-      "temp_min_c": -2.6,
-      "temp_max_c": 2.9,
-      "precip_mm": 24.7,
-      "wind_kmh_max": 18.1,
-      "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -1.4,
+      "temp_min_c": -4.6,
+      "temp_max_c": 1.7,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
       "raw_text": null,
       "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3500&longitude=127.3800&start_date=2004-03-05&end_date=2004-03-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1920-03-05T00:00:00Z&time_end=1920-03-05T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "2004년 3월 4일부터 6일까지 사흘간 경기와 충청 등 중부 지방에 폭설이 쏟아졌다. 3월 5일 하루 동안 대전과 문경은 49.0cm의 적설을 기록하며 기상청 관측 이래 3월 하루 적설량 최고 기록을 새로 썼다. 경부고속도로가 최장 37시간 동안 막히는 등 피해가 이어졌다.",
-      "weather_context": "ERA5 재분석에서 이날 대전광역시 격자는 눈(WMO 73)에 최저 -2.6°C·최고 2.9°C(일평균 0.7°C)였고, 강수량 24.7mm, 최대 풍속 18.1km/h였습니다. 3월 초, 봄이 시작될 무렵 대전에는 궂은 눈구름이 사흘간 머물며 하루 만에 49cm의 눈을 쏟아냈다.",
-      "significance": "3월에도 한반도 중부에 기록적 폭설이 내릴 수 있음을 보여준 사례로, 봄철 대설 대비와 고속도로 제설 대책이 다시 점검됐다.",
+      "summary": "1920년 3월 5일, 3·1 운동 이후 일제의 문화통치가 시작되던 해에 《조선일보》가 창간됐다. 신문은 문맹 퇴치와 물산 장려 운동 등 민족 운동을 이끌었고, 일제는 여러 차례 정간과 폐간으로 탄압했다.",
+      "weather_context": "20CRv3 재분석에서 이날 경성 격자는 흐림, 최저 −4.6°C·최고 1.7°C(평균 −1.4°C), 강수량 0.3mm로 나타났습니다. 영하의 겨울 하늘 아래, 경성의 인쇄소에서 첫 지면이 찍혀 나왔습니다.",
+      "significance": "3·1 운동 이후 등장한 대표적 민족지로, 일제강점기 한국 언론과 민족 운동의 중요한 축이었다.",
       "sources": [
         {
-          "title": "위키백과 — 2004년 3월 한국 중부 폭설 (CC BY-SA 4.0)",
-          "url": "https://ko.wikipedia.org/wiki/2004%EB%85%84_3%EC%9B%94_%ED%95%9C%EA%B5%AD_%EC%A4%91%EB%B6%80_%ED%8F%AD%EC%84%A4"
+          "title": "위키백과 — 조선일보 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EC%9D%BC%EB%B3%B4"
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "cloud-cold",
     "tags": [
-      "snow",
-      "2004",
-      "daejeon",
-      "march",
-      "record"
+      "chosun-ilbo",
+      "1920",
+      "newspaper",
+      "seoul",
+      "korean-media"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-25",
-    "whyThisDaySky": "2004년 3월 5일, 대전에 하루 49cm의 눈이 쏟아져 3월 적설량 역대 최고 기록을 갈아치웠다."
+    "verified_date": "2026-12-27",
+    "whyThisDaySky": "1920년 3월 5일, 영하의 경성 겨울 하늘 아래에서 《조선일보》의 첫 지면이 찍혔다."
   },
   {
-    "id": "world-boac-911-1966",
-    "slug": "boac-911-1966",
+    "id": "world-voyager1-jupiter-1979",
+    "slug": "voyager1-jupiter-1979",
     "mmdd": "03-05",
-    "year": 1966,
-    "solar_year": 1966,
-    "display_date": "1966년 3월 5일",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 3월 5일",
     "calendar_type": "gregorian",
     "calendar_note": null,
     "era": "world-modern",
     "region": "world",
     "scope": "global",
-    "title": "BOAC 911편 — 맑은 하늘에 숨어 있던 난기류",
-    "one_liner": "1966년 3월 5일, 도쿄를 떠난 BOAC 911편이 후지산 곁의 맑은 하늘에서 난기류를 만나 공중 분해됐습니다.",
+    "title": "보이저 1호, 목성 곁을 처음 스쳐 지나가다",
+    "one_liner": "1979년 3월 5일, 보이저 1호가 목성에 최근접해 목성의 고리와 이오의 화산을 가까이에서 포착했습니다.",
     "location": {
-      "name": "일본 시즈오카현 후지산 남동쪽 상공",
-      "country": "일본",
-      "lat": 35.36,
-      "lng": 138.73
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": -6.2,
-      "temp_min_c": -14.0,
-      "temp_max_c": -1.1,
-      "precip_mm": 7.3,
-      "wind_kmh_max": 14.0,
-      "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3600&longitude=138.7300&start_date=1966-03-05&end_date=1966-03-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1966년 3월 5일, 도쿄 하네다를 출발해 홍콩으로 가던 BOAC 911편 보잉 707이 후지산 남동쪽 상공에서 공중 분해됐다. 사고 조사는 구름도 비도 없던 청정 상공 난기류(clear-air turbulence)가 원인이라고 결론지었다. 탑승자 124명 전원이 숨졌다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 시즈오카현 후지산 남동쪽 상공 격자는 비(WMO 61)에 최저 -14.0°C·최고 -1.1°C(일평균 -6.2°C)였고, 강수량 7.3mm, 최대 풍속 14.0km/h였습니다. 1966년 3월 5일, 후지산 상공은 맑고 구름 한 점 없었다. 구름도 비도 없이 지나가는 청정 난기류가 비행기를 부러뜨렸다.",
-      "significance": "청정 상공 난기류의 위험을 항공계에 각인시킨 참사로, 이후 난기류 예측과 기체 구조 점검이 강화됐다.",
-      "sources": [
-        {
-          "title": "Wikipedia — BOAC Flight 911 (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/BOAC_Flight_911"
-        }
-      ]
-    },
-    "card_tone": "rain",
-    "tags": [
-      "aviation",
-      "1966",
-      "fuji",
-      "turbulence",
-      "japan"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": true,
-    "verified_date": "2026-12-25",
-    "whyThisDaySky": "1966년 3월 5일, 맑은 하늘에 숨어 있던 청정 난기류를 만난 BOAC 911편이 후지산 곁에서 공중 분해됐다.",
-    "time_of_day": "afternoon"
-  },
-  {
-    "id": "world-venera-14-1982",
-    "slug": "venera-14-1982",
-    "mmdd": "03-05",
-    "year": 1982,
-    "solar_year": 1982,
-    "display_date": "1982년 3월 5일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "베네라 14호 — 금성 표면을 뚫고 암석을 채취하다",
-    "one_liner": "1982년 3월 5일, 소련의 베네라 14호가 금성에 착륙해 표면을 뚫고 암석을 채취했습니다.",
-    "location": {
-      "name": "카자흐스탄 바이코누르 우주기지 (발사)",
-      "country": "소련 (카자흐스탄)",
-      "lat": 45.92,
-      "lng": 63.34
+      "name": "미국 캘리포니아주 패서디나 NASA 제트추진연구소 (관제)",
+      "country": "미국",
+      "lat": 34.2013,
+      "lng": -118.1719
     },
     "weather": {
       "grade": "A",
@@ -156,43 +90,47 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": -1.7,
-      "temp_min_c": -5.7,
-      "temp_max_c": 0.6,
+      "temp_c": 14.8,
+      "temp_min_c": 7.4,
+      "temp_max_c": 23.5,
       "precip_mm": 0.0,
-      "wind_kmh_max": 20.9,
-      "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "wind_kmh_max": 13.9,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1982-03-05&end_date=1982-03-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2013&longitude=-118.1719&start_date=1979-03-05&end_date=1979-03-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1982년 3월 5일, 소련의 베네라 14호가 금성 표면에 착륙했다. 착륙선은 표면을 뚫고 암석 시료를 채취해 현무암질임을 밝혔고, 약 57분간 표면 사진과 측정값을 보내왔다. 같은 달 1일 먼저 내려간 베네라 13호와 함께 금성 표면의 모습을 보여줬다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -5.7°C·최고 0.6°C(일평균 -1.7°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다. 1982년 3월 5일, 베네라 14호가 금성의 두꺼운 대기를 뚫고 내려가 표면을 뚫고 암석을 집어 올렸다.",
-      "significance": "금성 표면의 암석과 대기 조성을 직접 측정한 탐사로, 초고온·초고압 환경의 행성 지질 연구에 자료를 남겼다.",
+      "summary": "1979년 3월 5일 12시 5분(UTC), 1977년 발사된 보이저 1호가 목성 구름 상공 약 28만 km까지 다가가 최근접 통과했다. 보이저 1호는 목성의 희미한 고리와 이오의 활화산, 두 개의 새 위성을 찾아내며 목성계의 모습을 바꿔 놓았다.",
+      "weather_context": "ERA5 재분석에서 이날 패서디나 격자는 흐림(WMO 3), 최저 7.4°C·최고 23.5°C(평균 14.8°C), 강수 없음, 최대 풍속 13.9km/h로 나타났습니다. 구름 낀 봄날의 캘리포니아 관제실이 7억 km 밖 목성의 영상을 받았습니다.",
+      "significance": "보이저 1호의 목성 근접 통과는 외행성 탐사의 서막으로, 이오의 화산 활동 등 새로운 사실을 밝혀냈다.",
       "sources": [
         {
-          "title": "Wikipedia — Venera 14 (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Venera_14"
+          "title": "Wikipedia — Voyager 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Voyager_1"
+        },
+        {
+          "title": "NASA — Voyager 1: The Farthest Spacecraft",
+          "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
-      "venera",
-      "1982",
-      "venus",
-      "space",
-      "soviet"
+      "voyager-1",
+      "jupiter",
+      "1979",
+      "nasa",
+      "space"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-25",
-    "whyThisDaySky": "1982년 3월 5일, 베네라 14호가 금성의 두꺼운 하늘 아래로 내려가 표면을 뚫고 암석을 채취했다."
+    "verified_date": "2026-12-27",
+    "whyThisDaySky": "1979년 3월 5일, 보이저 1호가 목성 곁을 처음 스쳐 지나갔다. 구름 낀 캘리포니아의 봄날, 관제실이 목성의 고리와 화산을 받아 들였다."
   }
 ]

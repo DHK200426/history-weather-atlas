@@ -1,210 +1,131 @@
 [
   {
-    "id": "world-st-peters-flood-1651",
-    "slug": "st-peters-flood-1651",
+    "id": "world-february-revolution-1848",
+    "slug": "february-revolution-1848",
     "mmdd": "02-22",
-    "year": 1651,
-    "solar_year": 1651,
-    "display_date": "1651년 2월 22일",
+    "year": 1848,
+    "solar_year": 1848,
+    "display_date": "1848년 2월 22일",
     "calendar_type": "gregorian",
     "calendar_note": null,
     "era": "world-modern",
     "region": "world",
     "scope": "global",
-    "title": "성 페트루스 홍수 — 북해 연안을 삼킨 폭풍 해일",
-    "one_liner": "1651년 2월 22일, 북해의 폭풍 해일이 동프리슬란트 해안을 덮쳐 섬을 둘로 갈라놓고 수천 명이 숨졌습니다.",
+    "title": "프랑스 2월 혁명 — 파리에 바리케이드가 오르다",
+    "one_liner": "1848년 2월 22일, 파리에서 2월 혁명이 시작되어 루이 필리프 왕정이 무너지고 제2공화국이 세워졌습니다.",
     "location": {
-      "name": "동프리슬란트 유스트섬 (북해 연안)",
-      "country": "신성로마제국",
-      "lat": 53.68,
-      "lng": 7.0
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
     },
     "weather": {
-      "grade": "C",
-      "measurement": "documentary",
-      "condition_code": "wind",
-      "label": "폭풍 해일",
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
       "wmo_code": null,
-      "temp_c": null,
-      "temp_min_c": null,
-      "temp_max_c": null,
-      "precip_mm": null,
+      "temp_c": 3.3,
+      "temp_min_c": -0.9,
+      "temp_max_c": 7.5,
+      "precip_mm": 7.2,
       "wind_kmh_max": null,
-      "station_distance_km": null,
-      "uncertainty": "17세기 기록 기반 정성 기록 (계측 수치 없음)",
-      "raw_text": "The storm tide on 22 February struck the North Sea coast in Northern Germany, including the German Bight. Thousands were drowned; according to some accounts the disaster claimed 15,000 lives. The storm tide broke through the dunes of the islands Juist and Langeoog and split Juist in half.",
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
       "hanja_seal": null,
-      "source_name": "역사 기록 (Wikipedia — St. Peter's flood)",
-      "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_flood"
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1848_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1848-02-22T00:00:00Z&time_end=1848-02-22T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1651년 2월 22일, 북해의 폭풍 해일이 독일 북부 해안과 독일만 일대를 덮쳤다. 해일은 유스트섬과 랑어오흐섬의 모래 언덕을 무너뜨리고 유스트섬을 두 동강 냈으며, 부이제섬의 서쪽 절반을 바다에 잠기게 했다. 수천 명이 숨졌고 일부 기록은 사망자를 15,000명으로 전한다.",
-      "weather_context": "1651년 2월 22일, 북해의 폭풍이 밀어낸 바닷물이 독일 북부 해안의 모래 언덕을 넘어왔다. 유스트섬은 그날 두 갈래로 갈라졌고, 물은 마을과 들판을 삼켰다.",
-      "significance": "근세 북해 연안의 대표적 폭풍 해일로, 해안 지형과 섬의 모습을 바꿔 놓은 재해다.",
+      "summary": "1848년 2월 22일, 정부의 개혁 연회 금지에 반발한 파리 시민들이 거리로 나와 바리케이드를 쌓았다. 이틀 뒤 루이 필리프 국왕이 퇴위하고 제2공화국이 선포됐다. 파리의 봉기는 오스트리아·독일·이탈리아·헝가리 등 유럽 전역의 1848년 혁명으로 번졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 파리 격자는 비, 최저 −0.9°C·최고 7.5°C(평균 3.3°C), 강수량 7.2mm로 나타났습니다. 차가운 봄비가 내리는 파리의 거리에서 시민들은 바리케이드를 쌓았습니다.",
+      "significance": "'민족의 봄'이라 불린 1848년 유럽 혁명의 시작점으로, 프랑스 제2공화국과 보통선거의 문을 열었다.",
       "sources": [
         {
-          "title": "Wikipedia — St. Peter's flood (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/St._Peter%27s_flood"
+          "title": "Wikipedia — French Revolution of 1848 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/French_Revolution_of_1848"
         }
       ]
     },
-    "card_tone": "wind",
+    "card_tone": "rain",
     "tags": [
-      "storm-surge",
-      "north-sea",
-      "1651",
-      "flood",
-      "germany"
+      "1848-revolution",
+      "france",
+      "february-revolution",
+      "paris"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": true,
-    "verified_date": "2026-12-24",
-    "whyThisDaySky": "1651년 2월 22일, 북해의 폭풍 해일이 동프리슬란트 해안을 덮쳐 섬을 둘로 갈라놓았다. 수천 명이 바다에 잠겼다."
+    "verified_date": "2026-12-27",
+    "whyThisDaySky": "1848년 2월 22일, 차가운 비가 내리는 파리에서 바리케이드가 올라갔다. 그 봄비가 유럽 전역의 1848년 혁명을 깨웠다."
   },
   {
-    "id": "world-oklahoma-snowstorm-1971",
-    "slug": "oklahoma-snowstorm-1971",
+    "id": "world-dolly-announced-1997",
+    "slug": "dolly-announced-1997",
     "mmdd": "02-22",
-    "year": 1971,
-    "solar_year": 1971,
-    "display_date": "1971년 2월 22일",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 2월 22일",
     "calendar_type": "gregorian",
     "calendar_note": null,
     "era": "world-modern",
     "region": "world",
     "scope": "global",
-    "title": "1971년 오클라호마 대설 — 91cm의 눈이 내린 곳",
-    "one_liner": "1971년 2월 22일, 오클라호마주 북서부에 최대 3피트(91cm)의 눈이 쌓여 주 역대 최다 적설 기록을 세웠습니다.",
+    "title": "복제양 돌리 — 체세포 복제의 첫 성공이 발표되다",
+    "one_liner": "1997년 2월 22일, 영국 로슬린 연구소가 성체 세포를 복제해 태어난 양 '돌리'의 존재를 세상에 알렸습니다.",
     "location": {
-      "name": "미국 오클라호마주 버펄로",
-      "country": "미국",
-      "lat": 36.84,
-      "lng": -99.63
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 73,
-      "temp_c": -5.4,
-      "temp_min_c": -7.3,
-      "temp_max_c": -2.4,
-      "precip_mm": 2.2,
-      "wind_kmh_max": 52.3,
-      "station_distance_km": 4.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.8400&longitude=-99.6300&start_date=1971-02-22&end_date=1971-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1971년 2월 20일부터 22일까지 오클라호마주 북서부에 기록적인 눈보라가 몰아쳤다. 버펄로에는 36인치(91cm)의 눈이 쌓여 오클라호마 역사상 가장 많은 폭풍 적설로 남았고, 시속 50~80km의 바람으로 눈더미가 6m에 이르렀다. 텍사스주 폴렛에는 26인치, 애머릴로에는 14인치가 내렸다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 오클라호마주 버펄로 격자는 눈(WMO 73)에 최저 -7.3°C·최고 -2.4°C(일평균 -5.4°C)였고, 강수량 2.2mm, 최대 풍속 52.3km/h였습니다. 2월 22일, 오클라호마 북서부의 하늘에서 눈이 끝내 그치지 않았다. 거센 바람이 눈을 6미터 높이로 쌓아 도로와 목장을 삼켰다.",
-      "significance": "오클라호마 기상 관측 사상 가장 많은 폭풍 적설을 남긴 대설로, 남부 평원의 겨울 재난 기록에 남았다.",
-      "sources": [
-        {
-          "title": "NWS Aberdeen — This Day in Weather History: Feb 22",
-          "url": "https://www.weather.gov/abr/This_Day_in_Weather_History_Feb_22"
-        }
-      ]
-    },
-    "card_tone": "snow",
-    "tags": [
-      "snowstorm",
-      "oklahoma",
-      "1971",
-      "record",
-      "blizzard"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-24",
-    "whyThisDaySky": "1971년 2월 22일, 오클라호마 버펄로에 91cm의 눈이 쌓였다. 주 역사상 가장 많은 폭풍 적설이었다."
-  },
-  {
-    "id": "world-florida-tornadoes-1998",
-    "slug": "florida-tornadoes-1998",
-    "mmdd": "02-22",
-    "year": 1998,
-    "solar_year": 1998,
-    "display_date": "1998년 2월 22일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "1998년 플로리다 토네이도 — 한밤의 회오리",
-    "one_liner": "1998년 2월 22일 밤부터 23일 새벽까지 플로리다 중부를 덮친 토네이도로 42명이 숨지고 265명이 다쳤습니다.",
-    "location": {
-      "name": "미국 플로리다주 키시미",
-      "country": "미국",
-      "lat": 28.29,
-      "lng": -81.41
+      "name": "영국 스코틀랜드 로슬린 연구소",
+      "country": "영국",
+      "lat": 55.8619,
+      "lng": -3.159
     },
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 20.9,
-      "temp_min_c": 13.9,
-      "temp_max_c": 25.6,
-      "precip_mm": 2.1,
-      "wind_kmh_max": 31.6,
-      "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "wmo_code": 51,
+      "temp_c": 8.5,
+      "temp_min_c": 7.9,
+      "temp_max_c": 9.0,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 36.5,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.2900&longitude=-81.4100&start_date=1998-02-22&end_date=1998-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.8619&longitude=-3.1590&start_date=1997-02-22&end_date=1997-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1998년 2월 22일 밤부터 23일 새벽까지 플로리다주 중부 올랜도와 키시미 일대에 토네이도 15개가 잇달아 발생했다. 키시미와 오세올라 카운티에서만 25명이 숨지는 등 모두 42명이 숨지고 265명이 다쳤다. 플로리다 역사상 가장 많은 인명을 앗아간 토네이도 사건이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 키시미 격자는 이슬비(WMO 53)에 최저 13.9°C·최고 25.6°C(일평균 20.9°C)였고, 강수량 2.1mm, 최대 풍속 31.6km/h였습니다. 2월의 플로리다 하늘에 따뜻한 습기가 흘러들어 강한 뇌우가 밤새 줄지어 발달했다. 잠든 마을 위로 회오리들이 밤하늘을 가르며 내려왔다.",
-      "significance": "플로리다 역사상 최악의 토네이도 재해로, 야간 토네이도 경보의 중요성을 부각시켰다.",
+      "summary": "1997년 2월 22일, 에든버러 근교 로슬린 연구소는 1996년 7월 성체 양의 체세포를 이용해 복제한 양 '돌리'의 존재를 발표했다. 포유류 성체 세포로 새 개체를 만들 수 있다는 사실이 처음 확인되면서 생명과학과 윤리 논쟁이 함께 촉발됐다.",
+      "weather_context": "ERA5 재분석에서 이날 로슬린 격자는 이슬비(WMO 51), 최저 7.9°C·최고 9.0°C(평균 8.5°C), 강수량 0.2mm, 최대 풍속 36.5km/h로 나타났습니다. 바람이 센 스코틀랜드의 겨울 날, 연구소가 발표문을 냈습니다.",
+      "significance": "성체 포유류 복제의 첫 성공으로, 줄기세포 연구와 생명윤리 논의의 출발점이 됐다.",
       "sources": [
         {
-          "title": "Wikipedia — 1998 Central Florida tornado outbreak (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/1998_Central_Florida_tornado_outbreak"
+          "title": "Wikipedia — Dolly (sheep) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dolly_(sheep)"
         }
       ]
     },
     "card_tone": "drizzle-night",
     "tags": [
-      "tornado",
-      "florida",
-      "1998",
-      "night",
-      "kissimmee"
+      "dolly",
+      "cloning",
+      "1997",
+      "biology",
+      "roslin"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
-    "sensitive": true,
-    "verified_date": "2026-12-24",
-    "archivalPhoto": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/1998_Kissimmee_tornado_damage.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/1998_Kissimmee_tornado_damage.jpg/1280px-1998_Kissimmee_tornado_damage.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:1998_Kissimmee_tornado_damage.jpg",
-      "title": "File:1998 Kissimmee tornado damage.jpg",
-      "dateLabel": "1998년",
-      "credit": "National Hurricane Center / Wikimedia Commons",
-      "license": "Public Domain",
-      "captionKo": "1998년 키시미 토네이도 피해",
-      "verified": true
-    },
-    "whyThisDaySky": "1998년 2월 22일 밤, 플로리다 중부의 하늘에서 토네이도가 잇달아 내려와 42명이 숨졌다.",
-    "time_of_day": "night",
-    "local_time_label": "밤부터 다음 날 새벽까지 (EST)"
+    "sensitive": false,
+    "verified_date": "2026-12-27",
+    "whyThisDaySky": "1997년 2월 22일, 바람 센 스코틀랜드의 겨울 하늘 아래 로슬린 연구소가 복제양 돌리를 세상에 알렸다."
   }
 ]
