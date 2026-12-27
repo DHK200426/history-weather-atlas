@@ -2,9 +2,8 @@
 """2단 분할 정적 JSON 스냅샷 빌더 (표준 라이브러리 전용).
 
 입력 병합 우선순위 (높은 순):
-  1. data/curated/*.json       (docs/CURATION.md 엄선 사건 세트 — 최우선 반영)
-  2. data/events.sample.json   (수동 검수 플래그십 사건)
-  3. data/events/*.json        (날짜별 수동 큐레이션 파일)
+  1. data/curated/*.json       (docs/CURATION.md 엄선 사건 세트 — 단일 원천)
+  2. data/events/*.json        (날짜별 수동 큐레이션 파일, 선택)
 
 지원 입력 형식:
   - Unified Schema v2 (mmdd, solar_year, display_date, location, weather, editorial, whyThisDaySky, archivalPhoto)
@@ -29,10 +28,8 @@ from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED_DIR = ROOT / "data" / "curated"
-FLAGSHIP_SAMPLE = ROOT / "data" / "events.sample.json"
 EVENTS_DIR = ROOT / "data" / "events"
 PUBLIC_DATA_ROOT = ROOT / "public" / "data"
-PUBLIC_CARDS_ROOT = ROOT / "public" / "cards"
 
 GRADE_PRIORITY = {"S": 0, "A": 1, "B": 2, "C": 3}
 REQUIRED_TOP_FIELDS = (
@@ -231,10 +228,7 @@ def load_source_events(input_path: Path | None) -> list[dict]:
     if CURATED_DIR.is_dir():
         for f in sorted(CURATED_DIR.glob("*.json")):
             sources.extend(normalize_curated_event(e) for e in _read_json_items(f))
-    # 2. Hand-verified flagship sample events
-    if FLAGSHIP_SAMPLE.is_file():
-        sources.extend(normalize_curated_event(e) for e in _read_json_items(FLAGSHIP_SAMPLE))
-    # 3. Additional hand-curated per-day files
+    # 2. Additional hand-curated per-day files
     if EVENTS_DIR.is_dir():
         for f in sorted(EVENTS_DIR.glob("*.json")):
             sources.extend(normalize_curated_event(e) for e in _read_json_items(f))
@@ -325,19 +319,9 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
         kept_by_day_year[day_year_key].append((eid, lat, lng, src_urls))
 
         ev_copy = json.loads(json.dumps(ev, ensure_ascii=False))
-        day_card_dir = PUBLIC_CARDS_ROOT / ev_copy["mmdd"]
-        if day_card_dir.is_dir():
-            for ext in ("jpg", "webp", "png"):
-                og_file = day_card_dir / f"{ev_copy['slug']}-og.{ext}"
-                if og_file.is_file():
-                    ev_copy["assets"]["card_slide1"] = f"/cards/{ev_copy['mmdd']}/{og_file.name}"
-                    break
-            s1_png = day_card_dir / f"{ev_copy['slug']}-slide1.png"
-            s2_png = day_card_dir / f"{ev_copy['slug']}-slide2.png"
-            if s1_png.is_file() and not ev_copy["assets"]["card_slide1"]:
-                ev_copy["assets"]["card_slide1"] = f"/cards/{ev_copy['mmdd']}/{s1_png.name}"
-            if s2_png.is_file():
-                ev_copy["assets"]["card_slide2"] = f"/cards/{ev_copy['mmdd']}/{s2_png.name}"
+        # 공개 스냅샷의 카드 에셋 경로는 항상 null — 공유 미리보기(og:image)는 /og-default.png 단일 폴백을 쓴다.
+        ev_copy["assets"]["card_slide1"] = None
+        ev_copy["assets"]["card_slide2"] = None
 
         clean.append(ev_copy)
 

@@ -15,8 +15,9 @@ Unified Event Schema v2 검증:
   3. --list 로 사건 목록 요약 출력
 
 사용법:
-  python3 scripts/validate.py
-  python3 scripts/validate.py --data data/events.sample.json --list
+  python3 scripts/validate.py                       # data/curated/*.json 전체 검증 (기본값)
+  python3 scripts/validate.py --dir data/curated --list
+  python3 scripts/validate.py --data data/curated/12-24.json
   python3 scripts/validate.py --dir public/data/ko/days
 """
 from __future__ import annotations
@@ -32,7 +33,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = ROOT / "data" / "events.schema.json"
-DEFAULT_DATA_PATH = ROOT / "data" / "events.sample.json"
+DEFAULT_CURATED_DIR = ROOT / "data" / "curated"
 
 KST = dt.timezone(dt.timedelta(hours=9))
 
@@ -463,10 +464,10 @@ def validate_file(path: Path, schema: dict, today_kst: dt.date, show_list: bool 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="그날의 하늘 사건 데이터 검증 (v2)")
-    parser.add_argument("--data", type=Path, default=DEFAULT_DATA_PATH, metavar="PATH",
-                        help="검증할 사건 JSON 파일 (기본: data/events.sample.json)")
+    parser.add_argument("--data", type=Path, default=None, metavar="PATH",
+                        help="검증할 사건 JSON 파일 (미지정 시 data/curated 전체 검증)")
     parser.add_argument("--dir", type=Path, default=None, metavar="DIR",
-                        help="디렉토리 안의 모든 *.json 사건 파일을 검증")
+                        help="디렉토리 안의 모든 *.json 사건 파일을 검증 (미지정 시 data/curated)")
     parser.add_argument("--list", action="store_true", help="사건 목록 요약표 출력")
     args = parser.parse_args()
 
@@ -477,6 +478,9 @@ def main() -> int:
         return 1
 
     today_kst = dt.datetime.now(dt.timezone.utc).astimezone(KST).date()
+
+    if args.dir is None and args.data is None:
+        args.dir = DEFAULT_CURATED_DIR
 
     if args.dir is not None:
         files = sorted(args.dir.glob("*.json"))

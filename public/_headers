@@ -11,11 +11,7 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Pre-rendered 1080x1350 PNG cards & default OG image
-/cards/*
-  Cache-Control: public, max-age=604800, s-maxage=2592000, stale-while-revalidate=86400
-  X-Content-Type-Options: nosniff
-
+# Default OG image (all shared previews use /og-default.png)
 /og-default.png
   Cache-Control: public, max-age=604800, s-maxage=2592000, stale-while-revalidate=86400
 

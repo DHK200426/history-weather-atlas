@@ -5,6 +5,8 @@
   1. dist/_headers, dist/404.html, dist/og-default.png 존재 여부
   2. Cloudflare Pages 단일 파일 크기 상한(25 MiB = 26,214,400 bytes) 초과 파일 0건
   3. 빌드된 모든 HTML 페이지의 og:image, og:url 이 절대 https:// URL 인지 검증
+     - 공유 미리보기(og:image)는 /og-default.png 단일 폴백인지 확인
+     - 존재하지 않는 /cards/... 링크가 HTML에 0건인지 확인
 """
 from __future__ import annotations
 
@@ -65,6 +67,10 @@ def main() -> int:
             m_url = OG_URL_RE.search(html)
             if not m_img or not m_img.group(1).startswith("https://"):
                 errors.append(f"dist/{rel}: og:image 가 절대 https:// URL 이 아닙니다 ({m_img.group(1) if m_img else 'missing'})")
+            elif not m_img.group(1).endswith("/og-default.png"):
+                errors.append(f"dist/{rel}: og:image 가 /og-default.png 단일 폴백이 아닙니다 ({m_img.group(1)})")
+            if "/cards/" in html:
+                errors.append(f"dist/{rel}: 존재하지 않는 /cards/ 링크가 남아 있습니다")
             if not m_url or not m_url.group(1).startswith("https://"):
                 errors.append(f"dist/{rel}: og:url 이 절대 https:// URL 이 아닙니다 ({m_url.group(1) if m_url else 'missing'})")
 

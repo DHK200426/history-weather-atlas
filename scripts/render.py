@@ -3,8 +3,9 @@
 
 두 가지 분리 모드로 이미지를 생성합니다 (Cloudflare Pages 배포 용량 최적화):
 
-  1. --mode og  (웹 OG용 경량 이미지: 1200×630 JPEG/WebP, ~25~45KB)
-     → public/cards/{MM-DD}/{slug}-og.jpg (또는 .webp)
+  1. --mode og  (로컬 미리보기용 경량 이미지: 1200×630 JPEG/WebP, ~25~45KB)
+     → out/cards-og/{MM-DD}/{slug}-og.jpg (또는 .webp)
+     ※ 웹 공유 미리보기(og:image)는 public/og-default.png 단일 폴백을 쓰며 public/cards/ 는 배포하지 않는다.
 
   2. --mode sns --date MM-DD  (X·인스타그램용 1080×1350 3장 캐러셀 고화질 PNG + caption.txt)
      → out/cards/{MM-DD}/{slug}/
@@ -59,7 +60,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOKENS_PATH = ROOT / "shared" / "theme-tokens.json"
 PUBLIC_DAYS_DIR = ROOT / "public" / "data" / "ko" / "days"
 CURATED_DAYS_DIR = ROOT / "data" / "curated"
-PUBLIC_CARDS_DIR = ROOT / "public" / "cards"
+OUT_OG_DIR = ROOT / "out" / "cards-og"
 OUT_SNS_DIR = ROOT / "out" / "cards"
 PHOTO_CACHE_DIR = ROOT / "data" / "cache" / "photos"
 FONT_CACHE_DIR = ROOT / "data" / "cache" / "fonts"
@@ -2093,7 +2094,7 @@ def main() -> int:
                 continue
 
         if args.mode == "og":
-            out_base = (args.out_dir or PUBLIC_CARDS_DIR) / mmdd
+            out_base = (args.out_dir or OUT_OG_DIR) / mmdd
             out_base.mkdir(parents=True, exist_ok=True)
             for ev in events:
                 out_file = out_base / f"{ev['slug']}-og.jpg"

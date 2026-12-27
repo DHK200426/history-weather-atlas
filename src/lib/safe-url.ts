@@ -23,7 +23,7 @@ export function toSafeImageUrl(raw: string | null | undefined): string | null {
   if (typeof raw !== 'string') return null;
   const trimmed = raw.trim();
   if (!trimmed) return null;
-  // Allow same-origin absolute paths like /cards/... (reject protocol-relative //evil.com)
+  // Allow same-origin absolute paths like /og-default.png (reject protocol-relative //evil.com)
   if (trimmed.startsWith('/') && !trimmed.startsWith('//')) {
     return trimmed;
   }

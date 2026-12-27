@@ -22,7 +22,6 @@ const { event } = Astro.props;
 <BaseLayout
   title={`${event.title} (${event.display_date})`}
   description={event.one_liner}
-  ogImage={event.assets.card_slide1}
   canonicalPath={`/${event.mmdd}/${event.slug}/`}
 >
   <main class="min-h-dvh w-full">

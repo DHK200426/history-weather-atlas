@@ -11,7 +11,7 @@
       4. B등급 (reanalysis)  : NOAA 20CRv3 via UCAR RDA THREDDS NCSS (1836~1939, ≤100km)
   - 기상 데이터를 자동 확보할 수 없는 고대·근세 사건(예: 1836년 이전 사료 필요 사건)은
     추정 수치를 넣지 않고 `data/weather_unmatched_report.json`에 투명하게 기록한다.
-  - 이미 `data/events.sample.json`에 수동 검수 플래그십으로 등록된 (mmdd, solar_year, region)은 중복 조회하지 않는다.
+  - 이미 `data/curated/*.json`에 큐레이션된 (mmdd, solar_year, region)은 중복 조회하지 않는다.
 
 사용법:
   python3 scripts/attach_weather.py
@@ -37,7 +37,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from weather_utils import haversine_km, wmo_to_condition  # noqa: E402
 
 GAZETTEER_PATH = ROOT / "data" / "gazetteer.json"
-FLAGSHIP_PATH = ROOT / "data" / "events.sample.json"
+CURATED_DIR = ROOT / "data" / "curated"
 CACHE_DIR = ROOT / "data" / "cache" / "weather"
 DEFAULT_INPUT = ROOT / "data" / "important_events.json"
 DEFAULT_OUTPUT = ROOT / "data" / "raw_events.json"
@@ -413,9 +413,10 @@ class WeatherRouter:
 
 
 def load_flagship_keys() -> set[tuple[str, int, str]]:
+    """이미 data/curated 에 큐레이션된 (mmdd, solar_year, region) 키."""
     keys: set[tuple[str, int, str]] = set()
-    if FLAGSHIP_PATH.is_file():
-        for ev in json.loads(FLAGSHIP_PATH.read_text(encoding="utf-8")):
+    for f in sorted(CURATED_DIR.glob("*.json")):
+        for ev in json.loads(f.read_text(encoding="utf-8")):
             keys.add((ev["mmdd"], int(ev["solar_year"]), ev["region"]))
     return keys
 

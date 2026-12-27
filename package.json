@@ -9,7 +9,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "validate:data": "python3 scripts/validate.py",
+    "validate:data": "python3 scripts/validate.py --dir data/curated",
     "collect:important": "python3 scripts/collect_important_events.py",
     "attach:weather": "python3 scripts/attach_weather.py",
     "collect:sample": "python3 scripts/collect_events.py",

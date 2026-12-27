@@ -15,7 +15,8 @@
      - 기본 verified=False (수동 검수 게이트). 이미 verified=True 인 항목은 유지.
 
 사용법:
-  python3 scripts/fetch_photos.py --data data/events.sample.json --ids kr-hungnam-evacuation-1950,world-bastogne-siege-1944,world-berlin-wall-fall-1989
+  python3 scripts/fetch_photos.py --data data/curated/12-24.json --ids kr-hungnam-evacuation-1950,world-bastogne-siege-1944,world-berlin-wall-fall-1989
+  python3 scripts/fetch_photos.py --dir data/curated
   python3 scripts/fetch_photos.py --dir public/data/ko/days
 """
 from __future__ import annotations
@@ -463,7 +464,7 @@ def main() -> int:
     elif args.dir:
         files = sorted(args.dir.glob("*.json"))
     else:
-        files = [ROOT / "data" / "events.sample.json"]
+        files = sorted((ROOT / "data" / "curated").glob("*.json"))
 
     total_checked = 0
     total_found = 0
