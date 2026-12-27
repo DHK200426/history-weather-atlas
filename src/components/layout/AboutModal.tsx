@@ -3,6 +3,7 @@ import type { Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
 import { getSupportUrl } from '@/lib/support';
+import { toSafeExternalUrl } from '@/lib/safe-url';
 
 export interface AboutModalProps {
   open: boolean;
@@ -21,7 +22,7 @@ const WEATHER_STACK = [
 
 export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
   const t = getMessages(locale);
-  const supportUrl = getSupportUrl(locale);
+  const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
 
   useEffect(() => {
     if (!open) return;
@@ -109,17 +110,19 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
         {/* Support Area */}
         <footer class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 pt-5">
           <p class="max-w-xs break-keep text-xs leading-relaxed text-slate-400">{t.about.supportDescription}</p>
-          <div class="flex flex-wrap items-center gap-2">
-            <a
-              href={supportUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/80 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/10 hover:text-white"
-            >
-              <span aria-hidden="true">☕</span>
-              <span>{t.about.supportLabel}</span>
-            </a>
-          </div>
+          {supportUrl && (
+            <div class="flex flex-wrap items-center gap-2">
+              <a
+                href={supportUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/80 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/10 hover:text-white"
+              >
+                <span aria-hidden="true">☕</span>
+                <span>{t.about.supportLabel}</span>
+              </a>
+            </div>
+          )}
         </footer>
       </div>
     </div>

@@ -131,6 +131,7 @@ export interface HistoricalEvent {
   whyThisDaySky?: string | null;
   time_of_day?: TimeOfDay | null;
   local_time_label?: string | null;
+  dateNeedsCheck?: boolean;
 }
 
 export interface DayIndexSummary {

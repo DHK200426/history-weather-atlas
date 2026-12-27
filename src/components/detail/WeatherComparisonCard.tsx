@@ -4,6 +4,7 @@ import {
   type ComparisonWeatherResult,
 } from '@/lib/weather-compare';
 import { formatSolarYearKo } from '@/lib/date-utils';
+import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 
 export interface WeatherComparisonCardProps {
   event: HistoricalEvent;
@@ -31,9 +32,11 @@ export function WeatherComparisonCard({
         : '기상 재분석';
 
   const deltaC =
-    !isDoc && histTemp !== null && comparison && comparison.tempMeanC !== null
+    !isDoc && isFiniteNumber(histTemp) && comparison && isFiniteNumber(comparison.tempMeanC)
       ? Number((comparison.tempMeanC - histTemp).toFixed(1))
       : null;
+
+  const safeCompareUrl = toSafeExternalUrl(comparison?.sourceUrl);
 
   const yearGap = comparison ? comparison.targetYear - event.solar_year : null;
 
@@ -91,15 +94,15 @@ export function WeatherComparisonCard({
             <div class="mt-2">
               <div class="flex items-baseline gap-2">
                 <span class="font-mono text-2xl font-light tabular-nums text-white">
-                  {histTemp !== null ? `${histTemp.toFixed(1)}°C` : '—'}
+                  {isFiniteNumber(histTemp) ? `${histTemp.toFixed(1)}°C` : '—'}
                 </span>
                 <span class="text-xs text-slate-300">{event.weather.label}</span>
               </div>
               <p class="mt-1 font-mono text-[11px] tabular-nums text-slate-400">
-                {event.weather.temp_min_c !== null && event.weather.temp_max_c !== null
+                {isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c)
                   ? `최저 ${event.weather.temp_min_c.toFixed(1)}° · 최고 ${event.weather.temp_max_c.toFixed(1)}°`
                   : event.weather.source_name}
-                {event.weather.precip_mm !== null ? ` · 강수 ${event.weather.precip_mm.toFixed(1)}mm` : ''}
+                {isFiniteNumber(event.weather.precip_mm) ? ` · 강수 ${event.weather.precip_mm.toFixed(1)}mm` : ''}
               </p>
             </div>
           )}
@@ -130,15 +133,15 @@ export function WeatherComparisonCard({
               <div class="mt-2">
                 <div class="flex items-baseline gap-2">
                   <span class="font-mono text-2xl font-light tabular-nums text-white">
-                    {comparison.tempMeanC !== null ? `${comparison.tempMeanC.toFixed(1)}°C` : '—'}
+                    {isFiniteNumber(comparison.tempMeanC) ? `${comparison.tempMeanC.toFixed(1)}°C` : '—'}
                   </span>
                   <span class="text-xs text-sky-100/90">{comparison.conditionLabel}</span>
                 </div>
                 <p class="mt-1 font-mono text-[11px] tabular-nums text-slate-300/80">
-                  {comparison.tempMinC !== null && comparison.tempMaxC !== null
+                  {isFiniteNumber(comparison.tempMinC) && isFiniteNumber(comparison.tempMaxC)
                     ? `최저 ${comparison.tempMinC.toFixed(1)}° · 최고 ${comparison.tempMaxC.toFixed(1)}°`
                     : ''}
-                  {comparison.precipMm !== null ? ` · 강수 ${comparison.precipMm.toFixed(1)}mm` : ''}
+                  {isFiniteNumber(comparison.precipMm) ? ` · 강수 ${comparison.precipMm.toFixed(1)}mm` : ''}
                 </p>
               </div>
             </>
@@ -185,14 +188,18 @@ export function WeatherComparisonCard({
             </p>
           )}
 
-          <a
-            href={comparison.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="shrink-0 text-[11px] text-slate-400 underline decoration-slate-600 underline-offset-4 transition hover:text-sky-200"
-          >
-            {comparison.sourceName} ↗
-          </a>
+          {safeCompareUrl ? (
+            <a
+              href={safeCompareUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 text-[11px] text-slate-400 underline decoration-slate-600 underline-offset-4 transition hover:text-sky-200"
+            >
+              {comparison.sourceName} ↗
+            </a>
+          ) : (
+            <span class="shrink-0 text-[11px] text-slate-400">{comparison.sourceName}</span>
+          )}
         </div>
       )}
     </div>

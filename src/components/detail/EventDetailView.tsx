@@ -6,6 +6,7 @@ import { getWeatherEmoji } from '@/lib/theme';
 import { TrustDrawer } from '@/components/detail/TrustDrawer';
 import { EventStoryPanel } from '@/components/detail/EventStoryPanel';
 import { downloadEventCardPng } from '@/lib/card-export';
+import { isFiniteNumber, toSafeExternalUrl, toSafeImageUrl } from '@/lib/safe-url';
 import {
   fetchComparisonWeather,
   getHistoricalNumericTemp,
@@ -23,13 +24,13 @@ export interface EventDetailViewProps {
 
 export function formatPrimaryTemp(event: HistoricalEvent): string | null {
   const { weather } = event;
-  if (weather.measurement === 'documentary') return null;
-  if (weather.temp_c !== null) return `${weather.temp_c.toFixed(1)}°`;
-  if (weather.temp_min_c !== null && weather.temp_max_c !== null) {
+  if (!weather || weather.measurement === 'documentary') return null;
+  if (isFiniteNumber(weather.temp_c)) return `${weather.temp_c.toFixed(1)}°`;
+  if (isFiniteNumber(weather.temp_min_c) && isFiniteNumber(weather.temp_max_c)) {
     return `${weather.temp_min_c.toFixed(1)}° / ${weather.temp_max_c.toFixed(1)}°`;
   }
-  if (weather.temp_max_c !== null) return `${weather.temp_max_c.toFixed(1)}°`;
-  if (weather.temp_min_c !== null) return `${weather.temp_min_c.toFixed(1)}°`;
+  if (isFiniteNumber(weather.temp_max_c)) return `${weather.temp_max_c.toFixed(1)}°`;
+  if (isFiniteNumber(weather.temp_min_c)) return `${weather.temp_min_c.toFixed(1)}°`;
   return null;
 }
 
@@ -54,12 +55,18 @@ export function EventDetailView({
   const [activeSlide, setActiveSlide] = useState(1);
   const [trustOpen, setTrustOpen] = useState(false);
   const [calendarTipOpen, setCalendarTipOpen] = useState(false);
-  const [photoFailed, setPhotoFailed] = useState(false);
+  const [photoStage, setPhotoStage] = useState<'thumb' | 'full' | 'failed'>('thumb');
   const [toast, setToast] = useState<string | null>(null);
   const [comparison, setComparison] = useState<ComparisonWeatherResult | null>(null);
   const [comparisonLoading, setComparisonLoading] = useState(true);
 
-  const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era, event.time_of_day);
+  const sensitive = Boolean(event.sensitive);
+  const plate = resolveSkyPlate(
+    sensitive ? 'cloud-cold' : event.card_tone,
+    event.weather.condition_code,
+    event.era,
+    event.time_of_day,
+  );
   const timeBadge = getTimeOfDayBadge(event.time_of_day);
   const isDocumentary = event.weather.measurement === 'documentary';
   const sourceKindLabel =
@@ -72,13 +79,35 @@ export function EventDetailView({
   const resolvedBackHref = backHref ?? buildDayPath(event.mmdd, locale);
 
   const photo = event.archivalPhoto ?? null;
-  // Strictly expose ONLY verified archival photos (verified === true)
-  const hasPhotoSlide = Boolean(photo && !photoFailed && photo.verified === true);
+  const safeThumbUrl = toSafeImageUrl(photo?.thumbUrl);
+  const safeFullUrl = toSafeImageUrl(photo?.url);
+  const safePhotoPageUrl = toSafeExternalUrl(photo?.pageUrl);
+  const activePhotoSrc =
+    photoStage === 'thumb'
+      ? (safeThumbUrl ?? safeFullUrl)
+      : photoStage === 'full'
+        ? safeFullUrl
+        : null;
+  // Strictly expose ONLY verified archival photos with a safe https image URL; hide cleanly on error
+  const hasPhotoSlide = Boolean(
+    photo &&
+      photo.verified === true &&
+      photoStage !== 'failed' &&
+      activePhotoSrc,
+  );
   const totalSlides = hasPhotoSlide ? 3 : 2;
 
   useEffect(() => {
-    setPhotoFailed(false);
-  }, [event.id, event.archivalPhoto?.thumbUrl]);
+    setPhotoStage('thumb');
+  }, [event.id, event.archivalPhoto?.thumbUrl, event.archivalPhoto?.url]);
+
+  const handlePhotoError = () => {
+    if (photoStage === 'thumb' && safeFullUrl && safeFullUrl !== safeThumbUrl) {
+      setPhotoStage('full');
+    } else {
+      setPhotoStage('failed');
+    }
+  };
 
   useEffect(() => {
     const el = scrollRef.current;
@@ -298,6 +327,16 @@ export function EventDetailView({
               <span class="rounded-full border border-white/15 bg-slate-950/38 px-2.5 py-1 text-[11px] text-white/85 backdrop-blur-md">
                 {t.eras[event.era]}
               </span>
+              {sensitive && (
+                <span class="rounded-full border border-slate-400/35 bg-slate-900/75 px-2.5 py-1 text-[11px] font-medium text-slate-200 backdrop-blur-md">
+                  추모 · 기록
+                </span>
+              )}
+              {event.dateNeedsCheck && (
+                <span class="rounded-full border border-sky-300/35 bg-slate-950/65 px-2.5 py-1 text-[11px] text-sky-200 backdrop-blur-md">
+                  날짜 교차 확인 중
+                </span>
+              )}
               {event.calendar_note && (
                 <button
                   type="button"
@@ -370,7 +409,7 @@ export function EventDetailView({
                       <span class="mr-1.5" aria-hidden="true">{getWeatherEmoji(event.weather.condition_code)}</span>
                       {event.weather.label}
                     </p>
-                    {event.weather.temp_min_c !== null && event.weather.temp_max_c !== null && (
+                    {isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c) && (
                       <p class="font-mono text-xs tabular-nums text-white/85">
                         {t.weather.tempMinMax} {event.weather.temp_min_c.toFixed(1)}° /{' '}
                         {event.weather.temp_max_c.toFixed(1)}°C
@@ -433,7 +472,7 @@ export function EventDetailView({
                       비교 기준
                     </p>
                     <p class="mt-1 truncate font-mono text-[11px] font-semibold tabular-nums text-sky-200 sm:mt-1.5 sm:text-sm">
-                      {comparison && comparison.tempMeanC !== null
+                      {comparison && isFiniteNumber(comparison.tempMeanC)
                         ? `${comparison.mode === 'today' ? '오늘' : `${comparison.targetYear}년`} ${comparison.tempMeanC.toFixed(1)}°C`
                         : '계측 이전'}
                     </p>
@@ -446,17 +485,17 @@ export function EventDetailView({
                       {t.weather.precip}
                     </p>
                     <p class="mt-1 truncate font-mono text-sm font-bold tabular-nums text-white sm:mt-1.5 sm:text-lg">
-                      {event.weather.precip_mm !== null ? `${event.weather.precip_mm.toFixed(1)}mm` : '—'}
+                      {isFiniteNumber(event.weather.precip_mm) ? `${event.weather.precip_mm.toFixed(1)}mm` : '—'}
                     </p>
                   </div>
                   <div class="min-w-0 rounded-2xl p-2.5 sm:p-4" style={metricGlassStyle}>
                     <p class="truncate text-[10px] font-semibold tracking-wider text-white/65 uppercase">
-                      {event.weather.wind_kmh_max !== null ? t.weather.windMax : t.weather.stationDistance}
+                      {isFiniteNumber(event.weather.wind_kmh_max) ? t.weather.windMax : t.weather.stationDistance}
                     </p>
                     <p class="mt-1 truncate font-mono text-sm font-bold tabular-nums text-white sm:mt-1.5 sm:text-lg">
-                      {event.weather.wind_kmh_max !== null
+                      {isFiniteNumber(event.weather.wind_kmh_max)
                         ? `${event.weather.wind_kmh_max.toFixed(1)}km/h`
-                        : event.weather.station_distance_km !== null
+                        : isFiniteNumber(event.weather.station_distance_km)
                           ? `${event.weather.station_distance_km}km`
                           : '—'}
                     </p>
@@ -476,13 +515,13 @@ export function EventDetailView({
                             ? '작년 같은 날'
                             : '최근 비교'}
                     </p>
-                    {comparison && comparison.tempMeanC !== null ? (() => {
+                    {comparison && isFiniteNumber(comparison.tempMeanC) ? (() => {
                       const histTemp = getHistoricalNumericTemp(event);
-                      const diff = histTemp !== null ? Number((comparison.tempMeanC - histTemp).toFixed(1)) : null;
+                      const diff = isFiniteNumber(histTemp) ? Number((comparison.tempMeanC - histTemp).toFixed(1)) : null;
                       return (
                         <p class="mt-1 truncate font-mono text-sm font-bold tabular-nums text-white sm:mt-1.5 sm:text-lg">
                           {comparison.tempMeanC.toFixed(1)}°
-                          {diff !== null && Math.abs(diff) >= 0.2 && (
+                          {isFiniteNumber(diff) && Math.abs(diff) >= 0.2 && (
                             <span
                               class={`ml-1 text-[10px] sm:text-[11px] ${diff > 0 ? 'text-rose-300' : 'text-sky-300'}`}
                             >
@@ -530,8 +569,8 @@ export function EventDetailView({
           </div>
         </section>
 
-        {/* STEP 02: Archival Photograph Gallery Slide (docs/DESIGN.md §6.4 — ONLY when verified photo exists!) */}
-        {hasPhotoSlide && photo && (
+        {/* STEP 02: Archival Photograph Gallery Slide (docs/DESIGN.md §6.4 — ONLY when verified photo exists & loads!) */}
+        {hasPhotoSlide && photo && activePhotoSrc && (
           <section
             ref={photoSectionRef}
             class="mx-auto flex min-h-[88dvh] max-w-3xl flex-col justify-center px-4 py-10 sm:px-8"
@@ -548,7 +587,7 @@ export function EventDetailView({
                     class="text-xs font-semibold tracking-[0.2em] uppercase"
                     style={{ color: plate.accent }}
                   >
-                    그날의 기록 · ARCHIVAL PHOTO
+                    {sensitive ? '그날의 기록 · 추모 아카이브' : '그날의 기록 · ARCHIVAL PHOTO'}
                   </span>
                 </div>
                 <span class="font-mono text-xs tabular-nums text-white/65">02 / 03</span>
@@ -556,21 +595,36 @@ export function EventDetailView({
 
               {/* Frosted Gallery Frame (radius 30px, inner padding 16px, inner photo radius 20px — zero crop distortion) */}
               <figure class="rounded-[30px] p-4" style={galleryGlassStyle}>
-                <a
-                  href={photo.pageUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="group relative block overflow-hidden rounded-[20px] border border-white/20 bg-slate-950/70 shadow-[0_8px_24px_rgba(0,0,0,0.42)]"
-                >
-                  <img
-                    src={photo.thumbUrl}
-                    alt={photo.captionKo}
-                    loading="lazy"
-                    decoding="async"
-                    onError={() => setPhotoFailed(true)}
-                    class="max-h-[60dvh] w-full bg-slate-950/60 object-contain"
-                  />
-                </a>
+                {safePhotoPageUrl ? (
+                  <a
+                    href={safePhotoPageUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="group relative block overflow-hidden rounded-[20px] border border-white/20 bg-slate-950/70 shadow-[0_8px_24px_rgba(0,0,0,0.42)]"
+                  >
+                    <img
+                      src={activePhotoSrc}
+                      alt={photo.captionKo || event.title}
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      onError={handlePhotoError}
+                      class="max-h-[60dvh] w-full bg-slate-950/60 object-contain"
+                    />
+                  </a>
+                ) : (
+                  <div class="relative overflow-hidden rounded-[20px] border border-white/20 bg-slate-950/70 shadow-[0_8px_24px_rgba(0,0,0,0.42)]">
+                    <img
+                      src={activePhotoSrc}
+                      alt={photo.captionKo || event.title}
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      onError={handlePhotoError}
+                      class="max-h-[60dvh] w-full bg-slate-950/60 object-contain"
+                    />
+                  </div>
+                )}
 
                 <figcaption class="mt-4 space-y-1.5 px-1">
                   <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -579,22 +633,34 @@ export function EventDetailView({
                       style={{ background: plate.accent }}
                       aria-hidden="true"
                     />
-                    <span class="font-mono font-semibold tabular-nums" style={{ color: plate.accent }}>
-                      {photo.dateLabel}
+                    {photo.dateLabel && (
+                      <>
+                        <span class="font-mono font-semibold tabular-nums" style={{ color: plate.accent }}>
+                          {photo.dateLabel}
+                        </span>
+                        <span class="text-white/50">·</span>
+                      </>
+                    )}
+                    <span class="break-keep font-medium text-white/95">
+                      {photo.captionKo || event.title}
                     </span>
-                    <span class="text-white/50">·</span>
-                    <span class="break-keep font-medium text-white/95">{photo.captionKo}</span>
                   </div>
                   <p class="pl-3.5 text-[11px] leading-relaxed text-white/70">
-                    Photo:{' '}
-                    <a
-                      href={photo.pageUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="text-white/85 underline decoration-white/35 underline-offset-4 transition hover:text-white"
-                    >
-                      {photo.credit} · {photo.license} ↗
-                    </a>
+                    출처:{' '}
+                    {safePhotoPageUrl ? (
+                      <a
+                        href={safePhotoPageUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-white/85 underline decoration-white/35 underline-offset-4 transition hover:text-white"
+                      >
+                        {photo.credit || 'Wikimedia Commons'} · {photo.license || 'Public Domain'} ↗
+                      </a>
+                    ) : (
+                      <span class="text-white/85">
+                        {photo.credit || 'Wikimedia Commons'} · {photo.license || 'Public Domain'}
+                      </span>
+                    )}
                   </p>
                 </figcaption>
               </figure>

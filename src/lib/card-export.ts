@@ -1,6 +1,7 @@
 import type { HistoricalEvent, EraCode } from '@/types/event';
 import { getCardToneToken, getWeatherEmoji } from '@/lib/theme';
 import { resolveSkyPlate } from '@/components/sky/SkyBackdrop';
+import { isFiniteNumber } from '@/lib/safe-url';
 
 const W = 1080;
 const H = 1350;
@@ -397,11 +398,11 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
     ctx.fillText(kicker, M, curY);
 
     let bigTemp = '—';
-    if (w.temp_c !== null) bigTemp = `${fmtMinus(w.temp_c)}°C`;
-    else if (w.temp_min_c !== null && w.temp_max_c !== null) {
+    if (isFiniteNumber(w.temp_c)) bigTemp = `${fmtMinus(w.temp_c)}°C`;
+    else if (isFiniteNumber(w.temp_min_c) && isFiniteNumber(w.temp_max_c)) {
       bigTemp = `${fmtMinus(w.temp_min_c)}° ~ ${fmtMinus(w.temp_max_c)}°C`;
-    } else if (w.temp_max_c !== null) bigTemp = `${fmtMinus(w.temp_max_c)}°C`;
-    else if (w.temp_min_c !== null) bigTemp = `${fmtMinus(w.temp_min_c)}°C`;
+    } else if (isFiniteNumber(w.temp_max_c)) bigTemp = `${fmtMinus(w.temp_max_c)}°C`;
+    else if (isFiniteNumber(w.temp_min_c)) bigTemp = `${fmtMinus(w.temp_min_c)}°C`;
 
     const isRange = bigTemp.includes('~');
     ctx.save();
@@ -488,25 +489,25 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
         {
           k: '최저 / 최고',
           v:
-            w.temp_min_c !== null && w.temp_max_c !== null
+            isFiniteNumber(w.temp_min_c) && isFiniteNumber(w.temp_max_c)
               ? `${fmtMinus(w.temp_min_c)}° / ${fmtMinus(w.temp_max_c)}°C`
-              : w.temp_c !== null
+              : isFiniteNumber(w.temp_c)
                 ? `${fmtMinus(w.temp_c)}°C`
                 : '기록 없음',
-          sub: w.temp_c !== null ? `일평균 ${fmtMinus(w.temp_c)}°C` : '당일 기온',
+          sub: isFiniteNumber(w.temp_c) ? `일평균 ${fmtMinus(w.temp_c)}°C` : '당일 기온',
         },
         {
           k: '강수량',
-          v: w.precip_mm !== null ? `${w.precip_mm.toFixed(1)} mm` : '기록 없음',
-          sub: w.precip_mm !== null ? '당일 누적' : '미제공',
+          v: isFiniteNumber(w.precip_mm) ? `${w.precip_mm.toFixed(1)} mm` : '기록 없음',
+          sub: isFiniteNumber(w.precip_mm) ? '당일 누적' : '미제공',
         },
         {
           k: '최대 풍속',
-          v: w.wind_kmh_max !== null ? `${w.wind_kmh_max.toFixed(1)} km/h` : '기록 없음',
+          v: isFiniteNumber(w.wind_kmh_max) ? `${w.wind_kmh_max.toFixed(1)} km/h` : '기록 없음',
           sub:
-            w.wind_kmh_max !== null
+            isFiniteNumber(w.wind_kmh_max)
               ? `약 ${(w.wind_kmh_max / 3.6).toFixed(1)} m/s`
-              : w.station_distance_km !== null
+              : isFiniteNumber(w.station_distance_km)
                 ? `거리 ${w.station_distance_km}km`
                 : '미제공',
         },

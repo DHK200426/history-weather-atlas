@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { AtlasIndex, HistoricalEvent, Locale, RegionCode } from '@/types/event';
 import { getMessages, buildDataUrl, buildDayPath, buildEventPath } from '@/i18n';
-import { ALL_366_MMDD, pickRandomActiveDay, stepMmdd } from '@/lib/date-utils';
+import { ALL_366_MMDD, isValidMmdd, pickRandomActiveDay, stepMmdd } from '@/lib/date-utils';
 import { getWeatherEmoji } from '@/lib/theme';
+import { isFiniteNumber } from '@/lib/safe-url';
 import {
   fetchComparisonWeather,
   getHistoricalNumericTemp,
@@ -153,6 +154,12 @@ export function AtlasApp({
     setFetchError(null);
     if (pushUrl) {
       setIsHomeMode(false);
+    }
+
+    if (!isValidMmdd(targetMmdd)) {
+      setDayEvents([]);
+      setActiveEventId(null);
+      return;
     }
 
     if (pushUrl && typeof window !== 'undefined') {
@@ -413,9 +420,9 @@ export function AtlasApp({
             </span>
 
             {/* Live Today / Same-Day comparison pill */}
-            {activeEvent && liveCompare && liveCompare.tempMeanC !== null && (() => {
+            {activeEvent && liveCompare && isFiniteNumber(liveCompare.tempMeanC) && (() => {
               const histTemp = getHistoricalNumericTemp(activeEvent);
-              const diff = histTemp !== null ? Number((liveCompare.tempMeanC - histTemp).toFixed(1)) : null;
+              const diff = isFiniteNumber(histTemp) ? Number((liveCompare.tempMeanC - histTemp).toFixed(1)) : null;
               const prefix =
                 liveCompare.mode === 'today'
                   ? `오늘 ${activeEvent.location.name}`

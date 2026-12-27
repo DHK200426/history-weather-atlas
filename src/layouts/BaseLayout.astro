@@ -1,6 +1,7 @@
 ---
 import '@/styles/global.css';
 import { getMessages, DEFAULT_LOCALE } from '@/i18n';
+import { toSafeImageUrl } from '@/lib/safe-url';
 import type { Locale } from '@/types/event';
 
 interface Props {
@@ -26,7 +27,8 @@ const siteBase = Astro.site ?? new URL('https://history-weather-atlas.pages.dev'
 const fullTitle = title ? `${title} — ${t.site.name}` : `${t.site.name} (${t.site.englishName})`;
 const metaDescription = description ?? t.site.description;
 const canonicalUrl = new URL(canonicalPath, siteBase).toString();
-const ogImageUrl = new URL(ogImage || '/og-default.png', siteBase).toString();
+const safeOgPath = toSafeImageUrl(ogImage) ?? '/og-default.png';
+const ogImageUrl = new URL(safeOgPath, siteBase).toString();
 ---
 
 <!doctype html>

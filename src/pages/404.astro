@@ -2,11 +2,12 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getMessages, buildDayPath } from '@/i18n';
 import { loadAtlasIndexSync, formatMmddKo } from '@/lib/data';
-import { getGradeToken } from '@/lib/theme';
+import { getWeatherEmoji } from '@/lib/theme';
 
 const t = getMessages('ko');
 const index = loadAtlasIndexSync('ko');
-const availableDays = Object.keys(index.days).sort();
+const FEATURED_SAMPLE_DAYS = ['01-01', '02-29', '03-01', '06-25', '07-20', '08-15', '11-09', '12-24'];
+const availableDays = FEATURED_SAMPLE_DAYS.filter((d) => Boolean(index.days[d]));
 ---
 
 <BaseLayout
@@ -38,26 +39,22 @@ const availableDays = Object.keys(index.days).sort();
 
     <section class="space-y-3 border-t border-slate-800/80 pt-8">
       <h2 class="text-xs font-medium tracking-[0.18em] text-slate-400 uppercase">
-        {t.notFound.availableDatesHeading}
+        {t.notFound.availableDatesHeading} ({index.active_days}일 중 대표 기록)
       </h2>
       <div class="grid gap-3 sm:grid-cols-2">
         {availableDays.map((mmdd) => {
           const day = index.days[mmdd];
-          const gradeToken = getGradeToken(day.featured_grade);
           return (
             <a
               href={buildDayPath(mmdd, 'ko')}
               class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 transition hover:border-slate-600 hover:bg-slate-900"
             >
-              <div class="flex items-center justify-between">
+              <div class="flex items-center justify-between gap-2">
                 <span class="font-editorial text-base font-semibold text-slate-100">
-                  {formatMmddKo(mmdd)}
+                  {getWeatherEmoji(day.featured_condition)} {formatMmddKo(mmdd)}
                 </span>
-                <span
-                  class="rounded-full px-2 py-0.5 text-[11px] font-semibold"
-                  style={`color:${gradeToken.color};background:${gradeToken.bg};border:1px solid ${gradeToken.border};`}
-                >
-                  {day.featured_grade}
+                <span class="rounded-full border border-slate-700/80 bg-slate-950/60 px-2 py-0.5 font-mono text-[11px] tabular-nums text-slate-300">
+                  {day.count}건
                 </span>
               </div>
               <p class="mt-1.5 line-clamp-1 text-xs text-slate-400">{day.featured_title}</p>

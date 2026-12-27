@@ -1,4 +1,5 @@
 import type { HistoricalEvent } from '@/types/event';
+import { isFiniteNumber } from '@/lib/safe-url';
 
 export type ComparisonMode = 'today' | 'this-year' | 'last-year' | 'recent-leap-year';
 
@@ -91,7 +92,7 @@ export function resolveComparisonTarget(
   let mode: ComparisonMode = mmdd < today.mmdd ? 'this-year' : 'last-year';
 
   if (m === 2 && d === 29 && !isLeapYear(targetYear)) {
-    while (!isLeapYear(targetYear)) {
+    while (!isLeapYear(targetYear) && targetYear > 1940) {
       targetYear -= 1;
     }
     mode = 'recent-leap-year';
@@ -121,12 +122,14 @@ export function resolveComparisonTarget(
 /** Extract single representative numeric °C for a historical event (null for documentary C/S-doc) */
 export function getHistoricalNumericTemp(event: HistoricalEvent): number | null {
   const w = event.weather;
-  if (w.measurement === 'documentary') return null;
-  if (w.temp_c !== null) return w.temp_c;
-  if (w.temp_min_c !== null && w.temp_max_c !== null) {
+  if (!w || w.measurement === 'documentary') return null;
+  if (isFiniteNumber(w.temp_c)) return w.temp_c;
+  if (isFiniteNumber(w.temp_min_c) && isFiniteNumber(w.temp_max_c)) {
     return Number(((w.temp_min_c + w.temp_max_c) / 2).toFixed(1));
   }
-  return w.temp_max_c ?? w.temp_min_c ?? null;
+  if (isFiniteNumber(w.temp_max_c)) return w.temp_max_c;
+  if (isFiniteNumber(w.temp_min_c)) return w.temp_min_c;
+  return null;
 }
 
 function readSessionCache(key: string): ComparisonWeatherResult | null {

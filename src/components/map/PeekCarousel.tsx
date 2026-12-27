@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getWeatherEmoji } from '@/lib/theme';
+import { isFiniteNumber } from '@/lib/safe-url';
 
 export interface PeekCarouselProps {
   events: HistoricalEvent[];
@@ -15,13 +16,13 @@ export interface PeekCarouselProps {
 
 function formatCompactPeekTemp(ev: HistoricalEvent): string | null {
   const { weather } = ev;
-  if (weather.measurement === 'documentary') return null;
-  if (weather.temp_c !== null) return `${weather.temp_c.toFixed(1)}°`;
-  if (weather.temp_min_c !== null && weather.temp_max_c !== null) {
+  if (!weather || weather.measurement === 'documentary') return null;
+  if (isFiniteNumber(weather.temp_c)) return `${weather.temp_c.toFixed(1)}°`;
+  if (isFiniteNumber(weather.temp_min_c) && isFiniteNumber(weather.temp_max_c)) {
     return `${weather.temp_min_c.toFixed(0)}°~${weather.temp_max_c.toFixed(0)}°`;
   }
-  if (weather.temp_max_c !== null) return `${weather.temp_max_c.toFixed(1)}°`;
-  if (weather.temp_min_c !== null) return `${weather.temp_min_c.toFixed(1)}°`;
+  if (isFiniteNumber(weather.temp_max_c)) return `${weather.temp_max_c.toFixed(1)}°`;
+  if (isFiniteNumber(weather.temp_min_c)) return `${weather.temp_min_c.toFixed(1)}°`;
   return null;
 }
 

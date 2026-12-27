@@ -2,6 +2,7 @@ import { useEffect } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
+import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 
 export interface TrustDrawerProps {
   event: HistoricalEvent | null;
@@ -26,6 +27,7 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
   const { weather } = event;
   const gradeToken = getGradeToken(weather.grade);
   const gradeCopy = t.weather.grades[weather.grade];
+  const safeWeatherUrl = toSafeExternalUrl(weather.source_url);
 
   return (
     <div
@@ -77,7 +79,7 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
           <span class="rounded-full border border-slate-700/80 bg-slate-900/70 px-2.5 py-1 font-mono text-[11px] text-slate-300">
             {weather.measurement}
           </span>
-          {weather.station_distance_km !== null && (
+          {isFiniteNumber(weather.station_distance_km) && (
             <span class="rounded-full border border-slate-700/80 bg-slate-900/70 px-2.5 py-1 text-[11px] tabular-nums text-slate-300">
               {t.weather.stationDistance}: {weather.station_distance_km} km
             </span>
@@ -130,17 +132,32 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
           </div>
         )}
 
+        {event.dateNeedsCheck && (
+          <div class="mt-4 rounded-2xl border border-sky-400/25 bg-slate-900/60 p-4">
+            <p class="text-[11px] font-medium tracking-wider text-sky-300 uppercase">
+              날짜 교차 확인 안내
+            </p>
+            <p class="mt-1 text-xs leading-relaxed text-slate-300">
+              사료 간 날짜 표기 차이가 있어 추가 교차 검증 대상으로 표시된 기록입니다.
+            </p>
+          </div>
+        )}
+
         <div class="mt-5 space-y-2 border-t border-slate-800 pt-4 text-xs text-slate-400">
           <div>
             <span class="text-slate-500">{t.weather.sourceHeading}: </span>
-            <a
-              href={weather.source_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-sky-300 underline decoration-sky-300/40 underline-offset-4 hover:text-sky-200"
-            >
-              {weather.source_name} ↗
-            </a>
+            {safeWeatherUrl ? (
+              <a
+                href={safeWeatherUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sky-300 underline decoration-sky-300/40 underline-offset-4 hover:text-sky-200"
+              >
+                {weather.source_name} ↗
+              </a>
+            ) : (
+              <span class="text-slate-300">{weather.source_name}</span>
+            )}
           </div>
           <div>
             <span class="text-slate-500">{t.weather.verifiedDate}: </span>

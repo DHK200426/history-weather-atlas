@@ -4,6 +4,7 @@ import { resolveSkyPlate } from '@/components/sky/SkyBackdrop';
 import { getSupportUrl } from '@/lib/support';
 import type { ComparisonWeatherResult } from '@/lib/weather-compare';
 import { WeatherComparisonCard } from '@/components/detail/WeatherComparisonCard';
+import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 
 export interface EventStoryPanelProps {
   event: HistoricalEvent;
@@ -34,8 +35,14 @@ export function EventStoryPanel({
   onDownloadCard,
 }: EventStoryPanelProps) {
   const t = getMessages(locale);
-  const supportUrl = getSupportUrl(locale);
-  const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era);
+  const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
+  const safeWeatherUrl = toSafeExternalUrl(event.weather.source_url);
+  const sensitive = Boolean(event.sensitive);
+  const plate = resolveSkyPlate(
+    sensitive ? 'cloud-cold' : event.card_tone,
+    event.weather.condition_code,
+    event.era,
+  );
   const isDoc = event.weather.measurement === 'documentary';
   const sourcePillLabel =
     event.weather.measurement === 'documentary'
@@ -56,12 +63,12 @@ export function EventStoryPanel({
     ? `${event.weather.label} · ${event.weather.raw_text ? `「${event.weather.raw_text}」` : '사료 원문'}`
     : [
         event.weather.label,
-        event.weather.temp_min_c !== null && event.weather.temp_max_c !== null
+        isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c)
           ? `${event.weather.temp_min_c.toFixed(1)}° ~ ${event.weather.temp_max_c.toFixed(1)}°C`
-          : event.weather.temp_c !== null
+          : isFiniteNumber(event.weather.temp_c)
             ? `${event.weather.temp_c.toFixed(1)}°C`
             : null,
-        event.weather.precip_mm !== null ? `강수 ${event.weather.precip_mm.toFixed(1)}mm` : null,
+        isFiniteNumber(event.weather.precip_mm) ? `강수 ${event.weather.precip_mm.toFixed(1)}mm` : null,
       ]
         .filter(Boolean)
         .join(' · ');
@@ -104,7 +111,7 @@ export function EventStoryPanel({
               class="text-[10px] font-semibold tracking-[0.16em] uppercase"
               style={{ color: plate.accent }}
             >
-              왜 이날의 하늘인가
+              {sensitive ? '그날의 하늘을 기억하며' : '왜 이날의 하늘인가'}
             </p>
             <p class="font-editorial mt-1.5 break-keep text-[15px] leading-relaxed text-white">
               {event.whyThisDaySky}
@@ -220,45 +227,60 @@ export function EventStoryPanel({
             </p>
             <ul class="space-y-1.5">
               <li>
-                <a
-                  href={event.weather.source_url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-sky-200 underline decoration-sky-300/40 underline-offset-4 hover:text-white"
-                >
-                  {event.weather.source_name} ↗
-                </a>
-              </li>
-              {event.editorial.sources.map((src) => (
-                <li key={src.url}>
+                {safeWeatherUrl ? (
                   <a
-                    href={src.url}
+                    href={safeWeatherUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="text-slate-200 underline decoration-slate-400/50 underline-offset-4 hover:text-white"
+                    class="text-sky-200 underline decoration-sky-300/40 underline-offset-4 hover:text-white"
                   >
-                    {src.title} ↗
+                    {event.weather.source_name} ↗
                   </a>
-                </li>
-              ))}
+                ) : (
+                  <span class="text-sky-200">{event.weather.source_name}</span>
+                )}
+              </li>
+              {event.editorial.sources.map((src) => {
+                const safeUrl = toSafeExternalUrl(src.url);
+                return (
+                  <li key={`${src.title}-${src.url}`}>
+                    {safeUrl ? (
+                      <a
+                        href={safeUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-slate-200 underline decoration-slate-400/50 underline-offset-4 hover:text-white"
+                      >
+                        {src.title} ↗
+                      </a>
+                    ) : (
+                      <span class="text-slate-200">{src.title}</span>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
             <p class="pt-1 font-mono text-[11px] tabular-nums text-slate-400">
-              {event.location.lat.toFixed(4)}°N, {event.location.lng.toFixed(4)}°E ·{' '}
+              {isFiniteNumber(event.location.lat) && isFiniteNumber(event.location.lng)
+                ? `${event.location.lat.toFixed(4)}°N, ${event.location.lng.toFixed(4)}°E · `
+                : ''}
               {t.weather.verifiedDate} {event.verified_date}
             </p>
           </div>
 
-          <div class="flex flex-col items-start justify-end gap-2 sm:items-end">
-            <a
-              href={supportUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/18 bg-slate-950/60 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/12 hover:text-white"
-            >
-              <span aria-hidden="true">☕</span>
-              <span>{t.about.supportLabel}</span>
-            </a>
-          </div>
+          {supportUrl && (
+            <div class="flex flex-col items-start justify-end gap-2 sm:items-end">
+              <a
+                href={supportUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/18 bg-slate-950/60 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/12 hover:text-white"
+              >
+                <span aria-hidden="true">☕</span>
+                <span>{t.about.supportLabel}</span>
+              </a>
+            </div>
+          )}
         </footer>
       </div>
     </div>

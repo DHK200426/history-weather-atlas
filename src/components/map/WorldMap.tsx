@@ -4,6 +4,7 @@ import type { HistoricalEvent } from '@/types/event';
 import { createDarkEditorialStyle } from '@/lib/map-style';
 import { formatSolarYearShort } from '@/lib/date-utils';
 import { getWeatherEmoji } from '@/lib/theme';
+import { isFiniteNumber } from '@/lib/safe-url';
 
 export interface WorldMapProps {
   events: HistoricalEvent[];
@@ -92,10 +93,14 @@ function buildMapPointCardEl(
   const emoji = getWeatherEmoji(event.weather.condition_code);
   if (isDoc) {
     metricSpan.textContent = `${emoji} ${event.weather.label}`;
-  } else if (event.weather.temp_c !== null) {
+  } else if (isFiniteNumber(event.weather.temp_c)) {
     metricSpan.textContent = `${emoji} ${event.weather.temp_c.toFixed(1)}°`;
-  } else if (event.weather.temp_min_c !== null && event.weather.temp_max_c !== null) {
+  } else if (isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c)) {
     metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(0)}°~${event.weather.temp_max_c.toFixed(0)}°`;
+  } else if (isFiniteNumber(event.weather.temp_max_c)) {
+    metricSpan.textContent = `${emoji} ${event.weather.temp_max_c.toFixed(1)}°`;
+  } else if (isFiniteNumber(event.weather.temp_min_c)) {
+    metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(1)}°`;
   } else {
     metricSpan.textContent = `${emoji} ${event.weather.label}`;
   }
