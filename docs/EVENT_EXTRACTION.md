@@ -248,7 +248,7 @@ score = 35 * notability
 | 날씨 | 1623~1910 한양 → SJW 데이터셋(S, documentary). 원문에서 "雨如翻盆" 확인 → `rawText`, 수치 null |
 | 요약 | "비가 동이를 붓듯 쏟아져(雨如翻盆) 흥인문 아래 물이 한 자 넘게 찼고, 백관들은 빗속에 서서 진향했습니다." |
 | 검증 | `https://sjw.history.go.kr/id/SJW-F00120160-02500` HTTP 200 · 원문 확인. 실록 `kua_10012016_001` 교차 확인 |
-| 결과 | `data/events.sample.json` 의 `kr-gyeongjong-funeral-rain-1724` |
+| 결과 | `data/curated/01-29.json` 의 `kr-gyeongjong-funeral-rain-1724` (2026-12-27 샘플 → curated 이관) |
 
 ## 4.1 워크스루 — 1950년 흥남철수작전 마지막 날
 

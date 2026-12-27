@@ -31,7 +31,7 @@
    - `scripts/validate.py` 는 Python 표준 라이브러리만 씁니다(의존성 0).
    - 웹 앱은 **Astro(SSG) + Preact + TypeScript + Tailwind CSS + MapLibre GL JS** (OpenFreeMap 무료 벡터 타일, PMTiles 교체 가능 구조)로 정적 빌드해 Cloudflare Pages 에 배포합니다. DB·서버 API·로그인·광고 없이 2단 분할 정적 JSON(`public/data/{lang}/index.json`, `public/data/{lang}/days/{MM-DD}.json`)으로 동작합니다.
    - 웹 UI 와 카드 렌더러(`scripts/render.py`)는 `shared/theme-tokens.json` 을 단일 진실 원천(SSOT)으로 공유합니다.
-   - 수집·렌더 파이프라인 스크립트(`scripts/`)는 표준 라이브러리를 우선하고, 필요한 패키지는 `scripts/requirements.txt` 에 버전을 고정합니다.
+   - 수집·렌더 파이프라인 스크립트(`scripts/`)는 표준 라이브러리를 우선하고, 추가 패키지가 필요하면 사용처와 버전을 문서에 명시합니다.
 7. **스키마는 계약.** `data/events.schema.json` 의 필드를 바꾸거나 새로 만들면 같은 커밋에서 스키마 · `scripts/validate.py` · `src/types/event.ts` · `docs/SPEC.md` · 이 문서를 함께 갱신합니다.
    - 공개한 사건의 `id` 는 변경 금지(공유 링크·SEO). 오타를 고치더라도 `id` 는 유지합니다.
 8. **검증 통과 후 커밋.** 커밋·푸시 전에 `python3 scripts/validate.py` (새 사건 파일이면 `--data <path>`)가 통과해야 합니다. 실패한 데이터를 커밋하지 않습니다.
@@ -125,7 +125,7 @@
 
 ## 5. 코드 규칙 (M1 이후)
 
-- **파일 구성**: 수집기는 `scripts/`, 웹 앱은 `web/`(M3), 카드 템플릿은 `templates/`(M4). 데이터 원천은 `data/`, 공개 산출물은 `public/data/`.
+- **파일 구성**: 데이터 원천은 `data/curated/MM-DD.json`(단일 원천), 웹 앱은 `src/`(Astro+Preact+MapLibre), 수집·렌더 스크립트는 `scripts/`, 공개 산출물은 `public/data/ko/`.
 - **캐시 우선**: 외부 API 는 하루 1회 수집 후 `data/cache/` 에 저장하고 재실행 시 캐시를 씁니다. 요청은 순차적으로, 설명이 담긴 `User-Agent` 로.
 - **결정적 로직은 순수 함수로**: 라우팅·haversine·랭킹 점수는 DOM/네트워크와 분리해 테스트 가능하게.
 - **웹 앱**: `fetch('./public/data/<MM-DD>.json')` 실패 시(예: `file://`) 빈 화면 대신 "로컬 서버(`python3 -m http.server 8000`)로 열어 주세요" 안내. 데이터를 HTML/JS 에 하드코딩하지 않습니다. XSS 방지: 데이터를 `innerHTML` 에 넣을 때 항상 escape.
@@ -157,12 +157,12 @@
 ### Task B — 지오코딩·지명 사전 (M1)
 - `data/gazetteer.json`, `scripts/geocode.py`. 좌표 우선순위·기각 규칙(§EVENT_EXTRACTION 3.2).
 
-### Task C — 날씨 라우팅·스냅샷 빌더 (M2)
-- `scripts/weather/route.py`, `scripts/weather/open_meteo.py`, `scripts/weather/haversine.py`, `scripts/build_snapshots.py`.
-- 완료 기준: 샘플 4건 재생성 일치, 366일 스냅샷 검증 통과, gzip 30KB 이하.
+### Task C — 날씨 라우팅·스냅샷 빌더 (M2) — 완료
+- `scripts/build_snapshots.py` (`data/curated/*.json` → `public/data/ko/days/*.json`), `scripts/attach_weather.py`(ERA5·20CRv3·HadCET·GHCN 라우터, 레거시 배치용).
+- 완료 기준: `python3 scripts/validate.py` 통과(366개 파일 / 1,223건), `python3 scripts/build_snapshots.py` 후 366일 스냅샷 검증 통과, gzip 30KB 이하.
 
-### Task D — 세계지도 + 날짜 선택기 (M3)
-- `web/` 바닐라 앱, Natural Earth SVG 지도, 핀·클러스터·필터·카드 패널, 정적 날짜 페이지 생성기.
+### Task D — 세계지도 + 날짜 선택기 (M3) — 완료
+- `src/` Astro(SSG) + Preact + MapLibre 웹 앱, 날짜 선택기·지도 핀·상세 카드, 정적 날짜·슬러그 페이지.
 
 ### Task E — 카드뉴스 파이프라인 (M4)
 - `templates/card.html`, `scripts/render_cards.py`, `scripts/select_cards.py`, GitHub Actions(cron UTC 21:00), X·Instagram 발행(Secrets).
@@ -189,11 +189,11 @@
 
 ## 9. 열린 작업 (Open tasks)
 
-- [ ] M1: 수집기 + 지오코딩 (Task A, B)
+- [x] M1: 사건 큐레이션 — `data/curated/` 366일 / 1,223건
 - [ ] M1: 1495~1622 공백 조사 (실록 기상기록·각사등록 연도 범위)
-- [ ] M2: 날씨 라우팅 + 스냅샷 빌더 (Task C)
-- [ ] M2: ASOS·HadCET·20CRv3 접근 경로 확정
-- [ ] M3: 세계지도 + 날짜 선택기 UI (Task D)
-- [ ] M4: `1080×1350` 카드뉴스 자동화 + X·Instagram 발행 (Task E)
+- [x] M2: 날씨 라우팅 + 스냅샷 빌더 (Task C)
+- [x] M2: ASOS·HadCET·20CRv3 접근 경로 확정
+- [x] M3: 세계지도 + 날짜 선택기 UI (Task D)
+- [ ] M4: `1080×1350` 카드뉴스 자동화 + X·Instagram 발행 (Task E) — `scripts/render.py` 렌더러는 있음
 - [ ] M5: 생일·기념일 카드, SEO 아카이브, 영어판 (Task F)
 - [ ] 스키마·문서 영문 버전, 저장소 라이선스 확정

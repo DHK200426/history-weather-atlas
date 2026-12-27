@@ -11,7 +11,7 @@
 - [x] 사건 추출 파이프라인 5단계·소스·랭킹·경계 사례 (`docs/EVENT_EXTRACTION.md`)
 - [x] 데이터 스택 레지스트리 (`docs/DATA_SOURCES.md`)
 - [x] JSON Schema Draft 2020-12 (`data/events.schema.json`)
-- [x] 검증된 실제 샘플 4건 (`data/events.sample.json`)
+- [x] 검증된 실제 샘플 4건 → 현행 `data/curated/` 366일로 확장 (샘플 파일은 이관 후 삭제)
 - [x] 표준 라이브러리 검증기 (`scripts/validate.py`) — 스키마 + 달력·등급·거리·출처 무결성
 - [x] AI 협업 문서 (`AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`), `.gitignore`
 - [x] `python3 scripts/validate.py` 통과, git `main` 초기 커밋
@@ -50,7 +50,7 @@
 - [ ] 랭킹 점수(§EVENT_EXTRACTION 3.4) 구현 + 하루 상한 적용
 
 **완료 기준**
-- [ ] `data/events.sample.json` 4건이 빌더로 재생성한 값과 일치 (출처 URL 로 재현 가능)
+- [x] `data/curated/` 366일이 빌더로 재생성한 스냅샷과 일치 (출처 URL 로 재현 가능)
 - [ ] 스냅샷 1개당 gzip 30KB 이하
 - [ ] documentary 등급 사건에 수치가 들어간 경우 0건 (검증기 통과)
 - [ ] 1495~1622 구간은 "날씨 없음"으로 정직하게 비어 있음
@@ -88,7 +88,7 @@
 - [ ] 샘플 4건으로 카드 4장 렌더링 + 시각 검수 (오버플로·글자 깨짐 0)
 
 **완료 기준**
-- [ ] `data/events.sample.json` → PNG 4장이 렌더링되고, 등급 C 카드에 °C 숫자가 없음
+- [ ] `data/curated/` 기준 렌더링 카드에 등급 C 카드 °C 숫자가 없음
 - [ ] 모든 카드에 출처·등급 배지·`그날의 하늘` 마크가 들어감
 - [ ] 발행 실패 시 알림(또는 이슈 생성)하고 다음 날 실행을 막지 않음
 

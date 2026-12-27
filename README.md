@@ -3,8 +3,7 @@
 > 날짜 하나(`MM-DD`)를 고르면, 세계 지도 위에 그날 일어난 역사적 사건이 **정확한 좌표**로 켜지고 —
 > 그 자리의 **그날 날씨**가 실제 데이터로 붙습니다. 삼국시대 사료부터 어제의 ERA5 재분석까지, 2,000년을 한 지도에서.
 
-**현재 상태: 블루프린트(M0) 단계.** 제품 방향·스펙·사건 추출 파이프라인·데이터 스택·스키마·검증된 샘플 4건·검증 스크립트·AI 협업 규칙까지 준비되어 있습니다.
-웹 프론트엔드와 수집 스크립트는 아직 없고, [docs/ROADMAP.md](./docs/ROADMAP.md)의 **M1**부터 이어서 만듭니다.
+**현재 상태: 366일 아카이브 운영 단계.** `data/curated/MM-DD.json`이 366일 전체 사건(**1,223건**)의 단일 원천이고, `public/data/ko/days/*.json` 스냅샷과 Astro 웹 앱(`src/`)이 이 데이터로 빌드됩니다. 공유 미리보기 이미지(`og:image`)는 `public/og-default.png` 단일 폴백을 씁니다.
 
 시각 디자인 시스템은 [docs/DESIGN.md](./docs/DESIGN.md)에 고정되어 있습니다.
 사건 선정 기준(큐레이션 루브릭)은 [docs/CURATION.md](./docs/CURATION.md)에 정리되어 있습니다.
@@ -44,7 +43,12 @@ history-weather-atlas/
 ├── .gitignore
 ├── data/
 │   ├── events.schema.json       # 사건 1개(배열) JSON Schema Draft 2020-12 — 지도 핀·날씨·신뢰도·출처
-│   └── events.sample.json       # 실제 검증된 사건 4건 (1950 흥남, 1944 바스토뉴, 1989 베를린, 1724 경종 발인)
+│   └── curated/MM-DD.json       # 366일 전체 사건 단일 원천 (1,223건, Unified Schema v2)
+├── public/
+│   ├── og-default.png           # 공유 미리보기(og:image) 단일 폴백
+│   └── data/ko/{index.json,days/MM-DD.json}  # 빌드된 366일 공개 스냅샷
+├── src/                         # Astro(SSG) + Preact + MapLibre 웹 앱
+├── shared/                      # 테마 토큰 SSOT (theme-tokens.json)
 ├── docs/
 │   ├── SPEC.md                  # 제품 아키텍처: 지도+날짜 UX, 날씨 라우팅, 공간 신뢰도, 정적 호스팅, 카드뉴스, 수익화
 │   ├── EVENT_EXTRACTION.md      # 사건 추출 파이프라인 5단계 · 소스 · 랭킹 · 실패 모드
@@ -52,7 +56,12 @@ history-weather-atlas/
 │   ├── DESIGN.md                # 확정 시각 디자인 시스템 — 카드 1080×1350 토큰 · 웹 환산 · S/A/B/C 배지
 │   └── ROADMAP.md               # M0~M5 마일스톤 체크리스트
 └── scripts/
-    └── validate.py              # 데이터 검증기 (표준 라이브러리만, 의존성 0)
+    ├── validate.py              # 데이터 검증기 (표준 라이브러리만, 의존성 0)
+    ├── build_snapshots.py       # data/curated → public/data/ko 스냅샷 빌더
+    ├── attach_weather.py        # 레거시 기상 라우터 (ERA5 / 20CRv3 / HadCET / GHCN)
+    ├── fetch_photos.py          # Wikimedia Commons 기록 사진 수집·검증
+    ├── render.py                # SNS 카드 렌더러 (로컬 out/cards)
+    └── check_cf_pages.py        # Cloudflare Pages 배포 산출물 검증
 ```
 
 ## 4. 2,000년 날씨 데이터 스택
@@ -83,38 +92,42 @@ history-weather-atlas/
 ## 5. 빠르게 시작하기
 
 ```bash
-# 사건 데이터 검증 (스키마 + 달력·등급·거리·출처 무결성)
+# 사건 데이터 검증 (기본값: data/curated/*.json 전체)
 python3 scripts/validate.py
 
 # 사건 목록 요약표까지 함께 보기
-python3 scripts/validate.py --list
+python3 scripts/validate.py --dir data/curated --list
 
-# 다른 사건 파일 검증 (예: 날짜별 스냅샷)
-python3 scripts/validate.py --data data/events.sample.json
+# 다른 사건 파일/스냅샷 검증
+python3 scripts/validate.py --data data/curated/12-24.json
+python3 scripts/validate.py --dir public/data/ko/days
+
+# 366일 공개 스냅샷 재빌드
+python3 scripts/build_snapshots.py
 ```
 
 검증 통과 출력 예시:
 
 ```
-✅ data/events.sample.json 검증 통과 — 사건 4개 (스키마: data/events.schema.json)
-   월일: 01-29 1, 11-09 1, 12-24 2
-   등급: S 1, A 3, B 0, C 0
-   시대: joseon 1, korean-modern 1, world-modern 2
-   고유 출처 URL: 사건 4개 / 날씨 4개
+✅ data/curated/12-24.json 검증 통과 — 사건 6개 (스키마: data/events.schema.json v2)
+   ...
+총 366개 파일 / 1223건 검증 완료
 ```
 
-## 6. 샘플 4건 (현재 검증 상태)
+## 6. 현재 데이터 현황 (366일 / 1,223건)
 
-| 날짜 | 장소 | 사건 | 날씨 | 등급 |
-|---|---|---|---|---|
-| 1950-12-24 | 함경남도 흥남항 | 흥남철수작전 마지막 날 | 구름 조금, 최저 -12.3°C / 최고 -2.3°C, 강수 0.0mm, 최대 풍속 17.5km/h (WMO 2) | A |
-| 1944-12-24 | 벨기에 바스토뉴 | 바스토뉴 포위전 — 크리스마스이브의 맑은 하늘 | 맑음, 최저 -6.4°C / 최고 -2.2°C, 강수 0.0mm, 최대 풍속 20.3km/h (WMO 0) | A |
-| 1989-11-09 | 독일 베를린 | 베를린 장벽 붕괴의 밤 | 이슬비, 최저 4.0°C / 최고 9.1°C, 강수 1.3mm, 최대 풍속 18.9km/h (WMO 53) | A |
-| 1724 음력 12-16 → 양력 1725-01-29 | 한양 흥인문 ~ 의릉 | 영조 즉위년, 경종 발인(發靷) 날의 폭우 | 폭우 — 원문 `雨如翻盆`, 수치 없음 | S (사료) |
+| 구분 | 값 |
+|---|---|
+| 날짜 | 366일 전부 (2건 이상) |
+| 등급 | S 9 · A 746 · B 330 · C 138 |
+| 지역 | 한국사 211 · 세계사 1,012 |
+| 단일 원천 | `data/curated/MM-DD.json` → `python3 scripts/build_snapshots.py` 로 `public/data/ko/` 재빌드 |
 
-- 세 건의 ERA5 값은 Open-Meteo Archive API 를 직접 호출해 확인했고, `weather.sourceUrl` 에 그 요청 URL 이 그대로 들어 있습니다.
-- 조선 기록은 [승정원일기 영조 0년 12월 16일](https://sjw.history.go.kr/id/SJW-F00120160-02500) 원문을 확인했습니다. 음력→양력 변환은 `korean_lunar_calendar` 로 1725-01-29 임을 확인했습니다.
-- 모든 사건은 `verifiedDate: 2026-12-24` 기준으로 출처 URL 을 열어 확인했습니다.
+- **A등급(1940~)**: Open-Meteo Copernicus ERA5 재분석 실측값(최저/최고/평균 기온·강수·최대 풍속).
+- **B등급(1836~1939)**: NOAA 20CRv3 재분석(강수량 결측 시 `null`).
+- **C등급·S(사료)**: 1차 사료·공신력 기록이 확인된 날씨만 `documentary`로 기재하고 수치 필드는 모두 `null`. 확인되지 않은 1836년 이전 사건은 `skipped_c_no_source.tsv` 로 투명하게 제외합니다.
+- **사진**: `archivalPhoto` 는 기존 검증 확보분만 유지하고, 신규 추가분은 `null` 로 두었습니다(추후 보강).
+- 공유 미리보기(`og:image`)는 `public/og-default.png` 단일 폴백이며 `public/cards/` 는 두지 않습니다.
 
 ## 7. AI 에이전트와 협업하기
 
@@ -127,20 +140,20 @@ python3 scripts/validate.py --data data/events.sample.json
    - **출처 URL + 신뢰도 등급 + 거리** — `tier`, `sourceUrl`, `stationDistanceKm` 은 필수 계약입니다.
    - **달력 정직성** — 인덱스는 그레고리력 `monthDay`, 원기록이 음력·율리우스력이면 `calendarType` 과 `dateDisplay` 에 함께 적습니다.
    - **개인정보 금지** — 실명·개인 이메일·계정 핸들·소속 등 어떤 개인 정보도 코드·문서·커밋에 넣지 않습니다. 커밋 작성자는 `Builder <noreply@example.com>`.
-   - **의존성 0** — `scripts/validate.py` 는 표준 라이브러리만. 웹 앱(M3)은 바닐라 HTML/CSS/JS + 저장소에 포함한 Natural Earth 지도 데이터.
+   - **의존성 0** — `scripts/validate.py`·`scripts/build_snapshots.py` 는 표준 라이브러리만. 웹 앱은 Astro(SSG) + Preact + MapLibre GL JS(`src/`).
    - **검증 통과 후 커밋** — 커밋 전 `python3 scripts/validate.py` 통과.
-3. 다음 작업은 [docs/ROADMAP.md](./docs/ROADMAP.md)의 **M1(수집기·지오코딩)** 또는 **M2(날짜별 스냅샷 빌더)**부터 시작합니다. 각 마일스톤에 완료 기준이 적혀 있습니다.
+3. 다음 작업은 [docs/ROADMAP.md](./docs/ROADMAP.md) 의 남은 항목(자동 발행, 생일·기념일 카드, SEO·영어판, 1495~1622 공백 보강)을 참고합니다.
 
 ## 8. 로드맵 요약
 
 | 단계 | 내용 |
 |---|---|
-| **M0** ✅ | 블루프린트: 스펙·사건 추출 설계·데이터 레지스트리·스키마·검증 샘플 4건·검증기·협업 문서 |
-| **M1** | 사건 수집기(위키미디어 On This Day + Wikidata SPARQL + 한국사 소스) · 지오코딩 · 랭킹 |
-| **M2** | `MM-DD` 정적 스냅샷 빌더 + 날씨 보강(라우팅·거리 검증·캐시) |
-| **M3** | 인터랙티브 세계지도 + 날짜 선택기 웹 UI (정적, 서버 0원) |
-| **M4** | 매일 `1080×1350` 카드뉴스 자동 생성 → X·인스타그램 발행 |
-| **M5** | 생일·기념일 카드 생성기, SEO 아카이브, 영어판 |
+| **M0** ✅ | 블루프린트: 스펙·사건 추출 설계·데이터 레지스트리·스키마·검증기·협업 문서 |
+| **M1** ✅ | 사건 수집·선정 — `data/curated/MM-DD.json` 366일 1,223건 |
+| **M2** ✅ | `MM-DD` 정적 스냅샷 빌더(`scripts/build_snapshots.py`) + 날씨 매칭(ERA5·20CRv3·사료) |
+| **M3** ✅ | 인터랙티브 세계지도 + 날짜 선택기 웹 UI (`src/`, Astro+Preact+MapLibre) |
+| **M4** 🔄 | `1080×1350` 카드뉴스 렌더러(`scripts/render.py`) 있음 — 매일 자동 발행은 미연결 |
+| **M5** 🔄 | 생일·기념일 카드, SEO 아카이브, 영어판 |
 
 자세한 항목과 완료 기준은 [docs/ROADMAP.md](./docs/ROADMAP.md) 를 참고하세요.
 

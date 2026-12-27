@@ -163,20 +163,17 @@ route(event):
 ## 6. 데이터 모델과 저장소 진화
 
 - **계약**: [data/events.schema.json](../data/events.schema.json) — 최상위는 사건 배열. 필드 설명은 스키마의 `description` 과 [AGENTS.md §2](../AGENTS.md) 표.
-- **현재**: `data/events.sample.json` (4건).
-- **M1/M2 에서 도입할 레이아웃**:
+- **현재**: `data/curated/MM-DD.json` 366일 / 1,223건 (Unified Schema v2, 단일 원천).
+- **레이아웃**:
 
 ```
 data/
-├── events.schema.json          # 계약 (현재)
-├── events.sample.json          # 샘플 (현재)
-├── events/<MM-DD>.json          # 검증된 사건 원천 (날짜별 배열, 스키마 동일)  ← M1
-├── candidates/<MM-DD>.json      # 수집기 1단계 후보 풀 (검수 전)              ← M1
-└── cache/weather/<source>/...   # API 응답 원본 캐시 (재현·감사용)            ← M2
-public/data/
-├── <MM-DD>.json                 # 공개 스냅샷 (사건 + 날씨, 랭킹 순)          ← M2
-├── index.json                   # 366일 요약 (핀 수, 대표 제목)               ← M2
-└── on-this-day.json             # '오늘' 기본 로딩용 (index + 오늘 스냅샷)
+├── events.schema.json          # 계약
+├── curated/<MM-DD>.json        # 검증된 사건 단일 원천 (날짜별 배열)
+└── cache/weather/<source>/...   # API 응답 원본 캐시 (재현·감사용, gitignore)
+public/data/ko/
+├── days/<MM-DD>.json            # 공개 스냅샷 (사건 + 날씨, 대표 사건 순)
+└── index.json                   # 366일 요약 (핀 수, 대표 제목)
 ```
 
 - 각 `public/data/<MM-DD>.json` 은 그 날짜의 배열(랭킹 점수 내림차순). 정적 호스팅에서 날짜 하나당 요청 1번.

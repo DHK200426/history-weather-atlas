@@ -10,4 +10,4 @@
 
 필수 확인: 커밋 전 `python3 scripts/validate.py` 통과 · 지어낸 수치·날짜 금지 · 등급(S/A/B/C)과 거리 계약 · `id` 불변 · 의존성 0 · 개인정보 금지.
 
-현재 상태: **블루프린트(M0) 단계** — 웹 앱과 수집 스크립트는 아직 없고, 다음 작업은 M1(사건 수집기·지오코딩) 또는 M2(날씨 라우팅·스냅샷 빌더)입니다.
+현재 상태: **366일 아카이브 운영 단계** — `data/curated/MM-DD.json` 366일(1,223건)이 단일 원천이고, `python3 scripts/build_snapshots.py` 로 `public/data/ko/` 스냅샷을 재빌드하며 Astro 웹 앱(`src/`)이 이를 사용합니다. 검증은 `python3 scripts/validate.py`(기본값: `data/curated`). 공유 미리보기는 `public/og-default.png` 단일 폴백입니다.

@@ -47,7 +47,7 @@ python3 scripts/generate_editorial.py
 ```
 
 ### ④ 스냅샷 분할 & 검증 (`scripts/build_snapshots.py`)
-- 수동 검수 플래그십(`data/events.sample.json`) + `data/events/*.json` + 배치(`data/events_enriched.json`)를 병합·검증해 `public/data/ko/days/{MM-DD}.json`과 `index.json`으로 분할합니다.
+- `data/curated/*.json` (366일 단일 원천)을 병합·검증해 `public/data/ko/days/{MM-DD}.json`과 `index.json`으로 분할합니다.
 
 ```bash
 npm run build:data
