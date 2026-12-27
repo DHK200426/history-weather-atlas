@@ -33,7 +33,7 @@
       "station_distance_km": null,
       "uncertainty": "1759년 11월 20일 키브롱 만의 바람 기록은 계측 수치가 아니라 사료 서술로만 전함",
       "raw_text": "De Brienne was faced with a choice, to fight in his current disadvantageous position in high seas and a \"very violent\" WNW wind, or take up a defensive position in Quiberon Bay",
-      "hanja_seal": "風",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Battle of Quiberon Bay",
       "source_url": "https://en.wikipedia.org/wiki/Battle_of_Quiberon_Bay"
     },
@@ -174,7 +174,7 @@
       "station_distance_km": null,
       "uncertainty": "1820년 11월 남태평양의 기상 기록은 계측 수치가 아니라 사료 서술로만 전함",
       "raw_text": "On November 20, 1820, while at sea in the southern Pacific Ocean under the command of Captain George Pollard Jr., the ship was attacked and sunk by a sperm whale.",
-      "hanja_seal": "鯨",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Essex (whaleship)",
       "source_url": "https://en.wikipedia.org/wiki/Essex_(whaleship)"
     },

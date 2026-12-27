@@ -336,7 +336,7 @@
           "type": ["string", "null"],
           "minLength": 1,
           "maxLength": 2,
-          "description": "사료 등급(C 또는 S-documentary) 1장 비주얼용 한자 낙관 문자 (예: 雨, 雪, 晴, 霧, 寒)."
+          "description": "사료 등급(C 또는 S-documentary) 1장 비주얼용 한자 낙관 문자 (예: 雨, 雪, 晴, 霧, 寒). 선택 — 한국·동아시아 전근대 사료에만 쓰고, 그 외 사건은 null."
         },
         "source_name": {
           "type": "string",

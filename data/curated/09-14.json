@@ -33,7 +33,7 @@
       "station_distance_km": null,
       "uncertainty": "1812년 9월 14일 모스크바의 기상 기록은 전하지 않음 (계측 수치 없음)",
       "raw_text": "During the French occupation of Moscow, a fire persisted from 14 to 18 September 1812 and destroyed the city.",
-      "hanja_seal": "火",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Fire of Moscow (1812)",
       "source_url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)"
     },
@@ -98,7 +98,7 @@
       "station_distance_km": null,
       "uncertainty": "1814년 9월 14일 볼티모어의 기상 기록은 전하지 않음 (계측 수치 없음)",
       "raw_text": "It is best known for its role in the War of 1812, when it successfully defended Baltimore Harbor from an attack by the British Royal Navy from the Chesapeake Bay on September 13–14, 1814.",
-      "hanja_seal": "旗",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Fort McHenry",
       "source_url": "https://en.wikipedia.org/wiki/Fort_McHenry"
     },

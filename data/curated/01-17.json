@@ -33,7 +33,7 @@
       "station_distance_km": null,
       "uncertainty": "탐험대 일기 기반 정성 기록 (기온·풍속은 일기에 적힌 관측값이며 재분석 수치 아님)",
       "raw_text": "Then the weather overcast … add to our disappointment a head wind 4 to 5, with a temperature -22°, and companions labouring on with cold feet and hands … the wind is blowing hard, T. -21°",
-      "hanja_seal": "寒",
+      "hanja_seal": null,
       "source_name": "로버트 팰컨 스콧의 일기 (1912년 1월 17일, Scott Polar Research Institute)",
       "source_url": "https://www.spri.cam.ac.uk/museum/diaries/scottslastexpedition/1912/01/17/wednesday-january-17th-1912/"
     },
@@ -178,7 +178,7 @@
       "station_distance_km": null,
       "uncertainty": "항해 일지 기반 정성 기록 (계측 수치 없음)",
       "raw_text": "On 17 January 1773, just before noon, he became the first to cross the Antarctic Circle … From the masthead I could see nothing to the Southward but Ice",
-      "hanja_seal": "氷",
+      "hanja_seal": null,
       "source_name": "역사 기록 (Wikipedia — Second voyage of James Cook, 쿡의 일지 인용)",
       "source_url": "https://en.wikipedia.org/wiki/Second_voyage_of_James_Cook"
     },

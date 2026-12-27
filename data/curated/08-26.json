@@ -33,7 +33,7 @@
       "station_distance_km": null,
       "uncertainty": "1768년 8월 26일 플리머스의 기상 기록은 전하지 않음 (계측 수치 없음)",
       "raw_text": "Endeavour departed Plymouth on 26 August 1768, carrying 18 months of provisions for 94 people.",
-      "hanja_seal": "航",
+      "hanja_seal": null,
       "source_name": "Wikipedia — HMS Endeavour",
       "source_url": "https://en.wikipedia.org/wiki/HMS_Endeavour"
     },
@@ -174,7 +174,7 @@
       "station_distance_km": null,
       "uncertainty": "1346년 8월 26일 크레시의 기상 기록 (계측 수치 없음)",
       "raw_text": "These were disordered by their impromptu nature, by having to force their way through the fleeing crossbowmen, by the muddy ground, by having to charge uphill, and by the pits dug by the English.",
-      "hanja_seal": "泥",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Battle of Crécy",
       "source_url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy"
     },

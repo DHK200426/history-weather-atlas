@@ -111,7 +111,7 @@
       "station_distance_km": null,
       "uncertainty": "1522년 9월 6일 산루카르의 기상 기록은 전하지 않음 (계측 수치 없음)",
       "raw_text": "She returned to Sanlúcar on 6 September 1522.",
-      "hanja_seal": "海",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Victoria (ship)",
       "source_url": "https://en.wikipedia.org/wiki/Victoria_(ship)"
     },
@@ -176,7 +176,7 @@
       "station_distance_km": null,
       "uncertainty": "1622년 9월 6일 플로리다 해협의 기상 기록은 전하지 않음 (계측 수치 없음)",
       "raw_text": "In the second day of its voyage from Havana, the convoy was overtaken by a hurricane in the Florida Straits.",
-      "hanja_seal": "風",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Nuestra Señora de Atocha",
       "source_url": "https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha"
     },

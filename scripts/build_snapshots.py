@@ -45,14 +45,6 @@ VALID_TONES = {
     "clear-cold", "clear-mild", "cloud-cold", "cloud-mild",
     "rain", "downpour", "drizzle-night", "snow", "wind", "joseon-ink",
 }
-CONDITION_HANJA = {
-    "clear": "晴", "partly-cloudy": "雲", "overcast": "陰", "fog": "霧",
-    "drizzle": "微", "rain": "雨", "heavy-rain": "雨", "shower": "驟",
-    "snow": "雪", "sleet": "霰", "wind": "風", "thunderstorm": "雷",
-    "hot": "暑", "cold": "寒", "unknown": "天",
-}
-
-
 def _slug_from_id(eid: str) -> str:
     return re.sub(r"^(?:kr|world)-", "", eid)
 
@@ -131,8 +123,8 @@ def normalize_curated_event(raw: dict) -> dict:
     dist = w_raw.get("station_distance_km", w_raw.get("stationDistanceKm"))
     raw_text = w_raw.get("raw_text", w_raw.get("rawText"))
     hanja_seal = w_raw.get("hanja_seal", w_raw.get("hanjaSeal"))
-    if is_doc and not hanja_seal:
-        hanja_seal = CONDITION_HANJA.get(cond, "天")
+    if isinstance(hanja_seal, str):
+        hanja_seal = hanja_seal.strip() or None
 
     uncertainty = w_raw.get("uncertainty")
     if not uncertainty and grade == "B":

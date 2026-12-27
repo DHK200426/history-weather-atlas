@@ -90,7 +90,7 @@
 | `station_distance_km` | number \| null | 사건 좌표 ↔ 관측소/격자 중심 거리(km). reanalysis·instrumental 필수 |
 | `uncertainty` | string \| null | 격자 해상도·오차 안내. B등급 및 A/B 국지 현상 필수 |
 | `raw_text` | string \| null | 사료 원문 인용(한자 원문). documentary 필수 |
-| `hanja_seal` | string \| null | 사료 등급 한자 낙관 (예: `雨`, `雪`, `晴`). documentary 필수 |
+| `hanja_seal` | string \| null | 사료 등급 한자 낙관 (예: `雨`, `雪`, `晴`). 선택 — 한국·동아시아 전근대 사료에만 쓰고, 그 외 사건은 null |
 | `source_name` | string | 사람이 읽는 날씨 출처 이름 |
 | `source_url` | https URI | 그 값이 나온 API 요청 URL 또는 원문 레코드 URL |
 

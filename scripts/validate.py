@@ -7,7 +7,7 @@ Unified Event Schema v2 검증:
      - 달력 일관성 (gregorian/julian/lunar, 2월 29일 윤년, solar_year·display_date·calendar_note)
      - 시대(era)·지역(region)·연도(solar_year) 일치
      - 신뢰도 등급(grade) ↔ 측정 방식(measurement) ↔ 수치 필드 규칙
-       * documentary(사료)는 기온·강수·풍속 수치 5종 모두 null, raw_text·hanja_seal 필수, 본문 °C/℃ 금지
+       * documentary(사료)는 기온·강수·풍속 수치 5종 모두 null, raw_text 필수, 본문 °C/℃ 금지 (hanja_seal 은 선택 — 한국·동아시아 전근대 사료에만)
        * reanalysis·instrumental 은 station_distance_km 필수 + 거리 상한(S/A ≤ 50km, B ≤ 100km)
        * B 등급은 uncertainty 필수, A/B 국지 현상(heavy-rain/fog/thunderstorm)도 uncertainty 필수
      - 중복 id / 중복 (mmdd, slug) / 중복 (solar_year, mmdd, title)
@@ -325,8 +325,6 @@ def check_integrity(entries: list, today_kst: dt.date) -> list[str]:
                 errors.append(f"{label}: documentary 인데 wmo_code 가 있습니다")
             if not (weather.get("raw_text") or "").strip():
                 errors.append(f"{label}: documentary 인데 raw_text(원문 인용)가 비어 있습니다")
-            if not (weather.get("hanja_seal") or "").strip():
-                errors.append(f"{label}: documentary 인데 hanja_seal(한자 낙관)이 비어 있습니다")
             if DEGREE_SYMBOL_RE.search(weather.get("label", "") or ""):
                 errors.append(f"{label}: documentary 인데 weather.label 에 온도 기호가 있습니다")
             for text_name, text_val in (

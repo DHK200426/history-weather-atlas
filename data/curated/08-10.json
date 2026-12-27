@@ -33,7 +33,7 @@
       "station_distance_km": null,
       "uncertainty": "1628년 8월 10일 스톡홀름 항의 바람 기록 (계측 수치 없음)",
       "raw_text": "The day was calm, and the only wind was a light breeze from the southwest... sank only a few minutes after encountering a wind stronger than a breeze.",
-      "hanja_seal": "風",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Vasa (ship)",
       "source_url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
     },
@@ -174,7 +174,7 @@
       "station_distance_km": null,
       "uncertainty": "1519년 8월 10일 세비야의 기상 기록은 전하지 않음 (계측 수치 없음)",
       "raw_text": "On 10 August 1519, the five ships under Magellan's command left Seville and descended the Guadalquivir River to Sanlúcar de Barrameda, at the mouth of the river.",
-      "hanja_seal": "航",
+      "hanja_seal": null,
       "source_name": "Wikipedia — Magellan expedition",
       "source_url": "https://en.wikipedia.org/wiki/Magellan_expedition"
     },
