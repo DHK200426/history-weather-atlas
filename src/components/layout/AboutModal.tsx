@@ -2,7 +2,7 @@ import { useEffect } from 'preact/hooks';
 import type { Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
-import { SUPPORT_LINKS } from '@/lib/support';
+import { getSupportUrl } from '@/lib/support';
 
 export interface AboutModalProps {
   open: boolean;
@@ -21,6 +21,7 @@ const WEATHER_STACK = [
 
 export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
   const t = getMessages(locale);
+  const supportUrl = getSupportUrl(locale);
 
   useEffect(() => {
     if (!open) return;
@@ -110,24 +111,14 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
           <p class="max-w-xs break-keep text-xs leading-relaxed text-slate-400">{t.about.supportDescription}</p>
           <div class="flex flex-wrap items-center gap-2">
             <a
-              href={SUPPORT_LINKS.kofiUrl}
+              href={supportUrl}
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/80 px-3.5 text-xs font-medium text-slate-200 transition hover:border-amber-300/50 hover:bg-amber-400/10 hover:text-amber-100"
             >
               <span aria-hidden="true">☕</span>
-              <span>{t.about.supportGlobalLabel}</span>
+              <span>{t.about.supportLabel}</span>
             </a>
-            {SUPPORT_LINKS.domesticUrl && (
-              <a
-                href={SUPPORT_LINKS.domesticUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs text-slate-300 hover:border-slate-500"
-              >
-                {t.about.supportDomesticLabel}
-              </a>
-            )}
           </div>
         </footer>
       </div>

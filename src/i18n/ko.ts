@@ -78,8 +78,7 @@ export interface Messages {
     stackTitle: string;
     supportTitle: string;
     supportDescription: string;
-    supportDomesticLabel: string;
-    supportGlobalLabel: string;
+    supportLabel: string;
     noAdsNote: string;
   };
   notFound: {
@@ -207,8 +206,7 @@ export const ko: Messages = {
     supportTitle: '후원',
     supportDescription:
       '프로젝트 유지와 역사 기상 아카이브 확장을 응원해 주실 분은 아래 링크로 후원하실 수 있습니다.',
-    supportDomesticLabel: '국내 후원 (준비 중)',
-    supportGlobalLabel: 'Ko-fi로 후원하기',
+    supportLabel: '웹호스팅비 지원하기',
     noAdsNote: '',
   },
   notFound: {

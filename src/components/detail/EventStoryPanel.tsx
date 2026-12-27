@@ -2,7 +2,7 @@ import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
 import { resolveSkyPlate } from '@/components/sky/SkyBackdrop';
-import { SUPPORT_LINKS } from '@/lib/support';
+import { getSupportUrl } from '@/lib/support';
 import type { ComparisonWeatherResult } from '@/lib/weather-compare';
 import { WeatherComparisonCard } from '@/components/detail/WeatherComparisonCard';
 
@@ -35,6 +35,7 @@ export function EventStoryPanel({
   onDownloadCard,
 }: EventStoryPanelProps) {
   const t = getMessages(locale);
+  const supportUrl = getSupportUrl(locale);
   const gradeToken = getGradeToken(event.weather.grade);
   const gradeCopy = t.weather.grades[event.weather.grade];
   const plate = resolveSkyPlate(event.card_tone, event.weather.condition_code, event.era);
@@ -216,7 +217,7 @@ export function EventStoryPanel({
           </div>
         </div>
 
-        {/* Footer: Sources + Understated Ko-fi Link */}
+        {/* Footer: Sources + Understated Support Link */}
         <footer class="grid gap-5 border-t border-white/14 pt-6 sm:grid-cols-2">
           <div class="space-y-2 text-xs text-slate-300">
             <p class="font-semibold tracking-[0.14em] text-white/85 uppercase">
@@ -254,24 +255,14 @@ export function EventStoryPanel({
 
           <div class="flex flex-col items-start justify-end gap-2 sm:items-end">
             <a
-              href={SUPPORT_LINKS.kofiUrl}
+              href={supportUrl}
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/18 bg-slate-950/60 px-3.5 text-xs font-medium text-slate-200 transition hover:border-amber-300/55 hover:bg-amber-400/15 hover:text-amber-100"
             >
               <span aria-hidden="true">☕</span>
-              <span>{t.about.supportGlobalLabel}</span>
+              <span>{t.about.supportLabel}</span>
             </a>
-            {SUPPORT_LINKS.domesticUrl && (
-              <a
-                href={SUPPORT_LINKS.domesticUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex h-9 items-center rounded-full border border-white/18 bg-slate-950/60 px-3.5 text-xs text-slate-200 hover:border-white/40"
-              >
-                {t.about.supportDomesticLabel}
-              </a>
-            )}
           </div>
         </footer>
       </div>

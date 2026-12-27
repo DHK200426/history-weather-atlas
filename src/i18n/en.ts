@@ -122,8 +122,7 @@ export const en: Messages = {
     supportTitle: 'Support',
     supportDescription:
       'Help sustain archival research and historical weather data curation.',
-    supportDomesticLabel: 'Domestic Support (Coming Soon)',
-    supportGlobalLabel: 'Support on Ko-fi',
+    supportLabel: 'Help cover hosting',
     noAdsNote: '',
   },
   notFound: {
