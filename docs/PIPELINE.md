@@ -58,7 +58,7 @@ npm run build:data
 ## 2. 배포 용량 최적화 카드 렌더러 (`scripts/render.py`)
 
 ```bash
-# [웹 OG용 경량 이미지] 1200×630 JPEG/WebP → public/cards/{MM-DD}/{slug}-og.jpg
+# [로컬 미리보기용 경량 이미지] 1200×630 JPEG/WebP → out/cards-og/{MM-DD}/{slug}-og.jpg (웹 공유 미리보기는 public/og-default.png 단일 폴백)
 python3 scripts/render.py --mode og --all --format jpg
 
 # [SNS 3장 캐러셀 고화질 PNG + caption.txt] 1080×1350 → out/cards/{MM-DD}/{slug}/
