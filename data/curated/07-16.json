@@ -152,5 +152,141 @@
       "verified": true
     },
     "whyThisDaySky": "1994년 7월 16일, 슈메이커-레비 9 혜성의 조각이 목성의 하늘에 처음 부딪혔다."
+  },
+  {
+    "id": "world-maracanazo-1950",
+    "slug": "maracanazo-1950",
+    "mmdd": "07-16",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 7월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마라카낭의 비극 — 우루과이 우승",
+    "one_liner": "1950년 7월 16일, 마라카낭에 19만 9천 명 — 우루과이가 홈 브라질을 2-1로 꺾은 날.",
+    "location": {
+      "name": "브라질 리우데자네이루 마라카낭 경기장",
+      "country": "브라질",
+      "lat": -22.9121,
+      "lng": -43.2302
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 19.0,
+      "temp_min_c": 14.5,
+      "temp_max_c": 25.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9121&longitude=-43.2302&start_date=1950-07-16&end_date=1950-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 7월 16일, 브라질 리우데자네이루 마라카낭 경기장에서 열린 월드컵 결선에서 우루과이가 브라질을 2-1로 꺾고 우승했다. 20만 관중이 지켜본 경기로 마라카낭의 비극이라 불린다.",
+      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 마라카낭 경기장 격자는 구름 조금(WMO 1)에 최저 14.5°C·최고 25.2°C(일평균 19.0°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "significance": "브라질 축구의 상처로 남은 대회이자 우루과이의 두 번째 월드컵 우승으로, 남미 축구 라이벌 의식의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 마라카낭의 비극 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%9D%BC%EC%B9%B4%EB%82%AD%EC%9D%98_%EB%B9%84%EA%B7%B9"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "maracanazo",
+      "uruguay",
+      "world-cup",
+      "1950",
+      "brazil"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1950년 7월 16일, 구름 조금 낀 리우의 겨울 하늘 아래 마라카낭에 20만 관중이 모여들었다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-amazon-first-sale-1995",
+    "slug": "amazon-first-sale-1995",
+    "mmdd": "07-16",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 7월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아마존닷컴 첫 판매 — 온라인 서점의 시작",
+    "one_liner": "1995년 7월 16일, 아마존닷컴 웹사이트가 문을 열고 첫 책을 팔기 시작했다.",
+    "location": {
+      "name": "미국 워싱턴주 시애틀",
+      "country": "미국",
+      "lat": 47.6062,
+      "lng": -122.3321
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 20.4,
+      "temp_min_c": 12.4,
+      "temp_max_c": 26.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.6062&longitude=-122.3321&start_date=1995-07-16&end_date=1995-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 7월 16일, 제프 베이조스가 미국 시애틀에서 아마존닷컴 웹사이트를 열고 첫 책을 팔기 시작했다. 온라인 서점으로 출발한 아마존의 시작이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 시애틀 격자는 맑음(WMO 0)에 최저 12.4°C·최고 26.7°C(일평균 20.4°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "온라인 소매와 전자상거래 시대를 연 세계적 기업의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 아마존 (기업) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A7%88%EC%A1%B4_%28%EA%B8%B0%EC%97%85%29"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "amazon",
+      "1995",
+      "e-commerce",
+      "seattle",
+      "jeff-bezos"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1995년 7월 16일, 맑고 따뜻한 시애틀의 여름날 아마존닷컴이 첫 주문을 받았다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

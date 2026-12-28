@@ -276,5 +276,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1939년 9월 1일, 폴란드 그단스크 베스테르플라테의 하늘은 20CRv3 재분석 최저 17.1°C·최고 21.4°C의 비 내리는 날씨였다. 그 하늘 아래 '독일의 폴란드 침공'의 장면이 남았다."
+  },
+  {
+    "id": "kr-bundang-line-opening-1994",
+    "slug": "bundang-line-opening-1994",
+    "mmdd": "09-01",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 9월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "분당선 개통 — 수서~오리",
+    "one_liner": "1994년 9월 1일, 서울 남쪽 새 도시로 기차가 달리기 시작한 날.",
+    "location": {
+      "name": "서울 수서역 (분당선 개통)",
+      "country": "대한민국",
+      "lat": 37.4872,
+      "lng": 127.103
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.5,
+      "temp_min_c": 22.7,
+      "temp_max_c": 29.0,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 9.6,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4872&longitude=127.1030&start_date=1994-09-01&end_date=1994-09-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 9월 1일, 서울 수서역에서 성남 오리역까지 분당선이 개통했다. 서울 남쪽의 신도시 분당과 서울을 잇는 전철이 열린 날이었다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 수서역 (분당선 개통) 격자는 이슬비(WMO 51)에 최저 22.7°C·최고 29.0°C(일평균 25.5°C)였고, 강수량 0.5mm, 최대 풍속 9.6km/h였습니다.",
+      "significance": "분당 신도시와 서울을 연결하며 1기 신도시의 대중교통 시대를 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 수인분당선 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9D%B8%EB%B6%84%EB%8B%B9%EC%84%A0"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "bundang-line",
+      "1994",
+      "seoul",
+      "seongnam",
+      "rail"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1994년 9월 1일, 0.5mm의 가랑비가 내리는 늦여름에 수서~오리 분당선 첫 전동차가 출발했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

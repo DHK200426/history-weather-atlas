@@ -139,5 +139,73 @@
       "verified": true
     },
     "whyThisDaySky": "1944년 6월 20일, 페네뮌데의 하늘을 넘어선 로켓이 처음으로 우주에 닿았다."
+  },
+  {
+    "id": "world-jaws-release-1975",
+    "slug": "jaws-release-1975",
+    "mmdd": "06-20",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 6월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《죠스》 개봉 — 여름 블록버스터의 탄생",
+    "one_liner": "1975년 6월 20일, 여름에 개봉한 상어 영화 — 할리우드 '여름 블록버스터'의 원조.",
+    "location": {
+      "name": "미국 뉴욕 (《죠스》 개봉)",
+      "country": "미국",
+      "lat": 40.758,
+      "lng": -73.9855
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.9,
+      "temp_min_c": 16.0,
+      "temp_max_c": 26.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.9,
+      "station_distance_km": 6.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7580&longitude=-73.9855&start_date=1975-06-20&end_date=1975-06-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 6월 20일, 스티븐 스필버그 감독의 영화 죠스가 미국에서 개봉했다. 여름에 개봉한 이 상어 영화는 할리우드 여름 블록버스터의 원조가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 (《죠스》 개봉) 격자는 흐림(WMO 3)에 최저 16.0°C·최고 26.4°C(일평균 21.9°C)였고, 강수량 0.0mm, 최대 풍속 21.9km/h였습니다.",
+      "significance": "대형 마케팅과 여름 개봉으로 흥행을 이끄는 블록버스터 모델을 만든 작품이다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 죠스 (영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A3%A0%EC%8A%A4_%28%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "jaws",
+      "spielberg",
+      "1975",
+      "blockbuster",
+      "cinema"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1975년 6월 20일, 흐린 뉴욕의 초여름 첫날 죠스가 개봉해 여름 블록버스터의 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

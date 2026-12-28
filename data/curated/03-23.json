@@ -219,5 +219,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1933년 3월 23일, 독일 베를린 크롤 오페라의 하늘은 20CRv3 재분석 최저 -3.3°C·최고 6.0°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '전권위임법 통과'의 장면이 남았다."
+  },
+  {
+    "id": "kr-arex-opening-2007",
+    "slug": "arex-opening-2007",
+    "mmdd": "03-23",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 3월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "공항철도 개통 — 인천공항~김포공항",
+    "one_liner": "2007년 3월 23일, 공항 가는 새 철길이 열린 날 (서울역 연장은 2010년).",
+    "location": {
+      "name": "서울 김포공항역 (공항철도)",
+      "country": "대한민국",
+      "lat": 37.562,
+      "lng": 126.8015
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 8.3,
+      "temp_min_c": 2.5,
+      "temp_max_c": 14.3,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5620&longitude=126.8015&start_date=2007-03-23&end_date=2007-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 3월 23일, 인천국제공항과 김포공항을 잇는 공항철도가 개통했다. 서울역 연장은 2010년에 이뤄졌다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 김포공항역 (공항철도) 격자는 이슬비(WMO 51)에 최저 2.5°C·최고 14.3°C(일평균 8.3°C)였고, 강수량 0.9mm, 최대 풍속 9.7km/h였습니다.",
+      "significance": "공항과 도심을 잇는 철도 교통이 생기며 인천공항 접근성이 크게 좋아졌다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 공항철도 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%ED%95%AD%EC%B2%A0%EB%8F%84"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "arex",
+      "airport-railroad",
+      "2007",
+      "incheon-airport",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2007년 3월 23일, 0.9mm의 봄비가 내리는 날 인천공항과 김포공항을 잇는 첫 전동차가 출발했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-seo-taiji-and-boys-1st-1992",
+    "slug": "seo-taiji-and-boys-1st-1992",
+    "mmdd": "03-23",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 3월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서태지와 아이들 1집 발매 — '난 알아요'",
+    "one_liner": "1992년 3월 23일, 서태지와 아이들의 데뷔 앨범이 나온 날 — K-pop의 문이 열렸다.",
+    "location": {
+      "name": "서울 (서태지와 아이들 1집 발매)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 5.9,
+      "temp_min_c": 2.7,
+      "temp_max_c": 8.1,
+      "precip_mm": 7.8,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1992-03-23&end_date=1992-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 3월 23일, 서태지와 아이들이 1집 서태지와 아이들을 발매하며 데뷔했다. 수록곡 난 알아요가 큰 인기를 끌며 한국 대중음악의 흐름을 바꿨다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 (서태지와 아이들 1집 발매) 격자는 이슬비(WMO 53)에 최저 2.7°C·최고 8.1°C(일평균 5.9°C)였고, 강수량 7.8mm, 최대 풍속 11.5km/h였습니다.",
+      "significance": "랩과 댄스가 결합된 새로운 음악으로 1990년대 한국 대중문화의 전환점을 만들었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서태지와 아이들 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%ED%83%9C%EC%A7%80%EC%99%80_%EC%95%84%EC%9D%B4%EB%93%A4"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "seo-taiji",
+      "k-pop",
+      "1992",
+      "debut",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1992년 3월 23일, 7.8mm의 봄비가 내리는 서울에서 서태지와 아이들의 1집이 세상에 나왔다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

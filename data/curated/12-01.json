@@ -288,5 +288,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1955년 12월 1일, 미국 앨라배마 몽고메리의 하늘은 ERA5 재분석 최저 -0.1°C·최고 10.7°C의 이슬비 날씨였다. 그 하늘 아래 '로자 파크스 버스 승차 거부'의 장면이 남았다."
+  },
+  {
+    "id": "kr-kbs-color-tv-1980",
+    "slug": "kbs-color-tv-1980",
+    "mmdd": "12-01",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 12월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "KBS 컬러TV 방송 개시",
+    "one_liner": "1980년 12월 1일, KBS 1TV가 컬러 방송을 시작 — TV가 드디어 색을 입은 날.",
+    "location": {
+      "name": "서울 여의도 KBS",
+      "country": "대한민국",
+      "lat": 37.525,
+      "lng": 126.918
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.2,
+      "temp_min_c": -0.1,
+      "temp_max_c": 10.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.5,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5250&longitude=126.9180&start_date=1980-12-01&end_date=1980-12-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 12월 1일, KBS 1TV가 컬러 방송을 시작했다. 한국 방송이 흑백에서 컬러로 넘어간 첫날이었다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 여의도 KBS 격자는 흐림(WMO 3)에 최저 -0.1°C·최고 10.4°C(일평균 5.2°C)였고, 강수량 0.0mm, 최대 풍속 10.5km/h였습니다.",
+      "significance": "컬러TV 방송 개시로 방송 산업과 가전 시장, 시민의 일상 문화가 크게 바뀌기 시작했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 컬러 텔레비전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BB%AC%EB%9F%AC_%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kbs",
+      "color-tv",
+      "broadcast",
+      "1980",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1980년 12월 1일, 기온이 영하로 내려간 찬 겨울 아침에 서울의 TV 화면이 처음 색을 입었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -150,5 +150,141 @@
       "verified": true
     },
     "whyThisDaySky": "1900년 2월 16일, 보르크그레빙크 일행이 로스 빙붕 위에 처음으로 올라가 남위 78°50′까지 걸어갔다."
+  },
+  {
+    "id": "kr-yun-sung-bin-skeleton-2018",
+    "slug": "yun-sung-bin-skeleton-2018",
+    "mmdd": "02-16",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 2월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "윤성빈, 평창 올림픽 스켈레톤 금메달",
+    "one_liner": "2018년 2월 16일, 평창 슬라이딩 센터에서 1·2차 합계 1위 — 한국 첫 썰매 종목 금메달.",
+    "location": {
+      "name": "평창 알펜시아 슬라이딩 센터",
+      "country": "대한민국",
+      "lat": 37.6486,
+      "lng": 128.68
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -4.4,
+      "temp_min_c": -7.0,
+      "temp_max_c": 0.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.7,
+      "station_distance_km": 1.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6486&longitude=128.6800&start_date=2018-02-16&end_date=2018-02-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 2월 16일, 평창 알펜시아 슬라이딩 센터에서 열린 스켈레톤 남자 경기에서 윤성빈이 1·2차 시기 합계 3분 20초 55로 금메달을 차지했다. 한국 썰매 종목 사상 첫 올림픽 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 평창 알펜시아 슬라이딩 센터 격자는 흐림(WMO 3)에 최저 -7.0°C·최고 0.4°C(일평균 -4.4°C)였고, 강수량 0.0mm, 최대 풍속 28.7km/h였습니다.",
+      "significance": "한국 썰매 종목 첫 올림픽 금메달로, 아이언맨 윤성빈의 별명을 세계에 알렸다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 윤성빈 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%EC%84%B1%EB%B9%88"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "yun-sung-bin",
+      "skeleton",
+      "pyeongchang-2018",
+      "gold-medal",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2018년 2월 16일, 영하 7도의 강추위와 28.7km/h 바람이 몰아친 평창 트랙에서 윤성빈이 가장 빠르게 미끄러졌다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-jodk-first-broadcast-1927",
+    "slug": "jodk-first-broadcast-1927",
+    "mmdd": "02-16",
+    "year": 1927,
+    "solar_year": 1927,
+    "display_date": "1927년 2월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "경성방송국 JODK 첫 라디오 방송",
+    "one_liner": "1927년 2월 16일, 오후 1시 정각 JODK 콜사인과 함께 첫 전파 — 한국 라디오 방송의 시작.",
+    "location": {
+      "name": "서울 정동 경성방송국",
+      "country": "대한민국",
+      "lat": 37.5658,
+      "lng": 126.975
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "쌀쌀함",
+      "wmo_code": null,
+      "temp_c": -0.1,
+      "temp_min_c": -2.8,
+      "temp_max_c": 2.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1927_TMIN_2m.nc?var=tmin&latitude=37.5658&longitude=126.9750&time_start=1927-02-16T00:00:00Z&time_end=1927-02-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1927년 2월 16일, 서울 정동의 경성방송국 JODK가 첫 라디오 방송을 시작했다. 한국 라디오 방송의 출발이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 정동 경성방송국 격자는 최저 -2.8°C·최고 2.5°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다.",
+      "significance": "한국 최초의 공중파 라디오 방송 개국으로, 전파를 통한 대중 매체 시대를 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 경성방송국 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%84%B1%EB%B0%A9%EC%86%A1%EA%B5%AD"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "jodk",
+      "radio",
+      "1927",
+      "gyeongseong",
+      "broadcast"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1927년 2월 16일, 영하 2.8도까지 내려간 쌀쌀한 겨울날 서울 정동에서 JODK의 첫 전파가 나갔다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 13:00"
   }
 ]

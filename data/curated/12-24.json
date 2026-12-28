@@ -361,5 +361,73 @@
     "time_of_day": "morning",
     "local_time_label": "오전 10:39 (CST)",
     "whyThisDaySky": "달 궤도에서 '지구돋이'를 포착한 날, 휴스턴 관제실 위로는 구름이 걷힌 겨울 하늘이 드러났다."
+  },
+  {
+    "id": "kr-silmido-release-2003",
+    "slug": "silmido-release-2003",
+    "mmdd": "12-24",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 12월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《실미도》 개봉 — 한국 영화 첫 천만",
+    "one_liner": "2003년 12월 24일, 한국 영화 최초로 관객 1,000만을 돌파하게 한 작품의 개봉.",
+    "location": {
+      "name": "서울 (《실미도》 개봉)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 3.2,
+      "temp_min_c": -1.7,
+      "temp_max_c": 8.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.1,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2003-12-24&end_date=2003-12-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 12월 24일, 강우석 감독의 영화 실미도가 개봉했다. 실미도는 한국 영화 최초로 관객 1,000만 명을 돌파했다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 (《실미도》 개봉) 격자는 구름 조금(WMO 2)에 최저 -1.7°C·최고 8.0°C(일평균 3.2°C)였고, 강수량 0.0mm, 최대 풍속 10.1km/h였습니다.",
+      "significance": "한국 영화 첫 천만 관객 돌파작으로, 한국 영화 산업의 대중적 성장을 이끌었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 실미도 (영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A4%EB%AF%B8%EB%8F%84_%28%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "silmido",
+      "korean-film",
+      "2003",
+      "box-office",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2003년 12월 24일, 맑고 추운 크리스마스이브 서울의 극장가에 실미도가 걸렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

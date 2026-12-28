@@ -216,5 +216,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1955년 5월 14일, 폴란드 바르샤바의 하늘은 ERA5 재분석 최저 9.0°C·최고 22.1°C의 이슬비 날씨였다. 그 하늘 아래 '바르샤바 조약'의 장면이 남았다."
+  },
+  {
+    "id": "world-paris-olympics-1900",
+    "slug": "paris-olympics-1900",
+    "mmdd": "05-14",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 5월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1900 파리 올림픽 개최 — 여성 선수 첫 참가",
+    "one_liner": "1900년 5월 14일, 개폐회식 없이 5월 14일 첫 경기 — 여성 선수 22명이 처음 올림픽 무대에.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.7,
+      "temp_min_c": 5.8,
+      "temp_max_c": 9.5,
+      "precip_mm": 8.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1900-05-14T00:00:00Z&time_end=1900-05-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 5월 14일, 프랑스 파리에서 제2회 하계 올림픽이 개막했다. 5월 14일부터 10월 28일까지 이어진 이 대회에는 여성 선수 22명이 처음 참가했다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 격자는 최저 5.8°C·최고 9.5°C, 강수량 8.3mm의 비 날씨로 재분석됩니다.",
+      "significance": "여성 선수의 첫 올림픽 참가와 만국박람회 부대 행사로 치러진 초기 올림픽의 모습을 보여주는 대회였다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1900년 하계 올림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1900%EB%85%84_%ED%95%98%EA%B3%84_%EC%98%AC%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "paris-olympics",
+      "1900",
+      "olympics",
+      "women",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1900년 5월 14일, 8.3mm의 봄비가 내리는 파리에서 여성 선수가 처음 올림픽 무대에 섰다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

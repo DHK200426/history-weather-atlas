@@ -74,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "2017년 9월 10일, 허리케인 어마가 플로리다키스의 하늘과 바다를 뒤흔들며 상륙했다."
+  },
+  {
+    "id": "world-abebe-bikila-rome-1960",
+    "slug": "abebe-bikila-rome-1960",
+    "mmdd": "09-10",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 9월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아베베 비킬라, 맨발로 로마 마라톤 금메달",
+    "one_liner": "1960년 9월 10일, 로마의 밤거리를 맨발로 42.195km — 2시간 15분 16초 세계신기록.",
+    "location": {
+      "name": "이탈리아 로마 (아치 오브 콘스탄티누스 결승선)",
+      "country": "이탈리아",
+      "lat": 41.8896,
+      "lng": 12.49
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 18.8,
+      "temp_min_c": 14.0,
+      "temp_max_c": 24.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.9,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.8896&longitude=12.4900&start_date=1960-09-10&end_date=1960-09-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 9월 10일, 로마 올림픽 마라톤에서 에티오피아의 아베베 비킬라가 맨발로 2시간 15분 16초의 세계신기록으로 금메달을 땄다. 흑인 아프리카 선수의 첫 올림픽 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 로마 (아치 오브 콘스탄티누스 결승선) 격자는 맑음(WMO 0)에 최저 14.0°C·최고 24.2°C(일평균 18.8°C)였고, 강수량 0.0mm, 최대 풍속 13.9km/h였습니다.",
+      "significance": "맨발의 세계신기록으로 아프리카 선수의 올림픽 마라톤 우승 시대를 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 아베베 비킬라 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%B2%A0%EB%B2%A0_%EB%B9%84%ED%82%AC%EB%9D%BC"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "abebe-bikila",
+      "marathon",
+      "rome-1960",
+      "gold-medal",
+      "ethiopia"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1960년 9월 10일, 맑은 로마의 초가을 밤거리를 맨발의 아베베가 세계신기록으로 달렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -285,5 +285,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2015년 12월 21일, 미국 플로리다 케이프커내버럴 LZ-1의 하늘은 ERA5 재분석 최저 21.7°C·최고 23.8°C의 이슬비 날씨였다. 그 하늘 아래 '팰컨 9 궤도 로켓 첫 회수'의 장면이 남았다."
+  },
+  {
+    "id": "kr-gyeongin-expressway-1968",
+    "slug": "gyeongin-expressway-1968",
+    "mmdd": "12-21",
+    "year": 1968,
+    "solar_year": 1968,
+    "display_date": "1968년 12월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "경인고속도로 개통 — 한국 첫 고속도로",
+    "one_liner": "1968년 12월 21일, 서울~인천(가좌) 구간 개통 — 한국 첫 고속도로.",
+    "location": {
+      "name": "서울·인천 (경인고속도로)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -4.1,
+      "temp_min_c": -6.6,
+      "temp_max_c": -0.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1968-12-21&end_date=1968-12-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1968년 12월 21일, 서울과 인천을 잇는 경인고속도로가 개통했다. 한국 최초의 고속도로로, 서울~인천(가좌) 구간이 먼저 열렸다.",
+      "weather_context": "ERA5 재분석에서 이날 서울·인천 (경인고속도로) 격자는 흐림(WMO 3)에 최저 -6.6°C·최고 -0.7°C(일평균 -4.1°C)였고, 강수량 0.0mm, 최대 풍속 17.9km/h였습니다.",
+      "significance": "한국 첫 고속도로로, 고속도로 시대와 수도권 경제권의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 경인고속도로 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%9D%B8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "gyeongin-expressway",
+      "highway",
+      "1968",
+      "infrastructure",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1968년 12월 21일, 영하 6.6도까지 내려간 한겨울 강바람 속에서 경인고속도로가 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

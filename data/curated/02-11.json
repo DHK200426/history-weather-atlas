@@ -345,5 +345,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2011년 2월 11일, 이집트 카이로 타흐리르 광장의 하늘은 ERA5 재분석 최저 10.0°C·최고 20.0°C의 흐림 날씨였다. 그 하늘 아래 '무바라크 정권 붕괴'의 장면이 남았다."
+  },
+  {
+    "id": "kr-lee-sang-hwa-500m-2014",
+    "slug": "lee-sang-hwa-500m-2014",
+    "mmdd": "02-11",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 2월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "이상화, 소치 올림픽 스피드스케이팅 500m 금메달",
+    "one_liner": "2014년 2월 11일, 올림픽 신기록으로 500m 2연속 금메달.",
+    "location": {
+      "name": "러시아 소치 아들러 아레나",
+      "country": "러시아",
+      "lat": 43.409,
+      "lng": 39.945
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 8.3,
+      "temp_min_c": 5.3,
+      "temp_max_c": 11.0,
+      "precip_mm": 2.2,
+      "wind_kmh_max": 8.5,
+      "station_distance_km": 9.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.4090&longitude=39.9450&start_date=2014-02-11&end_date=2014-02-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 2월 11일, 러시아 소치 올림픽 스피드스케이팅 여자 500m에서 이상화가 1·2차 레이스 합계 74초 70의 올림픽 신기록으로 금메달을 땄다. 2010년 밴쿠버에 이은 2연속 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 러시아 소치 아들러 아레나 격자는 이슬비(WMO 53)에 최저 5.3°C·최고 11.0°C(일평균 8.3°C)였고, 강수량 2.2mm, 최대 풍속 8.5km/h였습니다.",
+      "significance": "올림픽 신기록과 2연패로 아시아 최초의 스피드스케이팅 500m 연속 금메달리스트가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 이상화 (스피드스케이팅 선수) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%83%81%ED%99%94_%28%EC%8A%A4%ED%94%BC%EB%93%9C%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%8C%85_%EC%84%A0%EC%88%98%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "lee-sang-hwa",
+      "speed-skating",
+      "sochi-2014",
+      "gold-medal",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2014년 2월 11일, 가랑비가 내리는 소치의 빙판에서 이상화가 올림픽 신기록으로 2연패를 달성했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

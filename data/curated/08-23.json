@@ -226,5 +226,73 @@
       "verified": true
     },
     "whyThisDaySky": "1991년 8월 23일, 예레반의 하늘 아래에서 아르메니아가 소련으로부터 독립을 선언했다."
+  },
+  {
+    "id": "kr-ryu-seung-min-table-tennis-2004",
+    "slug": "ryu-seung-min-table-tennis-2004",
+    "mmdd": "08-23",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 8월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "유승민, 아테네 올림픽 탁구 남자 단식 금메달",
+    "one_liner": "2004년 8월 23일, 결승에서 왕하오를 4-2로 — 한국 탁구 16년 만의 금메달.",
+    "location": {
+      "name": "그리스 아테네 갈라치 올림픽체육관",
+      "country": "그리스",
+      "lat": 38.0154,
+      "lng": 23.7589
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.9,
+      "temp_min_c": 22.3,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 22.3,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.0154&longitude=23.7589&start_date=2004-08-23&end_date=2004-08-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 8월 23일, 아테네 올림픽 탁구 남자 단식 결승에서 유승민이 중국의 왕하오를 4-2로 꺾고 금메달을 땄다. 1988년 서울 올림픽 유남규 이후 16년 만의 한국 탁구 남자 단식 올림픽 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 그리스 아테네 갈라치 올림픽체육관 격자는 맑음(WMO 0)에 최저 22.3°C·최고 29.7°C(일평균 25.9°C)였고, 강수량 0.0mm, 최대 풍속 22.3km/h였습니다.",
+      "significance": "중국 탁구의 벽을 넘어선 금메달로, 한국 탁구가 다시 정상권에 올랐음을 보여줬다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 유승민 (1982년) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%8A%B9%EB%AF%BC_%281982%EB%85%84%29"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "ryu-seung-min",
+      "table-tennis",
+      "athens-2004",
+      "gold-medal",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2004년 8월 23일, 맑고 뜨거운 아테네의 하늘 아래에서 유승민이 탁구 남자 단식 정상에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

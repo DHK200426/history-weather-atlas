@@ -277,5 +277,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1989년 8월 25일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)의 하늘은 ERA5 재분석 최저 14.4°C·최고 26.4°C의 구름 조금 날씨였다. 그 하늘 아래 '보이저 2호 해왕성 통과'의 장면이 남았다."
+  },
+  {
+    "id": "world-wizard-of-oz-1939",
+    "slug": "wizard-of-oz-1939",
+    "mmdd": "08-25",
+    "year": 1939,
+    "solar_year": 1939,
+    "display_date": "1939년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《오즈의 마법사》 개봉",
+    "one_liner": "1939년 8월 25일, 미국 전역 개봉 — 도로시와 토토, 노란 벽돌길이 처음 열린 날.",
+    "location": {
+      "name": "미국 로스앤젤레스 그라우먼스 차이니즈 극장",
+      "country": "미국",
+      "lat": 34.102,
+      "lng": -118.3409
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "hot",
+      "label": "더위",
+      "wmo_code": null,
+      "temp_c": 27.1,
+      "temp_min_c": 17.9,
+      "temp_max_c": 36.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=34.1020&longitude=241.6591&time_start=1939-08-25T00:00:00Z&time_end=1939-08-25T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1939년 8월 25일, 미국 전역에서 오즈의 마법사가 개봉했다. 주디 갈런드가 연기한 도로시와 노란 벽돌길, 무지개 너머의 세계가 관객을 찾아갔다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 로스앤젤레스 그라우먼스 차이니즈 극장 격자는 최저 17.9°C·최고 36.2°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다.",
+      "significance": "미국 영화사와 대중문화의 고전으로, 컬러 영화의 아름다움을 대중에게 보여준 작품이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 오즈의 마법사 (1939년 영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%A6%88%EC%9D%98_%EB%A7%88%EB%B2%95%EC%82%AC_%281939%EB%85%84_%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "wizard-of-oz",
+      "1939",
+      "judy-garland",
+      "hollywood",
+      "classic-film"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1939년 8월 25일, 최고 36.2도까지 오른 늦여름 로스앤젤레스에서 노란 벽돌길이 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

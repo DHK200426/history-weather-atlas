@@ -144,5 +144,73 @@
     },
     "whyThisDaySky": "2013년 11월 21일 밤, 키이우 독립광장의 차가운 하늘 아래에서 시민들이 모여들기 시작했다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-study-in-scarlet-1887",
+    "slug": "study-in-scarlet-1887",
+    "mmdd": "11-21",
+    "year": 1887,
+    "solar_year": 1887,
+    "display_date": "1887년 11월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《주홍색 연구》 — 셜록 홈즈 첫 등장",
+    "one_liner": "1887년 11월 21일, 《비튼의 크리스마스 연감》에 실린 첫 셜록 홈즈 이야기.",
+    "location": {
+      "name": "영국 런던 (워드 럭 출판사)",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 3.6,
+      "temp_min_c": 1.2,
+      "temp_max_c": 6.0,
+      "precip_mm": 2.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1887_TMIN_2m.nc?var=tmin&latitude=51.5074&longitude=0.0000&time_start=1887-11-21T00:00:00Z&time_end=1887-11-21T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1887년 11월 21일, 영국 런던의 비튼의 크리스마스 연감에 아서 코난 도일의 주홍색 연구가 실렸다. 셜록 홈즈가 세상에 처음 등장한 날이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 (워드 럭 출판사) 격자는 최저 1.2°C·최고 6.0°C, 강수량 2.1mm의 비 날씨로 재분석됩니다.",
+      "significance": "추리 소설의 전설 셜록 홈즈가 탄생한 작품으로, 이후 100년 넘게 사랑받는 캐릭터가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 주홍색 연구 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A3%BC%ED%99%8D%EC%83%89_%EC%97%B0%EA%B5%AC"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "sherlock-holmes",
+      "arthur-conan-doyle",
+      "1887",
+      "london",
+      "mystery"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1887년 11월 21일, 2.1mm의 비가 내리는 가을 런던에서 셜록 홈즈가 첫 수수께끼를 풀기 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

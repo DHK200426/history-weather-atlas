@@ -74,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "1991년 9월 19일, 알프스 빙하가 5천 년 동안 감춰 두었던 사람을 드러냈다."
+  },
+  {
+    "id": "world-smiley-first-use-1982",
+    "slug": "smiley-first-use-1982",
+    "mmdd": "09-19",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 9월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스마일리 ':-)' 첫 사용",
+    "one_liner": "1982년 9월 19일, 카네기멜런대 전자게시판 — 스콧 팰먼이 ':-)'를 처음 쓴 날.",
+    "location": {
+      "name": "미국 펜실베이니아주 피츠버그 카네기멜런대",
+      "country": "미국",
+      "lat": 40.4433,
+      "lng": -79.9436
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.8,
+      "temp_min_c": 9.0,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4433&longitude=-79.9436&start_date=1982-09-19&end_date=1982-09-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 9월 19일, 미국 피츠버그 카네기멜런대의 전자게시판에 스콧 팰먼이 :-)를 처음 사용했다. 글자로 표정을 나타내는 이모티콘 문화의 시작이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아주 피츠버그 카네기멜런대 격자는 흐림(WMO 3)에 최저 9.0°C·최고 20.5°C(일평균 14.8°C)였고, 강수량 0.0mm, 최대 풍속 7.9km/h였습니다.",
+      "significance": "인터넷 이모티콘의 시초로, 온라인 의사소통 문화에 큰 영향을 줬다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 스마일리 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EB%A7%88%EC%9D%BC%EB%A6%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "smiley",
+      "emoticon",
+      "1982",
+      "cmu",
+      "internet"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1982년 9월 19일, 흐린 피츠버그의 가을날 전자게시판에 웃는 얼굴 :-)가 처음 등장했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

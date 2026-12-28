@@ -132,5 +132,73 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1519년 8월 10일, 세비야의 여름 하늘 아래에서 다섯 척의 배가 세계 일주 항해에 올랐다."
+  },
+  {
+    "id": "kr-park-tae-hwan-400m-2008",
+    "slug": "park-tae-hwan-400m-2008",
+    "mmdd": "08-10",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 8월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "박태환, 베이징 올림픽 400m 자유형 금메달",
+    "one_liner": "2008년 8월 10일, 워터큐브에서 3분 41초 86 — 아시아 최초의 수영 400m 자유형 금메달.",
+    "location": {
+      "name": "중국 베이징 국가수영센터 (워터큐브)",
+      "country": "중국",
+      "lat": 39.9928,
+      "lng": 116.3894
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 26.7,
+      "temp_min_c": 24.4,
+      "temp_max_c": 29.9,
+      "precip_mm": 4.2,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9928&longitude=116.3894&start_date=2008-08-10&end_date=2008-08-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 8월 10일, 베이징 올림픽 남자 자유형 400m 결승에서 박태환이 3분 41초 86으로 우승하며 금메달을 차지했다. 아시아 선수 최초의 올림픽 수영 400m 자유형 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 국가수영센터 (워터큐브) 격자는 이슬비(WMO 55)에 최저 24.4°C·최고 29.9°C(일평균 26.7°C)였고, 강수량 4.2mm, 최대 풍속 10.7km/h였습니다.",
+      "significance": "아시아 최초의 올림픽 남자 자유형 400m 금메달로, 한국 수영의 새 역사를 썼다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 박태환 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%ED%83%9C%ED%99%98"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "park-tae-hwan",
+      "swimming",
+      "beijing-2008",
+      "gold-medal",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 8월 10일, 이슬비가 내리는 베이징 워터큐브에서 박태환이 결승 레인을 가장 먼저 터치했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

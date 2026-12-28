@@ -141,5 +141,141 @@
     "whyThisDaySky": "1940년 9월 7일 해질녘, 런던의 어두운 하늘을 독일 폭격기 무리가 갈랐다.",
     "time_of_day": "dusk",
     "local_time_label": "오후 5시 무렵"
+  },
+  {
+    "id": "kr-hot-debut-1996",
+    "slug": "hot-debut-1996",
+    "mmdd": "09-07",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 9월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "H.O.T. 데뷔 — 1집 《전사의 후예》",
+    "one_liner": "1996년 9월 7일, 1집 《전사의 후예》 데뷔 무대 — 1990년대 아이돌 시대의 서막.",
+    "location": {
+      "name": "서울 (H.O.T. 데뷔)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.6,
+      "temp_min_c": 16.0,
+      "temp_max_c": 26.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1996-09-07&end_date=1996-09-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 9월 7일, H.O.T.가 1집 전사의 후예로 데뷔해 TV 무대에 올랐다. 1990년대 아이돌 그룹 시대의 서막을 연 무대였다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 (H.O.T. 데뷔) 격자는 흐림(WMO 3)에 최저 16.0°C·최고 26.9°C(일평균 21.6°C)였고, 강수량 0.0mm, 최대 풍속 9.4km/h였습니다.",
+      "significance": "10대 아이돌 그룹의 등장으로 한국 대중음악의 기획·팬덤 문화가 본격화됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — H.O.T. (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/H.O.T."
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "hot",
+      "k-pop",
+      "1996",
+      "debut",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 9월 7일, 흐린 초가을 서울의 방송 무대에서 H.O.T.가 첫 무대를 펼쳤다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-farnsworth-electronic-tv-1927",
+    "slug": "farnsworth-electronic-tv-1927",
+    "mmdd": "09-07",
+    "year": 1927,
+    "solar_year": 1927,
+    "display_date": "1927년 9월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "판스워스, 전자식 TV 첫 성공",
+    "one_liner": "1927년 9월 7일, 이미지 디섹터가 첫 직선 영상을 옮긴 날.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코",
+      "country": "미국",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.9,
+      "temp_min_c": 12.4,
+      "temp_max_c": 21.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1927_TMIN_2m.nc?var=tmin&latitude=37.7749&longitude=237.5806&time_start=1927-09-07T00:00:00Z&time_end=1927-09-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1927년 9월 7일, 미국 샌프란시스코에서 필로 판스워스가 전자식 텔레비전으로 첫 직선 영상을 전송하는 데 성공했다. 이미지 디섹터 카메라가 처음으로 영상을 옮긴 날이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 최저 12.4°C·최고 21.4°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다.",
+      "significance": "전자식 텔레비전 기술의 출발점으로, 오늘날 TV 방송의 기초가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 필로 판스워스 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%84%EB%A1%9C_%ED%8C%90%EC%8A%A4%EC%9B%8C%EC%8A%A4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "philo-farnsworth",
+      "television",
+      "1927",
+      "invention",
+      "san-francisco"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1927년 9월 7일, 구름 조금 낀 샌프란시스코의 초가을에 첫 전자식 텔레비전 영상이 전해졌다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

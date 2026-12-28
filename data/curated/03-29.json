@@ -150,5 +150,73 @@
       "verified": true
     },
     "whyThisDaySky": "1974년 3월 29일, 마리너 10호가 수성의 하늘 가까이를 스치며 태양에 가장 가까운 행성을 처음 보여줬다."
+  },
+  {
+    "id": "kr-incheon-airport-opening-2001",
+    "slug": "incheon-airport-opening-2001",
+    "mmdd": "03-29",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 3월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "인천국제공항 개항",
+    "one_liner": "2001년 3월 29일, 김포의 국제선 노선을 한꺼번에 넘겨받은 날.",
+    "location": {
+      "name": "인천국제공항 (영종도)",
+      "country": "대한민국",
+      "lat": 37.4602,
+      "lng": 126.4407
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 3.4,
+      "temp_min_c": 1.1,
+      "temp_max_c": 5.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 25.4,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4602&longitude=126.4407&start_date=2001-03-29&end_date=2001-03-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 3월 29일, 인천 영종도에 인천국제공항이 문을 열었다. 김포공항의 국제선 노선을 넘겨받아 한국의 관문 공항으로 출발했다.",
+      "weather_context": "ERA5 재분석에서 이날 인천국제공항 (영종도) 격자는 흐림(WMO 3)에 최저 1.1°C·최고 5.3°C(일평균 3.4°C)였고, 강수량 0.0mm, 최대 풍속 25.4km/h였습니다.",
+      "significance": "동북아 허브 공항을 목표로 한 새 국제공항 개항으로, 한국 항공 운송의 중심이 영종도로 옮겨졌다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 인천국제공항 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "incheon-airport",
+      "2001",
+      "aviation",
+      "yeongjongdo",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2001년 3월 29일, 찬 바람이 부는 흐린 봄날 영종도의 새 활주로에 첫 비행기가 내려앉았다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

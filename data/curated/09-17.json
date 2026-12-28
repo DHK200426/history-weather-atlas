@@ -361,5 +361,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1991년 9월 17일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 23.7°C·최고 32.7°C의 이슬비 날씨였다. 그 하늘 아래 '남북 유엔 동시 가입'의 장면이 남았다."
+  },
+  {
+    "id": "kr-squid-game-release-2021",
+    "slug": "squid-game-release-2021",
+    "mmdd": "09-17",
+    "year": 2021,
+    "solar_year": 2021,
+    "display_date": "2021년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《오징어 게임》 넷플릭스 공개",
+    "one_liner": "2021년 9월 17일, 넷플릭스 전 세계 공개 — '무궁화 꽃이 피었습니다'가 세계를 덮다.",
+    "location": {
+      "name": "서울 (《오징어 게임》 공개)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.8,
+      "temp_min_c": 18.8,
+      "temp_max_c": 25.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2021-09-17&end_date=2021-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2021년 9월 17일, 넷플릭스가 한국 드라마 오징어 게임을 전 세계에 공개했다. 이 드라마는 넷플릭스 역대 최고 시청 기록을 세우며 전 세계적 신드롬을 일으켰다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 (《오징어 게임》 공개) 격자는 흐림(WMO 3)에 최저 18.8°C·최고 25.5°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 21.7km/h였습니다.",
+      "significance": "한국 콘텐츠가 글로벌 스트리밍 시장의 주류로 자리 잡는 신호탄이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 오징어 게임 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%A7%95%EC%96%B4_%EA%B2%8C%EC%9E%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "squid-game",
+      "netflix",
+      "2021",
+      "k-drama",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2021년 9월 17일, 흐린 늦여름 서울에서 오징어 게임이 전 세계 스크린에 공개됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

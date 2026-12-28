@@ -210,5 +210,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1990년 10월 1일, 미국 메릴랜드 베데스다 NIH의 하늘은 ERA5 재분석 최저 12.1°C·최고 20.3°C의 흐림 날씨였다. 그 하늘 아래 '인간게놈프로젝트 출범'의 장면이 남았다."
+  },
+  {
+    "id": "kr-arirang-premiere-1926",
+    "slug": "arirang-premiere-1926",
+    "mmdd": "10-01",
+    "year": 1926,
+    "solar_year": 1926,
+    "display_date": "1926년 10월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "나운규 《아리랑》 개봉",
+    "one_liner": "1926년 10월 1일, 나운규의 무성영화 《아리랑》 — 단성사 개봉과 전국적 흥행.",
+    "location": {
+      "name": "서울 종로 단성사",
+      "country": "대한민국",
+      "lat": 37.5704,
+      "lng": 126.9908
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 13.3,
+      "temp_min_c": 9.4,
+      "temp_max_c": 17.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1926_TMIN_2m.nc?var=tmin&latitude=37.5704&longitude=126.9908&time_start=1926-10-01T00:00:00Z&time_end=1926-10-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1926년 10월 1일, 서울 종로 단성사에서 나운규의 무성영화 아리랑이 개봉했다. 아리랑은 전국적인 흥행을 기록하며 조선 영화의 대표작이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 종로 단성사 격자는 최저 9.4°C·최고 17.2°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다.",
+      "significance": "일제강점기 조선 영화의 상징이 된 작품으로, 민족적 정서를 스크린에 담아냈다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 아리랑 (1926년 영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A6%AC%EB%9E%91_%281926%EB%85%84_%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "arirang",
+      "na-un-gyu",
+      "silent-film",
+      "1926",
+      "korean-cinema"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1926년 10월 1일, 맑고 선선한 가을날 단성사 앞에 아리랑을 보려는 관객들이 몰렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

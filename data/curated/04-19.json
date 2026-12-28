@@ -196,5 +196,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2021년 4월 19일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (화성 비행 관제)의 하늘은 ERA5 재분석 최저 13.1°C·최고 30.3°C의 맑음 날씨였다. 그 하늘 아래 '인저뉴어티 화성 첫 비행'의 장면이 남았다."
+  },
+  {
+    "id": "kr-seo-yunbok-boston-marathon-1947",
+    "slug": "seo-yunbok-boston-marathon-1947",
+    "mmdd": "04-19",
+    "year": 1947,
+    "solar_year": 1947,
+    "display_date": "1947년 4월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서윤복, 보스턴 마라톤 우승 — 한국인 첫 우승",
+    "one_liner": "1947년 4월 19일, 광복 뒤 태극기를 달고 뛴 첫 세계대회 우승 — 2시간 25분 39초 세계신기록.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴 코플리 광장",
+      "country": "미국",
+      "lat": 42.3497,
+      "lng": -71.078
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 7.3,
+      "temp_min_c": 3.2,
+      "temp_max_c": 9.8,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 18.6,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3497&longitude=-71.0780&start_date=1947-04-19&end_date=1947-04-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1947년 4월 19일, 대한민국 마라톤 선수 서윤복이 제51회 보스턴 마라톤에서 2시간 25분 39초의 세계 신기록으로 우승했다. 동양인 최초의 보스턴 마라톤 우승이자 광복 뒤 태극기를 달고 거둔 첫 세계 대회 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 보스턴 코플리 광장 격자는 이슬비(WMO 51)에 최저 3.2°C·최고 9.8°C(일평균 7.3°C)였고, 강수량 0.2mm, 최대 풍속 18.6km/h였습니다.",
+      "significance": "식민지 경험을 딛고 일어선 한국 육상이 세계 무대에 이름을 올린 첫 우승으로, 이후 한국 마라톤의 자부심이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서윤복 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9C%A4%EB%B3%B5"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "boston-marathon",
+      "seo-yunbok",
+      "marathon",
+      "1947",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1947년 4월 19일, 봄비가 내리던 보스턴의 길 위에서 서윤복이 세계 신기록으로 가장 먼저 결승선을 통과했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-first-boston-marathon-1897",
+    "slug": "first-boston-marathon-1897",
+    "mmdd": "04-19",
+    "year": 1897,
+    "solar_year": 1897,
+    "display_date": "1897년 4월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 보스턴 마라톤",
+    "one_liner": "1897년 4월 19일, 매사추세츠의 봄 아침 — 세계에서 가장 오래된 연례 마라톤의 첫 출발.",
+    "location": {
+      "name": "미국 매사추세츠주 보스턴",
+      "country": "미국",
+      "lat": 42.3497,
+      "lng": -71.078
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.0,
+      "temp_min_c": 2.9,
+      "temp_max_c": 11.1,
+      "precip_mm": 1.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1897_TMIN_2m.nc?var=tmin&latitude=42.3497&longitude=288.9220&time_start=1897-04-19T00:00:00Z&time_end=1897-04-19T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1897년 4월 19일, 미국 매사추세츠주에서 제1회 보스턴 마라톤이 열렸다. 15명의 선수가 출전한 이 대회는 세계에서 가장 오래된 연례 마라톤 대회가 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠주 보스턴 격자는 최저 2.9°C·최고 11.1°C, 강수량 1.5mm의 비 날씨로 재분석됩니다.",
+      "significance": "세계에서 가장 오래된 연례 마라톤 대회의 시작으로, 오늘날까지 이어지는 마라톤 문화의 뿌리가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Boston Marathon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Boston_Marathon"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "boston-marathon",
+      "1897",
+      "marathon",
+      "usa",
+      "running"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1897년 4월 19일, 봄비가 내리는 보스턴 거리에서 세계에서 가장 오래된 마라톤의 첫 출발이 이뤄졌다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -153,5 +153,73 @@
     },
     "whyThisDaySky": "1980년 3월 27일, 북해의 10m 파도와 강풍 앞에서 거대한 시추선이 기울어 뒤집혔다. 123명이 숨졌다.",
     "time_of_day": "dusk"
+  },
+  {
+    "id": "kr-kbo-opening-game-1982",
+    "slug": "kbo-opening-game-1982",
+    "mmdd": "03-27",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 3월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "프로야구 개막전 — 동대문야구장의 첫 공",
+    "one_liner": "1982년 3월 27일, MBC 청룡 대 삼성 라이온즈 — 이종도의 끝내기 만루홈런으로 11-7 역전승.",
+    "location": {
+      "name": "서울 동대문야구장",
+      "country": "대한민국",
+      "lat": 37.5667,
+      "lng": 127.0064
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.2,
+      "temp_min_c": -1.1,
+      "temp_max_c": 11.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.4,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5667&longitude=127.0064&start_date=1982-03-27&end_date=1982-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 3월 27일, 서울 동대문야구장에서 MBC 청룡과 삼성 라이온즈의 경기로 한국 프로야구가 개막했다. 이날 이종도는 끝내기 만루홈런을 터뜨려 MBC의 11-7 역전승을 이끌었다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 동대문야구장 격자는 흐림(WMO 3)에 최저 -1.1°C·최고 11.2°C(일평균 5.2°C)였고, 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
+      "significance": "한국 프로야구 원년 개막전으로, 1982년 6개 구단 출범과 함께 야구가 국민 스포츠로 자리 잡는 문을 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1982년 한국프로야구 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1982%EB%85%84_%ED%95%9C%EA%B5%AD%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kbo",
+      "baseball",
+      "dongdaemun",
+      "1982",
+      "opening-day"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1982년 3월 27일, 살짝 얼었던 아침을 지나 흐린 봄 하늘 아래 동대문야구장에 프로야구 첫 공이 떨어졌다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

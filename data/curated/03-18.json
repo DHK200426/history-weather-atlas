@@ -293,5 +293,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2014년 3월 18일, 우크라이나 크림반도 심페로폴의 하늘은 ERA5 재분석 최저 2.9°C·최고 11.9°C의 이슬비 날씨였다. 그 하늘 아래 '크림반도 병합'의 장면이 남았다."
+  },
+  {
+    "id": "kr-kakaotalk-launch-2010",
+    "slug": "kakaotalk-launch-2010",
+    "mmdd": "03-18",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 3월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "카카오톡 출시",
+    "one_liner": "2010년 3월 18일, 카카오톡이 앱스토어에 오른 날 — 국민 메신저의 첫걸음.",
+    "location": {
+      "name": "서울 (카카오톡 출시)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 0.5,
+      "temp_min_c": -3.5,
+      "temp_max_c": 4.7,
+      "precip_mm": 1.0,
+      "wind_kmh_max": 14.0,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2010-03-18&end_date=2010-03-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 3월 18일, 카카오톡이 앱스토어에 공개됐다. 무료 모바일 메신저로 시작한 카카오톡은 이후 국민 메신저가 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 (카카오톡 출시) 격자는 눈(WMO 73)에 최저 -3.5°C·최고 4.7°C(일평균 0.5°C)였고, 강수량 1.0mm, 최대 풍속 14.0km/h였습니다.",
+      "significance": "모바일 메신저 문화를 확산시켜 한국인의 일상 소통 방식을 바꿨다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 카카오톡 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "kakaotalk",
+      "mobile-messenger",
+      "2010",
+      "korea",
+      "app"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 3월 18일, 눈이 흩날린 서울에서 카카오톡이 조용히 앱스토어에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -341,5 +341,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1991년 8월 6일, 스위스 제네바 CERN의 하늘은 ERA5 재분석 최저 15.2°C·최고 28.6°C의 흐림 날씨였다. 그 하늘 아래 '월드와이드웹 대중 공개'의 장면이 남았다."
+  },
+  {
+    "id": "kr-yang-hak-seon-vault-2012",
+    "slug": "yang-hak-seon-vault-2012",
+    "mmdd": "08-06",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 8월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "양학선, 런던 올림픽 체조 도마 금메달 — '양학선 1번'",
+    "one_liner": "2012년 8월 6일, 노스그리니치 아레나 — 한국 체조 사상 첫 올림픽 금메달.",
+    "location": {
+      "name": "영국 런던 노스그리니치 아레나",
+      "country": "영국",
+      "lat": 51.503,
+      "lng": 0.0032
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 15.9,
+      "temp_min_c": 12.4,
+      "temp_max_c": 20.1,
+      "precip_mm": 3.7,
+      "wind_kmh_max": 18.4,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5030&longitude=0.0032&start_date=2012-08-06&end_date=2012-08-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 8월 6일, 런던 올림픽 남자 체조 도마 결승에서 양학선이 자신의 이름을 딴 최고 난도 기술 양학선 1번을 완벽하게 구사하며 금메달을 땄다. 한국 체조 사상 첫 올림픽 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 노스그리니치 아레나 격자는 비(WMO 61)에 최저 12.4°C·최고 20.1°C(일평균 15.9°C)였고, 강수량 3.7mm, 최대 풍속 18.4km/h였습니다.",
+      "significance": "한국 체조 첫 올림픽 금메달이자, 그의 이름이 기술명으로 등재된 상징적인 순간이었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 양학선 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%96%91%ED%95%99%EC%84%A0"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "yang-hak-seon",
+      "gymnastics",
+      "london-2012",
+      "gold-medal",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 8월 6일, 3.7mm의 비가 내린 런던 노스그리니치 아레나에서 양학선 1번이 완벽하게 착지했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

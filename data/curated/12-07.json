@@ -220,5 +220,73 @@
     "whyThisDaySky": "1972년 12월 7일 새벽, 케네디 우주센터의 어두운 하늘을 새턴 V의 화염이 갈라 아폴로 17호가 달로 향했다.",
     "time_of_day": "night",
     "local_time_label": "밤 00:33 (현지 시간)"
+  },
+  {
+    "id": "kr-son-heung-min-73m-goal-2019",
+    "slug": "son-heung-min-73m-goal-2019",
+    "mmdd": "12-07",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 12월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "손흥민, 73m 드리블 골 — 번리전",
+    "one_liner": "2019년 12월 7일, 토트넘 홋스퍼 스타디움 — 11초 만에 73m를 질주한 단독 드리블 원더골.",
+    "location": {
+      "name": "영국 런던 토트넘 홋스퍼 스타디움",
+      "country": "영국",
+      "lat": 51.6043,
+      "lng": -0.0665
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.6,
+      "temp_min_c": 4.9,
+      "temp_max_c": 10.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.7,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.6043&longitude=-0.0665&start_date=2019-12-07&end_date=2019-12-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 12월 7일, 런던 토트넘 홋스퍼 스타디움에서 열린 번리전에서 손흥민이 11초 동안 73m를 단독 돌파해 골을 넣었다. 토트넘은 5-0으로 이겼고, 이 골은 프리미어리그 이달의 골로 선정됐다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 토트넘 홋스퍼 스타디움 격자는 흐림(WMO 3)에 최저 4.9°C·최고 10.4°C(일평균 7.6°C)였고, 강수량 0.0mm, 최대 풍속 28.7km/h였습니다.",
+      "significance": "아시아 선수로서 세계 최고 리그에서 세운 상징적인 원더골로, 2019년 FIFA 푸슈카시상을 수상했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 손흥민 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%86%90%ED%9D%A5%EB%AF%BC"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "son-heung-min",
+      "tottenham",
+      "premier-league",
+      "2019",
+      "wonder-goal"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2019년 12월 7일, 흐린 런던의 초겨울 오후, 손흥민이 73m를 질주해 골망을 흔들었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

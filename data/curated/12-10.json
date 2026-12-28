@@ -284,5 +284,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1948년 12월 10일, 프랑스 파리 샤요궁의 하늘은 ERA5 재분석 최저 4.8°C·최고 8.4°C의 이슬비 날씨였다. 그 하늘 아래 '세계인권선언 채택'의 장면이 남았다."
+  },
+  {
+    "id": "world-first-nobel-prize-1901",
+    "slug": "first-nobel-prize-1901",
+    "mmdd": "12-10",
+    "year": 1901,
+    "solar_year": 1901,
+    "display_date": "1901년 12월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 노벨상 시상식",
+    "one_liner": "1901년 12월 10일, 노벨 사망 5주년 — 인류의 첫 노벨상 수상자들이 나온 날.",
+    "location": {
+      "name": "스웨덴 스톡홀름 콘서트홀",
+      "country": "스웨덴",
+      "lat": 59.3337,
+      "lng": 18.0617
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": -0.6,
+      "temp_min_c": -2.4,
+      "temp_max_c": 1.2,
+      "precip_mm": 2.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 13.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 13.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1901_TMIN_2m.nc?var=tmin&latitude=59.3337&longitude=18.0617&time_start=1901-12-10T00:00:00Z&time_end=1901-12-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1901년 12월 10일, 스웨덴 스톡홀름에서 제1회 노벨상 시상식이 열렸다. 노벨 사망 5주년에 맞춰 물리학·화학·생리의학·문학·평화 부문의 첫 수상자가 나왔다.",
+      "weather_context": "20CRv3 재분석에서 이날 스웨덴 스톡홀름 콘서트홀 격자는 최저 -2.4°C·최고 1.2°C, 강수량 2.4mm의 비 날씨로 재분석됩니다.",
+      "significance": "인류의 학문과 평화에 기여한 사람들을 기리는 노벨상 전통의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 노벨상 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%B2%A8%EC%83%81"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "nobel-prize",
+      "1901",
+      "stockholm",
+      "science",
+      "peace"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1901년 12월 10일, 영하 2.4도의 겨울비가 내리는 스톡홀름에서 첫 노벨상이 전해졌다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

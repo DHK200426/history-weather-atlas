@@ -227,5 +227,73 @@
       "verified": true
     },
     "whyThisDaySky": "1902년 5월 17일, 바다에서 건진 청동 조각이 고대인들이 하늘의 움직임을 계산하던 기계임이 드러났다."
+  },
+  {
+    "id": "kr-seoul-tram-opening-1899",
+    "slug": "seoul-tram-opening-1899",
+    "mmdd": "05-17",
+    "year": 1899,
+    "solar_year": 1899,
+    "display_date": "1899년 5월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울에 첫 전차가 달리다 — 한성전기회사 전차 개통식",
+    "one_liner": "1899년 5월 17일, 서대문~청량리 전차 개통식 — 서울 거리에 처음 '전차'가 등장한 날.",
+    "location": {
+      "name": "서울 (서대문~청량리 전차 노선)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.2,
+      "temp_min_c": 12.0,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1899_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1899-05-17T00:00:00Z&time_end=1899-05-17T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1899년 5월 17일, 한성전기회사가 서대문에서 청량리까지 이어지는 전차 노선의 개통식을 열었다. 서울 거리에 처음으로 전차가 등장한 날이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 (서대문~청량리 전차 노선) 격자는 최저 12.0°C·최고 20.5°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다.",
+      "significance": "한국 최초의 대중교통 전차가 등장해 서울 시민의 이동 방식이 바뀌기 시작했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서울 전차 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A0%84%EC%B0%A8"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "seoul-tram",
+      "hanseong-electric",
+      "transport",
+      "1899",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1899년 5월 17일, 구름 사이로 봄 햇살이 비친 한성 거리에서 첫 전차가 서대문과 청량리를 이었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

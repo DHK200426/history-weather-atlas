@@ -231,5 +231,141 @@
       "verified": true
     },
     "whyThisDaySky": "2007년 6월 11일, 몬순의 폭우가 치타공의 언덕을 무너뜨리며 마을을 삼켰다."
+  },
+  {
+    "id": "world-et-release-1982",
+    "slug": "et-release-1982",
+    "mmdd": "06-11",
+    "year": 1982,
+    "solar_year": 1982,
+    "display_date": "1982년 6월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《E.T.》 개봉",
+    "one_liner": "1982년 6월 11일, 미국 개봉 — 손가락 하나로 세상과 통한 E.T., 1982년 여름.",
+    "location": {
+      "name": "미국 로스앤젤레스 (《E.T.》 개봉)",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.4,
+      "temp_min_c": 13.2,
+      "temp_max_c": 24.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.8,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1982-06-11&end_date=1982-06-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1982년 6월 11일, 스티븐 스필버그 감독의 영화 E.T.가 미국에서 개봉했다. 지구에 남겨진 외계인 E.T.와 소년 엘리엇의 우정을 그린 작품은 그해 최고 흥행작이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 (《E.T.》 개봉) 격자는 흐림(WMO 3)에 최저 13.2°C·최고 24.9°C(일평균 18.4°C)였고, 강수량 0.0mm, 최대 풍속 12.8km/h였습니다.",
+      "significance": "SF 영화의 대중적 가능성을 넓히고, 1980년대 대중문화의 상징이 된 작품이다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — E.T. (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/E.T."
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "et",
+      "spielberg",
+      "1982",
+      "sci-fi",
+      "hollywood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1982년 6월 11일, 흐린 로스앤젤레스의 초여름에 손가락 하나로 세상과 통한 E.T.가 찾아왔다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-jurassic-park-release-1993",
+    "slug": "jurassic-park-release-1993",
+    "mmdd": "06-11",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 6월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《쥬라기 공원》 개봉",
+    "one_liner": "1993년 6월 11일, 미국 개봉 — 공룡이 스크린을 걸어 나온 날, 여름 흥행의 지도가 바뀌었다.",
+    "location": {
+      "name": "미국 로스앤젤레스 (《쥬라기 공원》 개봉)",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.9,
+      "temp_min_c": 16.3,
+      "temp_max_c": 29.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.2,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1993-06-11&end_date=1993-06-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 6월 11일, 스티븐 스필버그 감독의 영화 쥬라기 공원이 미국에서 개봉했다. 공룡이 스크린을 걸어 나온 이 영화는 여름 흥행 기록을 다시 썼다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 (《쥬라기 공원》 개봉) 격자는 흐림(WMO 3)에 최저 16.3°C·최고 29.4°C(일평균 22.9°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다.",
+      "significance": "CGI 기술의 가능성을 대중에게 보여주며 할리우드 블록버스터의 새 시대를 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 쥬라기 공원 (영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A5%AC%EB%9D%BC%EA%B8%B0_%EA%B3%B5%EC%9B%90_%28%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "jurassic-park",
+      "spielberg",
+      "1993",
+      "dinosaurs",
+      "hollywood"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1993년 6월 11일, 흐린 로스앤젤레스의 초여름에 공룡들이 스크린을 걸어 나왔다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

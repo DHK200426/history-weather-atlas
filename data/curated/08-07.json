@@ -139,5 +139,73 @@
       "verified": true
     },
     "whyThisDaySky": "1947년 8월 7일, 101일을 태평양을 떠돌던 콘티키호가 라로이아의 하늘 아래 산호초에 닿았다."
+  },
+  {
+    "id": "kr-daejeon-expo-1993",
+    "slug": "daejeon-expo-1993",
+    "mmdd": "08-07",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 8월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대전 엑스포 개장",
+    "one_liner": "1993년 8월 7일, 대덕연구단지에서 93일간 열린 1993 대전 세계박람회 개막.",
+    "location": {
+      "name": "대전 엑스포과학공원",
+      "country": "대한민국",
+      "lat": 36.377,
+      "lng": 127.385
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 19.8,
+      "temp_min_c": 17.5,
+      "temp_max_c": 22.4,
+      "precip_mm": 2.5,
+      "wind_kmh_max": 22.6,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3770&longitude=127.3850&start_date=1993-08-07&end_date=1993-08-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1993년 8월 7일, 대전 엑스포과학공원에서 93일간의 대전 세계박람회가 개막했다. 새로운 도약의 길을 주제로 100여 개국이 참가한 대규모 박람회였다.",
+      "weather_context": "ERA5 재분석에서 이날 대전 엑스포과학공원 격자는 이슬비(WMO 53)에 최저 17.5°C·최고 22.4°C(일평균 19.8°C)였고, 강수량 2.5mm, 최대 풍속 22.6km/h였습니다.",
+      "significance": "한국에서 열린 첫 국제등록박람회로, 대덕연구단지와 대전의 과학도시 이미지를 키웠다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1993년 세계 박람회 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1993%EB%85%84_%EC%84%B8%EA%B3%84_%EB%B0%95%EB%9E%8C%ED%9A%8C"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "expo-93",
+      "daejeon",
+      "world-expo",
+      "1993",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1993년 8월 7일, 2.5mm의 비가 내리는 대전 엑스포과학공원에서 세계박람회가 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

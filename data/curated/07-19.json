@@ -232,5 +232,73 @@
       "verified": true
     },
     "whyThisDaySky": "1980년 7월 19일, 이슬비 내리는 모스크바의 하늘 아래에서 보이콧 속 올림픽이 개막했다."
+  },
+  {
+    "id": "world-ali-atlanta-torch-1996",
+    "slug": "ali-atlanta-torch-1996",
+    "mmdd": "07-19",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 7월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무하마드 알리, 애틀랜타 성화 점화",
+    "one_liner": "1996년 7월 19일, 애틀랜타 개막식 — 떨리는 손으로 성화를 든 알리.",
+    "location": {
+      "name": "미국 애틀랜타 센테니얼 올림픽 스타디움",
+      "country": "미국",
+      "lat": 33.7355,
+      "lng": -84.389
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 27.5,
+      "temp_min_c": 22.3,
+      "temp_max_c": 32.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.9,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.7355&longitude=-84.3890&start_date=1996-07-19&end_date=1996-07-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 7월 19일, 미국 애틀랜타 올림픽 개막식에서 무하마드 알리가 떨리는 손으로 성화를 점화했다. 파킨슨병을 앓던 전설적인 복서의 등장은 전 세계에 감동을 줬다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 애틀랜타 센테니얼 올림픽 스타디움 격자는 흐림(WMO 3)에 최저 22.3°C·최고 32.5°C(일평균 27.5°C)였고, 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
+      "significance": "올림픽 개막식 역사상 가장 감동적인 장면 중 하나로, 스포츠를 넘어선 인간의 용기를 보여줬다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1996년 하계 올림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1996%EB%85%84_%ED%95%98%EA%B3%84_%EC%98%AC%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "muhammad-ali",
+      "atlanta-1996",
+      "opening-ceremony",
+      "torch",
+      "boxing"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 7월 19일, 최고 32.5도의 무더운 애틀랜타 저녁 하늘 아래 알리의 손에 성화가 들렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

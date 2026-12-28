@@ -215,5 +215,73 @@
       "verified": true
     },
     "whyThisDaySky": "1988년 8월 20일, 바람이 거센 옐로스톤의 하늘 아래에서 산불이 하루 만에 6만 헥타르를 태웠다."
+  },
+  {
+    "id": "kr-inbee-park-rio-golf-2016",
+    "slug": "inbee-park-rio-golf-2016",
+    "mmdd": "08-20",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 8월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "박인비, 리우 올림픽 여자 골프 금메달",
+    "one_liner": "2016년 8월 20일, 16언더파로 정상 — 112년 만에 돌아온 올림픽 골프의 첫 여자 금메달리스트.",
+    "location": {
+      "name": "브라질 리우데자네이루 올림픽 골프코스",
+      "country": "브라질",
+      "lat": -23.0084,
+      "lng": -43.405
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 23.6,
+      "temp_min_c": 21.2,
+      "temp_max_c": 27.8,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 18.9,
+      "station_distance_km": 6.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.0084&longitude=-43.4050&start_date=2016-08-20&end_date=2016-08-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 8월 20일, 브라질 리우데자네이루 올림픽 골프 여자 경기에서 박인비가 최종 합계 16언더파 268타로 금메달을 땄다. 1904년 이후 112년 만에 올림픽에 복귀한 골프 종목의 첫 여자 금메달리스트였다.",
+      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 올림픽 골프코스 격자는 이슬비(WMO 53)에 최저 21.2°C·최고 27.8°C(일평균 23.6°C)였고, 강수량 0.7mm, 최대 풍속 18.9km/h였습니다.",
+      "significance": "112년 만의 올림픽 골프 복귀전에서 첫 여자 금메달을 차지하며 커리어 그랜드슬램을 완성했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 박인비 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%9D%B8%EB%B9%84"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "inbee-park",
+      "golf",
+      "rio-2016",
+      "gold-medal",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 8월 20일, 가랑비가 내리는 리우의 골프 코스에서 박인비가 16언더파로 정상에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -217,5 +217,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1940년 6월 22일, 프랑스 콩피에뉴의 하늘은 ERA5 재분석 최저 11.3°C·최고 24.5°C의 비 날씨였다. 그 하늘 아래 '프랑스 항복'의 장면이 남았다."
+  },
+  {
+    "id": "kr-world-cup-spain-shootout-2002",
+    "slug": "world-cup-spain-shootout-2002",
+    "mmdd": "06-22",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "스페인전 승부차기 승리 — 사상 첫 월드컵 4강",
+    "one_liner": "2002년 6월 22일, 0-0 승부차기 5-3 — 이운재의 선방으로 광주가 들썩인 밤.",
+    "location": {
+      "name": "광주월드컵경기장",
+      "country": "대한민국",
+      "lat": 35.1681,
+      "lng": 126.8889
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.1,
+      "temp_min_c": 17.7,
+      "temp_max_c": 29.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.5,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1681&longitude=126.8889&start_date=2002-06-22&end_date=2002-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 6월 22일, 광주월드컵경기장에서 열린 8강전에서 한국은 스페인과 0-0으로 비긴 뒤 승부차기에서 5-3으로 이기며 월드컵 4강에 올랐다. 골키퍼 이운재가 승부차기에서 선방을 보여줬다.",
+      "weather_context": "ERA5 재분석에서 이날 광주월드컵경기장 격자는 흐림(WMO 3)에 최저 17.7°C·최고 29.8°C(일평균 23.1°C)였고, 강수량 0.0mm, 최대 풍속 9.5km/h였습니다.",
+      "significance": "아시아 최초의 월드컵 4강 진출로, 2002년 한일 월드컵 한국의 돌풍을 절정에 이르게 했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 2002년 FIFA 월드컵 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/2002%EB%85%84_FIFA_%EC%9B%94%EB%93%9C%EC%BB%B5"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "fifa-world-cup",
+      "korea-spain",
+      "gwangju",
+      "2002",
+      "penalty-shootout"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2002년 6월 22일, 무더운 광주 밤하늘 아래에서 스페인과의 승부차기가 5-3으로 끝나며 4강 문이 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-hand-of-god-1986",
+    "slug": "hand-of-god-1986",
+    "mmdd": "06-22",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마라도나 '신의 손'",
+    "one_liner": "1986년 6월 22일, 아즈테카의 8강전 — '신의 손'과 '세기의 골'이 같은 날 나왔다.",
+    "location": {
+      "name": "멕시코 멕시코시티 아즈테카 스타디움",
+      "country": "멕시코",
+      "lat": 19.3029,
+      "lng": -99.1505
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 15.7,
+      "temp_min_c": 12.2,
+      "temp_max_c": 19.9,
+      "precip_mm": 12.7,
+      "wind_kmh_max": 6.9,
+      "station_distance_km": 6.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3029&longitude=-99.1505&start_date=1986-06-22&end_date=1986-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 6월 22일, 멕시코시티 아즈테카 스타디움에서 열린 월드컵 8강 아르헨티나와 잉글랜드전에서 마라도나가 신의 손 골과 세기의 골을 잇달아 터뜨렸다. 아르헨티나는 2-1로 이겼다.",
+      "weather_context": "ERA5 재분석에서 이날 멕시코 멕시코시티 아즈테카 스타디움 격자는 비(WMO 63)에 최저 12.2°C·최고 19.9°C(일평균 15.7°C)였고, 강수량 12.7mm, 최대 풍속 6.9km/h였습니다.",
+      "significance": "축구 역사상 가장 유명한 골들로 남은 경기로, 마라도나의 전성기를 상징한다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 신의 손 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9D%98_%EC%86%90"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "diego-maradona",
+      "hand-of-god",
+      "world-cup",
+      "1986",
+      "argentina"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1986년 6월 22일, 12.7mm의 비가 내리는 멕시코시티에서 마라도나의 왼손과 왼발이 역사를 썼다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

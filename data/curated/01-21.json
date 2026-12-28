@@ -156,5 +156,73 @@
       "verified": false
     },
     "whyThisDaySky": "1976년 1월 21일, 런던 히스로의 겨울 하늘을 콩코드가 가르며 첫 상업 비행을 시작했다."
+  },
+  {
+    "id": "kr-hong-gildong-animation-1967",
+    "slug": "hong-gildong-animation-1967",
+    "mmdd": "01-21",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 1월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《홍길동》 — 한국 첫 장편 애니메이션",
+    "one_liner": "1967년 1월 21일, 세기극장·대한극장에서 개봉한 신동헌 감독의 첫 장편 애니메이션.",
+    "location": {
+      "name": "서울 대한극장 (충무로)",
+      "country": "대한민국",
+      "lat": 37.561,
+      "lng": 126.993
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -1.6,
+      "temp_min_c": -6.0,
+      "temp_max_c": 5.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.0,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5610&longitude=126.9930&start_date=1967-01-21&end_date=1967-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 1월 21일, 신동헌 감독의 장편 애니메이션 홍길동이 서울 세기극장과 대한극장에서 개봉했다. 한국 최초의 장편 극장용 애니메이션이었다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 대한극장 (충무로) 격자는 맑음(WMO 0)에 최저 -6.0°C·최고 5.4°C(일평균 -1.6°C)였고, 강수량 0.0mm, 최대 풍속 9.0km/h였습니다.",
+      "significance": "한국 장편 애니메이션의 출발점으로, 한국 애니메이션 산업의 원형이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 홍길동 (애니메이션) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%99%8D%EA%B8%B8%EB%8F%99_%28%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "hong-gildong",
+      "animation",
+      "1967",
+      "korean-film",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1967년 1월 21일, 맑고 추운 겨울 서울의 극장에서 첫 장편 애니메이션 홍길동이 개봉했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

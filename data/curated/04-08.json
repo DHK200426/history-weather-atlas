@@ -216,5 +216,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1911년 4월 8일, 네덜란드 라이덴의 하늘은 20CRv3 재분석 최저 3.7°C·최고 6.8°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '초전도 현상 발견'의 장면이 남았다."
+  },
+  {
+    "id": "kr-park-chan-ho-mlb-debut-1994",
+    "slug": "park-chan-ho-mlb-debut-1994",
+    "mmdd": "04-08",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "박찬호, 메이저리그 데뷔 — 다저 스타디움",
+    "one_liner": "1994년 4월 8일, 9회 구원 등판, 한국인 최초의 메이저리그 정규시즌 무대.",
+    "location": {
+      "name": "미국 로스앤젤레스 다저 스타디움",
+      "country": "미국",
+      "lat": 34.0739,
+      "lng": -118.24
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 12.9,
+      "temp_min_c": 9.6,
+      "temp_max_c": 17.0,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 16.8,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0739&longitude=-118.2400&start_date=1994-04-08&end_date=1994-04-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 4월 8일, 박찬호가 미국 로스앤젤레스 다저 스타디움에서 열린 애틀랜타 브레이브스전 9회에 구원 등판하며 메이저리그 데뷔전을 치렀다. 한국인 최초의 메이저리그 정규시즌 출전이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 다저 스타디움 격자는 이슬비(WMO 51)에 최저 9.6°C·최고 17.0°C(일평균 12.9°C)였고, 강수량 0.1mm, 최대 풍속 16.8km/h였습니다.",
+      "significance": "한국인 첫 메이저리거의 탄생으로, 이후 한국 선수들의 미국 무대 도전을 여는 길잡이가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 박찬호 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%B0%AC%ED%98%B8"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "park-chan-ho",
+      "mlb",
+      "dodgers",
+      "1994",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1994년 4월 8일, 이슬비가 흩날린 다저 스타디움의 9회 마운드에 한국인 최초의 투수가 올라섰다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

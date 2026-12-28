@@ -141,5 +141,73 @@
     "sensitive": true,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1992년 11월 14일, 사이클론 포레스트의 폭우와 낮은 구름이 냐짱 상공의 하늘을 가로막았다."
+  },
+  {
+    "id": "kr-honam-expressway-1973",
+    "slug": "honam-expressway-1973",
+    "mmdd": "11-14",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 11월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "호남고속도로 개통 — 전주~순천",
+    "one_liner": "1973년 11월 14일, 181.6km 전주~순천 구간 개통 — 호남고속도로가 끝까지 이어졌다.",
+    "location": {
+      "name": "전주 (호남고속도로 전주~순천)",
+      "country": "대한민국",
+      "lat": 35.8242,
+      "lng": 127.148
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 9.2,
+      "temp_min_c": 3.9,
+      "temp_max_c": 14.5,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 18.3,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8242&longitude=127.1480&start_date=1973-11-14&end_date=1973-11-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 11월 14일, 호남고속도로 전주~순천 181.6km 구간이 개통했다. 1970년 개통한 대전~전주 구간에 이어 호남고속도로가 완전히 이어졌다.",
+      "weather_context": "ERA5 재분석에서 이날 전주 (호남고속도로 전주~순천) 격자는 이슬비(WMO 51)에 최저 3.9°C·최고 14.5°C(일평균 9.2°C)였고, 강수량 0.3mm, 최대 풍속 18.3km/h였습니다.",
+      "significance": "호남 지역을 잇는 고속도로가 완성되며 지역 간 이동과 물류가 크게 편해졌다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 호남고속도로 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%98%B8%EB%82%A8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "honam-expressway",
+      "1973",
+      "jeonju",
+      "suncheon",
+      "highway"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1973년 11월 14일, 0.3mm의 가랑비가 내리는 늦가을 전주에서 호남고속도로가 끝까지 이어졌다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

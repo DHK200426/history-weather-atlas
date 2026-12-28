@@ -207,5 +207,73 @@
     "sensitive": true,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "한강 유역에 폭우가 쏟아지며 용산과 뚝섬을 물에 잠재운 을축년 대홍수가 시작됐다."
+  },
+  {
+    "id": "world-comaneci-perfect-10-1976",
+    "slug": "comaneci-perfect-10-1976",
+    "mmdd": "07-18",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 7월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "나디아 콤머네치 — 체조 첫 10점 만점",
+    "one_liner": "1976년 7월 18일, 몬트리올 이단평행봉 — 14세 소녀가 올림픽 체조 첫 10.0점 만점.",
+    "location": {
+      "name": "캐나다 몬트리올 포럼",
+      "country": "캐나다",
+      "lat": 45.4985,
+      "lng": -73.584
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 18.4,
+      "temp_min_c": 14.9,
+      "temp_max_c": 22.5,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 22.8,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4985&longitude=-73.5840&start_date=1976-07-18&end_date=1976-07-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 7월 18일, 캐나다 몬트리올 올림픽 체조 평행봉 경기에서 나디아 콤머네치가 올림픽 체조 사상 첫 10점 만점을 받았다. 14세 소녀의 완벽한 연기였다.",
+      "weather_context": "ERA5 재분석에서 이날 캐나다 몬트리올 포럼 격자는 이슬비(WMO 51)에 최저 14.9°C·최고 22.5°C(일평균 18.4°C)였고, 강수량 1.1mm, 최대 풍속 22.8km/h였습니다.",
+      "significance": "체조 사상 첫 10점 만점으로, 이후 체조 심사와 경기 관람의 기준을 바꾼 상징적 순간이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nadia Comăneci (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "nadia-comaneci",
+      "gymnastics",
+      "montreal-1976",
+      "perfect-10",
+      "romania"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1976년 7월 18일, 1.1mm의 가랑비가 내리는 몬트리올 올림픽 무대에서 첫 10.0점이 나왔다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

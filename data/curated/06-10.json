@@ -293,5 +293,73 @@
     "time_of_day": "dusk",
     "local_time_label": "오후 18:00 경적 시위",
     "whyThisDaySky": "최고 28.6°C까지 오른 초여름 오후, 서울 거리에 호헌 철폐를 외치는 함성과 경적이 울려 퍼졌다."
+  },
+  {
+    "id": "world-italy-world-cup-1934",
+    "slug": "italy-world-cup-1934",
+    "mmdd": "06-10",
+    "year": 1934,
+    "solar_year": 1934,
+    "display_date": "1934년 6월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "1934 월드컵 이탈리아 우승",
+    "one_liner": "1934년 6월 10일, 로마 결승 — 이탈리아가 체코슬로바키아를 연장 2-1로 꺾고 첫 우승.",
+    "location": {
+      "name": "이탈리아 로마 스타디오 나치오날레 PNF",
+      "country": "이탈리아",
+      "lat": 41.932,
+      "lng": 12.477
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 21.0,
+      "temp_min_c": 16.1,
+      "temp_max_c": 25.8,
+      "precip_mm": 1.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1934_TMIN_2m.nc?var=tmin&latitude=41.9320&longitude=12.4770&time_start=1934-06-10T00:00:00Z&time_end=1934-06-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1934년 6월 10일, 이탈리아 로마에서 열린 제2회 FIFA 월드컵 결승에서 이탈리아가 체코슬로바키아를 연장 2-1로 꺾고 첫 우승을 차지했다.",
+      "weather_context": "20CRv3 재분석에서 이날 이탈리아 로마 스타디오 나치오날레 PNF 격자는 최저 16.1°C·최고 25.8°C, 강수량 1.0mm의 비 없음 날씨로 재분석됩니다.",
+      "significance": "지역 예선을 거친 16개국이 본선에 오른 첫 월드컵으로, 이탈리아의 첫 월드컵 우승이었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1934년 FIFA 월드컵 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1934%EB%85%84_FIFA_%EC%9B%94%EB%93%9C%EC%BB%B5"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "fifa-world-cup",
+      "italy",
+      "1934",
+      "rome",
+      "football"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1934년 6월 10일, 구름 조금 낀 로마의 초여름 하늘 아래 이탈리아가 첫 월드컵 트로피를 들어 올렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

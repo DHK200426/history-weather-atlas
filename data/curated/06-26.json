@@ -216,5 +216,73 @@
       "verified": true
     },
     "whyThisDaySky": "1948년 6월 26일, 봉쇄된 베를린의 하늘에 첫 보급 수송기가 나타났다."
+  },
+  {
+    "id": "world-harry-potter-1997",
+    "slug": "harry-potter-1997",
+    "mmdd": "06-26",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 6월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《해리 포터와 마법사의 돌》 출간",
+    "one_liner": "1997년 6월 26일, 브룸스버리 출간 — 9¾번 승강장의 첫 출발.",
+    "location": {
+      "name": "영국 런던 (블룸즈버리 출판사)",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 13.3,
+      "temp_min_c": 10.5,
+      "temp_max_c": 15.9,
+      "precip_mm": 13.0,
+      "wind_kmh_max": 23.3,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1997-06-26&end_date=1997-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 6월 26일, 영국 런던의 블룸즈버리 출판사에서 J. K. 롤링의 해리 포터와 마법사의 돌이 출간됐다. 호그와트 마법학교와 해리 포터의 이야기가 시작된 날이었다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 (블룸즈버리 출판사) 격자는 비(WMO 63)에 최저 10.5°C·최고 15.9°C(일평균 13.3°C)였고, 강수량 13.0mm, 최대 풍속 23.3km/h였습니다.",
+      "significance": "전 세계적인 판타지 문학 열풍을 일으키며, 21세기 대중문화의 거대한 프랜차이즈가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 해리 포터와 마법사의 돌 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%A6%AC_%ED%8F%AC%ED%84%B0%EC%99%80_%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98_%EB%8F%8C"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "harry-potter",
+      "j-k-rowling",
+      "1997",
+      "london",
+      "fantasy"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1997년 6월 26일, 13.0mm의 비가 내리는 런던에서 9와 4분의 3번 승강장의 문이 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

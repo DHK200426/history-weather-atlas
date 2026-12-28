@@ -207,5 +207,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1904년 10월 27일, 미국 뉴욕 시청역의 하늘은 20CRv3 재분석 최저 2.4°C·최고 10.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '뉴욕 지하철 개통'의 장면이 남았다."
+  },
+  {
+    "id": "kr-uiri-jeok-guto-1919",
+    "slug": "uiri-jeok-guto-1919",
+    "mmdd": "10-27",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 10월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《의리적 구토》 — 한국 첫 영화 상영",
+    "one_liner": "1919년 10월 27일, 단성사에서 공개된 김도산의 연쇄극 — 한국 영화의 첫 상영.",
+    "location": {
+      "name": "서울 종로 단성사",
+      "country": "대한민국",
+      "lat": 37.5704,
+      "lng": 126.9908
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 13.6,
+      "temp_min_c": 9.8,
+      "temp_max_c": 17.4,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=37.5704&longitude=126.9908&time_start=1919-10-27T00:00:00Z&time_end=1919-10-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 10월 27일, 서울 종로 단성사에서 김도산의 연쇄극 의리적 구토가 상영됐다. 한국 영화의 시작으로 여겨지는 공연이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 종로 단성사 격자는 최저 9.8°C·최고 17.4°C, 강수량 0.3mm의 비 없음 날씨로 재분석됩니다.",
+      "significance": "한국 영화사의 출발점으로, 이후 조선 영화 운동의 씨앗이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 의리적 구토 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%98%EB%A6%AC%EC%A0%81_%EA%B5%AC%ED%86%A0"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "korean-cinema",
+      "uiri-jeok-guto",
+      "dansungsa",
+      "1919",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1919년 10월 27일, 가을 구름이 흐르는 서울 단성사에서 한국 첫 영화가 스크린에 걸렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

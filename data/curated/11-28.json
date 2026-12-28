@@ -151,5 +151,73 @@
       "verified": true
     },
     "whyThisDaySky": "1912년 11월 28일, 블로러의 하늘 아래에서 알바니아 독립이 선포됐다."
+  },
+  {
+    "id": "kr-iphone-3gs-korea-2009",
+    "slug": "iphone-3gs-korea-2009",
+    "mmdd": "11-28",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 11월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "아이폰 3GS 국내 첫 출시 — 잠실 론칭쇼",
+    "one_liner": "2009년 11월 28일, 전날부터 밤새 줄을 선 첫 아이폰 개통 — KT 론칭 페스티벌.",
+    "location": {
+      "name": "서울 잠실 실내체육관",
+      "country": "대한민국",
+      "lat": 37.5142,
+      "lng": 127.0758
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 4.0,
+      "temp_min_c": 0.1,
+      "temp_max_c": 9.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5142&longitude=127.0758&start_date=2009-11-28&end_date=2009-11-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 11월 28일, 애플의 아이폰 3GS가 한국에 정식 출시됐다. KT가 잠실 실내체육관에서 론칭 행사를 열고 예약 가입자에게 개통을 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 서울 잠실 실내체육관 격자는 흐림(WMO 3)에 최저 0.1°C·최고 9.1°C(일평균 4.0°C)였고, 강수량 0.0mm, 최대 풍속 8.7km/h였습니다.",
+      "significance": "스마트폰이 한국에 본격적으로 들어오며 모바일 인터넷과 앱 생태계가 자라나는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 아이폰 3GS (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B4%ED%8F%B0_3GS"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "iphone-3gs",
+      "kt",
+      "2009",
+      "smartphone",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2009년 11월 28일, 흐린 늦가을 하늘 아래 잠실 실내체육관에 아이폰을 기다린 사람들이 몰렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

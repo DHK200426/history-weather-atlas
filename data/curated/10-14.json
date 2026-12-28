@@ -141,5 +141,141 @@
     "whyThisDaySky": "1947년 10월 14일, 모하비 사막 상공에서 벨 X-1이 음속의 벽을 넘었다.",
     "time_of_day": "morning",
     "local_time_label": "오전 10시 30분 무렵"
+  },
+  {
+    "id": "world-baumgartner-stratosphere-2012",
+    "slug": "baumgartner-stratosphere-2012",
+    "mmdd": "10-14",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바움가르트너, 39km 성층권 낙하",
+    "one_liner": "2012년 10월 14일, 뉴멕시코 상공 39km — 초음속 자유낙하로 음속의 벽을 깨다.",
+    "location": {
+      "name": "미국 뉴멕시코주 로즈웰",
+      "country": "미국",
+      "lat": 33.3943,
+      "lng": -104.523
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 17.2,
+      "temp_min_c": 9.5,
+      "temp_max_c": 24.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3943&longitude=-104.5230&start_date=2012-10-14&end_date=2012-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 10월 14일, 오스트리아 출신 펠릭스 바움가르트너가 미국 뉴멕시코주 상공 39km 성층권에서 자유낙하해 음속을 돌파했다. 레드불 스트라토스 프로젝트의 일환이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 로즈웰 격자는 맑음(WMO 0)에 최저 9.5°C·최고 24.3°C(일평균 17.2°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "인간이 음속의 벽을 넘은 최초의 자유낙하로, 항공우주와 스포츠 한계에 도전한 기록이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 펠릭스 바움가르트너 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8E%A0%EB%A6%AD%EC%8A%A4_%EB%B0%94%EC%9B%80%EA%B0%80%EB%A5%B4%ED%8A%B8%EB%84%88"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "felix-baumgartner",
+      "red-bull-stratos",
+      "skydive",
+      "2012",
+      "supersonic"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 10월 14일, 맑고 파란 뉴멕시코 하늘 위 39km에서 바움가르트너가 뛰어내렸다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-winnie-the-pooh-1926",
+    "slug": "winnie-the-pooh-1926",
+    "mmdd": "10-14",
+    "year": 1926,
+    "solar_year": 1926,
+    "display_date": "1926년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《곰돌이 푸》 출간",
+    "one_liner": "1926년 10월 14일, 메추언 출판사에서 《곰돌이 푸》 출간 — 백 에이커 숲의 첫 이야기.",
+    "location": {
+      "name": "영국 런던 (메추언 출판사)",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 12.1,
+      "temp_min_c": 9.6,
+      "temp_max_c": 14.6,
+      "precip_mm": 12.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1926_TMIN_2m.nc?var=tmin&latitude=51.5074&longitude=0.0000&time_start=1926-10-14T00:00:00Z&time_end=1926-10-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1926년 10월 14일, 영국 런던의 메추언 출판사에서 A. A. 밀른의 곰돌이 푸가 출간됐다. 백 에이커 숲의 곰돌이 푸와 친구들이 세상에 나온 날이었다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 (메추언 출판사) 격자는 최저 9.6°C·최고 14.6°C, 강수량 12.8mm의 비 날씨로 재분석됩니다.",
+      "significance": "영국 아동문학의 고전으로, 푸와 백 에이커 숲 친구들은 전 세계 어린이들의 사랑을 받게 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 곰돌이 푸 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B3%B0%EB%8F%8C%EC%9D%B4_%ED%91%B8"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "winnie-the-pooh",
+      "a-a-milne",
+      "1926",
+      "london",
+      "childrens-book"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1926년 10월 14일, 12.8mm의 가을비가 내리는 런던에서 곰돌이 푸가 첫걸음을 뗐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -74,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "1973년 2월 27일, 대평원의 겨울 하늘 아래에서 오글랄라 라코타 사람들이 운디드 니를 점거했다."
+  },
+  {
+    "id": "world-pokemon-red-green-1996",
+    "slug": "pokemon-red-green-1996",
+    "mmdd": "02-27",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 2월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《포켓몬스터 적·녹》 일본 출시",
+    "one_liner": "1996년 2월 27일, 게임보이용 《포켓몬스터 적·녹》 발매 — 몬스터볼을 든 모험의 시작.",
+    "location": {
+      "name": "일본 도쿄 (《포켓몬스터 적·녹》 출시)",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 7.0,
+      "temp_min_c": 3.6,
+      "temp_max_c": 11.7,
+      "precip_mm": 3.0,
+      "wind_kmh_max": 17.9,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1996-02-27&end_date=1996-02-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 2월 27일, 일본에서 게임보이용 포켓몬스터 적·녹이 출시됐다. 몬스터를 모으고 키우는 게임은 이후 세계적인 포켓몬 신드롬을 일으켰다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 (《포켓몬스터 적·녹》 출시) 격자는 이슬비(WMO 53)에 최저 3.6°C·최고 11.7°C(일평균 7.0°C)였고, 강수량 3.0mm, 최대 풍속 17.9km/h였습니다.",
+      "significance": "게임·애니메이션·카드로 이어지는 포켓몬 프랜차이즈의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 포켓몬스터 적·녹 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0_%EC%A0%81%C2%B7%EB%85%B9"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "pokemon",
+      "game-boy",
+      "1996",
+      "nintendo",
+      "japan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 2월 27일, 3.0mm의 가랑비가 내리는 도쿄에서 몬스터볼을 든 모험이 시작됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -76,5 +76,73 @@
     "whyThisDaySky": "1970년 4월 13일, 달을 향하던 세 사람의 우주선에서 폭발이 일어나며 인류가 처음으로 우주에서의 구명 작전을 벌였다.",
     "time_of_day": "night",
     "local_time_label": "밤 9시 7분 (휴스턴 시간)"
+  },
+  {
+    "id": "world-tiger-woods-masters-1997",
+    "slug": "tiger-woods-masters-1997",
+    "mmdd": "04-13",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 4월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타이거 우즈, 마스터스 첫 우승",
+    "one_liner": "1997년 4월 13일, 오거스타 내셔널 — 21세의 타이거 우즈가 마스터스 최연소 우승.",
+    "location": {
+      "name": "미국 조지아주 오거스타 내셔널 골프클럽",
+      "country": "미국",
+      "lat": 33.5031,
+      "lng": -82.0219
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.8,
+      "temp_min_c": 11.9,
+      "temp_max_c": 20.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.0,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5031&longitude=-82.0219&start_date=1997-04-13&end_date=1997-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 4월 13일, 미국 오거스타 내셔널 골프클럽에서 열린 마스터스에서 21세의 타이거 우즈가 최연소 우승을 차지했다. 270타 18언더파로 대회 기록도 세웠다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 오거스타 내셔널 골프클럽 격자는 흐림(WMO 3)에 최저 11.9°C·최고 20.8°C(일평균 17.8°C)였고, 강수량 0.0mm, 최대 풍속 21.0km/h였습니다.",
+      "significance": "최연소 마스터스 우승과 기록으로 골프의 세대 교체와 대중화를 이끌었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 타이거 우즈 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%EA%B1%B0_%EC%9A%B0%EC%A6%88"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tiger-woods",
+      "masters",
+      "golf",
+      "1997",
+      "augusta"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1997년 4월 13일, 흐린 봄날 오거스타 내셔널의 페어웨이에서 타이거 우즈가 최연소 우승을 확정했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

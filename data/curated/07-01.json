@@ -132,5 +132,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1944년 7월 1일, 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔의 하늘은 ERA5 재분석 최저 11.5°C·최고 21.7°C의 구름 조금 날씨였다. 그 하늘 아래 '브레턴우즈 회의 개막'의 장면이 남았다."
+  },
+  {
+    "id": "world-first-tour-de-france-1903",
+    "slug": "first-tour-de-france-1903",
+    "mmdd": "07-01",
+    "year": 1903,
+    "solar_year": 1903,
+    "display_date": "1903년 7월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 투르 드 프랑스 출발",
+    "one_liner": "1903년 7월 1일, 몽제롱 출발 3시 16분 — 6개 구간 2,428km, 투르 드 프랑스의 첫 페달링.",
+    "location": {
+      "name": "프랑스 몽제롱",
+      "country": "프랑스",
+      "lat": 48.704,
+      "lng": 2.452
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "비 없음",
+      "wmo_code": null,
+      "temp_c": 16.9,
+      "temp_min_c": 10.9,
+      "temp_max_c": 22.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1903_TMIN_2m.nc?var=tmin&latitude=48.7040&longitude=2.4520&time_start=1903-07-01T00:00:00Z&time_end=1903-07-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1903년 7월 1일, 프랑스 몽제롱에서 제1회 투르 드 프랑스가 출발했다. 6개 구간 2,428km를 달리는 첫 대회는 오후 3시 16분에 출발했다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 몽제롱 격자는 최저 10.9°C·최고 22.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다.",
+      "significance": "세계 최대 사이클 대회로 성장한 투르 드 프랑스의 출발점이었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 투르 드 프랑스 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%88%AC%EB%A5%B4_%EB%93%9C_%ED%94%84%EB%9E%91%EC%8A%A4"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tour-de-france",
+      "1903",
+      "cycling",
+      "montgeron",
+      "france"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1903년 7월 1일, 구름 조금 낀 프랑스 몽제롱에서 오후 3시 16분, 투르 드 프랑스의 첫 페달이 돌기 시작했다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 15:16"
   }
 ]
