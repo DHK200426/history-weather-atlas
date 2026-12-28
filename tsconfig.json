@@ -4,10 +4,9 @@
     "jsx": "react-jsx",
     "jsxImportSource": "preact",
     "resolveJsonModule": true,
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"],
-      "@shared/*": ["shared/*"]
+      "@/*": ["./src/*"],
+      "@shared/*": ["./shared/*"]
     }
   },
   "include": [".astro/types.d.ts", "src/**/*", "shared/**/*"],

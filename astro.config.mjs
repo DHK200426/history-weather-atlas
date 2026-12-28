@@ -19,9 +19,15 @@ export default defineConfig({
   output: 'static',
   outDir: './dist',
   trailingSlash: 'ignore',
+  server: {
+    host: true,
+  },
   integrations: [preact({ compat: true })],
   vite: {
     plugins: [tailwindcss()],
+    server: {
+      allowedHosts: ['.app.github.dev'],
+    },
     resolve: {
       alias: {
         '@shared': new URL('./shared', import.meta.url).pathname,
