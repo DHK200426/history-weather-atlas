@@ -1,6 +1,6 @@
 import { useRef } from 'preact/hooks';
 import type { Locale } from '@/types/event';
-import { getMessages } from '@/i18n';
+import { getMessages, getOnboardingMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
 import { getSupportUrl } from '@/lib/support';
 import { toSafeExternalUrl } from '@/lib/safe-url';
@@ -11,6 +11,7 @@ export interface AboutModalProps {
   open: boolean;
   locale?: Locale;
   onClose: () => void;
+  onOpenOnboarding?: () => void;
 }
 
 const WEATHER_STACK = [
@@ -26,8 +27,9 @@ const WEATHER_STACK = [
  * Compact Liquid Glass popover panel anchored under the About button,
  * sharing the exact same top layer (z-50) as the map style popover.
  */
-export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
+export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding }: AboutModalProps) {
   const t = getMessages(locale);
+  const onboardingCopy = getOnboardingMessages(locale);
   const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
   const { mounted, phase } = useAnimatedPresence(open, 180);
   const panelRef = useRef<HTMLDivElement | null>(null);
@@ -40,7 +42,7 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
     <div
       id="about-modal-popover"
       ref={panelRef}
-      class={`hwa-liquid-popover absolute right-0 z-50 mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)] ${
+      class={`hwa-liquid-popover absolute top-full right-0 z-50 mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)] ${
         phase === 'enter' ? 'hwa-popover-in' : 'hwa-popover-out'
       }`}
       role="region"
@@ -86,17 +88,28 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
         </div>
       </div>
 
-      {supportUrl && (
-        <div class="mt-3.5 border-t border-[var(--hwa-border-subtle)] pt-3">
-          <a
-            href={supportUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex h-8 w-full items-center justify-center gap-1.5 rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
-          >
-            <span aria-hidden="true">☕</span>
-            <span>{t.about.supportLabel}</span>
-          </a>
+      {(onOpenOnboarding || supportUrl) && (
+        <div class="mt-3.5 space-y-2 border-t border-[var(--hwa-border-subtle)] pt-3">
+          {onOpenOnboarding && (
+            <button
+              type="button"
+              onClick={onOpenOnboarding}
+              class="flex h-9 w-full items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
+            >
+              {onboardingCopy.reopenLabel}
+            </button>
+          )}
+          {supportUrl && (
+            <a
+              href={supportUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex h-9 w-full items-center justify-center gap-1.5 rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
+            >
+              <span aria-hidden="true">☕</span>
+              <span>{t.about.supportLabel}</span>
+            </a>
+          )}
         </div>
       )}
     </div>

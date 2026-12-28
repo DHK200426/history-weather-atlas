@@ -20,6 +20,11 @@ import { PeekCarousel, type RegionFilter } from '@/components/map/PeekCarousel';
 import { EventDetailView } from '@/components/detail/EventDetailView';
 import { AboutModal } from '@/components/layout/AboutModal';
 import { DatePickerModal } from '@/components/layout/DatePickerModal';
+import {
+  hasSeenOnboarding,
+  markOnboardingSeen,
+  OnboardingModal,
+} from '@/components/layout/OnboardingModal';
 import { CustomDayModal } from '@/components/custom/CustomDayModal';
 import { CustomDayResultView } from '@/components/custom/CustomDayResultView';
 import {
@@ -71,6 +76,7 @@ export function AtlasApp({
 
   const [openMenu, setOpenMenu] = useState<'none' | 'map' | 'about'>('none');
   const rightControlsRef = useRef<HTMLDivElement | null>(null);
+  const aboutTriggerRef = useRef<HTMLButtonElement | null>(null);
   const mainBgRef = useRef<HTMLDivElement | null>(null);
 
   const todayKst = useMemo(() => getKstTodayParts(), []);
@@ -99,6 +105,7 @@ export function AtlasApp({
   const [hoveredEventId, setHoveredEventId] = useState<string | null>(null);
   const [openEvent, setOpenEvent] = useState<HistoricalEvent | null>(null);
   const [trustOpen, setTrustOpen] = useState(false);
+  const [onboardingOpen, setOnboardingOpen] = useState(false);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [customModalOpen, setCustomModalOpen] = useState(false);
   const [customRecord, setCustomRecord] = useState<CustomDayRecord | null>(null);
@@ -120,7 +127,8 @@ export function AtlasApp({
   const mapMenuAnim = useAnimatedPresence(openMenu === 'map', 180);
   const detailOverlay = useAnimatedValue(openEvent, 240);
   const customOverlay = useAnimatedValue(customRecord, 240);
-  const modalOpen = pickerOpen || customModalOpen || Boolean(customRecord) || Boolean(openEvent);
+  const modalOpen =
+    onboardingOpen || pickerOpen || customModalOpen || Boolean(customRecord) || Boolean(openEvent);
 
   useEffect(() => {
     const el = mainBgRef.current as (HTMLDivElement & { inert?: boolean }) | null;
@@ -213,9 +221,13 @@ export function AtlasApp({
 
     // Hydrate shared custom day URL (?custom=1&d=...&lat=...&lon=...&city=...&t=...)
     const search = window.location.search;
-    if (!search) return;
-    const params = new URLSearchParams(search);
-    if (params.get('custom') !== '1') return;
+    const params = search ? new URLSearchParams(search) : null;
+    if (params?.get('custom') !== '1') {
+      if (!hasSeenOnboarding()) {
+        setOnboardingOpen(true);
+      }
+      return;
+    }
 
     const parsed = parseCustomShareParams(search);
     if (!parsed) {
@@ -343,6 +355,11 @@ export function AtlasApp({
       }
 
       if (e.key === 'Escape') {
+        if (onboardingOpen) {
+          e.preventDefault();
+          handleCloseOnboarding();
+          return;
+        }
         if (openMenu !== 'none') {
           e.preventDefault();
           setOpenMenu('none');
@@ -374,7 +391,7 @@ export function AtlasApp({
         return;
       }
 
-      if (openEvent || pickerOpen || customModalOpen || customRecord || openMenu !== 'none') return;
+      if (onboardingOpen || openEvent || pickerOpen || customModalOpen || customRecord || openMenu !== 'none') return;
 
       if ((e.shiftKey && e.key === 'ArrowLeft') || e.key === '[') {
         e.preventDefault();
@@ -394,7 +411,7 @@ export function AtlasApp({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [mmdd, filteredEvents, activeEventId, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
+  }, [mmdd, filteredEvents, activeEventId, onboardingOpen, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -467,6 +484,11 @@ export function AtlasApp({
     if (typeof window !== 'undefined' && window.location.search.includes('custom=1')) {
       window.history.replaceState({}, '', window.location.pathname);
     }
+  };
+
+  const handleCloseOnboarding = () => {
+    markOnboardingSeen();
+    setOnboardingOpen(false);
   };
 
   const stepDateWithMotion = (delta: -1 | 1) => {
@@ -749,7 +771,7 @@ export function AtlasApp({
               </button>
             </div>
 
-            {/* Right Group: My Day (🎂), Map Style, Theme Toggle, About */}
+            {/* Right Group: My Day (🎂), Map Style, About, Theme Toggle (far right edge) */}
             <div ref={rightControlsRef} class="pointer-events-auto relative flex shrink-0 items-center gap-1 max-[359px]:gap-0.5 sm:gap-1.5">
               <button
                 type="button"
@@ -874,7 +896,39 @@ export function AtlasApp({
               )}
             </div>
 
-            {/* Dark / Light Circular Reveal Toggle */}
+            {/* About Trigger (popover anchored to rightControlsRef right edge to prevent mobile clipping) */}
+            <button
+              ref={aboutTriggerRef}
+              type="button"
+              onClick={() => setOpenMenu((m) => (m === 'about' ? 'none' : 'about'))}
+              class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
+                openMenu === 'about'
+                  ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
+                  : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
+              }`}
+              aria-label="소개"
+              aria-expanded={openMenu === 'about'}
+              aria-controls="about-modal-popover"
+              title="소개"
+            >
+              <svg
+                class="h-4 w-4 sm:hidden"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+              <span class="hidden sm:inline">소개</span>
+            </button>
+
+            {/* Dark / Light Circular Reveal Toggle (far right edge) */}
             <button
               type="button"
               onClick={(e) => toggleTheme(e)}
@@ -919,44 +973,16 @@ export function AtlasApp({
               )}
             </button>
 
-            {/* About Popover (icon-only on <640px to guarantee 360px fit) */}
-            <div class="relative">
-              <button
-                type="button"
-                onClick={() => setOpenMenu((m) => (m === 'about' ? 'none' : 'about'))}
-                class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
-                  openMenu === 'about'
-                    ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
-                    : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
-                }`}
-                aria-label="소개"
-                aria-expanded={openMenu === 'about'}
-                aria-controls="about-modal-popover"
-                title="소개"
-              >
-                <svg
-                  class="h-4 w-4 sm:hidden"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="12" cy="12" r="9" />
-                  <line x1="12" y1="16" x2="12" y2="12" />
-                  <line x1="12" y1="8" x2="12.01" y2="8" />
-                </svg>
-                <span class="hidden sm:inline">소개</span>
-              </button>
-
-              <AboutModal
-                open={openMenu === 'about'}
-                locale={locale}
-                onClose={() => setOpenMenu('none')}
-              />
-            </div>
+            <AboutModal
+              open={openMenu === 'about'}
+              locale={locale}
+              onClose={() => setOpenMenu('none')}
+              onOpenOnboarding={() => {
+                setOpenMenu('none');
+                aboutTriggerRef.current?.focus({ preventScroll: true });
+                setOnboardingOpen(true);
+              }}
+            />
           </div>
         </div>
       </header>
@@ -1052,6 +1078,13 @@ export function AtlasApp({
           onTrustOpenChange={setTrustOpen}
         />
       )}
+
+      {/* Layer 75: Minimal First-Visit Onboarding Overlay */}
+      <OnboardingModal
+        open={onboardingOpen}
+        locale={locale}
+        onClose={handleCloseOnboarding}
+      />
 
       {/* Layer 60: Date Picker Modal */}
       <DatePickerModal

@@ -88,6 +88,13 @@ export interface Messages {
     backHome: string;
     availableDatesHeading: string;
   };
+  onboarding: {
+    title: string;
+    subtitle: string;
+    steps: [string, string, string];
+    start: string;
+    reopenLabel: string;
+  };
   customDay: {
     title: string;
     sameDayHistoryHeading: string;
@@ -236,6 +243,17 @@ export const ko: Messages = {
       '요청하신 날짜나 사건 주소가 아직 아카이브에 없거나 잘못된 경로입니다. 검증된 기록이 남아 있는 날짜로 이동해 보세요.',
     backHome: '첫 화면으로 돌아가기',
     availableDatesHeading: '검증된 기록이 있는 날짜',
+  },
+  onboarding: {
+    title: '그날의 하늘',
+    subtitle: '역사적 사건이 일어난 그날, 그곳의 실제 하늘을 기록합니다.',
+    steps: [
+      '날짜와 지도에서 사건 선택',
+      '좌우 스와이프로 같은 날 사건 이동',
+      '내 날로 생일과 기념일 하늘 저장',
+    ],
+    start: '시작하기',
+    reopenLabel: '사용법',
   },
   customDay: {
     title: '내 날의 하늘',
