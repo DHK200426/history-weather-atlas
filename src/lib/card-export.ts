@@ -18,8 +18,8 @@ const ERA_LABELS_KO: Record<EraCode, string> = {
   'world-modern': '세계사 · 근현대',
 };
 
-const SANS = '"Pretendard Variable", "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif';
-const SERIF = '"Noto Serif KR", "AppleMyungjo", "Batang", Georgia, serif';
+const SANS = '"Pretendard Variable", "Pretendard", system-ui, -apple-system, sans-serif';
+const SERIF = SANS;
 
 function fmtMinus(n: number, digits = 1): string {
   return n.toFixed(digits).replace('-', '\u2212');

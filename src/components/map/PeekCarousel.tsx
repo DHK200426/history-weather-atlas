@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
-import { getMessages } from '@/i18n';
 import { getWeatherEmoji } from '@/lib/theme';
 import { isFiniteNumber } from '@/lib/safe-url';
 
@@ -11,7 +10,6 @@ export interface PeekCarouselProps {
   locale?: Locale;
   onSelectEvent: (eventId: string) => void;
   onOpenEvent: (event: HistoricalEvent) => void;
-  onOpenTrust: (event: HistoricalEvent) => void;
 }
 
 function formatCompactPeekTemp(ev: HistoricalEvent): string | null {
@@ -30,17 +28,29 @@ export function PeekCarousel({
   events,
   activeEventId,
   loading = false,
-  locale = 'ko',
   onSelectEvent,
   onOpenEvent,
-  onOpenTrust,
 }: PeekCarouselProps) {
-  const t = getMessages(locale);
-  const scrollerRef = useRef<HTMLDivElement | null>(null);
-  const cardRefs = useRef<Record<string, HTMLElement | null>>({});
-  const scrollTimerRef = useRef<number | null>(null);
-  const programmaticRef = useRef(false);
   const [collapsed, setCollapsed] = useState(false);
+  const [dragX, setDragX] = useState(0);
+  const [isDragging, setIsDragging] = useState(false);
+  const [isDesktop, setIsDesktop] = useState(
+    () => (typeof window !== 'undefined' ? window.innerWidth >= 640 : true),
+  );
+
+  const pointerStartRef = useRef<{ x: number; y: number; time: number; id: number } | null>(null);
+  const draggingAxisRef = useRef<'none' | 'x' | 'y'>('none');
+  const wasDraggedRef = useRef(false);
+  const wheelCooldownRef = useRef(0);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const mq = window.matchMedia('(min-width: 640px)');
+    const onChange = () => setIsDesktop(mq.matches);
+    onChange();
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
 
   const activeIndex = Math.max(
     0,
@@ -48,60 +58,98 @@ export function PeekCarousel({
   );
   const activeEvent = events[activeIndex] ?? events[0] ?? null;
 
-  useEffect(() => {
-    if (!activeEventId || collapsed) return;
-    const card = cardRefs.current[activeEventId];
-    if (!card) return;
-    programmaticRef.current = true;
-    card.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-    const timer = window.setTimeout(() => {
-      programmaticRef.current = false;
-    }, 480);
-    return () => window.clearTimeout(timer);
-  }, [activeEventId, events.length, collapsed]);
-
-  const handleScroll = () => {
-    if (programmaticRef.current) return;
-    if (scrollTimerRef.current) window.clearTimeout(scrollTimerRef.current);
-
-    scrollTimerRef.current = window.setTimeout(() => {
-      const scroller = scrollerRef.current;
-      if (!scroller) return;
-      const centerX = scroller.scrollLeft + scroller.clientWidth / 2;
-
-      let closestId: string | null = null;
-      let minDist = Number.POSITIVE_INFINITY;
-      for (const ev of events) {
-        const el = cardRefs.current[ev.id];
-        if (!el) continue;
-        const cardCenter = el.offsetLeft + el.offsetWidth / 2;
-        const dist = Math.abs(cardCenter - centerX);
-        if (dist < minDist) {
-          minDist = dist;
-          closestId = ev.id;
-        }
-      }
-      if (closestId && closestId !== activeEventId) {
-        onSelectEvent(closestId);
-      }
-    }, 120);
-  };
-
   const stepCard = (delta: -1 | 1) => {
-    if (events.length === 0) return;
+    if (events.length <= 1) return;
     const nextIdx = (activeIndex + delta + events.length) % events.length;
     onSelectEvent(events[nextIdx].id);
   };
 
+  const handlePointerDown = (e: PointerEvent) => {
+    if (events.length <= 1) return;
+    const target = e.target as HTMLElement | null;
+    if (target?.closest('button')) return;
+    pointerStartRef.current = { x: e.clientX, y: e.clientY, time: Date.now(), id: e.pointerId };
+    draggingAxisRef.current = 'none';
+    wasDraggedRef.current = false;
+  };
+
+  const handlePointerMove = (e: PointerEvent) => {
+    const start = pointerStartRef.current;
+    if (!start || start.id !== e.pointerId) return;
+
+    const dx = e.clientX - start.x;
+    const dy = e.clientY - start.y;
+
+    if (draggingAxisRef.current === 'none') {
+      if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+      if (Math.abs(dx) >= Math.abs(dy)) {
+        draggingAxisRef.current = 'x';
+        setIsDragging(true);
+        wasDraggedRef.current = true;
+      } else {
+        draggingAxisRef.current = 'y';
+        return;
+      }
+    }
+
+    if (draggingAxisRef.current !== 'x') return;
+
+    const atStart = activeIndex === 0 && dx > 0;
+    const atEnd = activeIndex === events.length - 1 && dx < 0;
+    const damped = atStart || atEnd ? dx * 0.34 : dx;
+    setDragX(Math.max(-240, Math.min(240, damped)));
+  };
+
+  const finishPointerDrag = (e: PointerEvent) => {
+    const start = pointerStartRef.current;
+    if (!start || start.id !== e.pointerId) return;
+
+    const dx = e.clientX - start.x;
+    const elapsed = Math.max(1, Date.now() - start.time);
+    const velocity = dx / elapsed;
+
+    if (draggingAxisRef.current === 'x') {
+      const shouldAdvance = dx < -46 || (dx < -20 && velocity < -0.35);
+      const shouldRetreat = dx > 46 || (dx > 20 && velocity > 0.35);
+
+      if (shouldAdvance && activeIndex < events.length - 1) {
+        onSelectEvent(events[activeIndex + 1].id);
+      } else if (shouldRetreat && activeIndex > 0) {
+        onSelectEvent(events[activeIndex - 1].id);
+      }
+      window.setTimeout(() => {
+        wasDraggedRef.current = false;
+      }, 60);
+    }
+
+    pointerStartRef.current = null;
+    draggingAxisRef.current = 'none';
+    setIsDragging(false);
+    setDragX(0);
+  };
+
+  const handleWheel = (e: WheelEvent) => {
+    if (events.length <= 1) return;
+    if (Math.abs(e.deltaX) < 22 || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    const now = Date.now();
+    if (now - wheelCooldownRef.current < 320) return;
+    wheelCooldownRef.current = now;
+    if (e.deltaX > 0 && activeIndex < events.length - 1) {
+      onSelectEvent(events[activeIndex + 1].id);
+    } else if (e.deltaX < 0 && activeIndex > 0) {
+      onSelectEvent(events[activeIndex - 1].id);
+    }
+  };
+
   if (loading && events.length === 0) {
     return (
-      <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.65rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-4">
-        <div class="mx-auto w-full max-w-[360px] animate-pulse rounded-2xl border border-slate-700/60 bg-[#0b101b]/88 p-3 backdrop-blur-xl sm:max-w-[400px] sm:p-4">
-          <div class="h-3 w-32 rounded bg-slate-800" />
-          <div class="mt-2 h-4 w-48 rounded bg-slate-700/80" />
-          <div class="mt-2.5 flex items-center justify-between">
-            <div class="h-6 w-20 rounded bg-slate-800" />
-            <div class="h-7 w-16 rounded-full bg-slate-800" />
+      <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
+        <div class="hwa-liquid-card-active mx-auto w-full max-w-[360px] animate-pulse rounded-[22px] p-4 sm:max-w-[420px] sm:p-5">
+          <div class="h-3 w-32 rounded bg-[var(--hwa-surface-subtle)]" />
+          <div class="mt-2.5 h-4 w-52 rounded bg-[var(--hwa-surface-subtle)]" />
+          <div class="mt-3 flex items-center justify-between">
+            <div class="h-6 w-20 rounded bg-[var(--hwa-surface-subtle)]" />
+            <div class="h-8 w-16 rounded-full bg-[var(--hwa-surface-subtle)]" />
           </div>
         </div>
       </div>
@@ -110,13 +158,13 @@ export function PeekCarousel({
 
   if (events.length === 0 || !activeEvent) return null;
 
-  // Ultra-slim collapsed bar so mobile users can inspect almost 100% of the map freely
+  // Slim Liquid Glass collapsed bar
   if (collapsed) {
     const isDoc = activeEvent.weather.measurement === 'documentary';
     const compactTemp = formatCompactPeekTemp(activeEvent);
     return (
-      <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] sm:px-6 sm:pb-4">
-        <div class="pointer-events-auto mx-auto flex max-w-[420px] items-center justify-between gap-2 rounded-full border border-slate-700/80 bg-[#0c1322]/94 px-3.5 py-2 shadow-[0_10px_30px_rgba(0,0,0,0.65)] backdrop-blur-xl">
+      <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.65rem,env(safe-area-inset-bottom))] sm:px-6 sm:pb-5">
+        <div class="hwa-liquid-glass pointer-events-auto mx-auto flex max-w-[440px] items-center justify-between gap-2 rounded-full px-4 py-2">
           <button
             type="button"
             onClick={() => setCollapsed(false)}
@@ -125,31 +173,31 @@ export function PeekCarousel({
             <span class="shrink-0 text-sm leading-none" aria-hidden="true">
               {getWeatherEmoji(activeEvent.weather.condition_code)}
             </span>
-            <span class="min-w-0 flex-1 truncate text-xs font-medium text-white">
+            <span class="min-w-0 flex-1 truncate text-xs font-bold text-[var(--hwa-text)]">
               {activeEvent.title}
             </span>
-            <span class="shrink-0 whitespace-nowrap font-mono text-xs tabular-nums text-sky-200">
+            <span class="shrink-0 whitespace-nowrap text-xs font-bold tabular-nums text-[var(--hwa-accent-text)]">
               {isDoc ? activeEvent.weather.label : (compactTemp ?? activeEvent.weather.label)}
             </span>
           </button>
 
           {events.length > 1 && (
-            <div class="flex shrink-0 items-center gap-0.5">
+            <div class="flex shrink-0 items-center gap-1">
               <button
                 type="button"
                 onClick={() => stepCard(-1)}
-                class="flex h-7 w-7 items-center justify-center rounded-full text-sm text-slate-300 hover:bg-slate-800 hover:text-white"
+                class="flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
                 aria-label="이전 사건"
               >
                 ‹
               </button>
-              <span class="font-mono text-[10px] tabular-nums text-slate-400">
+              <span class="text-xs font-semibold tabular-nums text-[var(--hwa-text-muted)]">
                 {activeIndex + 1}/{events.length}
               </span>
               <button
                 type="button"
                 onClick={() => stepCard(1)}
-                class="flex h-7 w-7 items-center justify-center rounded-full text-sm text-slate-300 hover:bg-slate-800 hover:text-white"
+                class="flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
                 aria-label="다음 사건"
               >
                 ›
@@ -160,7 +208,7 @@ export function PeekCarousel({
           <button
             type="button"
             onClick={() => setCollapsed(false)}
-            class="shrink-0 whitespace-nowrap rounded-full border border-slate-600/80 bg-slate-900/90 px-2.5 py-1 text-[11px] font-medium text-slate-200 hover:text-white"
+            class="shrink-0 whitespace-nowrap rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 py-1 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)]"
             aria-label="카드 펼치기"
           >
             펼치기 ⌃
@@ -170,92 +218,146 @@ export function PeekCarousel({
     );
   }
 
+  const cardStepX = isDesktop ? 290 : 216;
+  const dragProgress = dragX / cardStepX;
+
   return (
     <div
-      class={`pointer-events-none fixed inset-x-0 bottom-0 z-20 pb-[max(0.55rem,env(safe-area-inset-bottom))] transition-opacity duration-200 sm:pb-4 ${
+      class={`pointer-events-none fixed inset-x-0 bottom-0 z-20 pb-[max(0.75rem,env(safe-area-inset-bottom))] transition-opacity duration-200 sm:pb-6 ${
         loading ? 'opacity-65' : 'opacity-100'
       }`}
     >
-      {/* Compact controls bar: event switcher (visible on mobile + desktop) & collapse toggle */}
-      <div class="mx-auto mb-1.5 flex max-w-5xl items-center justify-between gap-2 px-3 sm:mb-2 sm:px-6">
-        <span class="pointer-events-auto hidden rounded-full border border-slate-700/70 bg-slate-950/78 px-3 py-1 text-[11px] text-slate-300 backdrop-blur-md sm:inline-flex">
-          {t.map.swipeHint}
-        </span>
-
+      {/* Slim Top Controls: Counter (with mobile tap arrows) & Collapse */}
+      <div class="mx-auto mb-2.5 flex max-w-[420px] items-center justify-between gap-2 px-3 sm:max-w-[560px] sm:px-0">
         {events.length > 1 ? (
-          <div class="pointer-events-auto flex items-center gap-1">
+          <div class="pointer-events-auto flex items-center gap-1.5">
+            {/* Mobile prev/next buttons (desktop uses large flanking arrows beside the deck) */}
             <button
               type="button"
               onClick={() => stepCard(-1)}
-              class="flex h-7 w-7 items-center justify-center rounded-full border border-slate-700/80 bg-slate-950/88 text-sm text-slate-200 backdrop-blur-md transition hover:border-slate-500 hover:text-white sm:h-8 sm:w-8"
+              class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:hidden"
               aria-label="이전 사건 카드"
             >
               ‹
             </button>
-            <span class="whitespace-nowrap rounded-full border border-slate-800 bg-slate-950/88 px-2.5 py-1 font-mono text-[11px] tabular-nums text-slate-200 backdrop-blur-md">
+            <span class="hwa-liquid-glass whitespace-nowrap rounded-full px-3 py-1 text-xs font-bold tabular-nums text-[var(--hwa-text)]">
               {activeIndex + 1} / {events.length}
             </span>
             <button
               type="button"
               onClick={() => stepCard(1)}
-              class="flex h-7 w-7 items-center justify-center rounded-full border border-slate-700/80 bg-slate-950/88 text-sm text-slate-200 backdrop-blur-md transition hover:border-slate-500 hover:text-white sm:h-8 sm:w-8"
+              class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:hidden"
               aria-label="다음 사건 카드"
             >
               ›
             </button>
           </div>
         ) : (
-          <span class="sm:hidden" />
+          <span />
         )}
 
         <button
           type="button"
           onClick={() => setCollapsed(true)}
-          class="pointer-events-auto flex h-7 items-center gap-1 whitespace-nowrap rounded-full border border-slate-700/80 bg-slate-950/88 px-2.5 text-[11px] font-medium text-slate-300 backdrop-blur-md transition hover:border-slate-500 hover:text-white sm:h-8 sm:px-3"
+          class="hwa-liquid-glass pointer-events-auto flex h-8 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           aria-label="하단 카드 접기"
         >
-          <span>지도 보기</span>
+          <span>접기</span>
           <span aria-hidden="true">⌄</span>
         </button>
       </div>
 
-      {/* Horizontal scroll-snap Peek deck (slim & crisp on mobile so map stays open) */}
-      <div
-        ref={scrollerRef}
-        onScroll={handleScroll}
-        class="no-scrollbar pointer-events-auto flex snap-x snap-mandatory gap-2.5 overflow-x-auto scroll-smooth px-3 pb-0.5 sm:gap-3 sm:px-[max(1.5rem,calc(50vw-215px))]"
-        role="region"
-        aria-label="날짜별 역사 사건 카드 목록"
-      >
-        {events.map((ev) => {
-          const isActive = ev.id === activeEventId;
-          const regionColor = ev.region === 'kr' ? '#e07a5f' : '#60a5fa';
-          const isDoc = ev.weather.measurement === 'documentary';
-          const tempText = formatCompactPeekTemp(ev);
-
-          return (
-            <article
-              key={ev.id}
-              ref={(node) => {
-                cardRefs.current[ev.id] = node;
-              }}
-              onClick={() => {
-                if (isActive) {
-                  onOpenEvent(ev);
-                } else {
-                  onSelectEvent(ev.id);
-                }
-              }}
-              class={`w-[88vw] max-w-[360px] shrink-0 cursor-pointer snap-center rounded-2xl border p-3 backdrop-blur-xl transition-all duration-200 sm:w-[400px] sm:max-w-[410px] sm:p-4 ${
-                isActive
-                  ? 'border-sky-400/55 bg-[#0c1322]/94 shadow-[0_12px_36px_rgba(0,0,0,0.68)]'
-                  : 'border-slate-700/60 bg-[#0b101b]/82 opacity-80 hover:border-slate-500/80 hover:opacity-100'
-              }`}
+      {/* 3D Liquid Glass Coverflow Stage + Large Desktop Side Arrows */}
+      <div class="relative mx-auto flex w-full max-w-5xl items-center justify-center">
+        {/* Large Left Arrow (Desktop/Tablet) */}
+        {events.length > 1 && (
+          <button
+            type="button"
+            onClick={() => stepCard(-1)}
+            class="hwa-liquid-glass pointer-events-auto absolute left-4 z-50 hidden h-12 w-12 items-center justify-center rounded-full text-[var(--hwa-text)] transition duration-200 hover:scale-105 hover:border-[var(--hwa-border-strong)] active:scale-95 sm:flex md:left-8"
+            aria-label="이전 사건 카드"
+            title="이전 카드"
+          >
+            <svg
+              class="h-5 w-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
             >
-              {/* Row 1: Date & Location + subtle info button */}
-              <div class="flex items-start justify-between gap-2">
-                <div class="min-w-0 flex-1">
-                  <p class="flex items-center gap-1.5 truncate text-[11px] tabular-nums text-slate-400">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+        )}
+
+        {/* 3D Coverflow Deck */}
+        <div
+          class="hwa-deck-stage pointer-events-auto relative flex h-[132px] w-full items-center justify-center overflow-visible select-none sm:h-[186px]"
+          role="region"
+          aria-label="날짜별 역사 사건 카드"
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={finishPointerDrag}
+          onPointerCancel={finishPointerDrag}
+          onWheel={handleWheel}
+        >
+          {events.map((ev, idx) => {
+            const offset = idx - activeIndex;
+            const pos = offset + dragProgress;
+            const absPos = Math.abs(pos);
+            const isActive = idx === activeIndex;
+            const isVisible = absPos <= 2.45;
+
+            const sign = pos === 0 ? 0 : pos > 0 ? 1 : -1;
+            const compressed =
+              absPos <= 1
+                ? pos * cardStepX
+                : sign * (cardStepX + (absPos - 1) * (cardStepX * 0.52));
+
+            const translateY = Math.min(absPos, 2.3) * 11;
+            const translateZ = -Math.min(absPos, 2.5) * 96;
+            const rotateY = Math.max(-26, Math.min(26, -pos * 15));
+            const scale = Math.max(0.72, 1 - Math.min(absPos, 2.4) * 0.13);
+            const opacity = !isVisible ? 0 : Math.max(0.24, 1 - Math.min(absPos, 2.2) * 0.42);
+            const blurPx = absPos < 0.06 ? 0 : Math.min(4.8, absPos * 2.4);
+            const zIndex = Math.max(1, Math.round(40 - absPos * 12));
+
+            const regionColor = ev.region === 'kr' ? '#e07a5f' : '#38bdf8';
+            const isDoc = ev.weather.measurement === 'documentary';
+            const tempText = formatCompactPeekTemp(ev);
+
+            return (
+              <article
+                key={ev.id}
+                onClick={() => {
+                  if (wasDraggedRef.current) return;
+                  if (isActive) {
+                    onOpenEvent(ev);
+                  } else {
+                    onSelectEvent(ev.id);
+                  }
+                }}
+                aria-current={isActive ? 'true' : undefined}
+                style={{
+                  transform: `translate3d(${compressed.toFixed(1)}px, ${translateY.toFixed(1)}px, ${translateZ.toFixed(1)}px) rotateY(${rotateY.toFixed(2)}deg) scale(${scale.toFixed(3)})`,
+                  opacity: opacity.toFixed(3),
+                  filter: blurPx > 0.05 ? `blur(${blurPx.toFixed(2)}px)` : 'none',
+                  zIndex,
+                  pointerEvents: isVisible ? 'auto' : 'none',
+                  transition: isDragging
+                    ? 'border-color 0.2s ease, box-shadow 0.2s ease'
+                    : 'transform 0.46s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.36s ease, filter 0.36s ease, border-color 0.24s ease, box-shadow 0.28s ease',
+                }}
+                class={`hwa-deck-card absolute w-[86vw] max-w-[356px] cursor-pointer rounded-[22px] p-4 sm:w-[420px] sm:max-w-[420px] sm:p-5 ${
+                  isActive ? 'hwa-liquid-card-active' : 'hwa-liquid-card hover:border-[var(--hwa-border-strong)]'
+                }`}
+              >
+                {/* Row 1: Date · Location + Title (clean, no confusing ⓘ button) */}
+                <div class="min-w-0">
+                  <p class="flex items-center gap-1.5 truncate text-[11px] font-semibold tabular-nums text-[var(--hwa-text-muted)]">
                     <span
                       class="h-1.5 w-1.5 shrink-0 rounded-full"
                       style={{ background: regionColor }}
@@ -263,102 +365,83 @@ export function PeekCarousel({
                     />
                     <span class="truncate">{ev.display_date} · {ev.location.name}</span>
                   </p>
-                  <h2 class="font-editorial mt-0.5 line-clamp-1 text-[14.5px] font-semibold tracking-tight text-white sm:mt-1 sm:text-[16px]">
+                  <h2 class="mt-1 line-clamp-1 text-[15px] font-bold tracking-[-0.02em] text-[var(--hwa-text)] sm:text-[17px]">
                     {ev.title}
                   </h2>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onOpenTrust(ev);
-                  }}
-                  class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-700/80 bg-slate-900/70 text-[11px] text-slate-400 transition hover:border-slate-500 hover:text-white"
-                  title={t.detail.openTrustDrawer}
-                  aria-label={t.detail.openTrustDrawer}
-                >
-                  ⓘ
-                </button>
-              </div>
-
-              {/* Row 2: Weather summary + Open CTA (strictly non-colliding on 360px mobile) */}
-              <div class="mt-2 flex items-center justify-between gap-2 sm:mt-3 sm:gap-3">
-                <div class="flex min-w-0 flex-1 items-center gap-2 overflow-hidden sm:gap-2.5">
-                  {isDoc ? (
-                    <>
-                      {ev.weather.hanja_seal && (
-                        <span class="hanja-seal flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-sm font-bold sm:h-9 sm:w-9 sm:text-base">
-                          {ev.weather.hanja_seal}
-                        </span>
-                      )}
-                      <div class="min-w-0 flex-1">
-                        <p class="truncate text-xs font-medium text-slate-100 sm:text-sm">
-                          {getWeatherEmoji(ev.weather.condition_code)} {ev.weather.label}
-                        </p>
-                        <p class="truncate text-[10px] text-slate-400 sm:text-[11px]">
-                          {t.weather.noNumericTemp}
-                        </p>
-                      </div>
-                    </>
-                  ) : (
-                    <>
-                      <span class="shrink-0 whitespace-nowrap font-mono text-[17px] font-medium tracking-tight tabular-nums text-white sm:text-xl sm:font-light">
-                        {tempText ?? '—'}
-                      </span>
-                      <div class="min-w-0 flex-1">
-                        <span class="block truncate text-xs font-medium text-slate-200">
-                          {getWeatherEmoji(ev.weather.condition_code)} {ev.weather.label}
-                        </span>
-                        {ev.weather.grade === 'B' && (
-                          <span class="hidden truncate text-[10px] text-slate-400 tabular-nums sm:block">
-                            광역 재분석
+                {/* Row 2: Weather Metric + Clean Open CTA */}
+                <div class="mt-2.5 flex items-center justify-between gap-3 sm:mt-3.5">
+                  <div class="flex min-w-0 flex-1 items-center gap-2.5 overflow-hidden">
+                    {isDoc ? (
+                      <>
+                        {ev.weather.hanja_seal && (
+                          <span class="hanja-seal flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-sm font-bold sm:h-9 sm:w-9 sm:text-base">
+                            {ev.weather.hanja_seal}
                           </span>
                         )}
-                      </div>
-                    </>
-                  )}
+                        <span class="truncate text-sm font-bold text-[var(--hwa-text)]">
+                          {getWeatherEmoji(ev.weather.condition_code)} {ev.weather.label}
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        <span class="shrink-0 whitespace-nowrap text-xl font-bold tracking-tight tabular-nums text-[var(--hwa-text)] sm:text-2xl">
+                          {tempText ?? '—'}
+                        </span>
+                        <span class="truncate text-xs font-semibold text-[var(--hwa-text-secondary)] sm:text-sm">
+                          {getWeatherEmoji(ev.weather.condition_code)} {ev.weather.label}
+                        </span>
+                      </>
+                    )}
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelectEvent(ev.id);
+                      onOpenEvent(ev);
+                    }}
+                    class="flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-[var(--hwa-glass-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-bold text-[var(--hwa-text)] transition hover:border-[var(--hwa-accent-border)] hover:bg-[var(--hwa-accent-soft)] hover:text-[var(--hwa-accent-text)] sm:h-9 sm:px-4"
+                  >
+                    상세 →
+                  </button>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onSelectEvent(ev.id);
-                    onOpenEvent(ev);
-                  }}
-                  class="flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-white/15 bg-white/12 px-3 text-[11px] font-medium text-slate-100 transition hover:bg-white/22 sm:h-9 sm:px-3.5 sm:text-xs"
-                >
-                  <span class="sm:hidden">상세 →</span>
-                  <span class="hidden sm:inline">{t.map.openDetail} →</span>
-                </button>
-              </div>
-
-              {/* Row 3: One-liner shown on tablet/desktop only so mobile keeps the map wide open */}
-              <p class="mt-2 hidden line-clamp-2 break-keep text-xs leading-relaxed text-slate-300 sm:block">
-                {ev.one_liner}
-              </p>
-            </article>
-          );
-        })}
-      </div>
-
-      {/* Subtle mobile pagination dots */}
-      {events.length > 1 && (
-        <div class="pointer-events-auto mt-1.5 flex justify-center gap-1.5 sm:hidden">
-          {events.map((ev) => (
-            <button
-              key={ev.id}
-              type="button"
-              onClick={() => onSelectEvent(ev.id)}
-              class={`h-1.5 rounded-full transition-all ${
-                ev.id === activeEventId ? 'w-5 bg-sky-300' : 'w-1.5 bg-slate-600'
-              }`}
-              aria-label={ev.title}
-            />
-          ))}
+                {/* Row 3: Concise one-liner on tablet/desktop */}
+                <p class="mt-2.5 hidden line-clamp-2 break-keep text-xs font-medium leading-relaxed text-[var(--hwa-text-secondary)] sm:block">
+                  {ev.one_liner}
+                </p>
+              </article>
+            );
+          })}
         </div>
-      )}
+
+        {/* Large Right Arrow (Desktop/Tablet) */}
+        {events.length > 1 && (
+          <button
+            type="button"
+            onClick={() => stepCard(1)}
+            class="hwa-liquid-glass pointer-events-auto absolute right-4 z-50 hidden h-12 w-12 items-center justify-center rounded-full text-[var(--hwa-text)] transition duration-200 hover:scale-105 hover:border-[var(--hwa-border-strong)] active:scale-95 sm:flex md:right-8"
+            aria-label="다음 사건 카드"
+            title="다음 카드"
+          >
+            <svg
+              class="h-5 w-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        )}
+      </div>
     </div>
   );
 }

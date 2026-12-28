@@ -32,7 +32,7 @@ const ogImageUrl = new URL(safeOgPath, siteBase).toString();
 ---
 
 <!doctype html>
-<html lang={locale} class="dark">
+<html lang={locale} data-theme="dark" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -41,15 +41,9 @@ const ogImageUrl = new URL(safeOgPath, siteBase).toString();
     {noIndex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap"
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t.site.name} />
@@ -61,9 +55,24 @@ const ogImageUrl = new URL(safeOgPath, siteBase).toString();
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={ogImageUrl} />
-    <meta name="theme-color" content="#090d14" />
+    <meta name="theme-color" content="#070b12" />
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('hwa-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.setAttribute('data-theme', theme);
+          root.classList.toggle('dark', theme === 'dark');
+          root.classList.toggle('light', theme === 'light');
+          root.style.colorScheme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#eef2f7' : '#070b12');
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="min-h-dvh bg-[#090d14] text-[#f4f6fa] antialiased selection:bg-sky-400/25">
+  <body class="min-h-dvh bg-[var(--hwa-bg)] text-[var(--hwa-text)] antialiased selection:bg-sky-400/25">
     <slot />
   </body>
 </html>

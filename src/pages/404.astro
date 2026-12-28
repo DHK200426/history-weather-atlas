@@ -18,28 +18,28 @@ const availableDays = FEATURED_SAMPLE_DAYS.filter((d) => Boolean(index.days[d]))
 >
   <main class="mx-auto flex min-h-dvh max-w-3xl flex-col justify-center gap-8 px-6 py-16">
     <div class="space-y-4">
-      <p class="font-mono text-xs tracking-[0.22em] text-sky-300/85 uppercase">
+      <p class="text-xs font-bold tracking-wider text-[var(--hwa-accent-text)]">
         {t.notFound.code}
       </p>
-      <h1 class="font-editorial text-3xl font-semibold tracking-tight text-slate-50 sm:text-4xl">
+      <h1 class="text-3xl font-bold tracking-[-0.03em] text-[var(--hwa-text)] sm:text-4xl">
         {t.notFound.title}
       </h1>
-      <p class="max-w-xl text-sm leading-relaxed text-slate-400">
+      <p class="max-w-xl text-sm leading-relaxed text-[var(--hwa-text-muted)]">
         {t.notFound.description}
       </p>
       <div class="pt-2">
         <a
           href="/"
-          class="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900 px-5 py-2.5 text-sm font-medium text-slate-100 transition hover:border-slate-500 hover:bg-slate-800"
+          class="inline-flex items-center gap-2 rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface)] px-5 py-2.5 text-sm font-semibold text-[var(--hwa-text)] shadow-[var(--hwa-shadow-soft)] transition hover:border-[var(--hwa-border-strong)]"
         >
           ← {t.notFound.backHome}
         </a>
       </div>
     </div>
 
-    <section class="space-y-3 border-t border-slate-800/80 pt-8">
-      <h2 class="text-xs font-medium tracking-[0.18em] text-slate-400 uppercase">
-        {t.notFound.availableDatesHeading} ({index.active_days}일 중 대표 기록)
+    <section class="space-y-3 border-t border-[var(--hwa-border-subtle)] pt-8">
+      <h2 class="text-xs font-bold text-[var(--hwa-text-muted)]">
+        {t.notFound.availableDatesHeading}
       </h2>
       <div class="grid gap-3 sm:grid-cols-2">
         {availableDays.map((mmdd) => {
@@ -47,17 +47,17 @@ const availableDays = FEATURED_SAMPLE_DAYS.filter((d) => Boolean(index.days[d]))
           return (
             <a
               href={buildDayPath(mmdd, 'ko')}
-              class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 transition hover:border-slate-600 hover:bg-slate-900"
+              class="rounded-2xl border border-[var(--hwa-border)] bg-[var(--hwa-surface)] p-4 transition hover:border-[var(--hwa-accent-border)]"
             >
               <div class="flex items-center justify-between gap-2">
-                <span class="font-editorial text-base font-semibold text-slate-100">
+                <span class="text-base font-bold text-[var(--hwa-text)]">
                   {getWeatherEmoji(day.featured_condition)} {formatMmddKo(mmdd)}
                 </span>
-                <span class="rounded-full border border-slate-700/80 bg-slate-950/60 px-2 py-0.5 font-mono text-[11px] tabular-nums text-slate-300">
+                <span class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-2 py-0.5 text-[11px] font-medium tabular-nums text-[var(--hwa-text-secondary)]">
                   {day.count}건
                 </span>
               </div>
-              <p class="mt-1.5 line-clamp-1 text-xs text-slate-400">{day.featured_title}</p>
+              <p class="mt-1.5 line-clamp-1 text-xs text-[var(--hwa-text-muted)]">{day.featured_title}</p>
             </a>
           );
         })}

@@ -1,4 +1,3 @@
-import { useEffect } from 'preact/hooks';
 import type { Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
@@ -12,119 +11,83 @@ export interface AboutModalProps {
 }
 
 const WEATHER_STACK = [
-  { era: '1940 ~ 현재 (글로벌)', source: 'Open-Meteo · Copernicus ERA5 (~25km)', grade: 'A' as const },
-  { era: '1904 ~ 현재 (한국)', source: '기상청 ASOS · NOAA GHCN-Daily 지점 실측', grade: 'S' as const },
-  { era: '1806 ~ 1939 (글로벌)', source: 'NOAA-CIRES-DOE 20CRv3 (~75km)', grade: 'B' as const },
-  { era: '1772 ~ 현재 (영국)', source: 'Met Office HadCET 일평균 관측 계열', grade: 'S' as const },
-  { era: '1623 ~ 1910 (한양)', source: '국사편찬위원회 승정원일기 당일 기록', grade: 'S' as const },
-  { era: 'BC 57 ~ 1494 (한국)', source: '조선왕조실록 · 각사등록 · 삼국사기 사료', grade: 'C' as const },
+  { era: '1940~현재', source: 'ERA5 (~25km)', grade: 'A' as const },
+  { era: '1904~현재', source: '기상청 ASOS · GHCN', grade: 'S' as const },
+  { era: '1806~1939', source: 'NOAA 20CRv3 (~75km)', grade: 'B' as const },
+  { era: '1772~현재', source: 'Met Office HadCET', grade: 'S' as const },
+  { era: '1623~1910', source: '승정원일기', grade: 'S' as const },
+  { era: 'BC 57~1494', source: '실록 · 삼국사기 사료', grade: 'C' as const },
 ];
 
+/**
+ * Compact Liquid Glass popover panel anchored under the About button,
+ * sharing the exact same top layer (z-50) as the map style popover.
+ */
 export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
   const t = getMessages(locale);
   const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
-
-  useEffect(() => {
-    if (!open) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [open, onClose]);
 
   if (!open) return null;
 
   return (
     <div
-      class="fixed inset-0 z-50 flex items-end justify-center bg-black/75 backdrop-blur-sm sm:items-center sm:p-4"
+      class="hwa-liquid-popover absolute right-0 z-50 mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)]"
       role="dialog"
-      aria-modal="true"
-      aria-labelledby="about-modal-title"
-      onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
-      }}
+      aria-label={t.site.name}
     >
-      <div class="max-h-[88dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border border-slate-700/80 bg-[#0d131f] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-slate-100 shadow-2xl sm:rounded-3xl sm:p-7">
-        <div class="mx-auto mb-4 h-1 w-10 rounded-full bg-slate-700 sm:hidden" />
-
-        <div class="flex items-start justify-between gap-4">
-          <div>
-            <p class="text-[11px] font-medium tracking-[0.2em] text-sky-300/85 uppercase">
-              {t.site.englishName}
-            </p>
-            <h2 id="about-modal-title" class="font-editorial mt-1 text-xl font-semibold text-white">
-              {t.about.title}
-            </h2>
-          </div>
-          <button
-            type="button"
-            onClick={onClose}
-            class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs text-slate-300 transition hover:border-slate-500 hover:text-white"
-          >
-            {t.nav.close}
-          </button>
-        </div>
-
-        <p class="mt-4 text-sm leading-relaxed text-slate-300">{t.about.intro}</p>
-
-        <section class="mt-6 space-y-2.5">
-          <h3 class="text-xs font-semibold tracking-[0.16em] text-slate-400 uppercase">
-            {t.about.principlesTitle}
-          </h3>
-          <ul class="space-y-2 text-xs leading-relaxed text-slate-300">
-            {t.about.principles.map((rule) => (
-              <li key={rule} class="flex gap-2">
-                <span class="text-sky-300/80" aria-hidden="true">•</span>
-                <span>{rule}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section class="mt-6 space-y-2.5">
-          <h3 class="text-xs font-semibold tracking-[0.16em] text-slate-400 uppercase">
-            {t.about.stackTitle}
-          </h3>
-          <div class="divide-y divide-slate-800/80 overflow-hidden rounded-2xl border border-slate-800 bg-slate-950/60">
-            {WEATHER_STACK.map((row) => {
-              const gt = getGradeToken(row.grade);
-              return (
-                <div key={row.era} class="flex items-center justify-between gap-3 px-3.5 py-2.5 text-xs">
-                  <div>
-                    <p class="font-medium text-slate-200">{row.era}</p>
-                    <p class="text-[11px] text-slate-400">{row.source}</p>
-                  </div>
-                  <span
-                    class="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold"
-                    style={{ color: gt.color, background: gt.bg, border: `1px solid ${gt.border}` }}
-                  >
-                    {row.grade}
-                  </span>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-
-        {/* Support Area */}
-        <footer class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 pt-5">
-          <p class="max-w-xs break-keep text-xs leading-relaxed text-slate-400">{t.about.supportDescription}</p>
-          {supportUrl && (
-            <div class="flex flex-wrap items-center gap-2">
-              <a
-                href={supportUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/80 px-3.5 text-xs font-medium text-slate-200 transition hover:border-white/40 hover:bg-white/10 hover:text-white"
-              >
-                <span aria-hidden="true">☕</span>
-                <span>{t.about.supportLabel}</span>
-              </a>
-            </div>
-          )}
-        </footer>
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="text-sm font-bold tracking-[-0.02em] text-[var(--hwa-text)]">
+          {t.site.name}
+        </h2>
+        <button
+          type="button"
+          onClick={onClose}
+          class="flex h-6 w-6 items-center justify-center rounded-full text-xs text-[var(--hwa-text-muted)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+          aria-label={t.nav.close}
+        >
+          ✕
+        </button>
       </div>
+
+      <p class="mt-2 break-keep text-xs leading-relaxed text-[var(--hwa-text-secondary)]">
+        날짜별 역사 사건과 그날의 실제 기상 기록을 지도 위에서 탐색하는 정적 아카이브입니다. 사료 기록에는 기온을 추정하지 않습니다.
+      </p>
+
+      <div class="mt-3.5 space-y-1.5">
+        <p class="text-[11px] font-bold text-[var(--hwa-text-muted)]">기상 데이터 출처</p>
+        <div class="divide-y divide-[var(--hwa-border-subtle)] overflow-hidden rounded-xl border border-[var(--hwa-border-subtle)] bg-[var(--hwa-surface-subtle)]">
+          {WEATHER_STACK.map((row) => {
+            const gt = getGradeToken(row.grade);
+            return (
+              <div key={row.era} class="flex items-center justify-between gap-2 px-2.5 py-1.5 text-[11px]">
+                <span class="min-w-0 truncate text-[var(--hwa-text-secondary)]">
+                  <strong class="font-semibold text-[var(--hwa-text)]">{row.era}</strong> · {row.source}
+                </span>
+                <span
+                  class="shrink-0 rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none"
+                  style={{ color: gt.color, background: gt.bg, border: `1px solid ${gt.border}` }}
+                >
+                  {row.grade}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {supportUrl && (
+        <div class="mt-3.5 border-t border-[var(--hwa-border-subtle)] pt-3">
+          <a
+            href={supportUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex h-8 w-full items-center justify-center gap-1.5 rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
+          >
+            <span aria-hidden="true">☕</span>
+            <span>{t.about.supportLabel}</span>
+          </a>
+        </div>
+      )}
     </div>
   );
 }

@@ -19,9 +19,9 @@ export const en: Messages = {
     today: 'Today',
     prevDay: 'Previous Day',
     nextDay: 'Next Day',
-    about: 'About & Sources',
+    about: 'About',
     close: 'Close',
-    backToMap: 'Back to Map',
+    backToMap: 'Map',
   },
   filters: {
     all: 'All',
@@ -31,13 +31,12 @@ export const en: Messages = {
   },
   map: {
     loading: 'Loading world atlas…',
-    eventsOnDay: 'verified events',
-    emptyTitle: 'No verified records on this date yet',
-    emptyDescription:
-      'We never fill empty dates with fabricated numbers or unverified entries. Explore another verified date below.',
+    eventsOnDay: 'events',
+    emptyTitle: 'No verified records on this date',
+    emptyDescription: 'Explore another verified date below.',
     tryAvailableDate: 'Jump to a verified date',
-    swipeHint: 'Swipe cards to fly across historical coordinates',
-    openDetail: 'Open the sky view',
+    swipeHint: '',
+    openDetail: 'Details',
     clusterCount: 'events',
   },
   weather: {

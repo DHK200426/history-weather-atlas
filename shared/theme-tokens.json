@@ -25,10 +25,44 @@
       "hanjiInk": "#26221e"
     }
   },
+  "themes": {
+    "dark": {
+      "bg": "#070b12",
+      "surface": "#0d131f",
+      "surfaceGlass": "rgba(11, 16, 27, 0.88)",
+      "surfaceCard": "rgba(12, 19, 34, 0.94)",
+      "surfaceSubtle": "rgba(255, 255, 255, 0.06)",
+      "border": "rgba(148, 163, 184, 0.22)",
+      "borderStrong": "rgba(226, 232, 240, 0.36)",
+      "text": "#f4f6fa",
+      "textSecondary": "#cbd5e1",
+      "textMuted": "#94a3b8",
+      "accent": "#38bdf8",
+      "accentSoft": "rgba(56, 189, 248, 0.16)",
+      "accentBorder": "rgba(56, 189, 248, 0.48)",
+      "themeColor": "#070b12"
+    },
+    "light": {
+      "bg": "#eef2f7",
+      "surface": "#ffffff",
+      "surfaceGlass": "rgba(255, 255, 255, 0.88)",
+      "surfaceCard": "rgba(255, 255, 255, 0.96)",
+      "surfaceSubtle": "rgba(15, 23, 42, 0.05)",
+      "border": "rgba(15, 23, 42, 0.12)",
+      "borderStrong": "rgba(15, 23, 42, 0.24)",
+      "text": "#0f172a",
+      "textSecondary": "#334155",
+      "textMuted": "#64748b",
+      "accent": "#0284c7",
+      "accentSoft": "rgba(2, 132, 199, 0.12)",
+      "accentBorder": "rgba(2, 132, 199, 0.42)",
+      "themeColor": "#eef2f7"
+    }
+  },
   "typography": {
-    "sans": "\"Pretendard Variable\", \"Pretendard\", \"Noto Sans KR\", system-ui, -apple-system, sans-serif",
-    "serif": "\"Noto Serif KR\", \"Batang\", Georgia, serif",
-    "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+    "sans": "\"Pretendard Variable\", \"Pretendard\", system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+    "serif": "\"Pretendard Variable\", \"Pretendard\", system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+    "mono": "\"Pretendard Variable\", \"Pretendard\", system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
     "cardCanvas": {
       "width": 1080,
       "height": 1350,
