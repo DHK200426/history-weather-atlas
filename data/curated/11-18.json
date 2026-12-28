@@ -206,5 +206,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1928년 11월 18일, 미국 뉴욕 콜로니 극장의 하늘은 20CRv3 재분석 최저 12.5°C·최고 18.8°C의 비 내리는 날씨였다. 그 하늘 아래 '스팀보트 윌리 개봉'의 장면이 남았다."
+  },
+  {
+    "id": "world-leonids-meteor-storm-2001",
+    "slug": "leonids-meteor-storm-2001",
+    "mmdd": "11-18",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 11월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레오니드 유성폭풍 — 시간당 수천 개의 별똥별",
+    "one_liner": "2001년 11월 18일, 레오니드 유성우가 두 차례 폭풍 수준으로 쏟아진 밤 — 시간당 최대 3,000개 이상.",
+    "location": {
+      "name": "대한민국 서울 (레오니드 유성우 관측)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.1,
+      "temp_min_c": -0.7,
+      "temp_max_c": 10.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.8,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2001-11-18&end_date=2001-11-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 11월 18일, 레오니드 유성우가 폭풍 수준으로 쏟아졌다. 시간당 최대 3,000개 이상의 별똥별이 관측된 해였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 (레오니드 유성우 관측) 격자는 흐림(WMO 3)에 최저 -0.7°C·최고 10.7°C(일평균 5.1°C)였고, 강수량 0.0mm, 최대 풍속 7.8km/h였습니다.",
+      "significance": "2001년 레오니드 유성폭풍은 1966년 이후 가장 강력한 유성 폭풍 중 하나로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Leonids (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Leonids"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "astronomy",
+      "leonids",
+      "meteor",
+      "seoul",
+      "2001"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2001년 11월 18일, 구름 잔뜩 낀 서울의 하늘 아래 레오니드 유성우가 시간당 최대 3,000개 이상의 별똥별을 쏟아 냈다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

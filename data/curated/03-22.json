@@ -206,5 +206,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1993년 3월 22일, 미국 캘리포니아 산타클라라 인텔의 하늘은 ERA5 재분석 최저 9.2°C·최고 19.7°C의 흐림 날씨였다. 그 하늘 아래 '인텔 펜티엄 발표'의 장면이 남았다."
+  },
+  {
+    "id": "kr-ddp-opening-2014",
+    "slug": "ddp-opening-2014",
+    "mmdd": "03-22",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 3월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "동대문디자인플라자(DDP) 개장 — 자하 하디드의 곡선",
+    "one_liner": "2014년 3월 22일, 자하 하디드가 설계한 곡선의 건물 — 동대문운동장 자리에 DDP가 문을 열었다.",
+    "location": {
+      "name": "대한민국 서울 동대문디자인플라자 (DDP)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 127.0094
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 6.0,
+      "temp_min_c": -1.4,
+      "temp_max_c": 13.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.7,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=127.0094&start_date=2014-03-22&end_date=2014-03-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 3월 22일, 서울 동대문운동장 자리에 동대문디자인플라자(DDP)가 개장했다. 자하 하디드가 설계한 곡선의 건물이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 동대문디자인플라자 (DDP) 격자는 맑음(WMO 0)에 최저 -1.4°C·최고 13.8°C(일평균 6.0°C)였고, 강수량 0.0mm, 최대 풍속 13.7km/h였습니다.",
+      "significance": "DDP는 서울 도심의 새 랜드마크이자 디자인·전시의 거점이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 동대문디자인플라자 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "architecture",
+      "ddp",
+      "seoul",
+      "2014",
+      "zaha-hadid"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2014년 3월 22일, 맑게 갠 서울의 하늘 아래 자하 하디드가 설계한 곡선의 건물이 동대문운동장 자리에 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

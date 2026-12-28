@@ -207,5 +207,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1942년 12월 2일, 미국 일리노이 시카고대의 하늘은 ERA5 재분석 최저 -13.2°C·최고 -6.9°C의 흐림 날씨였다. 그 하늘 아래 '첫 핵연쇄반응'의 장면이 남았다."
+  },
+  {
+    "id": "kr-worldcup-portugal-2022",
+    "slug": "worldcup-portugal-2022",
+    "mmdd": "12-02",
+    "year": 2022,
+    "solar_year": 2022,
+    "display_date": "2022년 12월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2022 카타르 월드컵 포르투갈전 2-1 — 황희찬의 극장골",
+    "one_liner": "2022년 12월 2일, 후반 추가시간 황희찬의 역전골 — 극적으로 16강에 오른 밤.",
+    "location": {
+      "name": "카타르 알라이얀",
+      "country": "카타르",
+      "lat": 25.29,
+      "lng": 51.42
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.0,
+      "temp_min_c": 18.4,
+      "temp_max_c": 31.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.5,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.2900&longitude=51.4200&start_date=2022-12-02&end_date=2022-12-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2022년 12월 2일, 카타르 알라이얀에서 열린 2022 월드컵 조별리그 포르투갈전에서 한국이 2-1 역전승을 거뒀다. 후반 추가시간 황희찬의 극장골로 극적으로 16강 진출을 확정했다.",
+      "weather_context": "ERA5 재분석에서 이날 카타르 알라이얀 격자는 맑음(WMO 0)에 최저 18.4°C·최고 31.2°C(일평균 24.0°C)였고, 강수량 0.0mm, 최대 풍속 20.5km/h였습니다.",
+      "significance": "2022 카타르 월드컵에서 한국이 극적인 역전승으로 16강에 오른 순간이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2022 FIFA World Cup Group H (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_H"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "world-cup",
+      "football",
+      "hwang-hee-chan",
+      "qatar",
+      "2022"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2022년 12월 2일, 땡볕 내리쬔 알라이얀의 하늘 아래 후반 추가시간 황희찬의 역전골로 한국이 포르투갈을 2-1로 꺾고 16강에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-mbc-radio-opening-1961",
+    "slug": "mbc-radio-opening-1961",
+    "mmdd": "12-02",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 12월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "MBC 라디오 개국 — 한국 민영 라디오의 시작",
+    "one_liner": "1961년 12월 2일, 서울에서 라디오 방송을 시작한 문화방송 — 1969년 텔레비전까지 넓혔다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 3.8,
+      "temp_min_c": -1.1,
+      "temp_max_c": 8.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-12-02&end_date=1961-12-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 12월 2일, 문화방송(MBC)이 서울에서 라디오 방송을 시작했다. 한국 민영 라디오 방송의 시작이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -1.1°C·최고 8.2°C(일평균 3.8°C)였고, 강수량 0.0mm, 최대 풍속 7.6km/h였습니다.",
+      "significance": "MBC는 1969년 텔레비전 방송으로 영역을 넓히며 한국의 대표 방송사가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 문화방송 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "radio",
+      "mbc",
+      "seoul",
+      "1961",
+      "broadcast"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1961년 12월 2일, 잔뜩 흐린 서울의 하늘 아래 서울에서 라디오 방송을 시작한 문화방송이 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

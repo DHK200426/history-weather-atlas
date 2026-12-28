@@ -205,5 +205,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1948년 1월 4일, 미얀마 양곤의 하늘은 ERA5 재분석 최저 17.4°C·최고 28.1°C의 흐림 날씨였다. 그 하늘 아래 '버마 독립'의 장면이 남았다."
+  },
+  {
+    "id": "world-burj-khalifa-opening-2010",
+    "slug": "burj-khalifa-opening-2010",
+    "mmdd": "01-04",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 1월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "부르즈 할리파 개장 — 828m, 세계 최고층",
+    "one_liner": "2010년 1월 4일, 두바이에 있는 828m 마천루 부르즈 할리파가 개장했다.",
+    "location": {
+      "name": "아랍에미리트 두바이 부르즈 할리파",
+      "country": "아랍에미리트",
+      "lat": 25.1972,
+      "lng": 55.2744
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 18.0,
+      "temp_min_c": 12.5,
+      "temp_max_c": 22.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.1972&longitude=55.2744&start_date=2010-01-04&end_date=2010-01-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 1월 4일, 두바이에 있는 828m 높이의 부르즈 할리파가 개장했다.",
+      "weather_context": "ERA5 재분석에서 이날 아랍에미리트 두바이 부르즈 할리파 격자는 구름 조금(WMO 1)에 최저 12.5°C·최고 22.4°C(일평균 18.0°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다.",
+      "significance": "부르즈 할리파는 세계 최고층 빌딩 기록을 세운 21세기의 대표 마천루가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Burj Khalifa (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "landmark",
+      "burj-khalifa",
+      "dubai",
+      "2010",
+      "skyscraper"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 1월 4일, 구름 조금 낀 두바이의 하늘 아래 828m 마천루 부르즈 할리파가 개장하며 세계 최고층 기록을 세웠다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

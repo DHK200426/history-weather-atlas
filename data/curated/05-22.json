@@ -297,5 +297,213 @@
     "whyThisDaySky": "1984년 5월 22일, 흐린 늦봄 하늘 아래 서울대입구역에서 2호선 첫 전동차가 출발했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-oldboy-cannes-grand-prix-2004",
+    "slug": "oldboy-cannes-grand-prix-2004",
+    "mmdd": "05-22",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 5월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《올드보이》 칸 영화제 그랑프리 — 박찬욱",
+    "one_liner": "2004년 5월 22일, 박찬욱 감독이 《올드보이》로 칸 영화제 심사위원대상(그랑프리)을 수상했다.",
+    "location": {
+      "name": "프랑스 칸",
+      "country": "프랑스",
+      "lat": 43.5528,
+      "lng": 7.0174
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.3,
+      "temp_min_c": 12.8,
+      "temp_max_c": 20.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.5528&longitude=7.0174&start_date=2004-05-22&end_date=2004-05-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 5월 22일, 제57회 칸 영화제에서 박찬욱 감독의 《올드보이》가 심사위원대상(그랑프리)을 수상했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 칸 격자는 흐림(WMO 3)에 최저 12.8°C·최고 20.1°C(일평균 16.3°C)였고, 강수량 0.0mm, 최대 풍속 17.7km/h였습니다.",
+      "significance": "《올드보이》의 수상은 한국 영화가 세계 영화제 무대에서 큰 주목을 받는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2004 Cannes Film Festival (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2004_Cannes_Film_Festival"
+        },
+        {
+          "title": "Festival de Cannes (2004)",
+          "url": "https://www.festival-cannes.com/mediatheque/grand-prix-old-boy-de-park-chan-wook-2/"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "film",
+      "cannes",
+      "park-chan-wook",
+      "oldboy",
+      "2004"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2004년 5월 22일, 흐린 칸의 하늘 아래 박찬욱 감독이 《올드보이》로 칸 영화제 심사위원대상(그랑프리)을 받았다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-pac-man-release-1980",
+    "slug": "pac-man-release-1980",
+    "mmdd": "05-22",
+    "year": 1980,
+    "solar_year": 1980,
+    "display_date": "1980년 5월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《팩맨》 일본 출시 — 노란 원의 미로 대모험",
+    "one_liner": "1980년 5월 22일, 남코가 《팩맨》을 일본에서 출시 — 세계에서 가장 유명한 아케이드 캐릭터가 탄생했다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 19.7,
+      "temp_min_c": 16.1,
+      "temp_max_c": 25.3,
+      "precip_mm": 5.3,
+      "wind_kmh_max": 30.3,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1980-05-22&end_date=1980-05-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1980년 5월 22일, 남코가 《팩맨》을 일본에서 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 격자는 비(WMO 61)에 최저 16.1°C·최고 25.3°C(일평균 19.7°C)였고, 강수량 5.3mm, 최대 풍속 30.3km/h였습니다.",
+      "significance": "《팩맨》은 세계에서 가장 유명한 아케이드 캐릭터를 탄생시킨 게임이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pac-Man (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pac-Man"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "video-games",
+      "pac-man",
+      "namco",
+      "tokyo",
+      "1980"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1980년 5월 22일, 비가 내리던 도쿄의 하늘 아래 남코가 《팩맨》을 일본에서 출시하며 노란 원의 미로 대모험이 시작됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-tokyo-skytree-opening-2012",
+    "slug": "tokyo-skytree-opening-2012",
+    "mmdd": "05-22",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 5월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "도쿄 스카이트리 개장 — 634m 전파탑",
+    "one_liner": "2012년 5월 22일, 도쿄 스카이트리가 문을 열었다 — 634m, 당시 세계 최고층 전파탑.",
+    "location": {
+      "name": "일본 도쿄 스카이트리",
+      "country": "일본",
+      "lat": 35.7101,
+      "lng": 139.8107
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 14.5,
+      "temp_min_c": 13.8,
+      "temp_max_c": 15.3,
+      "precip_mm": 20.9,
+      "wind_kmh_max": 27.8,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.7101&longitude=139.8107&start_date=2012-05-22&end_date=2012-05-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 5월 22일, 도쿄 스미다구에 높이 634m의 도쿄 스카이트리가 개장했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 스카이트리 격자는 비(WMO 61)에 최저 13.8°C·최고 15.3°C(일평균 14.5°C)였고, 강수량 20.9mm, 최대 풍속 27.8km/h였습니다.",
+      "significance": "도쿄 스카이트리는 도쿄의 새 랜드마크이자 세계 최고층 전파탑이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tokyo Skytree (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Skytree"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "landmark",
+      "tokyo-skytree",
+      "tokyo",
+      "2012",
+      "japan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 5월 22일, 20.9mm 비가 내리던 도쿄의 하늘 아래 634m의 도쿄 스카이트리가 문을 열며 당시 세계 최고층 전파탑이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

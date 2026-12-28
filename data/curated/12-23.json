@@ -205,5 +205,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1947년 12월 23일, 미국 뉴저지 머리힐 벨연구소의 하늘은 ERA5 재분석 최저 -2.3°C·최고 3.2°C의 눈 날씨였다. 그 하늘 아래 '트랜지스터 발명'의 장면이 남았다."
+  },
+  {
+    "id": "world-tokyo-tower-opening-1958",
+    "slug": "tokyo-tower-opening-1958",
+    "mmdd": "12-23",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 12월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "도쿄 타워 개장 — 332.6m 철탑",
+    "one_liner": "1958년 12월 23일, 일본 도쿄 미나토구에 도쿄 타워가 문을 열었다.",
+    "location": {
+      "name": "일본 도쿄 타워",
+      "country": "일본",
+      "lat": 35.6586,
+      "lng": 139.7454
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 6.3,
+      "temp_min_c": 3.0,
+      "temp_max_c": 9.2,
+      "precip_mm": 7.9,
+      "wind_kmh_max": 23.5,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6586&longitude=139.7454&start_date=1958-12-23&end_date=1958-12-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 12월 23일, 일본 도쿄 미나토구에 도쿄 타워가 개장했다. 높이 332.6m의 철탑이었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 타워 격자는 이슬비(WMO 55)에 최저 3.0°C·최고 9.2°C(일평균 6.3°C)였고, 강수량 7.9mm, 최대 풍속 23.5km/h였습니다.",
+      "significance": "도쿄 타워는 전후 일본의 상징이자 도쿄의 대표 랜드마크가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tokyo Tower (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "landmark",
+      "tokyo-tower",
+      "tokyo",
+      "1958",
+      "japan"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1958년 12월 23일, 7.9mm 이슬비가 내리던 도쿄의 하늘 아래 일본 도쿄 미나토구에 332.6m 철탑 도쿄 타워가 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

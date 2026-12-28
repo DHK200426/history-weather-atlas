@@ -217,5 +217,141 @@
       "verified": true
     },
     "whyThisDaySky": "1871년 11월 10일, 탕가니카호 기슭 우지지의 하늘 아래에서 스탠리가 리빙스턴을 만났다."
+  },
+  {
+    "id": "kr-seohae-bridge-opening-2000",
+    "slug": "seohae-bridge-opening-2000",
+    "mmdd": "11-10",
+    "year": 2000,
+    "solar_year": 2000,
+    "display_date": "2000년 11월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서해대교 개통 — 서해안 시대의 새 다리",
+    "one_liner": "2000년 11월 10일, 서해안고속도로 조남~목포 구간의 서해대교가 문을 열었다.",
+    "location": {
+      "name": "대한민국 서해대교",
+      "country": "대한민국",
+      "lat": 36.955,
+      "lng": 126.842
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 4.9,
+      "temp_min_c": 2.2,
+      "temp_max_c": 6.3,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 22.2,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.9550&longitude=126.8420&start_date=2000-11-10&end_date=2000-11-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2000년 11월 10일, 서해안고속도로 조남~목포 구간의 서해대교가 개통했다. 평택과 당진을 잇는 서해안 시대의 새 다리였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서해대교 격자는 이슬비(WMO 51)에 최저 2.2°C·최고 6.3°C(일평균 4.9°C)였고, 강수량 0.7mm, 최대 풍속 22.2km/h였습니다.",
+      "significance": "서해대교 개통으로 서해안 고속도로가 완전히 이어졌다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서해대교 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%ED%95%B4%EB%8C%80%EA%B5%90"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "bridge",
+      "seohae-bridge",
+      "pyeongtaek",
+      "2000",
+      "transport"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2000년 11월 10일, 0.7mm 이슬비가 내리던 서해의 하늘 아래 서해안고속도로 조남~목포 구간의 서해대교가 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-sesame-street-first-broadcast-1969",
+    "slug": "sesame-street-first-broadcast-1969",
+    "mmdd": "11-10",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 11월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《세서미 스트리트》 첫 방송 — 123번지의 첫날",
+    "one_liner": "1969년 11월 10일, 미국 공영방송에서 《세서미 스트리트》가 첫 방송 — 빅 버드와 어니의 거리.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 10.0,
+      "temp_min_c": 8.6,
+      "temp_max_c": 12.7,
+      "precip_mm": 2.8,
+      "wind_kmh_max": 22.3,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1969-11-10&end_date=1969-11-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 11월 10일, 미국 공영방송에서 《세서미 스트리트》가 첫 방송을 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 이슬비(WMO 51)에 최저 8.6°C·최고 12.7°C(일평균 10.0°C)였고, 강수량 2.8mm, 최대 풍속 22.3km/h였습니다.",
+      "significance": "《세서미 스트리트》는 어린이 교육과 TV를 결합한 세계적 프로그램이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Sesame Street (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "television",
+      "sesame-street",
+      "pbs",
+      "new-york",
+      "1969"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1969년 11월 10일, 가랑비가 내리던 뉴욕의 하늘 아래 미국 공영방송에서 《세서미 스트리트》가 첫 방송되며 빅 버드와 어니의 123번지가 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -296,5 +296,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1958년 1월 31일, 미국 플로리다 케이프커내버럴 LC-26A의 하늘은 ERA5 재분석 최저 10.9°C·최고 18.3°C의 구름 조금 날씨였다. 그 하늘 아래 '익스플로러 1호 발사'의 장면이 남았다."
+  },
+  {
+    "id": "kr-asian-cup-2015-final",
+    "slug": "asian-cup-2015-final",
+    "mmdd": "01-31",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 1월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2015 아시안컵 결승 — 호주에 1-2 연장 패, 준우승",
+    "one_liner": "2015년 1월 31일, 호주 홈 팬 앞에서 연장 끝에 1-2 — 27년 만의 아시안컵 결승에서 준우승을 거뒀다.",
+    "location": {
+      "name": "호주 시드니",
+      "country": "호주",
+      "lat": -33.8688,
+      "lng": 151.2093
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.1,
+      "temp_min_c": 16.6,
+      "temp_max_c": 23.0,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 15.8,
+      "station_distance_km": 2.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.8688&longitude=151.2093&start_date=2015-01-31&end_date=2015-01-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 1월 31일, 호주 시드니에서 열린 2015 아시안컵 결승에서 한국이 연장 접전 끝에 호주에 1-2로 패했다. 1988년 이후 27년 만의 아시안컵 결승에서 준우승을 거뒀다.",
+      "weather_context": "ERA5 재분석에서 이날 호주 시드니 격자는 이슬비(WMO 51)에 최저 16.6°C·최고 23.0°C(일평균 20.1°C)였고, 강수량 0.1mm, 최대 풍속 15.8km/h였습니다.",
+      "significance": "2015 아시안컵에서 한국이 27년 만에 결승에 올라 준우승을 차지했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2015 AFC Asian Cup (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "asian-cup",
+      "football",
+      "korea",
+      "sydney",
+      "2015"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2015년 1월 31일, 0.1mm 가랑비가 내리던 시드니의 하늘 아래 시드니에서 열린 2015 아시안컵 결승에서 한국이 호주에 연장 끝에 1-2로 져 준우승했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

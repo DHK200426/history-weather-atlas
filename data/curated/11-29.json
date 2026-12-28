@@ -211,5 +211,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1947년 11월 29일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 -1.7°C·최고 4.7°C의 구름 조금 날씨였다. 그 하늘 아래 '유엔 팔레스타인 분할 결의'의 장면이 남았다."
+  },
+  {
+    "id": "world-pong-release-1972",
+    "slug": "pong-release-1972",
+    "mmdd": "11-29",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 11월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "퐁 아케이드 발매 — 탁구공 하나로 시작한 비디오게임 시대",
+    "one_liner": "1972년 11월 29일, 아타리가 《퐁》 아케이드 기계를 발매 — 비디오게임 대중화의 출발점.",
+    "location": {
+      "name": "미국 캘리포니아주 서니베일",
+      "country": "미국",
+      "lat": 37.3688,
+      "lng": -122.0363
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 9.6,
+      "temp_min_c": 4.3,
+      "temp_max_c": 16.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.7,
+      "station_distance_km": 0.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3688&longitude=-122.0363&start_date=1972-11-29&end_date=1972-11-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 11월 29일, 아타리가 《퐁》 아케이드 기계를 발매했다. 탁구공 하나로 시작한 게임은 비디오게임 대중화의 출발점이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 서니베일 격자는 맑음(WMO 0)에 최저 4.3°C·최고 16.6°C(일평균 9.6°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다.",
+      "significance": "《퐁》은 비디오게임이라는 산업을 세상에 알린 최초의 대중적 아케이드 게임이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pong (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pong"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "video-games",
+      "pong",
+      "atari",
+      "sunnyvale",
+      "1972"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1972년 11월 29일, 구름 한 점 없이 갠 서니베일의 하늘 아래 아타리가 《퐁》 아케이드 기계를 발매하며 비디오게임 대중화의 출발점을 찍었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

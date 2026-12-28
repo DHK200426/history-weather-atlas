@@ -141,73 +141,6 @@
     "whyThisDaySky": "1964년 9월 13일, 발트뷔네의 하늘 아래에서 킹 목사가 장벽 너머의 자유를 외쳤다."
   },
   {
-    "id": "world-luna-2-impact-1959",
-    "slug": "luna-2-impact-1959",
-    "mmdd": "09-13",
-    "year": 1959,
-    "solar_year": 1959,
-    "display_date": "1959년 9월 13일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "루나 2호 달 충돌",
-    "one_liner": "1959년 9월 13일, 인류의 물체가 처음으로 달 표면에 닿았다.",
-    "location": {
-      "name": "소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제)",
-      "country": "소련",
-      "lat": 45.92,
-      "lng": 63.34
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 20.9,
-      "temp_min_c": 13.6,
-      "temp_max_c": 27.9,
-      "precip_mm": 0.1,
-      "wind_kmh_max": 19.1,
-      "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1959-09-13&end_date=1959-09-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1959년 9월 13일, 소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제)에서 '루나 2호 달 충돌'의 장면이 펼쳐졌습니다. 인류의 물체가 처음으로 달 표면에 닿았다.",
-      "weather_context": "ERA5 재분석에서 이날 소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제) 격자는 이슬비(WMO 51)에 최저 13.6°C·최고 27.9°C(일평균 20.9°C)였고, 강수량 0.1mm, 최대 풍속 19.1km/h였습니다.",
-      "significance": "인류의 물체가 처음으로 달 표면에 닿았다.",
-      "sources": [
-        {
-          "title": "Wikipedia — 루나 2호 (CC BY-SA 4.0)",
-          "url": "https://ko.wikipedia.org/wiki/%EB%A3%A8%EB%82%98_2%ED%98%B8"
-        }
-      ]
-    },
-    "card_tone": "drizzle-night",
-    "tags": [
-      "world",
-      "drizzle",
-      "1959",
-      "luna",
-      "2",
-      "impact"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-27",
-    "archivalPhoto": null,
-    "whyThisDaySky": "1959년 9월 13일, 소련 카자흐스탄 바이코누르 우주기지 (루나 2호 발사·관제)의 하늘은 ERA5 재분석 최저 13.6°C·최고 27.9°C의 이슬비 날씨였다. 그 하늘 아래 '루나 2호 달 충돌'의 장면이 남았다."
-  },
-  {
     "id": "world-super-mario-bros-1985",
     "slug": "super-mario-bros-1985",
     "mmdd": "09-13",
@@ -272,6 +205,74 @@
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
     "whyThisDaySky": "1985년 9월 13일, 흐린 교토의 초가을에 배관공 마리오의 첫 모험이 시작됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-wondergirls-tell-me-2007",
+    "slug": "wondergirls-tell-me-2007",
+    "mmdd": "09-13",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 9월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "원더걸스 《Tell Me》 발매 — 복고 열풍의 시작",
+    "one_liner": "2007년 9월 13일, 원더걸스의 〈Tell Me〉가 발매되며 2007년 가을을 복고 열풍으로 물들였다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.2,
+      "temp_min_c": 18.1,
+      "temp_max_c": 27.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2007-09-13&end_date=2007-09-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 9월 13일, 원더걸스의 〈Tell Me〉가 발매됐다. 2007년 가을을 복고 열풍으로 물들인 노래였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 18.1°C·최고 27.3°C(일평균 22.2°C)였고, 강수량 0.0mm, 최대 풍속 9.3km/h였습니다.",
+      "significance": "〈Tell Me〉는 2000년대 후반 한국 대중음악의 복고 열풍을 이끈 대표곡이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — Tell Me (원더걸스의 노래) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/Tell_Me_%28%EC%9B%90%EB%8D%94%EA%B1%B8%EC%8A%A4%EC%9D%98_%EB%85%B8%EB%9E%98%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "wondergirls",
+      "tell-me",
+      "seoul",
+      "2007"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2007년 9월 13일, 흐린 서울의 하늘 아래 원더걸스의 《Tell Me》가 발매되며 2007년 가을을 복고 열풍으로 물들였다.",
     "time_of_day": null,
     "local_time_label": null
   }

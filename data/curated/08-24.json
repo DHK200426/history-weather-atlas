@@ -265,5 +265,73 @@
     "whyThisDaySky": "1995년 8월 24일, 흐린 레드먼드의 늦여름에 스타트 버튼이 처음 세상에 나왔다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-proxima-b-announced-2016",
+    "slug": "proxima-b-announced-2016",
+    "mmdd": "08-24",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 8월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "프록시마 b 발견 — 태양에서 가장 가까운 외계행성",
+    "one_liner": "2016년 8월 24일, ESO가 프록시마 센타우리 주위를 도는 지구형 행성 프록시마 b를 발표했다.",
+    "location": {
+      "name": "독일 가르칭 유럽남방천문대 (ESO) 본부",
+      "country": "독일",
+      "lat": 48.267,
+      "lng": 11.672
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 20.4,
+      "temp_min_c": 15.5,
+      "temp_max_c": 25.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.3,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.2670&longitude=11.6720&start_date=2016-08-24&end_date=2016-08-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 8월 24일, 유럽남방천문대(ESO)가 태양에서 가장 가까운 항성 프록시마 센타우리 주위를 도는 지구형 행성 프록시마 b를 발표했다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 가르칭 유럽남방천문대 (ESO) 본부 격자는 맑음(WMO 0)에 최저 15.5°C·최고 25.5°C(일평균 20.4°C)였고, 강수량 0.0mm, 최대 풍속 16.3km/h였습니다.",
+      "significance": "프록시마 b는 태양에서 가장 가까운 외계행성으로서 행성 탐사의 새 표적이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Proxima Centauri b (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Proxima_Centauri_b"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "astronomy",
+      "proxima-b",
+      "eso",
+      "garching",
+      "2016"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 8월 24일, 구름 한 점 없이 갠 가르칭의 하늘 아래 ESO가 프록시마 센타우리 주위를 도는 지구형 행성 프록시마 b를 발표했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

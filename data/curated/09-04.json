@@ -206,5 +206,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1998년 9월 4일, 미국 캘리포니아 멘로파크의 하늘은 ERA5 재분석 최저 18.3°C·최고 27.9°C의 흐림 날씨였다. 그 하늘 아래 '구글 창업'의 장면이 남았다."
+  },
+  {
+    "id": "world-tokyo-disneysea-opening-2001",
+    "slug": "tokyo-disneysea-opening-2001",
+    "mmdd": "09-04",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 9월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "도쿄 디즈니씨 개장 — 바다와 모험의 테마파크",
+    "one_liner": "2001년 9월 4일, 도쿄 디즈니랜드 옆에 도쿄 디즈니씨가 문을 열었다.",
+    "location": {
+      "name": "일본 우라야스 도쿄 디즈니씨",
+      "country": "일본",
+      "lat": 35.6267,
+      "lng": 139.8851
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 21.9,
+      "temp_min_c": 20.1,
+      "temp_max_c": 24.7,
+      "precip_mm": 15.7,
+      "wind_kmh_max": 22.9,
+      "station_distance_km": 6.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6267&longitude=139.8851&start_date=2001-09-04&end_date=2001-09-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 9월 4일, 도쿄 디즈니랜드 옆에 도쿄 디즈니씨가 개장했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 우라야스 도쿄 디즈니씨 격자는 비(WMO 63)에 최저 20.1°C·최고 24.7°C(일평균 21.9°C)였고, 강수량 15.7mm, 최대 풍속 22.9km/h였습니다.",
+      "significance": "도쿄 디즈니씨는 바다를 주제로 한 세계 최초의 디즈니 공원이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tokyo DisneySea (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tokyo_DisneySea"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "theme-park",
+      "tokyo-disneysea",
+      "urayasu",
+      "2001",
+      "disney"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2001년 9월 4일, 15.7mm 비가 내리던 지바현의 하늘 아래 도쿄 디즈니랜드 옆에 바다와 모험을 주제로 한 도쿄 디즈니씨가 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

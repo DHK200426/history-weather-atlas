@@ -76,82 +76,6 @@
     "whyThisDaySky": "1970년 11월 12일, 볼라 사이클론이 갠지스델타의 하늘을 덮치며 폭풍 해일을 몰고 왔다."
   },
   {
-    "id": "world-philae-comet-landing-2014",
-    "slug": "philae-comet-landing-2014",
-    "mmdd": "11-12",
-    "year": 2014,
-    "solar_year": 2014,
-    "display_date": "2014년 11월 12일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "필레 — 혜성 표면에 처음 내려앉은 탐사선",
-    "one_liner": "2014년 11월 12일, 유럽우주국의 탐사선 필레가 67P 혜성 표면에 인류 최초로 착륙했습니다.",
-    "location": {
-      "name": "독일 다름슈타트 ESA 유럽우주작전센터",
-      "country": "독일",
-      "lat": 49.87,
-      "lng": 8.65
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 7.0,
-      "temp_min_c": 5.5,
-      "temp_max_c": 9.0,
-      "precip_mm": 5.4,
-      "wind_kmh_max": 5.0,
-      "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.8700&longitude=8.6500&start_date=2014-11-12&end_date=2014-11-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "2014년 11월 12일, 유럽우주국의 로제타 호가 보낸 착륙선 필레가 67P/추류모프-게라시멘코 혜성의 표면에 내려앉았다. 10년 8개월의 여정 끝에 혜성 표면에 착륙한 첫 탐사선이 됐다. 작살이 발사되지 않아 두 번 튀어 올랐고, 그늘진 바위 옆에 멈춰 앉아 60시간 넘게 자료를 보내고 배터리가 소진됐다.",
-      "weather_context": "ERA5 재분석에서 이날 독일 다름슈타트 ESA 유럽우주작전센터 격자는 이슬비(WMO 55)에 최저 5.5°C·최고 9.0°C(일평균 7.0°C)였고, 강수량 5.4mm, 최대 풍속 5.0km/h였습니다. 2014년 11월 12일, 태양계의 먼 하늘 아래 혜성 표면에 처음으로 탐사선이 내려앉았다.",
-      "significance": "인류 최초의 혜성 착륙으로, 태양계 초기 물질 연구의 문을 열었다.",
-      "sources": [
-        {
-          "title": "Wikipedia — Philae (spacecraft) (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Philae_(spacecraft)"
-        }
-      ]
-    },
-    "card_tone": "drizzle-night",
-    "tags": [
-      "europe",
-      "2014",
-      "space",
-      "rosetta",
-      "comet"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-25",
-    "archivalPhoto": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philae_above_the_comet%3F_%2816403050935%29.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philae_above_the_comet%3F_%2816403050935%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Philae_above_the_comet%3F_(16403050935).jpg",
-      "title": "File:Philae above the comet? (16403050935).jpg",
-      "dateLabel": "2014-11-12",
-      "credit": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA / Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "captionKo": "2014년 11월 12일 로제타의 OSIRIS 카메라가 찍은 67P 혜성과 하강 중인 필레(화살표) — ESA",
-      "verified": true
-    },
-    "whyThisDaySky": "2014년 11월 12일, 태양계의 먼 하늘 아래 혜성 표면에 처음으로 탐사선이 내려앉았다."
-  },
-  {
     "id": "world-scott-body-found-1912",
     "slug": "scott-body-found-1912",
     "mmdd": "11-12",
@@ -295,70 +219,71 @@
     "whyThisDaySky": "1936년 11월 12일, 영국 케임브리지의 하늘은 20CRv3 재분석 최저 8.7°C·최고 10.9°C의 비 내리는 날씨였다. 그 하늘 아래 '튜링의 계산 가능한 수 논문'의 장면이 남았다."
   },
   {
-    "id": "world-voyager-1-saturn-1980",
-    "slug": "voyager-1-saturn-1980",
+    "id": "kr-emart-changdong-1993",
+    "slug": "emart-changdong-1993",
     "mmdd": "11-12",
-    "year": 1980,
-    "solar_year": 1980,
-    "display_date": "1980년 11월 12일",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 11월 12일",
     "calendar_type": "gregorian",
     "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
+    "era": "korean-modern",
+    "region": "kr",
     "scope": "global",
-    "title": "보이저 1호 토성 통과",
-    "one_liner": "1980년 11월 12일, 토성 고리와 위성의 상세한 사진을 보내 행성 과학을 크게 넓혔다.",
+    "title": "이마트 창동점 개점 — 한국 첫 할인점",
+    "one_liner": "1993년 11월 12일, 도봉구 창동에 문을 연 이마트 1호점 — 대형마트 시대를 열었다.",
     "location": {
-      "name": "미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)",
-      "country": "미국",
-      "lat": 34.201,
-      "lng": -118.172
+      "name": "대한민국 서울 창동",
+      "country": "대한민국",
+      "lat": 37.654,
+      "lng": 127.047
     },
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 14.1,
-      "temp_min_c": 10.3,
-      "temp_max_c": 18.5,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 7.1,
-      "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 12.9,
+      "temp_min_c": 8.9,
+      "temp_max_c": 17.0,
+      "precip_mm": 3.1,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2010&longitude=-118.1720&start_date=1980-11-12&end_date=1980-11-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6540&longitude=127.0470&start_date=1993-11-12&end_date=1993-11-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1980년 11월 12일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)에서 '보이저 1호 토성 통과'의 장면이 펼쳐졌습니다. 토성 고리와 위성의 상세한 사진을 보내 행성 과학을 크게 넓혔다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제) 격자는 흐림(WMO 3)에 최저 10.3°C·최고 18.5°C(일평균 14.1°C)였고, 강수량 0.0mm, 최대 풍속 7.1km/h였습니다.",
-      "significance": "토성 고리와 위성의 상세한 사진을 보내 행성 과학을 크게 넓혔다.",
+      "summary": "1993년 11월 12일, 서울 도봉구 창동에 이마트 1호점이 문을 열었다. 한국 첫 할인점(대형마트)이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 창동 격자는 이슬비(WMO 53)에 최저 8.9°C·최고 17.0°C(일평균 12.9°C)였고, 강수량 3.1mm, 최대 풍속 15.0km/h였습니다.",
+      "significance": "이마트 창동점은 한국 유통 시장을 대형마트 시대로 이끈 출발점이었다.",
       "sources": [
         {
-          "title": "Wikipedia — 보이저 1호 (CC BY-SA 4.0)",
-          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%9D%B4%EC%A0%80_1%ED%98%B8"
+          "title": "한국어 위키백과 — 이마트 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "drizzle-night",
     "tags": [
-      "world",
-      "overcast",
-      "1980",
-      "voyager",
-      "1",
-      "saturn"
+      "retail",
+      "emart",
+      "seoul",
+      "1993",
+      "korea"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-27",
+    "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1980년 11월 12일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)의 하늘은 ERA5 재분석 최저 10.3°C·최고 18.5°C의 흐림 날씨였다. 그 하늘 아래 '보이저 1호 토성 통과'의 장면이 남았다."
+    "whyThisDaySky": "1993년 11월 12일, 가랑비가 내리던 서울 창동의 하늘 아래 도봉구 창동에 이마트 1호점 창동점이 문을 열며 대형마트 시대가 시작됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

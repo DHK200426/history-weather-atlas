@@ -282,5 +282,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1895년 4월 17일, 일본 시모노세키 아카마 신궁의 하늘은 20CRv3 재분석 최저 14.0°C·최고 16.7°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '시모노세키 조약'의 장면이 남았다."
+  },
+  {
+    "id": "kr-everland-opening-1976",
+    "slug": "everland-opening-1976",
+    "mmdd": "04-17",
+    "year": 1976,
+    "solar_year": 1976,
+    "display_date": "1976년 4월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "에버랜드 개장 — 용인자연농원의 첫날",
+    "one_liner": "1976년 4월 17일, 용인자연농원이라는 이름으로 문을 연 테마파크 — 1996년 ‘에버랜드’가 됐다.",
+    "location": {
+      "name": "대한민국 용인 에버랜드",
+      "country": "대한민국",
+      "lat": 37.294,
+      "lng": 127.202
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.6,
+      "temp_min_c": 2.7,
+      "temp_max_c": 14.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.2,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2940&longitude=127.2020&start_date=1976-04-17&end_date=1976-04-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1976년 4월 17일, 경기도 용인에 용인자연농원이 개장했다. 1996년 ‘에버랜드’로 이름을 바꾼 한국 대표 테마파크의 출발이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 용인 에버랜드 격자는 흐림(WMO 3)에 최저 2.7°C·최고 14.8°C(일평균 8.6°C)였고, 강수량 0.0mm, 최대 풍속 14.2km/h였습니다.",
+      "significance": "에버랜드는 한국 테마파크 산업과 가족 여가 문화의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 에버랜드 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "theme-park",
+      "everland",
+      "yongin",
+      "1976",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1976년 4월 17일, 잔뜩 흐린 경기도의 하늘 아래 용인자연농원이라는 이름으로 용인에 테마파크가 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-game-of-thrones-first-broadcast-2011",
+    "slug": "game-of-thrones-first-broadcast-2011",
+    "mmdd": "04-17",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 4월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《왕좌의 게임》 첫 방송 — 웨스테로스의 겨울",
+    "one_liner": "2011년 4월 17일, HBO에서 《왕좌의 게임》이 첫 방송 — 철왕좌를 둘러싼 이야기가 시작됐다.",
+    "location": {
+      "name": "영국 북아일랜드 벨파스트",
+      "country": "영국",
+      "lat": 54.5973,
+      "lng": -5.9301
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 10.0,
+      "temp_min_c": 7.2,
+      "temp_max_c": 12.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.5,
+      "station_distance_km": 5.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.5973&longitude=-5.9301&start_date=2011-04-17&end_date=2011-04-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 4월 17일, HBO에서 《왕좌의 게임》이 첫 방송을 시작했다. 조지 R. R. 마틴의 소설을 원작으로 한 드라마였다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 북아일랜드 벨파스트 격자는 구름 조금(WMO 2)에 최저 7.2°C·최고 12.5°C(일평균 10.0°C)였고, 강수량 0.0mm, 최대 풍속 8.5km/h였습니다.",
+      "significance": "《왕좌의 게임》은 전 세계적 판타지 드라마 열풍을 일으켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Game of Thrones (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Game_of_Thrones"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "television",
+      "game-of-thrones",
+      "hbo",
+      "belfast",
+      "2011"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2011년 4월 17일, 구름 사이 햇살이 비친 벨파스트의 하늘 아래 HBO에서 《왕좌의 게임》이 첫 방송하며 웨스테로스의 철왕좌를 둘러싼 이야기가 시작됐다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 21:00 (ET)"
   }
 ]

@@ -1,81 +1,5 @@
 [
   {
-    "id": "world-luna-3-1959",
-    "slug": "luna-3-1959",
-    "mmdd": "10-07",
-    "year": 1959,
-    "solar_year": 1959,
-    "display_date": "1959년 10월 7일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "루나 3호 — 달 뒷면을 처음 찍은 카메라",
-    "one_liner": "1959년 10월 7일, 소련의 루나 3호가 사상 처음으로 달 뒷면의 사진을 찍어 지구로 보냈습니다.",
-    "location": {
-      "name": "카자흐스탄 바이코누르 우주기지 (루나 3호 발사지)",
-      "country": "소련",
-      "lat": 45.92,
-      "lng": 63.34
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 5.4,
-      "temp_min_c": -0.1,
-      "temp_max_c": 9.7,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 17.3,
-      "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1959-10-07&end_date=1959-10-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1959년 10월 7일, 달 궤도를 지나던 소련의 루나 3호가 태양 빛이 비친 달 뒷면을 처음으로 촬영하기 시작했다. 사진은 지구로 전송돼 인류가 처음 보는 달 뒷면의 모습을 드러냈다. 이후 '모스크바의 바다' 등 드문 평탄 지대가 이름을 얻었다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -0.1°C·최고 9.7°C(일평균 5.4°C)였고, 강수량 0.0mm, 최대 풍속 17.3km/h였습니다. 1959년 10월 7일, 루나 3호의 렌즈가 인류가 한 번도 보지 못한 달 뒷면을 담기 시작했다.",
-      "significance": "인류가 처음으로 달 뒷면을 본 사건으로, 달 탐사의 지평을 넓혔다.",
-      "sources": [
-        {
-          "title": "Wikipedia — Luna 3 (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Luna_3"
-        }
-      ]
-    },
-    "card_tone": "cloud-mild",
-    "tags": [
-      "soviet-union",
-      "1959",
-      "space",
-      "moon",
-      "luna-3"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-25",
-    "archivalPhoto": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Luna_3_moon.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Luna_3_moon.jpg/1280px-Luna_3_moon.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Luna_3_moon.jpg",
-      "title": "File:Luna 3 moon.jpg",
-      "dateLabel": "1959-10-07",
-      "credit": "OKB-1 / Wikimedia Commons",
-      "license": "Public Domain",
-      "captionKo": "1959년 10월 7일 루나 3호가 보내온 달 뒷면의 첫 사진 — 흑백의 얼룩진 첫 지도",
-      "verified": true
-    },
-    "whyThisDaySky": "1959년 10월 7일, 루나 3호의 렌즈가 인류가 한 번도 본 적 없는 달 뒷면의 하늘을 담았다."
-  },
-  {
     "id": "world-great-flood-1993-end",
     "slug": "great-flood-1993-end",
     "mmdd": "10-07",
@@ -150,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "1993년 10월 7일, 103일간 미시시피를 부풀리던 홍수가 세인트루이스에서 막을 내렸다."
+  },
+  {
+    "id": "kr-hangzhou-asian-games-football-2023",
+    "slug": "hangzhou-asian-games-football-2023",
+    "mmdd": "10-07",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 10월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "항저우 아시안게임 남자 축구 금메달 — 3연속 정상",
+    "one_liner": "2023년 10월 7일, 일본을 2-1로 꺾고 아시안게임 남자 축구 3회 연속 우승을 달성했다.",
+    "location": {
+      "name": "중국 항저우",
+      "country": "중국",
+      "lat": 30.2741,
+      "lng": 120.1551
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 18.3,
+      "temp_min_c": 16.4,
+      "temp_max_c": 20.0,
+      "precip_mm": 5.1,
+      "wind_kmh_max": 16.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.2741&longitude=120.1551&start_date=2023-10-07&end_date=2023-10-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 10월 7일, 중국 항저우에서 열린 2022 항저우 아시안게임 남자 축구 결승에서 한국이 일본을 2-1로 꺾었다. 아시안게임 남자 축구 3회 연속 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 항저우 격자는 이슬비(WMO 53)에 최저 16.4°C·최고 20.0°C(일평균 18.3°C)였고, 강수량 5.1mm, 최대 풍속 16.6km/h였습니다.",
+      "significance": "한국 남자 축구가 아시안게임에서 3연패를 달성하며 아시아 정상의 자리를 지켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Football at the 2022 Asian Games – Men's tournament (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_2022_Asian_Games_%E2%80%93_Men%27s_tournament"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "asian-games",
+      "football",
+      "korea",
+      "hangzhou",
+      "2023"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2023년 10월 7일, 5.1mm 가랑비가 내리던 중국의 하늘 아래 항저우 아시안게임 남자 축구 결승에서 한국이 일본을 2-1로 꺾고 3회 연속 우승을 달성했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

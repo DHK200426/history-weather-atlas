@@ -150,5 +150,209 @@
       "verified": true
     },
     "whyThisDaySky": "2005년 9월 24일, 허리케인 리타가 사빈패스의 하늘과 바다를 뒤흔들며 상륙했다."
+  },
+  {
+    "id": "world-ben-johnson-1988",
+    "slug": "ben-johnson-1988",
+    "mmdd": "09-24",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 9월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "벤 존슨, 서울 100m 9.79초 — 며칠 뒤 도핑 실격",
+    "one_liner": "1988년 9월 24일, 서울올림픽 100m 결승에서 9초 79의 세계신기록을 세웠지만 도핑 검사에서 걸려 자격이 박탈됐다.",
+    "location": {
+      "name": "대한민국 서울 올림픽주경기장",
+      "country": "대한민국",
+      "lat": 37.515,
+      "lng": 127.072
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.9,
+      "temp_min_c": 16.3,
+      "temp_max_c": 25.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5150&longitude=127.0720&start_date=1988-09-24&end_date=1988-09-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 9월 24일, 서울올림픽 육상 남자 100m 결승에서 벤 존슨이 9초 79로 세계신기록을 세우며 가장 먼저 결승선을 끊었다. 그러나 사흘 뒤 도핑 검사에서 양성 반응이 나와 금메달이 박탈됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 올림픽주경기장 격자는 흐림(WMO 3)에 최저 16.3°C·최고 25.4°C(일평균 20.9°C)였고, 강수량 0.0mm, 최대 풍속 7.9km/h였습니다.",
+      "significance": "벤 존슨 사건은 스포츠 도핑 규제와 육상 역사에 큰 충격을 준 사건으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Athletics at the 1988 Summer Olympics – Men's 100 metres (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1988_Summer_Olympics_%E2%80%93_Men%27s_100_metres"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "athletics",
+      "olympics",
+      "ben-johnson",
+      "seoul",
+      "1988"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1988년 9월 24일, 잔뜩 흐린 서울의 하늘 아래 서울올림픽 100m 결승에서 9초 79의 세계신기록을 세웠지만 도핑 검사에서 걸려 자격이 박탈됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-nirvana-nevermind-1991",
+    "slug": "nirvana-nevermind-1991",
+    "mmdd": "09-24",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 9월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "너바나 《Nevermind》 발매 — 그런지의 폭발",
+    "one_liner": "1991년 9월 24일, 너바나가 《Nevermind》를 발매 — 〈Smells Like Teen Spirit〉으로 그런지가 주류를 삼켰다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 28.4,
+      "temp_min_c": 20.0,
+      "temp_max_c": 38.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1991-09-24&end_date=1991-09-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 9월 24일, 너바나가 앨범 《Nevermind》를 발매했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 맑음(WMO 0)에 최저 20.0°C·최고 38.0°C(일평균 28.4°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "《Nevermind》는 1990년대 그런지와 얼터너티브 록의 폭발을 알린 앨범이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nevermind (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nevermind"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "music",
+      "nirvana",
+      "nevermind",
+      "los-angeles",
+      "1991"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1991년 9월 24일, 땡볕 내리쬔 로스앤젤레스의 하늘 아래 너바나가 《Nevermind》를 발매하며 〈Smells Like Teen Spirit〉으로 그런지가 주류를 삼켰다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-osiris-rex-sample-return-2023",
+    "slug": "osiris-rex-sample-return-2023",
+    "mmdd": "09-24",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 9월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오시리스-렉스, 소행성 베누 샘플 귀환",
+    "one_liner": "2023년 9월 24일, 소행성 베누에서 채취한 샘플 캡슐이 유타 사막에 무사히 귀환했다.",
+    "location": {
+      "name": "미국 유타주 유타 시험·훈련장 (오시리스-렉스 샘플 귀환)",
+      "country": "미국",
+      "lat": 40.05,
+      "lng": -112.9
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 17.0,
+      "temp_min_c": 8.3,
+      "temp_max_c": 24.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.0500&longitude=-112.9000&start_date=2023-09-24&end_date=2023-09-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 9월 24일, 소행성 베누에서 채취한 샘플 캡슐이 유타주 사막에 무사히 귀환했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 유타주 유타 시험·훈련장 (오시리스-렉스 샘플 귀환) 격자는 맑음(WMO 0)에 최저 8.3°C·최고 24.0°C(일평균 17.0°C)였고, 강수량 0.0mm, 최대 풍속 21.6km/h였습니다.",
+      "significance": "오시리스-렉스의 귀환은 소행성 샘플을 지구로 가져온 첫 미국 임무의 성공이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — OSIRIS-REx (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/OSIRIS-REx"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "space",
+      "osiris-rex",
+      "nasa",
+      "utah",
+      "2023"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2023년 9월 24일, 햇살 좋은 유타 시험·훈련장의 하늘 아래 소행성 베누에서 채취한 샘플 캡슐이 유타 사막에 무사히 귀환했다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8:52 (MDT)"
   }
 ]

@@ -284,5 +284,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2003년 4월 14일, 미국 메릴랜드 베데스다 NIH의 하늘은 ERA5 재분석 최저 4.2°C·최고 19.9°C의 구름 조금 날씨였다. 그 하늘 아래 '인간게놈프로젝트 완료'의 장면이 남았다."
+  },
+  {
+    "id": "kr-sejong-center-opening-1978",
+    "slug": "sejong-center-opening-1978",
+    "mmdd": "04-14",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "세종문화회관 개관 — 세종로의 대극장",
+    "one_liner": "1978년 4월 14일, 세종로에 문을 연 세종문화회관 — 3,800석 대극장으로 서울 시민의 문화 공간.",
+    "location": {
+      "name": "대한민국 서울 세종로 세종문화회관",
+      "country": "대한민국",
+      "lat": 37.5725,
+      "lng": 126.976
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 12.7,
+      "temp_min_c": 4.7,
+      "temp_max_c": 20.9,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 1.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5725&longitude=126.9760&start_date=1978-04-14&end_date=1978-04-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 4월 14일, 서울 세종로에 세종문화회관이 개관했다. 3,800석 대극장을 갖춘 서울 시민의 문화 공간이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 세종로 세종문화회관 격자는 이슬비(WMO 51)에 최저 4.7°C·최고 20.9°C(일평균 12.7°C)였고, 강수량 0.1mm, 최대 풍속 17.7km/h였습니다.",
+      "significance": "세종문화회관은 서울 도심의 대표 공연장으로 자리 잡았다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 세종문화회관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%A2%85%EB%AC%B8%ED%99%94%ED%9A%8C%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "concert-hall",
+      "sejong-center",
+      "seoul",
+      "1978",
+      "music"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1978년 4월 14일, 0.1mm 가랑비가 내리던 서울의 하늘 아래 세종로에 3,800석 대극장을 갖춘 세종문화회관이 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-woods-2019-masters",
+    "slug": "woods-2019-masters",
+    "mmdd": "04-14",
+    "year": 2019,
+    "solar_year": 2019,
+    "display_date": "2019년 4월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타이거 우즈, 마스터스 5번째 우승 — 14년 만의 메이저",
+    "one_liner": "2019년 4월 14일, 오거스타에서 14년 만의 메이저 우승 — 타이거 우즈의 부활을 알린 날.",
+    "location": {
+      "name": "미국 조지아주 오거스타 내셔널 골프클럽",
+      "country": "미국",
+      "lat": 33.5031,
+      "lng": -82.0219
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.1,
+      "temp_min_c": 16.9,
+      "temp_max_c": 26.9,
+      "precip_mm": 10.9,
+      "wind_kmh_max": 31.4,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5031&longitude=-82.0219&start_date=2019-04-14&end_date=2019-04-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2019년 4월 14일, 오거스타 내셔널에서 열린 마스터스에서 타이거 우즈가 우승했다. 2005년 마스터스 이후 14년 만의 메이저 우승이자 통산 5번째 마스터스 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 오거스타 내셔널 골프클럽 격자는 비(WMO 63)에 최저 16.9°C·최고 26.9°C(일평균 22.1°C)였고, 강수량 10.9mm, 최대 풍속 31.4km/h였습니다.",
+      "significance": "우즈의 2019년 마스터스 우승은 스포츠 역사상 가장 극적인 부활극 중 하나로 꼽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2019 Masters Tournament (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2019_Masters_Tournament"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "golf",
+      "masters",
+      "tiger-woods",
+      "augusta",
+      "2019"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2019년 4월 14일, 비가 내리던 미국의 하늘 아래 오거스타에서 14년 만의 메이저 우승을 차지하며 타이거 우즈가 부활을 알렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

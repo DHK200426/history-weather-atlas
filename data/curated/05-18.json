@@ -228,5 +228,73 @@
       "verified": true
     },
     "whyThisDaySky": "1969년 5월 18일, 아폴로 10호가 플로리다의 하늘을 가르며 두 달 뒤 달 착륙의 예행연습에 올랐다."
+  },
+  {
+    "id": "kr-cha-bum-kun-uefa-cup-1988",
+    "slug": "cha-bum-kun-uefa-cup-1988",
+    "mmdd": "05-18",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 5월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "차범근, 레버쿠젠 UEFA컵 우승 — 한국인 첫 유럽대항전 우승",
+    "one_liner": "1988년 5월 18일, 에스파뇰과의 2차전 끝에 승부차기로 UEFA컵 우승 — 차범근이 유럽 클럽대항전 정상에 섰다.",
+    "location": {
+      "name": "서독 레버쿠젠",
+      "country": "서독",
+      "lat": 51.0459,
+      "lng": 7.0193
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 13.0,
+      "temp_min_c": 8.7,
+      "temp_max_c": 16.4,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 6.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.0459&longitude=7.0193&start_date=1988-05-18&end_date=1988-05-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 5월 18일, 레버쿠젠에서 열린 UEFA컵 결승 2차전에서 바이어 레버쿠젠이 에스파뇰과의 승부 끝에 승부차기로 우승했다. 차범근은 한국인 최초로 유럽 클럽대항전 정상을 밟았다.",
+      "weather_context": "ERA5 재분석에서 이날 서독 레버쿠젠 격자는 이슬비(WMO 51)에 최저 8.7°C·최고 16.4°C(일평균 13.0°C)였고, 강수량 0.1mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "차범근의 UEFA컵 우승은 한국 선수가 유럽 클럽대항전에서 거둔 첫 우승이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1988 UEFA Cup final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1988_UEFA_Cup_final"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "football",
+      "uefa-cup",
+      "cha-bum-kun",
+      "leverkusen",
+      "1988"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1988년 5월 18일, 가랑비가 내리던 서독의 하늘 아래 차범근이 레버쿠젠의 UEFA컵 우승을 이끌며 한국인 첫 유럽대항전 우승을 이뤘다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

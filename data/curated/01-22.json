@@ -150,5 +150,77 @@
       "verified": true
     },
     "whyThisDaySky": "1968년 1월 22일, 케네디 우주센터의 겨울 하늘을 아폴로 5호가 가르며 달 착륙선의 첫 시험을 시작했다."
+  },
+  {
+    "id": "world-kobe-81-points-2006",
+    "slug": "kobe-81-points-2006",
+    "mmdd": "01-22",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 1월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "코비 브라이언트, 토론토전 81점 — NBA 역대 2위",
+    "one_liner": "2006년 1월 22일, 스테이플스 센터에서 토론토를 상대로 81점 — 윌트 체임벌린의 100점에 이은 역대 2위 기록.",
+    "location": {
+      "name": "미국 로스앤젤레스 스테이플스 센터",
+      "country": "미국",
+      "lat": 34.043,
+      "lng": -118.2673
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 10.7,
+      "temp_min_c": 2.4,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0430&longitude=-118.2673&start_date=2006-01-22&end_date=2006-01-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 1월 22일, 로스앤젤레스 스테이플스 센터에서 열린 LA 레이커스와 토론토 랩터스의 경기에서 코비 브라이언트가 81점을 기록했다. 윌트 체임벌린의 100점에 이은 NBA 역대 2위 기록이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 스테이플스 센터 격자는 구름 조금(WMO 1)에 최저 2.4°C·최고 19.9°C(일평균 10.7°C)였고, 강수량 0.0mm, 최대 풍속 17.6km/h였습니다.",
+      "significance": "코비의 81점은 NBA 역사상 가장 위대한 개인 득점 경기로 기억된다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 코비 브라이언트 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%B9%84_%EB%B8%8C%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8"
+        },
+        {
+          "title": "경향신문 (2006-01-23)",
+          "url": "https://www.khan.co.kr/article/200601231839291"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "nba",
+      "basketball",
+      "kobe-bryant",
+      "los-angeles",
+      "2006"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2006년 1월 22일, 구름 조금 낀 로스앤젤레스의 하늘 아래 스테이플스 센터에서 토론토를 상대로 81점을 넣으며 NBA 역대 2위 기록을 세웠다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

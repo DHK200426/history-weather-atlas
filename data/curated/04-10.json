@@ -132,70 +132,139 @@
     "time_of_day": "night"
   },
   {
-    "id": "world-m87-black-hole-image-2019",
-    "slug": "m87-black-hole-image-2019",
+    "id": "kr-seopyonje-film-1993",
+    "slug": "seopyonje-film-1993",
     "mmdd": "04-10",
-    "year": 2019,
-    "solar_year": 2019,
-    "display_date": "2019년 4월 10일",
+    "year": 1993,
+    "solar_year": 1993,
+    "display_date": "1993년 4월 10일",
     "calendar_type": "gregorian",
     "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
+    "era": "korean-modern",
+    "region": "kr",
     "scope": "global",
-    "title": "M87 블랙홀 첫 영상",
-    "one_liner": "2019년 4월 10일, 사건지평선망원경이 인류 최초로 블랙홀 그림자를 촬영했다.",
+    "title": "《서편제》 개봉 — 임권택, 판소리의 영화화",
+    "one_liner": "1993년 4월 10일, 임권택 감독의 《서편제》 개봉 — 판소리와 한의 멋을 담아 서울 관객을 울렸다.",
     "location": {
-      "name": "미국 매사추세츠 케임브리지 사건지평선망원경 관제",
-      "country": "미국",
-      "lat": 42.3736,
-      "lng": -71.1097
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
     },
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 4.5,
-      "temp_min_c": 0.0,
-      "temp_max_c": 9.6,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 22.8,
-      "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": 2.8,
+      "temp_min_c": -1.3,
+      "temp_max_c": 7.5,
+      "precip_mm": 3.1,
+      "wind_kmh_max": 18.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3736&longitude=-71.1097&start_date=2019-04-10&end_date=2019-04-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1993-04-10&end_date=1993-04-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "2019년 4월 10일, 미국 매사추세츠 케임브리지 사건지평선망원경 관제에서 'M87 블랙홀 첫 영상'의 장면이 펼쳐졌습니다. 사건지평선망원경이 인류 최초로 블랙홀 그림자를 촬영했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠 케임브리지 사건지평선망원경 관제 격자는 흐림(WMO 3)에 최저 0.0°C·최고 9.6°C(일평균 4.5°C)였고, 강수량 0.0mm, 최대 풍속 22.8km/h였습니다.",
-      "significance": "사건지평선망원경이 인류 최초로 블랙홀 그림자를 촬영했다.",
+      "summary": "1993년 4월 10일, 임권택 감독의 《서편제》가 개봉했다. 판소리와 한의 정서를 담아 서울 관객을 울린 작품이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 눈(WMO 71)에 최저 -1.3°C·최고 7.5°C(일평균 2.8°C)였고, 강수량 3.1mm, 최대 풍속 18.7km/h였습니다.",
+      "significance": "《서편제》는 판소리를 스크린에 올린 임권택 감독의 걸작으로 한국 영화사에 남았다.",
       "sources": [
         {
-          "title": "Wikipedia — Messier 87 (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Messier_87"
+          "title": "Wikipedia — Sopyonje (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Sopyonje"
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "snow",
     "tags": [
-      "world",
-      "overcast",
-      "2019",
-      "m87",
-      "black",
-      "hole"
+      "film",
+      "im-kwon-taek",
+      "seoul",
+      "1993",
+      "korea"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-27",
+    "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2019년 4월 10일, 미국 매사추세츠 케임브리지 사건지평선망원경 관제의 하늘은 ERA5 재분석 최저 0.0°C·최고 9.6°C의 흐림 날씨였다. 그 하늘 아래 'M87 블랙홀 첫 영상'의 장면이 남았다."
+    "whyThisDaySky": "1993년 4월 10일, 눈이 흩날리던 서울의 하늘 아래 임권택 감독의 《서편제》가 개봉하며 판소리와 한의 멋을 스크린에 담았다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-github-launch-2008",
+    "slug": "github-launch-2008",
+    "mmdd": "04-10",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 4월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "깃허브 공식 출시 — 코드의 사회적 네트워크",
+    "one_liner": "2008년 4월 10일, 크리스 완스트래스와 톰 프레스턴워너가 깃허브를 정식 공개했다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코",
+      "country": "미국",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 12.6,
+      "temp_min_c": 6.8,
+      "temp_max_c": 19.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.1,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2008-04-10&end_date=2008-04-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 4월 10일, 크리스 완스트래스와 톰 프레스턴워너가 깃허브를 정식 공개했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 구름 조금(WMO 1)에 최저 6.8°C·최고 19.4°C(일평균 12.6°C)였고, 강수량 0.0mm, 최대 풍속 14.1km/h였습니다.",
+      "significance": "깃허브는 코드의 사회적 네트워크로 자리 잡으며 소프트웨어 개발 협업 방식을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — GitHub (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/GitHub"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "software",
+      "github",
+      "developer",
+      "san-francisco",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 4월 10일, 구름 조금 낀 샌프란시스코의 하늘 아래 크리스 완스트래스와 톰 프레스턴워너가 깃허브를 정식 공개했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

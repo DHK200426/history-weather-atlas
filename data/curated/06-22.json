@@ -353,5 +353,73 @@
     "whyThisDaySky": "1986년 6월 22일, 12.7mm의 비가 내리는 멕시코시티에서 마라도나의 왼손과 왼발이 역사를 썼다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-worldcup-nigeria-2010",
+    "slug": "worldcup-nigeria-2010",
+    "mmdd": "06-22",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 6월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2010 월드컵 나이지리아전 2-2 — 사상 첫 원정 16강",
+    "one_liner": "2010년 6월 22일, 이정수·박주영의 골로 2-2 — 원정 월드컵 첫 16강 진출을 확정한 밤.",
+    "location": {
+      "name": "남아프리카공화국 더반",
+      "country": "남아프리카공화국",
+      "lat": -29.8587,
+      "lng": 31.0218
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.8,
+      "temp_min_c": 12.1,
+      "temp_max_c": 21.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.9,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.8587&longitude=31.0218&start_date=2010-06-22&end_date=2010-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 6월 22일, 더반에서 열린 2010 남아공 월드컵 조별리그 나이지리아전에서 한국이 2-2 무승부를 거뒀다. 이정수와 박주영이 골을 넣으며 원정 월드컵 첫 16강 진출을 확정했다.",
+      "weather_context": "ERA5 재분석에서 이날 남아프리카공화국 더반 격자는 흐림(WMO 3)에 최저 12.1°C·최고 21.4°C(일평균 16.8°C)였고, 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
+      "significance": "2010년 남아공에서 한국이 사상 첫 원정 월드컵 16강에 오른 밤이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2010 FIFA World Cup Group B (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_Group_B"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-cup",
+      "football",
+      "korea",
+      "durban",
+      "2010"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 6월 22일, 잔뜩 흐린 더반의 하늘 아래 이정수와 박주영의 골로 한국이 나이지리아와 2-2로 비기며 사상 첫 원정 16강에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

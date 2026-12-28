@@ -151,5 +151,141 @@
       "verified": true
     },
     "whyThisDaySky": "1999년 11월 19일, 주취안 사막 위 밤하늘을 선저우 1호가 뚫고 올랐다."
+  },
+  {
+    "id": "kr-t1-worlds-2023",
+    "slug": "t1-worlds-2023",
+    "mmdd": "11-19",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 11월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "T1, 고척돔 롤드컵 4번째 우승 — 페이커의 귀환",
+    "one_liner": "2023년 11월 19일, 고척 스카이돔 결승에서 웨이보 게이밍을 3-0으로 꺾고 7년 만에 4번째 우승을 차지했다.",
+    "location": {
+      "name": "대한민국 서울 고척 스카이돔",
+      "country": "대한민국",
+      "lat": 37.4981,
+      "lng": 126.8671
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 4.9,
+      "temp_min_c": -1.8,
+      "temp_max_c": 13.4,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 26.7,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4981&longitude=126.8671&start_date=2023-11-19&end_date=2023-11-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 11월 19일, 서울 고척 스카이돔에서 열린 리그 오브 레전드 월드 챔피언십 결승에서 T1이 웨이보 게이밍을 3-0으로 꺾었다. 2016년 이후 7년 만의 4번째 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 고척 스카이돔 격자는 이슬비(WMO 51)에 최저 -1.8°C·최고 13.4°C(일평균 4.9°C)였고, 강수량 0.3mm, 최대 풍속 26.7km/h였습니다.",
+      "significance": "페이커와 T1이 7년 만에 정상에 복귀하며 한국 e스포츠의 자존심을 다시 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2023 League of Legends World Championship (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2023_League_of_Legends_World_Championship"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "league-of-legends",
+      "esports",
+      "t1",
+      "faker",
+      "seoul"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2023년 11월 19일, 0.3mm 가랑비가 내리던 서울의 하늘 아래 T1이 고척 스카이돔 결승에서 웨이보 게이밍을 3-0으로 꺾고 7년 만에 4번째 롤드컵 우승을 차지했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-half-life-release-1998",
+    "slug": "half-life-release-1998",
+    "mmdd": "11-19",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 11월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《하프라이프》 출시 — 고든 프리먼의 블랙 메사",
+    "one_liner": "1998년 11월 19일, 밸브가 《하프라이프》를 출시 — 서사가 있는 1인칭 슈팅 게임의 새 기준.",
+    "location": {
+      "name": "미국 워싱턴주 커클랜드",
+      "country": "미국",
+      "lat": 47.6815,
+      "lng": -122.2087
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 5.6,
+      "temp_min_c": 4.0,
+      "temp_max_c": 7.5,
+      "precip_mm": 10.0,
+      "wind_kmh_max": 19.8,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.6815&longitude=-122.2087&start_date=1998-11-19&end_date=1998-11-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 11월 19일, 밸브가 《하프라이프》를 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 커클랜드 격자는 이슬비(WMO 55)에 최저 4.0°C·최고 7.5°C(일평균 5.6°C)였고, 강수량 10.0mm, 최대 풍속 19.8km/h였습니다.",
+      "significance": "《하프라이프》는 FPS에 서사를 결합한 게임의 새 기준이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Half-Life (video game) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Half-Life_%28video_game%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "video-games",
+      "half-life",
+      "valve",
+      "1998",
+      "fps"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1998년 11월 19일, 10.0mm 이슬비가 내리던 커클랜드의 하늘 아래 밸브가 《하프라이프》를 출시하며 서사가 있는 1인칭 슈팅 게임의 새 기준을 세웠다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

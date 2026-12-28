@@ -220,5 +220,73 @@
     "whyThisDaySky": "1993년 10월 10일, 위도 앞바다의 돌풍이 110톤 여객선을 뒤집었다.",
     "time_of_day": "morning",
     "local_time_label": "오전 10시 10분"
+  },
+  {
+    "id": "kr-han-kang-nobel-literature-2024",
+    "slug": "han-kang-nobel-literature-2024",
+    "mmdd": "10-10",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 10월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한강, 노벨문학상 수상 — 한국 작가 최초",
+    "one_liner": "2024년 10월 10일, 스웨덴 한림원이 한강을 노벨문학상 수상자로 발표했다 — 한국인 최초의 노벨문학상.",
+    "location": {
+      "name": "스웨덴 스톡홀름",
+      "country": "스웨덴",
+      "lat": 59.3293,
+      "lng": 18.0686
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 12.3,
+      "temp_min_c": 9.9,
+      "temp_max_c": 13.3,
+      "precip_mm": 21.4,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.3293&longitude=18.0686&start_date=2024-10-10&end_date=2024-10-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 10월 10일, 스웨덴 한림원이 한국 작가 한강을 노벨문학상 수상자로 발표했다. 한국 작가 최초의 노벨문학상이었다.",
+      "weather_context": "ERA5 재분석에서 이날 스웨덴 스톡홀름 격자는 비(WMO 63)에 최저 9.9°C·최고 13.3°C(일평균 12.3°C)였고, 강수량 21.4mm, 최대 풍속 23.4km/h였습니다.",
+      "significance": "한강의 수상은 한국 문학이 세계 문학의 정점에 오른 역사적 사건으로 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2024 Nobel Prize in Literature (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2024_Nobel_Prize_in_Literature"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "book",
+      "nobel",
+      "han-kang",
+      "stockholm",
+      "2024"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2024년 10월 10일, 비가 내리던 스톡홀름의 하늘 아래 스웨덴 한림원이 한강을 노벨문학상 수상자로 발표하며 한국인 최초의 노벨문학상이 나왔다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

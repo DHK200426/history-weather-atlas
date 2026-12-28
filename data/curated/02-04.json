@@ -197,5 +197,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2004년 2월 4일, 미국 매사추세츠 하버드대의 하늘은 ERA5 재분석 최저 -4.5°C·최고 5.1°C의 이슬비 날씨였다. 그 하늘 아래 '페이스북 출시'의 장면이 남았다."
+  },
+  {
+    "id": "world-the-sims-release-2000",
+    "slug": "the-sims-release-2000",
+    "mmdd": "02-04",
+    "year": 2000,
+    "solar_year": 2000,
+    "display_date": "2000년 2월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《심즈》 출시 — 인생 시뮬레이션의 시작",
+    "one_liner": "2000년 2월 4일, 맥시스가 《심즈》를 출시 — 가상의 이웃과 집을 꾸리는 인생 시뮬레이션.",
+    "location": {
+      "name": "미국 캘리포니아주 레드우드시티",
+      "country": "미국",
+      "lat": 37.4852,
+      "lng": -122.2364
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 10.4,
+      "temp_min_c": 6.4,
+      "temp_max_c": 14.0,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 13.6,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4852&longitude=-122.2364&start_date=2000-02-04&end_date=2000-02-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2000년 2월 4일, 맥시스가 《심즈》를 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 레드우드시티 격자는 이슬비(WMO 53)에 최저 6.4°C·최고 14.0°C(일평균 10.4°C)였고, 강수량 1.1mm, 최대 풍속 13.6km/h였습니다.",
+      "significance": "《심즈》는 인생 시뮬레이션 장르를 개척한 대표 게임이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Sims (video game) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Sims_%28video_game%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "video-games",
+      "the-sims",
+      "maxis",
+      "2000",
+      "simulation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2000년 2월 4일, 1.1mm 가랑비가 내리던 레드우드시티의 하늘 아래 맥시스가 《심즈》를 출시하며 가상의 이웃과 집을 꾸리는 인생 시뮬레이션이 시작됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -342,5 +342,73 @@
     "whyThisDaySky": "1991년 12월 9일, 영하 3.9도의 추운 겨울 아침 여의도에서 SBS-TV가 첫 전파를 보냈다.",
     "time_of_day": "morning",
     "local_time_label": "오전 10:00"
+  },
+  {
+    "id": "world-dominos-first-store-1960",
+    "slug": "dominos-first-store-1960",
+    "mmdd": "12-09",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 12월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "도미노피자 1호점 — 미시간의 작은 가게",
+    "one_liner": "1960년 12월 9일, 톰 모나건이 미시간주 입실랜티에 도미노피자 1호점을 열었다.",
+    "location": {
+      "name": "미국 미시간주 입실랜티",
+      "country": "미국",
+      "lat": 42.2411,
+      "lng": -83.613
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -6.1,
+      "temp_min_c": -9.7,
+      "temp_max_c": -2.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 28.6,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2411&longitude=-83.6130&start_date=1960-12-09&end_date=1960-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 12월 9일, 톰 모나건이 미시간주 입실랜티에 도미노피자 1호점을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 미시간주 입실랜티 격자는 흐림(WMO 3)에 최저 -9.7°C·최고 -2.3°C(일평균 -6.1°C)였고, 강수량 0.0mm, 최대 풍속 28.6km/h였습니다.",
+      "significance": "도미노피자는 1호점에서 출발해 세계적 피자 체인으로 성장했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Domino's (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Domino%27s"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "food",
+      "dominos",
+      "ypsilanti",
+      "1960",
+      "pizza"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1960년 12월 9일, 차갑게 흐린 미시간주의 하늘 아래 톰 모나건이 미시간주 입실랜티에 도미노피자 1호점을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

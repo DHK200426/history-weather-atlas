@@ -142,5 +142,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1914년 7월 28일, 오스트리아-헝가리 빈의 하늘은 20CRv3 재분석 최저 9.4°C·최고 17.9°C의 비 내리는 날씨였다. 그 하늘 아래 '제1차 세계대전 발발'의 장면이 남았다."
+  },
+  {
+    "id": "world-ikea-founded-1943",
+    "slug": "ikea-founded-1943",
+    "mmdd": "07-28",
+    "year": 1943,
+    "solar_year": 1943,
+    "display_date": "1943년 7월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이케아 창업 — 스웨덴 시골의 작은 우편주문 회사",
+    "one_liner": "1943년 7월 28일, 잉바르 캄프라드가 17세에 세운 이케아 — 훗날 세계 최대 가구 기업이 됐다.",
+    "location": {
+      "name": "스웨덴 엘름훌트",
+      "country": "스웨덴",
+      "lat": 56.5544,
+      "lng": 14.349
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 20.4,
+      "temp_min_c": 15.7,
+      "temp_max_c": 24.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.5544&longitude=14.3490&start_date=1943-07-28&end_date=1943-07-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1943년 7월 28일, 잉바르 캄프라드가 17세의 나이로 스웨덴 엘름훌트에서 이케아를 창업했다.",
+      "weather_context": "ERA5 재분석에서 이날 스웨덴 엘름훌트 격자는 흐림(WMO 3)에 최저 15.7°C·최고 24.7°C(일평균 20.4°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "significance": "이케아는 세계 최대 가구 기업으로 성장해 주거 문화를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — IKEA (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/IKEA"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "retail",
+      "ikea",
+      "almhult",
+      "1943",
+      "sweden"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1943년 7월 28일, 흐린 엘름훌트의 하늘 아래 잉바르 캄프라드가 17세에 세운 이케아가 스웨덴 시골의 작은 우편주문 회사로 출발했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

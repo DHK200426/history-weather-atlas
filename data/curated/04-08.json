@@ -284,5 +284,141 @@
     "whyThisDaySky": "1994년 4월 8일, 이슬비가 흩날린 다저 스타디움의 9회 마운드에 한국인 최초의 투수가 올라섰다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-exo-debut-2012",
+    "slug": "exo-debut-2012",
+    "mmdd": "04-08",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "EXO 데뷔 — 《Mama》",
+    "one_liner": "2012년 4월 8일, EXO-K와 EXO-M이 싱글 〈Mama〉로 데뷔했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 8.0,
+      "temp_min_c": 0.2,
+      "temp_max_c": 15.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.2,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2012-04-08&end_date=2012-04-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 4월 8일, EXO-K와 EXO-M이 싱글 〈Mama〉로 데뷔했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 2)에 최저 0.2°C·최고 15.4°C(일평균 8.0°C)였고, 강수량 0.0mm, 최대 풍속 24.2km/h였습니다.",
+      "significance": "EXO는 2010년대 한국 아이돌 시장을 대표하는 그룹으로 성장했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Exo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Exo"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "exo",
+      "sm",
+      "seoul",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 4월 8일, 조각구름 떠다니던 서울의 하늘 아래 EXO-K와 EXO-M이 싱글 《Mama》로 데뷔했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-north-american-eclipse-2024",
+    "slug": "north-american-eclipse-2024",
+    "mmdd": "04-08",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 4월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "북미 횡단 개기일식 — 2017년 이후 다시 찾은 어둠",
+    "one_liner": "2024년 4월 8일, 멕시코에서 캐나다까지 북미를 가로지른 개기일식 — 수천만 명이 달의 그림자를 봤다.",
+    "location": {
+      "name": "미국 텍사스주 댈러스",
+      "country": "미국",
+      "lat": 32.7767,
+      "lng": -96.797
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 20.7,
+      "temp_min_c": 12.8,
+      "temp_max_c": 28.5,
+      "precip_mm": 7.3,
+      "wind_kmh_max": 26.0,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7767&longitude=-96.7970&start_date=2024-04-08&end_date=2024-04-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 4월 8일, 멕시코에서 캐나다까지 북미 대륙을 가로지르는 개기일식이 일어났다. 수천만 명이 달의 그림자를 지켜본 대규모 일식이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 댈러스 격자는 비(WMO 63)에 최저 12.8°C·최고 28.5°C(일평균 20.7°C)였고, 강수량 7.3mm, 최대 풍속 26.0km/h였습니다.",
+      "significance": "2024년 북미 개기일식은 2017년 이후 북미를 다시 찾은 대표적 천문 현상이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of April 8, 2024 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8%2C_2024"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "astronomy",
+      "solar-eclipse",
+      "north-america",
+      "2024",
+      "dallas"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2024년 4월 8일, 7.3mm 비가 내리던 댈러스의 하늘 아래 멕시코에서 캐나다까지 북미를 가로지른 개기일식에 수천만 명이 달의 그림자를 봤다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

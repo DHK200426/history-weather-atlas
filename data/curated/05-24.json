@@ -292,5 +292,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1844년 5월 24일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 8.7°C·최고 22.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '모스 전신 첫 전송'의 장면이 남았다."
+  },
+  {
+    "id": "world-eurovision-1956",
+    "slug": "eurovision-1956",
+    "mmdd": "05-24",
+    "year": 1956,
+    "solar_year": 1956,
+    "display_date": "1956년 5월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 유로비전 송 콘테스트 — 루가노",
+    "one_liner": "1956년 5월 24일, 스위스 루가노에서 열린 제1회 유로비전 — 7개국이 참가한 유럽 가요 대축제의 시작.",
+    "location": {
+      "name": "스위스 루가노",
+      "country": "스위스",
+      "lat": 46.0037,
+      "lng": 8.9511
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 15.1,
+      "temp_min_c": 11.6,
+      "temp_max_c": 18.1,
+      "precip_mm": 12.4,
+      "wind_kmh_max": 7.3,
+      "station_distance_km": 7.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.0037&longitude=8.9511&start_date=1956-05-24&end_date=1956-05-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1956년 5월 24일, 스위스 루가노에서 제1회 유로비전 송 콘테스트가 열렸다. 7개국이 참가한 유럽 가요 대축제의 시작이었다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 루가노 격자는 비(WMO 63)에 최저 11.6°C·최고 18.1°C(일평균 15.1°C)였고, 강수량 12.4mm, 최대 풍속 7.3km/h였습니다.",
+      "significance": "유로비전은 이후 유럽을 대표하는 음악 축제로 성장했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Eurovision Song Contest 1956 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1956"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "music",
+      "eurovision",
+      "lugano",
+      "1956",
+      "switzerland"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1956년 5월 24일, 비가 내리던 스위스의 하늘 아래 스위스 루가노에서 열린 제1회 유로비전 송 콘테스트가 7개국이 참가한 유럽 가요 대축제의 시작이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-overwatch-release-2016",
+    "slug": "overwatch-release-2016",
+    "mmdd": "05-24",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 5월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《오버워치》 출시 — “고마워요, 한조!”",
+    "one_liner": "2016년 5월 24일, 블리자드가 《오버워치》를 출시 — 2016년 올해의 게임.",
+    "location": {
+      "name": "미국 캘리포니아주 어바인",
+      "country": "미국",
+      "lat": 33.6846,
+      "lng": -117.8265
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.6,
+      "temp_min_c": 14.5,
+      "temp_max_c": 19.1,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 16.0,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=2016-05-24&end_date=2016-05-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 5월 24일, 블리자드가 《오버워치》를 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 어바인 격자는 이슬비(WMO 51)에 최저 14.5°C·최고 19.1°C(일평균 16.6°C)였고, 강수량 0.1mm, 최대 풍속 16.0km/h였습니다.",
+      "significance": "《오버워치》는 팀 기반 FPS와 e스포츠의 대표 게임이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Overwatch (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Overwatch"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "video-games",
+      "overwatch",
+      "blizzard",
+      "irvine",
+      "2016"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 5월 24일, 0.1mm 가랑비가 내리던 어바인의 하늘 아래 블리자드가 《오버워치》를 출시하며 2016년 올해의 게임이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

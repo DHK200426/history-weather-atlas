@@ -268,5 +268,73 @@
     "whyThisDaySky": "2010년 2월 25일, 가랑비가 내리는 밴쿠버의 밤무대에서 김연아의 프리스케이팅이 세계신기록으로 빛났다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-ali-liston-1964",
+    "slug": "ali-liston-1964",
+    "mmdd": "02-25",
+    "year": 1964,
+    "solar_year": 1964,
+    "display_date": "1964년 2월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무하마드 알리, 리스톤 꺾고 헤비급 챔피언",
+    "one_liner": "1964년 2월 25일, 22세의 캐시어스 클레이가 소니 리스톤을 꺾고 헤비급 세계 챔피언이 됐다.",
+    "location": {
+      "name": "미국 플로리다주 마이애미비치",
+      "country": "미국",
+      "lat": 25.7907,
+      "lng": -80.13
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.0,
+      "temp_min_c": 17.5,
+      "temp_max_c": 26.1,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 32.8,
+      "station_distance_km": 7.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.7907&longitude=-80.1300&start_date=1964-02-25&end_date=1964-02-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1964년 2월 25일, 마이애미비치에서 열린 헤비급 타이틀전에서 22세의 캐시어스 클레이(무하마드 알리)가 소니 리스톤을 꺾고 세계 챔피언이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 마이애미비치 격자는 이슬비(WMO 51)에 최저 17.5°C·최고 26.1°C(일평균 22.0°C)였고, 강수량 0.7mm, 최대 풍속 32.8km/h였습니다.",
+      "significance": "이 승리는 무하마드 알리 전설의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Muhammad Ali vs. Sonny Liston (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Sonny_Liston"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "boxing",
+      "muhammad-ali",
+      "heavyweight",
+      "miami-beach",
+      "1964"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1964년 2월 25일, 0.7mm 가랑비가 내리던 마이애미비치의 하늘 아래 22세의 캐시어스 클레이가 소니 리스톤을 꺾고 헤비급 세계 챔피언이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -76,82 +76,6 @@
     "whyThisDaySky": "1974년 3월 29일, 산시성 린퉁의 흙 밑에서 진시황의 도용 군대가 무덤을 깨어났다."
   },
   {
-    "id": "world-mariner-10-1974",
-    "slug": "mariner-10-1974",
-    "mmdd": "03-29",
-    "year": 1974,
-    "solar_year": 1974,
-    "display_date": "1974년 3월 29일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "마리너 10호 — 수성을 처음 스치다",
-    "one_liner": "1974년 3월 29일, NASA의 마리너 10호가 수성 700km 상공을 통과하며 인류 최초로 수성을 탐사했습니다.",
-    "location": {
-      "name": "미국 캘리포니아주 패서디나 (NASA 제트추진연구소)",
-      "country": "미국",
-      "lat": 34.2,
-      "lng": -118.17
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 15.1,
-      "temp_min_c": 10.6,
-      "temp_max_c": 20.5,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 9.2,
-      "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2000&longitude=-118.1700&start_date=1974-03-29&end_date=1974-03-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1974년 3월 29일, NASA의 마리너 10호가 수성 700km 상공을 통과하며 인류 최초로 수성을 탐사했다. 같은 탐사선은 같은 해 9월 다시 수성을 스치며 표면의 45%를 촬영했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 패서디나 격자는 흐림(WMO 3)에 최저 10.6°C·최고 20.5°C(일평균 15.1°C)였고, 강수량 0.0mm, 최대 풍속 9.2km/h였습니다. 1974년 3월 29일, 마리너 10호가 수성의 하늘 가까이를 스치며 태양에 가장 가까운 행성을 처음 보여줬다.",
-      "significance": "수성을 최초로 근접 관측한 탐사로, 수성의 표면과 자기장에 대한 첫 자료를 보내왔다.",
-      "sources": [
-        {
-          "title": "Wikipedia — Mariner 10 (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Mariner_10"
-        }
-      ]
-    },
-    "card_tone": "cloud-mild",
-    "tags": [
-      "mariner-10",
-      "1974",
-      "mercury",
-      "nasa",
-      "space"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-25",
-    "archivalPhoto": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mercury_-_Mariner_10_-_March_29_1974_%2849721908712%29.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mercury_-_Mariner_10_-_March_29_1974_%2849721908712%29.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mercury_-_Mariner_10_-_March_29_1974_(49721908712).jpg",
-      "title": "File:Mercury - Mariner 10 - March 29 1974 (49721908712).jpg",
-      "dateLabel": "1974-03-29",
-      "credit": "Kevin M. Gill / Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "captionKo": "1974년 3월 29일, 마리너 10호가 촬영한 수성",
-      "verified": true
-    },
-    "whyThisDaySky": "1974년 3월 29일, 마리너 10호가 수성의 하늘 가까이를 스치며 태양에 가장 가까운 행성을 처음 보여줬다."
-  },
-  {
     "id": "kr-incheon-airport-opening-2001",
     "slug": "incheon-airport-opening-2001",
     "mmdd": "03-29",
@@ -216,6 +140,146 @@
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
     "whyThisDaySky": "2001년 3월 29일, 찬 바람이 부는 흐린 봄날 영종도의 새 활주로에 첫 비행기가 내려앉았다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-mcdonalds-apgujeong-1988",
+    "slug": "mcdonalds-apgujeong-1988",
+    "mmdd": "03-29",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 3월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "맥도날드 압구정점 개점 — 한국 1호점",
+    "one_liner": "1988년 3월 29일, 88 서울올림픽을 앞두고 문을 연 100평 매장 — 패스트푸드 문화가 본격화됐다.",
+    "location": {
+      "name": "대한민국 서울 압구정",
+      "country": "대한민국",
+      "lat": 37.527,
+      "lng": 127.029
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.1,
+      "temp_min_c": -0.1,
+      "temp_max_c": 14.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5270&longitude=127.0290&start_date=1988-03-29&end_date=1988-03-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 3월 29일, 서울 압구정에 맥도날드 한국 1호점이 문을 열었다. 88 서울올림픽을 앞둔 100평 매장이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 압구정 격자는 흐림(WMO 3)에 최저 -0.1°C·최고 14.0°C(일평균 7.1°C)였고, 강수량 0.0mm, 최대 풍속 13.0km/h였습니다.",
+      "significance": "맥도날드의 한국 상륙은 패스트푸드 문화가 본격화되는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 대한민국의 맥도날드 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "fast-food",
+      "mcdonalds",
+      "seoul",
+      "1988",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1988년 3월 29일, 잔뜩 흐린 서울 압구정의 하늘 아래 88 서울올림픽을 앞두고 맥도날드 압구정점이 한국 1호점으로 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-louvre-pyramid-opening-1989",
+    "slug": "louvre-pyramid-opening-1989",
+    "mmdd": "03-29",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 3월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "루브르 유리 피라미드 개장 — 루브르의 새 입구",
+    "one_liner": "1989년 3월 29일, 루브르 박물관 유리 피라미드가 개장했다 — 루브르의 새 입구.",
+    "location": {
+      "name": "프랑스 파리 루브르 박물관",
+      "country": "프랑스",
+      "lat": 48.861,
+      "lng": 2.3376
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.5,
+      "temp_min_c": 7.4,
+      "temp_max_c": 21.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.8,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8610&longitude=2.3376&start_date=1989-03-29&end_date=1989-03-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 3월 29일, 파리 루브르 박물관의 유리 피라미드가 개장했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 루브르 박물관 격자는 흐림(WMO 3)에 최저 7.4°C·최고 21.4°C(일평균 14.5°C)였고, 강수량 0.0mm, 최대 풍속 7.8km/h였습니다.",
+      "significance": "루브르 유리 피라미드는 루브르 박물관의 새 얼굴이자 파리의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Louvre Pyramid (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Louvre_Pyramid"
+        },
+        {
+          "title": "루브르 박물관 공식",
+          "url": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "architecture",
+      "louvre",
+      "paris",
+      "1989",
+      "pei"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1989년 3월 29일, 잔뜩 흐린 파리의 하늘 아래 루브르 박물관 유리 피라미드가 개장하며 루브르의 새 입구가 됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

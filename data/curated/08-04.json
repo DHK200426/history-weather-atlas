@@ -221,5 +221,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1914년 8월 4일, 영국 런던의 하늘은 20CRv3 재분석 최저 11.7°C·최고 17.9°C의 비 내리는 날씨였다. 그 하늘 아래 '영국, 독일 선전포고'의 장면이 남았다."
+  },
+  {
+    "id": "kr-badminton-womens-doubles-1992",
+    "slug": "badminton-womens-doubles-1992",
+    "mmdd": "08-04",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 8월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "황혜영·정소영, 바르셀로나 배드민턴 여자 복식 금메달",
+    "one_liner": "1992년 8월 4일, 배드민턴이 처음 정식 종목이 된 바르셀로나에서 한국 배드민턴 첫 올림픽 금메달이 나왔다.",
+    "location": {
+      "name": "스페인 바르셀로나",
+      "country": "스페인",
+      "lat": 41.3874,
+      "lng": 2.1686
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.3,
+      "temp_min_c": 22.8,
+      "temp_max_c": 28.1,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 13.3,
+      "station_distance_km": 6.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.3874&longitude=2.1686&start_date=1992-08-04&end_date=1992-08-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 8월 4일, 바르셀로나 올림픽 배드민턴 여자 복식 결승에서 황혜영·정소영 조가 금메달을 차지했다. 배드민턴이 정식 종목으로 처음 열린 대회에서 나온 한국 배드민턴 첫 올림픽 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 스페인 바르셀로나 격자는 이슬비(WMO 51)에 최저 22.8°C·최고 28.1°C(일평균 25.3°C)였고, 강수량 0.2mm, 최대 풍속 13.3km/h였습니다.",
+      "significance": "한국 배드민턴이 올림픽 정상에 오르는 첫 금메달을 기록했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Badminton at the 1992 Summer Olympics – Women's doubles (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Badminton_at_the_1992_Summer_Olympics_%E2%80%93_Women%27s_doubles"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "badminton",
+      "olympics",
+      "hwang-hye-young",
+      "jung-so-young",
+      "barcelona"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1992년 8월 4일, 0.2mm 가랑비가 내리던 바르셀로나의 하늘 아래 황혜영·정소영이 바르셀로나 올림픽 배드민턴 여자 복식 결승에서 금메달을 따냈다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

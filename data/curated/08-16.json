@@ -279,5 +279,73 @@
     "whyThisDaySky": "2009년 8월 16일, 구름 조금 낀 베를린 올림피아슈타디온의 트랙에서 9초 58이 찍혔다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-jang-mi-ran-weightlifting-2008",
+    "slug": "jang-mi-ran-weightlifting-2008",
+    "mmdd": "08-16",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 8월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "장미란, 베이징 올림픽 역도 +75kg 금메달 — 세계신기록 3개",
+    "one_liner": "2008년 8월 16일, 인상·용상·합계 세계신기록을 세우며 금메달 — 장미란의 눈물이 베이징을 울렸다.",
+    "location": {
+      "name": "중국 베이징",
+      "country": "중국",
+      "lat": 39.9042,
+      "lng": 116.4074
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.7,
+      "temp_min_c": 16.4,
+      "temp_max_c": 29.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.3,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=2008-08-16&end_date=2008-08-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 8월 16일, 베이징 올림픽 역도 여자 +75kg급 경기에서 장미란이 인상·용상·합계 세계신기록을 세우며 금메달을 차지했다. 장미란의 눈물이 베이징을 울린 순간이었다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 격자는 흐림(WMO 3)에 최저 16.4°C·최고 29.7°C(일평균 23.7°C)였고, 강수량 0.0mm, 최대 풍속 8.3km/h였습니다.",
+      "significance": "장미란이 세계신기록 3개와 금메달로 한국 역도의 위상을 드높였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Weightlifting at the 2008 Summer Olympics – Women's +75 kg (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Weightlifting_at_the_2008_Summer_Olympics_%E2%80%93_Women%27s_%2B75_kg"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "weightlifting",
+      "olympics",
+      "jang-mi-ran",
+      "beijing",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 8월 16일, 구름 잔뜩 낀 중국의 하늘 아래 장미란이 베이징 올림픽 역도 여자 +75kg급에서 세계신기록 3개를 세우며 금메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

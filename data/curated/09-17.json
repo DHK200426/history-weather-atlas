@@ -429,5 +429,73 @@
     "whyThisDaySky": "2021년 9월 17일, 흐린 늦여름 서울에서 오징어 게임이 전 세계 스크린에 공개됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-linux-kernel-release-1991",
+    "slug": "linux-kernel-release-1991",
+    "mmdd": "09-17",
+    "year": 1991,
+    "solar_year": 1991,
+    "display_date": "1991년 9월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "리누스 토발즈, 리눅스 커널 첫 공개 — 오픈소스의 기둥",
+    "one_liner": "1991년 9월 17일, 리눅스 커널 0.01이 공개됐다 — 오픈소스 운영체제의 출발.",
+    "location": {
+      "name": "핀란드 헬싱키",
+      "country": "핀란드",
+      "lat": 60.1699,
+      "lng": 24.9384
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.9,
+      "temp_min_c": 7.1,
+      "temp_max_c": 13.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.0,
+      "station_distance_km": 6.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=60.1699&longitude=24.9384&start_date=1991-09-17&end_date=1991-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1991년 9월 17일, 헬싱키의 리누스 토발즈가 리눅스 커널 0.01을 공개했다.",
+      "weather_context": "ERA5 재분석에서 이날 핀란드 헬싱키 격자는 흐림(WMO 3)에 최저 7.1°C·최고 13.6°C(일평균 9.9°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
+      "significance": "리눅스는 오픈소스 운영체제의 기둥이 되어 인터넷과 컴퓨팅 생태계를 떠받쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Linux (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Linux"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "software",
+      "linux",
+      "linus-torvalds",
+      "helsinki",
+      "1991"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1991년 9월 17일, 흐린 헬싱키의 하늘 아래 리누스 토발즈가 리눅스 커널 0.01을 세상에 공개했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

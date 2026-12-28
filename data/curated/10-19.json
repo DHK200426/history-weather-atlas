@@ -282,5 +282,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1987년 10월 19일, 미국 뉴욕 월스트리트의 하늘은 ERA5 재분석 최저 5.9°C·최고 16.7°C의 흐림 날씨였다. 그 하늘 아래 '블랙 먼데이'의 장면이 남았다."
+  },
+  {
+    "id": "kr-samsung-white-worlds-2014",
+    "slug": "samsung-white-worlds-2014",
+    "mmdd": "10-19",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 10월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "삼성 화이트, 서울월드컵경기장 롤드컵 우승",
+    "one_liner": "2014년 10월 19일, 상암 4만 관중 앞에서 스타혼 로얄클럽을 3-1로 꺾고 한국에서 열린 롤드컵을 제패했다.",
+    "location": {
+      "name": "대한민국 서울월드컵경기장 (상암)",
+      "country": "대한민국",
+      "lat": 37.5683,
+      "lng": 126.8972
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.6,
+      "temp_min_c": 7.2,
+      "temp_max_c": 21.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.3,
+      "station_distance_km": 5.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5683&longitude=126.8972&start_date=2014-10-19&end_date=2014-10-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 10월 19일, 서울월드컵경기장에서 열린 리그 오브 레전드 월드 챔피언십 결승에서 삼성 화이트가 스타혼 로열클럽을 3-1로 꺾었다. 한국에서 열린 롤드컵을 한국 팀이 제패한 결승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울월드컵경기장 (상암) 격자는 흐림(WMO 3)에 최저 7.2°C·최고 21.8°C(일평균 14.6°C)였고, 강수량 0.0mm, 최대 풍속 8.3km/h였습니다.",
+      "significance": "2014년 한국에서 열린 롤드컵에서 삼성 화이트가 한국 팀의 우승을 지켜냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2014 League of Legends World Championship (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2014_League_of_Legends_World_Championship"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "league-of-legends",
+      "esports",
+      "samsung-white",
+      "seoul",
+      "2014"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2014년 10월 19일, 구름 잔뜩 낀 서울의 하늘 아래 삼성 화이트가 서울월드컵경기장 결승에서 스타혼 로열클럽을 3-1로 꺾고 롤드컵 우승을 차지했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-leeum-museum-opening-2004",
+    "slug": "leeum-museum-opening-2004",
+    "mmdd": "10-19",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 10월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "리움미술관 개관 — 한남동의 사립미술관",
+    "one_liner": "2004년 10월 19일, 삼성미술관 리움이 한남동에 문을 연 날 — 한국 사립미술관의 새 지평.",
+    "location": {
+      "name": "대한민국 서울 한남동 리움미술관",
+      "country": "대한민국",
+      "lat": 37.5385,
+      "lng": 127.0035
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 15.4,
+      "temp_min_c": 9.0,
+      "temp_max_c": 22.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.1,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5385&longitude=127.0035&start_date=2004-10-19&end_date=2004-10-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 10월 19일, 서울 한남동에 삼성미술관 리움이 개관했다. 한국 사립미술관의 새 지평을 연 미술관이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 한남동 리움미술관 격자는 맑음(WMO 0)에 최저 9.0°C·최고 22.3°C(일평균 15.4°C)였고, 강수량 0.0mm, 최대 풍속 11.1km/h였습니다.",
+      "significance": "리움미술관은 한국 사립미술관의 대표적 사례로 꼽힌다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 리움미술관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "museum",
+      "leeum",
+      "seoul",
+      "2004",
+      "art"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2004년 10월 19일, 맑게 갠 서울의 하늘 아래 한남동에 삼성미술관 리움이 문을 열며 한국 사립미술관의 새 지평을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

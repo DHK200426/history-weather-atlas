@@ -150,5 +150,73 @@
       "verified": true
     },
     "whyThisDaySky": "1960년 8월 19일, 카자흐스탄 초원의 하늘로 개 두 마리를 태운 스푸트니크 5호가 올라갔다."
+  },
+  {
+    "id": "kr-bigbang-debut-2006",
+    "slug": "bigbang-debut-2006",
+    "mmdd": "08-19",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 8월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "빅뱅 데뷔 — YG 패밀리 콘서트 무대",
+    "one_liner": "2006년 8월 19일, 빅뱅이 YG 패밀리 10주년 콘서트에서 공식 데뷔 무대를 가졌다.",
+    "location": {
+      "name": "대한민국 서울 올림픽공원",
+      "country": "대한민국",
+      "lat": 37.5202,
+      "lng": 127.121
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.7,
+      "temp_min_c": 22.6,
+      "temp_max_c": 28.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5202&longitude=127.1210&start_date=2006-08-19&end_date=2006-08-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 8월 19일, 빅뱅이 서울 올림픽공원에서 열린 YG 패밀리 10주년 콘서트에서 공식 데뷔 무대를 가졌다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 올림픽공원 격자는 흐림(WMO 3)에 최저 22.6°C·최고 28.1°C(일평균 24.7°C)였고, 강수량 0.0mm, 최대 풍속 23.4km/h였습니다.",
+      "significance": "빅뱅은 이후 한국 대중음악과 세계 음악 시장을 대표하는 그룹으로 성장했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Big Bang (South Korean band) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Big_Bang_%28South_Korean_band%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "bigbang",
+      "yg",
+      "seoul",
+      "2006"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2006년 8월 19일, 잔뜩 흐린 서울 올림픽공원의 하늘 아래 빅뱅이 YG 패밀리 10주년 콘서트 무대에서 공식 데뷔를 알렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -196,5 +196,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1898년 12월 26일, 프랑스 파리의 하늘은 20CRv3 재분석 최저 -2.5°C·최고 3.2°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '퀴리 부부 라듐 발견'의 장면이 남았다."
+  },
+  {
+    "id": "kr-hannam-bridge-opening-1969",
+    "slug": "hannam-bridge-opening-1969",
+    "mmdd": "12-26",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 12월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한남대교 개통 — 제3한강교의 첫 차",
+    "one_liner": "1969년 12월 26일, 경부고속도로를 한강 건너와 잇는 제3한강교 개통 — 오늘의 한남대교.",
+    "location": {
+      "name": "대한민국 서울 한남대교",
+      "country": "대한민국",
+      "lat": 37.528,
+      "lng": 127.01
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -7.1,
+      "temp_min_c": -10.8,
+      "temp_max_c": -0.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.1,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5280&longitude=127.0100&start_date=1969-12-26&end_date=1969-12-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 12월 26일, 경부고속도로를 한강 건너 도심과 잇는 제3한강교가 개통했다. 오늘날 한남대교로 불리는 다리다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 한남대교 격자는 흐림(WMO 3)에 최저 -10.8°C·최고 -0.8°C(일평균 -7.1°C)였고, 강수량 0.0mm, 최대 풍속 21.1km/h였습니다.",
+      "significance": "한남대교는 경부고속도로와 서울 도심을 잇는 핵심 간선이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 한남대교 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%82%A8%EB%8C%80%EA%B5%90"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "bridge",
+      "hannam-bridge",
+      "seoul",
+      "1969",
+      "transport"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1969년 12월 26일, 차갑게 흐린 서울 한남대교의 하늘 아래 경부고속도로를 한강 건너와 잇는 제3한강교에 첫 차가 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-tvxq-debut-2003",
+    "slug": "tvxq-debut-2003",
+    "mmdd": "12-26",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 12월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "동방신기 데뷔 — 보아·브리트니 쇼케이스",
+    "one_liner": "2003년 12월 26일, 동방신기가 데뷔 싱글 〈Hug〉를 선보이며 첫 무대에 올랐다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": -3.8,
+      "temp_min_c": -5.5,
+      "temp_max_c": -0.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2003-12-26&end_date=2003-12-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 12월 26일, 동방신기가 데뷔 싱글 〈Hug〉를 선보이며 첫 무대에 올랐다. 보아·브리트니 스피어스 쇼케이스의 무대였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 1)에 최저 -5.5°C·최고 -0.7°C(일평균 -3.8°C)였고, 강수량 0.0mm, 최대 풍속 23.3km/h였습니다.",
+      "significance": "동방신기는 2000년대 한국 아이돌 음악의 새 시대를 연 그룹이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — TVXQ (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/TVXQ"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "music",
+      "tvxq",
+      "sm",
+      "seoul",
+      "2003"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2003년 12월 26일, 구름 조금 낀 서울의 하늘 아래 동방신기가 데뷔 싱글 《Hug》를 선보이며 첫 무대에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -74,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "2004년 6월 21일, 모하비 사막의 하늘을 뚫은 민간 우주선이 처음으로 우주에 닿았다."
+  },
+  {
+    "id": "world-brazil-third-world-cup-1970",
+    "slug": "brazil-third-world-cup-1970",
+    "mmdd": "06-21",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 6월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "펠레와 브라질, 3번째 월드컵 우승 — 멕시코의 여름",
+    "one_liner": "1970년 6월 21일, 브라질이 이탈리아를 4-1로 꺾고 3번째 월드컵을 들어 올렸다.",
+    "location": {
+      "name": "멕시코 멕시코시티 아즈테카 스타디움",
+      "country": "멕시코",
+      "lat": 19.3029,
+      "lng": -99.1505
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 15.1,
+      "temp_min_c": 13.0,
+      "temp_max_c": 18.4,
+      "precip_mm": 19.3,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 6.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3029&longitude=-99.1505&start_date=1970-06-21&end_date=1970-06-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 6월 21일, 멕시코시티 아즈테카 스타디움에서 열린 1970 월드컵 결승에서 브라질이 이탈리아를 4-1로 꺾었다. 펠레와 브라질의 3번째 월드컵 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 멕시코 멕시코시티 아즈테카 스타디움 격자는 비(WMO 63)에 최저 13.0°C·최고 18.4°C(일평균 15.1°C)였고, 강수량 19.3mm, 최대 풍속 9.4km/h였습니다.",
+      "significance": "1970년 브라질은 월드컵 3회 우승으로 쥘 리메 트로피를 영구히 차지한 팀이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1970 FIFA World Cup Final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_Final"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world-cup",
+      "football",
+      "brazil",
+      "pele",
+      "1970"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1970년 6월 21일, 19.3mm 비가 내리던 멕시코시티 아즈테카 스타디움의 하늘 아래 브라질이 이탈리아를 4-1로 꺾고 3번째 월드컵을 들어 올렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

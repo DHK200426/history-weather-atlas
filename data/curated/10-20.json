@@ -74,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "1973년 10월 20일, 시드니 하버의 하늘 아래로 오페라 하우스의 흰 지붕이 열렸다."
+  },
+  {
+    "id": "kr-mmca-opening-1969",
+    "slug": "mmca-opening-1969",
+    "mmdd": "10-20",
+    "year": 1969,
+    "solar_year": 1969,
+    "display_date": "1969년 10월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "국립현대미술관 공식 개관 — 경복궁 뒤뜰에서 출발",
+    "one_liner": "1969년 10월 20일, 경복궁 뒷뜰 옛 조선총독부 미술관 건물에서 국립현대미술관이 출발했다.",
+    "location": {
+      "name": "대한민국 서울 경복궁",
+      "country": "대한민국",
+      "lat": 37.5796,
+      "lng": 126.977
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.1,
+      "temp_min_c": 7.2,
+      "temp_max_c": 21.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.9,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5796&longitude=126.9770&start_date=1969-10-20&end_date=1969-10-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1969년 10월 20일, 경복궁 뒷뜰의 옛 조선총독부 미술관 건물에서 국립현대미술관이 공식 개관했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 경복궁 격자는 흐림(WMO 3)에 최저 7.2°C·최고 21.2°C(일평균 14.1°C)였고, 강수량 0.0mm, 최대 풍속 12.9km/h였습니다.",
+      "significance": "국립현대미술관은 한국 현대미술의 중심 기관으로 성장했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 국립현대미술관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "museum",
+      "mmca",
+      "seoul",
+      "1969",
+      "art"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1969년 10월 20일, 잔뜩 흐린 서울의 하늘 아래 경복궁 뒷뜰 옛 조선총독부 미술관 건물에서 국립현대미술관이 출발했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

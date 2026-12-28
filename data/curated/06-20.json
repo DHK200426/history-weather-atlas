@@ -207,5 +207,73 @@
     "whyThisDaySky": "1975년 6월 20일, 흐린 뉴욕의 초여름 첫날 죠스가 개봉해 여름 블록버스터의 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-solar-eclipse-1955",
+    "slug": "solar-eclipse-1955",
+    "mmdd": "06-20",
+    "year": 1955,
+    "solar_year": 1955,
+    "display_date": "1955년 6월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "20세기 최장 개기일식 — 7분 8초의 검은 태양",
+    "one_liner": "1955년 6월 20일, 20세기 최장인 7분 8초의 개기일식 — 필리핀과 태평양을 가로지른 달의 그림자.",
+    "location": {
+      "name": "필리핀 마닐라",
+      "country": "필리핀",
+      "lat": 14.5995,
+      "lng": 120.9842
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 27.8,
+      "temp_min_c": 25.0,
+      "temp_max_c": 31.8,
+      "precip_mm": 1.2,
+      "wind_kmh_max": 13.3,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.5995&longitude=120.9842&start_date=1955-06-20&end_date=1955-06-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1955년 6월 20일, 필리핀과 태평양을 가로지르는 개기일식이 일어났다. 지속 시간 7분 8초로 20세기 최장 개기일식이었다.",
+      "weather_context": "ERA5 재분석에서 이날 필리핀 마닐라 격자는 이슬비(WMO 51)에 최저 25.0°C·최고 31.8°C(일평균 27.8°C)였고, 강수량 1.2mm, 최대 풍속 13.3km/h였습니다.",
+      "significance": "1955년 일식은 20세기 최장 개기일식으로 천문학사에 기록됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Solar eclipse of June 20, 1955 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_June_20%2C_1955"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "astronomy",
+      "solar-eclipse",
+      "manila",
+      "1955",
+      "sun"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1955년 6월 20일, 1.2mm 이슬비가 내리던 마닐라의 하늘 아래 20세기 최장인 7분 8초의 개기일식이 필리핀과 태평양을 가로질렀다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

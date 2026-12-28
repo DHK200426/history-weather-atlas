@@ -154,5 +154,73 @@
     "whyThisDaySky": "1961년 2월 12일, 바이코누르의 맑고 푸른 겨울 하늘을 베네라 1호가 떠올라 인류 첫 행성 간 항해를 시작했다.",
     "time_of_day": "dawn",
     "local_time_label": "오전 0시 34분 (UTC)"
+  },
+  {
+    "id": "kr-ahn-hyun-soo-shorttrack-1500-2006",
+    "slug": "ahn-hyun-soo-shorttrack-1500-2006",
+    "mmdd": "02-12",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 2월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "안현수, 토리노 쇼트트랙 1500m 금메달",
+    "one_liner": "2006년 2월 12일, 토리노 빙판 1500m 정상에 오르며 3관왕을 향한 질주를 시작했다.",
+    "location": {
+      "name": "이탈리아 토리노",
+      "country": "이탈리아",
+      "lat": 45.0703,
+      "lng": 7.6869
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 1.7,
+      "temp_min_c": -2.5,
+      "temp_max_c": 5.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.8,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.0703&longitude=7.6869&start_date=2006-02-12&end_date=2006-02-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 2월 12일, 토리노 동계올림픽 쇼트트랙 남자 1500m 결승에서 안현수가 금메달을 차지했다. 이 대회에서 안현수는 1000m와 5000m 계주까지 석권하며 3관왕에 올랐다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 토리노 격자는 흐림(WMO 3)에 최저 -2.5°C·최고 5.9°C(일평균 1.7°C)였고, 강수량 0.0mm, 최대 풍속 6.8km/h였습니다.",
+      "significance": "한국 쇼트트랙의 새 간판 안현수의 등장을 알린 금메달이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Short track speed skating at the 2006 Winter Olympics – Men's 1500 metres (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Short_track_speed_skating_at_the_2006_Winter_Olympics_%E2%80%93_Men%27s_1500_metres"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "short-track",
+      "olympics",
+      "ahn-hyun-soo",
+      "turin",
+      "2006"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2006년 2월 12일, 쌀쌀하게 흐린 이탈리아의 하늘 아래 안현수가 토리노 빙판 1500m 결승에서 정상에 올라 3관왕을 향한 질주를 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

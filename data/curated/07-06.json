@@ -285,5 +285,209 @@
     "whyThisDaySky": "1998년 7월 6일, 13.6mm의 비로 불어난 블랙울프런 연장 18번홀 물가에서 맨발의 샷이 물보라를 일으켰다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-pyeongchang-olympics-bid-2011",
+    "slug": "pyeongchang-olympics-bid-2011",
+    "mmdd": "07-06",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "평창 동계올림픽 유치 확정 — 세 번째 도전 끝의 환호",
+    "one_liner": "2011년 7월 6일, 2010·2014년에 이어 세 번째 도전 만에 1차 투표에서 과반을 얻어 2018년 동계올림픽 개최지가 됐다.",
+    "location": {
+      "name": "남아프리카공화국 더반",
+      "country": "남아프리카공화국",
+      "lat": -29.8587,
+      "lng": 31.0218
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 16.9,
+      "temp_min_c": 14.4,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 35.2,
+      "station_distance_km": 4.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.8587&longitude=31.0218&start_date=2011-07-06&end_date=2011-07-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 7월 6일, 남아프리카공화국 더반에서 열린 IOC 총회에서 평창이 2018년 동계올림픽 개최지로 확정됐다. 2010년과 2014년 두 차례 도전 끝에 얻은 세 번째 도전의 결실이었다.",
+      "weather_context": "ERA5 재분석에서 이날 남아프리카공화국 더반 격자는 구름 조금(WMO 2)에 최저 14.4°C·최고 19.9°C(일평균 16.9°C)였고, 강수량 0.0mm, 최대 풍속 35.2km/h였습니다.",
+      "significance": "평창 동계올림픽 개최로 한국은 하계와 동계 올림픽을 모두 개최한 나라가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2018 Winter Olympics (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2018_Winter_Olympics"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "pyeongchang",
+      "winter-olympics",
+      "ioc",
+      "durban",
+      "2011"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2011년 7월 6일, 구름 사이 햇살이 비친 남아프리카공화국의 하늘 아래 더반 IOC 총회 1차 투표에서 과반을 얻어 평창이 2018년 동계올림픽 개최지가 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-nadal-federer-2008",
+    "slug": "nadal-federer-2008",
+    "mmdd": "07-06",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "나달-페더러 윔블던 결승 — 해 질 녘 5세트 명승부",
+    "one_liner": "2008년 7월 6일, 어두워진 센터코트에서 나달이 페더러를 5세트 끝에 꺾고 첫 윔블던 우승을 차지했다.",
+    "location": {
+      "name": "영국 런던 윔블던",
+      "country": "영국",
+      "lat": 51.434,
+      "lng": -0.214
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 15.4,
+      "temp_min_c": 13.3,
+      "temp_max_c": 18.2,
+      "precip_mm": 3.7,
+      "wind_kmh_max": 32.4,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4340&longitude=-0.2140&start_date=2008-07-06&end_date=2008-07-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 7월 6일, 윔블던 남자 단식 결승에서 라파엘 나달이 로저 페더러를 5세트 끝에 꺾고 첫 윔블던 우승을 차지했다. 해 질 녘 센터코트에서 열린 명승부였다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 윔블던 격자는 비(WMO 61)에 최저 13.3°C·최고 18.2°C(일평균 15.4°C)였고, 강수량 3.7mm, 최대 풍속 32.4km/h였습니다.",
+      "significance": "나달-페더러의 2008년 결승은 테니스 역사상 가장 위대한 경기로 자주 꼽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2008 Wimbledon Championships – Men's singles final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tennis",
+      "wimbledon",
+      "nadal",
+      "federer",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 7월 6일, 비가 내리던 런던 윔블던의 하늘 아래 어두워진 센터코트에서 나달이 페더러를 5세트 끝에 꺾고 첫 윔블던 우승을 차지했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-pokemon-go-release-2016",
+    "slug": "pokemon-go-release-2016",
+    "mmdd": "07-06",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 7월 6일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《포켓몬 GO》 출시 — 현실로 나온 몬스터볼",
+    "one_liner": "2016년 7월 6일, 나이앤틱과 포켓몬컴퍼니가 《포켓몬 GO》를 출시 — 거리로 쏟아진 포켓몬 사냥꾼.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코",
+      "country": "미국",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.9,
+      "temp_min_c": 12.2,
+      "temp_max_c": 18.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.5,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2016-07-06&end_date=2016-07-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 7월 6일, 나이앤틱과 포켓몬컴퍼니가 《포켓몬 GO》를 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 흐림(WMO 3)에 최저 12.2°C·최고 18.3°C(일평균 14.9°C)였고, 강수량 0.0mm, 최대 풍속 21.5km/h였습니다.",
+      "significance": "《포켓몬 GO》는 증강현실 게임을 대중화한 2016년의 사회적 현상이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pokémon Go (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "video-games",
+      "pokemon-go",
+      "niantic",
+      "san-francisco",
+      "2016"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 7월 6일, 구름 잔뜩 낀 샌프란시스코의 하늘 아래 나이앤틱과 포켓몬컴퍼니가 《포켓몬 GO》를 출시하며 거리로 포켓몬 사냥꾼이 쏟아졌다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

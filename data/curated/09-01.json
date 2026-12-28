@@ -344,5 +344,73 @@
     "whyThisDaySky": "1994년 9월 1일, 0.5mm의 가랑비가 내리는 늦여름에 수서~오리 분당선 첫 전동차가 출발했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-jakarta-asian-games-football-2018",
+    "slug": "jakarta-asian-games-football-2018",
+    "mmdd": "09-01",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 9월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "자카르타 아시안게임 남자 축구 금메달 — 손흥민의 병역 면제",
+    "one_liner": "2018년 9월 1일, 일본과의 연장 접전 끝에 2-1 승 — 2연속 금메달과 함께 손흥민은 병역 면제를 받았다.",
+    "location": {
+      "name": "인도네시아 보고르",
+      "country": "인도네시아",
+      "lat": -6.5971,
+      "lng": 106.806
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 25.8,
+      "temp_min_c": 21.5,
+      "temp_max_c": 32.0,
+      "precip_mm": 2.6,
+      "wind_kmh_max": 12.1,
+      "station_distance_km": 4.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.5971&longitude=106.8060&start_date=2018-09-01&end_date=2018-09-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 9월 1일, 인도네시아 보고르에서 열린 자카르타 아시안게임 남자 축구 결승에서 한국이 연장 접전 끝에 일본을 2-1로 꺾었다. 손흥민은 2연속 금메달과 함께 병역 면제 혜택을 받았다.",
+      "weather_context": "ERA5 재분석에서 이날 인도네시아 보고르 격자는 이슬비(WMO 53)에 최저 21.5°C·최고 32.0°C(일평균 25.8°C)였고, 강수량 2.6mm, 최대 풍속 12.1km/h였습니다.",
+      "significance": "손흥민의 마지막 아시안게임에서 금메달과 병역 면제를 함께 거머쥔 대회였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Football at the 2018 Asian Games – Men's tournament (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_2018_Asian_Games_%E2%80%93_Men%27s_tournament"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "asian-games",
+      "football",
+      "son-heung-min",
+      "bogor",
+      "2018"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2018년 9월 1일, 가랑비가 내리던 보고르의 하늘 아래 일본과의 연장 접전 끝에 2-1로 승리하며 한국이 2연속 아시안게임 남자 축구 금메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

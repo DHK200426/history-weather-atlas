@@ -341,5 +341,73 @@
     "whyThisDaySky": "1986년 10월 9일, 흐린 런던의 가을 저녁 허 마제스티스 극장에서 촛대와 지하 호수의 이야기가 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-national-hangeul-museum-2014",
+    "slug": "national-hangeul-museum-2014",
+    "mmdd": "10-09",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 10월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "국립한글박물관 개관 — 한글날에 문을 연 첫 전용 박물관",
+    "one_liner": "2014년 10월 9일, 한글날에 문을 연 국립한글박물관 — 한글의 가치를 담은 첫 전용 박물관.",
+    "location": {
+      "name": "대한민국 서울 용산 국립한글박물관",
+      "country": "대한민국",
+      "lat": 37.5252,
+      "lng": 126.9805
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.2,
+      "temp_min_c": 9.6,
+      "temp_max_c": 22.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.0,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5252&longitude=126.9805&start_date=2014-10-09&end_date=2014-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 10월 9일 한글날, 서울 용산에 국립한글박물관이 개관했다. 한글의 가치를 담은 첫 전용 박물관이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 용산 국립한글박물관 격자는 흐림(WMO 3)에 최저 9.6°C·최고 22.6°C(일평균 16.2°C)였고, 강수량 0.0mm, 최대 풍속 9.0km/h였습니다.",
+      "significance": "국립한글박물관은 한글과 한글 문화를 널리 알리는 전용 기관으로 출발했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 국립한글박물관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%95%9C%EA%B8%80%EB%B0%95%EB%AC%BC%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "museum",
+      "hangeul",
+      "seoul",
+      "2014",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2014년 10월 9일, 흐린 서울의 하늘 아래 한글날에 문을 연 국립한글박물관이 한글의 가치를 담은 첫 전용 박물관이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

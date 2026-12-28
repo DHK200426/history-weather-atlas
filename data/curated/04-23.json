@@ -271,5 +271,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2005년 4월 23일, 미국 캘리포니아 샌브루노 유튜브 본사의 하늘은 ERA5 재분석 최저 10.8°C·최고 15.8°C의 이슬비 날씨였다. 그 하늘 아래 '유튜브 첫 영상 공개'의 장면이 남았다."
+  },
+  {
+    "id": "kr-infinite-challenge-first-broadcast-2005",
+    "slug": "infinite-challenge-first-broadcast-2005",
+    "mmdd": "04-23",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 4월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "MBC 《무한도전》 첫 방송",
+    "one_liner": "2005년 4월 23일, 《토요일》의 코너 ‘무(모)한 도전’으로 첫 방송 — 장수 예능의 출발.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 12.0,
+      "temp_min_c": 6.6,
+      "temp_max_c": 18.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2005-04-23&end_date=2005-04-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 4월 23일, MBC 《토요일》의 코너 ‘무(모)한 도전’으로 《무한도전》이 첫 방송을 시작했다. 장수 예능의 출발이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 1)에 최저 6.6°C·최고 18.4°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 11.5km/h였습니다.",
+      "significance": "《무한도전》은 2000년대 후반 한국 예능을 대표하는 장수 프로그램이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 무한도전 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "television",
+      "infinite-challenge",
+      "mbc",
+      "seoul",
+      "2005"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2005년 4월 23일, 구름 조금 낀 서울의 하늘 아래 《토요일》의 코너 ‘무(모)한 도전’으로 《무한도전》이 첫 방송을 탔다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

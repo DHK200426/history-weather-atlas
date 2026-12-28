@@ -150,5 +150,73 @@
       "verified": true
     },
     "whyThisDaySky": "1940년 10월 31일, 영국 상공의 하늘 전투가 막을 내리며 독일의 침공 위협이 물러났다."
+  },
+  {
+    "id": "world-queen-bohemian-rhapsody-1975",
+    "slug": "queen-bohemian-rhapsody-1975",
+    "mmdd": "10-31",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 10월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "퀸 《Bohemian Rhapsody》 싱글 발매",
+    "one_liner": "1975년 10월 31일, 퀸이 《Bohemian Rhapsody》를 싱글로 발매 — 6분 가까운 오페라 록.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.2,
+      "temp_min_c": 8.5,
+      "temp_max_c": 16.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.8,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1975-10-31&end_date=1975-10-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 10월 31일, 퀸이 《Bohemian Rhapsody》를 싱글로 발매했다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 흐림(WMO 3)에 최저 8.5°C·최고 16.3°C(일평균 12.2°C)였고, 강수량 0.0mm, 최대 풍속 23.8km/h였습니다.",
+      "significance": "《Bohemian Rhapsody》는 록 음악의 형식을 바꾼 전설적인 곡이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Bohemian Rhapsody (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "queen",
+      "bohemian-rhapsody",
+      "london",
+      "1975"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1975년 10월 31일, 구름 잔뜩 낀 런던의 하늘 아래 퀸이 《Bohemian Rhapsody》를 싱글로 발매하며 6분 가까운 오페라 록을 선보였다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

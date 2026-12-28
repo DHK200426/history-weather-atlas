@@ -1,70 +1,5 @@
 [
   {
-    "id": "world-venera-3-1966",
-    "slug": "venera-3-1966",
-    "mmdd": "03-01",
-    "year": 1966,
-    "solar_year": 1966,
-    "display_date": "1966년 3월 1일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "베네라 3호 — 다른 행성 표면에 처음 닿다",
-    "one_liner": "1966년 3월 1일, 소련의 베네라 3호가 금성 표면에 도달해 다른 행성에 처음으로 닿은 우주선이 됐습니다.",
-    "location": {
-      "name": "카자흐스탄 바이코누르 우주기지 (발사)",
-      "country": "소련 (카자흐스탄)",
-      "lat": 45.92,
-      "lng": 63.34
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 2.9,
-      "temp_min_c": -3.5,
-      "temp_max_c": 9.0,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 20.4,
-      "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1966-03-01&end_date=1966-03-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1965년 11월 바이코누르에서 발사된 소련의 베네라 3호는 1966년 3월 1일 금성 대기에 진입한 뒤 표면에 닿았다. 착륙 직후 신호가 끊겼지만, 베네라 3호는 다른 행성의 표면에 도달한 최초의 인공 물체가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -3.5°C·최고 9.0°C(일평균 2.9°C)였고, 강수량 0.0mm, 최대 풍속 20.4km/h였습니다. 1966년 3월 1일, 두꺼운 금성의 구름을 뚫고 내려간 베네라 3호가 다른 행성의 표면에 처음으로 닿았다.",
-      "significance": "최초로 다른 행성 표면에 도달한 탐사선으로, 이후 금성과 화성 탐사의 길을 열었다.",
-      "sources": [
-        {
-          "title": "Wikipedia — Venera 3 (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Venera_3"
-        }
-      ]
-    },
-    "card_tone": "cloud-cold",
-    "tags": [
-      "venera",
-      "1966",
-      "venus",
-      "space",
-      "soviet"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-25",
-    "whyThisDaySky": "1966년 3월 1일, 베네라 3호가 금성의 두꺼운 구름 아래로 내려가 다른 행성 표면에 처음 닿았다."
-  },
-  {
     "id": "kr-march-first-movement-1919",
     "slug": "march-first-movement-1919",
     "mmdd": "03-01",
@@ -259,5 +194,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1896년 3월 1일, 프랑스 파리의 하늘은 20CRv3 재분석 최저 7.2°C·최고 10.4°C의 비 내리는 날씨였다. 그 하늘 아래 '베크렐 방사선 발견'의 장면이 남았다."
+  },
+  {
+    "id": "world-pink-floyd-dark-side-1973",
+    "slug": "pink-floyd-dark-side-1973",
+    "mmdd": "03-01",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 3월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "핑크 플로이드 《The Dark Side of the Moon》 발매",
+    "one_liner": "1973년 3월 1일, 핑크 플로이드가 《The Dark Side of the Moon》을 발매 — 프리즘 표지의 명반.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 5.3,
+      "temp_min_c": 3.6,
+      "temp_max_c": 7.2,
+      "precip_mm": 5.1,
+      "wind_kmh_max": 23.8,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1973-03-01&end_date=1973-03-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 3월 1일, 핑크 플로이드가 《The Dark Side of the Moon》을 발매했다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 이슬비(WMO 55)에 최저 3.6°C·최고 7.2°C(일평균 5.3°C)였고, 강수량 5.1mm, 최대 풍속 23.8km/h였습니다.",
+      "significance": "《The Dark Side of the Moon》은 음악사상 가장 오래 차트에 머문 앨범 중 하나로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Dark Side of the Moon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "music",
+      "pink-floyd",
+      "dark-side-of-the-moon",
+      "london",
+      "1973"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1973년 3월 1일, 5.1mm 가랑비가 내리던 런던의 하늘 아래 핑크 플로이드가 《The Dark Side of the Moon》을 발매하며 프리즘 표지의 명반을 세상에 냈다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

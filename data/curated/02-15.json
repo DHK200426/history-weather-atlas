@@ -207,5 +207,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1927년 2월 15일, 일제강점기 조선 경성부의 하늘은 20CRv3 재분석 최저 -1.6°C·최고 4.1°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '신간회 창립'의 장면이 남았다."
+  },
+  {
+    "id": "kr-seoul-arts-center-opening-1988",
+    "slug": "seoul-arts-center-opening-1988",
+    "mmdd": "02-15",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 2월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "예술의전당 음악당 개관 — 서초동의 콘서트홀",
+    "one_liner": "1988년 2월 15일, 서초동 예술의전당 1단계 공사 — 음악당과 서예관이 먼저 문을 열었다.",
+    "location": {
+      "name": "대한민국 서울 서초 예술의전당",
+      "country": "대한민국",
+      "lat": 37.4797,
+      "lng": 127.0117
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -5.3,
+      "temp_min_c": -8.1,
+      "temp_max_c": -1.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 19.9,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4797&longitude=127.0117&start_date=1988-02-15&end_date=1988-02-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 2월 15일, 서울 서초동 예술의전당의 음악당과 서예관이 문을 열었다. 예술의전당 1단계 개관이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 서초 예술의전당 격자는 흐림(WMO 3)에 최저 -8.1°C·최고 -1.8°C(일평균 -5.3°C)였고, 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
+      "significance": "예술의전당은 한국 클래식 공연 문화의 중심 무대로 자리 잡았다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 예술의전당 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "concert-hall",
+      "seoul-arts-center",
+      "seoul",
+      "1988",
+      "music"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1988년 2월 15일, 잔뜩 흐린 겨울날 서울의 하늘 아래 서초동 예술의전당 1단계 공사로 음악당과 서예관이 먼저 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

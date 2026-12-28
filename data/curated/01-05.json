@@ -128,5 +128,73 @@
     "sensitive": false,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "2005년 1월 5일, 팔로마 천문대의 밤하늘 사진 속에서 명왕성 너머의 또 다른 세계가 모습을 드러냈다."
+  },
+  {
+    "id": "kr-girls-generation-gee-2009",
+    "slug": "girls-generation-gee-2009",
+    "mmdd": "01-05",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 1월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "소녀시대 《Gee》 발매 — 9주 연속 1위",
+    "one_liner": "2009년 1월 5일, 소녀시대 첫 미니 앨범 타이틀곡 〈Gee〉가 디지털로 선공개됐다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -2.4,
+      "temp_min_c": -5.5,
+      "temp_max_c": 0.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.0,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2009-01-05&end_date=2009-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 1월 5일, 소녀시대 첫 미니 앨범의 타이틀곡 〈Gee〉가 디지털로 선공개됐다. 이후 9주 연속 1위를 기록한 곡이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -5.5°C·최고 0.7°C(일평균 -2.4°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
+      "significance": "〈Gee〉는 소녀시대를 국민 걸그룹으로 만든 2009년 최고 히트곡이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — Gee (소녀시대의 노래) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/Gee_%28%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%EC%9D%98_%EB%85%B8%EB%9E%98%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "music",
+      "girls-generation",
+      "gee",
+      "seoul",
+      "2009"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2009년 1월 5일, 잔뜩 흐린 겨울날 서울의 하늘 아래 소녀시대 첫 미니 앨범 타이틀곡 《Gee》가 디지털로 선공개됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

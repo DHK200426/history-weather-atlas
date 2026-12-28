@@ -210,5 +210,209 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1981년 8월 1일, 미국 뉴욕의 하늘은 ERA5 재분석 최저 18.6°C·최고 28.4°C의 맑음 날씨였다. 그 하늘 아래 'MTV 개국'의 장면이 남았다."
+  },
+  {
+    "id": "kr-bang-soo-hyun-badminton-1996",
+    "slug": "bang-soo-hyun-badminton-1996",
+    "mmdd": "08-01",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 8월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "방수현, 애틀랜타 배드민턴 여자 단식 금메달",
+    "one_liner": "1996년 8월 1일, 배드민턴 여자 단식 정상에 오르며 한국 배드민턴의 전성기를 이끌었다.",
+    "location": {
+      "name": "미국 조지아주 애틀랜타",
+      "country": "미국",
+      "lat": 33.749,
+      "lng": -84.388
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 22.8,
+      "temp_min_c": 20.9,
+      "temp_max_c": 26.2,
+      "precip_mm": 9.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.7490&longitude=-84.3880&start_date=1996-08-01&end_date=1996-08-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 8월 1일, 애틀랜타 올림픽 배드민턴 여자 단식 결승에서 방수현이 금메달을 차지했다. 1992년 바르셀로나의 복식 금메달에 이어 한국 배드민턴의 전성기를 연 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 애틀랜타 격자는 비(WMO 61)에 최저 20.9°C·최고 26.2°C(일평균 22.8°C)였고, 강수량 9.0mm, 최대 풍속 12.0km/h였습니다.",
+      "significance": "방수현의 여자 단식 금메달은 1996년 한국 배드민턴의 대표 성과로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Badminton at the 1996 Summer Olympics – Women's singles (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Badminton_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_singles"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "badminton",
+      "olympics",
+      "bang-soo-hyun",
+      "atlanta",
+      "1996"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 8월 1일, 비가 내리던 미국의 하늘 아래 방수현이 애틀랜타 올림픽 배드민턴 여자 단식 결승에서 금메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-subway-line7-complete-2000",
+    "slug": "subway-line7-complete-2000",
+    "mmdd": "08-01",
+    "year": 2000,
+    "solar_year": 2000,
+    "display_date": "2000년 8월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "지하철 7호선 완전 개통 — 장암~온수",
+    "one_liner": "2000년 8월 1일, 신풍~건대입구 구간이 이어지며 7호선이 장암~온수 전 구간 개통했다.",
+    "location": {
+      "name": "대한민국 서울 (지하철 7호선)",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 24.4,
+      "temp_min_c": 19.8,
+      "temp_max_c": 28.7,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2000-08-01&end_date=2000-08-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2000년 8월 1일, 서울 지하철 7호선 신풍~건대입구 구간이 연결되며 장암~온수 전 구간이 개통했다. 서울 동북부와 인천·부천을 잇는 노선이 완성됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 (지하철 7호선) 격자는 이슬비(WMO 53)에 최저 19.8°C·최고 28.7°C(일평균 24.4°C)였고, 강수량 0.9mm, 최대 풍속 7.9km/h였습니다.",
+      "significance": "7호선 완전 개통으로 서울과 인천·부천을 오가는 광역 이동이 편해졌다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서울 지하철 7호선 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0_7%ED%98%B8%EC%84%A0"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "subway",
+      "seoul-metro",
+      "seoul",
+      "2000",
+      "transport"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2000년 8월 1일, 0.9mm 가랑비가 내리던 서울의 하늘 아래 신풍~건대입구 구간이 이어지며 7호선이 장암~온수 전 구간 개통했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-michael-johnson-200m-1996",
+    "slug": "michael-johnson-200m-1996",
+    "mmdd": "08-01",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 8월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마이클 존슨, 200m 19.32초 세계신기록 — 애틀랜타",
+    "one_liner": "1996년 8월 1일, 애틀랜타 200m 결승에서 19초 32의 세계신기록으로 금메달을 땄다.",
+    "location": {
+      "name": "미국 조지아주 애틀랜타 센테니얼 올림픽 스타디움",
+      "country": "미국",
+      "lat": 33.7355,
+      "lng": -84.389
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 23.0,
+      "temp_min_c": 21.2,
+      "temp_max_c": 26.5,
+      "precip_mm": 9.0,
+      "wind_kmh_max": 12.0,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.7355&longitude=-84.3890&start_date=1996-08-01&end_date=1996-08-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 8월 1일, 애틀랜타 올림픽 육상 남자 200m 결승에서 마이클 존슨이 19초 32의 세계신기록으로 금메달을 차지했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 애틀랜타 센테니얼 올림픽 스타디움 격자는 비(WMO 61)에 최저 21.2°C·최고 26.5°C(일평균 23.0°C)였고, 강수량 9.0mm, 최대 풍속 12.0km/h였습니다.",
+      "significance": "존슨의 19초 32는 12년 넘게 깨지지 않은 육상 200m의 전설적 기록이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Athletics at the 1996 Summer Olympics – Men's 200 metres (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_200_metres"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "athletics",
+      "olympics",
+      "michael-johnson",
+      "atlanta",
+      "1996"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 8월 1일, 9.0mm 비가 내리던 미국의 하늘 아래 애틀랜타 올림픽 200m 결승에서 19초 32의 세계신기록으로 금메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

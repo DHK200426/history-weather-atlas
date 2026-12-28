@@ -215,5 +215,141 @@
       "verified": true
     },
     "whyThisDaySky": "1949년 8월 5일, 무더위 속 몬태나의 하늘 아래에서 돌풍을 탄 산불이 소방대를 덮쳤다."
+  },
+  {
+    "id": "kr-an-se-young-paris-olympics-2024",
+    "slug": "an-se-young-paris-olympics-2024",
+    "mmdd": "08-05",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 8월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "안세영, 파리 올림픽 배드민턴 여자 단식 금메달",
+    "one_liner": "2024년 8월 5일, 부상 투혼 끝에 올림픽 금메달을 목에 걸며 28년 만의 배드민턴 여자 단식 정상에 섰다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 20.8,
+      "temp_min_c": 13.4,
+      "temp_max_c": 27.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.9,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=2024-08-05&end_date=2024-08-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 8월 5일, 파리 올림픽 배드민턴 여자 단식 결승에서 안세영이 금메달을 목에 걸었다. 부상 투혼 끝에 1996년 방수현 이후 28년 만의 한국 배드민턴 여자 단식 올림픽 금메달을 땄다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 격자는 구름 조금(WMO 2)에 최저 13.4°C·최고 27.8°C(일평균 20.8°C)였고, 강수량 0.0mm, 최대 풍속 8.9km/h였습니다.",
+      "significance": "28년 만에 여자 단식 정상을 회복하며 한국 배드민턴의 새 전성기를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Badminton at the 2024 Summer Olympics – Women's singles (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Badminton_at_the_2024_Summer_Olympics_%E2%80%93_Women%27s_singles"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "badminton",
+      "olympics",
+      "an-se-young",
+      "paris",
+      "2024"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2024년 8월 5일, 구름 사이 햇살이 비친 프랑스의 하늘 아래 안세영이 파리 올림픽 배드민턴 여자 단식 결승에서 금메달을 차지했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-1-night-2-days-first-broadcast-2007",
+    "slug": "1-night-2-days-first-broadcast-2007",
+    "mmdd": "08-05",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 8월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "KBS 《1박 2일》 첫 방송",
+    "one_liner": "2007년 8월 5일, 시즌 1이 2007년 8월 5일 첫 방송을 시작하며 전국 여행 예능의 새 장을 열었다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 24.4,
+      "temp_min_c": 23.0,
+      "temp_max_c": 27.0,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 11.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2007-08-05&end_date=2007-08-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 8월 5일, KBS 《1박 2일》 시즌 1이 첫 방송을 시작했다. 전국 여행 예능의 새 장을 연 프로그램이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 53)에 최저 23.0°C·최고 27.0°C(일평균 24.4°C)였고, 강수량 3.3mm, 최대 풍속 11.6km/h였습니다.",
+      "significance": "《1박 2일》은 한국 예능에서 여행·리얼리티 장르를 대표하는 프로그램이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1박 2일 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1%EB%B0%95_2%EC%9D%BC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "television",
+      "1-night-2-days",
+      "kbs",
+      "seoul",
+      "2007"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2007년 8월 5일, 가랑비가 내리던 서울의 하늘 아래 시즌 1이 첫 방송을 시작하며 전국 여행 예능의 새 장을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

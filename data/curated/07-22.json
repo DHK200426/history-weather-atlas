@@ -230,5 +230,73 @@
       "verified": true
     },
     "whyThisDaySky": "1933년 7월 22일, 뉴욕의 하늘로 7일 만에 세계를 돌아온 윌리 포스트의 비행기가 내려왔다."
+  },
+  {
+    "id": "kr-haeundae-film-2009",
+    "slug": "haeundae-film-2009",
+    "mmdd": "07-22",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 7월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《해운대》 개봉 — 한국형 재난 영화의 등장",
+    "one_liner": "2009년 7월 22일, 윤제균 감독의 《해운대》 개봉 — 1,000만 관객을 넘긴 한국형 재난 영화.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 23.7,
+      "temp_min_c": 19.5,
+      "temp_max_c": 28.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2009-07-22&end_date=2009-07-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 7월 22일, 윤제균 감독의 《해운대》가 개봉했다. 1,000만 관객을 넘긴 한국형 재난 영화였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 1)에 최저 19.5°C·최고 28.7°C(일평균 23.7°C)였고, 강수량 0.0mm, 최대 풍속 9.6km/h였습니다.",
+      "significance": "《해운대》는 한국 재난 영화의 가능성을 열며 천만 관객을 동원했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 해운대 (영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80_%28%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "film",
+      "haeundae",
+      "seoul",
+      "2009",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2009년 7월 22일, 구름 조금 낀 서울의 하늘 아래 윤제균 감독의 《해운대》가 개봉하며 한국형 재난 영화의 등장을 알렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

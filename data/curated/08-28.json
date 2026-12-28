@@ -132,5 +132,73 @@
     "whyThisDaySky": "2008년 8월 28일 밤, 선선한 덴버의 야외 경기장 하늘 아래 8만 명이 오바마의 후보 수락 연설을 들었다.",
     "time_of_day": "night",
     "local_time_label": "밤 8시경 (덴버)"
+  },
+  {
+    "id": "world-subway-first-store-1965",
+    "slug": "subway-first-store-1965",
+    "mmdd": "08-28",
+    "year": 1965,
+    "solar_year": 1965,
+    "display_date": "1965년 8월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "서브웨이 1호점 — 샌드위치 가게의 시작",
+    "one_liner": "1965년 8월 28일, 프레드 델루카가 코네티컷주 브리지포트에 첫 가게를 열었다.",
+    "location": {
+      "name": "미국 코네티컷주 브리지포트",
+      "country": "미국",
+      "lat": 41.1865,
+      "lng": -73.1952
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.4,
+      "temp_min_c": 13.8,
+      "temp_max_c": 29.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 29.3,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.1865&longitude=-73.1952&start_date=1965-08-28&end_date=1965-08-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1965년 8월 28일, 프레드 델루카가 코네티컷주 브리지포트에 서브웨이 1호점을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 코네티컷주 브리지포트 격자는 이슬비(WMO 51)에 최저 13.8°C·최고 29.2°C(일평균 23.4°C)였고, 강수량 0.1mm, 최대 풍속 29.3km/h였습니다.",
+      "significance": "서브웨이는 1호점에서 출발해 세계 최대 규모의 샌드위치 체인으로 성장했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Subway (restaurant) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Subway_%28restaurant%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "food",
+      "subway",
+      "bridgeport",
+      "1965",
+      "sandwich"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1965년 8월 28일, 0.1mm 가랑비가 내리던 코네티컷주의 하늘 아래 프레드 델루카가 코네티컷주 브리지포트에 첫 가게를 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

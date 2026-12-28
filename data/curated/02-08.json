@@ -202,5 +202,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1865년 2월 8일, 오스트리아 브르노의 하늘은 20CRv3 재분석 최저 -15.1°C·최고 -7.8°C의 눈 내리는 추운 날씨였다. 그 하늘 아래 '멘델 유전법칙 발표'의 장면이 남았다."
+  },
+  {
+    "id": "world-google-maps-launch-2005",
+    "slug": "google-maps-launch-2005",
+    "mmdd": "02-08",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 2월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "구글 맵스 발표 — 세상을 거리 지도로",
+    "one_liner": "2005년 2월 8일, 구글이 블로그에서 구글 맵스를 처음 발표했다.",
+    "location": {
+      "name": "미국 캘리포니아주 마운틴뷰",
+      "country": "미국",
+      "lat": 37.3861,
+      "lng": -122.0839
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.0,
+      "temp_min_c": 7.5,
+      "temp_max_c": 12.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.8,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3861&longitude=-122.0839&start_date=2005-02-08&end_date=2005-02-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 2월 8일, 구글이 블로그를 통해 구글 맵스를 처음 발표했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 마운틴뷰 격자는 흐림(WMO 3)에 최저 7.5°C·최고 12.4°C(일평균 10.0°C)였고, 강수량 0.0mm, 최대 풍속 6.8km/h였습니다.",
+      "significance": "구글 맵스는 인터넷 지도 서비스의 기준을 바꾼 대표 서비스가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Google Maps (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Google_Maps"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "internet",
+      "google-maps",
+      "google",
+      "2005",
+      "mountain-view"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2005년 2월 8일, 구름 잔뜩 낀 마운틴뷰의 하늘 아래 구글이 블로그에서 구글 맵스를 처음 발표하며 세상을 거리 지도로 보여 주기 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-diners-club-card-1950",
+    "slug": "diners-club-card-1950",
+    "mmdd": "02-08",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 2월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "다이너스 클럽 — 세계 첫 신용카드",
+    "one_liner": "1950년 2월 8일, 미국 뉴욕에서 다이너스 클럽 카드가 등장 — 플라스틱 신용카드의 원조.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -4.7,
+      "temp_min_c": -9.6,
+      "temp_max_c": 1.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.8,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1950-02-08&end_date=1950-02-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 2월 8일, 뉴욕에서 다이너스 클럽 카드가 등장했다. 세계 첫 신용카드였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 흐림(WMO 3)에 최저 -9.6°C·최고 1.2°C(일평균 -4.7°C)였고, 강수량 0.0mm, 최대 풍속 18.8km/h였습니다.",
+      "significance": "다이너스 클럽은 플라스틱 신용카드 시대를 연 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Diners Club International (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Diners_Club_International"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "finance",
+      "diners-club",
+      "credit-card",
+      "new-york",
+      "1950"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1950년 2월 8일, 잔뜩 흐린 겨울날 미국의 하늘 아래 뉴욕에서 다이너스 클럽 카드가 등장하며 플라스틱 신용카드의 원조가 탄생했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

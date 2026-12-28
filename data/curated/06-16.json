@@ -219,5 +219,345 @@
       "verified": true
     },
     "whyThisDaySky": "2013년 6월 16일, 히말라야의 하늘에서 쏟아진 폭우가 계곡을 무너뜨렸다."
+  },
+  {
+    "id": "kr-music-bank-first-broadcast-1998",
+    "slug": "music-bank-first-broadcast-1998",
+    "mmdd": "06-16",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 6월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "KBS 《뮤직뱅크》 첫 방송",
+    "one_liner": "1998년 6월 16일, 《가요톱10》의 뒤를 이어 1998년 6월 16일 첫 방송을 시작했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.7,
+      "temp_min_c": 14.9,
+      "temp_max_c": 23.9,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 5.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1998-06-16&end_date=1998-06-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 6월 16일, KBS 《뮤직뱅크》가 첫 방송을 시작했다. 《가요톱10》의 뒤를 이은 가요 순위 프로그램이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 51)에 최저 14.9°C·최고 23.9°C(일평균 19.7°C)였고, 강수량 0.1mm, 최대 풍속 5.7km/h였습니다.",
+      "significance": "《뮤직뱅크》는 KBS의 대표 음악 프로그램으로 자리 잡았다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 뮤직뱅크 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "television",
+      "music-bank",
+      "kbs",
+      "seoul",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1998년 6월 16일, 이슬비가 흩날리던 서울의 하늘 아래 《가요톱10》의 뒤를 이어 KBS 《뮤직뱅크》가 첫 방송을 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-woods-2008-us-open",
+    "slug": "woods-2008-us-open",
+    "mmdd": "06-16",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 6월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "타이거 우즈, 한쪽 다리로 US오픈 우승 — 연장 승부",
+    "one_liner": "2008년 6월 16일, 무릎 부상을 안고 연장 18홀까지 가는 승부 끝에 우즈가 US오픈을 들어 올렸다.",
+    "location": {
+      "name": "미국 캘리포니아주 샌디에이고 토리 파인스",
+      "country": "미국",
+      "lat": 32.898,
+      "lng": -117.243
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.9,
+      "temp_min_c": 15.8,
+      "temp_max_c": 24.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.3,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.8980&longitude=-117.2430&start_date=2008-06-16&end_date=2008-06-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 6월 16일, 샌디에이고 토리 파인스에서 열린 US오픈 연장전에서 타이거 우즈가 로코 미디에이트를 꺾고 우승했다. 무릎 부상을 안고 치른 승부였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌디에이고 토리 파인스 격자는 흐림(WMO 3)에 최저 15.8°C·최고 24.7°C(일평균 19.9°C)였고, 강수량 0.0mm, 최대 풍속 16.3km/h였습니다.",
+      "significance": "2008년 US오픈은 타이거 우즈의 투혼을 상징하는 대표 우승으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2008 U.S. Open (golf) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2008_U.S._Open_%28golf%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "golf",
+      "us-open",
+      "tiger-woods",
+      "san-diego",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 6월 16일, 흐린 샌디에이고 토리 파인스의 하늘 아래 한쪽 다리로 연장 승부 끝에 타이거 우즈가 US오픈을 들어 올렸다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-psycho-release-1960",
+    "slug": "psycho-release-1960",
+    "mmdd": "06-16",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 6월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《사이코》 개봉 — 샤워 장면의 공포",
+    "one_liner": "1960년 6월 16일, 알프레드 히치콕의 《사이코》가 뉴욕 극장에서 개봉하며 영화사의 샤워 장면을 남겼다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 21.7,
+      "temp_min_c": 16.1,
+      "temp_max_c": 27.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1960-06-16&end_date=1960-06-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 6월 16일, 뉴욕에서 알프레드 히치콕 감독의 《사이코》가 개봉했다. 영화사에 가장 유명한 샤워 장면을 남긴 작품이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 맑음(WMO 0)에 최저 16.1°C·최고 27.0°C(일평균 21.7°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "significance": "《사이코》는 공포·스릴러 장르의 문법을 바꾼 히치콕의 대표작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Psycho (1960 film) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Psycho_%281960_film%29"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "film",
+      "psycho",
+      "hitchcock",
+      "new-york",
+      "1960"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1960년 6월 16일, 구름 한 점 없이 갠 미국의 하늘 아래 알프레드 히치콕의 《사이코》가 뉴욕 극장에서 개봉하며 영화사의 샤워 장면을 남겼다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-monterey-pop-festival-1967",
+    "slug": "monterey-pop-festival-1967",
+    "mmdd": "06-16",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 6월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "몬터레이 팝 페스티벌 개막 — 모던 록의 성경",
+    "one_liner": "1967년 6월 16일, 캘리포니아 몬터레이에서 3일간 열린 팝 페스티벌 — 지미 헨드릭스와 재니스 조플린이 무대에 섰다.",
+    "location": {
+      "name": "미국 캘리포니아주 몬터레이",
+      "country": "미국",
+      "lat": 36.6002,
+      "lng": -121.8947
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 13.8,
+      "temp_min_c": 11.0,
+      "temp_max_c": 16.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.2,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.6002&longitude=-121.8947&start_date=1967-06-16&end_date=1967-06-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 6월 16일, 캘리포니아 몬터레이에서 3일간의 몬터레이 팝 페스티벌이 개막했다. 지미 헨드릭스와 재니스 조플린이 무대에 오른 축제였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 몬터레이 격자는 구름 조금(WMO 2)에 최저 11.0°C·최고 16.5°C(일평균 13.8°C)였고, 강수량 0.0mm, 최대 풍속 11.2km/h였습니다.",
+      "significance": "몬터레이 팝 페스티벌은 1960년대 록 페스티벌 문화의 원형으로 불린다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Monterey Pop Festival (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Monterey_Pop_Festival"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "monterey-pop",
+      "jimi-hendrix",
+      "1967",
+      "festival"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1967년 6월 16일, 구름 조금 낀 캘리포니아의 하늘 아래 캘리포니아 몬터레이에서 3일간 열린 팝 페스티벌에 지미 헨드릭스와 재니스 조플린이 무대에 섰다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-shanghai-disneyland-opening-2016",
+    "slug": "shanghai-disneyland-opening-2016",
+    "mmdd": "06-16",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 6월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "상하이 디즈니랜드 개장 — 중국의 첫 디즈니",
+    "one_liner": "2016년 6월 16일, 중국 본토 첫 디즈니 공원 상하이 디즈니랜드가 문을 열었다.",
+    "location": {
+      "name": "중국 상하이 디즈니랜드",
+      "country": "중국",
+      "lat": 31.1434,
+      "lng": 121.657
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 22.8,
+      "temp_min_c": 21.6,
+      "temp_max_c": 24.3,
+      "precip_mm": 4.8,
+      "wind_kmh_max": 15.5,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.1434&longitude=121.6570&start_date=2016-06-16&end_date=2016-06-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 6월 16일, 중국 본토 첫 디즈니 공원인 상하이 디즈니랜드가 개장했다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 상하이 디즈니랜드 격자는 비(WMO 61)에 최저 21.6°C·최고 24.3°C(일평균 22.8°C)였고, 강수량 4.8mm, 최대 풍속 15.5km/h였습니다.",
+      "significance": "상하이 디즈니랜드는 중국 본토 최대 규모의 테마파크가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Shanghai Disneyland (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Disneyland"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "theme-park",
+      "shanghai-disneyland",
+      "shanghai",
+      "2016",
+      "disney"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 6월 16일, 비가 내리던 상하이의 하늘 아래 중국 본토 첫 디즈니 공원 상하이 디즈니랜드가 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

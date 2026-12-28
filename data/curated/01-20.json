@@ -74,5 +74,73 @@
       "verified": true
     },
     "whyThisDaySky": "1961년 1월 20일, 전날 밤 내린 눈이 워싱턴을 덮은 가운데 케네디가 야외 연단에서 대통령에 취임했다."
+  },
+  {
+    "id": "world-breaking-bad-first-broadcast-2008",
+    "slug": "breaking-bad-first-broadcast-2008",
+    "mmdd": "01-20",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 1월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《브레이킹 배드》 첫 방송 — “나는 위험한 남자다”",
+    "one_liner": "2008년 1월 20일, AMC에서 《브레이킹 배드》가 첫 방송 — 월터 화이트의 화학 수업이 시작됐다.",
+    "location": {
+      "name": "미국 뉴멕시코주 앨버커키",
+      "country": "미국",
+      "lat": 35.0844,
+      "lng": -106.6504
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -1.7,
+      "temp_min_c": -8.2,
+      "temp_max_c": 5.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.5,
+      "station_distance_km": 4.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0844&longitude=-106.6504&start_date=2008-01-20&end_date=2008-01-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 1월 20일, AMC에서 《브레이킹 배드》가 첫 방송을 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 앨버커키 격자는 맑음(WMO 0)에 최저 -8.2°C·최고 5.7°C(일평균 -1.7°C)였고, 강수량 0.0mm, 최대 풍속 10.5km/h였습니다.",
+      "significance": "《브레이킹 배드》는 2010년대 미국 드라마의 대표작으로 평가받았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Breaking Bad (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Breaking_Bad"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "television",
+      "breaking-bad",
+      "amc",
+      "albuquerque",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 1월 20일, 서늘하게 갠 앨버커키의 하늘 아래 AMC에서 《브레이킹 배드》가 첫 방송하며 월터 화이트의 화학 수업이 시작됐다.",
+    "time_of_day": "night",
+    "local_time_label": "밤 22:00 (ET)"
   }
 ]

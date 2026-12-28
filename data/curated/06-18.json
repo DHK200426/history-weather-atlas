@@ -285,5 +285,141 @@
     "whyThisDaySky": "2002년 6월 18일, 해가 늦게 지는 대전의 저녁 하늘 아래에서 안정환의 헤딩골이 8강으로 향했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-worldcup-france-2006",
+    "slug": "worldcup-france-2006",
+    "mmdd": "06-18",
+    "year": 2006,
+    "solar_year": 2006,
+    "display_date": "2006년 6월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2006 월드컵 프랑스전 1-1 — 박지성의 동점골",
+    "one_liner": "2006년 6월 18일, 박지성이 후반 동점골을 터뜨리며 프랑스와 1-1 — 라이프치히의 늦은 저녁.",
+    "location": {
+      "name": "독일 라이프치히",
+      "country": "독일",
+      "lat": 51.3397,
+      "lng": 12.3731
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.5,
+      "temp_min_c": 10.8,
+      "temp_max_c": 23.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 2.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3397&longitude=12.3731&start_date=2006-06-18&end_date=2006-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2006년 6월 18일, 라이프치히에서 열린 2006 독일 월드컵 조별리그 프랑스전에서 한국이 1-1 무승부를 거뒀다. 박지성이 후반 동점골을 터뜨리며 라이프치히의 늦은 저녁을 달궜다.",
+      "weather_context": "ERA5 재분석에서 이날 독일 라이프치히 격자는 흐림(WMO 3)에 최저 10.8°C·최고 23.9°C(일평균 18.5°C)였고, 강수량 0.0mm, 최대 풍속 9.4km/h였습니다.",
+      "significance": "2006 월드컵 조별리그에서 한국이 프랑스를 상대로 승점을 따낸 경기였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2006 FIFA World Cup Group G (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_Group_G"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-cup",
+      "football",
+      "park-ji-sung",
+      "leipzig",
+      "2006"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2006년 6월 18일, 흐린 라이프치히의 하늘 아래 박지성이 후반 동점골을 터뜨리며 한국이 프랑스와 1-1로 비겼다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-seoul-forest-opening-2005",
+    "slug": "seoul-forest-opening-2005",
+    "mmdd": "06-18",
+    "year": 2005,
+    "solar_year": 2005,
+    "display_date": "2005년 6월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울숲 개원 — 뚝섬의 새 숨구멍",
+    "one_liner": "2005년 6월 18일, 옛 경마장·골프장 자리에 115만㎡ 공원이 문을 열었다.",
+    "location": {
+      "name": "대한민국 서울숲",
+      "country": "대한민국",
+      "lat": 37.544,
+      "lng": 127.038
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.0,
+      "temp_min_c": 17.5,
+      "temp_max_c": 27.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.2,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5440&longitude=127.0380&start_date=2005-06-18&end_date=2005-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2005년 6월 18일, 서울 성동구 뚝섬의 옛 경마장·골프장 자리에 서울숲이 개원했다. 115만㎡ 규모의 도심 공원이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울숲 격자는 흐림(WMO 3)에 최저 17.5°C·최고 27.4°C(일평균 22.0°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다.",
+      "significance": "서울숲은 뚝섬 일대를 시민의 휴식처로 바꾸며 도심 공원의 새 기준을 세웠다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서울숲 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%88%B2"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "park",
+      "seoul-forest",
+      "seoul",
+      "2005",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2005년 6월 18일, 흐린 서울의 하늘 아래 옛 경마장·골프장 자리에 115만㎡ 공원 서울숲이 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

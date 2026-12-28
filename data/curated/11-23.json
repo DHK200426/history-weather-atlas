@@ -207,5 +207,141 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "2015년 11월 23일, 텍사스 서부 하늘을 뚫고 올라간 뉴 셰퍼드가 같은 하늘 아래 수직으로 돌아와 섰다."
+  },
+  {
+    "id": "kr-subway-line8-opening-1996",
+    "slug": "subway-line8-opening-1996",
+    "mmdd": "11-23",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 11월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "지하철 8호선 개통 — 잠실~모란",
+    "one_liner": "1996년 11월 23일, 잠실~모란 구간 개통 — 성남 모란까지 지하철이 이어졌다.",
+    "location": {
+      "name": "대한민국 서울 송파 (지하철 8호선)",
+      "country": "대한민국",
+      "lat": 37.5133,
+      "lng": 127.1
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 3.0,
+      "temp_min_c": -1.6,
+      "temp_max_c": 7.3,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5133&longitude=127.1000&start_date=1996-11-23&end_date=1996-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 11월 23일, 서울 지하철 8호선 잠실~모란 구간이 개통했다. 서울 잠실과 경기 성남 모란을 잇는 노선이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 송파 (지하철 8호선) 격자는 이슬비(WMO 55)에 최저 -1.6°C·최고 7.3°C(일평균 3.0°C)였고, 강수량 3.3mm, 최대 풍속 12.7km/h였습니다.",
+      "significance": "8호선 개통으로 성남 모란까지 서울 지하철망이 연장됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서울 지하철 8호선 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0_8%ED%98%B8%EC%84%A0"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "subway",
+      "seoul-metro",
+      "seongnam",
+      "1996",
+      "transport"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 11월 23일, 3.3mm 이슬비가 내리던 서울 송파의 하늘 아래 잠실~모란 구간이 개통하며 성남 모란까지 지하철이 이어졌다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-world-of-warcraft-release-2004",
+    "slug": "world-of-warcraft-release-2004",
+    "mmdd": "11-23",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 11월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《월드 오브 워크래프트》 출시 — 아제로스의 문이 열리다",
+    "one_liner": "2004년 11월 23일, 블리자드가 《월드 오브 워크래프트》를 출시 — 수백만 명이 접속한 MMORPG.",
+    "location": {
+      "name": "미국 캘리포니아주 어바인",
+      "country": "미국",
+      "lat": 33.6846,
+      "lng": -117.8265
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.0,
+      "temp_min_c": 7.8,
+      "temp_max_c": 15.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.7,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=2004-11-23&end_date=2004-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 11월 23일, 블리자드가 《월드 오브 워크래프트》를 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 어바인 격자는 흐림(WMO 3)에 최저 7.8°C·최고 15.6°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 8.7km/h였습니다.",
+      "significance": "《월드 오브 워크래프트》는 MMORPG를 대중적으로 만든 대표작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — World of Warcraft (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/World_of_Warcraft"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "video-games",
+      "world-of-warcraft",
+      "blizzard",
+      "2004",
+      "mmorpg"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2004년 11월 23일, 흐린 어바인의 하늘 아래 블리자드가 《월드 오브 워크래프트》를 출시하며 아제로스의 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

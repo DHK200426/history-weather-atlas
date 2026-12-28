@@ -130,5 +130,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1962년 10월 5일, 영국 런던 레스터 스퀘어 오데온의 하늘은 ERA5 재분석 최저 8.0°C·최고 17.2°C의 흐림 날씨였다. 그 하늘 아래 '닥터 노 개봉'의 장면이 남았다."
+  },
+  {
+    "id": "world-breakfast-at-tiffanys-1961",
+    "slug": "breakfast-at-tiffanys-1961",
+    "mmdd": "10-05",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 10월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《티파니에서 아침을》 개봉 — 작은 검은 드레스",
+    "one_liner": "1961년 10월 5일, 오드리 헵번의 《티파니에서 아침을》 개봉 — 티파니 창가의 아침이 영화사에 남았다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 11.4,
+      "temp_min_c": 5.8,
+      "temp_max_c": 16.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.4,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1961-10-05&end_date=1961-10-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 10월 5일, 오드리 헵번 주연의 《티파니에서 아침을》이 뉴욕에서 개봉했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 맑음(WMO 0)에 최저 5.8°C·최고 16.6°C(일평균 11.4°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다.",
+      "significance": "《티파니에서 아침을》은 작은 검은 드레스와 함께 패션과 영화사를 상징하는 작품이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Breakfast at Tiffany's (film) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s_%28film%29"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "film",
+      "breakfast-at-tiffanys",
+      "hepburn",
+      "new-york",
+      "1961"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1961년 10월 5일, 맑게 갠 뉴욕의 하늘 아래 오드리 헵번의 《티파니에서 아침을》이 개봉하며 티파니 창가의 아침이 영화사에 남았다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

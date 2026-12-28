@@ -200,5 +200,141 @@
     "whyThisDaySky": "2008년 8월 10일, 이슬비가 내리는 베이징 워터큐브에서 박태환이 결승 레인을 가장 먼저 터치했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-london-olympics-football-bronze-2012",
+    "slug": "london-olympics-football-bronze-2012",
+    "mmdd": "08-10",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 8월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "런던 올림픽 남자 축구 동메달 — 일본에 2-0",
+    "one_liner": "2012년 8월 10일, 밀레니엄 스타디움에서 일본을 2-0으로 꺾고 사상 첫 올림픽 축구 메달을 따냈다.",
+    "location": {
+      "name": "영국 웨일스 카디프",
+      "country": "영국",
+      "lat": 51.4816,
+      "lng": -3.1791
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 19.1,
+      "temp_min_c": 14.8,
+      "temp_max_c": 23.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.6,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4816&longitude=-3.1791&start_date=2012-08-10&end_date=2012-08-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 8월 10일, 카디프 밀레니엄 스타디움에서 열린 런던 올림픽 남자 축구 3·4위전에서 한국이 일본을 2-0으로 꺾었다. 한국 축구 사상 첫 올림픽 메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 웨일스 카디프 격자는 구름 조금(WMO 2)에 최저 14.8°C·최고 23.2°C(일평균 19.1°C)였고, 강수량 0.0mm, 최대 풍속 11.6km/h였습니다.",
+      "significance": "런던에서 획득한 동메달로 한국 축구가 올림픽 무대에서 첫 메달을 기록했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Football at the 2012 Summer Olympics – Men's tournament (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_2012_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "olympics",
+      "football",
+      "korea",
+      "cardiff",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 8월 10일, 구름 사이 햇살이 비친 카디프의 하늘 아래 밀레니엄 스타디움에서 한국이 일본을 2-0으로 꺾고 사상 첫 올림픽 축구 메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-coupang-founded-2010",
+    "slug": "coupang-founded-2010",
+    "mmdd": "08-10",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 8월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "쿠팡 창업 — 로켓배송의 출발점",
+    "one_liner": "2010년 8월 10일, 김범석이 세운 쿠팡 — 훗날 ‘로켓배송’으로 이어질 한국 이커머스의 출발.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 26.5,
+      "temp_min_c": 24.1,
+      "temp_max_c": 30.5,
+      "precip_mm": 7.4,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2010-08-10&end_date=2010-08-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 8월 10일, 김범석이 쿠팡을 창업했다. 훗날 ‘로켓배송’으로 이어질 한국 이커머스의 출발점이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 비(WMO 61)에 최저 24.1°C·최고 30.5°C(일평균 26.5°C)였고, 강수량 7.4mm, 최대 풍속 9.8km/h였습니다.",
+      "significance": "쿠팡은 로켓배송으로 한국 온라인 쇼핑의 배송 경쟁을 바꾼 회사로 성장했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 쿠팡 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%ED%8C%A1"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ecommerce",
+      "coupang",
+      "seoul",
+      "2010",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 8월 10일, 7.4mm 비가 내리던 서울의 하늘 아래 김범석이 쿠팡을 세우며 한국 이커머스의 새 출발점이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

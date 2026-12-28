@@ -226,5 +226,73 @@
       "verified": true
     },
     "whyThisDaySky": "2016년 9월 30일, 카리브해의 하늘 아래에서 허리케인 매튜가 5등급으로 발달했다."
+  },
+  {
+    "id": "kr-seoul-olympics-bid-1981",
+    "slug": "seoul-olympics-bid-1981",
+    "mmdd": "09-30",
+    "year": 1981,
+    "solar_year": 1981,
+    "display_date": "1981년 9월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울올림픽 유치 확정 — 바덴바덴의 52표",
+    "one_liner": "1981년 9월 30일, IOC 총회 투표에서 나고야를 52표 대 27표로 꺾고 1988년 하계올림픽 개최지로 확정됐다.",
+    "location": {
+      "name": "서독 바덴바덴",
+      "country": "서독",
+      "lat": 48.7656,
+      "lng": 8.2398
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.1,
+      "temp_min_c": 6.8,
+      "temp_max_c": 17.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.0,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7656&longitude=8.2398&start_date=1981-09-30&end_date=1981-09-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1981년 9월 30일, 서독 바덴바덴에서 열린 IOC 총회에서 서울이 1988년 하계올림픽 개최지로 결정됐다. 경합한 일본 나고야를 52표 대 27표로 꺾은 투표였다.",
+      "weather_context": "ERA5 재분석에서 이날 서독 바덴바덴 격자는 흐림(WMO 3)에 최저 6.8°C·최고 17.5°C(일평균 12.1°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "significance": "1964년 도쿄에 이어 아시아 두 번째 하계올림픽 개최로, 한국이 세계 무대에 이름을 올린 계기였다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 1988년 하계 올림픽 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/1988%EB%85%84_%ED%95%98%EA%B3%84_%EC%98%AC%EB%A6%BC%ED%94%BD"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "seoul-olympics",
+      "ioc",
+      "baden-baden",
+      "1981",
+      "olympics"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1981년 9월 30일, 구름 잔뜩 낀 서독의 하늘 아래 바덴바덴 IOC 총회 투표에서 나고야를 52표 대 27표로 꺾고 서울이 1988년 올림픽 개최지로 확정됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

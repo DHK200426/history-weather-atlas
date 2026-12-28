@@ -283,5 +283,277 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1851년 5월 1일, 영국 런던 하이드파크 크리스털 팰리스의 하늘은 20CRv3 재분석 최저 2.1°C·최고 10.4°C의 비 내리는 날씨였다. 그 하늘 아래 '런던 만국박람회 개막'의 장면이 남았다."
+  },
+  {
+    "id": "kr-worldcup-park-opening-2002",
+    "slug": "worldcup-park-opening-2002",
+    "mmdd": "05-01",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "월드컵공원 개장 — 난지도가 공원으로",
+    "one_liner": "2002년 5월 1일, 난지도 쓰레기 매립지가 월드컵을 앞두고 가족공원으로 다시 태어난 날.",
+    "location": {
+      "name": "대한민국 서울 월드컵공원 (난지도)",
+      "country": "대한민국",
+      "lat": 37.566,
+      "lng": 126.878
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.0,
+      "temp_min_c": 11.6,
+      "temp_max_c": 23.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.2,
+      "station_distance_km": 3.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.8780&start_date=2002-05-01&end_date=2002-05-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 5월 1일, 서울 난지도 쓰레기 매립지가 월드컵공원으로 개장했다. 2002 한일 월드컵을 앞두고 가족공원으로 탈바꿈한 것이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 월드컵공원 (난지도) 격자는 흐림(WMO 3)에 최저 11.6°C·최고 23.1°C(일평균 17.0°C)였고, 강수량 0.0mm, 최대 풍속 18.2km/h였습니다.",
+      "significance": "월드컵공원은 난지도의 생태 복원을 상징하는 서울의 대표 공원이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 월드컵공원 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B3%B5%EC%9B%90"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "park",
+      "world-cup-park",
+      "seoul",
+      "2002",
+      "nanjido"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2002년 5월 1일, 구름 잔뜩 낀 서울의 하늘 아래 난지도 쓰레기 매립지가 2002 월드컵을 앞두고 월드컵공원으로 다시 태어났다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-seoul-grand-park-zoo-1984",
+    "slug": "seoul-grand-park-zoo-1984",
+    "mmdd": "05-01",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울대공원 동물원 개원 — 창경원의 동물들이 과천으로",
+    "one_liner": "1984년 5월 1일, 창경원의 동물들이 과천으로 옮겨온 해 — 서울대공원 동물원이 문을 열었다.",
+    "location": {
+      "name": "대한민국 과천 서울대공원",
+      "country": "대한민국",
+      "lat": 37.418,
+      "lng": 127.018
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 9.6,
+      "temp_min_c": 5.9,
+      "temp_max_c": 13.4,
+      "precip_mm": 7.3,
+      "wind_kmh_max": 18.3,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4180&longitude=127.0180&start_date=1984-05-01&end_date=1984-05-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 5월 1일, 경기도 과천에 서울대공원 동물원이 개원했다. 창경원에 있던 동물들이 과천으로 옮겨온 해였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 과천 서울대공원 격자는 비(WMO 63)에 최저 5.9°C·최고 13.4°C(일평균 9.6°C)였고, 강수량 7.3mm, 최대 풍속 18.3km/h였습니다.",
+      "significance": "서울대공원 동물원은 창경원 동물원 시대를 마감하고 새 동물원 시대를 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서울대공원 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%8C%80%EA%B3%B5%EC%9B%90"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "zoo",
+      "seoul-grand-park",
+      "gwacheon",
+      "1984",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1984년 5월 1일, 비가 내리던 경기도의 하늘 아래 창경원의 동물들이 과천으로 옮겨와 서울대공원 동물원이 문을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-seoul-plaza-opening-2004",
+    "slug": "seoul-plaza-opening-2004",
+    "mmdd": "05-01",
+    "year": 2004,
+    "solar_year": 2004,
+    "display_date": "2004년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서울광장 완공 — 시청 앞 차도가 잔디광장으로",
+    "one_liner": "2004년 5월 1일, 서울시청 앞 차도를 없애고 잔디광장을 만든 서울광장이 완공됐다.",
+    "location": {
+      "name": "대한민국 서울광장",
+      "country": "대한민국",
+      "lat": 37.5663,
+      "lng": 126.9779
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.5,
+      "temp_min_c": 11.4,
+      "temp_max_c": 23.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5663&longitude=126.9779&start_date=2004-05-01&end_date=2004-05-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2004년 5월 1일, 서울시청 앞 차도를 없애고 조성한 서울광장이 완공됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울광장 격자는 흐림(WMO 3)에 최저 11.4°C·최고 23.4°C(일평균 16.5°C)였고, 강수량 0.0mm, 최대 풍속 16.7km/h였습니다.",
+      "significance": "서울광장은 서울 도심의 대표 광장이자 시민 집회·문화 행사의 무대가 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 서울광장 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B4%91%EC%9E%A5"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "urban-space",
+      "seoul-plaza",
+      "seoul",
+      "2004",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2004년 5월 1일, 흐린 서울의 하늘 아래 서울시청 앞 차도를 허물고 만든 잔디광장 서울광장이 완공됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-expo-2010-shanghai-opening-2010",
+    "slug": "expo-2010-shanghai-opening-2010",
+    "mmdd": "05-01",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 5월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "상하이 엑스포 개막 — ‘도시, 더 나은 삶을 만들다’",
+    "one_liner": "2010년 5월 1일, 상하이에서 2010년 세계박람회가 개막 — 246개 국가·기관이 참가했다.",
+    "location": {
+      "name": "중국 상하이 엑스포 공원",
+      "country": "중국",
+      "lat": 31.186,
+      "lng": 121.487
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 17.8,
+      "temp_min_c": 12.3,
+      "temp_max_c": 24.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.1,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.1860&longitude=121.4870&start_date=2010-05-01&end_date=2010-05-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 5월 1일, 중국 상하이에서 2010년 세계박람회가 개막했다. 246개 국가·기관이 참가한 대규모 박람회였다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 상하이 엑스포 공원 격자는 구름 조금(WMO 1)에 최저 12.3°C·최고 24.1°C(일평균 17.8°C)였고, 강수량 0.0mm, 최대 풍속 15.1km/h였습니다.",
+      "significance": "상하이 엑스포는 도시 문제를 주제로 삼은 역대 최대 규모의 세계박람회 중 하나가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Expo 2010 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Expo_2010"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "expo",
+      "shanghai",
+      "2010",
+      "china",
+      "urban"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 5월 1일, 구름 사이 햇살이 비친 중국의 하늘 아래 상하이에서 ‘도시, 더 나은 삶을 만들다’를 주제로 세계박람회가 개막했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

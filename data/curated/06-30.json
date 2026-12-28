@@ -274,5 +274,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1960년 6월 30일, 콩고 레오폴드빌(킨샤사)의 하늘은 ERA5 재분석 최저 18.0°C·최고 29.7°C의 이슬비 날씨였다. 그 하늘 아래 '콩고 독립'의 장면이 남았다."
+  },
+  {
+    "id": "kr-tower-of-god-webtoon-start-2010",
+    "slug": "tower-of-god-webtoon-start-2010",
+    "mmdd": "06-30",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 6월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《신의 탑》 연재 시작 — 네이버 웹툰",
+    "one_liner": "2010년 6월 30일, SIU의 《신의 탑》이 네이버 웹툰에서 첫 연재를 시작했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 22.9,
+      "temp_min_c": 20.0,
+      "temp_max_c": 25.1,
+      "precip_mm": 1.4,
+      "wind_kmh_max": 7.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2010-06-30&end_date=2010-06-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 6월 30일, SIU 작가의 《신의 탑》이 네이버 웹툰에서 연재를 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 53)에 최저 20.0°C·최고 25.1°C(일평균 22.9°C)였고, 강수량 1.4mm, 최대 풍속 7.6km/h였습니다.",
+      "significance": "《신의 탑》은 세계적으로 읽히는 한국 웹툰의 대표작으로 자리 잡았다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 신의 탑 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9D%98_%ED%83%91"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "webtoon",
+      "tower-of-god",
+      "naver",
+      "seoul",
+      "2010"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 6월 30일, 가랑비가 내리던 서울의 하늘 아래 SIU의 《신의 탑》이 네이버 웹툰에서 첫 연재를 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

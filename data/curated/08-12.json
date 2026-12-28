@@ -207,5 +207,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1981년 8월 12일, 미국 뉴욕 월도프아스토리아 호텔의 하늘은 ERA5 재분석 최저 20.3°C·최고 28.2°C의 이슬비 날씨였다. 그 하늘 아래 'IBM PC 출시'의 장면이 남았다."
+  },
+  {
+    "id": "world-woodstock-94-1994",
+    "slug": "woodstock-94-1994",
+    "mmdd": "08-12",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 8월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "우드스탁 ’94 개막 — 잔디밭에서 3일간의 록 축제",
+    "one_liner": "1994년 8월 12일, 우드스탁 25주년 기념 페스티벌이 뉴욕주 사우거티스에서 3일간 열렸다.",
+    "location": {
+      "name": "미국 뉴욕주 사우거티스",
+      "country": "미국",
+      "lat": 42.0776,
+      "lng": -73.9529
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.3,
+      "temp_min_c": 17.1,
+      "temp_max_c": 24.8,
+      "precip_mm": 0.7,
+      "wind_kmh_max": 10.3,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.0776&longitude=-73.9529&start_date=1994-08-12&end_date=1994-08-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 8월 12일, 뉴욕주 사우거티스에서 우드스탁 25주년 기념 페스티벌 ‘우드스탁 ’94’가 3일간 개막했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕주 사우거티스 격자는 이슬비(WMO 51)에 최저 17.1°C·최고 24.8°C(일평균 20.3°C)였고, 강수량 0.7mm, 최대 풍속 10.3km/h였습니다.",
+      "significance": "우드스탁 ’94는 1990년대 록 축제 문화를 대표하는 대규모 페스티벌이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Woodstock '94 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Woodstock_%2794"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "music",
+      "woodstock",
+      "saugerties",
+      "1994",
+      "festival"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1994년 8월 12일, 가랑비가 내리던 뉴욕주의 하늘 아래 우드스탁 25주년 기념 페스티벌이 뉴욕주 사우거티스에서 3일간 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

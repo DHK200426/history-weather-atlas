@@ -277,5 +277,209 @@
     "whyThisDaySky": "1926년 10월 14일, 12.8mm의 가을비가 내리는 런던에서 곰돌이 푸가 첫걸음을 뗐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-kim-ji-young-1982-published-2016",
+    "slug": "kim-ji-young-1982-published-2016",
+    "mmdd": "10-14",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《82년생 김지영》 출간 — 조남주",
+    "one_liner": "2016년 10월 14일, 조남주의 장편소설 《82년생 김지영》이 민음사에서 출간됐다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.2,
+      "temp_min_c": 8.2,
+      "temp_max_c": 21.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2016-10-14&end_date=2016-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 10월 14일, 조남주 작가의 장편소설 《82년생 김지영》이 민음사에서 출간됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 8.2°C·최고 21.4°C(일평균 15.2°C)였고, 강수량 0.0mm, 최대 풍속 8.5km/h였습니다.",
+      "significance": "《82년생 김지영》은 한국 사회의 젠더 담론과 세대 공감을 불러일으킨 대표 소설이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 82년생 김지영 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/82%EB%85%84%EC%83%9D_%EA%B9%80%EC%A7%80%EC%98%81"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "book",
+      "cho-nam-joo",
+      "seoul",
+      "2016",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 10월 14일, 잔뜩 흐린 서울의 하늘 아래 조남주의 장편소설 《82년생 김지영》이 민음사에서 출간됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-iphone-4s-release-2011",
+    "slug": "iphone-4s-release-2011",
+    "mmdd": "10-14",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아이폰 4S 출시 — 시리와 첫 대화",
+    "one_liner": "2011년 10월 14일, 음성 비서 시리를 탑재한 아이폰 4S가 출시 — 스마트폰과의 대화가 시작됐다.",
+    "location": {
+      "name": "미국 캘리포니아주 쿠퍼티노",
+      "country": "미국",
+      "lat": 37.323,
+      "lng": -122.0322
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.0,
+      "temp_min_c": 16.4,
+      "temp_max_c": 29.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.5,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3230&longitude=-122.0322&start_date=2011-10-14&end_date=2011-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 10월 14일, 음성 비서 시리를 탑재한 아이폰 4S가 출시됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 쿠퍼티노 격자는 흐림(WMO 3)에 최저 16.4°C·최고 29.3°C(일평균 23.0°C)였고, 강수량 0.0mm, 최대 풍속 6.5km/h였습니다.",
+      "significance": "아이폰 4S의 시리는 스마트폰 음성 인터페이스의 대중화를 이끌었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — iPhone 4S (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/iPhone_4S"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "hardware",
+      "iphone-4s",
+      "siri",
+      "apple",
+      "2011"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2011년 10월 14일, 흐린 쿠퍼티노의 하늘 아래 음성 비서 시리를 탑재한 아이폰 4S가 출시되며 스마트폰과의 대화가 시작됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-europa-clipper-launch-2024",
+    "slug": "europa-clipper-launch-2024",
+    "mmdd": "10-14",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 10월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유로파 클리퍼 발사 — 얼음 달로 가는 항해",
+    "one_liner": "2024년 10월 14일, NASA의 유로파 클리퍼가 목성의 얼음 위성 유로파를 향해 발사됐다.",
+    "location": {
+      "name": "미국 플로리다주 케네디 우주센터 LC-39A (유로파 클리퍼 발사)",
+      "country": "미국",
+      "lat": 28.608,
+      "lng": -80.604
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 24.2,
+      "temp_min_c": 21.4,
+      "temp_max_c": 28.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 7.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2024-10-14&end_date=2024-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 10월 14일, NASA의 유로파 클리퍼가 목성의 얼음 위성 유로파를 향해 발사됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 LC-39A (유로파 클리퍼 발사) 격자는 구름 조금(WMO 1)에 최저 21.4°C·최고 28.4°C(일평균 24.2°C)였고, 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
+      "significance": "유로파 클리퍼는 얼음 아래 바다를 품은 유로파의 생명 가능성을 탐사할 임무다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Europa Clipper (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Europa_Clipper"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "space",
+      "europa-clipper",
+      "nasa",
+      "2024",
+      "jupiter"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2024년 10월 14일, 구름 조금 낀 케네디 우주센터 LC-39A의 하늘 아래 NASA의 유로파 클리퍼가 목성의 얼음 위성 유로파를 향해 발사됐다.",
+    "time_of_day": "afternoon",
+    "local_time_label": "오후 12:06 (EDT)"
   }
 ]

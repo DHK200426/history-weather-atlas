@@ -208,5 +208,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1992년 6월 3일, 브라질 리우데자네이루의 하늘은 ERA5 재분석 최저 20.6°C·최고 29.0°C의 맑음 날씨였다. 그 하늘 아래 '유엔 환경개발회의 개막'의 장면이 남았다."
+  },
+  {
+    "id": "world-honnold-el-capitan-freesolo-2017",
+    "slug": "honnold-el-capitan-freesolo-2017",
+    "mmdd": "06-03",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 6월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알렉스 호놀드, 로프 없이 엘캐피탄 프리솔로",
+    "one_liner": "2017년 6월 3일, 로프와 장비 없이 900m 엘캐피탄 그랜이트 벽을 3시간 56분 만에 올랐다.",
+    "location": {
+      "name": "미국 캘리포니아주 요세미티",
+      "country": "미국",
+      "lat": 37.7456,
+      "lng": -119.5332
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 11.1,
+      "temp_min_c": 4.8,
+      "temp_max_c": 17.7,
+      "precip_mm": 1.7,
+      "wind_kmh_max": 13.3,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7456&longitude=-119.5332&start_date=2017-06-03&end_date=2017-06-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 6월 3일, 요세미티 국립공원에서 알렉스 호놀드가 로프와 장비 없이 엘캐피탄의 900m 그랜이트 벽을 3시간 56분 만에 올랐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 요세미티 격자는 이슬비(WMO 53)에 최저 4.8°C·최고 17.7°C(일평균 11.1°C)였고, 강수량 1.7mm, 최대 풍속 13.3km/h였습니다.",
+      "significance": "호놀드의 프리솔로 등반은 암벽 등반 역사상 가장 놀라운 업적으로 꼽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Alex Honnold (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Alex_Honnold"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "climbing",
+      "el-capitan",
+      "alex-honnold",
+      "yosemite",
+      "2017"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2017년 6월 3일, 1.7mm 이슬비가 내리던 요세미티의 하늘 아래 로프와 장비 없이 900m 엘캐피탄 그랜이트 벽을 3시간 56분 만에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -152,5 +152,141 @@
       "verified": true
     },
     "whyThisDaySky": "1971년 7월 30일, 아폴로 15호가 달 해들리 평원의 하늘 아래에 내려 첫 달 차량 탐사를 시작했다."
+  },
+  {
+    "id": "kr-myeongryang-film-2014",
+    "slug": "myeongryang-film-2014",
+    "mmdd": "07-30",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 7월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《명량》 개봉 — 1,761만 관객의 최고 기록",
+    "one_liner": "2014년 7월 30일, 김한민 감독의 《명량》 개봉 — 한국 영화 역대 최다 관객인 1,761만 명을 동원했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.9,
+      "temp_min_c": 20.9,
+      "temp_max_c": 30.6,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 7.2,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2014-07-30&end_date=2014-07-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 7월 30일, 김한민 감독의 《명량》이 개봉했다. 이순신의 명량대첩을 그린 영화로 한국 영화 역대 최다 관객인 1,761만 명을 동원했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 51)에 최저 20.9°C·최고 30.6°C(일평균 25.9°C)였고, 강수량 0.2mm, 최대 풍속 7.2km/h였습니다.",
+      "significance": "《명량》은 한국 영화 역대 최다 관객 기록을 세운 대표작이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 명량 (영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%9F%89_%28%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "film",
+      "myeongryang",
+      "seoul",
+      "2014",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2014년 7월 30일, 0.2mm 가랑비가 내리던 서울의 하늘 아래 김한민 감독의 《명량》이 개봉하며 1,761만 관객의 최고 기록을 세웠다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-england-1966-world-cup",
+    "slug": "england-1966-world-cup",
+    "mmdd": "07-30",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 7월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "잉글랜드, 자국 월드컵 우승 — 웸블리의 마지막 날",
+    "one_liner": "1966년 7월 30일, 웸블리 결승에서 서독을 연장 4-2로 꺾고 잉글랜드가 첫 우승을 차지했다.",
+    "location": {
+      "name": "영국 런던 웸블리 스타디움",
+      "country": "영국",
+      "lat": 51.5558,
+      "lng": -0.2794
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 14.3,
+      "temp_min_c": 10.5,
+      "temp_max_c": 17.7,
+      "precip_mm": 3.3,
+      "wind_kmh_max": 25.0,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5558&longitude=-0.2794&start_date=1966-07-30&end_date=1966-07-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 7월 30일, 런던 웸블리 스타디움에서 열린 1966 월드컵 결승에서 잉글랜드가 서독을 연장 4-2로 꺾고 첫 우승을 차지했다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 웸블리 스타디움 격자는 비(WMO 61)에 최저 10.5°C·최고 17.7°C(일평균 14.3°C)였고, 강수량 3.3mm, 최대 풍속 25.0km/h였습니다.",
+      "significance": "1966년 우승은 잉글랜드 축구의 유일한 월드컵 우승으로 남아 있다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1966 FIFA World Cup Final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Final"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world-cup",
+      "football",
+      "england",
+      "wembley",
+      "1966"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1966년 7월 30일, 비가 내리던 영국의 하늘 아래 웸블리 결승에서 서독을 연장 4-2로 꺾고 잉글랜드가 첫 우승을 차지했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

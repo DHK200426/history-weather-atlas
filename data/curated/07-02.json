@@ -219,5 +219,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1997년 7월 2일, 태국 방콕의 하늘은 ERA5 재분석 최저 26.0°C·최고 31.1°C의 이슬비 날씨였다. 그 하늘 아래 '아시아 외환위기 시작'의 장면이 남았다."
+  },
+  {
+    "id": "world-walmart-first-store-1962",
+    "slug": "walmart-first-store-1962",
+    "mmdd": "07-02",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 7월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "월마트 1호점 — 아칸소의 첫 매장",
+    "one_liner": "1962년 7월 2일, 샘 월턴이 아칸소주 로저스에 월마트 1호점을 열었다.",
+    "location": {
+      "name": "미국 아칸소주 로저스",
+      "country": "미국",
+      "lat": 36.332,
+      "lng": -94.1185
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 24.9,
+      "temp_min_c": 20.8,
+      "temp_max_c": 29.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.7,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3320&longitude=-94.1185&start_date=1962-07-02&end_date=1962-07-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 7월 2일, 샘 월턴이 아칸소주 로저스에 월마트 1호점을 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 아칸소주 로저스 격자는 구름 조금(WMO 1)에 최저 20.8°C·최고 29.2°C(일평균 24.9°C)였고, 강수량 0.0mm, 최대 풍속 15.7km/h였습니다.",
+      "significance": "월마트 1호점은 세계 최대 유통 기업의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Walmart (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Walmart"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "retail",
+      "walmart",
+      "rogers",
+      "1962",
+      "arkansas"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1962년 7월 2일, 구름 조금 낀 아칸소주의 하늘 아래 샘 월턴이 아칸소주 로저스에 월마트 1호점을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

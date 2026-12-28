@@ -76,82 +76,6 @@
     "whyThisDaySky": "1897년 7월 11일, 차가운 비가 내리는 북극권 하늘로 안드레의 수소 기구가 떠올랐다."
   },
   {
-    "id": "world-skylab-reentry-1979",
-    "slug": "skylab-reentry-1979",
-    "mmdd": "07-11",
-    "year": 1979,
-    "solar_year": 1979,
-    "display_date": "1979년 7월 11일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "스카이랩 추락 — 하늘에서 떨어진 우주정거장",
-    "one_liner": "1979년 7월 11일, 미국의 첫 우주정거장 스카이랩이 대기권에서 분해되며 호주 서부에 파편을 떨어뜨렸습니다.",
-    "location": {
-      "name": "미국 텍사스주 휴스턴 (존슨우주센터)",
-      "country": "미국",
-      "lat": 29.55,
-      "lng": -95.09
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 27.8,
-      "temp_min_c": 22.7,
-      "temp_max_c": 32.9,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 12.6,
-      "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5500&longitude=-95.0900&start_date=1979-07-11&end_date=1979-07-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1979년 7월 11일, 미국의 첫 우주정거장 스카이랩이 궤도가 낮아지며 대기권에 재진입해 분해됐다. 파편은 인도양과 호주 서부 에스퍼런스 일대에 떨어졌고, 시 당국은 파편을 찾은 사람에게 벌금을 매기겠다고 발표해 유머의 소재가 됐다. 스카이랩은 1973년 발사된 뒤 세 차례 유인 임무를 지원했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 구름 조금(WMO 2)에 최저 22.7°C·최고 32.9°C(일평균 27.8°C)였고, 강수량 0.0mm, 최대 풍속 12.6km/h였습니다. 1979년 7월 11일, 텍사스 휴스턴의 구름 조금 낀 하늘 아래로 스카이랩의 마지막 궤도 추적이 이어졌다.",
-      "significance": "우주정거장 시대의 시험대였던 스카이랩의 마지막 비행으로, 우주 파편의 위험을 알렸다.",
-      "sources": [
-        {
-          "title": "Wikipedia — Skylab (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Skylab"
-        }
-      ]
-    },
-    "card_tone": "cloud-mild",
-    "tags": [
-      "space",
-      "1979",
-      "skylab",
-      "nasa",
-      "reentry"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-25",
-    "archivalPhoto": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg/1280px-Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
-      "title": "File:Skylab and Earth Limb - GPN-2000-001055.jpg",
-      "dateLabel": "1973년",
-      "credit": "NASA / Wikimedia Commons",
-      "license": "Public Domain",
-      "captionKo": "지구 궤도 위의 미국 첫 우주정거장 스카이랩 — NASA",
-      "verified": true
-    },
-    "whyThisDaySky": "1979년 7월 11일, 스카이랩이 지구의 하늘로 다시 떨어져 호주 서부에 파편을 남겼다."
-  },
-  {
     "id": "world-zheng-he-voyage-1405",
     "slug": "zheng-he-voyage-1405",
     "mmdd": "07-11",
@@ -215,5 +139,73 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1405년 7월 11일, 소주의 하늘 아래에서 317척의 보선 함대가 첫 인도양 원정에 나섰다."
+  },
+  {
+    "id": "world-spain-first-world-cup-2010",
+    "slug": "spain-first-world-cup-2010",
+    "mmdd": "07-11",
+    "year": 2010,
+    "solar_year": 2010,
+    "display_date": "2010년 7월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스페인, 2010 월드컵 첫 우승 — 이니에스타의 결승골",
+    "one_liner": "2010년 7월 11일, 연장 후반 안드레스 이니에스타의 결승골로 스페인이 첫 월드컵을 품에 안았다.",
+    "location": {
+      "name": "남아프리카공화국 요하네스버그 사커시티",
+      "country": "남아프리카공화국",
+      "lat": -26.234,
+      "lng": 27.982
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 10.3,
+      "temp_min_c": 4.2,
+      "temp_max_c": 17.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.5,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.2340&longitude=27.9820&start_date=2010-07-11&end_date=2010-07-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2010년 7월 11일, 요하네스버그 사커시티에서 열린 2010 남아공 월드컵 결승에서 스페인이 연장 후반 안드레스 이니에스타의 결승골로 네덜란드를 1-0으로 꺾었다. 스페인의 첫 월드컵 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 남아프리카공화국 요하네스버그 사커시티 격자는 구름 조금(WMO 1)에 최저 4.2°C·최고 17.0°C(일평균 10.3°C)였고, 강수량 0.0mm, 최대 풍속 24.5km/h였습니다.",
+      "significance": "스페인은 이 우승으로 월드컵 우승국 목록에 처음 이름을 올렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2010 FIFA World Cup Final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_Final"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "world-cup",
+      "football",
+      "spain",
+      "iniesta",
+      "2010"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2010년 7월 11일, 구름 조금 낀 요하네스버그 사커시티의 하늘 아래 연장 후반 안드레스 이니에스타의 결승골로 스페인이 첫 월드컵을 품에 안았다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

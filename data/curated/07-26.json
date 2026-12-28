@@ -212,5 +212,73 @@
       "verified": true
     },
     "whyThisDaySky": "2016년 7월 26일, 뜨거운 아부다비의 하늘로 태양만으로 세계를 돈 비행기가 돌아왔다."
+  },
+  {
+    "id": "world-paris-olympics-opening-2024",
+    "slug": "paris-olympics-opening-2024",
+    "mmdd": "07-26",
+    "year": 2024,
+    "solar_year": 2024,
+    "display_date": "2024년 7월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "파리 올림픽 개막식 — 센강 위 배 위의 입장",
+    "one_liner": "2024년 7월 26일, 개막식을 경기장 밖 센강에서 연 첫 하계올림픽 — 배를 탄 선수단이 6km를 행진했다.",
+    "location": {
+      "name": "프랑스 파리 센강",
+      "country": "프랑스",
+      "lat": 48.8584,
+      "lng": 2.2945
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 20.9,
+      "temp_min_c": 19.0,
+      "temp_max_c": 24.1,
+      "precip_mm": 6.3,
+      "wind_kmh_max": 11.5,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8584&longitude=2.2945&start_date=2024-07-26&end_date=2024-07-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2024년 7월 26일, 파리 올림픽 개막식이 경기장 밖 센강에서 열렸다. 배를 탄 선수단이 센강 6km를 행진하는 최초의 하계올림픽 개막식이었다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 센강 격자는 이슬비(WMO 53)에 최저 19.0°C·최고 24.1°C(일평균 20.9°C)였고, 강수량 6.3mm, 최대 풍속 11.5km/h였습니다.",
+      "significance": "파리 올림픽 개막식은 도시 전체를 무대로 삼은 새로운 올림픽 개막식의 사례로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2024 Summer Olympics opening ceremony (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2024_Summer_Olympics_opening_ceremony"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "olympics",
+      "paris",
+      "opening-ceremony",
+      "seine",
+      "2024"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2024년 7월 26일, 가랑비가 내리던 파리의 하늘 아래 경기장 밖 센강에서 개막식을 연 첫 하계올림픽이 열려, 배를 탄 선수단이 6km를 행진했다.",
+    "time_of_day": "dusk",
+    "local_time_label": "오후 7:30 (CEST)"
   }
 ]

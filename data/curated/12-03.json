@@ -335,5 +335,73 @@
     "whyThisDaySky": "1992년 12월 3일, 2.9mm의 겨울비가 내리는 뉴베리에서 Merry Christmas가 전파를 탔다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-playstation-release-1994",
+    "slug": "playstation-release-1994",
+    "mmdd": "12-03",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 12월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "플레이스테이션 일본 출시 — 디스크의 32비트",
+    "one_liner": "1994년 12월 3일, 소니가 플레이스테이션을 일본에서 출시 — CD-ROM 콘솔 시대가 열렸다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.9,
+      "temp_min_c": 6.5,
+      "temp_max_c": 11.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.3,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1994-12-03&end_date=1994-12-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 12월 3일, 소니가 플레이스테이션을 일본에서 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 격자는 흐림(WMO 3)에 최저 6.5°C·최고 11.9°C(일평균 8.9°C)였고, 강수량 0.0mm, 최대 풍속 15.3km/h였습니다.",
+      "significance": "플레이스테이션은 소니를 게임 산업의 주요 사업자로 만든 기종이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — PlayStation (console) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_%28console%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "video-games",
+      "playstation",
+      "sony",
+      "tokyo",
+      "1994"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1994년 12월 3일, 흐린 도쿄의 하늘 아래 소니가 플레이스테이션을 일본에서 출시하며 CD-ROM 콘솔 시대를 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

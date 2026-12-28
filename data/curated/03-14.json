@@ -140,5 +140,73 @@
     },
     "whyThisDaySky": "2019년 3월 14일, 사이클론 이다이가 모잠비크 베이라를 삼키며 아프리카 남동부에 폭우와 홍수를 남겼다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-gpt-4-announced-2023",
+    "slug": "gpt-4-announced-2023",
+    "mmdd": "03-14",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 3월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "GPT-4 공개 — 멀티모달 대화형 AI",
+    "one_liner": "2023년 3월 14일, 오픈AI가 GPT-4를 공개 — 이미지와 텍스트를 이해하는 대형 언어 모델.",
+    "location": {
+      "name": "미국 캘리포니아주 샌프란시스코",
+      "country": "미국",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 12.0,
+      "temp_min_c": 8.1,
+      "temp_max_c": 14.2,
+      "precip_mm": 27.2,
+      "wind_kmh_max": 59.2,
+      "station_distance_km": 1.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2023-03-14&end_date=2023-03-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 3월 14일, 오픈AI가 GPT-4를 공개했다. 이미지와 텍스트를 이해하는 멀티모달 대형 언어 모델이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 비(WMO 63)에 최저 8.1°C·최고 14.2°C(일평균 12.0°C)였고, 강수량 27.2mm, 최대 풍속 59.2km/h였습니다.",
+      "significance": "GPT-4 공개는 생성형 AI 경쟁을 본격화한 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — GPT-4 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/GPT-4"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "ai",
+      "gpt-4",
+      "openai",
+      "san-francisco",
+      "2023"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2023년 3월 14일, 27.2mm 비가 내리던 샌프란시스코의 하늘 아래 오픈AI가 이미지와 텍스트를 이해하는 대형 언어 모델 GPT-4를 공개했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

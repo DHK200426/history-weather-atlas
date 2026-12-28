@@ -282,5 +282,145 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1951년 9월 8일, 미국 캘리포니아 샌프란시스코의 하늘은 ERA5 재분석 최저 13.6°C·최고 31.6°C의 맑음 날씨였다. 그 하늘 아래 '샌프란시스코 강화조약'의 장면이 남았다."
+  },
+  {
+    "id": "kr-pieta-venice-golden-lion-2012",
+    "slug": "pieta-venice-golden-lion-2012",
+    "mmdd": "09-08",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 9월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《피에타》 베니스 황금사자상 — 김기덕",
+    "one_liner": "2012년 9월 8일, 김기덕 감독이 《피에타》로 베니스 영화제 황금사자상을 수상했다.",
+    "location": {
+      "name": "이탈리아 베니스",
+      "country": "이탈리아",
+      "lat": 45.4408,
+      "lng": 12.3155
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 22.1,
+      "temp_min_c": 16.9,
+      "temp_max_c": 26.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.6,
+      "station_distance_km": 8.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4408&longitude=12.3155&start_date=2012-09-08&end_date=2012-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 9월 8일, 제69회 베니스 영화제에서 김기덕 감독의 《피에타》가 황금사자상을 수상했다.",
+      "weather_context": "ERA5 재분석에서 이날 이탈리아 베니스 격자는 맑음(WMO 0)에 최저 16.9°C·최고 26.6°C(일평균 22.1°C)였고, 강수량 0.0mm, 최대 풍속 10.6km/h였습니다.",
+      "significance": "《피에타》의 황금사자상은 한국 영화가 베니스 영화제 최고상에 오른 대표적 성과였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2012 Venice Film Festival (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2012_Venice_Film_Festival"
+        },
+        {
+          "title": "연합뉴스 (2012-09-09)",
+          "url": "https://www.yna.co.kr/view/AKR20120909003500009"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "film",
+      "venice",
+      "kim-ki-duk",
+      "pieta",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 9월 8일, 맑게 갠 베니스의 하늘 아래 김기덕 감독이 《피에타》로 베니스 영화제 황금사자상을 받았다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-star-trek-first-broadcast-1966",
+    "slug": "star-trek-first-broadcast-1966",
+    "mmdd": "09-08",
+    "year": 1966,
+    "solar_year": 1966,
+    "display_date": "1966년 9월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《스타트렉》 첫 방송 — “우주, 최후의 개척지”",
+    "one_liner": "1966년 9월 8일, NBC에서 《스타트렉》이 첫 방송을 시작했다 — 커크 선장과 엔터프라이즈의 항해.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.2,
+      "temp_min_c": 16.4,
+      "temp_max_c": 22.9,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 16.5,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1966-09-08&end_date=1966-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1966년 9월 8일, NBC에서 《스타트렉》이 첫 방송을 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 이슬비(WMO 51)에 최저 16.4°C·최고 22.9°C(일평균 19.2°C)였고, 강수량 0.3mm, 최대 풍속 16.5km/h였습니다.",
+      "significance": "《스타트렉》은 SF TV 시리즈의 고전이자 세계적 프랜차이즈의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Star Trek: The Original Series (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Star_Trek%3A_The_Original_Series"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "television",
+      "star-trek",
+      "nbc",
+      "new-york",
+      "1966"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1966년 9월 8일, 0.3mm 이슬비가 내리던 뉴욕의 하늘 아래 NBC에서 《스타트렉》이 첫 방송을 시작하며 커크 선장과 엔터프라이즈의 항해가 시작됐다.",
+    "time_of_day": "night",
+    "local_time_label": "저녁 8:30 (ET)"
   }
 ]

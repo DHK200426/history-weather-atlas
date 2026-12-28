@@ -131,5 +131,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2002년 6월 29일, 연평도 앞바다의 하늘은 ERA5 재분석 최저 18.7°C·최고 21.0°C의 구름 조금 날씨였다. 그 하늘 아래 '제2연평해전'의 장면이 남았다."
+  },
+  {
+    "id": "kr-worldcup-third-place-2002",
+    "slug": "worldcup-third-place-2002",
+    "mmdd": "06-29",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 6월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "2002 월드컵 3·4위전 — 터키에 2-3, 사상 첫 4위",
+    "one_liner": "2002년 6월 29일, 홍명보의 마지막 월드컵 경기 — 터키에 2-3으로 졌지만 사상 첫 월드컵 4위로 마무리했다.",
+    "location": {
+      "name": "대한민국 대구월드컵경기장",
+      "country": "대한민국",
+      "lat": 35.829,
+      "lng": 128.69
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 20.9,
+      "temp_min_c": 13.4,
+      "temp_max_c": 27.6,
+      "precip_mm": 0.5,
+      "wind_kmh_max": 14.3,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8290&longitude=128.6900&start_date=2002-06-29&end_date=2002-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 6월 29일, 대구월드컵경기장에서 열린 2002 한일 월드컵 3·4위전에서 한국이 터키에 2-3으로 패했다. 홍명보의 마지막 월드컵 경기였고, 한국은 사상 첫 월드컵 4위로 마무리했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 대구월드컵경기장 격자는 이슬비(WMO 51)에 최저 13.4°C·최고 27.6°C(일평균 20.9°C)였고, 강수량 0.5mm, 최대 풍속 14.3km/h였습니다.",
+      "significance": "2002 월드컵 4강 신화의 마지막 경기로, 한국 축구의 최고 성적을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2002 FIFA World Cup knockout stage (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_knockout_stage"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "world-cup",
+      "football",
+      "korea",
+      "daegu",
+      "2002"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2002년 6월 29일, 0.5mm 가랑비가 내리던 대구의 하늘 아래 대구월드컵경기장의 3·4위전에서 한국이 터키에 2-3으로 져 4위로 대회를 마쳤다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-brazil-first-world-cup-1958",
+    "slug": "brazil-first-world-cup-1958",
+    "mmdd": "06-29",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 6월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "펠레의 브라질, 1958 월드컵 첫 우승 — 17세의 등장",
+    "one_liner": "1958년 6월 29일, 17세 펠레가 2골을 넣으며 브라질에 첫 월드컵 우승을 안겼다.",
+    "location": {
+      "name": "스웨덴 솔나 라순다 스타디움",
+      "country": "스웨덴",
+      "lat": 59.3627,
+      "lng": 18.0006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 16.8,
+      "temp_min_c": 15.1,
+      "temp_max_c": 18.6,
+      "precip_mm": 7.0,
+      "wind_kmh_max": 19.1,
+      "station_distance_km": 0.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.3627&longitude=18.0006&start_date=1958-06-29&end_date=1958-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 6월 29일, 스웨덴 솔나에서 열린 1958 월드컵 결승에서 브라질이 개최국 스웨덴을 5-2로 꺾고 첫 우승을 차지했다. 17세 펠레가 결승에서 2골을 넣었다.",
+      "weather_context": "ERA5 재분석에서 이날 스웨덴 솔나 라순다 스타디움 격자는 비(WMO 61)에 최저 15.1°C·최고 18.6°C(일평균 16.8°C)였고, 강수량 7.0mm, 최대 풍속 19.1km/h였습니다.",
+      "significance": "이 우승은 펠레와 브라질 축구 왕조의 시작을 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1958 FIFA World Cup Final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_Final"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "world-cup",
+      "football",
+      "brazil",
+      "pele",
+      "1958"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1958년 6월 29일, 7.0mm 비가 내리던 솔나 라순다 스타디움의 하늘 아래 17세 펠레가 2골을 넣으며 브라질에 첫 월드컵 우승을 안겼다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

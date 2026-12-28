@@ -296,5 +296,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1999년 8월 17일, 튀르키예 이즈미트의 하늘은 ERA5 재분석 최저 19.1°C·최고 28.5°C의 구름 조금 날씨였다. 그 하늘 아래 '이즈미트 대지진'의 장면이 남았다."
+  },
+  {
+    "id": "world-phelps-8-golds-2008",
+    "slug": "phelps-8-golds-2008",
+    "mmdd": "08-17",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 8월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마이클 펠프스, 베이징 올림픽 8관왕 — 4x100m 혼계영",
+    "one_liner": "2008년 8월 17일, 마지막 4x100m 혼계영 금메달로 펠프스가 한 대회 8관왕이라는 기록을 세웠다.",
+    "location": {
+      "name": "중국 베이징 국가수영센터 (워터큐브)",
+      "country": "중국",
+      "lat": 39.9928,
+      "lng": 116.3894
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.5,
+      "temp_min_c": 18.8,
+      "temp_max_c": 26.6,
+      "precip_mm": 2.0,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9928&longitude=116.3894&start_date=2008-08-17&end_date=2008-08-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 8월 17일, 베이징 올림픽 수영 남자 4x100m 혼계영 결승에서 미국이 금메달을 따냈다. 마이클 펠프스는 이 금메달로 한 대회 8관왕이라는 기록을 세웠다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 베이징 국가수영센터 (워터큐브) 격자는 이슬비(WMO 51)에 최저 18.8°C·최고 26.6°C(일평균 22.5°C)였고, 강수량 2.0mm, 최대 풍속 9.4km/h였습니다.",
+      "significance": "펠프스의 베이징 8관왕은 올림픽 역사에 남은 최고 기록 중 하나가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Swimming at the 2008 Summer Olympics – Men's 4 × 100 metre medley relay (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_4_%C3%97_100_metre_medley_relay"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "swimming",
+      "olympics",
+      "michael-phelps",
+      "beijing",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 8월 17일, 2.0mm 이슬비가 내리던 중국의 하늘 아래 마지막 4x100m 혼계영 금메달로 펠프스가 한 대회 8관왕이라는 기록을 세웠다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-gw170817-2017",
+    "slug": "gw170817-2017",
+    "mmdd": "08-17",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 8월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "중성자별 충돌 중력파 GW170817 — 금의 기원을 보다",
+    "one_liner": "2017년 8월 17일, 두 중성자별이 충돌한 중력파를 처음 관측 — 금과 백금의 기원을 밝힌 사건.",
+    "location": {
+      "name": "미국 루이지애나주 리빙스턴 LIGO 관측소",
+      "country": "미국",
+      "lat": 30.563,
+      "lng": -90.774
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 28.1,
+      "temp_min_c": 24.0,
+      "temp_max_c": 33.5,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 11.9,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5630&longitude=-90.7740&start_date=2017-08-17&end_date=2017-08-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 8월 17일, 리빙스턴 LIGO 관측소 등에서 두 중성자별이 충돌한 중력파 GW170817을 처음 관측했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 루이지애나주 리빙스턴 LIGO 관측소 격자는 이슬비(WMO 51)에 최저 24.0°C·최고 33.5°C(일평균 28.1°C)였고, 강수량 0.3mm, 최대 풍속 11.9km/h였습니다.",
+      "significance": "GW170817은 중력파 천문학과 다중매신저 천문학의 새 시대를 연 사건이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — GW170817 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/GW170817"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "astronomy",
+      "gravitational-waves",
+      "ligo",
+      "2017",
+      "neutron-star"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2017년 8월 17일, 가랑비가 내리던 리빙스턴 LIGO 관측소의 하늘 아래 두 중성자별이 충돌한 중력파를 처음 관측하며 금의 기원을 밝혔다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 7:41 (CDT)"
   }
 ]

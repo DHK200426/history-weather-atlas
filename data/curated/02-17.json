@@ -221,5 +221,141 @@
       "verified": true
     },
     "whyThisDaySky": "1980년 2월 17일, 겨울 강풍이 몰아치는 에베레스트에서 두 사람이 처음으로 정상에 올랐다."
+  },
+  {
+    "id": "kr-kim-dong-sung-shorttrack-1998",
+    "slug": "kim-dong-sung-shorttrack-1998",
+    "mmdd": "02-17",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 2월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김동성, 나가노 쇼트트랙 1000m 금메달",
+    "one_liner": "1998년 2월 17일, 1000m 결승에서 가장 먼저 결승선을 통과하며 나가노의 빙판에 태극기를 띄웠다.",
+    "location": {
+      "name": "일본 나가노",
+      "country": "일본",
+      "lat": 36.6486,
+      "lng": 138.1947
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 75,
+      "temp_c": -2.5,
+      "temp_min_c": -4.4,
+      "temp_max_c": -0.1,
+      "precip_mm": 11.4,
+      "wind_kmh_max": 14.2,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.6486&longitude=138.1947&start_date=1998-02-17&end_date=1998-02-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 2월 17일, 나가노 동계올림픽 쇼트트랙 남자 1000m 결승에서 김동성이 금메달을 땄다. 눈 내리는 나가노의 빙판에서 한국 쇼트트랙의 자존심을 지킨 우승이었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 나가노 격자는 눈(WMO 75)에 최저 -4.4°C·최고 -0.1°C(일평균 -2.5°C)였고, 강수량 11.4mm, 최대 풍속 14.2km/h였습니다.",
+      "significance": "1998년 나가노 대회는 한국 쇼트트랙 세대교체를 알리며 2000년대 전성기를 예고했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Short track speed skating at the 1998 Winter Olympics – Men's 1000 metres (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Short_track_speed_skating_at_the_1998_Winter_Olympics_%E2%80%93_Men%27s_1000_metres"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "short-track",
+      "olympics",
+      "kim-dong-sung",
+      "nagano",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1998년 2월 17일, 눈이 흩날리던 일본의 하늘 아래 김동성이 나가노 빙판 쇼트트랙 남자 1000m 결승에서 가장 먼저 결승선을 통과했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-choi-min-jeong-shorttrack-1500-2018",
+    "slug": "choi-min-jeong-shorttrack-1500-2018",
+    "mmdd": "02-17",
+    "year": 2018,
+    "solar_year": 2018,
+    "display_date": "2018년 2월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "최민정, 평창 쇼트트랙 여자 1500m 금메달",
+    "one_liner": "2018년 2월 17일, 홈 빙판에서 열린 1500m 결승 — 최민정이 한국 여자 쇼트트랙의 새 간판으로 떠오른 날.",
+    "location": {
+      "name": "대한민국 강릉 아이스아레나 (평창 올림픽)",
+      "country": "대한민국",
+      "lat": 37.7736,
+      "lng": 128.8972
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -1.0,
+      "temp_min_c": -4.8,
+      "temp_max_c": 2.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 21.0,
+      "station_distance_km": 2.1,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7736&longitude=128.8972&start_date=2018-02-17&end_date=2018-02-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2018년 2월 17일, 강릉 아이스아레나에서 열린 평창 동계올림픽 쇼트트랙 여자 1500m 결승에서 최민정이 금메달을 차지했다. 홈 빙판에서 열린 결승에서 최민정은 한국 여자 쇼트트랙의 새 간판으로 떠올랐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 강릉 아이스아레나 (평창 올림픽) 격자는 흐림(WMO 3)에 최저 -4.8°C·최고 2.9°C(일평균 -1.0°C)였고, 강수량 0.0mm, 최대 풍속 21.0km/h였습니다.",
+      "significance": "평창에서 한국 여자 쇼트트랙의 세대교체를 확인시킨 우승이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Short track speed skating at the 2018 Winter Olympics – Women's 1500 metres (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Short_track_speed_skating_at_the_2018_Winter_Olympics_%E2%80%93_Women%27s_1500_metres"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "short-track",
+      "olympics",
+      "choi-min-jeong",
+      "pyeongchang",
+      "2018"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2018년 2월 17일, 차갑게 흐린 강릉 아이스아레나의 하늘 아래 최민정이 평창 동계올림픽 홈 빙판 여자 1500m 결승에서 정상에 올랐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

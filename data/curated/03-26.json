@@ -218,5 +218,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2010년 3월 26일, 백령도 서남방 해역의 하늘은 ERA5 재분석 최저 1.6°C·최고 3.8°C의 맑음 날씨였다. 그 하늘 아래 '천안함 침몰'의 장면이 남았다."
+  },
+  {
+    "id": "world-james-cameron-challenger-deep-2012",
+    "slug": "james-cameron-challenger-deep-2012",
+    "mmdd": "03-26",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 3월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제임스 카메론, 챌린저 해연 단독 잠수 — 1만 908m",
+    "one_liner": "2012년 3월 26일, 딥시 챌린저를 타고 마리아나 해구 챌린저 해연까지 홀로 내려갔다.",
+    "location": {
+      "name": "마리아나 해구 챌린저 해연 (해상 격자)",
+      "country": "태평양",
+      "lat": 11.373,
+      "lng": 142.591
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 26.9,
+      "temp_min_c": 26.5,
+      "temp_max_c": 27.5,
+      "precip_mm": 1.1,
+      "wind_kmh_max": 28.2,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.3730&longitude=142.5910&start_date=2012-03-26&end_date=2012-03-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 3월 26일, 영화감독 제임스 카메론이 잠수정 딥시 챌린저를 타고 마리아나 해구 챌린저 해연까지 홀로 내려갔다. 수심 1만 908m의 기록이었다.",
+      "weather_context": "ERA5 재분석에서 이날 마리아나 해구 챌린저 해연 (해상 격자) 격자는 이슬비(WMO 51)에 최저 26.5°C·최고 27.5°C(일평균 26.9°C)였고, 강수량 1.1mm, 최대 풍속 28.2km/h였습니다.",
+      "significance": "카메론의 단독 잠수는 유인 심해 탐사의 새 기록으로 남았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Challenger Deep (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Challenger_Deep"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "ocean",
+      "challenger-deep",
+      "james-cameron",
+      "mariana",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 3월 26일, 1.1mm 가랑비가 내리던 서태평양의 하늘 아래 딥시 챌린저를 타고 마리아나 해구 챌린저 해연까지 홀로 내려갔다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

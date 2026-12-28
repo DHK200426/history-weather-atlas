@@ -209,5 +209,73 @@
     "whyThisDaySky": "1973년 11월 14일, 0.3mm의 가랑비가 내리는 늦가을 전주에서 호남고속도로가 끝까지 이어졌다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-gwacheon-science-museum-2008",
+    "slug": "gwacheon-science-museum-2008",
+    "mmdd": "11-14",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 11월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "국립과천과학관 개관 — 과천의 과학 놀이터",
+    "one_liner": "2008년 11월 14일, 시범운영을 거쳐 2008년 11월 14일 개관 — 전시면적이 국립중앙과학관의 3배 규모.",
+    "location": {
+      "name": "대한민국 과천 국립과천과학관",
+      "country": "대한민국",
+      "lat": 37.437,
+      "lng": 126.99
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.8,
+      "temp_min_c": 2.9,
+      "temp_max_c": 13.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.3,
+      "station_distance_km": 0.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4370&longitude=126.9900&start_date=2008-11-14&end_date=2008-11-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 11월 14일, 경기도 과천에 국립과천과학관이 개관했다. 전시면적이 국립중앙과학관의 3배 규모였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 과천 국립과천과학관 격자는 흐림(WMO 3)에 최저 2.9°C·최고 13.8°C(일평균 8.8°C)였고, 강수량 0.0mm, 최대 풍속 8.3km/h였습니다.",
+      "significance": "국립과천과학관은 수도권의 대표 과학 체험 시설로 자리 잡았다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 국립과천과학관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EA%B3%BC%EC%B2%9C%EA%B3%BC%ED%95%99%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "science",
+      "museum",
+      "gwacheon",
+      "2008",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2008년 11월 14일, 구름 잔뜩 낀 경기도의 하늘 아래 시범운영을 거쳐 국립과천과학관이 개관했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

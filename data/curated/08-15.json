@@ -559,5 +559,141 @@
     "whyThisDaySky": "1974년 8월 15일, 2.3mm의 비가 내린 무더운 서울 땅 아래로 첫 지하철이 달리기 시작했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-namsan-tunnel-1-1970",
+    "slug": "namsan-tunnel-1-1970",
+    "mmdd": "08-15",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "남산1호터널 준공 — 한남대교와 도심을 잇다",
+    "one_liner": "1970년 8월 15일, 경부고속도로와 한남대교를 도심과 잇는 남산1호터널이 8월 15일 준공됐다.",
+    "location": {
+      "name": "대한민국 서울 남산1호터널",
+      "country": "대한민국",
+      "lat": 37.551,
+      "lng": 126.988
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 24.5,
+      "temp_min_c": 21.6,
+      "temp_max_c": 27.9,
+      "precip_mm": 1.5,
+      "wind_kmh_max": 10.6,
+      "station_distance_km": 3.6,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5510&longitude=126.9880&start_date=1970-08-15&end_date=1970-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 8월 15일, 경부고속도로와 한남대교를 서울 도심과 잇는 남산1호터널이 준공됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 남산1호터널 격자는 이슬비(WMO 53)에 최저 21.6°C·최고 27.9°C(일평균 24.5°C)였고, 강수량 1.5mm, 최대 풍속 10.6km/h였습니다.",
+      "significance": "남산1호터널은 한강 이남과 도심을 잇는 자동차 터널 시대를 열었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 한남대교 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%82%A8%EB%8C%80%EA%B5%90"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tunnel",
+      "namsan",
+      "seoul",
+      "1970",
+      "transport"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1970년 8월 15일, 1.5mm 이슬비가 내리던 서울의 하늘 아래 경부고속도로와 한남대교를 도심과 잇는 남산1호터널이 준공됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-imac-release-1998",
+    "slug": "imac-release-1998",
+    "mmdd": "08-15",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 8월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아이맥 출시 — 반투명 색깔 컴퓨터의 충격",
+    "one_liner": "1998년 8월 15일, 애플이 아이맥을 출시 — 다시 살아난 애플의 신호탄.",
+    "location": {
+      "name": "미국 캘리포니아주 쿠퍼티노",
+      "country": "미국",
+      "lat": 37.323,
+      "lng": -122.0322
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 20.7,
+      "temp_min_c": 14.7,
+      "temp_max_c": 26.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.4,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3230&longitude=-122.0322&start_date=1998-08-15&end_date=1998-08-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 8월 15일, 애플이 아이맥을 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 쿠퍼티노 격자는 맑음(WMO 0)에 최저 14.7°C·최고 26.4°C(일평균 20.7°C)였고, 강수량 0.0mm, 최대 풍속 9.4km/h였습니다.",
+      "significance": "아이맥은 애플의 부활을 알린 대표 제품이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — iMac G3 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/iMac_G3"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "hardware",
+      "imac",
+      "apple",
+      "cupertino",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1998년 8월 15일, 햇살 좋은 쿠퍼티노의 하늘 아래 애플이 반투명 색깔의 아이맥을 출시하며 다시 살아난 애플의 신호탄을 쏘아 올렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

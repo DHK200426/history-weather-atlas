@@ -216,5 +216,141 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1999년 3월 31일, 미국 캘리포니아 로스앤젤레스의 하늘은 ERA5 재분석 최저 7.8°C·최고 15.0°C의 흐림 날씨였다. 그 하늘 아래 '매트릭스 개봉'의 장면이 남았다."
+  },
+  {
+    "id": "kr-chingu-film-2001",
+    "slug": "chingu-film-2001",
+    "mmdd": "03-31",
+    "year": 2001,
+    "solar_year": 2001,
+    "display_date": "2001년 3월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《친구》 개봉 — 800만 관객의 조폭 영화 원조",
+    "one_liner": "2001년 3월 31일, 곽경택 감독의 《친구》 개봉 — 2001년 흥행 판을 바꾼 영화.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 3.6,
+      "temp_min_c": -1.8,
+      "temp_max_c": 10.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2001-03-31&end_date=2001-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2001년 3월 31일, 곽경택 감독의 《친구》가 개봉했다. 800만 관객을 동원한 조폭 영화의 원조로 2001년 한국 영화 흥행 판도를 바꿨다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -1.8°C·최고 10.0°C(일평균 3.6°C)였고, 강수량 0.0mm, 최대 풍속 24.5km/h였습니다.",
+      "significance": "《친구》는 한국 조폭 영화의 대표작이자 2000년대 한국 영화 흥행 신화의 시작이었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 친구 (2001년 영화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%9C%EA%B5%AC_%282001%EB%85%84_%EC%98%81%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "film",
+      "chingu",
+      "seoul",
+      "2001",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2001년 3월 31일, 흐린 서울의 하늘 아래 곽경택 감독의 《친구》가 개봉하며 2001년 흥행 판을 바꿨다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-starcraft-release-1998",
+    "slug": "starcraft-release-1998",
+    "mmdd": "03-31",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 3월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《스타크래프트》 출시 — PC방의 시작",
+    "one_liner": "1998년 3월 31일, 블리자드가 《스타크래프트》를 출시 — 한국 PC방 문화를 만든 전략 게임.",
+    "location": {
+      "name": "미국 캘리포니아주 어바인",
+      "country": "미국",
+      "lat": 33.6846,
+      "lng": -117.8265
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 11.4,
+      "temp_min_c": 7.8,
+      "temp_max_c": 14.7,
+      "precip_mm": 15.1,
+      "wind_kmh_max": 19.5,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=1998-03-31&end_date=1998-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 3월 31일, 블리자드가 《스타크래프트》를 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 어바인 격자는 비(WMO 63)에 최저 7.8°C·최고 14.7°C(일평균 11.4°C)였고, 강수량 15.1mm, 최대 풍속 19.5km/h였습니다.",
+      "significance": "《스타크래프트》는 한국에서 PC방과 e스포츠 문화를 탄생시킨 게임이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — StarCraft (video game) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/StarCraft_%28video_game%29"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "video-games",
+      "starcraft",
+      "blizzard",
+      "korea",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1998년 3월 31일, 15.1mm 비가 내리던 어바인의 하늘 아래 블리자드가 《스타크래프트》를 출시하며 한국 PC방 문화의 시작을 알렸다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

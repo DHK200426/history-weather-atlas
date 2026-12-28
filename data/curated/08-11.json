@@ -140,5 +140,73 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1858년 8월 11일, 비 내리는 베르너 알프스의 하늘 아래에 사람이 에이거 정상에 처음 섰다."
+  },
+  {
+    "id": "kr-seo-hyang-soon-archery-gold-1984",
+    "slug": "seo-hyang-soon-archery-gold-1984",
+    "mmdd": "08-11",
+    "year": 1984,
+    "solar_year": 1984,
+    "display_date": "1984년 8월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "서향순, LA 올림픽 양궁 여자 개인 금메달 — 고교생의 깜짝 금메달",
+    "one_liner": "1984년 8월 11일, 고교 2학년 서향순이 양궁 여자 개인전 정상에 오르며 한국 여자 선수 첫 올림픽 금메달을 따냈다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.2,
+      "temp_min_c": 19.4,
+      "temp_max_c": 32.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.4,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1984-08-11&end_date=1984-08-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1984년 8월 11일, 로스앤젤레스 올림픽 양궁 여자 개인전에서 서향순이 금메달을 차지했다. 17세 고교 2학년의 깜짝 우승은 한국 여자 선수 최초의 올림픽 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 맑음(WMO 0)에 최저 19.4°C·최고 32.3°C(일평균 25.2°C)였고, 강수량 0.0mm, 최대 풍속 16.4km/h였습니다.",
+      "significance": "한국 양궁이 세계 정상에 오르는 문을 연 금메달이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Archery at the 1984 Summer Olympics – Women's individual (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Archery_at_the_1984_Summer_Olympics_%E2%80%93_Women%27s_individual"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "archery",
+      "olympics",
+      "seo-hyang-soon",
+      "los-angeles",
+      "1984"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1984년 8월 11일, 뜨겁게 갠 로스앤젤레스의 하늘 아래 고교 2학년 서향순이 양궁 여자 개인전 정상에 올라 한국 여자 선수 첫 올림픽 금메달을 따냈다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

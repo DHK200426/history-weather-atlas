@@ -276,5 +276,73 @@
     "whyThisDaySky": "1961년 12월 31일, 눈이 내리는 한겨울 서울에서 한국 첫 텔레비전 방송이 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-london-eye-opening-1999",
+    "slug": "london-eye-opening-1999",
+    "mmdd": "12-31",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 12월 31일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "런던 아이 공식 개장 — 밀레니엄의 눈",
+    "one_liner": "1999년 12월 31일, 토니 블레어 총리가 템스강변의 대관람차 런던 아이를 공식 개장했다.",
+    "location": {
+      "name": "영국 런던 아이",
+      "country": "영국",
+      "lat": 51.5033,
+      "lng": -0.1196
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.5,
+      "temp_min_c": 3.7,
+      "temp_max_c": 7.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.3,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5033&longitude=-0.1196&start_date=1999-12-31&end_date=1999-12-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 12월 31일, 토니 블레어 영국 총리가 템스강변의 대관람차 런던 아이를 공식 개장했다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 아이 격자는 흐림(WMO 3)에 최저 3.7°C·최고 7.8°C(일평균 5.5°C)였고, 강수량 0.0mm, 최대 풍속 14.3km/h였습니다.",
+      "significance": "런던 아이는 밀레니엄을 기념해 세워진 런던의 대표 랜드마크가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — London Eye (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/London_Eye"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "landmark",
+      "london-eye",
+      "london",
+      "1999",
+      "millennium"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1999년 12월 31일, 잔뜩 흐린 런던 아이의 하늘 아래 토니 블레어 총리가 템스강변의 대관람차 런던 아이를 공식 개장했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

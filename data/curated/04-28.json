@@ -296,5 +296,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1789년 4월 28일 남태평양 토푸아섬 앞바다는 바람이 약하고 구름이 낀 날이었다. 그 바다 위에서 바운티호 반란이 일어났다."
+  },
+  {
+    "id": "world-itunes-store-2003",
+    "slug": "itunes-store-2003",
+    "mmdd": "04-28",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 4월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "iTunes Store 개장 — 99센트 음악 다운로드",
+    "one_liner": "2003년 4월 28일, 애플이 아이튠즈 뮤직 스토어를 열며 합법적 디지털 음원 시장을 열었다.",
+    "location": {
+      "name": "미국 캘리포니아주 쿠퍼티노",
+      "country": "미국",
+      "lat": 37.323,
+      "lng": -122.0322
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 11.2,
+      "temp_min_c": 7.4,
+      "temp_max_c": 14.9,
+      "precip_mm": 8.3,
+      "wind_kmh_max": 17.8,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3230&longitude=-122.0322&start_date=2003-04-28&end_date=2003-04-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 4월 28일, 애플이 아이튠즈 뮤직 스토어를 열었다. 곡당 99센트의 합법적 음악 다운로드 서비스였다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 쿠퍼티노 격자는 비(WMO 61)에 최저 7.4°C·최고 14.9°C(일평균 11.2°C)였고, 강수량 8.3mm, 최대 풍속 17.8km/h였습니다.",
+      "significance": "아이튠즈 스토어는 디지털 음원 시장의 판도를 바꾼 서비스가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — iTunes Store (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/iTunes_Store"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "music",
+      "itunes-store",
+      "apple",
+      "2003",
+      "digital-music"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2003년 4월 28일, 비가 내리던 쿠퍼티노의 하늘 아래 애플이 아이튠즈 뮤직 스토어를 열며 합법적 디지털 음원 시장을 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

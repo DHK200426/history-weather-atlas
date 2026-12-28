@@ -206,5 +206,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1862년 9월 22일, 미국 워싱턴 D.C. 백악관의 하늘은 20CRv3 재분석 최저 12.2°C·최고 25.1°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '노예해방 예비선언'의 장면이 남았다."
+  },
+  {
+    "id": "world-friends-first-broadcast-1994",
+    "slug": "friends-first-broadcast-1994",
+    "mmdd": "09-22",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 9월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《프렌즈》 첫 방송 — 센트럴 퍼크의 첫 소파",
+    "one_liner": "1994년 9월 22일, NBC에서 《프렌즈》가 첫 방송 — 여섯 친구의 뉴욕 이야기가 시작됐다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 23.4,
+      "temp_min_c": 17.8,
+      "temp_max_c": 30.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.7,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1994-09-22&end_date=1994-09-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 9월 22일, NBC에서 《프렌즈》가 첫 방송을 시작했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 구름 조금(WMO 1)에 최저 17.8°C·최고 30.4°C(일평균 23.4°C)였고, 강수량 0.0mm, 최대 풍속 15.7km/h였습니다.",
+      "significance": "《프렌즈》는 1990년대를 대표하는 미국 시트콤이자 세계적 히트작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Friends (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Friends"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "television",
+      "friends",
+      "nbc",
+      "los-angeles",
+      "1994"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1994년 9월 22일, 볕이 따가운 로스앤젤레스의 하늘 아래 NBC에서 《프렌즈》가 첫 방송하며 여섯 친구의 뉴욕 이야기가 시작됐다.",
+    "time_of_day": "night",
+    "local_time_label": "저녁 8:30 (ET)"
   }
 ]

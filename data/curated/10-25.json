@@ -141,5 +141,77 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1971년 10월 25일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 15.3°C·최고 18.7°C의 비 날씨였다. 그 하늘 아래 '중국의 유엔 복귀'의 장면이 남았다."
+  },
+  {
+    "id": "kr-lotteria-sogong-1979",
+    "slug": "lotteria-sogong-1979",
+    "mmdd": "10-25",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 10월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "롯데리아 소공점 개점 — 한국 첫 패스트푸드 프랜차이즈",
+    "one_liner": "1979년 10월 25일, 롯데백화점 본점 지하 1층에 문을 연 1호점 — 첫날 매출 17만 8,080원.",
+    "location": {
+      "name": "대한민국 서울 소공동",
+      "country": "대한민국",
+      "lat": 37.565,
+      "lng": 126.982
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
+      "temp_min_c": 12.5,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 10.2,
+      "station_distance_km": 2.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5650&longitude=126.9820&start_date=1979-10-25&end_date=1979-10-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 10월 25일, 롯데백화점 본점 지하 1층에 롯데리아 소공점이 문을 열었다. 첫날 매출 17만 8,080원을 기록한 한국 첫 패스트푸드 프랜차이즈였다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 소공동 격자는 이슬비(WMO 51)에 최저 12.5°C·최고 19.0°C(일평균 14.9°C)였고, 강수량 0.3mm, 최대 풍속 10.2km/h였습니다.",
+      "significance": "롯데리아 1호점은 한국 패스트푸드 외식 산업의 출발점이었다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 롯데리아 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84"
+        },
+        {
+          "title": "연합뉴스 (2019-10-25)",
+          "url": "https://www.yna.co.kr/view/AKR20191025042400030"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "fast-food",
+      "lotteria",
+      "seoul",
+      "1979",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1979년 10월 25일, 가랑비가 내리던 서울 소공동의 하늘 아래 롯데백화점 본점 지하 1층에 문을 연 롯데리아 소공점이 한국 첫 패스트푸드 프랜차이즈가 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

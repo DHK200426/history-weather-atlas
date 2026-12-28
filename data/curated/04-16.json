@@ -352,5 +352,73 @@
     "whyThisDaySky": "1988년 4월 16일, 구름 조금 낀 도쿄의 봄날 버스 정류장에 토토로가 처음 모습을 보였다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-lingling-hsinghsing-arrive-1972",
+    "slug": "lingling-hsinghsing-arrive-1972",
+    "mmdd": "04-16",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 4월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "판다 링링·싱싱, 미국 도착 — 판다 외교의 시작",
+    "one_liner": "1972년 4월 16일, 중국이 선물한 자이언트 판다 링링과 싱싱이 워싱턴 국립동물원에 도착했다.",
+    "location": {
+      "name": "미국 워싱턴 D.C. 국립동물원",
+      "country": "미국",
+      "lat": 38.9296,
+      "lng": -77.0497
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 15.7,
+      "temp_min_c": 14.0,
+      "temp_max_c": 19.0,
+      "precip_mm": 5.4,
+      "wind_kmh_max": 21.5,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9296&longitude=-77.0497&start_date=1972-04-16&end_date=1972-04-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 4월 16일, 중국이 선물한 자이언트 판다 링링과 싱싱이 워싱턴 D.C. 국립동물원에 도착했다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 국립동물원 격자는 비(WMO 61)에 최저 14.0°C·최고 19.0°C(일평균 15.7°C)였고, 강수량 5.4mm, 최대 풍속 21.5km/h였습니다.",
+      "significance": "링링과 싱싱의 도착은 미국과 중국의 ‘판다 외교’를 상징하는 순간이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ling-Ling and Hsing-Hsing (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ling-Ling_and_Hsing-Hsing"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "animals",
+      "panda",
+      "washington-dc",
+      "1972",
+      "china"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1972년 4월 16일, 비가 내리던 미국의 하늘 아래 중국이 선물한 자이언트 판다 링링과 싱싱이 워싱턴 국립동물원에 도착했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

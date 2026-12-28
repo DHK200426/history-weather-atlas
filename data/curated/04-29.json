@@ -210,5 +210,73 @@
     "whyThisDaySky": "1978년 4월 29일, 8.8mm의 봄비가 내리는 부산 기장 바닷가에서 고리 1호기가 상업운전에 들어갔다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-wwf-founded-1961",
+    "slug": "wwf-founded-1961",
+    "mmdd": "04-29",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 4월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "WWF 창립 — 판다가 지구의 얼굴이 되다",
+    "one_liner": "1961년 4월 29일, 세계자연보전기금(WWF)이 창립 — 판다 로고가 환경 보호의 상징이 됐다.",
+    "location": {
+      "name": "스위스 모르주",
+      "country": "스위스",
+      "lat": 46.4994,
+      "lng": 6.4986
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 11.1,
+      "temp_min_c": 9.0,
+      "temp_max_c": 12.7,
+      "precip_mm": 10.9,
+      "wind_kmh_max": 6.1,
+      "station_distance_km": 8.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.4994&longitude=6.4986&start_date=1961-04-29&end_date=1961-04-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 4월 29일, 스위스 모르주에서 세계자연보전기금(WWF)이 창립됐다.",
+      "weather_context": "ERA5 재분석에서 이날 스위스 모르주 격자는 비(WMO 61)에 최저 9.0°C·최고 12.7°C(일평균 11.1°C)였고, 강수량 10.9mm, 최대 풍속 6.1km/h였습니다.",
+      "significance": "WWF는 판다 로고와 함께 세계 최대 환경 보호 단체가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — World Wide Fund for Nature (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/World_Wide_Fund_for_Nature"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "nature",
+      "wwf",
+      "morges",
+      "1961",
+      "conservation"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1961년 4월 29일, 비가 내리던 모르주의 하늘 아래 세계자연보전기금(WWF)이 창립되며 판다 로고가 환경 보호의 상징이 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

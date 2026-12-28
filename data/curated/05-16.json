@@ -283,5 +283,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1966년 5월 16일, 중국 베이징의 하늘은 ERA5 재분석 최저 14.3°C·최고 33.5°C의 흐림 날씨였다. 그 하늘 아래 '문화대혁명 시작'의 장면이 남았다."
+  },
+  {
+    "id": "kr-han-kang-booker-international-2016",
+    "slug": "han-kang-booker-international-2016",
+    "mmdd": "05-16",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 5월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한강 《채식주의자》, 맨부커 국제상 수상",
+    "one_liner": "2016년 5월 16일, 한강이 《채식주의자》로 맨부커 국제상을 받았다 — 한국 작가 최초다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.8,
+      "temp_min_c": 7.4,
+      "temp_max_c": 16.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=2016-05-16&end_date=2016-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 5월 16일, 런던에서 열린 맨부커 국제상 시상식에서 한강이 《채식주의자》로 수상했다. 한국 작가 최초의 맨부커 국제상이었다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 흐림(WMO 3)에 최저 7.4°C·최고 16.1°C(일평균 11.8°C)였고, 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
+      "significance": "한강은 맨부커 국제상 수상으로 한국 문학의 세계적 위상을 높였다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 채식주의자 (소설) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B1%84%EC%8B%9D%EC%A3%BC%EC%9D%98%EC%9E%90_%28%EC%86%8C%EC%84%A4%29"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "book",
+      "han-kang",
+      "booker",
+      "london",
+      "2016"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 5월 16일, 흐린 런던의 하늘 아래 한강이 《채식주의자》로 맨부커 국제상을 받으며 한국 작가 최초의 수상자가 됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

@@ -284,5 +284,141 @@
     "whyThisDaySky": "1997년 6월 26일, 13.0mm의 비가 내리는 런던에서 9와 4분의 3번 승강장의 문이 열렸다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-spice-girls-wannabe-1996",
+    "slug": "spice-girls-wannabe-1996",
+    "mmdd": "06-26",
+    "year": 1996,
+    "solar_year": 1996,
+    "display_date": "1996년 6월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스파이스 걸스 《Wannabe》 영국 발매 — ‘Girl Power’",
+    "one_liner": "1996년 6월 26일, 스파이스 걸스가 《Wannabe》를 발매 — 1990년대 걸그룹 열풍의 시작.",
+    "location": {
+      "name": "영국 런던 (스파이스 걸스 《Wannabe》 영국 발매)",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.8,
+      "temp_min_c": 11.9,
+      "temp_max_c": 23.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.8,
+      "station_distance_km": 2.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1996-06-26&end_date=1996-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1996년 6월 26일, 스파이스 걸스가 《Wannabe》를 영국에서 발매했다.",
+      "weather_context": "ERA5 재분석에서 이날 영국 런던 (스파이스 걸스 《Wannabe》 영국 발매) 격자는 흐림(WMO 3)에 최저 11.9°C·최고 23.4°C(일평균 18.8°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다.",
+      "significance": "《Wannabe》는 1990년대 걸그룹 열풍과 ‘Girl Power’ 신드롬의 시작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wannabe (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wannabe"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "spice-girls",
+      "wannabe",
+      "london",
+      "1996"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1996년 6월 26일, 구름 잔뜩 낀 런던의 하늘 아래 스파이스 걸스가 《Wannabe》를 발매하며 ‘Girl Power’ 열풍을 일으켰다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-first-barcode-scan-1974",
+    "slug": "first-barcode-scan-1974",
+    "mmdd": "06-26",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 6월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국 매장 첫 바코드 스캔 — 껌 한 갑",
+    "one_liner": "1974년 6월 26일, 오하이오주 트로이의 마시 슈퍼마켓에서 껌 한 갑이 첫 UPC 바코드 스캔 대상이 됐다.",
+    "location": {
+      "name": "미국 오하이오주 트로이",
+      "country": "미국",
+      "lat": 40.0395,
+      "lng": -84.2033
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.6,
+      "temp_min_c": 12.1,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.9,
+      "wind_kmh_max": 13.4,
+      "station_distance_km": 0.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.0395&longitude=-84.2033&start_date=1974-06-26&end_date=1974-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 6월 26일, 오하이오주 트로이의 마시 슈퍼마켓에서 껌 한 갑이 첫 UPC 바코드 스캔 대상이 됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 트로이 격자는 이슬비(WMO 51)에 최저 12.1°C·최고 20.5°C(일평균 16.6°C)였고, 강수량 0.9mm, 최대 풍속 13.4km/h였습니다.",
+      "significance": "미국 첫 바코드 스캔은 유통업의 디지털 혁명 시작을 알렸다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Barcode (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Barcode"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "technology",
+      "barcode",
+      "troy",
+      "1974",
+      "upc"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1974년 6월 26일, 가랑비가 내리던 오하이오주의 하늘 아래 오하이오주 트로이의 마시 슈퍼마켓에서 껌 한 갑이 첫 UPC 바코드 스캔 대상이 됐다.",
+    "time_of_day": "morning",
+    "local_time_label": "오전 8:09"
   }
 ]

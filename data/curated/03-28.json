@@ -141,5 +141,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1979년 3월 28일, 미국 펜실베이니아 미들타운 스리마일섬의 하늘은 ERA5 재분석 최저 -3.3°C·최고 9.8°C의 흐림 날씨였다. 그 하늘 아래 '스리마일 섬 원자력 사고'의 장면이 남았다."
+  },
+  {
+    "id": "kr-kim-yu-na-worlds-2009",
+    "slug": "kim-yu-na-worlds-2009",
+    "mmdd": "03-28",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 3월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김연아, 세계피겨선수권 여자 싱글 우승 — 207.71점 세계신기록",
+    "one_liner": "2009년 3월 28일, LA 세계선수권에서 쇼트·프리 합계 207.71점 세계신기록으로 첫 세계선수권 금메달을 목에 걸었다.",
+    "location": {
+      "name": "미국 로스앤젤레스 스테이플스 센터",
+      "country": "미국",
+      "lat": 34.043,
+      "lng": -118.2673
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 16.6,
+      "temp_min_c": 7.2,
+      "temp_max_c": 25.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.6,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0430&longitude=-118.2673&start_date=2009-03-28&end_date=2009-03-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 3월 28일, 로스앤젤레스 세계피겨선수권대회 여자 싱글에서 김연아가 쇼트·프리 합계 207.71점의 세계신기록으로 우승했다. 김연아의 첫 세계선수권 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 스테이플스 센터 격자는 흐림(WMO 3)에 최저 7.2°C·최고 25.1°C(일평균 16.6°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다.",
+      "significance": "김연아가 2010 밴쿠버 올림픽 금메달로 이어지는 여자 피겨의 정점을 예고한 우승이었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2009 World Figure Skating Championships (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2009_World_Figure_Skating_Championships"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "figure-skating",
+      "kim-yuna",
+      "los-angeles",
+      "2009",
+      "world-championships"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2009년 3월 28일, 구름 잔뜩 낀 로스앤젤레스 스테이플스 센터의 하늘 아래 김연아가 LA 세계피겨선수권 여자 싱글에서 207.71점 세계신기록으로 첫 세계선수권 금메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

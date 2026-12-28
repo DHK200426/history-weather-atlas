@@ -208,5 +208,213 @@
     "whyThisDaySky": "2012년 7월 15일, 78mm의 폭우가 쏟아진 서울 강남에서 강남스타일 뮤직비디오가 공개됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "kr-daangn-market-launch-2015",
+    "slug": "daangn-market-launch-2015",
+    "mmdd": "07-15",
+    "year": 2015,
+    "solar_year": 2015,
+    "display_date": "2015년 7월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "당근마켓 서비스 시작 — 판교장터의 첫날",
+    "one_liner": "2015년 7월 15일, 판교 IT 종사자들의 중고거래 앱 ‘판교장터’로 출발 — 훗날 ‘당근’이 된 지역 커뮤니티의 시작.",
+    "location": {
+      "name": "대한민국 성남 판교",
+      "country": "대한민국",
+      "lat": 37.3947,
+      "lng": 127.1112
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 25.7,
+      "temp_min_c": 21.2,
+      "temp_max_c": 31.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.2,
+      "station_distance_km": 4.5,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3947&longitude=127.1112&start_date=2015-07-15&end_date=2015-07-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2015년 7월 15일, 판교 IT 종사자들의 중고거래 앱 ‘판교장터’가 서비스를 시작했다. 훗날 ‘당근마켓’으로 이름을 바꾼 지역 커뮤니티 서비스의 출발이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 성남 판교 격자는 흐림(WMO 3)에 최저 21.2°C·최고 31.3°C(일평균 25.7°C)였고, 강수량 0.0mm, 최대 풍속 17.2km/h였습니다.",
+      "significance": "당근마켓은 동네 기반 중고거래 문화를 정착시킨 대표 서비스로 성장했다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 당근마켓 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93"
+        },
+        {
+          "title": "연합뉴스 (2020-07-15)",
+          "url": "https://www.yna.co.kr/view/AKR20200714153100017"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "secondhand",
+      "daangn",
+      "seongnam",
+      "2015",
+      "korea"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2015년 7월 15일, 후텁지근하게 흐린 성남 판교의 하늘 아래 판교 IT 종사자들의 중고거래 앱 ‘판교장터’가 서비스를 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-die-hard-release-1988",
+    "slug": "die-hard-release-1988",
+    "mmdd": "07-15",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 7월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《다이 하드》 개봉 — 나카토미 플라자의 크리스마스",
+    "one_liner": "1988년 7월 15일, 브루스 윌리스의 《다이 하드》 개봉 — 크리스마스 이브 고층 빌딩의 액션.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 23.9,
+      "temp_min_c": 18.0,
+      "temp_max_c": 30.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.7,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1988-07-15&end_date=1988-07-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1988년 7월 15일, 브루스 윌리스 주연의 《다이 하드》가 미국에서 개봉했다. 크리스마스 이브 고층 빌딩에서 벌어지는 액션으로 새로운 액션 영웅의 시대를 열었다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 구름 조금(WMO 2)에 최저 18.0°C·최고 30.5°C(일평균 23.9°C)였고, 강수량 0.0mm, 최대 풍속 12.7km/h였습니다.",
+      "significance": "《다이 하드》는 현대 액션 영화의 문법을 바꾼 작품으로 꼽힌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Die Hard (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Die_Hard"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "film",
+      "die-hard",
+      "bruce-willis",
+      "los-angeles",
+      "1988"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1988년 7월 15일, 볕이 따가운 로스앤젤레스의 하늘 아래 브루스 윌리스의 《다이 하드》가 개봉하며 크리스마스 이브 고층 빌딩의 액션을 선보였다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-famicom-release-1983",
+    "slug": "famicom-release-1983",
+    "mmdd": "07-15",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 7월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "패미컴 발매 — 가정에 들어온 ‘패밀리 컴퓨터’",
+    "one_liner": "1983년 7월 15일, 닌텐도가 일본에서 패미컴을 발매 — 가정용 게임기의 시대를 열었다.",
+    "location": {
+      "name": "일본 교토",
+      "country": "일본",
+      "lat": 35.0116,
+      "lng": 135.7681
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 23.5,
+      "temp_min_c": 19.9,
+      "temp_max_c": 27.5,
+      "precip_mm": 47.2,
+      "wind_kmh_max": 18.3,
+      "station_distance_km": 4.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=1983-07-15&end_date=1983-07-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 7월 15일, 닌텐도가 일본에서 패미컴(패밀리 컴퓨터)을 발매했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 교토 격자는 폭우(WMO 65)에 최저 19.9°C·최고 27.5°C(일평균 23.5°C)였고, 강수량 47.2mm, 최대 풍속 18.3km/h였습니다.",
+      "significance": "패미컴은 가정용 게임기 시장을 키운 닌텐도의 대표 콘솔이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nintendo Entertainment System (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "video-games",
+      "famicom",
+      "nintendo",
+      "kyoto",
+      "1983"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1983년 7월 15일, 47.2mm 폭우가 쏟아지던 교토의 하늘 아래 닌텐도가 일본에서 패미컴을 발매하며 가정용 게임기의 시대를 열었다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

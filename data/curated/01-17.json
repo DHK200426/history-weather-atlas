@@ -266,5 +266,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1995년 1월 17일, 일본 효고현 고베의 하늘은 ERA5 재분석 최저 -0.0°C·최고 6.4°C의 흐림 날씨였다. 그 하늘 아래 '한신·아와지 대지진'의 장면이 남았다."
+  },
+  {
+    "id": "kr-misaeng-webtoon-start-2012",
+    "slug": "misaeng-webtoon-start-2012",
+    "mmdd": "01-17",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 1월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《미생》 웹툰 연재 시작 — 윤태호",
+    "one_liner": "2012년 1월 17일, 다음 만화속세상에서 윤태호의 《미생》이 연재를 시작했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 1.0,
+      "temp_min_c": -2.4,
+      "temp_max_c": 6.6,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 11.0,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2012-01-17&end_date=2012-01-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 1월 17일, 윤태호 작가의 《미생》이 다음 만화속세상에서 연재를 시작했다. 직장인의 성장을 그린 웹툰이었다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 51)에 최저 -2.4°C·최고 6.6°C(일평균 1.0°C)였고, 강수량 0.1mm, 최대 풍속 11.0km/h였습니다.",
+      "significance": "《미생》은 웹툰을 넘어 드라마로 확장되며 한국 웹툰의 대표작이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 미생 (만화) (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EC%83%9D_%28%EB%A7%8C%ED%99%94%29"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "webtoon",
+      "misaeng",
+      "yoon-tae-ho",
+      "seoul",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2012년 1월 17일, 이슬비가 흩날리던 서울의 하늘 아래 다음 만화속세상에서 윤태호의 《미생》이 연재를 시작했다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

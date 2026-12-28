@@ -285,5 +285,73 @@
     "whyThisDaySky": "1955년 4월 15일, 흐린 데스플레인스의 봄날 첫 맥도날드 가맹점에 불이 켜졌다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-tokyo-disneyland-opening-1983",
+    "slug": "tokyo-disneyland-opening-1983",
+    "mmdd": "04-15",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 4월 15일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "도쿄 디즈니랜드 개장 — 아시아 첫 디즈니",
+    "one_liner": "1983년 4월 15일, 지바현 우라야스에 도쿄 디즈니랜드가 문을 열었다 — 미국 밖 첫 디즈니 공원.",
+    "location": {
+      "name": "일본 우라야스 도쿄 디즈니랜드",
+      "country": "일본",
+      "lat": 35.6329,
+      "lng": 139.8804
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 15.8,
+      "temp_min_c": 12.8,
+      "temp_max_c": 17.9,
+      "precip_mm": 14.9,
+      "wind_kmh_max": 29.9,
+      "station_distance_km": 6.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6329&longitude=139.8804&start_date=1983-04-15&end_date=1983-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 4월 15일, 지바현 우라야스에 도쿄 디즈니랜드가 개장했다. 미국 밖에서 열린 첫 디즈니 공원이었다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 우라야스 도쿄 디즈니랜드 격자는 비(WMO 61)에 최저 12.8°C·최고 17.9°C(일평균 15.8°C)였고, 강수량 14.9mm, 최대 풍속 29.9km/h였습니다.",
+      "significance": "도쿄 디즈니랜드는 일본 테마파크 문화의 중심이자 아시아 디즈니의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tokyo Disneyland (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tokyo_Disneyland"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "theme-park",
+      "tokyo-disneyland",
+      "urayasu",
+      "1983",
+      "disney"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1983년 4월 15일, 비가 내리던 지바현의 하늘 아래 지바현 우라야스에 도쿄 디즈니랜드가 문을 열며 미국 밖 첫 디즈니 공원이 생겼다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

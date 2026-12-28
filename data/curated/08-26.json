@@ -206,5 +206,73 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1920년 8월 26일, 미국 워싱턴 D.C.의 하늘은 20CRv3 재분석 최저 13.6°C·최고 24.9°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '여성참정권 수정헌법 인증'의 장면이 남았다."
+  },
+  {
+    "id": "world-your-name-release-2016",
+    "slug": "your-name-release-2016",
+    "mmdd": "08-26",
+    "year": 2016,
+    "solar_year": 2016,
+    "display_date": "2016년 8월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《너의 이름은》 일본 개봉 — 유성우의 기억",
+    "one_liner": "2016년 8월 26일, 신카이 마코토의 《너의 이름은》이 일본에서 개봉 — 2016년 여름의 애니메이션.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 26.5,
+      "temp_min_c": 23.2,
+      "temp_max_c": 30.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.7,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2016-08-26&end_date=2016-08-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2016년 8월 26일, 신카이 마코토 감독의 《너의 이름은》이 일본에서 개봉했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 격자는 구름 조금(WMO 2)에 최저 23.2°C·최고 30.2°C(일평균 26.5°C)였고, 강수량 0.0mm, 최대 풍속 18.7km/h였습니다.",
+      "significance": "《너의 이름은》은 신카이 마코토를 세계적 감독으로 만든 2016년 최고 화제작이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Your Name (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Your_Name"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "film",
+      "your-name",
+      "shinkai",
+      "tokyo",
+      "2016"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2016년 8월 26일, 볕이 따가운 도쿄의 하늘 아래 신카이 마코토의 《너의 이름은》이 일본에서 개봉하며 2016년 여름의 애니메이션 열풍을 일으켰다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

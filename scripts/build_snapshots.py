@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import difflib
 import json
 import math
 import re
@@ -265,7 +266,7 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
     seen_ids: set[str] = set()
     seen_slugs: set[tuple[str, str]] = set()
     seen_triples: set[tuple[int, str, str]] = set()
-    kept_by_day_year: dict[tuple[str, int], list[tuple[str, float, float, set[str]]]] = defaultdict(list)
+    kept_by_day_year: dict[tuple[str, int], list[tuple[str, float, float, set[str], str]]] = defaultdict(list)
     dup_dropped = 0
 
     for idx, ev in enumerate(events):
@@ -297,15 +298,20 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
             dup_dropped += 1
             continue
 
-        # Semantic duplicate check: same (mmdd, solar_year) + overlapping source URL or within 50km
+        # Semantic duplicate check: same (mmdd, solar_year) + overlapping source URL,
+        # or within 50km with a similar title (distinct events at one venue/date are kept).
         loc = ev.get("location", {})
         lat = float(loc.get("lat", 0.0))
         lng = float(loc.get("lng", 0.0))
         src_urls = _norm_source_urls(ev)
         day_year_key = (ev["mmdd"], int(ev["solar_year"]))
+        title = str(ev.get("title") or "")
         semantic_dup_of: str | None = None
-        for prev_id, prev_lat, prev_lng, prev_urls in kept_by_day_year[day_year_key]:
-            if (src_urls and prev_urls and (src_urls & prev_urls)) or _haversine_km(lat, lng, prev_lat, prev_lng) <= 50.0:
+        for prev_id, prev_lat, prev_lng, prev_urls, prev_title in kept_by_day_year[day_year_key]:
+            url_overlap = bool(src_urls and prev_urls and (src_urls & prev_urls))
+            near = _haversine_km(lat, lng, prev_lat, prev_lng) <= 50.0
+            title_similar = difflib.SequenceMatcher(None, title, prev_title).ratio() >= 0.6
+            if url_overlap or (near and title_similar):
                 semantic_dup_of = prev_id
                 break
         if semantic_dup_of is not None:
@@ -316,7 +322,7 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
         seen_ids.add(eid)
         seen_slugs.add(slug_key)
         seen_triples.add(triple_key)
-        kept_by_day_year[day_year_key].append((eid, lat, lng, src_urls))
+        kept_by_day_year[day_year_key].append((eid, lat, lng, src_urls, title))
 
         ev_copy = json.loads(json.dumps(ev, ensure_ascii=False))
         # 공개 스냅샷의 카드 에셋 경로는 항상 null — 공유 미리보기(og:image)는 /og-default.png 단일 폴백을 쓴다.

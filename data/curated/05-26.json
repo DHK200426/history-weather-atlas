@@ -284,5 +284,77 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1967년 5월 26일, 영국 런던 EMI 애비로드 스튜디오의 하늘은 ERA5 재분석 최저 7.0°C·최고 15.4°C의 비 날씨였다. 그 하늘 아래 'Sgt. Pepper 발매'의 장면이 남았다."
+  },
+  {
+    "id": "kr-chihwaseon-cannes-director-2002",
+    "slug": "chihwaseon-cannes-director-2002",
+    "mmdd": "05-26",
+    "year": 2002,
+    "solar_year": 2002,
+    "display_date": "2002년 5월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "《취화선》 칸 영화제 감독상 — 임권택",
+    "one_liner": "2002년 5월 26일, 임권택 감독이 《취화선》으로 칸 영화제 최우수 감독상을 수상했다.",
+    "location": {
+      "name": "프랑스 칸",
+      "country": "프랑스",
+      "lat": 43.5528,
+      "lng": 7.0174
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 18.7,
+      "temp_min_c": 13.0,
+      "temp_max_c": 23.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.1,
+      "station_distance_km": 7.9,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.5528&longitude=7.0174&start_date=2002-05-26&end_date=2002-05-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2002년 5월 26일, 제55회 칸 영화제에서 임권택 감독이 《취화선》으로 최우수 감독상을 수상했다.",
+      "weather_context": "ERA5 재분석에서 이날 프랑스 칸 격자는 구름 조금(WMO 1)에 최저 13.0°C·최고 23.7°C(일평균 18.7°C)였고, 강수량 0.0mm, 최대 풍속 24.1km/h였습니다.",
+      "significance": "임권택 감독은 《취화선》으로 칸 영화제 감독상을 받으며 한국 영화의 위상을 높였다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Chihwaseon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Chihwaseon"
+        },
+        {
+          "title": "연합뉴스 (2002-05-27)",
+          "url": "https://www.yna.co.kr/view/AKR20020527002900009"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "film",
+      "cannes",
+      "im-kwon-taek",
+      "chihwaseon",
+      "2002"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2002년 5월 26일, 조각구름 떠다니던 칸의 하늘 아래 임권택 감독이 《취화선》으로 칸 영화제 최우수 감독상을 받았다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]

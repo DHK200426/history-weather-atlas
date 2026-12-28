@@ -212,73 +212,6 @@
     "whyThisDaySky": "1609년 8월 25일, 베네치아 광장의 하늘 아래에서 갈릴레오가 망원경을 처음 공개했다."
   },
   {
-    "id": "world-voyager-2-neptune-1989",
-    "slug": "voyager-2-neptune-1989",
-    "mmdd": "08-25",
-    "year": 1989,
-    "solar_year": 1989,
-    "display_date": "1989년 8월 25일",
-    "calendar_type": "gregorian",
-    "calendar_note": null,
-    "era": "world-modern",
-    "region": "world",
-    "scope": "global",
-    "title": "보이저 2호 해왕성 통과",
-    "one_liner": "1989년 8월 25일, 인류의 탐사선이 처음이자 마지막으로 해왕성을 근접 관측했다.",
-    "location": {
-      "name": "미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)",
-      "country": "미국",
-      "lat": 34.201,
-      "lng": -118.172
-    },
-    "weather": {
-      "grade": "A",
-      "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 19.8,
-      "temp_min_c": 14.4,
-      "temp_max_c": 26.4,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 12.8,
-      "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
-      "raw_text": null,
-      "hanja_seal": null,
-      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2010&longitude=-118.1720&start_date=1989-08-25&end_date=1989-08-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
-    },
-    "editorial": {
-      "summary": "1989년 8월 25일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)에서 '보이저 2호 해왕성 통과'의 장면이 펼쳐졌습니다. 인류의 탐사선이 처음이자 마지막으로 해왕성을 근접 관측했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제) 격자는 구름 조금(WMO 2)에 최저 14.4°C·최고 26.4°C(일평균 19.8°C)였고, 강수량 0.0mm, 최대 풍속 12.8km/h였습니다.",
-      "significance": "인류의 탐사선이 처음이자 마지막으로 해왕성을 근접 관측했다.",
-      "sources": [
-        {
-          "title": "Wikipedia — 보이저 2호 (CC BY-SA 4.0)",
-          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%9D%B4%EC%A0%80_2%ED%98%B8"
-        }
-      ]
-    },
-    "card_tone": "cloud-mild",
-    "tags": [
-      "world",
-      "partly-cloudy",
-      "1989",
-      "voyager",
-      "2",
-      "neptune"
-    ],
-    "assets": {
-      "card_slide1": null,
-      "card_slide2": null
-    },
-    "sensitive": false,
-    "verified_date": "2026-12-27",
-    "archivalPhoto": null,
-    "whyThisDaySky": "1989년 8월 25일, 미국 캘리포니아 패서디나 NASA 제트추진연구소 (관제)의 하늘은 ERA5 재분석 최저 14.4°C·최고 26.4°C의 구름 조금 날씨였다. 그 하늘 아래 '보이저 2호 해왕성 통과'의 장면이 남았다."
-  },
-  {
     "id": "world-wizard-of-oz-1939",
     "slug": "wizard-of-oz-1939",
     "mmdd": "08-25",
@@ -343,6 +276,142 @@
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
     "whyThisDaySky": "1939년 8월 25일, 최고 36.2도까지 오른 늦여름 로스앤젤레스에서 노란 벽돌길이 열렸다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "kr-mmca-gwacheon-opening-1986",
+    "slug": "mmca-gwacheon-opening-1986",
+    "mmdd": "08-25",
+    "year": 1986,
+    "solar_year": 1986,
+    "display_date": "1986년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "국립현대미술관 과천관 개관 — 백남준 《다다익선》 공개",
+    "one_liner": "1986년 8월 25일, 과천 청계산 자리에 문을 연 과천관 — 백남준의 《다다익선》이 공개됐다.",
+    "location": {
+      "name": "대한민국 과천 국립현대미술관",
+      "country": "대한민국",
+      "lat": 37.429,
+      "lng": 126.999
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.6,
+      "temp_min_c": 20.2,
+      "temp_max_c": 29.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.8,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4290&longitude=126.9990&start_date=1986-08-25&end_date=1986-08-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1986년 8월 25일, 경기도 과천 청계산 자리에 국립현대미술관 과천관이 개관했다. 개관과 함께 백남준의 대형 비디오아트 《다다익선》이 공개됐다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 과천 국립현대미술관 격자는 흐림(WMO 3)에 최저 20.2°C·최고 29.3°C(일평균 24.6°C)였고, 강수량 0.0mm, 최대 풍속 8.8km/h였습니다.",
+      "significance": "과천관과 《다다익선》은 한국 현대미술의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "한국어 위키백과 — 국립현대미술관 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "museum",
+      "mmca",
+      "gwacheon",
+      "1986",
+      "art"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1986년 8월 25일, 흐린 경기도의 하늘 아래 과천 청계산 자리에 문을 연 과천관에서 백남준의 《다다익선》이 공개됐다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-chicken-ramen-1958",
+    "slug": "chicken-ramen-1958",
+    "mmdd": "08-25",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 8월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "치킨라면 출시 — 세계 첫 인스턴트 라면",
+    "one_liner": "1958년 8월 25일, 닛신의 안도 모모후쿠가 세계 첫 인스턴트 라면 ‘치킨라면’을 출시했다.",
+    "location": {
+      "name": "일본 오사카부 이케다",
+      "country": "일본",
+      "lat": 34.8214,
+      "lng": 135.4286
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "heavy-rain",
+      "label": "폭우",
+      "wmo_code": 65,
+      "temp_c": 25.3,
+      "temp_min_c": 24.8,
+      "temp_max_c": 26.0,
+      "precip_mm": 71.2,
+      "wind_kmh_max": 41.6,
+      "station_distance_km": 7.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.0km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8214&longitude=135.4286&start_date=1958-08-25&end_date=1958-08-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 8월 25일, 닛신의 안도 모모후쿠가 세계 첫 인스턴트 라면 ‘치킨라면’을 출시했다.",
+      "weather_context": "ERA5 재분석에서 이날 일본 오사카부 이케다 격자는 폭우(WMO 65)에 최저 24.8°C·최고 26.0°C(일평균 25.3°C)였고, 강수량 71.2mm, 최대 풍속 41.6km/h였습니다.",
+      "significance": "치킨라면은 세계 인스턴트 라면 산업의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Nissin Chikin Ramen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nissin_Chikin_Ramen"
+        }
+      ]
+    },
+    "card_tone": "downpour",
+    "tags": [
+      "food",
+      "chicken-ramen",
+      "nissin",
+      "ikeda",
+      "1958"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1958년 8월 25일, 71.2mm 폭우가 쏟아지던 이케다의 하늘 아래 닛신의 안도 모모후쿠가 세계 첫 인스턴트 라면 ‘치킨라면’을 출시했다.",
     "time_of_day": null,
     "local_time_label": null
   }

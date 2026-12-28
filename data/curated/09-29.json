@@ -150,5 +150,141 @@
       "verified": true
     },
     "whyThisDaySky": "1984년 9월 29일, 잠실의 하늘 아래로 88 서울올림픽의 무대가 문을 열었다."
+  },
+  {
+    "id": "kr-hangzhou-esports-lol-2023",
+    "slug": "hangzhou-esports-lol-2023",
+    "mmdd": "09-29",
+    "year": 2023,
+    "solar_year": 2023,
+    "display_date": "2023년 9월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "항저우 아시안게임 e스포츠 LoL 금메달",
+    "one_liner": "2023년 9월 29일, 중화 타이베이를 2-0으로 꺾고 e스포츠 공식 종목 첫 아시안게임 금메달을 따냈다.",
+    "location": {
+      "name": "중국 항저우",
+      "country": "중국",
+      "lat": 30.2741,
+      "lng": 120.1551
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 26.3,
+      "temp_min_c": 22.7,
+      "temp_max_c": 31.0,
+      "precip_mm": 3.4,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.2741&longitude=120.1551&start_date=2023-09-29&end_date=2023-09-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2023년 9월 29일, 항저우 아시안게임 e스포츠 리그 오브 레전드 결승에서 한국이 중화 타이베이를 2-0으로 꺾었다. e스포츠가 공식 종목으로 열린 첫 아시안게임에서 나온 금메달이었다.",
+      "weather_context": "ERA5 재분석에서 이날 중국 항저우 격자는 이슬비(WMO 55)에 최저 22.7°C·최고 31.0°C(일평균 26.3°C)였고, 강수량 3.4mm, 최대 풍속 9.7km/h였습니다.",
+      "significance": "e스포츠가 아시안게임 정식 종목이 된 첫 대회에서 한국이 금메달을 차지했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Esports at the 2022 Asian Games – League of Legends (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Esports_at_the_2022_Asian_Games_%E2%80%93_League_of_Legends"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "asian-games",
+      "esports",
+      "league-of-legends",
+      "hangzhou",
+      "2023"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "2023년 9월 29일, 3.4mm 이슬비가 내리던 중국의 하늘 아래 항저우 아시안게임 e스포츠 리그 오브 레전드 결승에서 한국이 중화 타이베이를 2-0으로 꺾고 금메달을 땄다.",
+    "time_of_day": null,
+    "local_time_label": null
+  },
+  {
+    "id": "world-britney-baby-one-more-time-1998",
+    "slug": "britney-baby-one-more-time-1998",
+    "mmdd": "09-29",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 9월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "브리트니 스피어스 《...Baby One More Time》 싱글 발매",
+    "one_liner": "1998년 9월 29일, 브리트니 스피어스의 데뷔 싱글 《...Baby One More Time》이 발매됐다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 16.2,
+      "temp_min_c": 10.9,
+      "temp_max_c": 20.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.2,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1998-09-29&end_date=1998-09-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 9월 29일, 브리트니 스피어스의 데뷔 싱글 《...Baby One More Time》이 발매됐다.",
+      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 구름 조금(WMO 1)에 최저 10.9°C·최고 20.6°C(일평균 16.2°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다.",
+      "significance": "이 싱글은 브리트니를 1990년대 말 팝의 아이콘으로 만든 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — ...Baby One More Time (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/...Baby_One_More_Time"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "music",
+      "britney-spears",
+      "new-york",
+      "1998",
+      "pop"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1998년 9월 29일, 구름 사이 햇살이 비친 뉴욕의 하늘 아래 브리트니 스피어스의 데뷔 싱글 《...Baby One More Time》이 발매됐다.",
+    "time_of_day": null,
+    "local_time_label": null
   }
 ]
