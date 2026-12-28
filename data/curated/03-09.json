@@ -78,8 +78,8 @@
     "era": "world-modern",
     "region": "world",
     "scope": "global",
-    "title": "1997년 일식 속의 핼리 혜성",
-    "one_liner": "1997년 3월 9일, 몽골과 시베리아에서 개기일식이 일어난 가운데 핼리 혜성이 낮 하늘에 모습을 드러냈습니다.",
+    "title": "1997년 일식 속의 헤일-밥 혜성",
+    "one_liner": "1997년 3월 9일, 몽골과 시베리아에서 개기일식이 일어난 가운데 헤일-밥 혜성이 낮 하늘에 모습을 드러냈습니다.",
     "location": {
       "name": "몽골 울란바토르",
       "country": "몽골",
@@ -105,8 +105,8 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.8900&longitude=106.9100&start_date=1997-03-09&end_date=1997-03-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1997년 3월 9일, 몽골과 중국 북부, 동시베리아에서 개기일식이 일어났다. 낮이 어두워진 하늘에서 핼리 혜성이 태양 곁을 지나며 함께 보이는 진기한 장면이 관측됐다.",
-      "weather_context": "ERA5 재분석에서 이날 몽골 울란바토르 격자는 눈(WMO 71)에 최저 -10.2°C·최고 1.4°C(일평균 -4.6°C)였고, 강수량 0.3mm, 최대 풍속 15.8km/h였습니다. 1997년 3월 9일, 몽골의 낮 하늘이 달에 가려 어두워졌다. 그 어스름한 하늘에 핼리 혜성이 나란히 모습을 보였다.",
+      "summary": "1997년 3월 9일, 몽골과 중국 북부, 동시베리아에서 개기일식이 일어났다. 낮이 어두워진 하늘에서 헤일-밥 혜성이 태양 곁을 지나며 함께 보이는 진기한 장면이 관측됐다.",
+      "weather_context": "ERA5 재분석에서 이날 몽골 울란바토르 격자는 눈(WMO 71)에 최저 -10.2°C·최고 1.4°C(일평균 -4.6°C)였고, 강수량 0.3mm, 최대 풍속 15.8km/h였습니다. 1997년 3월 9일, 몽골의 낮 하늘이 달에 가려 어두워졌다. 그 어스름한 하늘에 헤일-밥 혜성이 나란히 모습을 보였다.",
       "significance": "일식과 혜성이 같은 하늘에서 관측된 드문 사례로, 천문 관측 기록에 남았다.",
       "sources": [
         {
@@ -137,10 +137,10 @@
       "dateLabel": "1997-03-09 (확정)",
       "credit": "名古屋太郎 / Wikimedia Commons",
       "license": "CC BY-SA 3.0",
-      "captionKo": "1997년 3월 9일, 일식 직전 러시아 치타의 하늘에 보인 핼리 혜성",
+      "captionKo": "1997년 3월 9일, 일식 직전 러시아 치타의 하늘에 보인 헤일-밥 혜성",
       "verified": true
     },
-    "whyThisDaySky": "1997년 3월 9일, 몽골의 하늘에서 일식이 낮을 어둡게 했고, 그 틈에 핼리 혜성이 모습을 드러냈다.",
+    "whyThisDaySky": "1997년 3월 9일, 몽골의 하늘에서 일식이 낮을 어둡게 했고, 그 틈에 헤일-밥 혜성이 모습을 드러냈다.",
     "time_of_day": "morning"
   },
   {
