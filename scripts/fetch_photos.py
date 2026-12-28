@@ -224,7 +224,7 @@ def parse_photo_year_and_date(
         f"{event_year}년 {month}월 {day}일",
     ]
     if any(p.lower() in all_meta.lower() for p in exact_day_pats):
-        return True, f"{target_iso} (확정)", 60
+        return True, target_iso, 60
 
     # Exact YYYY-MM match
     ym_pats = [
@@ -234,7 +234,7 @@ def parse_photo_year_and_date(
         f"{event_year}년 {month}월",
     ]
     if any(p.lower() in all_meta.lower() for p in ym_pats):
-        return True, f"{event_year}년 {month}월 (확정)", 35
+        return True, f"{event_year}년 {month}월", 35
 
     # Year match (must appear in DateTimeOriginal or description/title/categories)
     if str(event_year) in all_meta:

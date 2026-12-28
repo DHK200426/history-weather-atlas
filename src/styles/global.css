@@ -64,10 +64,10 @@
     --hwa-bg: #eef2f7;
     --hwa-surface: #ffffff;
     --hwa-surface-elevated: #f8fafc;
-    --hwa-surface-glass: rgba(255, 255, 255, 0.56);
-    --hwa-surface-card: rgba(255, 255, 255, 0.48);
-    --hwa-surface-card-inactive: rgba(255, 255, 255, 0.36);
-    --hwa-surface-popover: rgba(255, 255, 255, 0.78);
+    --hwa-surface-glass: rgba(255, 255, 255, 0.62);
+    --hwa-surface-card: rgba(255, 255, 255, 0.64);
+    --hwa-surface-card-inactive: rgba(255, 255, 255, 0.48);
+    --hwa-surface-popover: rgba(255, 255, 255, 0.82);
     --hwa-surface-subtle: rgba(15, 23, 42, 0.06);
     --hwa-surface-hover: rgba(15, 23, 42, 0.11);
 
@@ -96,7 +96,7 @@
     --hwa-shadow-card: 0 20px 50px rgba(15, 23, 42, 0.16), 0 4px 14px rgba(15, 23, 42, 0.08);
     --hwa-shadow-soft: 0 10px 26px rgba(15, 23, 42, 0.12);
     --hwa-anchor-border: #ffffff;
-    --hwa-card-text-shadow: 0 1px 6px rgba(255, 255, 255, 0.55);
+    --hwa-card-text-shadow: none;
 
     --hwa-gold: #9a6b22;
     --hwa-seal: #b53b2e;
@@ -124,6 +124,11 @@
   code,
   pre {
     font-family: inherit;
+  }
+
+  :where(button, a, input, select, textarea, [role="tab"]):focus-visible {
+    outline: 2px solid var(--hwa-accent);
+    outline-offset: 2px;
   }
 }
 
@@ -184,6 +189,21 @@
   -webkit-backdrop-filter: blur(24px) saturate(190%);
 }
 
+.hwa-liquid-sheet {
+  background-color: rgba(8, 14, 26, 0.72);
+  background-image: var(--hwa-glass-highlight);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.46), var(--hwa-glass-inset);
+  backdrop-filter: blur(24px) saturate(185%);
+  -webkit-backdrop-filter: blur(24px) saturate(185%);
+}
+
+[data-theme="light"] .hwa-liquid-sheet {
+  background-color: rgba(255, 255, 255, 0.84);
+  border-color: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 22px 58px rgba(15, 23, 42, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.92);
+}
+
 .hwa-liquid-card {
   background-color: var(--hwa-surface-card-inactive);
   background-image: var(--hwa-glass-highlight);
@@ -204,7 +224,7 @@
   text-shadow: var(--hwa-card-text-shadow);
 }
 
-/* 3D Coverflow Card Stage */
+/* 3D Coverflow Card Stage (no preserve-3d on card to keep Safari backdrop-filter intact) */
 .hwa-deck-stage {
   perspective: 1200px;
   perspective-origin: 50% 45%;
@@ -212,9 +232,24 @@
 }
 
 .hwa-deck-card {
-  transform-style: preserve-3d;
   will-change: transform, opacity, filter;
   backface-visibility: hidden;
+}
+
+@keyframes hwa-card-activate {
+  0% {
+    box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 0 0 var(--hwa-accent-soft);
+  }
+  55% {
+    box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 0 5px var(--hwa-accent-soft);
+  }
+  100% {
+    box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 0 0 transparent;
+  }
+}
+
+.hwa-card-pulse {
+  animation: hwa-card-activate 280ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* Active pin subtle breathing halo on MapLibre */
@@ -247,7 +282,7 @@
  *   80  Detail TrustDrawer & Toast
  */
 
-/* Crisp, unblurred Liquid Glass event cards anchored on MapLibre points */
+/* Crisp, unblurred Liquid Glass pills anchored on MapLibre points */
 .hwa-point-card-wrap {
   display: flex;
   flex-direction: column;
@@ -256,14 +291,23 @@
   pointer-events: auto;
 }
 
+.hwa-point-card-wrap.is-hover {
+  z-index: 14;
+}
+
 .hwa-point-card-wrap.is-active {
   z-index: 15;
 }
 
+/* Compact pill by default on ALL viewports (desktop + mobile) to prevent map overlap & deck duplication */
 .hwa-point-card {
-  width: 158px;
-  padding: 0.48rem 0.62rem;
-  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.36rem;
+  height: 27px;
+  max-width: 132px;
+  padding: 0 0.58rem;
+  border-radius: 9999px;
   border: 1px solid var(--hwa-glass-border);
   background-color: var(--hwa-surface-glass);
   background-image: var(--hwa-glass-highlight);
@@ -273,75 +317,62 @@
   backdrop-filter: blur(14px) saturate(175%);
   -webkit-backdrop-filter: blur(14px) saturate(175%);
   box-shadow: var(--hwa-shadow-soft), var(--hwa-glass-inset);
-  opacity: 0.94;
+  opacity: 0.92;
   transition:
     transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.2s ease,
     box-shadow 0.22s ease,
-    opacity 0.2s ease;
+    opacity 0.2s ease,
+    max-width 0.24s ease;
 }
 
-@media (max-width: 639px) {
-  .hwa-point-card:not(.is-active) {
-    width: auto;
-    max-width: 112px;
-    padding: 0.24rem 0.5rem;
-    border-radius: 9999px;
-  }
-  .hwa-point-card:not(.is-active) .hwa-point-card-year,
-  .hwa-point-card:not(.is-active) .hwa-point-card-title,
-  .hwa-point-card:not(.is-active) .hwa-point-card-foot {
-    display: none;
-  }
+.hwa-point-card-place {
+  display: none;
+  max-width: 88px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--hwa-text-secondary);
 }
 
-@media (min-width: 640px) {
-  .hwa-point-card {
-    width: 200px;
-    padding: 0.6rem 0.76rem;
-  }
-}
-
-.hwa-point-card:hover {
+.hwa-point-card:hover,
+.hwa-point-card.is-hover {
   opacity: 1;
-  transform: translateY(-2px);
-  border-color: var(--hwa-border-strong);
+  transform: scale(1.08) translateY(-2px);
+  border-color: var(--hwa-accent);
+  box-shadow: var(--hwa-shadow-soft), var(--hwa-glass-inset), 0 0 0 2px var(--hwa-accent-soft);
 }
 
 .hwa-point-card.is-active {
   opacity: 1;
+  height: 30px;
+  max-width: 210px;
+  padding: 0 0.68rem;
   background-color: var(--hwa-surface-popover);
   border: 1.5px solid var(--pin-color, var(--hwa-accent));
-  box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 22px var(--pin-glow, rgba(56, 189, 248, 0.28));
-  transform: translateY(-4px);
+  box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 18px var(--pin-glow, rgba(56, 189, 248, 0.34));
+  transform: scale(1.04) translateY(-3px);
 }
 
-.hwa-point-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.35rem;
-  min-width: 0;
-}
-
-.hwa-point-card-meta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  flex-shrink: 0;
+.hwa-point-card.is-active .hwa-point-card-place {
+  display: inline-block;
 }
 
 .hwa-point-card-year {
-  font-size: 10.5px;
-  font-weight: 500;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
-  color: var(--hwa-text-muted);
+  color: var(--hwa-accent-text);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .hwa-point-card-metric {
-  font-size: 11.5px;
-  font-weight: 700;
+  font-size: 11px;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--hwa-text);
   white-space: nowrap;
@@ -355,54 +386,9 @@
   color: var(--hwa-gold);
 }
 
-.hwa-point-card-title {
-  margin-top: 0.34rem;
-  font-size: 12.5px;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  line-height: 1.32;
-  color: var(--hwa-text);
-  display: -webkit-box;
-  -webkit-line-clamp: 1;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  word-break: keep-all;
-}
-
-.hwa-point-card-foot {
-  margin-top: 0.28rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.35rem;
-  font-size: 10.5px;
-  color: var(--hwa-text-muted);
-}
-
-.hwa-point-card-place-text {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  min-width: 0;
-}
-
-.hwa-point-card-region-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 9999px;
-  flex-shrink: 0;
-}
-
-.hwa-point-card-cta {
-  flex-shrink: 0;
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--pin-color, var(--hwa-accent));
-}
-
 .hwa-point-stem {
   width: 1.5px;
-  height: 10px;
+  height: 8px;
   background: linear-gradient(180deg, var(--pin-color, var(--hwa-text-muted)), transparent);
 }
 

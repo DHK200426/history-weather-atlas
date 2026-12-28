@@ -1,5 +1,4 @@
 import type { HistoricalEvent } from '@/types/event';
-import type { ThemeMode } from '@/lib/theme-mode';
 import {
   getHistoricalNumericTemp,
   type ComparisonWeatherResult,
@@ -9,24 +8,19 @@ import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 
 export interface WeatherComparisonCardProps {
   event: HistoricalEvent;
-  theme?: ThemeMode;
-  accentColor?: string;
   comparison: ComparisonWeatherResult | null;
   loading: boolean;
 }
 
 /**
- * Flat, box-free editorial comparison section ("그날 vs 오늘/올해/작년")
- * matching the exact typography and divider hierarchy of surrounding story sections.
+ * Flat, box-free editorial comparison section driven purely by CSS theme tokens
+ * so dark/light View Transition switches instantaneously with zero lag.
  */
 export function WeatherComparisonCard({
   event,
-  theme = 'dark',
-  accentColor,
   comparison,
   loading,
 }: WeatherComparisonCardProps) {
-  const isLight = theme === 'light';
   const isDoc = event.weather.measurement === 'documentary';
   const histTemp = getHistoricalNumericTemp(event);
 
@@ -48,30 +42,24 @@ export function WeatherComparisonCard({
           : `${comparison.targetYear}년`
     : '최근';
 
-  const headingColor = accentColor ?? (isLight ? 'var(--hwa-accent)' : '#bae6fd');
-
   return (
     <section class="space-y-4">
       <div class="flex items-baseline justify-between gap-2">
-        <h2 class="text-xs font-bold tracking-tight" style={{ color: headingColor }}>
+        <h2 class="text-xs font-bold tracking-tight text-[var(--hwa-accent-text)]">
           그날 vs {comparisonShortLabel}
         </h2>
         {yearGap !== null && yearGap > 0 && (
-          <span class={`text-xs font-medium tabular-nums ${isLight ? 'text-slate-500' : 'text-white/55'}`}>
+          <span class="text-xs font-medium tabular-nums text-[var(--hwa-text-muted)]">
             {yearGap}년 차이
           </span>
         )}
       </div>
 
       {/* Box-free 2-column typographic comparison */}
-      <div
-        class={`grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-8 sm:divide-x ${
-          isLight ? 'sm:divide-slate-200' : 'sm:divide-white/12'
-        }`}
-      >
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-8 sm:divide-x sm:divide-[var(--hwa-border-subtle)]">
         {/* Left: Historical Day */}
         <div class="space-y-1.5">
-          <p class={`text-xs font-medium tabular-nums ${isLight ? 'text-slate-500' : 'text-white/60'}`}>
+          <p class="text-xs font-medium tabular-nums text-[var(--hwa-text-muted)]">
             {formatSolarYearKo(event.solar_year)} {Number(event.mmdd.slice(0, 2))}월 {Number(event.mmdd.slice(3, 5))}일
           </p>
 
@@ -83,23 +71,23 @@ export function WeatherComparisonCard({
                 </span>
               )}
               <div>
-                <p class={`text-lg font-bold ${isLight ? 'text-slate-900' : 'text-white'}`}>
+                <p class="text-lg font-bold text-[var(--hwa-text)]">
                   {event.weather.label}
                 </p>
-                <p class={`text-xs ${isLight ? 'text-slate-500' : 'text-white/55'}`}>기온 미측정</p>
+                <p class="text-xs text-[var(--hwa-text-muted)]">기온 미측정</p>
               </div>
             </div>
           ) : (
             <div>
               <div class="flex items-baseline gap-2.5">
-                <span class={`text-2xl font-bold tracking-tight tabular-nums ${isLight ? 'text-slate-900' : 'text-white'}`}>
+                <span class="text-2xl font-bold tracking-tight tabular-nums text-[var(--hwa-text)]">
                   {isFiniteNumber(histTemp) ? `${histTemp.toFixed(1)}°C` : '—'}
                 </span>
-                <span class={`text-sm font-semibold ${isLight ? 'text-slate-700' : 'text-white/85'}`}>
+                <span class="text-sm font-semibold text-[var(--hwa-text-secondary)]">
                   {event.weather.label}
                 </span>
               </div>
-              <p class={`mt-1 text-xs tabular-nums ${isLight ? 'text-slate-500' : 'text-white/60'}`}>
+              <p class="mt-1 text-xs tabular-nums text-[var(--hwa-text-muted)]">
                 {isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c)
                   ? `${event.weather.temp_min_c.toFixed(1)}° ~ ${event.weather.temp_max_c.toFixed(1)}°`
                   : event.weather.source_name}
@@ -113,14 +101,14 @@ export function WeatherComparisonCard({
         <div class="space-y-1.5 sm:pl-8">
           {loading ? (
             <div class="animate-pulse space-y-2">
-              <div class={`h-3 w-24 rounded ${isLight ? 'bg-slate-200' : 'bg-white/15'}`} />
-              <div class={`h-7 w-20 rounded ${isLight ? 'bg-slate-200' : 'bg-white/20'}`} />
-              <div class={`h-3 w-32 rounded ${isLight ? 'bg-slate-200' : 'bg-white/15'}`} />
+              <div class="h-3 w-24 rounded bg-[var(--hwa-surface-subtle)]" />
+              <div class="h-7 w-20 rounded bg-[var(--hwa-surface-subtle)]" />
+              <div class="h-3 w-32 rounded bg-[var(--hwa-surface-subtle)]" />
             </div>
           ) : comparison ? (
             <>
               <div class="flex items-center gap-2">
-                <span class={`text-xs font-medium tabular-nums ${isLight ? 'text-slate-500' : 'text-white/60'}`}>
+                <span class="text-xs font-medium tabular-nums text-[var(--hwa-text-muted)]">
                   {comparison.labelKo}
                 </span>
                 {comparison.isCurrentLive && (
@@ -133,14 +121,14 @@ export function WeatherComparisonCard({
 
               <div>
                 <div class="flex items-baseline gap-2.5">
-                  <span class={`text-2xl font-bold tracking-tight tabular-nums ${isLight ? 'text-slate-900' : 'text-white'}`}>
+                  <span class="text-2xl font-bold tracking-tight tabular-nums text-[var(--hwa-text)]">
                     {isFiniteNumber(comparison.tempMeanC) ? `${comparison.tempMeanC.toFixed(1)}°C` : '—'}
                   </span>
-                  <span class={`text-sm font-semibold ${isLight ? 'text-slate-700' : 'text-white/85'}`}>
+                  <span class="text-sm font-semibold text-[var(--hwa-text-secondary)]">
                     {comparison.conditionLabel}
                   </span>
                 </div>
-                <p class={`mt-1 text-xs tabular-nums ${isLight ? 'text-slate-500' : 'text-white/60'}`}>
+                <p class="mt-1 text-xs tabular-nums text-[var(--hwa-text-muted)]">
                   {isFiniteNumber(comparison.tempMinC) && isFiniteNumber(comparison.tempMaxC)
                     ? `${comparison.tempMinC.toFixed(1)}° ~ ${comparison.tempMaxC.toFixed(1)}°`
                     : ''}
@@ -149,7 +137,7 @@ export function WeatherComparisonCard({
               </div>
             </>
           ) : (
-            <p class={`text-xs ${isLight ? 'text-slate-500' : 'text-white/55'}`}>
+            <p class="text-xs text-[var(--hwa-text-muted)]">
               비교 기상 정보를 불러오지 못했습니다.
             </p>
           )}
@@ -160,7 +148,7 @@ export function WeatherComparisonCard({
       {!loading && comparison && (
         <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5 text-xs">
           {deltaC !== null ? (
-            <p class={`break-keep ${isLight ? 'text-slate-700' : 'text-white/80'}`}>
+            <p class="break-keep text-[var(--hwa-text-secondary)]">
               {Math.abs(deltaC) < 0.2 ? (
                 <span>그날과 {comparisonShortLabel}의 기온이 비슷합니다.</span>
               ) : deltaC > 0 ? (
@@ -182,7 +170,7 @@ export function WeatherComparisonCard({
               )}
             </p>
           ) : (
-            <p class={`break-keep ${isLight ? 'text-slate-500' : 'text-white/60'}`}>
+            <p class="break-keep text-[var(--hwa-text-muted)]">
               기온 계측 이전 사료 기록으로 기온 차이는 산출하지 않습니다.
             </p>
           )}
@@ -192,14 +180,12 @@ export function WeatherComparisonCard({
               href={safeCompareUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class={`shrink-0 text-[11px] underline underline-offset-4 ${
-                isLight ? 'text-slate-500 hover:text-sky-700' : 'text-white/55 hover:text-white'
-              }`}
+              class="shrink-0 text-[11px] text-[var(--hwa-text-muted)] underline underline-offset-4 hover:text-[var(--hwa-text)]"
             >
               {comparison.sourceName} ↗
             </a>
           ) : (
-            <span class={`shrink-0 text-[11px] ${isLight ? 'text-slate-500' : 'text-white/55'}`}>
+            <span class="shrink-0 text-[11px] text-[var(--hwa-text-muted)]">
               {comparison.sourceName}
             </span>
           )}

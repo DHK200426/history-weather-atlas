@@ -24,6 +24,7 @@ export function readStoredTheme(): ThemeMode {
     if (attr === 'light' || attr === 'dark') return attr;
     const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
     if (saved === 'light' || saved === 'dark') return saved;
+    if (window.matchMedia('(prefers-color-scheme: light)').matches) return 'light';
   } catch {
     // Ignore storage restriction
   }

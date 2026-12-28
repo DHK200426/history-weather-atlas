@@ -130,14 +130,261 @@ export function getTimeOfDayBadge(timeOfDay?: TimeOfDay | null): { icon: string;
   }
 }
 
+export interface SkyCaptureResult {
+  glCanvas: HTMLCanvasElement;
+  fxCanvas: HTMLCanvasElement;
+}
+
 export interface SkyBackdropProps {
   tone: CardTone;
   conditionCode: ConditionCode;
   era?: EraCode;
   timeOfDay?: TimeOfDay | null;
+  /** Optional 0~100 hourly cloud cover percentage to refine volumetric clouds */
+  cloudCoverPct?: number | null;
   /** 0 = crisp Slide 1 sky, 1 = blurred (22px) & darkened Slide 2/3 editorial backdrop */
   blurProgress?: number;
+  /** Imperative hook: forces an immediate 1-frame render and returns the live WebGL + FX canvases */
+  captureRef?: { current: (() => SkyCaptureResult | null) | null };
   className?: string;
+}
+
+interface SkyShaderState {
+  zenith: RGB;
+  midSky: RGB;
+  horizon: RGB;
+  horizonGlow: RGB;
+  horizonGlowAmt: number;
+  cloudLit: RGB;
+  cloudShadow: RGB;
+  sunColor: RGB;
+  rimColor: RGB;
+  sunPos: [number, number];
+  sunIntensity: number;
+  isNight: number;
+  moonIntensity: number;
+  cloudCover: number;
+  cloudOpacity: number;
+  cloudSpeed: number;
+  fogAmount: number;
+  starVisibility: number;
+}
+
+function lerpNum(a: number, b: number, t: number): number {
+  return a + (b - a) * t;
+}
+
+function computeSkyShaderTarget(params: {
+  tone: CardTone;
+  conditionCode: ConditionCode;
+  era?: EraCode;
+  timeOfDay?: TimeOfDay | null;
+  cloudCoverPct?: number | null;
+  isSmallScreen: boolean;
+}): SkyShaderState {
+  const { tone, conditionCode, era, timeOfDay, cloudCoverPct, isSmallScreen } = params;
+  const toneToken = getCardToneToken(tone);
+  const isJoseon =
+    tone === 'joseon-ink' ||
+    (era === 'joseon' && (conditionCode === 'heavy-rain' || conditionCode === 'rain'));
+  const resolvedTime: TimeOfDay = timeOfDay ?? (tone === 'drizzle-night' ? 'night' : 'afternoon');
+
+  const isNight = resolvedTime === 'night';
+  const isDawn = resolvedTime === 'dawn';
+  const isMorning = resolvedTime === 'morning';
+  const isDusk = resolvedTime === 'dusk';
+
+  const isSunny = !isJoseon && (conditionCode === 'clear' || conditionCode === 'hot');
+  const isPartlyCloudy = !isJoseon && conditionCode === 'partly-cloudy';
+  const isOvercast = !isJoseon && (conditionCode === 'overcast' || conditionCode === 'unknown');
+  const isFog = conditionCode === 'fog';
+  const isThunder = conditionCode === 'thunderstorm';
+  const isHeavyRain = conditionCode === 'heavy-rain' || isThunder;
+  const isRain = conditionCode === 'rain' || conditionCode === 'shower' || isHeavyRain;
+  const isDrizzle = conditionCode === 'drizzle';
+  const isSnow = conditionCode === 'snow' || conditionCode === 'sleet';
+  const isWindy = conditionCode === 'wind';
+
+  const baseZ = hexToRgb01(toneToken.gradient[0]);
+  const baseM = hexToRgb01(toneToken.gradient[1]);
+  const baseH = hexToRgb01(toneToken.gradient[2]);
+  const stormDamp = isHeavyRain || isThunder ? 0.35 : isRain || isOvercast ? 0.58 : 1.0;
+
+  let zenith: RGB = baseZ;
+  let midSky: RGB = baseM;
+  let horizon: RGB = baseH;
+  let horizonGlow: RGB = [0.85, 0.90, 0.98];
+  let horizonGlowAmt = 0.14;
+  let sunColor: RGB = [1.0, 0.95, 0.84];
+  let rimColor: RGB = [1.0, 0.90, 0.72];
+  let sunPos: [number, number] = [isSmallScreen ? 0.78 : 0.76, isSmallScreen ? 0.82 : 0.80];
+
+  if (isJoseon) {
+    zenith = [0.07, 0.06, 0.05];
+    midSky = [0.14, 0.12, 0.10];
+    horizon = [0.22, 0.19, 0.15];
+    horizonGlow = [0.68, 0.56, 0.40];
+    horizonGlowAmt = isDawn ? 0.28 : 0.12;
+    sunPos = [0.25, 0.32];
+  } else if (isNight) {
+    zenith = mixRgb(baseZ, [0.015, 0.032, 0.078], 0.82);
+    midSky = mixRgb(baseM, [0.038, 0.075, 0.155], 0.80);
+    horizon = mixRgb(baseH, [0.085, 0.145, 0.245], 0.76);
+    horizonGlow = [0.24, 0.36, 0.58];
+    horizonGlowAmt = 0.16;
+    rimColor = [0.74, 0.85, 1.0];
+    sunPos = [isSmallScreen ? 0.78 : 0.76, 0.80];
+  } else if (isDawn) {
+    zenith = mixRgb(baseZ, [0.045, 0.085, 0.21], 0.72);
+    midSky = mixRgb(baseM, [0.15, 0.20, 0.36], 0.68);
+    horizon = mixRgb(baseH, [0.62, 0.42, 0.38], 0.62 * stormDamp);
+    horizonGlow = [0.95, 0.64, 0.48];
+    horizonGlowAmt = 0.48 * stormDamp;
+    sunColor = [1.0, 0.84, 0.68];
+    rimColor = [0.98, 0.68, 0.52];
+    sunPos = [isSmallScreen ? 0.24 : 0.26, 0.34];
+  } else if (isDusk) {
+    zenith = mixRgb(baseZ, [0.055, 0.095, 0.23], 0.74);
+    midSky = mixRgb(baseM, [0.22, 0.19, 0.34], 0.66);
+    horizon = mixRgb(baseH, [0.74, 0.40, 0.28], 0.68 * stormDamp);
+    horizonGlow = [0.98, 0.58, 0.34];
+    horizonGlowAmt = 0.56 * stormDamp;
+    sunColor = [1.0, 0.80, 0.52];
+    rimColor = [1.0, 0.64, 0.36];
+    sunPos = [isSmallScreen ? 0.76 : 0.78, 0.32];
+  } else if (isMorning) {
+    zenith = mixRgb(baseZ, [0.06, 0.20, 0.42], 0.48 * stormDamp);
+    midSky = mixRgb(baseM, [0.16, 0.39, 0.64], 0.48 * stormDamp);
+    horizon = mixRgb(baseH, [0.46, 0.68, 0.84], 0.45 * stormDamp);
+    horizonGlow = [0.88, 0.94, 1.0];
+    horizonGlowAmt = 0.22 * stormDamp;
+    sunColor = [1.0, 0.97, 0.88];
+    rimColor = [1.0, 0.94, 0.82];
+    sunPos = [isSmallScreen ? 0.26 : 0.28, 0.78];
+  }
+
+  const sunIntensity =
+    isJoseon || isNight
+      ? 0.0
+      : isSunny
+        ? 1.0
+        : isPartlyCloudy
+          ? isDawn || isDusk
+            ? 0.72
+            : 0.56
+          : isDawn || isDusk
+            ? 0.38 * stormDamp
+            : 0.0;
+
+  const moonIntensity =
+    !isNight || isJoseon
+      ? 0.0
+      : isSunny
+        ? 0.95
+        : isPartlyCloudy
+          ? 0.78
+          : isSnow || isDrizzle
+            ? 0.42
+            : 0.22;
+
+  let cloudCover =
+    isHeavyRain || isThunder
+      ? 0.88
+      : isOvercast || isRain
+        ? 0.74
+        : isDrizzle || isSnow
+          ? 0.66
+          : isPartlyCloudy
+            ? 0.44
+            : isJoseon
+              ? 0.64
+              : isFog
+                ? 0.58
+                : isSunny
+                  ? 0.14
+                  : 0.26;
+
+  if (typeof cloudCoverPct === 'number' && Number.isFinite(cloudCoverPct) && !isJoseon) {
+    const normalized = Math.max(0.08, Math.min(0.92, (cloudCoverPct / 100) * 0.84 + 0.08));
+    cloudCover = lerpNum(cloudCover, normalized, 0.65);
+  }
+
+  const cloudOpacity = isSunny
+    ? isNight
+      ? 0.22
+      : 0.34
+    : isJoseon
+      ? 0.56
+      : isHeavyRain || isThunder
+        ? 0.92
+        : 0.84;
+
+  const cloudSpeed = isWindy ? 2.6 : isHeavyRain || isThunder ? 1.8 : isSnow ? 0.9 : 1.0;
+  const fogAmount = isFog ? 1.0 : isDrizzle ? 0.30 : isSnow ? 0.22 : 0.0;
+
+  let cloudLit: RGB = [0.95, 0.97, 1.0];
+  let cloudShadow: RGB = [0.32, 0.42, 0.56];
+  if (isJoseon) {
+    cloudLit = [0.54, 0.47, 0.39];
+    cloudShadow = [0.10, 0.08, 0.07];
+  } else if (isNight) {
+    cloudLit = isHeavyRain || isThunder ? [0.24, 0.30, 0.40] : [0.42, 0.52, 0.68];
+    cloudShadow = [0.04, 0.07, 0.13];
+  } else if (isDusk) {
+    cloudLit = isHeavyRain ? [0.58, 0.44, 0.42] : [0.98, 0.76, 0.58];
+    cloudShadow = [0.16, 0.16, 0.28];
+  } else if (isDawn) {
+    cloudLit = isHeavyRain ? [0.56, 0.48, 0.50] : [0.96, 0.80, 0.74];
+    cloudShadow = [0.18, 0.21, 0.33];
+  } else if (isHeavyRain || isThunder) {
+    cloudLit = [0.46, 0.54, 0.64];
+    cloudShadow = [0.08, 0.12, 0.19];
+  } else if (isOvercast || isRain || isDrizzle) {
+    cloudLit = [0.70, 0.76, 0.84];
+    cloudShadow = [0.20, 0.26, 0.35];
+  } else if (isSnow) {
+    cloudLit = [0.88, 0.93, 0.98];
+    cloudShadow = [0.32, 0.42, 0.55];
+  } else if (isFog) {
+    cloudLit = [0.76, 0.82, 0.88];
+    cloudShadow = [0.28, 0.35, 0.44];
+  } else {
+    cloudLit = [0.99, 0.98, 0.95];
+    cloudShadow = [0.36, 0.49, 0.65];
+  }
+
+  const starVisibility = isJoseon
+    ? 0
+    : isNight
+      ? isSunny || isPartlyCloudy
+        ? 1.0
+        : 0.38
+      : isDawn || isDusk
+        ? isSunny || isPartlyCloudy
+          ? 0.32
+          : 0
+        : 0;
+
+  return {
+    zenith,
+    midSky,
+    horizon,
+    horizonGlow,
+    horizonGlowAmt,
+    cloudLit,
+    cloudShadow,
+    sunColor,
+    rimColor,
+    sunPos,
+    sunIntensity,
+    isNight: isNight ? 1.0 : 0.0,
+    moonIntensity,
+    cloudCover,
+    cloudOpacity,
+    cloudSpeed,
+    fogAmount,
+    starVisibility,
+  };
 }
 
 interface Drop {
@@ -457,27 +704,23 @@ export function SkyBackdrop({
   conditionCode,
   era,
   timeOfDay = null,
+  cloudCoverPct = null,
   blurProgress = 0,
+  captureRef,
   className = '',
 }: SkyBackdropProps) {
   const glCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const fxCanvasRef = useRef<HTMLCanvasElement | null>(null);
-  const toneToken = getCardToneToken(tone);
   const clampedBlur = Math.max(0, Math.min(1, blurProgress));
 
-  const isJoseon = tone === 'joseon-ink' || (era === 'joseon' && (conditionCode === 'heavy-rain' || conditionCode === 'rain'));
-  const resolvedTime: TimeOfDay =
-    timeOfDay ?? (tone === 'drizzle-night' ? 'night' : 'afternoon');
-
+  const isJoseon =
+    tone === 'joseon-ink' ||
+    (era === 'joseon' && (conditionCode === 'heavy-rain' || conditionCode === 'rain'));
+  const resolvedTime: TimeOfDay = timeOfDay ?? (tone === 'drizzle-night' ? 'night' : 'afternoon');
   const isNight = resolvedTime === 'night';
-  const isDawn = resolvedTime === 'dawn';
   const isMorning = resolvedTime === 'morning';
   const isDusk = resolvedTime === 'dusk';
 
-  const isSunny = !isJoseon && (conditionCode === 'clear' || conditionCode === 'hot');
-  const isPartlyCloudy = !isJoseon && conditionCode === 'partly-cloudy';
-  const isOvercast = !isJoseon && (conditionCode === 'overcast' || conditionCode === 'unknown');
-  const isFog = conditionCode === 'fog';
   const isThunder = conditionCode === 'thunderstorm';
   const isHeavyRain = conditionCode === 'heavy-rain' || isThunder;
   const isRain = conditionCode === 'rain' || conditionCode === 'shower' || isHeavyRain;
@@ -485,6 +728,80 @@ export function SkyBackdrop({
   const isSnow = conditionCode === 'snow' || conditionCode === 'sleet';
   const isWindy = conditionCode === 'wind';
 
+  const initialSmall = typeof window !== 'undefined' ? window.innerWidth < 640 : false;
+  const targetStateRef = useRef<SkyShaderState>(
+    computeSkyShaderTarget({
+      tone,
+      conditionCode,
+      era,
+      timeOfDay,
+      cloudCoverPct,
+      isSmallScreen: initialSmall,
+    }),
+  );
+  const fxModeRef = useRef({
+    isJoseon,
+    isDusk,
+    isThunder,
+    isHeavyRain,
+    isRain,
+    isDrizzle,
+    isSnow,
+    isWindy,
+  });
+  const rebuildFxRef = useRef<(() => void) | null>(null);
+  const forceDrawRef = useRef<(() => void) | null>(null);
+
+  // Smoothly update target shader parameters whenever timeOfDay / weather / cloudCoverPct changes
+  useEffect(() => {
+    const small = typeof window !== 'undefined' ? window.innerWidth < 640 : false;
+    targetStateRef.current = computeSkyShaderTarget({
+      tone,
+      conditionCode,
+      era,
+      timeOfDay,
+      cloudCoverPct,
+      isSmallScreen: small,
+    });
+    const prevFx = fxModeRef.current;
+    const fxChanged =
+      prevFx.isThunder !== isThunder ||
+      prevFx.isHeavyRain !== isHeavyRain ||
+      prevFx.isRain !== isRain ||
+      prevFx.isDrizzle !== isDrizzle ||
+      prevFx.isSnow !== isSnow ||
+      prevFx.isWindy !== isWindy;
+    fxModeRef.current = {
+      isJoseon,
+      isDusk,
+      isThunder,
+      isHeavyRain,
+      isRain,
+      isDrizzle,
+      isSnow,
+      isWindy,
+    };
+    if (fxChanged) {
+      rebuildFxRef.current?.();
+    }
+    forceDrawRef.current?.();
+  }, [
+    tone,
+    conditionCode,
+    era,
+    timeOfDay,
+    cloudCoverPct,
+    isJoseon,
+    isDusk,
+    isThunder,
+    isHeavyRain,
+    isRain,
+    isDrizzle,
+    isSnow,
+    isWindy,
+  ]);
+
+  // Persistent WebGL context + smooth lerp animation loop (mounts once — zero flicker on time-slot switch)
   useEffect(() => {
     const glCanvas = glCanvasRef.current;
     const fxCanvas = fxCanvasRef.current;
@@ -505,6 +822,7 @@ export function SkyBackdrop({
       antialias: false,
       depth: false,
       stencil: false,
+      preserveDrawingBuffer: true,
       powerPreference: 'default',
     });
 
@@ -574,208 +892,81 @@ export function SkyBackdrop({
     resize();
     window.addEventListener('resize', resize);
 
-    // Base palette from theme-tokens.json, modulated realistically by Time-of-Day!
-    const baseZ = hexToRgb01(toneToken.gradient[0]);
-    const baseM = hexToRgb01(toneToken.gradient[1]);
-    const baseH = hexToRgb01(toneToken.gradient[2]);
+    // Clone initial target state as live interpolated shader state
+    const cur: SkyShaderState = {
+      ...targetStateRef.current,
+      zenith: [...targetStateRef.current.zenith] as RGB,
+      midSky: [...targetStateRef.current.midSky] as RGB,
+      horizon: [...targetStateRef.current.horizon] as RGB,
+      horizonGlow: [...targetStateRef.current.horizonGlow] as RGB,
+      cloudLit: [...targetStateRef.current.cloudLit] as RGB,
+      cloudShadow: [...targetStateRef.current.cloudShadow] as RGB,
+      sunColor: [...targetStateRef.current.sunColor] as RGB,
+      rimColor: [...targetStateRef.current.rimColor] as RGB,
+      sunPos: [...targetStateRef.current.sunPos] as [number, number],
+    };
 
-    const stormDamp = isHeavyRain || isThunder ? 0.35 : isRain || isOvercast ? 0.58 : 1.0;
-
-    let zenith: RGB = baseZ;
-    let midSky: RGB = baseM;
-    let horizon: RGB = baseH;
-    let horizonGlow: RGB = [0.85, 0.90, 0.98];
-    let horizonGlowAmt = 0.14;
-    let sunColor: RGB = [1.0, 0.95, 0.84];
-    let rimColor: RGB = [1.0, 0.90, 0.72];
-    let sunPos: [number, number] = [width < 640 ? 0.78 : 0.76, width < 640 ? 0.82 : 0.80];
-
-    if (isJoseon) {
-      zenith = [0.07, 0.06, 0.05];
-      midSky = [0.14, 0.12, 0.10];
-      horizon = [0.22, 0.19, 0.15];
-      horizonGlow = [0.68, 0.56, 0.40];
-      horizonGlowAmt = isDawn ? 0.28 : 0.12;
-      sunPos = [0.25, 0.32];
-    } else if (isNight) {
-      zenith = mixRgb(baseZ, [0.015, 0.032, 0.078], 0.82);
-      midSky = mixRgb(baseM, [0.038, 0.075, 0.155], 0.80);
-      horizon = mixRgb(baseH, [0.085, 0.145, 0.245], 0.76);
-      horizonGlow = [0.24, 0.36, 0.58];
-      horizonGlowAmt = 0.16;
-      rimColor = [0.74, 0.85, 1.0];
-      sunPos = [width < 640 ? 0.78 : 0.76, 0.80];
-    } else if (isDawn) {
-      zenith = mixRgb(baseZ, [0.045, 0.085, 0.21], 0.72);
-      midSky = mixRgb(baseM, [0.15, 0.20, 0.36], 0.68);
-      horizon = mixRgb(baseH, [0.62, 0.42, 0.38], 0.62 * stormDamp);
-      horizonGlow = [0.95, 0.64, 0.48];
-      horizonGlowAmt = 0.48 * stormDamp;
-      sunColor = [1.0, 0.84, 0.68];
-      rimColor = [0.98, 0.68, 0.52];
-      sunPos = [width < 640 ? 0.24 : 0.26, 0.34];
-    } else if (isDusk) {
-      zenith = mixRgb(baseZ, [0.055, 0.095, 0.23], 0.74);
-      midSky = mixRgb(baseM, [0.22, 0.19, 0.34], 0.66);
-      horizon = mixRgb(baseH, [0.74, 0.40, 0.28], 0.68 * stormDamp);
-      horizonGlow = [0.98, 0.58, 0.34];
-      horizonGlowAmt = 0.56 * stormDamp;
-      sunColor = [1.0, 0.80, 0.52];
-      rimColor = [1.0, 0.64, 0.36];
-      sunPos = [width < 640 ? 0.76 : 0.78, 0.32];
-    } else if (isMorning) {
-      zenith = mixRgb(baseZ, [0.06, 0.20, 0.42], 0.48 * stormDamp);
-      midSky = mixRgb(baseM, [0.16, 0.39, 0.64], 0.48 * stormDamp);
-      horizon = mixRgb(baseH, [0.46, 0.68, 0.84], 0.45 * stormDamp);
-      horizonGlow = [0.88, 0.94, 1.0];
-      horizonGlowAmt = 0.22 * stormDamp;
-      sunColor = [1.0, 0.97, 0.88];
-      rimColor = [1.0, 0.94, 0.82];
-      sunPos = [width < 640 ? 0.26 : 0.28, 0.78];
-    }
-
-    const sunIntensity = isJoseon || isNight
-      ? 0.0
-      : isSunny
-        ? 1.0
-        : isPartlyCloudy
-          ? isDawn || isDusk ? 0.72 : 0.56
-          : isDawn || isDusk
-            ? 0.38 * stormDamp
-            : 0.0;
-
-    // Moon shines clearly on clear/partly-cloudy nights, dimmed behind overcast/snow/rain
-    const moonIntensity = !isNight || isJoseon
-      ? 0.0
-      : isSunny
-        ? 0.95
-        : isPartlyCloudy
-          ? 0.78
-          : isSnow || isDrizzle
-            ? 0.42
-            : 0.22;
-
-    const cloudCover = isHeavyRain || isThunder
-      ? 0.88
-      : isOvercast || isRain
-        ? 0.74
-        : isDrizzle || isSnow
-          ? 0.66
-          : isPartlyCloudy
-            ? 0.44
-            : isJoseon
-              ? 0.64
-              : isFog
-                ? 0.58
-                : isSunny
-                  ? 0.14
-                  : 0.26;
-
-    const cloudOpacity = isSunny
-      ? isNight ? 0.22 : 0.34
-      : isJoseon
-        ? 0.56
-        : isHeavyRain || isThunder
-          ? 0.92
-          : 0.84;
-
-    const cloudSpeed = isWindy ? 2.6 : isHeavyRain || isThunder ? 1.8 : isSnow ? 0.9 : 1.0;
-    const fogAmount = isFog ? 1.0 : isDrizzle ? 0.30 : isSnow ? 0.22 : 0.0;
-
-    // Cloud sunlit/moonlit crowns & shaded bases adapted to Time-of-Day + Condition
-    let cloudLit: RGB = [0.95, 0.97, 1.0];
-    let cloudShadow: RGB = [0.32, 0.42, 0.56];
-    if (isJoseon) {
-      cloudLit = [0.54, 0.47, 0.39];
-      cloudShadow = [0.10, 0.08, 0.07];
-    } else if (isNight) {
-      cloudLit = isHeavyRain || isThunder ? [0.24, 0.30, 0.40] : [0.42, 0.52, 0.68];
-      cloudShadow = [0.04, 0.07, 0.13];
-    } else if (isDusk) {
-      cloudLit = isHeavyRain ? [0.58, 0.44, 0.42] : [0.98, 0.76, 0.58];
-      cloudShadow = [0.16, 0.16, 0.28];
-    } else if (isDawn) {
-      cloudLit = isHeavyRain ? [0.56, 0.48, 0.50] : [0.96, 0.80, 0.74];
-      cloudShadow = [0.18, 0.21, 0.33];
-    } else if (isHeavyRain || isThunder) {
-      cloudLit = [0.46, 0.54, 0.64];
-      cloudShadow = [0.08, 0.12, 0.19];
-    } else if (isOvercast || isRain || isDrizzle) {
-      cloudLit = [0.70, 0.76, 0.84];
-      cloudShadow = [0.20, 0.26, 0.35];
-    } else if (isSnow) {
-      cloudLit = [0.88, 0.93, 0.98];
-      cloudShadow = [0.32, 0.42, 0.55];
-    } else if (isFog) {
-      cloudLit = [0.76, 0.82, 0.88];
-      cloudShadow = [0.28, 0.35, 0.44];
-    } else {
-      cloudLit = [0.99, 0.98, 0.95];
-      cloudShadow = [0.36, 0.49, 0.65];
-    }
-
-    // 2D Overlay Particles
-    const rainCount = isHeavyRain ? 150 : isRain ? 90 : isDrizzle ? 52 : 0;
-    const drops: Drop[] = Array.from({ length: rainCount }, () => {
-      const depth = 0.35 + Math.random() * 0.85;
-      const speedMult = isHeavyRain ? 21 : isRain ? 14 : 7.5;
-      const slant = isHeavyRain ? -3.4 : isRain ? -1.8 : -0.7;
-      return {
-        x: Math.random() * (width + 120) - 60,
-        y: Math.random() * height,
-        vx: slant * depth,
-        vy: (speedMult + Math.random() * 6) * depth,
-        len: (isHeavyRain ? 26 : isRain ? 18 : 9) * depth,
-        width: (isHeavyRain ? 1.5 : 1.05) * depth,
-        alpha: (isHeavyRain ? 0.16 : 0.12) + depth * (isHeavyRain ? 0.30 : 0.22),
-      };
-    });
-
-    const snowCount = isSnow ? 92 : 0;
-    const flakes: Flake[] = Array.from({ length: snowCount }, (_, idx) => {
-      const foreground = idx % 7 === 0;
-      const depth = foreground ? 1.25 : 0.35 + Math.random() * 0.75;
-      return {
-        x: Math.random() * width,
-        y: Math.random() * height,
-        vx: (-0.35 + Math.random() * 0.7) * depth,
-        vy: (0.75 + Math.random() * 1.45) * depth,
-        radius: foreground ? 4.0 + Math.random() * 3.5 : 1.1 + Math.random() * 2.2,
-        alpha: foreground ? 0.18 + Math.random() * 0.2 : 0.34 + Math.random() * 0.52,
-        phase: Math.random() * Math.PI * 2,
-        freq: 0.6 + Math.random() * 1.1,
-        blur: foreground,
-      };
-    });
-
-    // Time-aware stars: rich starfield at night, subtle upper-zenith stars at dawn/dusk
-    const starCount = isJoseon
-      ? 0
-      : isNight
-        ? isSunny || isPartlyCloudy ? 110 : 38
-        : isDawn || isDusk
-          ? isSunny || isPartlyCloudy ? 32 : 0
-          : 0;
-
-    const starMaxY = isNight ? height * 0.72 : height * 0.42;
-    const stars: Star[] = Array.from({ length: starCount }, () => ({
+    // Always keep a starfield ready so night/dusk/dawn transitions fade stars smoothly via starVisibility
+    const stars: Star[] = Array.from({ length: 110 }, () => ({
       x: Math.random() * width,
-      y: Math.random() * starMaxY,
-      radius: 0.55 + Math.random() * (isNight ? 1.55 : 1.15),
-      alpha: (isNight ? 0.28 : 0.18) + Math.random() * (isNight ? 0.62 : 0.36),
+      y: Math.random() * (height * 0.72),
+      radius: 0.55 + Math.random() * 1.55,
+      alpha: 0.28 + Math.random() * 0.62,
       phase: Math.random() * Math.PI * 2,
       speed: 1.1 + Math.random() * 2.4,
     }));
 
-    const windCount = isWindy ? 26 : 0;
-    const windStreaks: WindStreak[] = Array.from({ length: windCount }, () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      vx: 7 + Math.random() * 9,
-      len: 70 + Math.random() * 140,
-      alpha: 0.07 + Math.random() * 0.13,
-      curve: (Math.random() - 0.5) * 24,
-    }));
+    let drops: Drop[] = [];
+    let flakes: Flake[] = [];
+    let windStreaks: WindStreak[] = [];
+
+    const rebuildParticles = () => {
+      const m = fxModeRef.current;
+      const rainCount = m.isHeavyRain ? 150 : m.isRain ? 90 : m.isDrizzle ? 52 : 0;
+      drops = Array.from({ length: rainCount }, () => {
+        const depth = 0.35 + Math.random() * 0.85;
+        const speedMult = m.isHeavyRain ? 21 : m.isRain ? 14 : 7.5;
+        const slant = m.isHeavyRain ? -3.4 : m.isRain ? -1.8 : -0.7;
+        return {
+          x: Math.random() * (width + 120) - 60,
+          y: Math.random() * height,
+          vx: slant * depth,
+          vy: (speedMult + Math.random() * 6) * depth,
+          len: (m.isHeavyRain ? 26 : m.isRain ? 18 : 9) * depth,
+          width: (m.isHeavyRain ? 1.5 : 1.05) * depth,
+          alpha: (m.isHeavyRain ? 0.16 : 0.12) + depth * (m.isHeavyRain ? 0.30 : 0.22),
+        };
+      });
+
+      const snowCount = m.isSnow ? 92 : 0;
+      flakes = Array.from({ length: snowCount }, (_, idx) => {
+        const foreground = idx % 7 === 0;
+        const depth = foreground ? 1.25 : 0.35 + Math.random() * 0.75;
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (-0.35 + Math.random() * 0.7) * depth,
+          vy: (0.75 + Math.random() * 1.45) * depth,
+          radius: foreground ? 4.0 + Math.random() * 3.5 : 1.1 + Math.random() * 2.2,
+          alpha: foreground ? 0.18 + Math.random() * 0.2 : 0.34 + Math.random() * 0.52,
+          phase: Math.random() * Math.PI * 2,
+          freq: 0.6 + Math.random() * 1.1,
+          blur: foreground,
+        };
+      });
+
+      const windCount = m.isWindy ? 26 : 0;
+      windStreaks = Array.from({ length: windCount }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: 7 + Math.random() * 9,
+        len: 70 + Math.random() * 140,
+        alpha: 0.07 + Math.random() * 0.13,
+        curve: (Math.random() - 0.5) * 24,
+      }));
+    };
+    rebuildParticles();
+    rebuildFxRef.current = rebuildParticles;
 
     const lightning: LightningState = {
       nextAt: 1.2 + Math.random() * 2.4,
@@ -797,14 +988,36 @@ export function SkyBackdrop({
     };
     document.addEventListener('visibilitychange', handleVisibility);
 
-    const drawFrame = (now: number) => {
+    const stepAndRender = (now: number, snapToTarget: boolean = false) => {
       const dtSec = Math.min(0.05, Math.max(0.008, (now - lastTime) / 1000));
       lastTime = now;
-      if (!prefersReducedMotion) {
+      if (!prefersReducedMotion && !snapToTarget) {
         tick += dtSec;
       }
 
-      if (isThunder) {
+      const tgt = targetStateRef.current;
+      const alpha = prefersReducedMotion || snapToTarget ? 1.0 : 1 - Math.exp(-dtSec * 5.2);
+      cur.zenith = mixRgb(cur.zenith, tgt.zenith, alpha);
+      cur.midSky = mixRgb(cur.midSky, tgt.midSky, alpha);
+      cur.horizon = mixRgb(cur.horizon, tgt.horizon, alpha);
+      cur.horizonGlow = mixRgb(cur.horizonGlow, tgt.horizonGlow, alpha);
+      cur.horizonGlowAmt = lerpNum(cur.horizonGlowAmt, tgt.horizonGlowAmt, alpha);
+      cur.cloudLit = mixRgb(cur.cloudLit, tgt.cloudLit, alpha);
+      cur.cloudShadow = mixRgb(cur.cloudShadow, tgt.cloudShadow, alpha);
+      cur.sunColor = mixRgb(cur.sunColor, tgt.sunColor, alpha);
+      cur.rimColor = mixRgb(cur.rimColor, tgt.rimColor, alpha);
+      cur.sunPos = [lerpNum(cur.sunPos[0], tgt.sunPos[0], alpha), lerpNum(cur.sunPos[1], tgt.sunPos[1], alpha)];
+      cur.sunIntensity = lerpNum(cur.sunIntensity, tgt.sunIntensity, alpha);
+      cur.isNight = lerpNum(cur.isNight, tgt.isNight, alpha);
+      cur.moonIntensity = lerpNum(cur.moonIntensity, tgt.moonIntensity, alpha);
+      cur.cloudCover = lerpNum(cur.cloudCover, tgt.cloudCover, alpha);
+      cur.cloudOpacity = lerpNum(cur.cloudOpacity, tgt.cloudOpacity, alpha);
+      cur.cloudSpeed = lerpNum(cur.cloudSpeed, tgt.cloudSpeed, alpha);
+      cur.fogAmount = lerpNum(cur.fogAmount, tgt.fogAmount, alpha);
+      cur.starVisibility = lerpNum(cur.starVisibility, tgt.starVisibility, alpha);
+
+      const m = fxModeRef.current;
+      if (m.isThunder) {
         if (!prefersReducedMotion) {
           if (tick >= lightning.nextAt) {
             lightning.originX = width * (0.22 + Math.random() * 0.56);
@@ -828,30 +1041,32 @@ export function SkyBackdrop({
           lightning.flash = 0.28;
           lightning.boltAlpha = 0.5;
         }
+      } else {
+        lightning.flash = 0;
+        lightning.boltAlpha = 0;
       }
 
-      // 1. Render WebGL GLSL sky + perspective volumetric clouds + celestial lighting
       if (gl && prog) {
         gl.useProgram(prog);
         gl.uniform2f(uniforms.uRes, glCanvas.width, glCanvas.height);
         gl.uniform1f(uniforms.uTime, tick);
-        gl.uniform3f(uniforms.uZenith, zenith[0], zenith[1], zenith[2]);
-        gl.uniform3f(uniforms.uMidSky, midSky[0], midSky[1], midSky[2]);
-        gl.uniform3f(uniforms.uHorizon, horizon[0], horizon[1], horizon[2]);
-        gl.uniform3f(uniforms.uHorizonGlow, horizonGlow[0], horizonGlow[1], horizonGlow[2]);
-        gl.uniform1f(uniforms.uHorizonGlowAmt, horizonGlowAmt);
-        gl.uniform3f(uniforms.uCloudLit, cloudLit[0], cloudLit[1], cloudLit[2]);
-        gl.uniform3f(uniforms.uCloudShadow, cloudShadow[0], cloudShadow[1], cloudShadow[2]);
-        gl.uniform3f(uniforms.uSunColor, sunColor[0], sunColor[1], sunColor[2]);
-        gl.uniform3f(uniforms.uRimColor, rimColor[0], rimColor[1], rimColor[2]);
-        gl.uniform2f(uniforms.uSunPos, sunPos[0], sunPos[1]);
-        gl.uniform1f(uniforms.uSunIntensity, sunIntensity);
-        gl.uniform1f(uniforms.uIsNight, isNight ? 1.0 : 0.0);
-        gl.uniform1f(uniforms.uMoonIntensity, moonIntensity);
-        gl.uniform1f(uniforms.uCloudCover, cloudCover);
-        gl.uniform1f(uniforms.uCloudOpacity, cloudOpacity);
-        gl.uniform1f(uniforms.uCloudSpeed, cloudSpeed);
-        gl.uniform1f(uniforms.uFogAmount, fogAmount);
+        gl.uniform3f(uniforms.uZenith, cur.zenith[0], cur.zenith[1], cur.zenith[2]);
+        gl.uniform3f(uniforms.uMidSky, cur.midSky[0], cur.midSky[1], cur.midSky[2]);
+        gl.uniform3f(uniforms.uHorizon, cur.horizon[0], cur.horizon[1], cur.horizon[2]);
+        gl.uniform3f(uniforms.uHorizonGlow, cur.horizonGlow[0], cur.horizonGlow[1], cur.horizonGlow[2]);
+        gl.uniform1f(uniforms.uHorizonGlowAmt, cur.horizonGlowAmt);
+        gl.uniform3f(uniforms.uCloudLit, cur.cloudLit[0], cur.cloudLit[1], cur.cloudLit[2]);
+        gl.uniform3f(uniforms.uCloudShadow, cur.cloudShadow[0], cur.cloudShadow[1], cur.cloudShadow[2]);
+        gl.uniform3f(uniforms.uSunColor, cur.sunColor[0], cur.sunColor[1], cur.sunColor[2]);
+        gl.uniform3f(uniforms.uRimColor, cur.rimColor[0], cur.rimColor[1], cur.rimColor[2]);
+        gl.uniform2f(uniforms.uSunPos, cur.sunPos[0], cur.sunPos[1]);
+        gl.uniform1f(uniforms.uSunIntensity, cur.sunIntensity);
+        gl.uniform1f(uniforms.uIsNight, cur.isNight);
+        gl.uniform1f(uniforms.uMoonIntensity, cur.moonIntensity);
+        gl.uniform1f(uniforms.uCloudCover, cur.cloudCover);
+        gl.uniform1f(uniforms.uCloudOpacity, cur.cloudOpacity);
+        gl.uniform1f(uniforms.uCloudSpeed, cur.cloudSpeed);
+        gl.uniform1f(uniforms.uFogAmount, cur.fogAmount);
         gl.uniform1f(uniforms.uFlash, lightning.flash);
         gl.uniform2f(
           uniforms.uFlashPos,
@@ -861,20 +1076,19 @@ export function SkyBackdrop({
         gl.drawArrays(gl.TRIANGLES, 0, 6);
       }
 
-      // 2. Render 2D Canvas Stars, Rain, Bokeh Snow, Wind & Forked Lightning
       fxCtx.clearRect(0, 0, width, height);
 
-      if (stars.length > 0) {
+      if (cur.starVisibility > 0.015) {
         for (const st of stars) {
           const twinkle = 0.45 + 0.55 * Math.sin(tick * st.speed + st.phase);
-          fxCtx.fillStyle = `rgba(236, 246, 255, ${(st.alpha * twinkle).toFixed(3)})`;
+          fxCtx.fillStyle = `rgba(236, 246, 255, ${(st.alpha * twinkle * cur.starVisibility).toFixed(3)})`;
           fxCtx.beginPath();
           fxCtx.arc(st.x, st.y, st.radius, 0, Math.PI * 2);
           fxCtx.fill();
         }
       }
 
-      if (isThunder && lightning.boltAlpha > 0.02 && lightning.segments.length > 0) {
+      if (m.isThunder && lightning.boltAlpha > 0.02 && lightning.segments.length > 0) {
         fxCtx.save();
         fxCtx.lineCap = 'round';
         fxCtx.lineJoin = 'round';
@@ -902,9 +1116,9 @@ export function SkyBackdrop({
 
       if (drops.length > 0) {
         fxCtx.lineCap = 'round';
-        const colorRgb = isJoseon ? '224, 210, 186' : isDusk ? '245, 210, 190' : '212, 236, 255';
+        const colorRgb = m.isJoseon ? '224, 210, 186' : m.isDusk ? '245, 210, 190' : '212, 236, 255';
         for (const d of drops) {
-          if (!prefersReducedMotion) {
+          if (!prefersReducedMotion && !snapToTarget) {
             d.x += d.vx * (dtSec * 60);
             d.y += d.vy * (dtSec * 60);
             if (d.y > height + 30) {
@@ -930,7 +1144,7 @@ export function SkyBackdrop({
 
       if (flakes.length > 0) {
         for (const fl of flakes) {
-          if (!prefersReducedMotion) {
+          if (!prefersReducedMotion && !snapToTarget) {
             fl.x += (fl.vx + Math.sin(tick * fl.freq + fl.phase) * 0.55) * (dtSec * 60);
             fl.y += fl.vy * (dtSec * 60);
             if (fl.y > height + 16) {
@@ -961,7 +1175,7 @@ export function SkyBackdrop({
       if (windStreaks.length > 0) {
         fxCtx.lineCap = 'round';
         for (const ws of windStreaks) {
-          if (!prefersReducedMotion) {
+          if (!prefersReducedMotion && !snapToTarget) {
             ws.x += ws.vx * (dtSec * 60);
             if (ws.x > width + 80) {
               ws.x = -ws.len - 40;
@@ -980,53 +1194,52 @@ export function SkyBackdrop({
           fxCtx.stroke();
         }
       }
+    };
 
+    const drawLoop = (now: number) => {
+      stepAndRender(now, false);
       if (!prefersReducedMotion) {
         rafId = window.requestAnimationFrame((t) => {
           if (paused) {
-            rafId = window.requestAnimationFrame(drawFrame);
+            rafId = window.requestAnimationFrame(drawLoop);
             return;
           }
-          drawFrame(t);
+          drawLoop(t);
         });
       }
     };
 
-    drawFrame(performance.now());
+    forceDrawRef.current = () => {
+      if (prefersReducedMotion) {
+        stepAndRender(performance.now(), true);
+      }
+    };
+
+    if (captureRef) {
+      captureRef.current = () => {
+        stepAndRender(performance.now(), true);
+        if (gl) gl.finish();
+        return { glCanvas, fxCanvas };
+      };
+    }
+
+    drawLoop(performance.now());
 
     return () => {
       window.removeEventListener('resize', resize);
       document.removeEventListener('visibilitychange', handleVisibility);
       if (rafId) window.cancelAnimationFrame(rafId);
+      if (captureRef) captureRef.current = null;
+      rebuildFxRef.current = null;
+      forceDrawRef.current = null;
     };
-  }, [
-    tone,
-    conditionCode,
-    era,
-    resolvedTime,
-    toneToken.gradient,
-    isJoseon,
-    isNight,
-    isDawn,
-    isMorning,
-    isDusk,
-    isSunny,
-    isPartlyCloudy,
-    isOvercast,
-    isFog,
-    isThunder,
-    isHeavyRain,
-    isRain,
-    isDrizzle,
-    isSnow,
-    isWindy,
-  ]);
+  }, []);
 
   const blurPx = (clampedBlur * 22).toFixed(1);
-  const brightness = (1 - clampedBlur * 0.58).toFixed(3); // 1.0 -> 0.42 for crisp >=4.5:1 story contrast
+  const brightness = (1 - clampedBlur * 0.46).toFixed(3);
   const isBrightSky = !isNight && (isMorning || tone === 'clear-mild' || tone === 'snow');
   const baseScrim = isBrightSky ? 0.24 : 0.14;
-  const scrimOpacity = Math.min(0.88, baseScrim + clampedBlur * 0.62).toFixed(3);
+  const scrimOpacity = Math.min(0.76, baseScrim + clampedBlur * 0.48).toFixed(3);
 
   const layerStyle = {
     filter: clampedBlur > 0.01 ? `blur(${blurPx}px) brightness(${brightness})` : undefined,
@@ -1053,7 +1266,7 @@ export function SkyBackdrop({
         class="absolute inset-0 transition-opacity duration-150"
         style={{
           background:
-            'linear-gradient(180deg, rgba(6,11,20,0.28) 0%, rgba(6,11,20,0.14) 34%, rgba(6,11,20,0.84) 100%)',
+            'linear-gradient(180deg, rgba(6,11,20,0.26) 0%, rgba(6,11,20,0.14) 36%, rgba(6,11,20,0.80) 100%)',
           opacity: scrimOpacity,
         }}
       />

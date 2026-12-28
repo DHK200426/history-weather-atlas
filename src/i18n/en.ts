@@ -132,4 +132,26 @@ export const en: Messages = {
     backHome: 'Back to Home',
     availableDatesHeading: 'Verified Dates in the Archive',
   },
+  customDay: {
+    title: 'My Day Sky',
+    sameDayHistoryHeading: 'On this same date in other years',
+    sameDayEmptyLink: 'Explore other dates on the map',
+    timeSlots: {
+      dawn: 'Dawn',
+      day: 'Day',
+      dusk: 'Sunset',
+      night: 'Night',
+    },
+    basisDailyMean: 'Daily Avg',
+    saveStoryCard: 'Save 9:16 Image',
+    copyShareLink: 'Copy Share Link',
+    registerAnother: 'Check Another Day',
+    privacyCaution:
+      'The share URL includes your title, date, and city. Please avoid real names or sensitive info.',
+    generatingPostcard: 'Creating 9:16 postcard PNG…',
+    savedPostcard: 'Saved 9:16 postcard PNG',
+    sharedPostcard: 'Shared 9:16 postcard image',
+    postcardError: 'Could not generate postcard image',
+    copiedLink: 'Share link copied',
+  },
 };

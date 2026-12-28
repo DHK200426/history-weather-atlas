@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import maplibregl, { type GeoJSONSource, type Map as MapLibreMap } from 'maplibre-gl';
+import type { GeoJSONSource, Map as MapLibreMap, Marker } from 'maplibre-gl';
 import type { HistoricalEvent } from '@/types/event';
 import { resolveMapStyle, type MapProjection, type MapStyleId } from '@/lib/map-style';
 import type { ThemeMode } from '@/lib/theme-mode';
@@ -7,14 +7,38 @@ import { formatSolarYearShort } from '@/lib/date-utils';
 import { getWeatherEmoji } from '@/lib/theme';
 import { isFiniteNumber } from '@/lib/safe-url';
 
+type MapLibreModule = typeof import('maplibre-gl');
+
 export interface WorldMapProps {
   events: HistoricalEvent[];
   activeEventId: string | null;
+  hoveredEventId: string | null;
   theme: ThemeMode;
   mapStyleId: MapStyleId;
   projection: MapProjection;
   onSelectEvent: (eventId: string) => void;
   onOpenEvent: (event: HistoricalEvent) => void;
+  onHoverEvent: (eventId: string | null) => void;
+}
+
+interface CachedMarkerEntry {
+  event: HistoricalEvent;
+  marker: Marker;
+  wrap: HTMLDivElement;
+  card: HTMLButtonElement;
+  anchor: HTMLDivElement;
+  pulse: HTMLSpanElement;
+}
+
+function haversineKm(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const R = 6371.0088;
+  const toRad = (deg: number) => (deg * Math.PI) / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLng = toRad(lng2 - lng1);
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
 function getSafeViewportPadding(): { top: number; bottom: number; left: number; right: number } {
@@ -85,17 +109,22 @@ function attachEventLayers(
   }
 }
 
-function buildMapPointCardEl(
+/**
+ * Compact pill marker (year · metric, plus place name on active) to prevent overlap & deck duplication.
+ * Cached once per event list so active/hover transitions toggle CSS classes smoothly without DOM recreation.
+ */
+function buildMapPillMarker(
   event: HistoricalEvent,
-  isActive: boolean,
+  getActiveId: () => string | null,
   onSelect: (id: string) => void,
   onOpen: (ev: HistoricalEvent) => void,
-): HTMLDivElement {
+  onHover: (id: string | null) => void,
+): Omit<CachedMarkerEntry, 'marker'> {
   const regionColor = event.region === 'kr' ? '#e07a5f' : '#38bdf8';
   const isDoc = event.weather.measurement === 'documentary';
 
   const wrap = document.createElement('div');
-  wrap.className = `hwa-point-card-wrap${isActive ? ' is-active' : ''}`;
+  wrap.className = 'hwa-point-card-wrap';
   wrap.style.setProperty('--pin-color', regionColor);
   wrap.style.setProperty(
     '--pin-glow',
@@ -104,27 +133,13 @@ function buildMapPointCardEl(
 
   const card = document.createElement('button');
   card.type = 'button';
-  card.className = `hwa-point-card${isActive ? ' is-active' : ''}`;
-  card.setAttribute(
-    'aria-label',
-    `${event.title} (${event.location.name}) — ${isActive ? '상세 보기' : '선택'}`,
-  );
-
-  const topRow = document.createElement('div');
-  topRow.className = 'hwa-point-card-top';
-
-  const leftMeta = document.createElement('div');
-  leftMeta.className = 'hwa-point-card-meta';
-
-  const dotBadge = document.createElement('span');
-  dotBadge.className = 'hwa-point-card-region-dot';
-  dotBadge.style.background = regionColor;
+  card.className = 'hwa-point-card';
+  card.title = `${event.title} (${event.location.name}) — 상세 보기`;
+  card.setAttribute('aria-label', `${event.title} (${event.location.name})`);
 
   const yearSpan = document.createElement('span');
   yearSpan.className = 'hwa-point-card-year';
   yearSpan.textContent = formatSolarYearShort(event.solar_year);
-
-  leftMeta.append(dotBadge, yearSpan);
 
   const metricSpan = document.createElement('span');
   metricSpan.className = `hwa-point-card-metric${isDoc ? ' is-doc' : ''}`;
@@ -143,151 +158,201 @@ function buildMapPointCardEl(
     metricSpan.textContent = `${emoji} ${event.weather.label}`;
   }
 
-  topRow.append(leftMeta, metricSpan);
+  const placeSpan = document.createElement('span');
+  placeSpan.className = 'hwa-point-card-place';
+  placeSpan.textContent = event.location.name;
 
-  const titleEl = document.createElement('div');
-  titleEl.className = 'hwa-point-card-title';
-  titleEl.textContent = event.title;
+  card.append(yearSpan, metricSpan, placeSpan);
 
-  const foot = document.createElement('div');
-  foot.className = 'hwa-point-card-foot';
-
-  const placeTxt = document.createElement('span');
-  placeTxt.className = 'hwa-point-card-place-text';
-  placeTxt.textContent = event.location.name;
-  foot.appendChild(placeTxt);
-
-  if (isActive) {
-    const cta = document.createElement('span');
-    cta.className = 'hwa-point-card-cta';
-    cta.textContent = '→';
-    foot.appendChild(cta);
-  }
-
-  card.append(topRow, titleEl, foot);
   card.addEventListener('click', (e) => {
     e.stopPropagation();
-    if (isActive) {
+    if (getActiveId() === event.id) {
       onOpen(event);
     } else {
       onSelect(event.id);
     }
   });
+  card.addEventListener('pointerenter', () => onHover(event.id));
+  card.addEventListener('pointerleave', () => onHover(null));
 
   const stem = document.createElement('div');
   stem.className = 'hwa-point-stem';
 
   const anchor = document.createElement('div');
-  anchor.className = `hwa-point-anchor${isActive ? ' is-active' : ''}`;
-  if (isActive) {
-    const pulse = document.createElement('span');
-    pulse.className = 'hwa-point-anchor-pulse';
-    anchor.appendChild(pulse);
-  }
+  anchor.className = 'hwa-point-anchor';
+
+  const pulse = document.createElement('span');
+  pulse.className = 'hwa-point-anchor-pulse';
+  pulse.style.display = 'none';
+  anchor.appendChild(pulse);
+
   const core = document.createElement('span');
   core.className = 'hwa-point-anchor-dot';
   anchor.appendChild(core);
 
   wrap.append(card, stem, anchor);
-  return wrap;
+  return { event, wrap, card, anchor, pulse };
+}
+
+/** Apply vertical stagger offset for markers projecting within 36px of each other on screen */
+function staggerOverlappingMarkers(
+  map: MapLibreMap,
+  entries: Map<string, CachedMarkerEntry>,
+  activeId: string | null,
+): void {
+  const items = Array.from(entries.values()).map((entry) => ({
+    entry,
+    pt: map.project([entry.event.location.lng, entry.event.location.lat]),
+  }));
+
+  // Keep active event at base slot (0) when staggering a cluster
+  items.sort((a, b) => {
+    if (a.entry.event.id === activeId) return -1;
+    if (b.entry.event.id === activeId) return 1;
+    return a.entry.event.id.localeCompare(b.entry.event.id);
+  });
+
+  const placed: Array<{ x: number; y: number; count: number }> = [];
+  for (const { entry, pt } of items) {
+    let stackIdx = 0;
+    let matchedGroup: { x: number; y: number; count: number } | null = null;
+    for (const grp of placed) {
+      if (Math.hypot(pt.x - grp.x, pt.y - grp.y) < 36) {
+        matchedGroup = grp;
+        break;
+      }
+    }
+    if (matchedGroup) {
+      stackIdx = matchedGroup.count;
+      matchedGroup.count += 1;
+    } else {
+      placed.push({ x: pt.x, y: pt.y, count: 1 });
+    }
+    entry.marker.setOffset([0, 6 - stackIdx * 32]);
+  }
 }
 
 export function WorldMap({
   events,
   activeEventId,
+  hoveredEventId,
   theme,
   mapStyleId,
   projection,
   onSelectEvent,
   onOpenEvent,
+  onHoverEvent,
 }: WorldMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
-  const pointMarkersRef = useRef<maplibregl.Marker[]>([]);
+  const maplibreModRef = useRef<MapLibreModule | null>(null);
+  const markerMapRef = useRef<Map<string, CachedMarkerEntry>>(new Map());
   const flyTimerRef = useRef<number | null>(null);
   const prevEventsSigRef = useRef<string>('');
   const appliedStyleKeyRef = useRef<string>('');
+
   const eventsRef = useRef<HistoricalEvent[]>(events);
   const activeIdRef = useRef<string | null>(activeEventId);
+  const hoveredIdRef = useRef<string | null>(hoveredEventId);
   const projectionRef = useRef<MapProjection>(projection);
   const onSelectRef = useRef(onSelectEvent);
   const onOpenRef = useRef(onOpenEvent);
+  const onHoverRef = useRef(onHoverEvent);
+
   const [mapReady, setMapReady] = useState(false);
   const [mapError, setMapError] = useState<string | null>(null);
 
   eventsRef.current = events;
   activeIdRef.current = activeEventId;
+  hoveredIdRef.current = hoveredEventId;
   projectionRef.current = projection;
   onSelectRef.current = onSelectEvent;
   onOpenRef.current = onOpenEvent;
+  onHoverRef.current = onHoverEvent;
 
-  // 1. Initialize MapLibre GL JS once
+  // 1. Dynamically import maplibre-gl (code-split) and initialize once
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
+    let cancelled = false;
+    let map: MapLibreMap | null = null;
 
-    const first = eventsRef.current[0];
-    const initialCenter: [number, number] = first
-      ? [first.location.lng, first.location.lat]
-      : [127.0, 37.5];
-
-    appliedStyleKeyRef.current = `${mapStyleId}:${theme}`;
-
-    let map: MapLibreMap;
-    try {
-      map = new maplibregl.Map({
-        container,
-        style: resolveMapStyle(mapStyleId, theme),
-        center: initialCenter,
-        zoom: first ? 3.2 : 2.1,
-        minZoom: 1.0,
-        maxZoom: 16,
-        pitchWithRotate: true,
-        dragRotate: true,
-        attributionControl: false,
-        canvasContextAttributes: {
-          preserveDrawingBuffer: true,
-        },
-      });
-    } catch (err) {
-      setMapError(err instanceof Error ? err.message : 'WebGL map initialization failed');
-      return;
-    }
-
-    mapRef.current = map;
-
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-    map.addControl(
-      new maplibregl.AttributionControl({
-        compact: true,
-        customAttribution: 'OpenFreeMap · OpenMapTiles · Esri',
-      }),
-      'bottom-right',
-    );
-
-    const handleStyleLoad = () => {
+    void (async () => {
       try {
-        map.setProjection({ type: projectionRef.current });
-      } catch {
-        // Fallback silently on older WebGL drivers
+        const mod = await import('maplibre-gl');
+        if (cancelled) return;
+        maplibreModRef.current = mod;
+
+        const first = eventsRef.current[0];
+        const initialCenter: [number, number] = first
+          ? [first.location.lng, first.location.lat]
+          : [127.0, 37.5];
+
+        appliedStyleKeyRef.current = `${mapStyleId}:${theme}`;
+
+        map = new mod.Map({
+          container,
+          style: resolveMapStyle(mapStyleId, theme),
+          center: initialCenter,
+          zoom: first ? 3.2 : 2.1,
+          minZoom: 1.0,
+          maxZoom: 16,
+          pitchWithRotate: true,
+          dragRotate: true,
+          attributionControl: false,
+          canvasContextAttributes: {
+            preserveDrawingBuffer: true,
+          },
+        });
+
+        mapRef.current = map;
+
+        map.addControl(new mod.NavigationControl({ showCompass: false }), 'top-right');
+        map.addControl(
+          new mod.AttributionControl({
+            compact: true,
+            customAttribution: 'OpenFreeMap · OpenMapTiles · Esri',
+          }),
+          'bottom-right',
+        );
+
+        const handleStyleLoad = () => {
+          if (!map || cancelled) return;
+          try {
+            map.setProjection({ type: projectionRef.current });
+          } catch {
+            // Fallback silently on older WebGL drivers
+          }
+          attachEventLayers(map, eventsRef.current, activeIdRef.current);
+          setMapReady(true);
+        };
+
+        const handleZoomEnd = () => {
+          if (!map || cancelled) return;
+          staggerOverlappingMarkers(map, markerMapRef.current, activeIdRef.current);
+        };
+
+        map.on('style.load', handleStyleLoad);
+        map.on('load', handleStyleLoad);
+        map.on('zoomend', handleZoomEnd);
+
+        map.on('error', (ev) => {
+          if (!ev.error) return;
+          console.warn('[MapLibre]', ev.error.message);
+        });
+      } catch (err) {
+        if (!cancelled) {
+          setMapError(err instanceof Error ? err.message : 'WebGL map initialization failed');
+        }
       }
-      attachEventLayers(map, eventsRef.current, activeIdRef.current);
-      setMapReady(true);
-    };
-
-    map.on('style.load', handleStyleLoad);
-    map.on('load', handleStyleLoad);
-
-    map.on('error', (ev) => {
-      if (!ev.error) return;
-      console.warn('[MapLibre]', ev.error.message);
-    });
+    })();
 
     return () => {
+      cancelled = true;
       if (flyTimerRef.current) window.clearTimeout(flyTimerRef.current);
-      for (const m of pointMarkersRef.current) m.remove();
-      pointMarkersRef.current = [];
-      map.remove();
+      for (const entry of markerMapRef.current.values()) entry.marker.remove();
+      markerMapRef.current.clear();
+      map?.remove();
       mapRef.current = null;
     };
   }, []);
@@ -316,45 +381,80 @@ export function WorldMap({
     }
   }, [projection, mapReady]);
 
-  // 4. Render event cards at EVERY event coordinate + sync safe-area camera
+  // 4. Build & cache markers ONLY when `events` changes (zero DOM rebuild on active/hover change)
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !mapReady) return;
+    const mod = maplibreModRef.current;
+    if (!map || !mod || !mapReady) return;
 
-    if (map.isStyleLoaded()) {
-      attachEventLayers(map, events, activeEventId);
-    }
+    for (const entry of markerMapRef.current.values()) entry.marker.remove();
+    markerMapRef.current.clear();
 
-    for (const m of pointMarkersRef.current) m.remove();
-    pointMarkersRef.current = [];
-
-    const activeEvent = events.find((e) => e.id === activeEventId) ?? events[0] ?? null;
-    if (!activeEvent) return;
-
-    const ordered = [...events].sort((a, b) =>
-      a.id === activeEvent.id ? 1 : b.id === activeEvent.id ? -1 : 0,
-    );
-
-    for (const ev of ordered) {
-      const isActive = ev.id === activeEvent.id;
-      const el = buildMapPointCardEl(
+    for (const ev of events) {
+      const built = buildMapPillMarker(
         ev,
-        isActive,
+        () => activeIdRef.current,
         (id) => onSelectRef.current(id),
         (item) => onOpenRef.current(item),
+        (id) => onHoverRef.current(id),
       );
-      const marker = new maplibregl.Marker({
-        element: el,
+      const marker = new mod.Marker({
+        element: built.wrap,
         anchor: 'bottom',
         offset: [0, 6],
       })
         .setLngLat([ev.location.lng, ev.location.lat])
         .addTo(map);
-      pointMarkersRef.current.push(marker);
+      markerMapRef.current.set(ev.id, { ...built, marker });
     }
 
+    staggerOverlappingMarkers(map, markerMapRef.current, activeIdRef.current);
+
+    if (map.isStyleLoaded()) {
+      attachEventLayers(map, events, activeIdRef.current);
+    }
+  }, [events, mapReady]);
+
+  // 5. Lightweight class/zIndex toggle when activeEventId or hoveredEventId changes
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapReady) return;
+
+    const resolvedActiveId =
+      events.some((e) => e.id === activeEventId) ? activeEventId : (events[0]?.id ?? null);
+
+    for (const [id, entry] of markerMapRef.current.entries()) {
+      const isActive = id === resolvedActiveId;
+      const isHover = id === hoveredEventId && !isActive;
+
+      entry.wrap.classList.toggle('is-active', isActive);
+      entry.wrap.classList.toggle('is-hover', isHover);
+      entry.card.classList.toggle('is-active', isActive);
+      entry.card.classList.toggle('is-hover', isHover);
+      entry.anchor.classList.toggle('is-active', isActive);
+      entry.pulse.style.display = isActive ? 'block' : 'none';
+      entry.marker.getElement().style.zIndex = isActive ? '15' : isHover ? '14' : '5';
+    }
+
+    staggerOverlappingMarkers(map, markerMapRef.current, resolvedActiveId);
+
+    if (map.isStyleLoaded()) {
+      const src = map.getSource('events') as GeoJSONSource | undefined;
+      src?.setData(buildEventsGeoJson(events, resolvedActiveId));
+    }
+  }, [events, activeEventId, hoveredEventId, mapReady]);
+
+  // 6. Smooth camera navigation (easeTo for <1,500km, flyTo for long distance, stop before move, 220ms debounce)
+  useEffect(() => {
+    const map = mapRef.current;
+    const mod = maplibreModRef.current;
+    if (!map || !mod || !mapReady) return;
+
+    const activeEvent = events.find((e) => e.id === activeEventId) ?? events[0] ?? null;
+    if (!activeEvent) return;
+
     const eventsSig = events.map((e) => e.id).join('|');
-    const isDateOrFilterChange = eventsSig !== prevEventsSigRef.current;
+    const isDateChange = eventsSig !== prevEventsSigRef.current;
     prevEventsSigRef.current = eventsSig;
 
     if (flyTimerRef.current) window.clearTimeout(flyTimerRef.current);
@@ -364,23 +464,38 @@ export function WorldMap({
       const padding = getSafeViewportPadding();
       const isSmallScreen = window.innerWidth < 640;
 
-      if (projectionRef.current === 'mercator' && isDateOrFilterChange && events.length >= 2) {
+      map.stop();
+
+      if (projectionRef.current === 'mercator' && isDateChange && events.length >= 2) {
         const lngs = events.map((e) => e.location.lng);
         const lats = events.map((e) => e.location.lat);
         const lngSpan = Math.max(...lngs) - Math.min(...lngs);
         if (lngSpan <= 135) {
-          const bounds = new maplibregl.LngLatBounds(
+          const bounds = new mod.LngLatBounds(
             [Math.min(...lngs), Math.min(...lats)],
             [Math.max(...lngs), Math.max(...lats)],
           );
           map.fitBounds(bounds, {
             padding,
             maxZoom: isSmallScreen ? 4.0 : 4.8,
-            duration: prefersReducedMotion ? 0 : 820,
+            duration: prefersReducedMotion ? 0 : 720,
             essential: true,
           });
           return;
         }
+      }
+
+      const center = map.getCenter();
+      const distKm = haversineKm(center.lat, center.lng, activeEvent.location.lat, activeEvent.location.lng);
+
+      if (distKm < 1500 && !isDateChange) {
+        map.easeTo({
+          center: [activeEvent.location.lng, activeEvent.location.lat],
+          padding,
+          duration: prefersReducedMotion ? 0 : 520,
+          essential: true,
+        });
+        return;
       }
 
       const targetZoom =
@@ -398,10 +513,10 @@ export function WorldMap({
         padding,
         speed: 1.25,
         curve: 1.32,
-        duration: prefersReducedMotion ? 0 : 860,
+        duration: prefersReducedMotion ? 0 : 820,
         essential: true,
       });
-    }, isDateOrFilterChange ? 20 : 150);
+    }, isDateChange ? 20 : 220);
 
     return () => {
       if (flyTimerRef.current) window.clearTimeout(flyTimerRef.current);

@@ -561,7 +561,10 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
 
   ctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
   ctx.font = `400 15px ${SANS}`;
-  ctx.fillText(`history-weather-atlas.pages.dev/${event.mmdd}/${event.slug}/`, W - M, ftY + 54);
+  const footerUrl = event.id.startsWith('custom-')
+    ? 'history-weather-atlas.pages.dev'
+    : `history-weather-atlas.pages.dev/${event.mmdd}/${event.slug}/`;
+  ctx.fillText(footerUrl, W - M, ftY + 54);
   ctx.textAlign = 'left';
 
   // Trigger clean PNG download

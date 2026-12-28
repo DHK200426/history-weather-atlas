@@ -8,7 +8,6 @@ import {
   isValidMmdd,
   pickRandomActiveDay,
 } from '@/lib/date-utils';
-import { getGradeToken } from '@/lib/theme';
 
 export interface DatePickerModalProps {
   open: boolean;
@@ -24,22 +23,36 @@ const WEEKDAYS_KO = ['일', '월', '화', '수', '목', '금', '토'];
 const WEEKDAYS_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const REF_LEAP_YEAR = 2024;
 
-/** Parse flexible direct date inputs: "12-28", "12/28", "12.28", "1228", "3 1", "12월 28일" */
-function parseDirectDateInput(raw: string): string | null {
+/** Extract MM-DD from native YYYY-MM-DD (ignoring any entered year) or fallback formats */
+function parseDateToMmdd(raw: string): string | null {
   const trimmed = raw.trim();
   if (!trimmed) return null;
 
-  // Compact 4-digit MMDD (e.g. "0301", "1228")
+  // Native <input type="date"> or full date with year (e.g. "1995-03-01", "2024/02/29", "1950.12.24")
+  const fullMatch = trimmed.match(/^\d{1,4}\s*[-/.\s]\s*(\d{1,2})\s*[-/.\s]\s*(\d{1,2})$/);
+  if (fullMatch) {
+    const m = Number.parseInt(fullMatch[1], 10);
+    const d = Number.parseInt(fullMatch[2], 10);
+    const mmdd = `${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    return isValidMmdd(mmdd) ? mmdd : null;
+  }
+
+  // 8-digit YYYYMMDD -> extract MMDD
+  if (/^\d{8}$/.test(trimmed)) {
+    const mmdd = `${trimmed.slice(4, 6)}-${trimmed.slice(6, 8)}`;
+    return isValidMmdd(mmdd) ? mmdd : null;
+  }
+
+  // 4-digit MMDD
   if (/^\d{4}$/.test(trimmed)) {
     const mmdd = `${trimmed.slice(0, 2)}-${trimmed.slice(2, 4)}`;
     return isValidMmdd(mmdd) ? mmdd : null;
   }
 
-  // Extract 2 numbers separated by -, /, ., space, or Korean 월/일
-  const match = trimmed.match(/^(\d{1,2})\s*(?:월|[-/.\s])\s*(\d{1,2})\s*일?$/);
-  if (!match) return null;
-  const m = Number.parseInt(match[1], 10);
-  const d = Number.parseInt(match[2], 10);
+  const shortMatch = trimmed.match(/^(\d{1,2})\s*(?:월|[-/.\s])\s*(\d{1,2})\s*일?$/);
+  if (!shortMatch) return null;
+  const m = Number.parseInt(shortMatch[1], 10);
+  const d = Number.parseInt(shortMatch[2], 10);
   if (!Number.isFinite(m) || !Number.isFinite(d)) return null;
   const mmdd = `${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
   return isValidMmdd(mmdd) ? mmdd : null;
@@ -57,14 +70,14 @@ export function DatePickerModal({
   const initialMonth = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
   const [viewMonth, setViewMonth] = useState(initialMonth);
   const [monthGridOpen, setMonthGridOpen] = useState(false);
-  const [inputValue, setInputValue] = useState(currentMmdd);
+  const [inputValue, setInputValue] = useState(`${REF_LEAP_YEAR}-${currentMmdd}`);
   const [inputError, setInputError] = useState<string | null>(null);
 
   useEffect(() => {
     if (open) {
       setViewMonth(Number.parseInt(currentMmdd.slice(0, 2), 10) || 1);
       setMonthGridOpen(false);
-      setInputValue(currentMmdd);
+      setInputValue(`${REF_LEAP_YEAR}-${currentMmdd}`);
       setInputError(null);
     }
   }, [open, currentMmdd]);
@@ -126,11 +139,30 @@ export function DatePickerModal({
     onClose();
   };
 
+  const parsedInputMmdd = parseDateToMmdd(inputValue);
+  const submitLabel = parsedInputMmdd
+    ? `${Number.parseInt(parsedInputMmdd.slice(0, 2), 10)}/${Number.parseInt(parsedInputMmdd.slice(3, 5), 10)} 이동`
+    : '이동';
+
+  const handleInputChange = (val: string) => {
+    setInputValue(val);
+    if (inputError) setInputError(null);
+
+    const parsed = parseDateToMmdd(val);
+    if (parsed) {
+      const nextMonth = Number.parseInt(parsed.slice(0, 2), 10);
+      if (nextMonth >= 1 && nextMonth <= 12) {
+        setViewMonth(nextMonth);
+        setMonthGridOpen(false);
+      }
+    }
+  };
+
   const handleDirectSubmit = (e: Event) => {
     e.preventDefault();
-    const parsed = parseDirectDateInput(inputValue);
+    const parsed = parseDateToMmdd(inputValue);
     if (!parsed) {
-      setInputError('예: 03-01, 12/28, 3월 1일 형식으로 입력해 주세요');
+      setInputError('유효한 날짜를 선택해 주세요');
       return;
     }
     setInputError(null);
@@ -164,26 +196,22 @@ export function DatePickerModal({
           </button>
         </div>
 
-        {/* Direct Date Input */}
+        {/* Native Date Picker (extracts MM-DD regardless of entered year) */}
         <form onSubmit={handleDirectSubmit} class="mt-3.5">
           <div class="flex items-center gap-1.5">
             <input
-              type="text"
-              inputMode="numeric"
+              type="date"
               value={inputValue}
-              onInput={(e) => {
-                setInputValue((e.currentTarget as HTMLInputElement).value);
-                if (inputError) setInputError(null);
-              }}
-              placeholder="직접 입력 (예: 03-01, 12월 28일)"
-              aria-label="날짜 직접 입력"
-              class="h-10 min-w-0 flex-1 rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] placeholder:text-[var(--hwa-text-muted)] focus:border-[var(--hwa-accent)] focus:outline-none"
+              onInput={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}
+              onChange={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}
+              aria-label="날짜 선택 (연도와 무관하게 월·일만 반영)"
+              class="h-10 min-w-0 flex-1 rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] focus:border-[var(--hwa-accent)] focus:outline-none"
             />
             <button
               type="submit"
-              class="h-10 shrink-0 rounded-xl bg-[var(--hwa-chip-active-bg)] px-4 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90"
+              class="h-10 shrink-0 rounded-xl bg-[var(--hwa-chip-active-bg)] px-3.5 text-xs font-bold tabular-nums text-[var(--hwa-chip-active-text)] transition hover:opacity-90"
             >
-              이동
+              {submitLabel}
             </button>
           </div>
           {inputError && (
@@ -193,7 +221,7 @@ export function DatePickerModal({
           )}
         </form>
 
-        {/* Month Navigation Bar (Click Month Title to Toggle 1~12 Month Picker) */}
+        {/* Month Navigation Bar (Click Month to Toggle 1~12 Picker) */}
         <div class="mt-4 flex items-center justify-between px-0.5">
           <button
             type="button"
@@ -212,19 +240,25 @@ export function DatePickerModal({
             onClick={() => setMonthGridOpen((prev) => !prev)}
             class={`inline-flex h-9 items-center gap-1.5 rounded-full px-4 text-base font-bold tracking-[-0.02em] tabular-nums transition ${
               monthGridOpen
-                ? 'bg-[var(--hwa-accent-soft)] text-[var(--hwa-accent-text)] ring-1 ring-[var(--hwa-accent-border)]'
+                ? 'bg-[var(--hwa-accent-soft)] text-[var(--hwa-accent-text)] ring-2 ring-inset ring-[var(--hwa-accent)]'
                 : 'text-[var(--hwa-text)] hover:bg-[var(--hwa-surface-subtle)]'
             }`}
             aria-expanded={monthGridOpen}
             aria-label="월 선택 열기"
           >
             <span>{viewMonth}월</span>
-            <span
-              class={`text-xs transition-transform duration-200 ${monthGridOpen ? 'rotate-180' : ''}`}
+            <svg
+              class={`h-3.5 w-3.5 shrink-0 transition-transform duration-200 ${monthGridOpen ? 'rotate-180' : ''}`}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
               aria-hidden="true"
             >
-              ▾
-            </span>
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
           </button>
 
           <button
@@ -262,13 +296,13 @@ export function DatePickerModal({
                   }}
                   class={`relative flex h-14 flex-col items-center justify-center rounded-2xl text-sm font-bold tabular-nums transition ${
                     isCurrentView
-                      ? 'bg-[var(--hwa-accent-soft)] text-[var(--hwa-accent-text)] ring-1.5 ring-[var(--hwa-accent)]'
+                      ? 'bg-[var(--hwa-accent-soft)] text-[var(--hwa-accent-text)] ring-2 ring-inset ring-[var(--hwa-accent)]'
                       : 'border border-[var(--hwa-border-subtle)] bg-[var(--hwa-surface-subtle)] text-[var(--hwa-text)] hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]'
                   }`}
                 >
                   <span>{m}월</span>
                   {isTodayMonth && (
-                    <span class="mt-0.5 text-[10px] font-semibold text-emerald-500 dark:text-emerald-300">
+                    <span class="mt-0.5 text-[10px] font-semibold text-emerald-600 dark:text-emerald-300">
                       이번 달
                     </span>
                   )}
@@ -305,7 +339,6 @@ export function DatePickerModal({
                 const dayInfo = atlasIndex?.days[cell.mmdd];
                 const isSelected = cell.mmdd === currentMmdd;
                 const isToday = cell.mmdd === todayMmdd;
-                const gradeColor = dayInfo ? getGradeToken(dayInfo.featured_grade).color : undefined;
 
                 return (
                   <button
@@ -313,10 +346,10 @@ export function DatePickerModal({
                     type="button"
                     onClick={() => handlePick(cell.mmdd!)}
                     title={
-                      isToday
-                        ? `오늘 (${viewMonth}월 ${cell.day}일)`
-                        : dayInfo
-                          ? `${viewMonth}월 ${cell.day}일 · ${dayInfo.featured_title}`
+                      dayInfo
+                        ? `${viewMonth}월 ${cell.day}일 · ${dayInfo.featured_title} (${dayInfo.featured_grade}등급)`
+                        : isToday
+                          ? `오늘 (${viewMonth}월 ${cell.day}일)`
                           : `${viewMonth}월 ${cell.day}일`
                     }
                     aria-label={`${viewMonth}월 ${cell.day}일${isToday ? ' (오늘)' : ''}`}
@@ -325,14 +358,14 @@ export function DatePickerModal({
                       isSelected
                         ? 'bg-[var(--hwa-chip-active-bg)] font-bold text-[var(--hwa-chip-active-text)] shadow-sm'
                         : isToday
-                          ? 'bg-emerald-500/18 font-bold text-emerald-700 ring-1.5 ring-emerald-500/80 dark:bg-emerald-400/20 dark:text-emerald-200 dark:ring-emerald-400/80'
+                          ? 'bg-emerald-500/18 font-bold text-emerald-700 ring-2 ring-inset ring-emerald-500/85 dark:bg-emerald-400/20 dark:text-emerald-200 dark:ring-emerald-400/85'
                           : dayInfo
                             ? 'border border-[var(--hwa-border-subtle)] bg-[var(--hwa-surface-subtle)] font-medium text-[var(--hwa-text)] hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]'
                             : 'text-[var(--hwa-text-muted)] hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]'
                     }`}
                   >
                     <span class="leading-none">{cell.day}</span>
-                    {isToday ? (
+                    {isToday && (
                       <span
                         class={`mt-0.5 text-[9px] font-bold leading-none ${
                           isSelected
@@ -342,14 +375,6 @@ export function DatePickerModal({
                       >
                         오늘
                       </span>
-                    ) : dayInfo ? (
-                      <span
-                        class="mt-1 h-1.5 w-1.5 rounded-full"
-                        style={{ background: isSelected ? 'currentColor' : gradeColor }}
-                        aria-hidden="true"
-                      />
-                    ) : (
-                      <span class="mt-1 h-1.5" aria-hidden="true" />
                     )}
                   </button>
                 );
@@ -363,9 +388,8 @@ export function DatePickerModal({
           <button
             type="button"
             onClick={() => handlePick(todayMmdd)}
-            class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/14 px-3 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-500/22 dark:text-emerald-200"
+            class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/14 px-3.5 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-500/22 dark:text-emerald-200"
           >
-            <span class="h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-300" aria-hidden="true" />
             <span>오늘 ({Number(todayMmdd.slice(0, 2))}/{Number(todayMmdd.slice(3, 5))})</span>
           </button>
 

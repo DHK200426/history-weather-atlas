@@ -88,6 +88,27 @@ export interface Messages {
     backHome: string;
     availableDatesHeading: string;
   };
+  customDay: {
+    title: string;
+    sameDayHistoryHeading: string;
+    sameDayEmptyLink: string;
+    timeSlots: {
+      dawn: string;
+      day: string;
+      dusk: string;
+      night: string;
+    };
+    basisDailyMean: string;
+    saveStoryCard: string;
+    copyShareLink: string;
+    registerAnother: string;
+    privacyCaution: string;
+    generatingPostcard: string;
+    savedPostcard: string;
+    sharedPostcard: string;
+    postcardError: string;
+    copiedLink: string;
+  };
 }
 
 export const ko: Messages = {
@@ -215,5 +236,27 @@ export const ko: Messages = {
       '요청하신 날짜나 사건 주소가 아직 아카이브에 없거나 잘못된 경로입니다. 검증된 기록이 남아 있는 날짜로 이동해 보세요.',
     backHome: '첫 화면으로 돌아가기',
     availableDatesHeading: '검증된 기록이 있는 날짜',
+  },
+  customDay: {
+    title: '내 날의 하늘',
+    sameDayHistoryHeading: '같은 날 다른 해에는 이런 하늘이었어요',
+    sameDayEmptyLink: '다른 날짜 지도에서 보기',
+    timeSlots: {
+      dawn: '새벽',
+      day: '낮',
+      dusk: '노을',
+      night: '밤',
+    },
+    basisDailyMean: '일평균',
+    saveStoryCard: '9:16 이미지 저장',
+    copyShareLink: '공유 링크 복사',
+    registerAnother: '다른 날 조회',
+    privacyCaution:
+      '공유 링크에는 제목·날짜·장소가 그대로 포함됩니다. 실명이나 민감한 정보는 입력하지 마세요.',
+    generatingPostcard: '9:16 엽서 이미지를 만드는 중…',
+    savedPostcard: '9:16 엽서 PNG를 저장했어요',
+    sharedPostcard: '9:16 엽서 이미지를 공유했어요',
+    postcardError: '엽서 이미지를 생성하지 못했습니다',
+    copiedLink: '공유 링크를 복사했어요',
   },
 };

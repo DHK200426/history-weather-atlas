@@ -17,13 +17,29 @@ import {
 export interface EventDetailViewProps {
   event: HistoricalEvent;
   locale?: Locale;
-  /** When rendered as an overlay on top of the map; omitted on standalone /{mmdd}/{slug} page */
   onClose?: () => void;
-  /** Optional standalone navigation back link when onClose is absent */
   backHref?: string;
 }
 
 type SlideKey = 'weather' | 'photo' | 'story';
+
+interface MetricItem {
+  key: string;
+  label: string;
+  value: string;
+  accent?: boolean;
+  delta?: number | null;
+}
+
+function stripPhotoConfirmTag(text?: string | null): string {
+  if (!text) return '';
+  return text
+    .replace(/\(\s*확정\s*,\s*/g, '(')
+    .replace(/\s*,\s*확정\s*\)/g, ')')
+    .replace(/\s*\(\s*확정\s*\)/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
 
 export function formatPrimaryTemp(event: HistoricalEvent): string | null {
   const { weather } = event;
@@ -56,7 +72,10 @@ export function EventDetailView({
   const [comparisonLoading, setComparisonLoading] = useState(true);
 
   const pointerStartRef = useRef<{ x: number; y: number; time: number; id: number } | null>(null);
+  const capturedElRef = useRef<HTMLElement | null>(null);
   const axisRef = useRef<'none' | 'x' | 'y'>('none');
+  const slideRefs = useRef<Record<string, HTMLElement | null>>({});
+  const didMountRef = useRef(false);
 
   const sensitive = Boolean(event.sensitive);
   const plate = resolveSkyPlate(
@@ -114,6 +133,29 @@ export function EventDetailView({
     }
   }, [slideIndex, totalSlides]);
 
+  // Synchronize `inert` on off-screen slides & move focus cleanly on slide change
+  useEffect(() => {
+    slides.forEach((s, idx) => {
+      const el = slideRefs.current[s.key] as (HTMLElement & { inert?: boolean }) | null;
+      if (!el) return;
+      const inactive = idx !== safeIndex;
+      el.inert = inactive;
+      if (inactive) {
+        el.setAttribute('inert', '');
+      } else {
+        el.removeAttribute('inert');
+      }
+    });
+
+    if (didMountRef.current) {
+      const activeKey = slides[safeIndex]?.key;
+      const activeEl = activeKey ? slideRefs.current[activeKey] : null;
+      activeEl?.focus({ preventScroll: true });
+    } else {
+      didMountRef.current = true;
+    }
+  }, [safeIndex, slides]);
+
   const handlePhotoError = () => {
     if (photoStage === 'thumb' && safeFullUrl && safeFullUrl !== safeThumbUrl) {
       setPhotoStage('full');
@@ -166,6 +208,7 @@ export function EventDetailView({
     const target = e.target as HTMLElement | null;
     if (target?.closest('button, a, input, textarea')) return;
     pointerStartRef.current = { x: e.clientX, y: e.clientY, time: Date.now(), id: e.pointerId };
+    capturedElRef.current = null;
     axisRef.current = 'none';
   };
 
@@ -181,6 +224,15 @@ export function EventDetailView({
       if (Math.abs(dx) > Math.abs(dy) * 1.15) {
         axisRef.current = 'x';
         setIsDragging(true);
+        const el = e.currentTarget as HTMLElement | null;
+        if (el && typeof el.setPointerCapture === 'function') {
+          try {
+            el.setPointerCapture(e.pointerId);
+            capturedElRef.current = el;
+          } catch {
+            // Ignore capture failure on synthetic events
+          }
+        }
       } else {
         axisRef.current = 'y';
         return;
@@ -198,6 +250,17 @@ export function EventDetailView({
   const finishPointerDrag = (e: PointerEvent) => {
     const start = pointerStartRef.current;
     if (!start || start.id !== e.pointerId) return;
+
+    if (capturedElRef.current && typeof capturedElRef.current.releasePointerCapture === 'function') {
+      try {
+        if (capturedElRef.current.hasPointerCapture(e.pointerId)) {
+          capturedElRef.current.releasePointerCapture(e.pointerId);
+        }
+      } catch {
+        // Ignore release errors
+      }
+    }
+    capturedElRef.current = null;
 
     if (axisRef.current === 'x') {
       const dx = e.clientX - start.x;
@@ -260,39 +323,108 @@ export function EventDetailView({
     }
   };
 
-  const isLight = theme === 'light';
+  // Dynamic 1/2/3-column metric items (omits empty/missing fields instead of showing giant "—")
+  const metricItems = useMemo<MetricItem[]>(() => {
+    const list: MetricItem[] = [];
+    if (isDocumentary) {
+      list.push({
+        key: 'type',
+        label: '유형',
+        value: event.weather.grade === 'S' ? '직접 관측' : '정성 사료',
+      });
+      list.push({
+        key: 'record',
+        label: '기록',
+        value: `${event.weather.hanja_seal ? `${event.weather.hanja_seal} · ` : ''}${event.weather.label}`,
+      });
+      if (comparison && isFiniteNumber(comparison.tempMeanC)) {
+        list.push({
+          key: 'compare',
+          label: '오늘 비교',
+          value: `${comparison.tempMeanC.toFixed(1)}°C`,
+          accent: true,
+        });
+      }
+      return list;
+    }
+
+    if (isFiniteNumber(event.weather.precip_mm)) {
+      list.push({
+        key: 'precip',
+        label: t.weather.precip,
+        value: `${event.weather.precip_mm.toFixed(1)}mm`,
+      });
+    }
+    if (isFiniteNumber(event.weather.wind_kmh_max)) {
+      list.push({
+        key: 'wind',
+        label: t.weather.windMax,
+        value: `${event.weather.wind_kmh_max.toFixed(1)}km/h`,
+      });
+    } else if (isFiniteNumber(event.weather.station_distance_km)) {
+      list.push({
+        key: 'dist',
+        label: '관측 거리',
+        value: `${event.weather.station_distance_km}km`,
+      });
+    }
+
+    const compareLabel =
+      comparison?.mode === 'today'
+        ? '오늘'
+        : comparison?.mode === 'this-year'
+          ? '올해'
+          : comparison?.mode === 'last-year'
+            ? '작년'
+            : '비교';
+    if (comparison && isFiniteNumber(comparison.tempMeanC)) {
+      const histTemp = getHistoricalNumericTemp(event);
+      const diff = isFiniteNumber(histTemp)
+        ? Number((comparison.tempMeanC - histTemp).toFixed(1))
+        : null;
+      list.push({
+        key: 'compare',
+        label: compareLabel,
+        value: `${comparison.tempMeanC.toFixed(1)}°`,
+        accent: true,
+        delta: diff,
+      });
+    } else if (comparisonLoading) {
+      list.push({
+        key: 'compare',
+        label: compareLabel,
+        value: '…',
+        accent: true,
+      });
+    }
+
+    return list;
+  }, [event, isDocumentary, comparison, comparisonLoading, t.weather.precip, t.weather.windMax]);
+
   const viewportW = typeof window !== 'undefined' ? Math.max(320, window.innerWidth) : 1000;
   const liveSlidePos = Math.max(0, Math.min(totalSlides - 1, safeIndex - dragX / viewportW));
   const blurProgress = Math.max(0, Math.min(1, liveSlidePos));
-
-  const galleryGlassStyle = isLight
-    ? {
-        background: 'rgba(255, 255, 255, 0.88)',
-        border: '1px solid rgba(255, 255, 255, 0.72)',
-        backdropFilter: 'blur(20px) saturate(185%)',
-        boxShadow: '0 20px 52px rgba(15, 23, 42, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.9)',
-      }
-    : {
-        background: `linear-gradient(rgba(${plate.panelTintRgb}, 0.055), rgba(${plate.panelTintRgb}, 0.055)), rgba(6, 12, 22, 0.66)`,
-        border: '1px solid rgba(255, 255, 255, 0.18)',
-        backdropFilter: 'blur(20px) saturate(185%)',
-        boxShadow: '0 18px 48px rgba(0, 0, 0, 0.38), inset 0 1px 0.5px rgba(255, 255, 255, 0.2)',
-      };
-
   const storySlideIdx = slides.findIndex((s) => s.key === 'story');
+
+  const metricsGridClass =
+    metricItems.length >= 3
+      ? 'grid-cols-3'
+      : metricItems.length === 2
+        ? 'grid-cols-2'
+        : 'grid-cols-1';
 
   return (
     <div
       class={
         onClose
-          ? 'fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[#060b14]'
-          : 'relative flex h-dvh flex-col overflow-hidden bg-[#060b14]'
+          ? 'fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[var(--hwa-bg)] text-[var(--hwa-text)]'
+          : 'relative flex h-dvh flex-col overflow-hidden bg-[var(--hwa-bg)] text-[var(--hwa-text)]'
       }
       role={onClose ? 'dialog' : undefined}
       aria-modal={onClose ? 'true' : undefined}
       aria-label={event.title}
     >
-      {/* GLSL atmospheric sky backdrop */}
+      {/* Crisp atmospheric sky backdrop */}
       <SkyBackdrop
         tone={event.card_tone}
         conditionCode={event.weather.condition_code}
@@ -301,69 +433,102 @@ export function EventDetailView({
         blurProgress={blurProgress}
       />
 
-      {/* Single Top Header: Back | Slide Tabs | Single Source Button + Theme Toggle */}
-      <header class="relative z-20 mx-auto flex w-full max-w-4xl shrink-0 items-center justify-between gap-2 px-4 pt-[max(0.85rem,env(safe-area-inset-top))] pb-2 sm:px-8 sm:pt-4">
+      {/* 360px-safe Liquid Glass Top Header with Sliding Segmented Tabs */}
+      <header class="relative z-20 mx-auto flex w-full max-w-4xl shrink-0 items-center justify-between gap-2 px-3 pt-[max(0.85rem,env(safe-area-inset-top))] pb-2 sm:px-8 sm:pt-4">
         {onClose ? (
           <button
             type="button"
             onClick={onClose}
-            class="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-white/22 bg-slate-950/50 px-3.5 text-xs font-semibold text-white backdrop-blur-xl transition hover:border-white/40 hover:bg-slate-950/75 sm:h-10 sm:px-4"
+            class="hwa-liquid-glass inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-4"
+            aria-label="지도로 돌아가기"
+            title="지도"
           >
             <span aria-hidden="true">←</span>
-            <span>지도</span>
+            <span class="hidden sm:inline">지도</span>
           </button>
         ) : (
           <a
             href={resolvedBackHref}
-            class="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-white/22 bg-slate-950/50 px-3.5 text-xs font-semibold text-white backdrop-blur-xl transition hover:border-white/40 hover:bg-slate-950/75 sm:h-10 sm:px-4"
+            class="hwa-liquid-glass inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-4"
+            aria-label="지도로 돌아가기"
+            title="지도"
           >
             <span aria-hidden="true">←</span>
-            <span>지도</span>
+            <span class="hidden sm:inline">지도</span>
           </a>
         )}
 
-        {/* Clickable Slide Tabs */}
+        {/* Sliding Segmented Control Tabs */}
         <nav
-          class="flex items-center rounded-full border border-white/20 bg-slate-950/50 p-1 backdrop-blur-xl"
+          class="hwa-liquid-glass relative flex flex-1 justify-center rounded-full p-1 sm:flex-none"
           role="tablist"
           aria-label="상세 슬라이드 전환"
         >
-          {slides.map((s, idx) => {
-            const active = idx === safeIndex;
-            return (
-              <button
-                key={s.key}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => goToSlide(idx)}
-                class={`whitespace-nowrap rounded-full px-3 py-1 text-xs font-semibold transition sm:px-3.5 ${
-                  active
-                    ? 'bg-white text-slate-950 shadow-sm'
-                    : 'text-white/75 hover:text-white'
-                }`}
-              >
-                {s.label}
-              </button>
-            );
-          })}
+          <div
+            class="relative grid w-full sm:w-auto"
+            style={{ gridTemplateColumns: `repeat(${totalSlides}, minmax(0, 1fr))` }}
+          >
+            {/* Sliding active pill indicator */}
+            <span
+              aria-hidden="true"
+              class="pointer-events-none absolute inset-y-0 left-0 rounded-full bg-[var(--hwa-chip-active-bg)] shadow-sm transition-transform duration-[240ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
+              style={{
+                width: `${100 / totalSlides}%`,
+                transform: `translate3d(${safeIndex * 100}%, 0, 0)`,
+              }}
+            />
+            {slides.map((s, idx) => {
+              const active = idx === safeIndex;
+              return (
+                <button
+                  key={s.key}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => goToSlide(idx)}
+                  class={`relative z-10 min-h-[34px] whitespace-nowrap rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors duration-200 sm:px-4 ${
+                    active
+                      ? 'text-[var(--hwa-chip-active-text)]'
+                      : 'text-[var(--hwa-text-secondary)] hover:text-[var(--hwa-text)]'
+                  }`}
+                >
+                  {s.label}
+                </button>
+              );
+            })}
+          </div>
         </nav>
 
-        <div class="flex shrink-0 items-center gap-1.5">
+        <div class="flex shrink-0 items-center gap-1 sm:gap-1.5">
           <button
             type="button"
             onClick={() => setTrustOpen(true)}
-            class="inline-flex h-9 items-center gap-1 rounded-full border border-white/20 bg-slate-950/50 px-3 text-xs font-semibold text-slate-100 backdrop-blur-xl transition hover:border-white/40 hover:bg-slate-950/75 sm:h-10 sm:px-3.5"
+            class="hwa-liquid-glass inline-flex h-9 w-9 items-center justify-center gap-1 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-3.5"
             title={t.detail.openTrustDrawer}
+            aria-label={t.detail.openTrustDrawer}
           >
-            <span>출처</span>
-            <span class="text-white/60" aria-hidden="true">ⓘ</span>
+            <span class="hidden sm:inline">출처</span>
+            <svg
+              class="h-4 w-4 sm:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <span class="hidden text-[var(--hwa-text-muted)] sm:inline" aria-hidden="true">ⓘ</span>
           </button>
 
           <button
             type="button"
             onClick={(e) => toggleTheme(e)}
-            class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-slate-950/50 text-white backdrop-blur-xl transition hover:border-white/40 hover:bg-slate-950/75 sm:h-10 sm:w-10"
+            class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-10"
             aria-label={theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'}
             title={theme === 'dark' ? '라이트 모드' : '다크 모드'}
           >
@@ -386,7 +551,7 @@ export function EventDetailView({
 
       {/* Horizontal Slide Viewport */}
       <div
-        class="relative z-10 min-h-0 flex-1 overflow-hidden"
+        class={`relative z-10 min-h-0 flex-1 overflow-hidden ${isDragging ? 'cursor-grabbing' : ''}`}
         style={{ touchAction: 'pan-y' }}
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
@@ -398,7 +563,7 @@ export function EventDetailView({
           <button
             type="button"
             onClick={() => goToSlide(safeIndex - 1)}
-            class="fixed top-1/2 left-4 z-30 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/24 bg-slate-950/50 text-white backdrop-blur-xl transition hover:scale-105 hover:border-white/45 hover:bg-slate-950/75 md:flex lg:left-6"
+            class="hwa-liquid-glass fixed top-1/2 left-4 z-30 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full text-[var(--hwa-text)] transition hover:scale-105 hover:border-[var(--hwa-border-strong)] md:flex lg:left-6"
             aria-label="이전 슬라이드"
           >
             <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -410,7 +575,7 @@ export function EventDetailView({
           <button
             type="button"
             onClick={() => goToSlide(safeIndex + 1)}
-            class="fixed top-1/2 right-4 z-30 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/24 bg-slate-950/50 text-white backdrop-blur-xl transition hover:scale-105 hover:border-white/45 hover:bg-slate-950/75 md:flex lg:right-6"
+            class="hwa-liquid-glass fixed top-1/2 right-4 z-30 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full text-[var(--hwa-text)] transition hover:scale-105 hover:border-[var(--hwa-border-strong)] md:flex lg:right-6"
             aria-label="다음 슬라이드"
           >
             <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -428,9 +593,13 @@ export function EventDetailView({
             willChange: 'transform',
           }}
         >
-          {/* SLIDE 1: Weather Cover (clean, box-free metrics row) */}
+          {/* SLIDE 1: Weather Cover */}
           <section
-            class="h-full w-full shrink-0 overflow-y-auto overscroll-contain"
+            ref={(el) => {
+              slideRefs.current.weather = el;
+            }}
+            tabIndex={-1}
+            class="h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
             aria-hidden={safeIndex !== 0}
           >
             <div class="mx-auto flex min-h-full max-w-3xl flex-col justify-center px-5 py-6 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-8">
@@ -516,85 +685,43 @@ export function EventDetailView({
                   </p>
                 </div>
 
-                {/* Flat 3-column typographic metric strip (no nested boxes) */}
-                <div class="grid grid-cols-3 divide-x divide-white/18 border-t border-white/18 pt-5">
-                  {isDocumentary ? (
-                    <>
-                      <div class="min-w-0 pr-3 sm:pr-5">
-                        <p class="truncate text-[11px] font-medium text-white/65">유형</p>
-                        <p class="mt-1 truncate text-sm font-bold text-white sm:text-base">
-                          {event.weather.grade === 'S' ? '직접 관측' : '정성 사료'}
-                        </p>
-                      </div>
-                      <div class="min-w-0 px-3 sm:px-5">
-                        <p class="truncate text-[11px] font-medium text-white/65">기록</p>
-                        <p class="mt-1 truncate text-sm font-bold text-white sm:text-base">
-                          {event.weather.hanja_seal ? `${event.weather.hanja_seal} · ` : ''}{event.weather.label}
-                        </p>
-                      </div>
-                      <div class="min-w-0 pl-3 sm:pl-5">
-                        <p class="truncate text-[11px] font-medium text-white/65">오늘 비교</p>
-                        <p class="mt-1 truncate text-sm font-bold tabular-nums text-sky-200 sm:text-base">
-                          {comparison && isFiniteNumber(comparison.tempMeanC)
-                            ? `${comparison.tempMeanC.toFixed(1)}°C`
-                            : '계측 이전'}
-                        </p>
-                      </div>
-                    </>
-                  ) : (
-                    <>
-                      <div class="min-w-0 pr-3 sm:pr-5">
-                        <p class="truncate text-[11px] font-medium text-white/65">{t.weather.precip}</p>
-                        <p class="mt-1 truncate text-base font-bold tabular-nums text-white sm:text-lg">
-                          {isFiniteNumber(event.weather.precip_mm) ? `${event.weather.precip_mm.toFixed(1)}mm` : '—'}
-                        </p>
-                      </div>
-                      <div class="min-w-0 px-3 sm:px-5">
-                        <p class="truncate text-[11px] font-medium text-white/65">
-                          {isFiniteNumber(event.weather.wind_kmh_max) ? t.weather.windMax : '거리'}
+                {/* Dynamic 1/2/3-column metric strip (only renders populated metrics) */}
+                {metricItems.length > 0 && (
+                  <div class={`grid ${metricsGridClass} divide-x divide-white/18 border-t border-white/18 pt-5`}>
+                    {metricItems.map((item, idx) => (
+                      <div
+                        key={item.key}
+                        class={`min-w-0 ${
+                          idx === 0
+                            ? 'pr-3 sm:pr-5'
+                            : idx === metricItems.length - 1
+                              ? 'pl-3 sm:pl-5'
+                              : 'px-3 sm:px-5'
+                        }`}
+                      >
+                        <p
+                          class={`truncate text-[11px] font-medium ${
+                            item.accent ? 'text-sky-200/90' : 'text-white/65'
+                          }`}
+                        >
+                          {item.label}
                         </p>
                         <p class="mt-1 truncate text-base font-bold tabular-nums text-white sm:text-lg">
-                          {isFiniteNumber(event.weather.wind_kmh_max)
-                            ? `${event.weather.wind_kmh_max.toFixed(1)}km/h`
-                            : isFiniteNumber(event.weather.station_distance_km)
-                              ? `${event.weather.station_distance_km}km`
-                              : '—'}
+                          {item.value}
+                          {isFiniteNumber(item.delta) && Math.abs(item.delta) >= 0.2 && (
+                            <span
+                              class={`ml-1 text-xs font-semibold ${
+                                item.delta > 0 ? 'text-rose-300' : 'text-sky-300'
+                              }`}
+                            >
+                              {item.delta > 0 ? `+${item.delta.toFixed(1)}` : item.delta.toFixed(1)}
+                            </span>
+                          )}
                         </p>
                       </div>
-                      <div class="min-w-0 pl-3 sm:pl-5">
-                        <p class="truncate text-[11px] font-medium text-sky-200/85">
-                          {comparison?.mode === 'today'
-                            ? '오늘'
-                            : comparison?.mode === 'this-year'
-                              ? '올해'
-                              : comparison?.mode === 'last-year'
-                                ? '작년'
-                                : '비교'}
-                        </p>
-                        {comparison && isFiniteNumber(comparison.tempMeanC) ? (() => {
-                          const histTemp = getHistoricalNumericTemp(event);
-                          const diff = isFiniteNumber(histTemp) ? Number((comparison.tempMeanC - histTemp).toFixed(1)) : null;
-                          return (
-                            <p class="mt-1 truncate text-base font-bold tabular-nums text-white sm:text-lg">
-                              {comparison.tempMeanC.toFixed(1)}°
-                              {isFiniteNumber(diff) && Math.abs(diff) >= 0.2 && (
-                                <span
-                                  class={`ml-1 text-xs font-semibold ${diff > 0 ? 'text-rose-300' : 'text-sky-300'}`}
-                                >
-                                  {diff > 0 ? `+${diff.toFixed(1)}` : diff.toFixed(1)}
-                                </span>
-                              )}
-                            </p>
-                          );
-                        })() : (
-                          <p class="mt-1 truncate text-sm text-white/60">
-                            {comparisonLoading ? '…' : '—'}
-                          </p>
-                        )}
-                      </div>
-                    </>
-                  )}
-                </div>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           </section>
@@ -602,17 +729,21 @@ export function EventDetailView({
           {/* SLIDE 2 (Optional): Archival Photograph Gallery */}
           {hasPhotoSlide && photo && activePhotoSrc && (
             <section
-              class="h-full w-full shrink-0 overflow-y-auto overscroll-contain"
+              ref={(el) => {
+                slideRefs.current.photo = el;
+              }}
+              tabIndex={-1}
+              class="h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
               aria-hidden={safeIndex !== 1}
             >
               <div class="mx-auto flex min-h-full max-w-3xl flex-col justify-center px-4 py-6 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-8">
-                <figure class="rounded-[28px] p-4 sm:p-5" style={galleryGlassStyle}>
+                <figure class="hwa-liquid-sheet rounded-[28px] p-4 sm:p-5">
                   {safePhotoPageUrl ? (
                     <a
                       href={safePhotoPageUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="block overflow-hidden rounded-[18px] bg-slate-950/60"
+                      class="block overflow-hidden rounded-[18px] bg-slate-950/50"
                     >
                       <img
                         src={activePhotoSrc}
@@ -621,11 +752,11 @@ export function EventDetailView({
                         decoding="async"
                         referrerPolicy="no-referrer"
                         onError={handlePhotoError}
-                        class="max-h-[60dvh] w-full bg-slate-950/50 object-contain"
+                        class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
                       />
                     </a>
                   ) : (
-                    <div class="overflow-hidden rounded-[18px] bg-slate-950/60">
+                    <div class="overflow-hidden rounded-[18px] bg-slate-950/50">
                       <img
                         src={activePhotoSrc}
                         alt={photo.captionKo || event.title}
@@ -633,31 +764,29 @@ export function EventDetailView({
                         decoding="async"
                         referrerPolicy="no-referrer"
                         onError={handlePhotoError}
-                        class="max-h-[60dvh] w-full bg-slate-950/50 object-contain"
+                        class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
                       />
                     </div>
                   )}
 
                   <figcaption class="mt-4 space-y-1.5 px-1">
                     <div class="flex flex-wrap items-center gap-2 text-xs">
-                      {photo.dateLabel && (
+                      {photo.dateLabel && stripPhotoConfirmTag(photo.dateLabel) && (
                         <span class="font-bold tabular-nums text-[var(--hwa-accent-text)]">
-                          {photo.dateLabel}
+                          {stripPhotoConfirmTag(photo.dateLabel)}
                         </span>
                       )}
-                      <span
-                        class={`break-keep font-medium ${isLight ? 'text-slate-900' : 'text-white/95'}`}
-                      >
-                        {photo.captionKo || event.title}
+                      <span class="break-keep font-medium text-[var(--hwa-text)]">
+                        {stripPhotoConfirmTag(photo.captionKo) || event.title}
                       </span>
                     </div>
-                    <p class={`text-[11px] ${isLight ? 'text-slate-500' : 'text-white/65'}`}>
+                    <p class="text-[11px] text-[var(--hwa-text-muted)]">
                       {safePhotoPageUrl ? (
                         <a
                           href={safePhotoPageUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          class="underline underline-offset-4 hover:opacity-80"
+                          class="underline underline-offset-4 hover:text-[var(--hwa-text)]"
                         >
                           {photo.credit || 'Wikimedia Commons'} · {photo.license || 'Public Domain'} ↗
                         </a>
@@ -675,13 +804,16 @@ export function EventDetailView({
 
           {/* LAST SLIDE: Unified Editorial Story Sheet */}
           <section
-            class="h-full w-full shrink-0 overflow-y-auto overscroll-contain"
+            ref={(el) => {
+              slideRefs.current.story = el;
+            }}
+            tabIndex={-1}
+            class="h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
             aria-hidden={safeIndex !== storySlideIdx}
           >
             <EventStoryPanel
               event={event}
               locale={locale}
-              theme={theme}
               comparison={comparison}
               comparisonLoading={comparisonLoading}
               onShare={handleShare}

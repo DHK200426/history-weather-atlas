@@ -60,7 +60,12 @@ const ogImageUrl = new URL(safeOgPath, siteBase).toString();
       (function () {
         try {
           var saved = localStorage.getItem('hwa-theme');
-          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
           var root = document.documentElement;
           root.setAttribute('data-theme', theme);
           root.classList.toggle('dark', theme === 'dark');
