@@ -212,6 +212,88 @@
     "local_time_label": "1월 1일 새벽"
   },
   {
+    "id": "world-internet-tcp-ip-flag-day-1983",
+    "slug": "internet-tcp-ip-flag-day-1983",
+    "mmdd": "01-01",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 1월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "인터넷의 생일 — ARPANET이 TCP/IP로 갈아타다",
+    "one_liner": "1983년 1월 1일, ARPANET이 NCP를 끄고 TCP/IP로 일제히 전환해 오늘날 인터넷의 출발점이 열렸습니다.",
+    "location": {
+      "name": "미국 캘리포니아주 멘로파크 (SRI 인터내셔널)",
+      "country": "미국",
+      "lat": 37.4566,
+      "lng": -122.1753
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 6.9,
+      "temp_min_c": 2.0,
+      "temp_max_c": 11.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 5.9,
+      "station_distance_km": 3.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4566&longitude=-122.1753&start_date=1983-01-01&end_date=1983-01-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 1월 1일, ARPANET은 그때까지 쓰던 호스트 프로토콜 NCP를 끄고 TCP/IP로 일제히 전환했습니다. 1981년 11월 존 포스텔이 쓴 RFC 801 'NCP/TCP 전환 계획'이 목표로 삼은 날짜였습니다. 모든 호스트가 같은 시각에 새 프로토콜로 갈아타야 하는 '플래그 데이' 방식이었고, 이날 0시 1분(미 동부시간)부터는 예외 승인 없이 NCP를 쓸 수 없었습니다. 멘로파크의 SRI 인터내셔널에 있던 네트워크 정보 센터(NIC)가 네트워크 뉴스레터로 이 소식을 각 사이트에 전했습니다.",
+      "weather_context": "ERA5 재분석에서 이날 멘로파크 격자는 흐림(WMO 3)에 최저 2.0°C·최고 11.9°C(일평균 6.9°C)였고, 강수량 0.0mm, 최대 풍속 5.9km/h였습니다. 새해 첫날 캘리포니아의 온화한 겨울 하늘 아래에서 ARPANET의 프로토콜이 바뀌었습니다.",
+      "significance": "NCP에서 TCP/IP로의 전환이 끝나면서 서로 다른 네트워크를 잇는 '네트워크의 네트워크'가 자리 잡았습니다. 이날은 오늘날 인터넷이 태어난 날로 기념됩니다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Flag day (computing) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Flag_day_(computing)"
+        },
+        {
+          "title": "Internet Society — New Year's Day Marks 30th Anniversary of Major Milestone for Global Internet",
+          "url": "https://www.internetsociety.org/news/press-releases/2013/new-years-day-marks-30th-anniversary-of-major-milestone-for-global-internet/"
+        },
+        {
+          "title": "IETF RFC 801 — NCP/TCP Transition Plan (Jon Postel, 1981)",
+          "url": "https://www.rfc-editor.org/rfc/rfc801.html"
+        },
+        {
+          "title": "DDN Network Newsletter No. 19 — TCP/IP Cutover Takes Place 1 Jan. 1983",
+          "url": "https://history.rfc-editor.org/ddn-news/ddn-news.n19.1"
+        },
+        {
+          "title": "Wikipedia — SRI International (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SRI_International"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "internet",
+      "tcp-ip",
+      "arpanet",
+      "flag-day",
+      "1983"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "whyThisDaySky": "1983년 1월 1일, ERA5 재분석으로 최저 2.0°C·최고 11.9°C의 흐린 겨울 하늘 아래, 멘로파크의 NIC가 알린 대로 ARPANET 호스트들이 TCP/IP로 갈아탔다. 오늘날 인터넷의 출발점이 열린 날이다."
+  },
+  {
     "id": "world-euro-launched-1999",
     "slug": "euro-launched-1999",
     "mmdd": "01-01",
