@@ -1,143 +1,154 @@
 [
   {
-    "id": "world-battle-ain-jalut-1260",
-    "slug": "battle-ain-jalut-1260",
+    "id": "kr-seoul-olympic-village-1988",
+    "slug": "seoul-olympic-village-1988",
     "mmdd": "09-03",
-    "year": 1260,
-    "solar_year": 1260,
-    "display_date": "1260년 9월 3일",
+    "year": 1988,
+    "solar_year": 1988,
+    "display_date": "1988년 9월 3일",
     "calendar_type": "gregorian",
     "calendar_note": null,
-    "era": "world-medieval",
-    "region": "world",
+    "era": "korean-modern",
+    "region": "kr",
     "scope": "global",
-    "title": "아인잘루트 전투 — 몽골의 진격을 멈춘 계곡",
-    "one_liner": "1260년 9월 3일, 맘루크 군이 갈릴리 계곡 아인잘루트에서 몽골군을 꺾고 진격을 멈춰 세웠습니다.",
+    "title": "서울올림픽 선수촌 개촌 — 국기광장에 열린 33일의 문",
+    "one_liner": "1988년 9월 3일 오전 11시, 서울 송파구 선수촌 국기광장에서 개촌식이 열리며 88 서울올림픽 선수촌이 33일간의 문을 열었습니다.",
     "location": {
-      "name": "팔레스타인 갈릴리 아인잘루트",
-      "country": "맘루크 술탄국",
-      "lat": 32.5506,
-      "lng": 35.3569
+      "name": "대한민국 서울 송파구 올림픽선수촌",
+      "country": "대한민국",
+      "lat": 37.515,
+      "lng": 127.1325
     },
     "weather": {
-      "grade": "C",
-      "measurement": "documentary",
-      "condition_code": "unknown",
-      "label": "계곡의 하늘",
-      "wmo_code": null,
-      "temp_c": null,
-      "temp_min_c": null,
-      "temp_max_c": null,
-      "precip_mm": null,
-      "wind_kmh_max": null,
-      "station_distance_km": null,
-      "uncertainty": "1260년 9월 3일 아인잘루트의 기상 기록은 전하지 않음 (계측 수치 없음)",
-      "raw_text": "The Battle of Ain Jalut was fought between the Bahri Mamluks of Egypt and the Ilkhanate on 3 September 1260 near the spring of Ain Jalut in southeastern Galilee in the Jezreel Valley.",
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 22.5,
+      "temp_min_c": 18.2,
+      "temp_max_c": 27.3,
+      "precip_mm": 0.4,
+      "wind_kmh_max": 14.4,
+      "station_distance_km": 2.0,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "raw_text": null,
       "hanja_seal": null,
-      "source_name": "Wikipedia — Battle of Ain Jalut",
-      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5150&longitude=127.1325&start_date=1988-09-03&end_date=1988-09-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1260년 9월 3일, 이집트 맘루크의 쿠투즈와 바이바르스가 이끄는 군대가 갈릴리 계곡 아인잘루트 샘터에서 몽골 일한국의 군대를 격파했다. 몽골의 서진이 처음으로 결정적으로 막힌 전투였다. 맘루크는 이 승리를 발판으로 시리아로 세력을 되찾았다.",
-      "weather_context": "1260년 9월 3일, 갈릴리 계곡의 하늘 아래에서 맘루크 기병이 몽골의 진격을 꺾었다.",
-      "significance": "몽골 제국의 확장이 멈춘 전환점으로, 중동의 정치 지형이 바뀌었다.",
+      "summary": "1988년 9월 3일 오전 11시, 서울 송파구 올림픽선수촌 국기광장에서 개촌식이 열렸다. 이날부터 33일간 문을 연 선수촌에는 서울올림픽 참가 선수와 임원 약 1만 4천 명이 묵었고, 같은 날 보도본부(MPC)도 개관했다. 88 서울올림픽은 9월 17일 개막해 160개국이 참가했다.",
+      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 송파구 선수촌 격자는 이슬비(WMO 51)에 최저 18.2°C·최고 27.3°C(일평균 22.5°C)였고, 강수량 0.4mm, 최대 풍속 14.4km/h였습니다. 1988년 9월 3일, 이슬비가 내리는 선수촌 국기광장에서 88 서울올림픽의 문이 열렸다.",
+      "significance": "88 서울올림픽을 앞두고 선수촌 운영이 시작된 날로, 160개국 선수단이 머문 국제도시가 문을 열었다.",
       "sources": [
         {
-          "title": "Wikipedia — Battle of Ain Jalut (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+          "title": "국가기록원 오늘의 기록 — 서울올림픽선수촌 개촌 (1988.9.3)",
+          "url": "https://theme.archives.go.kr/next/daily/viewMain.do?selectDay=20130903"
+        },
+        {
+          "title": "중앙일보 — 선수촌 개촌 MPC 오픈 운영체제 '실전 돌입' (1988.9.3)",
+          "url": "https://www.joongang.co.kr/article/2271891"
+        },
+        {
+          "title": "국가기록원 — 88 서울올림픽 선수·기자촌",
+          "url": "https://theme.archives.go.kr/next/88olympic/city/olympicpark.do"
         }
       ]
     },
-    "card_tone": "clear-mild",
+    "card_tone": "drizzle-night",
     "tags": [
-      "israel",
-      "1260",
-      "mongol",
-      "mamluk",
-      "battle"
+      "korea",
+      "1988",
+      "seoul",
+      "olympics",
+      "olympic-village"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-25",
-    "whyThisDaySky": "1260년 9월 3일, 아인잘루트 샘터의 하늘 아래에서 맘루크가 몽골군을 꺾었다."
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "time_of_day": "morning",
+    "local_time_label": "오전 11시",
+    "whyThisDaySky": "1988년 9월 3일, 이슬비 내리는 서울 송파구 선수촌 국기광장에서 88 서울올림픽의 첫 문이 열렸다."
   },
   {
-    "id": "world-operation-baytown-1943",
-    "slug": "operation-baytown-1943",
+    "id": "world-dagen-h-1967",
+    "slug": "dagen-h-1967",
     "mmdd": "09-03",
-    "year": 1943,
-    "solar_year": 1943,
-    "display_date": "1943년 9월 3일",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 9월 3일",
     "calendar_type": "gregorian",
     "calendar_note": null,
     "era": "world-modern",
     "region": "world",
     "scope": "global",
-    "title": "이탈리아 본토 상륙 — 칼라브리아 해안의 새벽",
-    "one_liner": "1943년 9월 3일, 영국 제8군이 이탈리아 칼라브리아 해안에 상륙해 본토 침공의 첫발을 내디뎠습니다.",
+    "title": "다겐 H — 새벽 5시, 스웨덴이 우측통행으로 바꾸다",
+    "one_liner": "1967년 9월 3일 새벽 5시, 스웨덴의 차량들이 오른쪽 차선으로 옮겨 타며 좌측통행이 우측통행으로 바뀌었습니다.",
     "location": {
-      "name": "이탈리아 칼라브리아 레조",
-      "country": "이탈리아",
-      "lat": 38.11,
-      "lng": 15.65
+      "name": "스웨덴 스톡홀름 쿵스가탄",
+      "country": "스웨덴",
+      "lat": 59.336,
+      "lng": 18.0673
     },
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 24.1,
-      "temp_min_c": 21.7,
-      "temp_max_c": 26.8,
-      "precip_mm": 0.0,
-      "wind_kmh_max": 22.1,
-      "station_distance_km": 11.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 11.3km)",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 15.0,
+      "temp_min_c": 12.0,
+      "temp_max_c": 17.4,
+      "precip_mm": 4.0,
+      "wind_kmh_max": 24.9,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.1100&longitude=15.6500&start_date=1943-09-03&end_date=1943-09-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.3360&longitude=18.0673&start_date=1967-09-03&end_date=1967-09-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
     },
     "editorial": {
-      "summary": "1943년 9월 3일, 몽고메리의 영국 제8군이 칼라브리아 레조 일대 해안에 상륙했다. 연합군의 이탈리아 본토 상륙 작전인 베이타운 작전이었다. 닷새 뒤 이탈리아의 항복이 발표되면서 독일군이 이탈리아 중부를 장악했다.",
-      "weather_context": "ERA5 재분석에서 이날 이탈리아 칼라브리아 레조 격자는 흐림(WMO 3)에 최저 21.7°C·최고 26.8°C(일평균 24.1°C)였고, 강수량 0.0mm, 최대 풍속 22.1km/h였습니다. 1943년 9월 3일, 흐린 하늘 아래 이탈리아 본토 해안으로 연합군이 상륙했다.",
-      "significance": "이탈리아 본토 침공의 시작으로, 추축국 이탈리아의 항복으로 이어졌다.",
+      "summary": "1967년 9월 3일 일요일 새벽 5시, 스웨덴 전국이 좌측통행에서 우측통행으로 전환했다. '다겐 H(오른쪽 통행의 날)'로 불린 이날, 오전 1시부터 6시까지 불필요한 교통이 막혔고 도로 위 차량들은 4시 50분에 멈춰 오른쪽 차선으로 옮겨 탄 뒤 5시에 다시 출발했다. 스톡홀름과 말뫼에서는 교차로 정비를 위해 토요일 오전부터 일요일 오후까지 통행이 제한됐다.",
+      "weather_context": "ERA5 재분석에서 이날 스웨덴 스톡홀름 쿵스가탄 격자는 비(WMO 63)에 최저 12.0°C·최고 17.4°C(일평균 15.0°C)였고, 강수량 4.0mm, 최대 풍속 24.9km/h였습니다. 1967년 9월 3일, 비 내리는 스톡홀름의 새벽 도로에서 차들이 오른쪽 차선으로 옮겨 탔다.",
+      "significance": "스웨덴 역사상 가장 큰 규모의 물류 행사로 꼽히며, 좌측통행 국가가 우측통행으로 전환한 대표 사례다.",
       "sources": [
         {
-          "title": "Wikipedia — Operation Baytown (CC BY-SA 4.0)",
-          "url": "https://en.wikipedia.org/wiki/Operation_Baytown"
+          "title": "위키백과 — 다겐 H (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8B%A4%EA%B2%90_H"
+        },
+        {
+          "title": "Wikipedia — Dagen H (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dagen_H"
+        },
+        {
+          "title": "Stockholmskällan — Högertrafikomläggningen 1967",
+          "url": "https://stockholmskallan.stockholm.se/teman/stockholmshandelser/hogertrafikomlaggningen-1967/"
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "rain",
     "tags": [
-      "italy",
-      "1943",
-      "wwii",
-      "landing",
-      "calabria"
+      "sweden",
+      "1967",
+      "stockholm",
+      "traffic",
+      "dagen-h"
     ],
     "assets": {
       "card_slide1": null,
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-25",
-    "archivalPhoto": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
-      "title": "File:Italian-soldiers-and-sailor-chatting-with-British-Royal-Air-Force-aviators-352039883459.jpg",
-      "dateLabel": "1943-09-03 (확정)",
-      "credit": "Unknown photographer / Wikimedia Commons",
-      "license": "Public Domain",
-      "captionKo": "1943년 9월 3일 연합군의 레조칼라브리아 상륙 직후, 이탈리아 병사들과 이야기하는 영국 공군 조종사들",
-      "verified": true
-    },
-    "whyThisDaySky": "1943년 9월 3일, 칼라브리아 해안의 흐린 하늘 아래로 연합군이 첫 발을 디뎠다."
+    "verified_date": "2026-12-28",
+    "archivalPhoto": null,
+    "time_of_day": "dawn",
+    "local_time_label": "새벽 5시",
+    "whyThisDaySky": "1967년 9월 3일 새벽, 비 내리는 스웨덴의 도로 위에서 모든 차가 오른쪽 차선으로 옮겨 탔다."
   }
 ]
