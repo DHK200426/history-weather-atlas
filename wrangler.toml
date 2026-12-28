@@ -3,6 +3,7 @@
 
 name = "skyofthatday"
 compatibility_date = "2026-12-28"
+pages_build_output_dir = "./dist"
 
 [assets]
 directory = "./dist"
