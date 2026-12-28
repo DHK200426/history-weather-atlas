@@ -53,7 +53,7 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
         <button
           type="button"
           onClick={onClose}
-          class="flex h-6 w-6 items-center justify-center rounded-full text-xs text-[var(--hwa-text-muted)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+          class="relative -mr-1.5 flex h-10 w-10 items-center justify-center rounded-full text-xs text-[var(--hwa-text-muted)] transition after:absolute after:-inset-0.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
           aria-label={t.nav.close}
         >
           ✕

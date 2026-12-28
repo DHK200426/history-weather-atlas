@@ -207,7 +207,7 @@ export function DatePickerModal({
           <button
             type="button"
             onClick={onClose}
-            class="flex h-8 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-xs font-medium text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            class="relative flex h-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-medium text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           >
             {t.nav.close}
           </button>
@@ -247,7 +247,7 @@ export function DatePickerModal({
               setMonthGridOpen(false);
               setViewMonth((m) => (m === 1 ? 12 : m - 1));
             }}
-            class="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            class="relative flex h-9 w-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
             aria-label="이전 달"
           >
             ‹
@@ -285,7 +285,7 @@ export function DatePickerModal({
               setMonthGridOpen(false);
               setViewMonth((m) => (m === 12 ? 1 : m + 1));
             }}
-            class="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            class="relative flex h-9 w-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
             aria-label="다음 달"
           >
             ›
@@ -321,7 +321,7 @@ export function DatePickerModal({
                 >
                   <span>{m}월</span>
                   {isTodayMonth && (
-                    <span class="mt-0.5 text-[10px] font-semibold text-emerald-600 dark:text-emerald-300">
+                    <span class="mt-0.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
                       이번 달
                     </span>
                   )}
@@ -350,10 +350,10 @@ export function DatePickerModal({
             </div>
 
             {/* Fixed 6-Row Calendar Matrix */}
-            <div class="mt-1 grid min-h-[268px] grid-cols-7 gap-1">
+            <div class="mt-1 grid min-h-[284px] grid-cols-7 gap-1">
               {calendarCells.map((cell, idx) => {
                 if (!cell.day || !cell.mmdd) {
-                  return <div key={`empty-${idx}`} class="h-[42px]" aria-hidden="true" />;
+                  return <div key={`empty-${idx}`} class="h-11" aria-hidden="true" />;
                 }
                 const dayInfo = atlasIndex?.days[cell.mmdd];
                 const isSelected = cell.mmdd === currentMmdd;
@@ -373,7 +373,7 @@ export function DatePickerModal({
                     }
                     aria-label={`${viewMonth}월 ${cell.day}일${isToday ? ' (오늘)' : ''}`}
                     aria-current={isSelected ? 'date' : undefined}
-                    class={`relative flex h-[42px] flex-col items-center justify-center rounded-xl text-[13px] tabular-nums transition ${
+                    class={`relative flex h-11 flex-col items-center justify-center rounded-xl text-[13px] tabular-nums transition ${
                       isSelected
                         ? 'bg-[var(--hwa-chip-active-bg)] font-bold text-[var(--hwa-chip-active-text)] shadow-sm'
                         : isToday
@@ -386,10 +386,10 @@ export function DatePickerModal({
                     <span class="leading-none">{cell.day}</span>
                     {isToday && (
                       <span
-                        class={`mt-0.5 text-[9px] font-bold leading-none ${
+                        class={`mt-0.5 text-[11px] font-bold leading-none ${
                           isSelected
-                            ? 'opacity-80'
-                            : 'text-emerald-600 dark:text-emerald-300'
+                            ? 'opacity-85'
+                            : 'text-emerald-700 dark:text-emerald-300'
                         }`}
                       >
                         오늘

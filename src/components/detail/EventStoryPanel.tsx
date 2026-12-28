@@ -1,8 +1,10 @@
 import type { HistoricalEvent, Locale } from '@/types/event';
-import { getMessages } from '@/i18n';
+import { buildEventPath, getMessages } from '@/i18n';
 import { getSupportUrl } from '@/lib/support';
 import type { ComparisonWeatherResult } from '@/lib/weather-compare';
+import type { RelatedEvent } from '@/lib/related';
 import { WeatherComparisonCard } from '@/components/detail/WeatherComparisonCard';
+import { formatSolarYearShort } from '@/lib/date-utils';
 import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 
 export interface EventStoryPanelProps {
@@ -10,6 +12,7 @@ export interface EventStoryPanelProps {
   locale?: Locale;
   comparison?: ComparisonWeatherResult | null;
   comparisonLoading?: boolean;
+  relatedEvents?: RelatedEvent[];
   onShare: () => void;
   onDownloadCard: () => void;
 }
@@ -23,6 +26,7 @@ export function EventStoryPanel({
   locale = 'ko',
   comparison = null,
   comparisonLoading = false,
+  relatedEvents = [],
   onShare,
   onDownloadCard,
 }: EventStoryPanelProps) {
@@ -38,9 +42,9 @@ export function EventStoryPanel({
           <p class="text-xs font-medium tabular-nums text-[var(--hwa-text-muted)]">
             {event.display_date} · {event.location.name}
           </p>
-          <h1 class="break-keep text-xl font-bold tracking-[-0.02em] text-[var(--hwa-text)] sm:text-2xl">
+          <h2 class="break-keep text-xl font-bold tracking-[-0.02em] text-[var(--hwa-text)] sm:text-2xl">
             {event.title}
-          </h1>
+          </h2>
         </header>
 
         {/* Weather Comparison */}
@@ -108,6 +112,46 @@ export function EventStoryPanel({
             <p class="break-keep text-xs leading-relaxed text-[var(--hwa-text-muted)]">
               {event.calendar_note}
             </p>
+          </section>
+        )}
+
+        {/* Related Historical Events */}
+        {relatedEvents.length > 0 && (
+          <section class="space-y-3 border-t border-[var(--hwa-border-subtle)] pt-6">
+            <h2 class="text-xs font-bold tracking-tight text-[var(--hwa-accent-text)]">
+              연관 사건
+            </h2>
+            <ul class="divide-y divide-[var(--hwa-border-subtle)] overflow-hidden rounded-2xl border border-[var(--hwa-border-subtle)] bg-[var(--hwa-surface-subtle)]">
+              {relatedEvents.map((rel) => (
+                <li key={rel.id}>
+                  <a
+                    href={buildEventPath(rel.mmdd, rel.slug, locale)}
+                    class="group flex items-center justify-between gap-3 px-3.5 py-3 transition hover:bg-[var(--hwa-surface-hover)]"
+                  >
+                    <div class="min-w-0 flex-1 space-y-1">
+                      <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                        <span class="font-bold tabular-nums text-[var(--hwa-accent-text)]">
+                          {formatSolarYearShort(rel.year)}
+                        </span>
+                        <span class="text-[var(--hwa-text-muted)]" aria-hidden="true">·</span>
+                        <span class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-glass)] px-2 py-0.5 text-[11px] font-medium text-[var(--hwa-text-secondary)]">
+                          {rel.relation}
+                        </span>
+                      </div>
+                      <p class="break-keep text-sm font-semibold text-[var(--hwa-text)] group-hover:text-[var(--hwa-accent-text)]">
+                        {rel.title_ko}
+                      </p>
+                    </div>
+                    <span
+                      class="shrink-0 text-xs font-semibold text-[var(--hwa-text-muted)] transition group-hover:translate-x-0.5 group-hover:text-[var(--hwa-accent-text)]"
+                      aria-hidden="true"
+                    >
+                      →
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

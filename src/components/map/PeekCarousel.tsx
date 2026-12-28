@@ -4,6 +4,8 @@ import { getWeatherEmoji } from '@/lib/theme';
 import { formatSolarYearKo } from '@/lib/date-utils';
 import { isFiniteNumber } from '@/lib/safe-url';
 
+export type RegionFilter = 'all' | 'kr' | 'world';
+
 export interface PeekCarouselProps {
   events: HistoricalEvent[];
   activeEventId: string | null;
@@ -11,6 +13,9 @@ export interface PeekCarouselProps {
   dateKey?: string;
   loading?: boolean;
   locale?: Locale;
+  regionFilter?: RegionFilter;
+  regionCounts?: { all: number; kr: number; world: number };
+  onRegionFilterChange?: (filter: RegionFilter) => void;
   onSelectEvent: (eventId: string) => void;
   onOpenEvent: (event: HistoricalEvent) => void;
   onHoverEvent: (eventId: string | null) => void;
@@ -34,6 +39,9 @@ export function PeekCarousel({
   hoveredEventId,
   dateKey,
   loading = false,
+  regionFilter = 'all',
+  regionCounts,
+  onRegionFilterChange,
   onSelectEvent,
   onOpenEvent,
   onHoverEvent,
@@ -288,25 +296,25 @@ export function PeekCarousel({
         loading ? 'opacity-65' : 'opacity-100'
       }`}
     >
-      {/* Slim Top Controls */}
-      <div class="mx-auto mb-2.5 flex max-w-[420px] items-center justify-between gap-2 px-3 sm:max-w-[560px] sm:px-0">
+      {/* Slim Top Controls: Counter + Region Filter Chips + Collapse */}
+      <div class="mx-auto mb-2.5 flex max-w-[420px] items-center justify-between gap-1.5 px-3 sm:max-w-[560px] sm:px-0">
         {events.length > 1 ? (
-          <div class="pointer-events-auto flex items-center gap-1.5">
+          <div class="pointer-events-auto flex shrink-0 items-center gap-1">
             <button
               type="button"
               onClick={() => stepCard(-1)}
-              class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:hidden"
+              class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:hidden"
               aria-label="이전 사건 카드"
             >
               ‹
             </button>
-            <span class="hwa-liquid-glass whitespace-nowrap rounded-full px-3 py-1 text-xs font-bold tabular-nums text-[var(--hwa-text)]">
+            <span class="hwa-liquid-glass whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-bold tabular-nums text-[var(--hwa-text)] sm:px-3">
               {activeIndex + 1} / {events.length}
             </span>
             <button
               type="button"
               onClick={() => stepCard(1)}
-              class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:hidden"
+              class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:hidden"
               aria-label="다음 사건 카드"
             >
               ›
@@ -316,10 +324,43 @@ export function PeekCarousel({
           <span />
         )}
 
+        {onRegionFilterChange && regionCounts && regionCounts.all > 1 && (
+          <div
+            class="hwa-liquid-glass pointer-events-auto flex shrink-0 items-center gap-0.5 rounded-full p-0.5"
+            role="group"
+            aria-label="지역 필터"
+          >
+            {(
+              [
+                { key: 'all', label: '전체' },
+                { key: 'kr', label: '한국사' },
+                { key: 'world', label: '세계사' },
+              ] as const
+            ).map((chip) => {
+              const selected = regionFilter === chip.key;
+              return (
+                <button
+                  key={chip.key}
+                  type="button"
+                  aria-pressed={selected}
+                  onClick={() => onRegionFilterChange(chip.key)}
+                  class={`relative rounded-full px-2 py-1 text-[11px] font-semibold whitespace-nowrap transition after:absolute after:-inset-y-1.5 after:inset-x-0 sm:px-2.5 ${
+                    selected
+                      ? 'bg-[var(--hwa-chip-active-bg)] text-[var(--hwa-chip-active-text)] shadow-sm'
+                      : 'text-[var(--hwa-text-secondary)] hover:text-[var(--hwa-text)]'
+                  }`}
+                >
+                  {chip.label}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         <button
           type="button"
           onClick={() => setCollapsed(true)}
-          class="hwa-liquid-glass pointer-events-auto inline-flex h-8 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+          class="hwa-liquid-glass pointer-events-auto relative inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           aria-label="하단 카드 접기"
         >
           <span>접기</span>
@@ -398,6 +439,13 @@ export function PeekCarousel({
             return (
               <article
                 key={ev.id}
+                ref={(el) => {
+                  const node = el as (HTMLElement & { inert?: boolean }) | null;
+                  if (!node) return;
+                  node.inert = !isVisible;
+                  if (!isVisible) node.setAttribute('inert', '');
+                  else node.removeAttribute('inert');
+                }}
                 onPointerDown={handleCardPointerDown}
                 onPointerMove={handleCardPointerMove}
                 onPointerUp={finishCardPointerDrag}
@@ -414,6 +462,7 @@ export function PeekCarousel({
                   }
                 }}
                 aria-current={isActive ? 'true' : undefined}
+                aria-hidden={!isVisible}
                 style={{
                   transform: `translate3d(${compressed.toFixed(1)}px, ${translateY.toFixed(1)}px, ${translateZ.toFixed(1)}px) rotateY(${rotateY.toFixed(2)}deg) scale(${scale.toFixed(3)})`,
                   opacity: isMapHovered ? '0.95' : opacity.toFixed(3),
@@ -475,12 +524,13 @@ export function PeekCarousel({
 
                   <button
                     type="button"
+                    tabIndex={isVisible ? 0 : -1}
                     onClick={(e) => {
                       e.stopPropagation();
                       onSelectEvent(ev.id);
                       onOpenEvent(ev);
                     }}
-                    class="flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-[var(--hwa-glass-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-bold text-[var(--hwa-text)] transition hover:border-[var(--hwa-accent-border)] hover:bg-[var(--hwa-accent-soft)] hover:text-[var(--hwa-accent-text)] sm:h-9 sm:px-4"
+                    class="relative flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-[var(--hwa-glass-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-bold text-[var(--hwa-text)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-accent-border)] hover:bg-[var(--hwa-accent-soft)] hover:text-[var(--hwa-accent-text)] sm:h-9 sm:px-4"
                   >
                     상세 →
                   </button>

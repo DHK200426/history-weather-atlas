@@ -162,6 +162,43 @@ function inferTone(condition: ConditionCode, tempMeanC: number | null): CardTone
   }
 }
 
+const EXTERNAL_FETCH_TIMEOUT_MS = 9000;
+
+async function fetchWithTimeout(
+  url: string,
+  signal?: AbortSignal,
+  timeoutMs: number = EXTERNAL_FETCH_TIMEOUT_MS,
+): Promise<Response> {
+  const controller = new AbortController();
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    controller.abort();
+  }, timeoutMs);
+
+  const onUpstreamAbort = () => controller.abort();
+  if (signal) {
+    if (signal.aborted) {
+      clearTimeout(timer);
+      controller.abort();
+    } else {
+      signal.addEventListener('abort', onUpstreamAbort, { once: true });
+    }
+  }
+
+  try {
+    return await fetch(url, { signal: controller.signal });
+  } catch (err) {
+    if (timedOut) {
+      throw new Error('외부 기상 서버 응답이 지연되고 있습니다. 잠시 후 다시 시도해 주세요.');
+    }
+    throw err;
+  } finally {
+    clearTimeout(timer);
+    signal?.removeEventListener('abort', onUpstreamAbort);
+  }
+}
+
 /** Open-Meteo Geocoding API (free, keyless, CORS open) */
 export async function searchCities(
   query: string,
@@ -170,7 +207,7 @@ export async function searchCities(
   const q = query.trim();
   if (q.length < 1) return [];
   const url = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=5&language=ko&format=json`;
-  const res = await fetch(url, { signal });
+  const res = await fetchWithTimeout(url, signal);
   if (!res.ok) throw new Error(`도시 검색 실패 (HTTP ${res.status})`);
   const data = (await res.json()) as {
     results?: Array<{
@@ -243,7 +280,7 @@ export async function fetchArchiveDayWeather(
     `&hourly=temperature_2m,weather_code,cloud_cover,precipitation,wind_speed_10m` +
     `&timezone=auto`;
 
-  const res = await fetch(sourceUrl, { signal });
+  const res = await fetchWithTimeout(sourceUrl, signal);
   if (!res.ok) {
     throw new Error(`기상 데이터를 불러오지 못했습니다 (HTTP ${res.status})`);
   }

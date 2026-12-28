@@ -20,6 +20,31 @@ export interface ComparisonWeatherResult {
 }
 
 const MEMORY_CACHE = new Map<string, ComparisonWeatherResult>();
+const COMPARE_FETCH_TIMEOUT_MS = 9000;
+
+async function fetchWithTimeout(
+  url: string,
+  signal?: AbortSignal,
+  timeoutMs: number = COMPARE_FETCH_TIMEOUT_MS,
+): Promise<Response> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  const onUpstreamAbort = () => controller.abort();
+  if (signal) {
+    if (signal.aborted) {
+      clearTimeout(timer);
+      controller.abort();
+    } else {
+      signal.addEventListener('abort', onUpstreamAbort, { once: true });
+    }
+  }
+  try {
+    return await fetch(url, { signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+    signal?.removeEventListener('abort', onUpstreamAbort);
+  }
+}
 
 function isLeapYear(year: number): boolean {
   return (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
@@ -181,7 +206,7 @@ export async function fetchComparisonWeather(
         `&current=temperature_2m,weather_code` +
         `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum` +
         `&timezone=auto&forecast_days=1`;
-      const res = await fetch(url, { signal: options.signal });
+      const res = await fetchWithTimeout(url, options.signal);
       if (!res.ok) return null;
       const data = await res.json();
       const curTemp = typeof data?.current?.temperature_2m === 'number' ? data.current.temperature_2m : null;
@@ -223,7 +248,7 @@ export async function fetchComparisonWeather(
         `?latitude=${lat.toFixed(4)}&longitude=${lng.toFixed(4)}` +
         `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum` +
         `&past_days=${Math.min(10, target.daysAgo + 1)}&forecast_days=1&timezone=auto`;
-      const res = await fetch(url, { signal: options.signal });
+      const res = await fetchWithTimeout(url, options.signal);
       if (!res.ok) return null;
       const data = await res.json();
       const times: string[] = data?.daily?.time ?? [];
@@ -262,7 +287,7 @@ export async function fetchComparisonWeather(
       `&start_date=${target.targetDate}&end_date=${target.targetDate}` +
       `&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum` +
       `&timezone=auto`;
-    const res = await fetch(url, { signal: options.signal });
+    const res = await fetchWithTimeout(url, options.signal);
     if (!res.ok) return null;
     const data = await res.json();
     const daily = data?.daily;

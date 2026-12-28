@@ -306,6 +306,7 @@
 
 /* Compact pill by default on ALL viewports (desktop + mobile) to prevent map overlap & deck duplication */
 .hwa-point-card {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.36rem;
@@ -329,6 +330,12 @@
     box-shadow 0.22s ease,
     opacity 0.2s ease,
     max-width 0.24s ease;
+}
+
+.hwa-point-card::after {
+  content: "";
+  position: absolute;
+  inset: -9px -4px;
 }
 
 .hwa-point-card-place {

@@ -16,7 +16,7 @@ import {
 } from '@/lib/map-style';
 import { getKstTodayParts } from '@/lib/weather-compare';
 import { WorldMap } from '@/components/map/WorldMap';
-import { PeekCarousel } from '@/components/map/PeekCarousel';
+import { PeekCarousel, type RegionFilter } from '@/components/map/PeekCarousel';
 import { EventDetailView } from '@/components/detail/EventDetailView';
 import { AboutModal } from '@/components/layout/AboutModal';
 import { DatePickerModal } from '@/components/layout/DatePickerModal';
@@ -73,17 +73,29 @@ export function AtlasApp({
   const rightControlsRef = useRef<HTMLDivElement | null>(null);
   const mainBgRef = useRef<HTMLDivElement | null>(null);
 
+  const todayKst = useMemo(() => getKstTodayParts(), []);
+  const isRootOnBoot =
+    typeof window !== 'undefined' &&
+    (window.location.pathname === '/' || window.location.pathname === '');
+  const initialResolvedMmdd = isRootOnBoot ? todayKst.mmdd : initialMmdd;
+  const initialResolvedEvents = initialResolvedMmdd === initialMmdd ? initialEvents : [];
+
   const cacheRef = useRef<Record<string, HistoricalEvent[]>>({
     [initialMmdd]: initialEvents,
   });
+  const loadRequestIdRef = useRef(0);
+  const loadAbortRef = useRef<AbortController | null>(null);
 
   const [atlasIndex, setAtlasIndex] = useState<AtlasIndex | null>(initialAtlasIndex);
-  const [mmdd, setMmdd] = useState(initialMmdd);
-  const [dayEvents, setDayEvents] = useState<HistoricalEvent[]>(initialEvents);
-  const [loadingDay, setLoadingDay] = useState(false);
+  const [mmdd, setMmdd] = useState(initialResolvedMmdd);
+  const [dayEvents, setDayEvents] = useState<HistoricalEvent[]>(initialResolvedEvents);
+  const [regionFilter, setRegionFilter] = useState<RegionFilter>('all');
+  const [loadingDay, setLoadingDay] = useState(isRootOnBoot && todayKst.mmdd !== initialMmdd);
   const [fetchError, setFetchError] = useState<string | null>(null);
 
-  const [activeEventId, setActiveEventId] = useState<string | null>(initialEvents[0]?.id ?? null);
+  const [activeEventId, setActiveEventId] = useState<string | null>(
+    initialResolvedEvents[0]?.id ?? null,
+  );
   const [hoveredEventId, setHoveredEventId] = useState<string | null>(null);
   const [openEvent, setOpenEvent] = useState<HistoricalEvent | null>(null);
   const [trustOpen, setTrustOpen] = useState(false);
@@ -130,12 +142,29 @@ export function AtlasApp({
     rollTimersRef.current = [];
   };
 
-  useEffect(() => () => clearRollTimers(), []);
+  useEffect(() => () => {
+    clearRollTimers();
+    loadAbortRef.current?.abort();
+  }, []);
 
-  const todayKst = useMemo(() => getKstTodayParts(), []);
   const activeDays = useMemo(
     () => (atlasIndex ? Object.keys(atlasIndex.days).sort() : [...ALL_366_MMDD]),
     [atlasIndex],
+  );
+
+  const regionCounts = useMemo(() => {
+    let kr = 0;
+    let world = 0;
+    for (const ev of dayEvents) {
+      if (ev.region === 'kr') kr += 1;
+      else world += 1;
+    }
+    return { all: dayEvents.length, kr, world };
+  }, [dayEvents]);
+
+  const filteredEvents = useMemo(
+    () => (regionFilter === 'all' ? dayEvents : dayEvents.filter((ev) => ev.region === regionFilter)),
+    [dayEvents, regionFilter],
   );
 
   useEffect(() => {
@@ -166,14 +195,14 @@ export function AtlasApp({
   }, [atlasIndex, pickerOpen, locale]);
 
   useEffect(() => {
-    if (dayEvents.length === 0) {
+    if (filteredEvents.length === 0) {
       setActiveEventId(null);
       return;
     }
-    if (!dayEvents.some((e) => e.id === activeEventId)) {
-      setActiveEventId(dayEvents[0].id);
+    if (!filteredEvents.some((e) => e.id === activeEventId)) {
+      setActiveEventId(filteredEvents[0].id);
     }
-  }, [dayEvents, activeEventId]);
+  }, [filteredEvents, activeEventId]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -226,12 +255,16 @@ export function AtlasApp({
   }, [initialMmdd, todayKst.mmdd]);
 
   const activeEvent = useMemo(
-    () => dayEvents.find((e) => e.id === activeEventId) ?? dayEvents[0] ?? null,
-    [dayEvents, activeEventId],
+    () => filteredEvents.find((e) => e.id === activeEventId) ?? filteredEvents[0] ?? null,
+    [filteredEvents, activeEventId],
   );
 
   const loadDate = async (targetMmdd: string, pushUrl: boolean = true) => {
     clearRollTimers();
+    loadAbortRef.current?.abort();
+    loadAbortRef.current = null;
+    const reqId = ++loadRequestIdRef.current;
+
     setRollingMmdd(null);
     setMmdd(targetMmdd);
     setOpenEvent(null);
@@ -241,6 +274,7 @@ export function AtlasApp({
     if (!isValidMmdd(targetMmdd)) {
       setDayEvents([]);
       setActiveEventId(null);
+      setLoadingDay(false);
       return;
     }
 
@@ -255,6 +289,7 @@ export function AtlasApp({
       const cached = cacheRef.current[targetMmdd];
       setDayEvents(cached);
       setActiveEventId(cached[0]?.id ?? null);
+      setLoadingDay(false);
       return;
     }
 
@@ -262,12 +297,18 @@ export function AtlasApp({
       cacheRef.current[targetMmdd] = [];
       setDayEvents([]);
       setActiveEventId(null);
+      setLoadingDay(false);
       return;
     }
 
+    const controller = new AbortController();
+    loadAbortRef.current = controller;
     setLoadingDay(true);
     try {
-      const res = await fetch(buildDataUrl(`days/${targetMmdd}.json`, locale));
+      const res = await fetch(buildDataUrl(`days/${targetMmdd}.json`, locale), {
+        signal: controller.signal,
+      });
+      if (reqId !== loadRequestIdRef.current) return;
       if (res.status === 404) {
         cacheRef.current[targetMmdd] = [];
         setDayEvents([]);
@@ -276,15 +317,20 @@ export function AtlasApp({
       }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = (await res.json()) as HistoricalEvent[];
+      if (reqId !== loadRequestIdRef.current) return;
       cacheRef.current[targetMmdd] = data;
       setDayEvents(data);
       setActiveEventId(data[0]?.id ?? null);
     } catch (err) {
-      setFetchError(err instanceof Error ? err.message : '데이터를 불러오지 못했습니다');
+      if (controller.signal.aborted || reqId !== loadRequestIdRef.current) return;
+      console.warn('[AtlasApp] failed to load day snapshot:', targetMmdd, err);
+      setFetchError('날씨 기록을 불러오지 못했습니다. 네트워크 확인 후 다시 시도해 주세요.');
       setDayEvents([]);
       setActiveEventId(null);
     } finally {
-      setLoadingDay(false);
+      if (reqId === loadRequestIdRef.current) {
+        setLoadingDay(false);
+      }
     }
   };
 
@@ -336,19 +382,19 @@ export function AtlasApp({
       } else if ((e.shiftKey && e.key === 'ArrowRight') || e.key === ']') {
         e.preventDefault();
         stepDateWithMotion(1);
-      } else if (e.key === 'ArrowLeft' && dayEvents.length > 1) {
+      } else if (e.key === 'ArrowLeft' && filteredEvents.length > 1) {
         e.preventDefault();
-        const idx = Math.max(0, dayEvents.findIndex((ev) => ev.id === activeEventId));
-        setActiveEventId(dayEvents[(idx - 1 + dayEvents.length) % dayEvents.length].id);
-      } else if (e.key === 'ArrowRight' && dayEvents.length > 1) {
+        const idx = Math.max(0, filteredEvents.findIndex((ev) => ev.id === activeEventId));
+        setActiveEventId(filteredEvents[(idx - 1 + filteredEvents.length) % filteredEvents.length].id);
+      } else if (e.key === 'ArrowRight' && filteredEvents.length > 1) {
         e.preventDefault();
-        const idx = Math.max(0, dayEvents.findIndex((ev) => ev.id === activeEventId));
-        setActiveEventId(dayEvents[(idx + 1) % dayEvents.length].id);
+        const idx = Math.max(0, filteredEvents.findIndex((ev) => ev.id === activeEventId));
+        setActiveEventId(filteredEvents[(idx + 1) % filteredEvents.length].id);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [mmdd, dayEvents, activeEventId, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
+  }, [mmdd, filteredEvents, activeEventId, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -564,9 +610,14 @@ export function AtlasApp({
     <div class="relative h-dvh w-full overflow-hidden bg-[var(--hwa-bg)]">
       {/* Background stage made inert while any modal or fullscreen overlay is open */}
       <div ref={mainBgRef} id="hwa-main" class="relative h-dvh w-full overflow-hidden">
+        <h1 class="sr-only">{t.site.name} — {formatKoreanMmdd(mmdd)}</h1>
+        <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+          {loadingDay ? '기록을 불러오는 중' : `${formatKoreanMmdd(mmdd)} 기록 ${filteredEvents.length}건`}
+        </div>
+
         {/* Layer 0: World Map */}
         <WorldMap
-          events={dayEvents}
+          events={filteredEvents}
           activeEventId={activeEventId}
           hoveredEventId={hoveredEventId}
           theme={theme}
@@ -588,7 +639,7 @@ export function AtlasApp({
                   e.preventDefault();
                   selectDateWithMotion(todayKst.mmdd);
                 }}
-                class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition hover:border-[var(--hwa-border-strong)] active:scale-95 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:gap-2 sm:px-3.5"
+                class="hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 hover:border-[var(--hwa-border-strong)] active:scale-95 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:gap-2 sm:px-3.5"
                 title={t.site.name}
                 aria-label={t.site.name}
               >
@@ -617,7 +668,7 @@ export function AtlasApp({
                     setOpenMenu('none');
                     setPickerOpen(true);
                   }}
-                  class="flex h-8 items-center gap-1.5 rounded-full px-1.5 text-[11.5px] font-bold tabular-nums text-[var(--hwa-text)] transition hover:bg-[var(--hwa-surface-subtle)] active:scale-95 max-[389px]:px-2.5 max-[359px]:h-7 max-[359px]:px-2 sm:px-3 sm:text-sm"
+                  class="relative flex h-8 items-center gap-1.5 rounded-full px-1.5 text-[11.5px] font-bold tabular-nums text-[var(--hwa-text)] transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] active:scale-95 max-[389px]:px-2.5 max-[359px]:h-7 max-[359px]:px-2 sm:px-3 sm:text-sm"
                   aria-label={t.nav.selectDate}
                 >
                   <svg
@@ -669,7 +720,7 @@ export function AtlasApp({
               <button
                 type="button"
                 onClick={triggerRandomDate}
-                class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition active:scale-95 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
+                class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 active:scale-95 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
                   rollingMmdd
                     ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                     : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
@@ -706,7 +757,7 @@ export function AtlasApp({
                   setOpenMenu('none');
                   setCustomModalOpen(true);
                 }}
-                class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-accent-border)] hover:text-[var(--hwa-accent-text)] max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5"
+                class="hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 hover:border-[var(--hwa-accent-border)] hover:text-[var(--hwa-accent-text)] max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5"
                 title="내 날의 하늘 등록"
                 aria-label="내 날의 하늘 등록"
               >
@@ -717,7 +768,7 @@ export function AtlasApp({
                 <button
                   type="button"
                   onClick={() => setOpenMenu((m) => (m === 'map' ? 'none' : 'map'))}
-                  class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold transition max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
+                  class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
                     openMenu === 'map'
                       ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                       : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
@@ -827,7 +878,7 @@ export function AtlasApp({
             <button
               type="button"
               onClick={(e) => toggleTheme(e)}
-              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-10"
+              class="hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-10"
               aria-label={theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'}
               title={theme === 'dark' ? '라이트 모드' : '다크 모드'}
             >
@@ -873,7 +924,7 @@ export function AtlasApp({
               <button
                 type="button"
                 onClick={() => setOpenMenu((m) => (m === 'about' ? 'none' : 'about'))}
-                class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
+                class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
                   openMenu === 'about'
                     ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                     : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
@@ -911,32 +962,70 @@ export function AtlasApp({
       </header>
 
       {/* Layer 20: Bottom Liquid Glass 3D Coverflow Deck */}
-      {dayEvents.length > 0 || loadingDay ? (
+      {filteredEvents.length > 0 || loadingDay ? (
         <PeekCarousel
-          events={dayEvents}
+          events={filteredEvents}
           activeEventId={activeEventId}
           hoveredEventId={hoveredEventId}
-          dateKey={mmdd}
+          dateKey={`${mmdd}-${regionFilter}`}
           loading={loadingDay}
           locale={locale}
+          regionFilter={regionFilter}
+          regionCounts={regionCounts}
+          onRegionFilterChange={setRegionFilter}
           onSelectEvent={(id) => setActiveEventId(id)}
           onOpenEvent={handleOpenEvent}
           onHoverEvent={(id) => setHoveredEventId(id)}
         />
+      ) : dayEvents.length > 0 && regionFilter !== 'all' ? (
+        <div class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
+          <div class="hwa-liquid-popover pointer-events-auto w-full max-w-sm rounded-2xl p-5 text-center">
+            <p class="break-keep text-sm font-bold text-[var(--hwa-text)]">
+              이 날짜에는 {regionFilter === 'kr' ? '한국사' : '세계사'} 기록이 없습니다
+            </p>
+            <p class="mt-1 break-keep text-xs text-[var(--hwa-text-muted)]">
+              전체 기록 {dayEvents.length}건을 보거나 다른 날짜로 이동해 보세요.
+            </p>
+            <div class="mt-3.5 flex items-center justify-center gap-2">
+              <button
+                type="button"
+                onClick={() => setRegionFilter('all')}
+                class="rounded-full bg-[var(--hwa-chip-active-bg)] px-4 py-2 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90 active:scale-95"
+              >
+                전체 보기 ({dayEvents.length})
+              </button>
+            </div>
+          </div>
+        </div>
       ) : (
         <div class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
           <div class="hwa-liquid-popover pointer-events-auto w-full max-w-sm rounded-2xl p-5 text-center">
             <p class="break-keep text-sm font-bold text-[var(--hwa-text)]">
-              {fetchError ? '데이터를 불러오지 못했습니다' : t.map.emptyTitle}
+              {fetchError ? '날씨 기록을 불러오지 못했습니다' : t.map.emptyTitle}
             </p>
             {fetchError && (
-              <p class="mt-1 break-keep text-xs text-[var(--hwa-text-muted)]">{fetchError}</p>
+              <p class="mt-1 break-keep text-xs text-[var(--hwa-text-muted)]" role="alert">
+                {fetchError}
+              </p>
             )}
             <div class="mt-3.5 flex items-center justify-center gap-2">
+              {fetchError && (
+                <button
+                  type="button"
+                  onClick={() => void loadDate(mmdd, false)}
+                  class="rounded-full bg-[var(--hwa-chip-active-bg)] px-4 py-2 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90 active:scale-95"
+                >
+                  다시 시도
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => setPickerOpen(true)}
-                class="rounded-full bg-[var(--hwa-chip-active-bg)] px-4 py-2 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90 active:scale-95"
+                class={`rounded-full px-4 py-2 text-xs transition active:scale-95 ${
+                  fetchError
+                    ? 'border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] font-semibold text-[var(--hwa-text)] hover:border-[var(--hwa-border-strong)]'
+                    : 'bg-[var(--hwa-chip-active-bg)] font-bold text-[var(--hwa-chip-active-text)] hover:opacity-90'
+                }`}
               >
                 날짜 선택
               </button>
@@ -956,7 +1045,7 @@ export function AtlasApp({
       {/* Layer 70: Fullscreen Detail View Overlay (with smooth page-in / page-out motion) */}
       {detailOverlay.displayValue && (() => {
         const cur = detailOverlay.displayValue;
-        const curIdx = dayEvents.findIndex((e) => e.id === cur.id);
+        const curIdx = filteredEvents.findIndex((e) => e.id === cur.id);
         return (
           <EventDetailView
             event={cur}
@@ -964,10 +1053,10 @@ export function AtlasApp({
             transitionPhase={detailOverlay.phase}
             onClose={handleCloseEvent}
             onTrustOpenChange={setTrustOpen}
-            onPrevEvent={curIdx > 0 ? () => handleOpenEvent(dayEvents[curIdx - 1]) : undefined}
+            onPrevEvent={curIdx > 0 ? () => handleOpenEvent(filteredEvents[curIdx - 1]) : undefined}
             onNextEvent={
-              curIdx >= 0 && curIdx < dayEvents.length - 1
-                ? () => handleOpenEvent(dayEvents[curIdx + 1])
+              curIdx >= 0 && curIdx < filteredEvents.length - 1
+                ? () => handleOpenEvent(filteredEvents[curIdx + 1])
                 : undefined
             }
           />

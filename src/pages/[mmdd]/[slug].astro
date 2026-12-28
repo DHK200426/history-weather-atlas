@@ -17,6 +17,41 @@ interface Props {
 }
 
 const { event } = Astro.props;
+const siteBase = Astro.site ?? new URL('https://skyofthatday.dhkim200426.workers.dev');
+const eventUrl = new URL(`/${event.mmdd}/${event.slug}/`, siteBase).toString();
+const formattedYear =
+  event.solar_year < 0
+    ? `-${String(Math.abs(event.solar_year)).padStart(4, '0')}`
+    : String(event.solar_year).padStart(4, '0');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: event.title,
+  description: event.one_liner,
+  inLanguage: 'ko',
+  url: eventUrl,
+  temporalCoverage: `${formattedYear}-${event.mmdd}`,
+  keywords: event.tags,
+  about: {
+    '@type': 'Place',
+    name: event.location.name,
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: event.location.lat,
+      longitude: event.location.lng,
+    },
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: '그날의 하늘',
+  },
+};
+
+const safeJsonLd = JSON.stringify(jsonLd)
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026');
 ---
 
 <BaseLayout
@@ -24,6 +59,7 @@ const { event } = Astro.props;
   description={event.one_liner}
   canonicalPath={`/${event.mmdd}/${event.slug}/`}
 >
+  <script slot="head" type="application/ld+json" set:html={safeJsonLd} />
   <main class="min-h-dvh w-full">
     <EventDetailPage client:only="preact" event={event} locale="ko" />
     <noscript>

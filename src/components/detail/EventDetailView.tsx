@@ -15,6 +15,7 @@ import {
   getHistoricalNumericTemp,
   type ComparisonWeatherResult,
 } from '@/lib/weather-compare';
+import { getRelatedEvents, type RelatedEvent } from '@/lib/related';
 
 export interface EventDetailViewProps {
   event: HistoricalEvent;
@@ -80,6 +81,7 @@ export function EventDetailView({
   const [toast, setToast] = useState<string | null>(null);
   const [comparison, setComparison] = useState<ComparisonWeatherResult | null>(null);
   const [comparisonLoading, setComparisonLoading] = useState(true);
+  const [relatedEvents, setRelatedEvents] = useState<RelatedEvent[]>([]);
 
   const rootRef = useRef<HTMLDivElement | null>(null);
   const viewportRef = useRef<HTMLDivElement | null>(null);
@@ -222,6 +224,17 @@ export function EventDetailView({
     });
     return () => controller.abort();
   }, [event.id, event.location.lat, event.location.lng, event.mmdd]);
+
+  useEffect(() => {
+    let cancelled = false;
+    setRelatedEvents([]);
+    void getRelatedEvents(event.id, locale).then((items) => {
+      if (!cancelled) setRelatedEvents(items);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [event.id, locale]);
 
   const goToSlide = (next: number) => {
     setSlideIndex(Math.max(0, Math.min(totalSlides - 1, next)));
@@ -568,7 +581,7 @@ export function EventDetailView({
           <button
             type="button"
             onClick={onClose}
-            class="hwa-liquid-glass inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-4"
+            class="hwa-liquid-glass relative inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-4"
             aria-label="지도로 돌아가기"
             title="지도"
           >
@@ -578,7 +591,7 @@ export function EventDetailView({
         ) : (
           <a
             href={resolvedBackHref}
-            class="hwa-liquid-glass inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-4"
+            class="hwa-liquid-glass relative inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-4"
             aria-label="지도로 돌아가기"
             title="지도"
           >
@@ -611,11 +624,13 @@ export function EventDetailView({
               return (
                 <button
                   key={s.key}
+                  id={`hwa-tab-${s.key}`}
                   type="button"
                   role="tab"
                   aria-selected={active}
+                  aria-controls={`hwa-panel-${s.key}`}
                   onClick={() => goToSlide(idx)}
-                  class={`relative z-10 min-h-[34px] whitespace-nowrap rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors duration-200 sm:px-4 ${
+                  class={`relative z-10 min-h-[44px] whitespace-nowrap rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors duration-200 sm:min-h-[36px] sm:px-4 ${
                     active
                       ? 'text-[var(--hwa-chip-active-text)]'
                       : 'text-[var(--hwa-text-secondary)] hover:text-[var(--hwa-text)]'
@@ -632,7 +647,7 @@ export function EventDetailView({
           <button
             type="button"
             onClick={() => setTrustOpen(true)}
-            class="hwa-liquid-glass inline-flex h-9 w-9 items-center justify-center gap-1 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-3.5"
+            class="hwa-liquid-glass relative inline-flex h-9 w-9 items-center justify-center gap-1 rounded-full text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:px-3.5"
             title={t.detail.openTrustDrawer}
             aria-label={t.detail.openTrustDrawer}
           >
@@ -657,7 +672,7 @@ export function EventDetailView({
           <button
             type="button"
             onClick={(e) => toggleTheme(e)}
-            class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-10"
+            class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-10"
             aria-label={theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'}
             title={theme === 'dark' ? '라이트 모드' : '다크 모드'}
           >
@@ -737,6 +752,9 @@ export function EventDetailView({
         >
           {/* SLIDE 1: Weather Cover */}
           <section
+            id="hwa-panel-weather"
+            role="tabpanel"
+            aria-labelledby="hwa-tab-weather"
             ref={(el) => {
               slideRefs.current.weather = el;
             }}
@@ -879,6 +897,9 @@ export function EventDetailView({
           {/* SLIDE 2 (Optional): Archival Photograph Gallery */}
           {hasPhotoSlide && photo && activePhotoSrc && (
             <section
+              id="hwa-panel-photo"
+              role="tabpanel"
+              aria-labelledby="hwa-tab-photo"
               ref={(el) => {
                 slideRefs.current.photo = el;
               }}
@@ -957,6 +978,9 @@ export function EventDetailView({
 
           {/* LAST SLIDE: Unified Editorial Story Sheet */}
           <section
+            id="hwa-panel-story"
+            role="tabpanel"
+            aria-labelledby="hwa-tab-story"
             ref={(el) => {
               slideRefs.current.story = el;
             }}
@@ -969,6 +993,7 @@ export function EventDetailView({
               locale={locale}
               comparison={comparison}
               comparisonLoading={comparisonLoading}
+              relatedEvents={relatedEvents}
               onShare={handleShare}
               onDownloadCard={handleDownloadCard}
             />

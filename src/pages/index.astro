@@ -27,8 +27,11 @@ const initialEvents = loadDayEventsSync(initialMmdd, 'ko');
     />
     <noscript>
       <div class="mx-auto max-w-3xl space-y-4 p-8 text-slate-200">
-        <h1 class="font-editorial text-2xl font-semibold">{t.site.name} — {formatMmddKo(initialMmdd)}</h1>
-        <p class="text-sm text-slate-400">{t.site.description}</p>
+        <h1 class="font-editorial text-2xl font-semibold">{t.site.name}</h1>
+        <p class="text-sm text-slate-400">
+          오늘 날짜의 기록은 자바스크립트가 활성화된 브라우저에서 자동으로 표시됩니다.
+        </p>
+        <p class="text-xs text-slate-400">대표 날짜 기록 ({formatMmddKo(initialMmdd)})</p>
         <ul class="space-y-2 text-sm">
           {initialEvents.map((ev) => (
             <li>

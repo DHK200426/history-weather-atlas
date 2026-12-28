@@ -216,7 +216,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
           <button
             type="button"
             onClick={onClose}
-            class="flex h-8 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-xs font-medium text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            class="relative flex h-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-medium text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           >
             닫기
           </button>
@@ -327,7 +327,9 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
             )}
 
             {citySearchError && (
-              <p class="text-[11px] font-medium text-[var(--hwa-text-muted)]">{citySearchError}</p>
+              <p class="text-[11px] font-medium text-[var(--hwa-text-muted)]" role="alert">
+                {citySearchError}
+              </p>
             )}
           </div>
 
@@ -378,7 +380,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
                   <button
                     type="button"
                     onClick={(e) => handleDeleteSaved(e, item.id)}
-                    class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs text-[var(--hwa-text-muted)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+                    class="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs text-[var(--hwa-text-muted)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
                     aria-label={`${item.title} 삭제`}
                     title="삭제"
                   >

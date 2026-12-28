@@ -544,7 +544,11 @@ export function WorldMap({
         aria-label="역사 날씨 세계지도"
       />
       {!mapReady && !mapError && (
-        <div class="pointer-events-none absolute inset-0 flex items-center justify-center bg-[var(--hwa-bg)]/60 backdrop-blur-[2px]">
+        <div
+          role="status"
+          aria-live="polite"
+          class="pointer-events-none absolute inset-0 flex items-center justify-center bg-[var(--hwa-bg)]/60 backdrop-blur-[2px]"
+        >
           <p class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-glass)] px-4 py-2 text-xs font-medium text-[var(--hwa-text-secondary)]">
             지도를 불러오는 중…
           </p>

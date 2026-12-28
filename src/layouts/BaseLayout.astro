@@ -40,6 +40,9 @@ const ogImageUrl = new URL(safeOgPath, siteBase).toString();
     <meta name="description" content={metaDescription} />
     {noIndex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
       rel="stylesheet"
@@ -56,6 +59,7 @@ const ogImageUrl = new URL(safeOgPath, siteBase).toString();
     <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={ogImageUrl} />
     <meta name="theme-color" content="#070b12" />
+    <slot name="head" />
     <script is:inline>
       (function () {
         try {
