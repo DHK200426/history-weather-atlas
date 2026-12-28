@@ -8,6 +8,7 @@ export interface PeekCarouselProps {
   events: HistoricalEvent[];
   activeEventId: string | null;
   hoveredEventId: string | null;
+  dateKey?: string;
   loading?: boolean;
   locale?: Locale;
   onSelectEvent: (eventId: string) => void;
@@ -31,6 +32,7 @@ export function PeekCarousel({
   events,
   activeEventId,
   hoveredEventId,
+  dateKey,
   loading = false,
   onSelectEvent,
   onOpenEvent,
@@ -206,7 +208,10 @@ export function PeekCarousel({
     const isDoc = activeEvent.weather.measurement === 'documentary';
     const compactTemp = formatCompactPeekTemp(activeEvent);
     return (
-      <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.65rem,env(safe-area-inset-bottom))] sm:px-6 sm:pb-5">
+      <div
+        key="peek-collapsed"
+        class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.65rem,env(safe-area-inset-bottom))] sm:px-6 sm:pb-5"
+      >
         <div class="hwa-liquid-glass pointer-events-auto mx-auto flex max-w-[440px] items-center justify-between gap-2 rounded-full px-3.5 py-1.5">
           <button
             type="button"
@@ -278,7 +283,8 @@ export function PeekCarousel({
 
   return (
     <div
-      class={`pointer-events-none fixed inset-x-0 bottom-0 z-20 pb-[max(0.75rem,env(safe-area-inset-bottom))] transition-opacity duration-200 sm:pb-6 ${
+      key={`peek-expanded-${dateKey ?? ''}`}
+      class={`hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 pb-[max(0.75rem,env(safe-area-inset-bottom))] transition-opacity duration-200 sm:pb-6 ${
         loading ? 'opacity-65' : 'opacity-100'
       }`}
     >

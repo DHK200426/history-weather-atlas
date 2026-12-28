@@ -16,6 +16,7 @@ import {
 } from '@/lib/custom-day';
 import { getWeatherEmoji } from '@/lib/theme';
 import { isFiniteNumber } from '@/lib/safe-url';
+import { useAnimatedPresence } from '@/lib/use-animated-presence';
 
 export interface CustomDayModalProps {
   open: boolean;
@@ -38,6 +39,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
   const [savedDays, setSavedDays] = useState<CustomDayRecord[]>([]);
 
   const searchAbortRef = useRef<AbortController | null>(null);
+  const { mounted, phase } = useAnimatedPresence(open, 210);
 
   useEffect(() => {
     if (!open) return;
@@ -102,7 +104,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
     };
   }, [cityQuery, selectedCity, open]);
 
-  if (!open) return null;
+  if (!mounted) return null;
 
   const dateValidation = dateIso ? validateCustomDate(dateIso) : null;
 
@@ -180,7 +182,9 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
 
   return (
     <div
-      class="fixed inset-0 z-[60] flex items-end justify-center bg-[var(--hwa-scrim)] backdrop-blur-sm sm:items-center sm:p-4"
+      class={`fixed inset-0 z-[60] flex items-end justify-center bg-[var(--hwa-scrim)] backdrop-blur-sm sm:items-center sm:p-4 ${
+        phase === 'enter' ? 'hwa-scrim-in' : 'hwa-scrim-out'
+      }`}
       role="dialog"
       aria-modal="true"
       aria-labelledby="custom-day-title"
@@ -188,7 +192,11 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div class="hwa-liquid-popover max-h-[90dvh] w-full max-w-[440px] overflow-y-auto rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6">
+      <div
+        class={`hwa-liquid-popover max-h-[90dvh] w-full max-w-[440px] overflow-y-auto rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6 ${
+          phase === 'enter' ? 'hwa-sheet-in' : 'hwa-sheet-out'
+        }`}
+      >
         <div class="mx-auto mb-3 h-1 w-10 rounded-full bg-[var(--hwa-border-strong)] sm:hidden" />
 
         {/* Header */}

@@ -3,6 +3,7 @@ import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
 import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
+import { useAnimatedValue } from '@/lib/use-animated-presence';
 
 export interface TrustDrawerProps {
   event: HistoricalEvent | null;
@@ -12,6 +13,7 @@ export interface TrustDrawerProps {
 
 export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps) {
   const t = getMessages(locale);
+  const { displayValue: activeEvent, phase } = useAnimatedValue(event, 210);
 
   useEffect(() => {
     if (!event) return;
@@ -22,16 +24,18 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [event, onClose]);
 
-  if (!event) return null;
+  if (!activeEvent) return null;
 
-  const { weather } = event;
+  const { weather } = activeEvent;
   const gradeToken = getGradeToken(weather.grade);
   const gradeCopy = t.weather.grades[weather.grade];
   const safeWeatherUrl = toSafeExternalUrl(weather.source_url);
 
   return (
     <div
-      class="fixed inset-0 z-[80] flex items-end justify-center bg-[var(--hwa-scrim)] backdrop-blur-sm sm:items-center sm:p-4"
+      class={`fixed inset-0 z-[80] flex items-end justify-center bg-[var(--hwa-scrim)] backdrop-blur-sm sm:items-center sm:p-4 ${
+        phase === 'enter' ? 'hwa-scrim-in' : 'hwa-scrim-out'
+      }`}
       role="dialog"
       aria-modal="true"
       aria-labelledby="trust-drawer-title"
@@ -39,7 +43,11 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div class="max-h-[88dvh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-[var(--hwa-border)] bg-[var(--hwa-surface)] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] shadow-[var(--hwa-shadow-card)] sm:rounded-3xl">
+      <div
+        class={`max-h-[88dvh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-[var(--hwa-border)] bg-[var(--hwa-surface)] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] shadow-[var(--hwa-shadow-card)] sm:rounded-3xl ${
+          phase === 'enter' ? 'hwa-sheet-in' : 'hwa-sheet-out'
+        }`}
+      >
         <div class="mx-auto mb-4 h-1 w-10 rounded-full bg-[var(--hwa-border-strong)] sm:hidden" />
 
         <div class="flex items-start justify-between gap-4">
@@ -120,16 +128,16 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
           </div>
         )}
 
-        {event.calendar_note && (
+        {activeEvent.calendar_note && (
           <div class="mt-4 rounded-2xl border border-[var(--hwa-accent-border)] bg-[var(--hwa-accent-soft)] p-4">
             <p class="text-[11px] font-bold text-[var(--hwa-accent-text)]">
               {t.weather.calendarNoteHeading}
             </p>
-            <p class="mt-1 text-sm leading-relaxed text-[var(--hwa-text)]">{event.calendar_note}</p>
+            <p class="mt-1 text-sm leading-relaxed text-[var(--hwa-text)]">{activeEvent.calendar_note}</p>
           </div>
         )}
 
-        {event.dateNeedsCheck && (
+        {activeEvent.dateNeedsCheck && (
           <div class="mt-4 rounded-2xl border border-[var(--hwa-accent-border)] bg-[var(--hwa-surface-subtle)] p-4">
             <p class="text-[11px] font-bold text-[var(--hwa-accent-text)]">날짜 교차 확인 중</p>
             <p class="mt-1 text-xs leading-relaxed text-[var(--hwa-text-secondary)]">
@@ -156,7 +164,7 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
           </div>
           <div>
             <span>{t.weather.verifiedDate}: </span>
-            <span class="font-medium tabular-nums text-[var(--hwa-text-secondary)]">{event.verified_date}</span>
+            <span class="font-medium tabular-nums text-[var(--hwa-text-secondary)]">{activeEvent.verified_date}</span>
           </div>
         </div>
       </div>

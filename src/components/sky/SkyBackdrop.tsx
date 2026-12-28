@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'preact/hooks';
 import type { CardTone, ConditionCode, EraCode, TimeOfDay } from '@/types/event';
 import { buildSkyGradientCss, getCardToneToken } from '@/lib/theme';
+import type { MoonPhaseInfo } from '@/lib/moon-phase';
 
 export type SkyPlateId =
   | 'clear_cold'
@@ -140,6 +141,8 @@ export interface SkyBackdropProps {
   conditionCode: ConditionCode;
   era?: EraCode;
   timeOfDay?: TimeOfDay | null;
+  /** Astronomical lunar phase for night sky rendering (3D spherical terminator, earthshine, hemisphere) */
+  moonPhase?: MoonPhaseInfo | null;
   /** Optional 0~100 hourly cloud cover percentage to refine volumetric clouds */
   cloudCoverPct?: number | null;
   /** 0 = crisp Slide 1 sky, 1 = blurred (22px) & darkened Slide 2/3 editorial backdrop */
@@ -163,6 +166,9 @@ interface SkyShaderState {
   sunIntensity: number;
   isNight: number;
   moonIntensity: number;
+  moonLightDir: [number, number, number];
+  moonIllum: number;
+  moonHemisphere: number;
   cloudCover: number;
   cloudOpacity: number;
   cloudSpeed: number;
@@ -179,10 +185,11 @@ function computeSkyShaderTarget(params: {
   conditionCode: ConditionCode;
   era?: EraCode;
   timeOfDay?: TimeOfDay | null;
+  moonPhase?: MoonPhaseInfo | null;
   cloudCoverPct?: number | null;
   isSmallScreen: boolean;
 }): SkyShaderState {
-  const { tone, conditionCode, era, timeOfDay, cloudCoverPct, isSmallScreen } = params;
+  const { tone, conditionCode, era, timeOfDay, moonPhase, cloudCoverPct, isSmallScreen } = params;
   const toneToken = getCardToneToken(tone);
   const isJoseon =
     tone === 'joseon-ink' ||
@@ -194,7 +201,9 @@ function computeSkyShaderTarget(params: {
   const isMorning = resolvedTime === 'morning';
   const isDusk = resolvedTime === 'dusk';
 
-  const isSunny = !isJoseon && (conditionCode === 'clear' || conditionCode === 'hot');
+  const isSunny =
+    !isJoseon &&
+    (conditionCode === 'clear' || conditionCode === 'hot' || conditionCode === 'cold');
   const isPartlyCloudy = !isJoseon && conditionCode === 'partly-cloudy';
   const isOvercast = !isJoseon && (conditionCode === 'overcast' || conditionCode === 'unknown');
   const isFog = conditionCode === 'fog';
@@ -353,17 +362,28 @@ function computeSkyShaderTarget(params: {
     cloudShadow = [0.36, 0.49, 0.65];
   }
 
-  const starVisibility = isJoseon
-    ? 0
-    : isNight
-      ? isSunny || isPartlyCloudy
-        ? 1.0
-        : 0.38
-      : isDawn || isDusk
+  const moonIllum = moonPhase ? moonPhase.illumination : 0.9;
+  const moonLightDir: [number, number, number] = moonPhase
+    ? [...moonPhase.lightDir]
+    : [0, 0, 1];
+  const moonHemisphere = moonPhase ? moonPhase.hemisphere : 1;
+
+  // Darker, moonless nights let more stars shine clearly
+  const moonlessStarBoost = isNight ? 1.0 + (1.0 - moonIllum) * 0.25 : 1.0;
+  const starVisibility = Math.min(
+    1.15,
+    (isJoseon
+      ? 0
+      : isNight
         ? isSunny || isPartlyCloudy
-          ? 0.32
-          : 0
-        : 0;
+          ? 0.92
+          : 0.36
+        : isDawn || isDusk
+          ? isSunny || isPartlyCloudy
+            ? 0.32
+            : 0
+          : 0) * moonlessStarBoost,
+  );
 
   return {
     zenith,
@@ -379,6 +399,9 @@ function computeSkyShaderTarget(params: {
     sunIntensity,
     isNight: isNight ? 1.0 : 0.0,
     moonIntensity,
+    moonLightDir,
+    moonIllum,
+    moonHemisphere,
     cloudCover,
     cloudOpacity,
     cloudSpeed,
@@ -494,6 +517,9 @@ uniform vec2 uSunPos;
 uniform float uSunIntensity;
 uniform float uIsNight;
 uniform float uMoonIntensity;
+uniform vec3 uMoonLightDir;
+uniform float uMoonIllum;
+uniform float uMoonHemisphere;
 uniform float uCloudCover;
 uniform float uCloudOpacity;
 uniform float uCloudSpeed;
@@ -578,14 +604,46 @@ void main() {
     sky += uSunColor * (f1 + f3) * uSunIntensity;
     sky += vec3(0.62, 0.82, 1.0) * f2 * uSunIntensity;
   } else if (uIsNight >= 0.5 && uMoonIntensity > 0.01) {
-    // Soft luminous Moon + silver-blue atmospheric night halo
-    float moonHalo = exp(-bodyDist * 4.2) * 0.24 * uMoonIntensity;
-    float moonInner = exp(-bodyDist * 16.0) * 0.45 * uMoonIntensity;
-    float moonDisc = smoothstep(0.026, 0.019, bodyDist) * 0.88 * uMoonIntensity;
-    // Gentle lunar maria shading on the moon surface
-    float maria = 0.86 + 0.14 * noise(pAspect * 75.0);
+    // Physically-based 3D spherical Moon with exact astronomical phase terminator, maria & Earthshine
+    float moonRadius = 0.034;
+    vec2 mLocal = (pAspect - sunAspect) / moonRadius;
+    float r2 = dot(mLocal, mLocal);
+    float illum = clamp(uMoonIllum, 0.0, 1.0);
+    // Fade out cleanly near true New Moon (<1.5% illumination) for authentic moonless skies
+    float moonVis = smoothstep(0.012, 0.05, illum);
+    float haloScale = mix(0.14, 1.0, pow(illum, 0.72)) * moonVis;
+
+    // Illumination-scaled silver-blue atmospheric night halo
+    float moonHalo = exp(-bodyDist * 4.0) * 0.24 * uMoonIntensity * haloScale;
+    float moonInner = exp(-bodyDist * 14.5) * 0.40 * uMoonIntensity * haloScale;
     sky += vec3(0.56, 0.68, 0.88) * moonHalo + vec3(0.84, 0.90, 0.98) * moonInner;
-    sky = mix(sky, vec3(0.95, 0.97, 1.0) * maria, clamp(moonDisc, 0.0, 0.92));
+
+    // Anti-aliased 3D lunar disc
+    float discMask = 1.0 - smoothstep(0.92, 1.04, sqrt(r2));
+    if (discMask > 0.001 && moonVis > 0.001) {
+      float nz = sqrt(max(0.0, 1.0 - min(r2, 1.0)));
+      vec3 normal3 = vec3(mLocal.x, mLocal.y, nz);
+      vec3 lightDir = normalize(uMoonLightDir);
+      float ndl = dot(normal3, lightDir);
+
+      // Lommel-Seeliger-like regolith lighting: soft realistic terminator + bright limb
+      float litTerm = smoothstep(-0.045, 0.14, ndl) * (0.82 + 0.18 * clamp(ndl, 0.0, 1.0));
+      float limb = mix(0.88, 1.0, pow(nz, 0.35));
+
+      // Procedural basaltic lunar maria locked to lunar disc coordinates
+      vec2 mariaUv = vec2(mLocal.x * uMoonHemisphere, mLocal.y);
+      float mLow = fbm(mariaUv * 2.6 + vec2(2.4, 1.9));
+      float mHigh = noise(mariaUv * 8.5 + vec2(5.7, 3.1));
+      float maria = mix(0.64, 1.0, smoothstep(0.38, 0.70, mLow * 0.76 + mHigh * 0.24));
+
+      // Subtle cool Earthshine on the unlit portion (strongest on crescent/quarter moons)
+      vec3 moonDark = sky * 0.72 + vec3(0.055, 0.078, 0.125) * (0.35 + 0.65 * (1.0 - illum)) * (0.75 + 0.25 * maria);
+      vec3 moonLit = vec3(0.97, 0.96, 0.92) * maria * limb;
+      vec3 moonCol = mix(moonDark, moonLit, litTerm);
+
+      float discAlpha = clamp(discMask * mix(0.76, 0.98, litTerm) * clamp(uMoonIntensity * 1.05, 0.0, 1.0) * moonVis, 0.0, 0.98);
+      sky = mix(sky, moonCol, discAlpha);
+    }
   }
 
   // 3. Perspective-Projected Volumetric FBM Cloud Deck
@@ -612,8 +670,8 @@ void main() {
     float crown = clamp(0.42 + 0.58 * shadow, 0.0, 1.0);
     vec3 cloudCol = mix(uCloudShadow, uCloudLit, crown);
 
-    // Warm sunset/dawn or cool silver-lining backlit rim around Sun/Moon
-    float rimPower = uIsNight >= 0.5 ? uMoonIntensity * 0.45 : uSunIntensity * 0.75;
+    // Warm sunset/dawn or cool illumination-scaled silver-lining backlit rim around Sun/Moon
+    float rimPower = uIsNight >= 0.5 ? uMoonIntensity * (0.08 + 0.40 * clamp(uMoonIllum, 0.0, 1.0)) : uSunIntensity * 0.75;
     if (rimPower > 0.04) {
       float silver = exp(-bodyDist * 2.5) * smoothstep(0.08, 0.55, d) * (1.0 - smoothstep(0.55, 0.95, d));
       cloudCol += uRimColor * silver * rimPower;
@@ -704,6 +762,7 @@ export function SkyBackdrop({
   conditionCode,
   era,
   timeOfDay = null,
+  moonPhase = null,
   cloudCoverPct = null,
   blurProgress = 0,
   captureRef,
@@ -735,6 +794,7 @@ export function SkyBackdrop({
       conditionCode,
       era,
       timeOfDay,
+      moonPhase,
       cloudCoverPct,
       isSmallScreen: initialSmall,
     }),
@@ -752,7 +812,7 @@ export function SkyBackdrop({
   const rebuildFxRef = useRef<(() => void) | null>(null);
   const forceDrawRef = useRef<(() => void) | null>(null);
 
-  // Smoothly update target shader parameters whenever timeOfDay / weather / cloudCoverPct changes
+  // Smoothly update target shader parameters whenever timeOfDay / moonPhase / weather / cloudCoverPct changes
   useEffect(() => {
     const small = typeof window !== 'undefined' ? window.innerWidth < 640 : false;
     targetStateRef.current = computeSkyShaderTarget({
@@ -760,6 +820,7 @@ export function SkyBackdrop({
       conditionCode,
       era,
       timeOfDay,
+      moonPhase,
       cloudCoverPct,
       isSmallScreen: small,
     });
@@ -790,6 +851,8 @@ export function SkyBackdrop({
     conditionCode,
     era,
     timeOfDay,
+    moonPhase?.phase,
+    moonPhase?.hemisphere,
     cloudCoverPct,
     isJoseon,
     isDusk,
@@ -862,6 +925,7 @@ export function SkyBackdrop({
           'uHorizonGlow', 'uHorizonGlowAmt',
           'uCloudLit', 'uCloudShadow', 'uSunColor', 'uRimColor',
           'uSunPos', 'uSunIntensity', 'uIsNight', 'uMoonIntensity',
+          'uMoonLightDir', 'uMoonIllum', 'uMoonHemisphere',
           'uCloudCover', 'uCloudOpacity', 'uCloudSpeed', 'uFogAmount',
           'uFlash', 'uFlashPos',
         ];
@@ -904,6 +968,7 @@ export function SkyBackdrop({
       sunColor: [...targetStateRef.current.sunColor] as RGB,
       rimColor: [...targetStateRef.current.rimColor] as RGB,
       sunPos: [...targetStateRef.current.sunPos] as [number, number],
+      moonLightDir: [...targetStateRef.current.moonLightDir] as [number, number, number],
     };
 
     // Always keep a starfield ready so night/dusk/dawn transitions fade stars smoothly via starVisibility
@@ -1010,6 +1075,19 @@ export function SkyBackdrop({
       cur.sunIntensity = lerpNum(cur.sunIntensity, tgt.sunIntensity, alpha);
       cur.isNight = lerpNum(cur.isNight, tgt.isNight, alpha);
       cur.moonIntensity = lerpNum(cur.moonIntensity, tgt.moonIntensity, alpha);
+      cur.moonLightDir = [
+        lerpNum(cur.moonLightDir[0], tgt.moonLightDir[0], alpha),
+        lerpNum(cur.moonLightDir[1], tgt.moonLightDir[1], alpha),
+        lerpNum(cur.moonLightDir[2], tgt.moonLightDir[2], alpha),
+      ];
+      const mlLen = Math.hypot(cur.moonLightDir[0], cur.moonLightDir[1], cur.moonLightDir[2]) || 1;
+      cur.moonLightDir = [
+        cur.moonLightDir[0] / mlLen,
+        cur.moonLightDir[1] / mlLen,
+        cur.moonLightDir[2] / mlLen,
+      ];
+      cur.moonIllum = lerpNum(cur.moonIllum, tgt.moonIllum, alpha);
+      cur.moonHemisphere = tgt.moonHemisphere;
       cur.cloudCover = lerpNum(cur.cloudCover, tgt.cloudCover, alpha);
       cur.cloudOpacity = lerpNum(cur.cloudOpacity, tgt.cloudOpacity, alpha);
       cur.cloudSpeed = lerpNum(cur.cloudSpeed, tgt.cloudSpeed, alpha);
@@ -1063,6 +1141,14 @@ export function SkyBackdrop({
         gl.uniform1f(uniforms.uSunIntensity, cur.sunIntensity);
         gl.uniform1f(uniforms.uIsNight, cur.isNight);
         gl.uniform1f(uniforms.uMoonIntensity, cur.moonIntensity);
+        gl.uniform3f(
+          uniforms.uMoonLightDir,
+          cur.moonLightDir[0],
+          cur.moonLightDir[1],
+          cur.moonLightDir[2],
+        );
+        gl.uniform1f(uniforms.uMoonIllum, cur.moonIllum);
+        gl.uniform1f(uniforms.uMoonHemisphere, cur.moonHemisphere);
         gl.uniform1f(uniforms.uCloudCover, cur.cloudCover);
         gl.uniform1f(uniforms.uCloudOpacity, cur.cloudOpacity);
         gl.uniform1f(uniforms.uCloudSpeed, cur.cloudSpeed);
@@ -1079,9 +1165,16 @@ export function SkyBackdrop({
       fxCtx.clearRect(0, 0, width, height);
 
       if (cur.starVisibility > 0.015) {
+        const moonRadiusPx = 0.034 * height;
+        const moonPxX = cur.sunPos[0] * width;
+        const moonPxY = (1 - cur.sunPos[1]) * height;
+        const occultMoon = cur.isNight > 0.5 && cur.moonIntensity > 0.12 && cur.moonIllum > 0.04;
         for (const st of stars) {
+          if (occultMoon && Math.hypot(st.x - moonPxX, st.y - moonPxY) < moonRadiusPx * 1.06) {
+            continue;
+          }
           const twinkle = 0.45 + 0.55 * Math.sin(tick * st.speed + st.phase);
-          fxCtx.fillStyle = `rgba(236, 246, 255, ${(st.alpha * twinkle * cur.starVisibility).toFixed(3)})`;
+          fxCtx.fillStyle = `rgba(236, 246, 255, ${(Math.min(1, st.alpha * cur.starVisibility) * twinkle).toFixed(3)})`;
           fxCtx.beginPath();
           fxCtx.arc(st.x, st.y, st.radius, 0, Math.PI * 2);
           fxCtx.fill();

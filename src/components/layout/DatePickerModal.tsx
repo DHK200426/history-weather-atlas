@@ -8,6 +8,7 @@ import {
   isValidMmdd,
   pickRandomActiveDay,
 } from '@/lib/date-utils';
+import { useAnimatedPresence } from '@/lib/use-animated-presence';
 
 export interface DatePickerModalProps {
   open: boolean;
@@ -16,6 +17,7 @@ export interface DatePickerModalProps {
   activeDaysCount?: number;
   locale?: Locale;
   onSelect: (mmdd: string) => void;
+  onRandom?: () => void;
   onClose: () => void;
 }
 
@@ -64,9 +66,11 @@ export function DatePickerModal({
   atlasIndex,
   locale = 'ko',
   onSelect,
+  onRandom,
   onClose,
 }: DatePickerModalProps) {
   const t = getMessages(locale);
+  const { mounted, phase } = useAnimatedPresence(open, 210);
   const initialMonth = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
   const [viewMonth, setViewMonth] = useState(initialMonth);
   const [monthGridOpen, setMonthGridOpen] = useState(false);
@@ -129,7 +133,7 @@ export function DatePickerModal({
     return cells;
   }, [viewMonth]);
 
-  if (!open) return null;
+  if (!mounted) return null;
 
   const weekdays = locale === 'ko' ? WEEKDAYS_KO : WEEKDAYS_EN;
   const todayMmdd = getTodayKstMmdd();
@@ -171,7 +175,9 @@ export function DatePickerModal({
 
   return (
     <div
-      class="fixed inset-0 z-[60] flex items-end justify-center bg-[var(--hwa-scrim)] backdrop-blur-sm sm:items-center sm:p-4"
+      class={`fixed inset-0 z-[60] flex items-end justify-center bg-[var(--hwa-scrim)] backdrop-blur-sm sm:items-center sm:p-4 ${
+        phase === 'enter' ? 'hwa-scrim-in' : 'hwa-scrim-out'
+      }`}
       role="dialog"
       aria-modal="true"
       aria-label={t.nav.selectDate}
@@ -179,7 +185,11 @@ export function DatePickerModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div class="hwa-liquid-popover w-full max-w-[400px] rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6">
+      <div
+        class={`hwa-liquid-popover w-full max-w-[400px] rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6 ${
+          phase === 'enter' ? 'hwa-sheet-in' : 'hwa-sheet-out'
+        }`}
+      >
         <div class="mx-auto mb-3 h-1 w-10 rounded-full bg-[var(--hwa-border-strong)] sm:hidden" />
 
         {/* Header */}
@@ -277,7 +287,8 @@ export function DatePickerModal({
         {/* Toggleable Body: 1~12 Month Grid OR 6-Row Calendar Grid */}
         {monthGridOpen ? (
           <div
-            class="mt-4 grid min-h-[296px] grid-cols-3 content-center gap-2"
+            key="months-grid"
+            class="hwa-panel-swap mt-4 grid min-h-[296px] grid-cols-3 content-center gap-2"
             role="listbox"
             aria-label="1월에서 12월 선택"
           >
@@ -311,7 +322,7 @@ export function DatePickerModal({
             })}
           </div>
         ) : (
-          <>
+          <div key={`cal-${viewMonth}`} class="hwa-panel-swap">
             {/* Weekday Header */}
             <div class="mt-3 grid grid-cols-7 gap-1 text-center text-[11px] font-semibold">
               {weekdays.map((wd, idx) => (
@@ -380,7 +391,7 @@ export function DatePickerModal({
                 );
               })}
             </div>
-          </>
+          </div>
         )}
 
         {/* Quick Actions Footer */}
@@ -388,15 +399,22 @@ export function DatePickerModal({
           <button
             type="button"
             onClick={() => handlePick(todayMmdd)}
-            class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/14 px-3.5 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-500/22 dark:text-emerald-200"
+            class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/14 px-3.5 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-500/22 active:scale-95 dark:text-emerald-200"
           >
             <span>오늘 ({Number(todayMmdd.slice(0, 2))}/{Number(todayMmdd.slice(3, 5))})</span>
           </button>
 
           <button
             type="button"
-            onClick={() => handlePick(pickRandomActiveDay(activeDays, currentMmdd))}
-            class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 py-1.5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
+            onClick={() => {
+              if (onRandom) {
+                onClose();
+                onRandom();
+              } else {
+                handlePick(pickRandomActiveDay(activeDays, currentMmdd));
+              }
+            }}
+            class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 py-1.5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)] active:scale-95"
           >
             랜덤
           </button>

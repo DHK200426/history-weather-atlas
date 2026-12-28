@@ -530,6 +530,228 @@
   text-decoration: underline;
 }
 
+/* Smooth UI Motion System (Pages, Sheets, Popovers, Date Reel & Step) */
+@keyframes hwa-page-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes hwa-page-out {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.985);
+  }
+}
+
+@keyframes hwa-scrim-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes hwa-scrim-out {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes hwa-sheet-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 30px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes hwa-sheet-out {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.97);
+  }
+}
+
+@keyframes hwa-popover-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0) scale(0.93);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes hwa-popover-out {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.95);
+  }
+}
+
+@keyframes hwa-panel-swap {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes hwa-date-roll-tick {
+  0% {
+    opacity: 0.25;
+    transform: translate3d(0, 72%, 0);
+    filter: blur(1px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0);
+  }
+}
+
+@keyframes hwa-date-roll-land {
+  0% {
+    opacity: 0.55;
+    transform: translate3d(0, 48%, 0) scale(0.95);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(0, -2px, 0) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes hwa-date-step-next {
+  0% {
+    opacity: 0;
+    transform: translate3d(12px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hwa-date-step-prev {
+  0% {
+    opacity: 0;
+    transform: translate3d(-12px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hwa-shuffle-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.hwa-page-in {
+  animation: hwa-page-in 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.hwa-page-out {
+  animation: hwa-page-out 230ms cubic-bezier(0.4, 0, 1, 1) both;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.hwa-scrim-in {
+  animation: hwa-scrim-in 220ms ease-out both;
+}
+
+.hwa-scrim-out {
+  animation: hwa-scrim-out 200ms ease-in both;
+  pointer-events: none;
+}
+
+.hwa-sheet-in {
+  animation: hwa-sheet-in 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.hwa-sheet-out {
+  animation: hwa-sheet-out 200ms cubic-bezier(0.4, 0, 1, 1) both;
+  will-change: transform, opacity;
+}
+
+.hwa-popover-in {
+  transform-origin: top right;
+  animation: hwa-popover-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.hwa-popover-out {
+  transform-origin: top right;
+  animation: hwa-popover-out 170ms cubic-bezier(0.4, 0, 1, 1) both;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.hwa-panel-swap {
+  animation: hwa-panel-swap 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hwa-date-roll-tick {
+  animation: hwa-date-roll-tick 70ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hwa-date-roll-land {
+  animation: hwa-date-roll-land 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hwa-date-step-next {
+  animation: hwa-date-step-next 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hwa-date-step-prev {
+  animation: hwa-date-step-prev 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hwa-shuffle-spin {
+  animation: hwa-shuffle-spin 640ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

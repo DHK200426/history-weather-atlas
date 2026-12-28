@@ -10,6 +10,7 @@ import {
   type CustomTimeSlot,
 } from '@/lib/custom-day';
 import { exportStoryPostcardPng } from '@/lib/postcard-export';
+import { computeMoonPhaseFromIso } from '@/lib/moon-phase';
 import { SkyBackdrop, resolveSkyPlate, type SkyCaptureResult } from '@/components/sky/SkyBackdrop';
 import { getGradeToken, getWeatherEmoji } from '@/lib/theme';
 import { useThemeMode } from '@/lib/theme-mode';
@@ -19,6 +20,7 @@ import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 export interface CustomDayResultViewProps {
   record: CustomDayRecord;
   locale?: Locale;
+  transitionPhase?: 'enter' | 'exit';
   onClose: () => void;
   onRegisterAnother: () => void;
 }
@@ -40,6 +42,7 @@ function formatHistoryCardTemp(ev: HistoricalEvent): string | null {
 export function CustomDayResultView({
   record,
   locale = 'ko',
+  transitionPhase = 'enter',
   onClose,
   onRegisterAnother,
 }: CustomDayResultViewProps) {
@@ -114,6 +117,10 @@ export function CustomDayResultView({
   const displayCloudPct = activeSlotData?.cloudCoverPct ?? null;
 
   const skyTimeOfDay = customSlotToSkyTime(selectedSlot);
+  const moonPhase = useMemo(() => {
+    if (skyTimeOfDay !== 'night') return null;
+    return computeMoonPhaseFromIso(record.date, record.lat, record.lon, 22.0);
+  }, [skyTimeOfDay, record.date, record.lat, record.lon]);
   const activeTone = useMemo(
     () => inferCustomTone(displayConditionCode, displayTempC),
     [displayConditionCode, displayTempC],
@@ -202,7 +209,9 @@ export function CustomDayResultView({
 
   return (
     <div
-      class="fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[#060b14]"
+      class={`fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[#060b14] ${
+        transitionPhase === 'exit' ? 'hwa-page-out' : 'hwa-page-in'
+      }`}
       role="dialog"
       aria-modal="true"
       aria-label={record.title}
@@ -213,6 +222,7 @@ export function CustomDayResultView({
         conditionCode={displayConditionCode}
         era={record.country === '대한민국' ? 'korean-modern' : 'world-modern'}
         timeOfDay={skyTimeOfDay}
+        moonPhase={moonPhase}
         cloudCoverPct={displayCloudPct}
         blurProgress={0}
         captureRef={skyCaptureRef}
@@ -300,6 +310,7 @@ export function CustomDayResultView({
                   {isFiniteNumber(displayTempC) ? `${displayTempC.toFixed(1)}°C · ` : ''}
                   {basisLabel}
                   {slotTimeHint ? ` (${slotTimeHint})` : ''}
+                  {moonPhase ? ` · ${moonPhase.emoji} ${moonPhase.nameKo} (${moonPhase.illuminationPct}%)` : ''}
                 </p>
               </div>
             </div>

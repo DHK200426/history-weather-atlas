@@ -28,6 +28,7 @@ import {
   parseCustomShareParams,
   type CustomDayRecord,
 } from '@/lib/custom-day';
+import { useAnimatedPresence, useAnimatedValue } from '@/lib/use-animated-presence';
 
 export interface AtlasAppProps {
   initialMmdd: string;
@@ -89,6 +90,26 @@ export function AtlasApp({
   const [customRecord, setCustomRecord] = useState<CustomDayRecord | null>(null);
   const [customLoading, setCustomLoading] = useState(false);
   const [customNotice, setCustomNotice] = useState<string | null>(null);
+
+  // Rolling random date reel + directional date step transition state
+  const [rollingMmdd, setRollingMmdd] = useState<string | null>(null);
+  const [dateMotion, setDateMotion] = useState<'idle' | 'roll' | 'land' | 'next' | 'prev'>('idle');
+  const [dateAnimKey, setDateAnimKey] = useState(0);
+  const [shuffleSpinKey, setShuffleSpinKey] = useState(0);
+  const rollTimersRef = useRef<number[]>([]);
+
+  const mapMenuAnim = useAnimatedPresence(openMenu === 'map', 180);
+  const detailOverlay = useAnimatedValue(openEvent, 240);
+  const customOverlay = useAnimatedValue(customRecord, 240);
+
+  const clearRollTimers = () => {
+    for (const id of rollTimersRef.current) {
+      window.clearTimeout(id);
+    }
+    rollTimersRef.current = [];
+  };
+
+  useEffect(() => () => clearRollTimers(), []);
 
   const todayKst = useMemo(() => getKstTodayParts(), []);
   const activeDays = useMemo(
@@ -189,6 +210,8 @@ export function AtlasApp({
   );
 
   const loadDate = async (targetMmdd: string, pushUrl: boolean = true) => {
+    clearRollTimers();
+    setRollingMmdd(null);
     setMmdd(targetMmdd);
     setOpenEvent(null);
     setHoveredEventId(null);
@@ -280,10 +303,10 @@ export function AtlasApp({
 
       if ((e.shiftKey && e.key === 'ArrowLeft') || e.key === '[') {
         e.preventDefault();
-        void loadDate(stepMmdd(mmdd, -1));
+        stepDateWithMotion(-1);
       } else if ((e.shiftKey && e.key === 'ArrowRight') || e.key === ']') {
         e.preventDefault();
-        void loadDate(stepMmdd(mmdd, 1));
+        stepDateWithMotion(1);
       } else if (e.key === 'ArrowLeft' && dayEvents.length > 1) {
         e.preventDefault();
         const idx = Math.max(0, dayEvents.findIndex((ev) => ev.id === activeEventId));
@@ -344,6 +367,87 @@ export function AtlasApp({
     if (typeof window !== 'undefined' && window.location.search.includes('custom=1')) {
       window.history.replaceState({}, '', window.location.pathname);
     }
+  };
+
+  const stepDateWithMotion = (delta: -1 | 1) => {
+    clearRollTimers();
+    setRollingMmdd(null);
+    setDateMotion(delta > 0 ? 'next' : 'prev');
+    setDateAnimKey((k) => k + 1);
+    void loadDate(stepMmdd(mmdd, delta));
+  };
+
+  const selectDateWithMotion = (targetMmdd: string) => {
+    clearRollTimers();
+    setRollingMmdd(null);
+    setDateMotion(targetMmdd >= mmdd ? 'next' : 'prev');
+    setDateAnimKey((k) => k + 1);
+    void loadDate(targetMmdd, true);
+  };
+
+  /**
+   * Decelerating vertical slot-reel cascade ("촤르륵") for random date selection.
+   * Prefetches the final target date's JSON in parallel so events appear immediately on landing.
+   */
+  const triggerRandomDate = () => {
+    clearRollTimers();
+    setOpenMenu('none');
+    setPickerOpen(false);
+    const targetMmdd = pickRandomActiveDay(activeDays, rollingMmdd ?? mmdd);
+
+    // Prefetch target snapshot while the reel spins
+    if (!cacheRef.current[targetMmdd] && (!atlasIndex || atlasIndex.days[targetMmdd])) {
+      void fetch(buildDataUrl(`days/${targetMmdd}.json`, locale))
+        .then((res) => (res.ok ? (res.json() as Promise<HistoricalEvent[]>) : null))
+        .then((data) => {
+          if (data) cacheRef.current[targetMmdd] = data;
+        })
+        .catch(() => {});
+    }
+
+    const reducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion || activeDays.length < 3) {
+      setDateMotion('land');
+      setDateAnimKey((k) => k + 1);
+      void loadDate(targetMmdd, true);
+      return;
+    }
+
+    setShuffleSpinKey((k) => k + 1);
+
+    // Build 10 decelerating intermediate dates before landing on targetMmdd
+    const intervals = [32, 36, 40, 46, 54, 64, 78, 96, 120, 150];
+    const frames: string[] = [];
+    let prev = rollingMmdd ?? mmdd;
+    for (let i = 0; i < intervals.length; i++) {
+      let pick = pickRandomActiveDay(activeDays, prev);
+      if (pick === targetMmdd && activeDays.length > 2) {
+        pick = pickRandomActiveDay(activeDays, targetMmdd);
+      }
+      frames.push(pick);
+      prev = pick;
+    }
+
+    let elapsed = 0;
+    frames.forEach((frameMmdd, idx) => {
+      const id = window.setTimeout(() => {
+        setRollingMmdd(frameMmdd);
+        setDateMotion('roll');
+        setDateAnimKey((k) => k + 1);
+      }, elapsed);
+      rollTimersRef.current.push(id);
+      elapsed += intervals[idx];
+    });
+
+    const landId = window.setTimeout(() => {
+      setRollingMmdd(null);
+      setDateMotion('land');
+      setDateAnimKey((k) => k + 1);
+      void loadDate(targetMmdd, true);
+    }, elapsed);
+    rollTimersRef.current.push(landId);
   };
 
   const handleSelectMapStyle = (nextId: MapStyleId) => {
@@ -426,9 +530,9 @@ export function AtlasApp({
               href="/"
               onClick={(e) => {
                 e.preventDefault();
-                void loadDate(todayKst.mmdd, true);
+                selectDateWithMotion(todayKst.mmdd);
               }}
-              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-auto sm:gap-2 sm:px-3.5"
+              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition hover:border-[var(--hwa-border-strong)] active:scale-95 sm:h-10 sm:w-auto sm:gap-2 sm:px-3.5"
               title={t.site.name}
               aria-label={t.site.name}
             >
@@ -440,12 +544,12 @@ export function AtlasApp({
               </span>
             </a>
 
-            {/* Date Stepper with expanded touch hit areas */}
+            {/* Date Stepper with rolling reel clip & expanded touch hit areas */}
             <div class="hwa-liquid-glass flex h-9 shrink-0 items-center rounded-full p-0.5 sm:h-10 sm:p-1">
               <button
                 type="button"
-                onClick={() => void loadDate(stepMmdd(mmdd, -1))}
-                class="relative flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+                onClick={() => stepDateWithMotion(-1)}
+                class="relative flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90"
                 aria-label={t.nav.prevDay}
                 title="이전 날 (Shift+←)"
               >
@@ -457,7 +561,7 @@ export function AtlasApp({
                   setOpenMenu('none');
                   setPickerOpen(true);
                 }}
-                class="flex h-8 items-center gap-1.5 rounded-full px-1 text-[11.5px] font-bold tabular-nums text-[var(--hwa-text)] transition hover:bg-[var(--hwa-surface-subtle)] sm:px-3 sm:text-sm"
+                class="flex h-8 items-center gap-1.5 rounded-full px-1 text-[11.5px] font-bold tabular-nums text-[var(--hwa-text)] transition hover:bg-[var(--hwa-surface-subtle)] active:scale-95 sm:px-3 sm:text-sm"
                 aria-label={t.nav.selectDate}
               >
                 <svg
@@ -475,12 +579,29 @@ export function AtlasApp({
                   <line x1="8" y1="2" x2="8" y2="6" />
                   <line x1="3" y1="10" x2="21" y2="10" />
                 </svg>
-                <span class="whitespace-nowrap">{formatKoreanMmdd(mmdd)}</span>
+                <span class="relative inline-flex h-5 min-w-[3.4rem] items-center justify-center overflow-hidden sm:min-w-[4.5rem]">
+                  <span
+                    key={dateAnimKey}
+                    class={`whitespace-nowrap ${
+                      dateMotion === 'roll'
+                        ? 'hwa-date-roll-tick text-[var(--hwa-accent-text)]'
+                        : dateMotion === 'land'
+                          ? 'hwa-date-roll-land text-[var(--hwa-accent-text)]'
+                          : dateMotion === 'next'
+                            ? 'hwa-date-step-next'
+                            : dateMotion === 'prev'
+                              ? 'hwa-date-step-prev'
+                              : ''
+                    }`}
+                  >
+                    {formatKoreanMmdd(rollingMmdd ?? mmdd)}
+                  </span>
+                </span>
               </button>
               <button
                 type="button"
-                onClick={() => void loadDate(stepMmdd(mmdd, 1))}
-                class="relative flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+                onClick={() => stepDateWithMotion(1)}
+                class="relative flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90"
                 aria-label={t.nav.nextDay}
                 title="다음 날 (Shift+→)"
               >
@@ -488,16 +609,21 @@ export function AtlasApp({
               </button>
             </div>
 
-            {/* Random Date */}
+            {/* Random Date (triggers decelerating slot-reel cascade) */}
             <button
               type="button"
-              onClick={() => void loadDate(pickRandomActiveDay(activeDays, mmdd))}
-              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] sm:h-10 sm:w-auto sm:px-3.5"
+              onClick={triggerRandomDate}
+              class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition active:scale-95 sm:h-10 sm:w-auto sm:px-3.5 ${
+                rollingMmdd
+                  ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
+                  : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
+              }`}
               title={t.nav.randomDate}
               aria-label={t.nav.randomDate}
             >
               <svg
-                class="h-3.5 w-3.5 shrink-0"
+                key={shuffleSpinKey}
+                class={`h-3.5 w-3.5 shrink-0 ${shuffleSpinKey > 0 ? 'hwa-shuffle-spin' : ''}`}
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -563,9 +689,11 @@ export function AtlasApp({
                 </span>
               </button>
 
-              {openMenu === 'map' && (
+              {mapMenuAnim.mounted && (
                 <div
-                  class="hwa-liquid-popover absolute right-0 z-50 mt-2 w-52 rounded-2xl p-2"
+                  class={`hwa-liquid-popover absolute right-0 z-50 mt-2 w-52 rounded-2xl p-2 ${
+                    mapMenuAnim.phase === 'enter' ? 'hwa-popover-in' : 'hwa-popover-out'
+                  }`}
                   role="menu"
                   aria-label="지도 선택"
                 >
@@ -731,6 +859,7 @@ export function AtlasApp({
           events={dayEvents}
           activeEventId={activeEventId}
           hoveredEventId={hoveredEventId}
+          dateKey={mmdd}
           loading={loadingDay}
           locale={locale}
           onSelectEvent={(id) => setActiveEventId(id)}
@@ -738,7 +867,7 @@ export function AtlasApp({
           onHoverEvent={(id) => setHoveredEventId(id)}
         />
       ) : (
-        <div class="pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
+        <div class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
           <div class="hwa-liquid-popover pointer-events-auto w-full max-w-sm rounded-2xl p-5 text-center">
             <p class="break-keep text-sm font-bold text-[var(--hwa-text)]">
               {fetchError ? '데이터를 불러오지 못했습니다' : t.map.emptyTitle}
@@ -750,14 +879,14 @@ export function AtlasApp({
               <button
                 type="button"
                 onClick={() => setPickerOpen(true)}
-                class="rounded-full bg-[var(--hwa-chip-active-bg)] px-4 py-2 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90"
+                class="rounded-full bg-[var(--hwa-chip-active-bg)] px-4 py-2 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90 active:scale-95"
               >
                 날짜 선택
               </button>
               <button
                 type="button"
-                onClick={() => void loadDate(pickRandomActiveDay(activeDays, mmdd))}
-                class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-4 py-2 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)]"
+                onClick={triggerRandomDate}
+                class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-4 py-2 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] active:scale-95"
               >
                 랜덤
               </button>
@@ -766,11 +895,12 @@ export function AtlasApp({
         </div>
       )}
 
-      {/* Layer 70: Fullscreen Detail View Overlay */}
-      {openEvent && (
+      {/* Layer 70: Fullscreen Detail View Overlay (with smooth page-in / page-out motion) */}
+      {detailOverlay.displayValue && (
         <EventDetailView
-          event={openEvent}
+          event={detailOverlay.displayValue}
           locale={locale}
+          transitionPhase={detailOverlay.phase}
           onClose={handleCloseEvent}
         />
       )}
@@ -782,7 +912,8 @@ export function AtlasApp({
         atlasIndex={atlasIndex}
         activeDaysCount={activeDaysCount}
         locale={locale}
-        onSelect={(target) => void loadDate(target)}
+        onSelect={selectDateWithMotion}
+        onRandom={triggerRandomDate}
         onClose={() => setPickerOpen(false)}
       />
 
@@ -796,11 +927,12 @@ export function AtlasApp({
         onClose={() => setCustomModalOpen(false)}
       />
 
-      {/* Layer 70: Custom "내 날의 하늘" Result Overlay (WebGL Sky + Time Slots + 9:16 Postcard + Same-Day History) */}
-      {customRecord && (
+      {/* Layer 70: Custom "내 날의 하늘" Result Overlay (with smooth page-in / page-out motion) */}
+      {customOverlay.displayValue && (
         <CustomDayResultView
-          record={customRecord}
+          record={customOverlay.displayValue}
           locale={locale}
+          transitionPhase={customOverlay.phase}
           onClose={handleCloseCustomRecord}
           onRegisterAnother={() => {
             handleCloseCustomRecord();

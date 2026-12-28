@@ -7,6 +7,7 @@ import { useThemeMode } from '@/lib/theme-mode';
 import { TrustDrawer } from '@/components/detail/TrustDrawer';
 import { EventStoryPanel } from '@/components/detail/EventStoryPanel';
 import { downloadEventCardPng } from '@/lib/card-export';
+import { computeMoonPhase, parseLocalNightHour } from '@/lib/moon-phase';
 import { isFiniteNumber, toSafeExternalUrl, toSafeImageUrl } from '@/lib/safe-url';
 import {
   fetchComparisonWeather,
@@ -17,6 +18,7 @@ import {
 export interface EventDetailViewProps {
   event: HistoricalEvent;
   locale?: Locale;
+  transitionPhase?: 'enter' | 'exit';
   onClose?: () => void;
   backHref?: string;
 }
@@ -56,6 +58,7 @@ export function formatPrimaryTemp(event: HistoricalEvent): string | null {
 export function EventDetailView({
   event,
   locale = 'ko',
+  transitionPhase = 'enter',
   onClose,
   backHref,
 }: EventDetailViewProps) {
@@ -85,6 +88,25 @@ export function EventDetailView({
     event.time_of_day,
   );
   const timeBadge = getTimeOfDayBadge(event.time_of_day);
+  const isNightSky =
+    event.time_of_day === 'night' || (!event.time_of_day && event.card_tone === 'drizzle-night');
+  const moonPhase = useMemo(() => {
+    if (!isNightSky) return null;
+    return computeMoonPhase({
+      solarYear: event.solar_year,
+      mmdd: event.mmdd,
+      lat: event.location.lat,
+      lng: event.location.lng,
+      localHour: parseLocalNightHour(event.local_time_label),
+    });
+  }, [
+    isNightSky,
+    event.solar_year,
+    event.mmdd,
+    event.location.lat,
+    event.location.lng,
+    event.local_time_label,
+  ]);
   const isDocumentary = event.weather.measurement === 'documentary';
   const primaryTemp = formatPrimaryTemp(event);
   const resolvedBackHref = backHref ?? buildDayPath(event.mmdd, locale);
@@ -415,11 +437,11 @@ export function EventDetailView({
 
   return (
     <div
-      class={
+      class={`${
         onClose
           ? 'fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[var(--hwa-bg)] text-[var(--hwa-text)]'
           : 'relative flex h-dvh flex-col overflow-hidden bg-[var(--hwa-bg)] text-[var(--hwa-text)]'
-      }
+      } ${transitionPhase === 'exit' ? 'hwa-page-out' : 'hwa-page-in'}`}
       role={onClose ? 'dialog' : undefined}
       aria-modal={onClose ? 'true' : undefined}
       aria-label={event.title}
@@ -430,6 +452,7 @@ export function EventDetailView({
         conditionCode={event.weather.condition_code}
         era={event.era}
         timeOfDay={event.time_of_day}
+        moonPhase={moonPhase}
         blurProgress={blurProgress}
       />
 
@@ -614,6 +637,14 @@ export function EventDetailView({
                   )}
                   <span class="text-white/40">·</span>
                   <span>{event.location.name}</span>
+                  {moonPhase && (
+                    <>
+                      <span class="text-white/40">·</span>
+                      <span title={`월령 ${moonPhase.ageDays}일 · 밝기 ${moonPhase.illuminationPct}%`}>
+                        {moonPhase.emoji} {moonPhase.nameKo} ({moonPhase.illuminationPct}%)
+                      </span>
+                    </>
+                  )}
                 </p>
 
                 {isDocumentary ? (
