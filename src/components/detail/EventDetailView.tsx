@@ -23,8 +23,6 @@ export interface EventDetailViewProps {
   transitionPhase?: 'enter' | 'exit';
   onClose?: () => void;
   onTrustOpenChange?: (open: boolean) => void;
-  onPrevEvent?: () => void;
-  onNextEvent?: () => void;
   backHref?: string;
 }
 
@@ -66,8 +64,6 @@ export function EventDetailView({
   transitionPhase = 'enter',
   onClose,
   onTrustOpenChange,
-  onPrevEvent,
-  onNextEvent,
   backHref,
 }: EventDetailViewProps) {
   const t = getMessages(locale);
@@ -401,14 +397,10 @@ export function EventDetailView({
       const shouldNext = dx < -56 || (dx < -24 && velocity < -0.35);
       const shouldPrev = dx > 56 || (dx > 24 && velocity > 0.35);
 
-      if (shouldNext) {
-        if (safeIndex < totalSlides - 1) setSlideIndex(safeIndex + 1);
-        else if (onNextEvent) onNextEvent();
-        else setSlideIndex(0);
-      } else if (shouldPrev) {
-        if (safeIndex > 0) setSlideIndex(safeIndex - 1);
-        else if (onPrevEvent) onPrevEvent();
-        else setSlideIndex(totalSlides - 1);
+      if (shouldNext && safeIndex < totalSlides - 1) {
+        setSlideIndex(safeIndex + 1);
+      } else if (shouldPrev && safeIndex > 0) {
+        setSlideIndex(safeIndex - 1);
       }
     }
 

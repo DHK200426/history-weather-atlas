@@ -1043,25 +1043,15 @@ export function AtlasApp({
       </div>
 
       {/* Layer 70: Fullscreen Detail View Overlay (with smooth page-in / page-out motion) */}
-      {detailOverlay.displayValue && (() => {
-        const cur = detailOverlay.displayValue;
-        const curIdx = filteredEvents.findIndex((e) => e.id === cur.id);
-        return (
-          <EventDetailView
-            event={cur}
-            locale={locale}
-            transitionPhase={detailOverlay.phase}
-            onClose={handleCloseEvent}
-            onTrustOpenChange={setTrustOpen}
-            onPrevEvent={curIdx > 0 ? () => handleOpenEvent(filteredEvents[curIdx - 1]) : undefined}
-            onNextEvent={
-              curIdx >= 0 && curIdx < filteredEvents.length - 1
-                ? () => handleOpenEvent(filteredEvents[curIdx + 1])
-                : undefined
-            }
-          />
-        );
-      })()}
+      {detailOverlay.displayValue && (
+        <EventDetailView
+          event={detailOverlay.displayValue}
+          locale={locale}
+          transitionPhase={detailOverlay.phase}
+          onClose={handleCloseEvent}
+          onTrustOpenChange={setTrustOpen}
+        />
+      )}
 
       {/* Layer 60: Date Picker Modal */}
       <DatePickerModal
