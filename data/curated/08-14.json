@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "여름 바다",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -96,24 +96,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 29.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 3,
+      "temp_c": 31.7,
       "temp_min_c": 26.8,
       "temp_max_c": 32.2,
-      "precip_mm": 0.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 21.2,
       "station_distance_km": 2.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.8600&longitude=67.0100&start_date=1947-08-14&end_date=1947-08-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.8600&longitude=67.0100&start_date=1947-08-14&end_date=1947-08-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1947년 8월 14일, 영국의 인도 분할 결정에 따라 파키스탄이 독립국으로 성립했다. 무슬림이 다수인 동벵골과 서북 지역을 합쳐 만들어진 나라로, 진나가 초대 총독이 취임했다. 분할 과정에서 대규모 이동과 희생이 뒤따랐다.",
-      "weather_context": "ERA5 재분석에서 이날 파키스탄 카라치 격자는 이슬비(WMO 51)에 최저 26.8°C·최고 32.2°C(일평균 29.0°C)였고, 강수량 0.3mm, 최대 풍속 21.2km/h였습니다. 1947년 8월 14일, 이슬비가 흩날리는 카라치의 하늘 아래에서 파키스탄의 독립이 선포됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 파키스탄 카라치 격자는 낮 12~15시 평균 구름 조금(WMO 3)에 31.7°C(이날 최저 26.8°C·최고 32.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 21.2km/h였습니다. 1947년 8월 14일, 구름 조금 낀 카라치의 하늘 아래에서 파키스탄의 독립이 선포됐다.",
       "significance": "남아시아의 식민 질서가 무너지고 두 개의 독립국이 탄생한 계기로, 인도 아대륙의 정치 지형을 바꿨다.",
       "sources": [
         {
@@ -122,7 +122,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "pakistan",
       "1947",
@@ -147,7 +147,7 @@
       "captionKo": "1947년 8월 14일 카라치에서 독립 기념 행사에 참석한 마운트배튼 총독 부부",
       "verified": true
     },
-    "whyThisDaySky": "1947년 8월 14일, 이슬비 내리는 카라치의 하늘 아래에서 파키스탄의 독립이 선포됐다."
+    "whyThisDaySky": "1947년 8월 14일, 구름 조금 낀 카라치의 하늘 아래에서 파키스탄의 독립이 선포됐다."
   },
   {
     "id": "world-tillamook-burn-1933",
@@ -172,8 +172,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "hot",
-      "label": "더위",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 22.6,
       "temp_min_c": 12.1,
@@ -189,7 +189,7 @@
     },
     "editorial": {
       "summary": "1933년 8월 14일, 오리건 북부 해안산맥의 틸러무크 지역에서 산불이 시작됐다. 불길은 오래된 원시림을 태우며 며칠 동안 번졌고, 이날의 화재는 이후 1958년까지 네 차례 이어진 '틸러무크 번' 산불 시리즈의 첫 번째였다. 벌목 작업 중 시작된 것으로 전해진다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 오리건주 틸러무크 격자는 최저 12.1°C·최고 33.1°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1933년 8월 14일, 33도를 넘는 무더위에 비가 내리지 않은 오리건의 하늘 아래에서 산불이 일어났다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 오리건주 틸러무크 격자는 최저 12.1°C·최고 33.1°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1933년 8월 14일, 33도를 넘는 무더위에 비가 내리지 않은 오리건의 하늘 아래에서 산불이 일어났다.",
       "significance": "미국 북서부 산림 역사를 바꾼 대화재로, 산불 진화와 조림 정책의 전환점이 됐다.",
       "sources": [
         {
@@ -249,7 +249,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "heavy-rain",
-      "label": "단비 · 큰비",
+      "label": "폭우",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -319,21 +319,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 22.2,
+      "temp_c": 29.6,
       "temp_min_c": 16.3,
       "temp_max_c": 30.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.1,
       "station_distance_km": 6.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9068&longitude=-43.1729&start_date=2016-08-14&end_date=2016-08-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9068&longitude=-43.1729&start_date=2016-08-14&end_date=2016-08-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 8월 14일, 리우 올림픽 육상 남자 400m 결승에서 웨이드 반 니커크가 43초 03의 세계신기록으로 금메달을 땄다. 17년 만에 마이클 존슨의 기록을 넘어선 것이었다.",
-      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 격자는 맑음(WMO 0)에 최저 16.3°C·최고 30.5°C(일평균 22.2°C)였고, 강수량 0.0mm, 최대 풍속 8.1km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 브라질 리우데자네이루 격자는 낮 12~15시 평균 맑음(WMO 0)에 29.6°C(이날 최저 16.3°C·최고 30.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 8.1km/h였습니다.",
       "significance": "반 니커크의 43초 03은 400m 역사상 가장 위대한 레이스 중 하나로 남았다.",
       "sources": [
         {

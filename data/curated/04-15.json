@@ -25,21 +25,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 13.0,
+      "temp_c": 19.6,
       "temp_min_c": 6.7,
       "temp_max_c": 21.1,
-      "precip_mm": 0.4,
+      "precip_mm": 0.1,
       "wind_kmh_max": 16.9,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9055&longitude=116.3976&start_date=1989-04-15&end_date=1989-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9055&longitude=116.3976&start_date=1989-04-15&end_date=1989-04-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 4월 15일, 전 공산당 총서기 후야오방이 세상을 떠나자 베이징의 대학생들이 천안문 광장으로 모여 그를 애도하고 민주화와 반부패를 요구하기 시작했다. 시위는 전국으로 번져 수주간 이어졌고, 6월 3∼4일 무력 진압으로 끝났다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 베이징 천안문 광장 격자는 이슬비(WMO 51)에 최저 6.7°C·최고 21.1°C(일평균 13.0°C)였고, 강수량 0.4mm, 최대 풍속 16.9km/h였습니다. 1989년 4월 15일, 베이징의 봄 하늘 아래 학생들이 후야오방을 추모하는 꽃다발을 들고 광장으로 걸어 나왔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 중국 베이징 천안문 광장 격자는 낮 12~15시 평균 이슬비(WMO 51)에 19.6°C였고(이날 최저 6.7°C·최고 21.1°C), 시간당 평균 강수량 0.1mm, 최대 풍속 16.9km/h였습니다. 1989년 4월 15일, 베이징의 봄 하늘 아래 학생들이 후야오방을 추모하는 꽃다발을 들고 광장으로 걸어 나왔다.",
       "significance": "1980년대 중국의 민주화 요구를 상징하는 사건으로, 이후 중국 정치와 사회에 오래 남은 상흔이 됐다.",
       "sources": [
         {
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "cold",
-      "label": "해상 한기",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": 1.4,
@@ -175,8 +175,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.4,
       "temp_min_c": 6.7,
@@ -191,8 +191,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=48.8660&longitude=2.3130&time_start=1900-04-15T00:00:00Z&time_end=1900-04-15T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1900년 4월 15일, 프랑스 파리 샹드마르스·그랑 팔레에서 '파리 만국박람회 개막'의 장면이 펼쳐졌습니다. 에펠탑을 상징으로 한 세기말 박람회가 산업·문화의 새로운 세기를 예고했다.",
-      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 샹드마르스·그랑 팔레 격자는 최저 6.7°C·최고 18.1°C, 강수량 0.3mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1900년 4월 15일, 프랑스 파리 샹드마르스·그랑 팔레에서 '파리 만국박람회 개막'의 순간이 기록됐습니다. 에펠탑을 상징으로 한 세기말 박람회가 산업·문화의 새로운 세기를 예고했다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 샹드마르스·그랑 팔레 격자의 기온은 최저 6.7°C·최고 18.1°C, 강수량은 0.3mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "에펠탑을 상징으로 한 세기말 박람회가 산업·문화의 새로운 세기를 예고했다.",
       "sources": [
         {
@@ -216,7 +216,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1900년 4월 15일, 프랑스 파리 샹드마르스·그랑 팔레의 하늘은 20CRv3 재분석 최저 6.7°C·최고 18.1°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '파리 만국박람회 개막'의 장면이 남았다."
+    "whyThisDaySky": "1900년 4월 15일, 프랑스 파리 샹드마르스·그랑 팔레의 하늘은 20CRv3 재분석 최저 6.7°C·최고 18.1°C의 기온이었고, 하늘 상태는 기록이 없었다. 그날 '파리 만국박람회 개막'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-mcdonalds-franchise-1955",
@@ -241,24 +241,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 6.8,
+      "temp_c": 9.3,
       "temp_min_c": 5.2,
       "temp_max_c": 10.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.9,
       "station_distance_km": 3.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.0411&longitude=-87.8870&start_date=1955-04-15&end_date=1955-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.0411&longitude=-87.8870&start_date=1955-04-15&end_date=1955-04-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1955년 4월 15일, 레이 크록이 미국 일리노이주 데스플레인스에서 첫 맥도날드 가맹점을 열었다. 맥도날드가 프랜차이즈 기업으로 성장하는 출발점이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 데스플레인스 격자는 흐림(WMO 3)에 최저 5.2°C·최고 10.4°C(일평균 6.8°C)였고, 강수량 0.0mm, 최대 풍속 12.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 일리노이주 데스플레인스 격자는 낮 12~15시 평균 구름 많음(WMO 3), 9.3°C(이날 최저 5.2°C·최고 10.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 12.9km/h였습니다.",
       "significance": "패스트푸드 프랜차이즈 모델을 확립해 전 세계 음식 문화를 바꿨다.",
       "sources": [
         {
@@ -282,7 +282,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1955년 4월 15일, 흐린 데스플레인스의 봄날 첫 맥도날드 가맹점에 불이 켜졌다.",
+    "whyThisDaySky": "1955년 4월 15일, 구름 많은 데스플레인스의 봄날 첫 맥도날드 가맹점에 불이 켜졌다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -312,21 +312,21 @@
       "condition_code": "rain",
       "label": "비",
       "wmo_code": 61,
-      "temp_c": 15.8,
+      "temp_c": 17.4,
       "temp_min_c": 12.8,
       "temp_max_c": 17.9,
-      "precip_mm": 14.9,
+      "precip_mm": 2.02,
       "wind_kmh_max": 29.9,
       "station_distance_km": 6.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6329&longitude=139.8804&start_date=1983-04-15&end_date=1983-04-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6329&longitude=139.8804&start_date=1983-04-15&end_date=1983-04-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1983년 4월 15일, 지바현 우라야스에 도쿄 디즈니랜드가 개장했다. 미국 밖에서 열린 첫 디즈니 공원이었다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 우라야스 도쿄 디즈니랜드 격자는 비(WMO 61)에 최저 12.8°C·최고 17.9°C(일평균 15.8°C)였고, 강수량 14.9mm, 최대 풍속 29.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 일본 우라야스 도쿄 디즈니랜드 격자는 낮 12~15시 평균 비(WMO 61), 17.4°C(이날 최저 12.8°C·최고 17.9°C)였고, 시간당 평균 강수량 2.02mm, 최대 풍속 29.9km/h였습니다.",
       "significance": "도쿄 디즈니랜드는 일본 테마파크 문화의 중심이자 아시아 디즈니의 출발점이 됐다.",
       "sources": [
         {

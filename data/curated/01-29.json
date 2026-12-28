@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 1.1,
       "temp_min_c": -1.1,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1886년 1월 29일, 카를 벤츠는 만하임에서 가솔린 내연기관을 얹은 3륜 자동차의 특허(DRP 37435)를 베를린 제국특허청에 출원했다. 같은 해 7월 만하임 거리에서 공개 주행이 이뤄졌고, 이 차는 세계 최초의 내연기관 자동차로 평가받으며 오늘날 자동차의 원형이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 만하임 격자는 흐림, 최저 −1.1°C·최고 3.2°C(평균 1.1°C), 강수량 0.3mm로 나타났습니다. 한겨울 라인강가의 흐린 날, 차가운 공기 속에서 특허 서류가 오갔습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 만하임 격자는 최저 −1.1°C·최고 3.2°C, 강수량 0.3mm로 나타났으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 한겨울 라인강가의 차가운 공기 속에서 특허 서류가 오갔습니다.",
       "significance": "내연기관 자동차를 실용화한 첫 특허로, 자동차 산업의 출발점으로 꼽힌다.",
       "sources": [
         {
@@ -62,7 +62,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-27",
-    "whyThisDaySky": "1886년 1월 29일, 겨울의 만하임에서 가솔린 자동차의 첫 특허가 출원됐다. 흐린 하늘 아래 수첩 위에서 자동차의 시대가 시작됐다."
+    "whyThisDaySky": "1886년 1월 29일, 겨울의 만하임에서 가솔린 자동차의 첫 특허가 출원됐다. 하늘 아래 수첩 위에서 자동차의 시대가 시작됐다."
   },
   {
     "id": "world-the-raven-1845",
@@ -88,7 +88,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "snow",
-      "label": "눈 · 추위",
+      "label": "눈",
       "wmo_code": null,
       "temp_c": -2.9,
       "temp_min_c": -4.9,
@@ -223,8 +223,8 @@
     "weather": {
       "grade": "S",
       "measurement": "instrumental",
-      "condition_code": "cold",
-      "label": "겨울 한기",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 3.8,
       "temp_min_c": null,

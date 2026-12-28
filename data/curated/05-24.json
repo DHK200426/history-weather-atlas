@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 13.0,
       "temp_min_c": 7.0,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1883년 5월 24일, 뉴욕의 이스트강을 사이에 두고 맨해튼과 브루클린을 잇는 브루클린 브리지가 개통했다. 주경간 486m로 당시 세계에서 가장 긴 현수교였고, 14년 공사 끝에 완성됐다. 개통일에는 수많은 시민이 다리를 걸어 건넜다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 브루클린 브리지 격자는 최저 7.0°C·최고 19.0°C, 강수량 0.5mm의 비 없음 날씨로 재분석됩니다. 1883년 5월 24일, 이스트강 위로 486m의 현수교가 걸리며 뉴욕의 두 도시가 하늘 아래로 이어졌다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 뉴욕 브루클린 브리지 격자는 최저 7.0°C·최고 19.0°C, 강수량 0.5mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1883년 5월 24일, 이스트강 위로 486m의 현수교가 걸리며 뉴욕의 두 도시가 하늘 아래로 이어졌다.",
       "significance": "19세기 토목 공학의 상징으로, 뉴욕의 지형과 도시 성장을 바꿨다.",
       "sources": [
         {
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "hot",
-      "label": "더위",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 26.4,
       "temp_min_c": 24.2,
@@ -115,7 +115,7 @@
     },
     "editorial": {
       "summary": "1930년 5월 24일, 영국의 에이미 존슨이 단발 비행기로 런던에서 호주 다윈까지 19일간 혼자 날아 여성 최초의 영국–호주 단독 비행을 해냈다. 약 1만 7천km의 비행이었고, 그녀는 이후에도 여러 장거리 비행 기록을 세웠다.",
-      "weather_context": "20CRv3 재분석에서 이날 호주 노던테리토리 다윈 격자는 최저 24.2°C·최고 28.5°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1930년 5월 24일, 19일간 하늘을 날아온 작은 비행기가 다윈의 열대 하늘 아래에 내려앉았다.",
+      "weather_context": "20CRv3 재분석 기준 이날 호주 노던테리토리 다윈 격자는 최저 24.2°C·최고 28.5°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1930년 5월 24일, 19일간 하늘을 날아온 작은 비행기가 다윈의 열대 하늘 아래에 내려앉았다.",
       "significance": "여성 최초의 영국–호주 단독 비행으로, 1930년대 항공 기록 행진의 문을 열었다.",
       "sources": [
         {
@@ -174,24 +174,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 25.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 28.8,
       "temp_min_c": 23.1,
       "temp_max_c": 29.2,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 18.5,
       "station_distance_km": 7.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1962-05-24&end_date=1962-05-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1962-05-24&end_date=1962-05-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1962년 5월 24일, 스콧 카펜터가 머큐리-아틀라스 7호(오로라 7호)를 타고 지구를 세 바퀴 돌고 귀환했다. 존 글렌에 이어 미국인 두 번째 궤도 비행이었고, 임무 중 수동 조작으로 자세를 회복한 기록과 연료를 아낀 귀환으로 주목받았다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 23.1°C·최고 29.2°C(일평균 25.9°C)였고, 강수량 0.1mm, 최대 풍속 18.5km/h였습니다. 1962년 5월 24일, 오로라 7호가 플로리다의 하늘을 가르며 미국의 두 번째 궤도 비행에 올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 낮 12~15시 평균 맑음(WMO 0)에 28.8°C(이날 최저 23.1°C·최고 29.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.5km/h였습니다. 1962년 5월 24일, 오로라 7호가 플로리다의 하늘을 가르며 미국의 두 번째 궤도 비행에 올랐다.",
       "significance": "머큐리 계획의 마지막 궤도 비행으로, 미국 유인 우주 비행의 경험을 쌓았다.",
       "sources": [
         {
@@ -200,7 +200,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "mercury",
       "1962",
@@ -250,8 +250,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 15.7,
       "temp_min_c": 8.7,
@@ -267,7 +267,7 @@
     },
     "editorial": {
       "summary": "1844년 5월 24일, 미국 워싱턴 D.C. 국회의사당에서 '모스 전신 첫 전송'의 장면이 펼쳐졌습니다. 워싱턴에서 볼티모어로 첫 전보가 오가 전신 통신 시대가 열렸다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 8.7°C·최고 22.6°C, 강수량 0.9mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 8.7°C·최고 22.6°C, 강수량 0.9mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다.",
       "significance": "워싱턴에서 볼티모어로 첫 전보가 오가 전신 통신 시대가 열렸다.",
       "sources": [
         {
@@ -291,7 +291,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1844년 5월 24일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 8.7°C·최고 22.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '모스 전신 첫 전송'의 장면이 남았다."
+    "whyThisDaySky": "1844년 5월 24일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 8.7°C·최고 22.6°C의 기온이었고, 하늘 상태는 기록이 없었다. 그날 '모스 전신 첫 전송'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-eurovision-1956",
@@ -318,22 +318,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 15.1,
+      "wmo_code": 61,
+      "temp_c": 17.2,
       "temp_min_c": 11.6,
       "temp_max_c": 18.1,
-      "precip_mm": 12.4,
+      "precip_mm": 2.02,
       "wind_kmh_max": 7.3,
       "station_distance_km": 7.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.0037&longitude=8.9511&start_date=1956-05-24&end_date=1956-05-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.0037&longitude=8.9511&start_date=1956-05-24&end_date=1956-05-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1956년 5월 24일, 스위스 루가노에서 제1회 유로비전 송 콘테스트가 열렸다. 7개국이 참가한 유럽 가요 대축제의 시작이었다.",
-      "weather_context": "ERA5 재분석에서 이날 스위스 루가노 격자는 비(WMO 63)에 최저 11.6°C·최고 18.1°C(일평균 15.1°C)였고, 강수량 12.4mm, 최대 풍속 7.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 스위스 루가노 격자는 낮 12~15시 평균 비(WMO 61)에 17.2°C였고(이날 최저 11.6°C·최고 18.1°C), 시간당 평균 강수량 2.02mm, 최대 풍속 7.3km/h였습니다.",
       "significance": "유로비전은 이후 유럽을 대표하는 음악 축제로 성장했다.",
       "sources": [
         {
@@ -384,24 +384,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 16.6,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 18.8,
       "temp_min_c": 14.5,
       "temp_max_c": 19.1,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.0,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=2016-05-24&end_date=2016-05-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=2016-05-24&end_date=2016-05-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 5월 24일, 블리자드가 《오버워치》를 출시했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 어바인 격자는 이슬비(WMO 51)에 최저 14.5°C·최고 19.1°C(일평균 16.6°C)였고, 강수량 0.1mm, 최대 풍속 16.0km/h였습니다.",
+      "weather_context": "이날 미국 캘리포니아주 어바인 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 3), 18.8°C(이날 최저 14.5°C·최고 19.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.0km/h였습니다.",
       "significance": "《오버워치》는 팀 기반 FPS와 e스포츠의 대표 게임이 됐다.",
       "sources": [
         {
@@ -410,7 +410,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "video-games",
       "overwatch",
@@ -425,7 +425,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2016년 5월 24일, 0.1mm 가랑비가 내리던 어바인의 하늘 아래 블리자드가 《오버워치》를 출시하며 2016년 올해의 게임이 됐다.",
+    "whyThisDaySky": "2016년 5월 24일, 구름 많은 어바인의 하늘 아래 블리자드가 《오버워치》를 출시하며 2016년 올해의 게임이 됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

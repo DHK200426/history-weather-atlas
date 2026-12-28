@@ -25,21 +25,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 4.8,
+      "temp_c": 9.6,
       "temp_min_c": -0.7,
       "temp_max_c": 11.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.7,
       "station_distance_km": 1.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 12시(분 45) 기준(격자 중심 거리 1.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1900&longitude=128.5800&start_date=1960-03-15&end_date=1960-03-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1900&longitude=128.5800&start_date=1960-03-15&end_date=1960-03-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1960년 3월 15일, 3·15 부정선거가 자행된 날 마산의 민주당 간부들과 시민들이 선거 현장을 규탄하며 거리로 나섰다. 경찰의 발포로 김용실·오성원 등이 숨지고, 시위 도중 실종된 고등학생 김주열은 27일 뒤 눈에 최루탄이 박힌 채 발견됐다. 이는 4·19 혁명을 촉발했다.",
-      "weather_context": "ERA5 재분석에서 이날 경상남도 마산 격자는 맑음(WMO 0)에 최저 -0.7°C·최고 11.2°C(일평균 4.8°C)였고, 강수량 0.0mm, 최대 풍속 13.7km/h였습니다. 1960년 3월 15일, 마산의 봄 거리에 부정선거에 맞선 시민들이 모였다. 경찰의 발포로 거리에 피가 번졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 경상남도 마산 격자는 사건 현지 시각 12시 45분 기준 맑음(WMO 0)에 9.6°C였고(이날 최저 -0.7°C·최고 11.2°C), 시간당 강수량 0.0mm, 최대 풍속 13.7km/h였습니다. 1960년 3월 15일, 마산의 봄 거리에 부정선거에 맞선 시민들이 모였다. 경찰의 발포로 거리에 피가 번졌다.",
       "significance": "4·19 혁명의 도화선이 된 민주화 운동으로, 2010년 국가기념일로 지정됐다.",
       "sources": [
         {
@@ -90,7 +90,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "snow",
-      "label": "눈 · 추위",
+      "label": "눈",
       "wmo_code": null,
       "temp_c": -7.0,
       "temp_min_c": -12.1,
@@ -106,7 +106,7 @@
     },
     "editorial": {
       "summary": "1917년 3월 15일(율리우스력 3월 2일), 니콜라이 2세가 전선의 황실 열차 안에서 퇴위 문서에 서명했다. 앞서 페트로그라드에서 시작된 시위와 군대의 이탈에 밀린 결과로, 로마노프 왕조 304년의 통치가 끝났다.",
-      "weather_context": "20CRv3 재분석에서 이날 러시아 프스코프 격자는 최저 -12.1°C·최고 -2.0°C, 강수량 2.2mm의 눈 · 추위 날씨로 재분석됩니다. 1917년 3월 15일, 눈 녹은 러시아의 전선에서 니콜라이 2세가 퇴위했다. 300년 넘은 왕조가 그날 끝났다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 프스코프 격자는 최저 -12.1°C·최고 -2.0°C, 강수량 2.2mm의 눈 날씨로 재분석됩니다. 1917년 3월 15일, 눈 녹은 러시아의 전선에서 니콜라이 2세가 퇴위했다. 300년 넘은 왕조가 그날 끝났다.",
       "significance": "러시아 제정의 종말을 알린 사건으로, 같은 해 10월 혁명으로 이어지는 길을 열었다.",
       "sources": [
         {
@@ -166,8 +166,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.5,
       "temp_min_c": 5.4,
@@ -183,7 +183,7 @@
     },
     "editorial": {
       "summary": "1929년 3월 15일, 미국 캘리포니아 마운트윌슨 천문대에서 '허블 우주팽창 발표'의 장면이 펼쳐졌습니다. 먼 은하일수록 빠르게 멀어진다는 관측으로 우주팽창론을 세웠다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아 마운트윌슨 천문대 격자는 최저 5.4°C·최고 19.6°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 캘리포니아 마운트윌슨 천문대 격자는 최저 5.4°C·최고 19.6°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다.",
       "significance": "먼 은하일수록 빠르게 멀어진다는 관측으로 우주팽창론을 세웠다.",
       "sources": [
         {
@@ -208,7 +208,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1929년 3월 15일, 미국 캘리포니아 마운트윌슨 천문대의 하늘은 20CRv3 재분석 최저 5.4°C·최고 19.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '허블 우주팽창 발표'의 장면이 남았다."
+    "whyThisDaySky": "1929년 3월 15일, 미국 캘리포니아 마운트윌슨 천문대의 하늘은 20CRv3 재분석 최저 5.4°C·최고 19.6°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '허블 우주팽창 발표'의 장면이 남았다."
   },
   {
     "id": "world-syrian-civil-war-2011",
@@ -236,21 +236,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 11.2,
+      "temp_c": 18.5,
       "temp_min_c": 2.5,
       "temp_max_c": 19.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.5,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6189&longitude=36.1021&start_date=2011-03-15&end_date=2011-03-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6189&longitude=36.1021&start_date=2011-03-15&end_date=2011-03-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2011년 3월 15일, 시리아 다라에서 '시리아 내전 발발'의 장면이 펼쳐졌습니다. 정부의 시위 진압으로 내전이 시작돼 중동 최대의 난민 위기가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 시리아 다라 격자는 맑음(WMO 0)에 최저 2.5°C·최고 19.0°C(일평균 11.2°C)였고, 강수량 0.0mm, 최대 풍속 13.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 시리아 다라 격자는 낮 12~15시 평균 맑음(WMO 0), 18.5°C(이날 최저 2.5°C·최고 19.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.5km/h였습니다.",
       "significance": "정부의 시위 진압으로 내전이 시작돼 중동 최대의 난민 위기가 됐다.",
       "sources": [
         {
@@ -275,7 +275,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2011년 3월 15일, 시리아 다라의 하늘은 ERA5 재분석 최저 2.5°C·최고 19.0°C의 맑음 날씨였다. 그 하늘 아래 '시리아 내전 발발'의 장면이 남았다."
+    "whyThisDaySky": "2011년 3월 15일, 시리아 다라의 하늘은 맑음 날씨였고, ERA5 재분석 최저 2.5°C·최고 19.0°C였다. 그 하늘 아래 '시리아 내전 발발'의 장면이 남았다."
   },
   {
     "id": "world-first-com-domain-1985",
@@ -300,24 +300,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 2.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 5.9,
       "temp_min_c": -2.4,
       "temp_max_c": 6.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 31.1,
       "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3736&longitude=-71.1097&start_date=1985-03-15&end_date=1985-03-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3736&longitude=-71.1097&start_date=1985-03-15&end_date=1985-03-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1985년 3월 15일, 케임브리지의 상징컴퓨터가 symbolics.com을 등록했다. 세계 최초의 .com 도메인이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 매사추세츠주 케임브리지 격자는 흐림(WMO 3)에 최저 -2.4°C·최고 6.3°C(일평균 2.5°C)였고, 강수량 0.0mm, 최대 풍속 31.1km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 매사추세츠주 케임브리지 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 5.9°C였고(이날 최저 -2.4°C·최고 6.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 31.1km/h였습니다.",
       "significance": "symbolics.com 등록은 인터넷 상업 시대의 출발점으로 기록됐다.",
       "sources": [
         {
@@ -326,7 +326,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
       "internet",
       "domain",
@@ -341,7 +341,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1985년 3월 15일, 잔뜩 흐린 겨울날 매사추세츠주 케임브리지의 하늘 아래 상징컴퓨터가 symbolics.com을 등록하며 세계 최초의 .com 도메인이 생겼다.",
+    "whyThisDaySky": "1985년 3월 15일, 구름 조금 낀 겨울날 매사추세츠주 케임브리지의 하늘 아래 상징컴퓨터가 symbolics.com을 등록하며 세계 최초의 .com 도메인이 생겼다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -368,24 +368,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 5.3,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 10.1,
       "temp_min_c": -1.3,
       "temp_max_c": 10.8,
-      "precip_mm": 3.5,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.8,
       "station_distance_km": 3.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8040&longitude=135.5310&start_date=1970-03-15&end_date=1970-03-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8040&longitude=135.5310&start_date=1970-03-15&end_date=1970-03-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1970년 3월 15일, 일본 오사카부 스이타에서 엑스포 ’70이 개막했다. 아시아에서 처음 열린 세계박람회였다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 스이타 엑스포 ’70 기념공원 격자는 비(WMO 61)에 최저 -1.3°C·최고 10.8°C(일평균 5.3°C)였고, 강수량 3.5mm, 최대 풍속 14.8km/h였습니다.",
+      "weather_context": "이날 일본 스이타 엑스포 ’70 기념공원 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 10.1°C(이날 최저 -1.3°C·최고 10.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
       "significance": "엑스포 ’70은 아시아 세계박람회 시대의 출발점이 됐다.",
       "sources": [
         {
@@ -394,7 +394,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "expo",
       "osaka",
@@ -409,7 +409,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1970년 3월 15일, 3.5mm 비가 내리던 오사카의 하늘 아래 아시아에서 처음 열린 세계박람회 엑스포 ’70이 오사카에서 개막했다.",
+    "whyThisDaySky": "1970년 3월 15일, 흐린 오사카의 하늘 아래 아시아에서 처음 열린 세계박람회 엑스포 ’70이 오사카에서 개막했다.",
     "time_of_day": null,
     "local_time_label": null
   }

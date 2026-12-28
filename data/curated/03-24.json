@@ -25,21 +25,21 @@
       "condition_code": "snow",
       "label": "눈",
       "wmo_code": 71,
-      "temp_c": 1.7,
+      "temp_c": 1.9,
       "temp_min_c": -0.2,
       "temp_max_c": 3.9,
-      "precip_mm": 1.0,
+      "precip_mm": 0.3,
       "wind_kmh_max": 8.6,
       "station_distance_km": 6.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 00시(분 04) 기준(격자 중심 거리 6.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=60.8300&longitude=-147.0000&start_date=1989-03-24&end_date=1989-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=60.8300&longitude=-147.0000&start_date=1989-03-24&end_date=1989-03-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 3월 24일 0시 4분, 발데즈항을 떠난 유조선 엑슨 발데즈호가 프린스윌리엄 해협의 블라이 암초에 좌초했다. 선체가 찢어지며 원유 약 24만 배럴(약 4천만 리터)이 유출됐고, 알래스카 해안 약 2,000km가 기름으로 덮였다. 미국의 해양 유출 사고 대응을 바꾼 사건이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 프린스윌리엄 해협 격자는 눈(WMO 71), 최저 −0.2°C·최고 3.9°C(평균 1.7°C), 강수량 1.0mm, 최대 풍속 8.6km/h로 나타났습니다. 눈이 흩날리는 어두운 알래스카의 밤바다에서 유조선이 암초에 걸렸습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 프린스윌리엄 해협 격자는 사건 현지 시각 0시 04분 기준 눈(WMO 71)에 1.9°C였고(이날 최저 -0.2°C·최고 3.9°C), 시간당 강수량 0.3mm, 최대 풍속 8.6km/h였습니다. 눈이 흩날리는 어두운 알래스카의 밤바다에서 유조선이 암초에 걸렸습니다.",
       "significance": "미국 역사상 최악의 해양 원유 유출 사고로, 기름 유출 방지·책임 법제와 환경 운동에 큰 영향을 남겼다.",
       "sources": [
         {
@@ -89,24 +89,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 73,
-      "temp_c": 1.3,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 0.1,
       "temp_min_c": -0.5,
       "temp_max_c": 4.6,
-      "precip_mm": 4.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 27.5,
       "station_distance_km": 6.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 22시(분 00) 기준(격자 중심 거리 6.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.6170&longitude=15.3170&start_date=1944-03-24&end_date=1944-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.6170&longitude=15.3170&start_date=1944-03-24&end_date=1944-03-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1944년 3월 24일 밤 10시경, 독일령 슐레지엔 자간의 포로수용소 슈타틀라크 루프트 III에서 연합군 포로들이 땅굴로 탈출을 시작했다. 탈출구가 짧아 76명만 빠져나왔고, 대부분은 추격 끝에 붙잡혀 50명이 총살됐다. 훗날 영화 《대탈출》의 모델이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 자간 격자는 눈(WMO 73), 최저 −0.5°C·최고 4.6°C(평균 1.3°C), 강수량 4.4mm, 최대 풍속 27.5km/h로 나타났습니다. 눈이 내리고 바람이 부는 추운 밤, 탈출한 포로들은 얼어붙은 숲으로 달아났습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 자간 격자는 사건 현지 시각 22시 기준 흐림(WMO 3)에 0.1°C(이날 최저 -0.5°C·최고 4.6°C)였고, 시간당 강수량 0.0mm, 최대 풍속 27.5km/h였습니다. 눈이 내리고 바람이 부는 추운 밤, 탈출한 포로들은 얼어붙은 숲으로 달아났습니다.",
       "significance": "제2차 세계대전 포로 탈출 사건 가운데 가장 유명한 사건으로, 총살된 50명에 대한 전후 전쟁범죄 수사와 재판이 이뤄졌다.",
       "sources": [
         {
@@ -115,7 +115,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "cloud-cold",
     "tags": [
       "world-war-ii",
       "great-escape",
@@ -156,8 +156,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 5.1,
       "temp_min_c": -0.0,
@@ -172,8 +172,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1882_TMIN_2m.nc?var=tmin&latitude=52.5200&longitude=13.4050&time_start=1882-03-24T00:00:00Z&time_end=1882-03-24T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1882년 3월 24일, 독일 베를린에서 '코흐 결핵균 발견'의 장면이 펼쳐졌습니다. 결핵의 원인균을 밝혀 세균학과 감염병 연구를 크게 진전시켰다.",
-      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자는 최저 -0.0°C·최고 10.2°C, 강수량 0.0mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1882년 3월 24일, 독일 베를린에서 '코흐 결핵균 발견'의 한 장면이 펼쳐졌습니다. 결핵의 원인균을 밝혀 세균학과 감염병 연구를 크게 진전시켰다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자는 최저 -0.0°C·최고 10.2°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "결핵의 원인균을 밝혀 세균학과 감염병 연구를 크게 진전시켰다.",
       "sources": [
         {
@@ -197,7 +197,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1882년 3월 24일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -0.0°C·최고 10.2°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '코흐 결핵균 발견'의 장면이 남았다."
+    "whyThisDaySky": "1882년 3월 24일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -0.0°C·최고 10.2°C의 기온이었고, 하늘 상태는 기록이 없었다. 그날 '코흐 결핵균 발견'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-kosovo-war-nato-1999",
@@ -222,24 +222,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 8.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 12.4,
       "temp_min_c": 3.5,
       "temp_max_c": 12.7,
-      "precip_mm": 0.3,
+      "precip_mm": 0.05,
       "wind_kmh_max": 19.1,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.7866&longitude=20.4489&start_date=1999-03-24&end_date=1999-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.7866&longitude=20.4489&start_date=1999-03-24&end_date=1999-03-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1999년 3월 24일, 세르비아 베오그라드에서 '코소보 전쟁 나토 개입'의 장면이 펼쳐졌습니다. 나토가 유고슬라비아를 공습해 코소보 위기가 국제화됐다.",
-      "weather_context": "ERA5 재분석에서 이날 세르비아 베오그라드 격자는 이슬비(WMO 51)에 최저 3.5°C·최고 12.7°C(일평균 8.0°C)였고, 강수량 0.3mm, 최대 풍속 19.1km/h였습니다.",
+      "summary": "1999년 3월 24일, 세르비아 베오그라드에서 '코소보 전쟁 나토 개입'의 장면이 그날의 하늘 아래 남았습니다. 나토가 유고슬라비아를 공습해 코소보 위기가 국제화됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 세르비아 베오그라드 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 12.4°C(이날 최저 3.5°C·최고 12.7°C)였고, 시간당 평균 강수량 0.05mm, 최대 풍속 19.1km/h였습니다.",
       "significance": "나토가 유고슬라비아를 공습해 코소보 위기가 국제화됐다.",
       "sources": [
         {
@@ -248,7 +248,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "drizzle",
@@ -264,7 +264,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1999년 3월 24일, 세르비아 베오그라드의 하늘은 ERA5 재분석 최저 3.5°C·최고 12.7°C의 이슬비 날씨였다. 그 하늘 아래 '코소보 전쟁 나토 개입'의 장면이 남았다."
+    "whyThisDaySky": "1999년 3월 24일, 세르비아 베오그라드의 하늘은 ERA5 재분석 최저 3.5°C·최고 12.7°C의 구름 조금 날씨였다. 그 하늘 아래 '코소보 전쟁 나토 개입'의 순간이 기록됐다."
   },
   {
     "id": "world-tokyo-olympics-postponed-2020",
@@ -289,24 +289,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 6.7,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 10.2,
       "temp_min_c": 3.3,
       "temp_max_c": 10.5,
-      "precip_mm": 0.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 42.4,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2020-03-24&end_date=2020-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2020-03-24&end_date=2020-03-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2020년 3월 24일, 일본 도쿄에서 '도쿄 올림픽 1년 연기'의 장면이 펼쳐졌습니다. 코로나19 대유행으로 올림픽이 사상 처음으로 1년 연기됐다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 격자는 이슬비(WMO 51)에 최저 3.3°C·최고 10.5°C(일평균 6.7°C)였고, 강수량 0.9mm, 최대 풍속 42.4km/h였습니다.",
+      "summary": "2020년 3월 24일, 일본 도쿄에서 '도쿄 올림픽 1년 연기'의 한 장면이 펼쳐졌습니다. 코로나19 대유행으로 올림픽이 사상 처음으로 1년 연기됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 일본 도쿄 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 10.2°C였고(이날 최저 3.3°C·최고 10.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 42.4km/h였습니다.",
       "significance": "코로나19 대유행으로 올림픽이 사상 처음으로 1년 연기됐다.",
       "sources": [
         {
@@ -315,7 +315,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "drizzle",
@@ -331,7 +331,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2020년 3월 24일, 일본 도쿄의 하늘은 ERA5 재분석 최저 3.3°C·최고 10.5°C의 이슬비 날씨였다. 그 하늘 아래 '도쿄 올림픽 1년 연기'의 장면이 남았다."
+    "whyThisDaySky": "2020년 3월 24일, 일본 도쿄의 하늘은 ERA5 재분석 기준 구름 조금이었고, 최저 3.3°C·최고 10.5°C를 기록했다. '도쿄 올림픽 1년 연기'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "world-godfather-release-1972",
@@ -359,21 +359,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 1.1,
+      "temp_c": 4.9,
       "temp_min_c": -2.8,
       "temp_max_c": 5.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 22.2,
       "station_distance_km": 6.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7580&longitude=-73.9855&start_date=1972-03-24&end_date=1972-03-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7580&longitude=-73.9855&start_date=1972-03-24&end_date=1972-03-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1972년 3월 24일, 프랜시스 포드 코폴라 감독의 영화 대부가 미국 전역에 개봉했다. 마피아 가문의 이야기를 그린 이 영화는 그해 최고 흥행작이자 영화사의 고전이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 (《대부》 개봉) 격자는 흐림(WMO 3)에 최저 -2.8°C·최고 5.4°C(일평균 1.1°C)였고, 강수량 0.0mm, 최대 풍속 22.2km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴욕 (《대부》 개봉) 격자는 낮 12~15시 평균 흐림(WMO 3), 4.9°C(이날 최저 -2.8°C·최고 5.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 22.2km/h였습니다.",
       "significance": "할리우드 영화사의 걸작으로, 이후 많은 작품에 영향을 준 범죄 드라마의 기준이 됐다.",
       "sources": [
         {
@@ -382,7 +382,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
       "the-godfather",
       "1972",

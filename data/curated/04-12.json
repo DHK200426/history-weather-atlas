@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 12.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 15.3,
       "temp_min_c": 4.3,
       "temp_max_c": 17.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.4,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 12시(분 07) 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1961-04-12&end_date=1961-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1961-04-12&end_date=1961-04-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1961년 4월 12일, 유리 가가린을 태운 보스토크 1호가 바이코누르 우주기지에서 발사됐다. 108분 동안 지구를 한 바퀴 돌고 카자흐스탄 초원에 착륙했으며, 가가린은 인류 최초로 우주를 비행한 사람이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 4.3°C·최고 17.8°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 18.4km/h였습니다. 1961년 4월 12일 아침, 바이코누르의 하늘을 뚫고 가가린의 보스토크 1호가 올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 사건 현지 시각 12시 07분 기준 구름 조금(WMO 1)에 15.3°C(이날 최저 4.3°C·최고 17.8°C)였고, 시간당 강수량 0.0mm, 최대 풍속 18.4km/h였습니다. 1961년 4월 12일 아침, 바이코누르의 하늘을 뚫고 가가린의 보스토크 1호가 올랐다.",
       "significance": "최초의 유인 우주 비행으로, 미소 간 우주 경쟁과 우주 시대를 본격적으로 열었다.",
       "sources": [
         {
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.5,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.9,
       "temp_min_c": 20.8,
       "temp_max_c": 25.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.8,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1981-04-12&end_date=1981-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1981-04-12&end_date=1981-04-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1981년 4월 12일, 우주왕복선 컬럼비아호가 존 영과 로버트 크리펜을 태우고 케네디 우주센터에서 발사됐다. 54시간 반 동안 지구를 37바퀴 돌고 4월 14일 에드워즈 공군기지에 착륙했다. 1975년 이후 미국의 첫 유인 우주 비행이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 20.8°C·최고 25.1°C(일평균 22.5°C)였고, 강수량 0.0mm, 최대 풍속 18.8km/h였습니다. 1981년 4월 12일, 가가린의 우주 비행 20주년이 되는 날, 컬럼비아호가 케네디 우주센터의 하늘을 가르며 올랐다.",
+      "weather_context": "이날 미국 플로리다주 케네디 우주센터 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 24.9°C(이날 최저 20.8°C·최고 25.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 18.8km/h였습니다. 1981년 4월 12일, 가가린의 우주 비행 20주년이 되는 날, 컬럼비아호가 케네디 우주센터의 하늘을 가르며 올랐다.",
       "significance": "재사용 우주선 시대를 연 첫 비행으로, 이후 30년간 우주왕복선 운용의 출발점이 됐다.",
       "sources": [
         {
@@ -126,7 +126,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "sts-1",
       "1981",
@@ -179,21 +179,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 13.2,
+      "temp_c": 17.9,
       "temp_min_c": 9.1,
       "temp_max_c": 19.1,
-      "precip_mm": 1.5,
+      "precip_mm": 0.15,
       "wind_kmh_max": 15.0,
       "station_distance_km": 5.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2808&longitude=-83.7430&start_date=1955-04-12&end_date=1955-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2808&longitude=-83.7430&start_date=1955-04-12&end_date=1955-04-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1955년 4월 12일, 미국 미시간 앤아버에서 '소크 소아마비 백신 발표'의 장면이 펼쳐졌습니다. 소아마비 백신이 효과를 인정받아 대유행을 막는 길이 열렸다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 미시간 앤아버 격자는 이슬비(WMO 51)에 최저 9.1°C·최고 19.1°C(일평균 13.2°C)였고, 강수량 1.5mm, 최대 풍속 15.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 미시간 앤아버 격자는 낮 12~15시 평균 이슬비(WMO 51)에 17.9°C였고(이날 최저 9.1°C·최고 19.1°C), 시간당 평균 강수량 0.15mm, 최대 풍속 15.0km/h였습니다.",
       "significance": "소아마비 백신이 효과를 인정받아 대유행을 막는 길이 열렸다.",
       "sources": [
         {
@@ -218,7 +218,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1955년 4월 12일, 미국 미시간 앤아버의 하늘은 ERA5 재분석 최저 9.1°C·최고 19.1°C의 이슬비 날씨였다. 그 하늘 아래 '소크 소아마비 백신 발표'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1955년 4월 12일 미국 미시간 앤아버의 하늘은 이슬비였고, 최저 9.1°C·최고 19.1°C였다. 그 하늘 아래 '소크 소아마비 백신 발표'의 순간이 기록됐다."
   },
   {
     "id": "world-disneyland-paris-opening-1992",
@@ -246,21 +246,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 8.9,
+      "temp_c": 12.8,
       "temp_min_c": 3.1,
       "temp_max_c": 13.4,
-      "precip_mm": 0.6,
+      "precip_mm": 0.03,
       "wind_kmh_max": 22.3,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8674&longitude=2.7836&start_date=1992-04-12&end_date=1992-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8674&longitude=2.7836&start_date=1992-04-12&end_date=1992-04-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1992년 4월 12일, 파리 근교에 유로 디즈니랜드(현 파리 디즈니랜드)가 개장했다. 유럽 첫 디즈니 공원이었다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 디즈니랜드 격자는 이슬비(WMO 51)에 최저 3.1°C·최고 13.4°C(일평균 8.9°C)였고, 강수량 0.6mm, 최대 풍속 22.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 프랑스 파리 디즈니랜드 격자는 낮 12~15시 평균 이슬비(WMO 51), 12.8°C(이날 최저 3.1°C·최고 13.4°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 22.3km/h였습니다.",
       "significance": "파리 디즈니랜드는 유럽 테마파크 시장의 지형을 바꿨다.",
       "sources": [
         {
@@ -284,7 +284,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1992년 4월 12일, 0.6mm 가랑비가 내리던 파리의 하늘 아래 유로 디즈니랜드라는 이름으로 유럽 첫 디즈니 공원이 문을 열었다.",
+    "whyThisDaySky": "1992년 4월 12일, 0.03mm의 이슬비가 내리던 파리의 하늘 아래 유로 디즈니랜드라는 이름으로 유럽 첫 디즈니 공원이 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -311,24 +311,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 10.3,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.6,
       "temp_min_c": 3.8,
       "temp_max_c": 13.0,
-      "precip_mm": 5.7,
+      "precip_mm": 0.0,
       "wind_kmh_max": 19.8,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2016-04-12&end_date=2016-04-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2016-04-12&end_date=2016-04-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 4월 12일, 뉴욕에서 초소형 탐사선을 레이저로 가속해 다른 항성계로 보내는 브레이크스루 스타샷 계획이 발표됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 (브레이크스루 이니셔티브 발표) 격자는 비(WMO 61)에 최저 3.8°C·최고 13.0°C(일평균 10.3°C)였고, 강수량 5.7mm, 최대 풍속 19.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴욕 (브레이크스루 이니셔티브 발표) 격자는 낮 12~15시 평균 흐림(WMO 3)에 8.6°C였고(이날 최저 3.8°C·최고 13.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 19.8km/h였습니다.",
       "significance": "브레이크스루 스타샷은 초소형 우주 탐사선 시대의 가능성을 연 프로젝트로 주목받았다.",
       "sources": [
         {
@@ -337,7 +337,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "space",
       "breakthrough-starshot",
@@ -352,7 +352,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2016년 4월 12일, 비가 내리던 뉴욕의 하늘 아래 초소형 탐사선을 레이저로 가속해 다른 항성계로 보내는 브레이크스루 스타샷 계획이 발표됐다.",
+    "whyThisDaySky": "2016년 4월 12일, 흐린 뉴욕의 하늘 아래 초소형 탐사선을 레이저로 가속해 다른 항성계로 보내는 브레이크스루 스타샷 계획이 발표됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

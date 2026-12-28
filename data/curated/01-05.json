@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": -23.1,
+      "temp_c": -19.2,
       "temp_min_c": -27.0,
       "temp_max_c": -18.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.4,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1969-01-05&end_date=1969-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1969-01-05&end_date=1969-01-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1969년 1월 5일, 소련의 베네라 5호가 바이코누르에서 몰니야 로켓으로 발사됐다. 5월 16일 금성 대기권에 진입해 낙하산을 펼치고 약 53분간 대기 성분을 측정한 뒤, 표면의 높은 기압과 열에 부서졌다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 -27.0°C·최고 -18.0°C(일평균 -23.1°C)였고, 강수량 0.0mm, 최대 풍속 11.4km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 솟아올라, 4개월 뒤 금성의 두꺼운 구름 속으로 낙하산을 내렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 -19.2°C였고(이날 최저 -27.0°C·최고 -18.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 11.4km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 솟아올라, 4개월 뒤 금성의 두꺼운 구름 속으로 낙하산을 내렸다.",
       "significance": "베네라 6호와 함께 금성 대기의 압력과 성분을 직접 측정한 첫 탐사선.",
       "sources": [
         {
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": -0.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 3.7,
       "temp_min_c": -3.6,
       "temp_max_c": 4.1,
-      "precip_mm": 0.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 7.7,
       "station_distance_km": 2.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3600&longitude=-116.8600&start_date=2005-01-05&end_date=2005-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3600&longitude=-116.8600&start_date=2005-01-05&end_date=2005-01-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2005년 1월 5일, 캘리포니아 팔로마 천문대의 마이클 브라운 연구팀이 2003년에 찍힌 사진을 분석해 해왕성 바깥 천체 에리스(당시 별칭 '제나')를 확인했다. 에리스는 명왕성보다 무거운 것으로 밝혀졌고, 이듬해 국제천문연맹의 행성 정의 개정과 명왕성 강등의 계기가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 팔로마 천문대 격자는 이슬비(WMO 51)에 최저 -3.6°C·최고 4.1°C(일평균 -0.0°C)였고, 강수량 0.4mm, 최대 풍속 7.7km/h였습니다. 팔로마 천문대의 밤하늘 사진 속에서, 명왕성 너머의 또 다른 세계가 모습을 드러냈다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 캘리포니아 팔로마 천문대 격자는 낮 12~15시 평균 구름 조금(WMO 1), 3.7°C(이날 최저 -3.6°C·최고 4.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 7.7km/h였습니다. 팔로마 천문대의 밤하늘 사진 속에서, 명왕성 너머의 또 다른 세계가 모습을 드러냈다.",
       "significance": "태양계 행성 정의를 바꾸고 명왕성을 왜소행성으로 물러나게 한 발견.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "astronomy",
       "dwarf-planet",
@@ -155,21 +155,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": -2.4,
+      "temp_c": 0.7,
       "temp_min_c": -5.5,
       "temp_max_c": 0.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.0,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2009-01-05&end_date=2009-01-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2009-01-05&end_date=2009-01-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 1월 5일, 소녀시대 첫 미니 앨범의 타이틀곡 〈Gee〉가 디지털로 선공개됐다. 이후 9주 연속 1위를 기록한 곡이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -5.5°C·최고 0.7°C(일평균 -2.4°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 흐림(WMO 3)에 0.7°C(이날 최저 -5.5°C·최고 0.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
       "significance": "〈Gee〉는 소녀시대를 국민 걸그룹으로 만든 2009년 최고 히트곡이 됐다.",
       "sources": [
         {

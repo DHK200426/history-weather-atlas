@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 25.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 20.8,
       "temp_min_c": 20.6,
       "temp_max_c": 31.5,
-      "precip_mm": 2.8,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.6,
       "station_distance_km": 6.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 05시(분 29) 기준(격자 중심 거리 6.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6770&longitude=-106.4750&start_date=1945-07-16&end_date=1945-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6770&longitude=-106.4750&start_date=1945-07-16&end_date=1945-07-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 7월 16일 새벽 5시 29분, 미국 맨해튼 계획 팀은 뉴멕시코주 사막의 트리니티 실험장에서 플루토늄 폭탄 '가젯'을 터뜨렸다. 폭발 위력은 TNT 2만1천 톤급이었고, 섭씨 수천 도의 불덩이가 사막을 밝히며 충격파가 수십 km 밖까지 전해졌다. 한 달 뒤 히로시마와 나가사키에 같은 설계의 폭탄이 투하됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 화이트샌즈 미사일 시험장 격자는 이슬비(WMO 55)에 최저 20.6°C·최고 31.5°C(일평균 25.3°C)였고, 강수량 2.8mm, 최대 풍속 16.6km/h였습니다. 1945년 7월 16일 새벽, 비가 흩뿌리는 뉴멕시코 사막의 어두운 하늘에 첫 핵폭발의 불빛이 번쩍였다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴멕시코주 화이트샌즈 미사일 시험장 격자는 사건 현지 시각 5시 29분 기준 구름 조금(WMO 1)에 20.8°C였고(이날 최저 20.6°C·최고 31.5°C), 시간당 강수량 0.0mm, 최대 풍속 16.6km/h였습니다. 1945년 7월 16일 새벽, 비가 흩뿌리는 뉴멕시코 사막의 어두운 하늘에 첫 핵폭발의 불빛이 번쩍였다.",
       "significance": "인류가 핵무기를 실제로 실험한 첫 순간으로, 핵 시대와 냉전 군비경쟁의 출발점이 됐다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "nuclear",
       "1945",
@@ -103,21 +103,21 @@
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
       "wmo_code": 1,
-      "temp_c": 19.0,
+      "temp_c": 24.6,
       "temp_min_c": 14.5,
       "temp_max_c": 25.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.0,
       "station_distance_km": 4.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9121&longitude=-43.2302&start_date=1950-07-16&end_date=1950-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9121&longitude=-43.2302&start_date=1950-07-16&end_date=1950-07-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1950년 7월 16일, 브라질 리우데자네이루 마라카낭 경기장에서 열린 월드컵 결선에서 우루과이가 브라질을 2-1로 꺾고 우승했다. 20만 관중이 지켜본 경기로 마라카낭의 비극이라 불린다.",
-      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 마라카낭 경기장 격자는 구름 조금(WMO 1)에 최저 14.5°C·최고 25.2°C(일평균 19.0°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "weather_context": "이날 브라질 리우데자네이루 마라카낭 경기장 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 24.6°C(이날 최저 14.5°C·최고 25.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
       "significance": "브라질 축구의 상처로 남은 대회이자 우루과이의 두 번째 월드컵 우승으로, 남미 축구 라이벌 의식의 상징이 됐다.",
       "sources": [
         {
@@ -171,21 +171,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 20.4,
+      "temp_c": 25.6,
       "temp_min_c": 12.4,
       "temp_max_c": 26.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.8,
       "station_distance_km": 2.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.6062&longitude=-122.3321&start_date=1995-07-16&end_date=1995-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.6062&longitude=-122.3321&start_date=1995-07-16&end_date=1995-07-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1995년 7월 16일, 제프 베이조스가 미국 시애틀에서 아마존닷컴 웹사이트를 열고 첫 책을 팔기 시작했다. 온라인 서점으로 출발한 아마존의 시작이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 시애틀 격자는 맑음(WMO 0)에 최저 12.4°C·최고 26.7°C(일평균 20.4°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "weather_context": "이날 미국 워싱턴주 시애틀 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 25.6°C(이날 최저 12.4°C·최고 26.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
       "significance": "온라인 소매와 전자상거래 시대를 연 세계적 기업의 출발점이 됐다.",
       "sources": [
         {
@@ -236,24 +236,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 27.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 31.1,
       "temp_min_c": 22.3,
       "temp_max_c": 32.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.5,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2010-07-16&end_date=2010-07-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2010-07-16&end_date=2010-07-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 7월 16일, 크리스토퍼 놀란 감독의 《인셉션》이 미국에서 개봉했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 흐림(WMO 3)에 최저 22.3°C·최고 32.0°C(일평균 27.2°C)였고, 강수량 0.0mm, 최대 풍속 14.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴욕 격자는 낮 12~15시 평균 구름 조금(WMO 1), 31.1°C(이날 최저 22.3°C·최고 32.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.5km/h였습니다.",
       "significance": "《인셉션》은 관객의 해석을 자극하는 SF 스릴러의 대표작이 됐다.",
       "sources": [
         {
@@ -277,7 +277,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2010년 7월 16일, 무더위 속 흐린 뉴욕의 하늘 아래 크리스토퍼 놀란의 《인셉션》이 개봉하며 꿈속의 꿈과 팽이의 결말을 남겼다.",
+    "whyThisDaySky": "2010년 7월 16일, 무더위 속 구름 조금 낀 뉴욕의 하늘 아래 크리스토퍼 놀란의 《인셉션》이 개봉하며 꿈속의 꿈과 팽이의 결말을 남겼다.",
     "time_of_day": null,
     "local_time_label": null
   }

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 24.9,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 28.8,
       "temp_min_c": 21.5,
       "temp_max_c": 29.2,
-      "precip_mm": 1.3,
+      "precip_mm": 0.05,
       "wind_kmh_max": 9.5,
       "station_distance_km": 5.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9560&longitude=126.6770&start_date=1976-08-18&end_date=1976-08-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9560&longitude=126.6770&start_date=1976-08-18&end_date=1976-08-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1976년 8월 18일, 판문점 공동경비구역 안에서 미루나무 가지치기 작업을 감독하던 미군 장교 2명이 북한군의 도끼 공격으로 숨졌다. 북한군은 작업을 막으며 도끼를 휘둘렀고, 같은 구역에 있던 미군과 국군 병력도 위협받았다. 유엔군사령부는 사흘 뒤 '폴 버니언 작전'으로 해당 나무를 베어냈다.",
-      "weather_context": "ERA5 재분석에서 이날 판문점 공동경비구역 격자는 이슬비(WMO 51)에 최저 21.5°C·최고 29.2°C(일평균 24.9°C)였고, 강수량 1.3mm, 최대 풍속 9.5km/h였습니다. 1976년 8월 18일, 이슬비가 내리는 판문점의 하늘 아래 미루나무에서 도끼 공격이 벌어졌다.",
+      "weather_context": "이날 판문점 공동경비구역 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 28.8°C(이날 최저 21.5°C·최고 29.2°C), 시간당 평균 강수량 0.05mm, 최대 풍속 9.5km/h였습니다. 1976년 8월 18일, 구름 조금 낀 판문점의 하늘 아래 미루나무에서 도끼 공격이 벌어졌다.",
       "significance": "한반도 휴전선의 긴장을 보여준 대표 사건으로, 판문점 공동경비구역의 경비 체계가 강화됐다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "korea",
       "1976",
@@ -73,7 +73,7 @@
       "captionKo": "1976년 8월 18일 판문점 미루나무 현장에서 벌어진 충돌 — 당시 신문에 실린 사진",
       "verified": true
     },
-    "whyThisDaySky": "1976년 8월 18일, 이슬비 내리는 판문점의 하늘 아래 미루나무에서 도끼 공격이 벌어졌다."
+    "whyThisDaySky": "1976년 8월 18일, 구름 조금 낀 판문점의 하늘 아래 미루나무에서 도끼 공격이 벌어졌다."
   },
   {
     "id": "world-helium-discovery-1868",
@@ -167,8 +167,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "hot",
-      "label": "더위",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 27.1,
       "temp_min_c": 20.9,
@@ -184,7 +184,7 @@
     },
     "editorial": {
       "summary": "1917년 8월 18일, 그리스 테살로니키의 한 집 부엌에서 시작된 불이 도시 전체로 번졌다. 불은 32시간 동안 타올라 도시의 약 3분의 2를 파괴하고 7만여 명이 집을 잃게 했다. 당시 연합군이 주둔하던 항구 도시의 대규모 재난이었다.",
-      "weather_context": "20CRv3 재분석에서 이날 그리스 테살로니키 격자는 최저 20.9°C·최고 33.2°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1917년 8월 18일, 33도를 넘는 무더위에 비도 없이 건조했던 테살로니키의 하늘 아래에서 불길이 번졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 그리스 테살로니키 격자의 기온은 최저 20.9°C·최고 33.2°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1917년 8월 18일, 33도를 넘는 무더위에 비도 없이 건조했던 테살로니키의 하늘 아래에서 불길이 번졌다.",
       "significance": "도시 재건과 근대 도시 계획을 불러온 대화재로, 20세기 초 발칸 도시의 변혁을 앞당겼다.",
       "sources": [
         {

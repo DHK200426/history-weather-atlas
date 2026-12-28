@@ -101,21 +101,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 27.0,
+      "temp_c": 27.9,
       "temp_min_c": 25.8,
       "temp_max_c": 28.2,
-      "precip_mm": 0.2,
+      "precip_mm": 0.05,
       "wind_kmh_max": 25.3,
       "station_distance_km": 7.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7200&longitude=80.2300&start_date=2013-11-05&end_date=2013-11-05&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7200&longitude=80.2300&start_date=2013-11-05&end_date=2013-11-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2013년 11월 5일, 인도 우주개발기구(ISRO)가 안드라프라데시의 사티시 다완 우주센터에서 화성 궤도선 망갈리안(화성 궤도 임무, MOM)을 발사했다. 78억 루피(약 7,400만 달러)의 저비용 임무였지만 2014년 9월 화성 궤도에 진입해 성공했다. 인도는 첫 시도로 화성에 도달한 세계 첫 나라가 됐고, 소련·미국·유럽에 이어 네 번째 화성 궤도선 보유국이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 인도 안드라프라데시 스리하리코타 우주센터 격자는 이슬비(WMO 51)에 최저 25.8°C·최고 28.2°C(일평균 27.0°C)였고, 강수량 0.2mm, 최대 풍속 25.3km/h였습니다. 2013년 11월 5일, 인도 동해안의 하늘을 뚫고 망갈리안이 화성으로 향했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 인도 안드라프라데시 스리하리코타 우주센터 격자는 낮 12~15시 평균 이슬비(WMO 51), 27.9°C(이날 최저 25.8°C·최고 28.2°C)였고, 시간당 평균 강수량 0.05mm, 최대 풍속 25.3km/h였습니다. 2013년 11월 5일, 인도 동해안의 하늘을 뚫고 망갈리안이 화성으로 향했다.",
       "significance": "첫 시도로 성공한 저비용 화성 탐사로, 인도를 행성 탐사국 대열에 올렸다.",
       "sources": [
         {

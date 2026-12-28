@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 20.3,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.6,
       "temp_min_c": 15.8,
       "temp_max_c": 24.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.4,
       "station_distance_km": 4.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 15시(분 45) 기준(격자 중심 거리 4.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-06-19&end_date=1960-06-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-06-19&end_date=1960-06-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1960년 6월 19일 오후 3시 45분경, 아이젠하워 미국 대통령이 전용기로 김포공항에 도착했다. 현직 미국 대통령의 첫 한국 방문이었다. 그는 서울 시내를 지나 경무대로 향하는 길에 시민들의 환영을 받았고, 다음 날 오후 떠나기 전까지 한국에 머물렀다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 김포국제공항 격자는 흐림(WMO 3)에 최저 15.8°C·최고 24.7°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 1960년 6월 19일, 안개가 걷힌 김포공항의 푸른 하늘 아래 아이젠하워가 내려섰다.",
+      "weather_context": "이날 대한민국 김포국제공항 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 15시 45분 기준 맑음(WMO 0), 24.6°C(이날 최저 15.8°C·최고 24.7°C), 시간당 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 1960년 6월 19일, 안개가 걷힌 김포공항의 푸른 하늘 아래 아이젠하워가 내려섰다.",
       "significance": "현직 미국 대통령의 첫 방한으로, 4·19 혁명 직후 한국과 미국의 관계를 보여준 장면이 됐다.",
       "sources": [
         {
@@ -52,7 +52,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "korea",
       "1960",
@@ -170,7 +170,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "산사태 기록",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -234,24 +234,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 29.0,
       "temp_min_c": 15.9,
       "temp_max_c": 29.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.4,
       "station_distance_km": 4.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7503&longitude=-122.2030&start_date=2016-06-19&end_date=2016-06-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7503&longitude=-122.2030&start_date=2016-06-19&end_date=2016-06-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 6월 19일, 오클랜드 오라클 아레나에서 열린 NBA 파이널 7차전에서 클리블랜드 캐벌리어스가 골든스테이트 워리어스를 꺾었다. 1승 3패에서 뒤집은 창단 첫 우승이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 오클랜드 오라클 아레나 격자는 흐림(WMO 3)에 최저 15.9°C·최고 29.9°C(일평균 22.2°C)였고, 강수량 0.0mm, 최대 풍속 17.4km/h였습니다.",
+      "weather_context": "이날 미국 캘리포니아주 오클랜드 오라클 아레나 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 2), 29.0°C(이날 최저 15.9°C·최고 29.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 17.4km/h였습니다.",
       "significance": "캐벌리어스의 우승은 NBA 파이널 역사상 첫 1-3 역전 우승이었다.",
       "sources": [
         {

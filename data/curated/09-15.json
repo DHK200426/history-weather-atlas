@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 11.6,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 14.4,
       "temp_min_c": 7.7,
       "temp_max_c": 15.6,
-      "precip_mm": 0.2,
+      "precip_mm": 0.03,
       "wind_kmh_max": 21.3,
       "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5000&longitude=-0.1200&start_date=1940-09-15&end_date=1940-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5000&longitude=-0.1200&start_date=1940-09-15&end_date=1940-09-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1940년 9월 15일, 독일 공군은 런던을 향해 전쟁 중 가장 큰 규모의 집중 공격을 퍼부었다. 약 1,500대의 항공기가 맞붙은 이날 영국 공군은 독일군에 큰 손실을 입혔다. 이날 이후 히틀러의 영국 침공 작전은 연기됐고, 9월 15일은 영국 본토 항공전의 날로 기려진다.",
-      "weather_context": "ERA5 재분석에서 이날 잉글랜드 런던 격자는 이슬비(WMO 51)에 최저 7.7°C·최고 15.6°C(일평균 11.6°C)였고, 강수량 0.2mm, 최대 풍속 21.3km/h였습니다. 1940년 9월 15일, 이슬비 내리는 런던 상공에서 약 1,500대의 항공기가 맞붙었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 잉글랜드 런던 격자는 낮 12~15시 평균 구름 조금(WMO 1), 14.4°C(이날 최저 7.7°C·최고 15.6°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 21.3km/h였습니다. 1940년 9월 15일, 구름 조금 낀 런던 상공에서 약 1,500대의 항공기가 맞붙었다.",
       "significance": "영국 본토 항공전의 전환점으로, 독일의 영국 침공 계획을 좌절시킨 날이다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "uk",
       "1940",
@@ -99,7 +99,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "적도 바다의 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -163,24 +163,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "약한 이슬비",
-      "wmo_code": 51,
-      "temp_c": 23.5,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.4,
       "temp_min_c": 19.3,
       "temp_max_c": 27.3,
-      "precip_mm": 0.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 12.5,
       "station_distance_km": 4.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 06시(분 33) 기준(격자 중심 거리 4.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4563&longitude=126.7052&start_date=1950-09-15&end_date=1950-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4563&longitude=126.7052&start_date=1950-09-15&end_date=1950-09-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1950년 9월 15일 새벽, 유엔군과 국군이 인천 월미도와 인천항 일대에 전격 상륙하며 낙동강 방어선에 몰려 있던 한국전쟁의 전세를 단숨에 역전시켰습니다.",
-      "weather_context": "작전 직전 태풍 케지아(Kezia)가 한반도 남쪽을 통과하며 기상 변수가 컸으나, ERA5 재분석상 9월 15일 인천은 강수량 0.2mm의 약한 이슬비, 기온 19.3°C~27.3°C, 풍속 12.5km/h로 잦아들어 대조기 만조 시각에 맞춘 상륙이 가능했습니다.",
+      "weather_context": "작전 직전 태풍 케지아(Kezia)가 한반도 남쪽을 통과하며 기상 변수가 컸으나, ERA5 시간별 재분석상 9월 15일 사건 현지 시각 6시 33분 인천은 흐림(WMO 3), 기온 19.4°C(이날 최저 19.3°C·최고 27.3°C), 시간당 강수량 0.0mm, 최대 풍속 12.5km/h로 잦아들어 대조기 만조 시각에 맞춘 상륙이 가능했습니다.",
       "significance": "조석과 기상 조건의 짧은 창을 활용해 서울 수복의 물꼬를 튼 현대 해군 상륙작전사의 대표 사례입니다.",
       "sources": [
         {
@@ -240,8 +240,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 14.7,
       "temp_min_c": 9.8,
@@ -256,8 +256,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=51.5173&longitude=0.0000&time_start=1928-09-15T00:00:00Z&time_end=1928-09-15T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1928년 9월 15일, 영국 런던 세인트메리병원에서 '플레밍 페니실린 발견'의 장면이 펼쳐졌습니다. 곰팡이가 세균을 죽이는 것을 발견해 항생제 시대를 열었다.",
-      "weather_context": "20CRv3 재분석에서 이날 영국 런던 세인트메리병원 격자는 최저 9.8°C·최고 19.5°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1928년 9월 15일, 영국 런던 세인트메리병원에서 '플레밍 페니실린 발견'의 순간이 기록됐습니다. 곰팡이가 세균을 죽이는 것을 발견해 항생제 시대를 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 영국 런던 세인트메리병원 격자는 최저 9.8°C·최고 19.5°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "곰팡이가 세균을 죽이는 것을 발견해 항생제 시대를 열었다.",
       "sources": [
         {
@@ -281,7 +281,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1928년 9월 15일, 영국 런던 세인트메리병원의 하늘은 20CRv3 재분석 최저 9.8°C·최고 19.5°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '플레밍 페니실린 발견'의 장면이 남았다."
+    "whyThisDaySky": "1928년 9월 15일, 영국 런던 세인트메리병원의 하늘은 20CRv3 재분석 최저 9.8°C·최고 19.5°C의 기온이었고, 하늘 상태는 기록이 없었다. '플레밍 페니실린 발견'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "world-lehman-brothers-collapse-2008",
@@ -306,24 +306,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 24.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 25.4,
       "temp_min_c": 18.4,
       "temp_max_c": 26.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 23.4,
       "station_distance_km": 6.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7606&longitude=-73.9844&start_date=2008-09-15&end_date=2008-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7606&longitude=-73.9844&start_date=2008-09-15&end_date=2008-09-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2008년 9월 15일, 미국 뉴욕 맨해튼 리먼 브러더스에서 '리먼 브러더스 파산'의 장면이 펼쳐졌습니다. 세계 4위 투자은행이 파산하며 세계 금융위기가 본격화됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 맨해튼 리먼 브러더스 격자는 흐림(WMO 3)에 최저 18.4°C·최고 26.6°C(일평균 24.0°C)였고, 강수량 0.0mm, 최대 풍속 23.4km/h였습니다.",
+      "summary": "2008년 9월 15일, 미국 뉴욕 맨해튼 리먼 브러더스에서 '리먼 브러더스 파산'의 한 장면이 펼쳐졌습니다. 세계 4위 투자은행이 파산하며 세계 금융위기가 본격화됐다.",
+      "weather_context": "이날 미국 뉴욕 맨해튼 리먼 브러더스 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 2), 25.4°C(이날 최저 18.4°C·최고 26.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 23.4km/h였습니다.",
       "significance": "세계 4위 투자은행이 파산하며 세계 금융위기가 본격화됐다.",
       "sources": [
         {
@@ -348,7 +348,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2008년 9월 15일, 미국 뉴욕 맨해튼 리먼 브러더스의 하늘은 ERA5 재분석 최저 18.4°C·최고 26.6°C의 흐림 날씨였다. 그 하늘 아래 '리먼 브러더스 파산'의 장면이 남았다."
+    "whyThisDaySky": "2008년 9월 15일, 미국 뉴욕 맨해튼 리먼 브러더스의 하늘은 구름 많음 날씨였고, ERA5 재분석 최저 18.4°C·최고 26.6°C였다. 그 하늘 아래 '리먼 브러더스 파산'의 순간이 기록됐다."
   },
   {
     "id": "kr-samyang-ramen-1963",
@@ -373,24 +373,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 20.3,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.2,
       "temp_min_c": 18.6,
       "temp_max_c": 23.1,
-      "precip_mm": 9.7,
+      "precip_mm": 0.03,
       "wind_kmh_max": 17.6,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1963-09-15&end_date=1963-09-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1963-09-15&end_date=1963-09-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1963년 9월 15일, 삼양식품이 닭고기 스프를 넣은 한국 최초의 라면 삼양라면을 출시했다. 한 봉지 10원에 팔린 이 라면은 한국 라면 산업의 출발점이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 비(WMO 63)에 최저 18.6°C·최고 23.1°C(일평균 20.3°C)였고, 강수량 9.7mm, 최대 풍속 17.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 흐림(WMO 3), 22.2°C(이날 최저 18.6°C·최고 23.1°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 17.6km/h였습니다.",
       "significance": "한국 라면의 원조로, 이후 라면이 국민 식품으로 자리 잡는 문을 열었다.",
       "sources": [
         {
@@ -399,7 +399,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "ramyeon",
       "samyang",
@@ -414,7 +414,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1963년 9월 15일, 9.7mm 비가 내리던 서울의 하늘 아래 한국 최초의 라면 삼양라면이 닭고기 스프와 함께 한 봉지 10원에 세상에 나왔다.",
+    "whyThisDaySky": "1963년 9월 15일, 흐린 서울의 하늘 아래 한국 최초의 라면 삼양라면이 닭고기 스프와 함께 한 봉지 10원에 세상에 나왔다.",
     "time_of_day": null,
     "local_time_label": null
   }

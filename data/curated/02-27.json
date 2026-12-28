@@ -25,21 +25,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 5.8,
+      "temp_c": 13.4,
       "temp_min_c": -2.2,
       "temp_max_c": 14.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 29.3,
       "station_distance_km": 5.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.1500&longitude=-102.5500&start_date=1973-02-27&end_date=1973-02-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.1500&longitude=-102.5500&start_date=1973-02-27&end_date=1973-02-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1973년 2월 27일, 미국 인디언 운동(AIM)과 오글랄라 라코타 수족 약 200명이 사우스다코타주 운디드 니 마을을 점거했다. 1890년 운디드 니 학살을 기리고 원주민의 권리를 되찾겠다는 요구였다. 점거는 연방 수사국과의 대치 끝에 5월 8일까지 71일간 이어졌다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 사우스다코타주 운디드 니 격자는 흐림(WMO 3)에 최저 -2.2°C·최고 14.2°C(일평균 5.8°C)였고, 강수량 0.0mm, 최대 풍속 29.3km/h였습니다. 1973년 2월 27일, 사우스다코타 대평원의 겨울 하늘 아래 오글랄라 라코타의 사람들이 운디드 니로 모여들었다. 71일간의 겨울 점거가 시작됐다.",
+      "weather_context": "이날 미국 사우스다코타주 운디드 니 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 13.4°C(이날 최저 -2.2°C·최고 14.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 29.3km/h였습니다. 1973년 2월 27일, 사우스다코타 대평원의 겨울 하늘 아래 오글랄라 라코타의 사람들이 운디드 니로 모여들었다. 71일간의 겨울 점거가 시작됐다.",
       "significance": "미국 원주민 권리 운동의 대표적 사건으로, 이후 원주민 부족들의 자치와 법적 권리 회복 움직임에 영향을 줬다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 7.0,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.0,
       "temp_min_c": 3.6,
       "temp_max_c": 11.7,
-      "precip_mm": 3.0,
+      "precip_mm": 0.0,
       "wind_kmh_max": 17.9,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1996-02-27&end_date=1996-02-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1996-02-27&end_date=1996-02-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1996년 2월 27일, 일본에서 게임보이용 포켓몬스터 적·녹이 출시됐다. 몬스터를 모으고 키우는 게임은 이후 세계적인 포켓몬 신드롬을 일으켰다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 (《포켓몬스터 적·녹》 출시) 격자는 이슬비(WMO 53)에 최저 3.6°C·최고 11.7°C(일평균 7.0°C)였고, 강수량 3.0mm, 최대 풍속 17.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 일본 도쿄 (《포켓몬스터 적·녹》 출시) 격자는 낮 12~15시 평균 흐림(WMO 3)에 11.0°C(이날 최저 3.6°C·최고 11.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 17.9km/h였습니다.",
       "significance": "게임·애니메이션·카드로 이어지는 포켓몬 프랜차이즈의 출발점이 됐다.",
       "sources": [
         {
@@ -124,7 +124,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "pokemon",
       "game-boy",
@@ -139,7 +139,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1996년 2월 27일, 3.0mm의 가랑비가 내리는 도쿄에서 몬스터볼을 든 모험이 시작됐다.",
+    "whyThisDaySky": "1996년 2월 27일, 흐린 도쿄에서 몬스터볼을 든 모험이 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

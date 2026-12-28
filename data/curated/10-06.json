@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 15.9,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 22.4,
       "temp_min_c": 7.5,
       "temp_max_c": 23.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 7.4,
       "station_distance_km": 4.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.2380&longitude=127.1930&start_date=1952-10-06&end_date=1952-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.2380&longitude=127.1930&start_date=1952-10-06&end_date=1952-10-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1952년 10월 6일 저녁, 중공군 제38군이 철원 서북방 395고지(백마고지)를 향해 공격을 시작했다. 중공군은 먼저 봉래호 제방을 폭파해 역곡천을 범람시킨 뒤 약 4만 4천 명의 병력과 55문의 포로 국군 제9보병사단을 밀어붙였다. 고지는 열흘간 여러 차례 주인이 바뀌다 10월 15일 국군이 지켜냈다.",
-      "weather_context": "ERA5 재분석에서 이날 강원도 철원 백마고지 격자는 흐림(WMO 3)에 최저 7.5°C·최고 23.2°C(일평균 15.9°C)였고, 강수량 0.0mm, 최대 풍속 7.4km/h였습니다. 1952년 10월 6일, 제방이 터져 불어난 물과 함께 중공군이 철원 백마고지의 하늘 아래로 밀려들었다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 강원도 철원 백마고지 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 22.4°C였고(이날 최저 7.5°C·최고 23.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 7.4km/h였습니다. 1952년 10월 6일, 제방이 터져 불어난 물과 함께 중공군이 철원 백마고지의 하늘 아래로 밀려들었다.",
       "significance": "한국전쟁 후반 고지전의 대표적 전투로, 국군 제9보병사단이 '백마'의 이름을 얻은 싸움이다.",
       "sources": [
         {
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 24.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 29.0,
       "temp_min_c": 19.6,
       "temp_max_c": 29.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.0,
       "station_distance_km": 5.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 14시(분 00) 기준(격자 중심 거리 5.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5000&longitude=32.3000&start_date=1973-10-06&end_date=1973-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5000&longitude=32.3000&start_date=1973-10-06&end_date=1973-10-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1973년 10월 6일, 이집트와 시리아는 유대교의 속죄일(욤키푸르)이자 라마단 기간에 맞춰 이스라엘 점령지인 시나이반도와 골란고원을 기습 공격했다. 이집트군은 수에즈운하를 건너 유전된 방어선을 뚫었다. 전쟁은 10월 25일까지 이어졌고, 중동 정세와 세계 석유 위기의 계기가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 이집트 수에즈운하 격자는 구름 조금(WMO 1)에 최저 19.6°C·최고 29.1°C(일평균 24.1°C)였고, 강수량 0.0mm, 최대 풍속 21.0km/h였습니다. 1973년 10월 6일, 수에즈운하 위의 하늘 아래에서 이집트와 시리아의 기습이 시작됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 이집트 수에즈운하 격자는 사건 현지 시각 14시 기준 맑음(WMO 0)에 29.0°C(이날 최저 19.6°C·최고 29.1°C)였고, 시간당 강수량 0.0mm, 최대 풍속 21.0km/h였습니다. 1973년 10월 6일, 수에즈운하 위의 하늘 아래에서 이집트와 시리아의 기습이 시작됐다.",
       "significance": "중동 전쟁의 전환점이자 1973년 석유 파동과 캠프 데이비드 협상으로 이어진 사건이다.",
       "sources": [
         {
@@ -126,7 +126,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "egypt",
       "1973",
@@ -178,24 +178,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 15.0,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.1,
       "temp_min_c": 10.6,
       "temp_max_c": 19.7,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 7.2,
       "station_distance_km": 4.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2510&longitude=6.1340&start_date=1995-10-06&end_date=1995-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2510&longitude=6.1340&start_date=1995-10-06&end_date=1995-10-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1995년 10월 6일, 제네바 대학의 미셸 마요르와 디디에 켈로즈가 페가수스자리 51번 별이 흔들리는 도플러 속도 변화를 분석해 행성 51 페가시 b의 존재를 발표했다. 어머니별에 매우 가까운 '뜨거운 목성'으로 밝혀진 이 행성은 태양 같은 별을 도는 첫 외계행성으로 기록됐다. 두 사람은 2019년 노벨 물리학상을 받았다.",
-      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 천문대 격자는 이슬비(WMO 51)에 최저 10.6°C·최고 19.7°C(일평균 15.0°C)였고, 강수량 0.1mm, 최대 풍속 7.2km/h였습니다. 1995년 10월 6일, 제네바의 밤하늘을 재던 천문학자들이 다른 별 곁을 도는 행성을 처음 확인했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 스위스 제네바 천문대 격자는 낮 12~15시 평균 흐림(WMO 3)에 19.1°C였고(이날 최저 10.6°C·최고 19.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 7.2km/h였습니다. 1995년 10월 6일, 제네바의 밤하늘을 재던 천문학자들이 다른 별 곁을 도는 행성을 처음 확인했다.",
       "significance": "태양과 같은 주계열성 주위의 외계행성을 처음 확인한 발견이다.",
       "sources": [
         {
@@ -204,7 +204,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "switzerland",
       "1995",
@@ -254,8 +254,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 16.9,
       "temp_min_c": 10.2,
@@ -271,7 +271,7 @@
     },
     "editorial": {
       "summary": "1927년 10월 6일, 미국 뉴욕 브로드웨이의 스트랜드 극장에서 재즈 싱어가 개봉했다. 알 졸슨의 노래가 담긴 이 영화는 첫 유성 장편영화로 기록됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 브로드웨이 스트랜드 극장 격자는 최저 10.2°C·최고 23.5°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 브로드웨이 스트랜드 극장 격자의 기온은 최저 10.2°C·최고 23.5°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "무성영화에서 유성영화로 넘어가는 영화사의 전환점이 된 작품이다.",
       "sources": [
         {
@@ -295,7 +295,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1927년 10월 6일, 구름 조금 낀 뉴욕의 가을밤, 스트랜드 극장에서 영화 속 노래가 처음 울렸다.",
+    "whyThisDaySky": "1927년 10월 6일, 뉴욕의 가을밤, 스트랜드 극장에서 영화 속 노래가 처음 울렸다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -322,24 +322,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 15.2,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 0,
+      "temp_c": 19.6,
       "temp_min_c": 12.0,
       "temp_max_c": 20.0,
-      "precip_mm": 3.1,
+      "precip_mm": 0.15,
       "wind_kmh_max": 15.2,
       "station_distance_km": 1.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2010-10-06&end_date=2010-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2010-10-06&end_date=2010-10-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 10월 6일, 케빈 시스트롬과 마이크 크리거가 만든 사진 공유 앱 인스타그램이 앱스토어에 등장했다. 필터와 정사각형 사진이 특징이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 이슬비(WMO 55)에 최저 12.0°C·최고 20.0°C(일평균 15.2°C)였고, 강수량 3.1mm, 최대 풍속 15.2km/h였습니다.",
+      "weather_context": "이날 미국 캘리포니아주 샌프란시스코 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 비(WMO 0), 19.6°C(이날 최저 12.0°C·최고 20.0°C), 시간당 평균 강수량 0.15mm, 최대 풍속 15.2km/h였습니다.",
       "significance": "모바일 사진 공유와 인플루언서 문화의 기반을 만든 앱이 됐다.",
       "sources": [
         {
@@ -348,7 +348,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "rain",
     "tags": [
       "instagram",
       "2010",
@@ -363,7 +363,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2010년 10월 6일, 3.1mm의 가랑비가 내리는 샌프란시스코에서 인스타그램이 앱스토어에 올랐다.",
+    "whyThisDaySky": "2010년 10월 6일, 0.15mm의 비가 내리는 샌프란시스코에서 인스타그램이 앱스토어에 올랐다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -393,21 +393,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 15.3,
+      "temp_c": 17.4,
       "temp_min_c": 12.9,
       "temp_max_c": 17.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.8,
       "station_distance_km": 4.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4563&longitude=126.7052&start_date=1999-10-06&end_date=1999-10-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4563&longitude=126.7052&start_date=1999-10-06&end_date=1999-10-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1999년 10월 6일, 인천 도시철도 1호선 박촌~동막 구간이 개통했다. 인천에 처음으로 지하철이 달린 날이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 인천 (도시철도 1호선) 격자는 흐림(WMO 3)에 최저 12.9°C·최고 17.7°C(일평균 15.3°C)였고, 강수량 0.0mm, 최대 풍속 9.8km/h였습니다.",
+      "weather_context": "이날 대한민국 인천 (도시철도 1호선) 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 17.4°C(이날 최저 12.9°C·최고 17.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.8km/h였습니다.",
       "significance": "인천 도시철도 1호선 개통으로 인천 시민의 대중교통이 지하철 시대로 들어섰다.",
       "sources": [
         {

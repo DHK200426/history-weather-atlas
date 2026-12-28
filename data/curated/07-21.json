@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "함락 기록",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -91,24 +91,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 27.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 26.3,
       "temp_min_c": 25.8,
       "temp_max_c": 30.2,
-      "precip_mm": 0.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.5,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 05시(분 57) 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2011-07-21&end_date=2011-07-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2011-07-21&end_date=2011-07-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2011년 7월 21일 오전 5시 57분(미 동부시간), NASA 우주왕복선 애틀랜티스가 케네디 우주센터 활주로에 착륙했다. 7월 8일 발사된 STS-135 임무는 13일간 국제우주정거장에 물자와 장비를 보내고 돌아왔다. 애틀랜티스는 33번째이자 마지막 비행을 마치고 30년 우주왕복선 시대를 닫았다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 25.8°C·최고 30.2°C(일평균 27.9°C)였고, 강수량 0.4mm, 최대 풍속 14.5km/h였습니다. 2011년 7월 21일 새벽, 이슬비가 흩뿌리는 케네디 우주센터의 하늘로 애틀랜티스가 마지막 착륙을 마쳤다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 사건 현지 시각 5시 57분 기준 맑음(WMO 0)에 26.3°C였고(이날 최저 25.8°C·최고 30.2°C), 시간당 강수량 0.0mm, 최대 풍속 14.5km/h였습니다. 2011년 7월 21일 새벽, 맑은 케네디 우주센터의 하늘로 애틀랜티스가 마지막 착륙을 마쳤다.",
       "significance": "우주왕복선 계획의 종료를 알린 임무로, 이후 미국은 민간 우주선과 ISS 협력에 의존하게 됐다.",
       "sources": [
         {
@@ -117,7 +117,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "space",
       "2011",

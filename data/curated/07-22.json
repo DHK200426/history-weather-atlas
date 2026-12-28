@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 25.3,
+      "wmo_code": 53,
+      "temp_c": 24.2,
       "temp_min_c": 22.8,
       "temp_max_c": 28.9,
-      "precip_mm": 9.3,
+      "precip_mm": 0.5,
       "wind_kmh_max": 19.5,
       "station_distance_km": 3.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 36) 기준(격자 중심 거리 3.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.2300&longitude=121.4700&start_date=2009-07-22&end_date=2009-07-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.2300&longitude=121.4700&start_date=2009-07-22&end_date=2009-07-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 7월 22일, 달의 그림자가 인도와 중국을 지나 태평양으로 이어지며 개기일식이 일어났다. 개기 지속 시간은 최대 6분 38초로 21세기에 가장 길었고, 중국 상하이에서도 오전 9시 36분경 개기가 시작됐다. 상하이는 구름과 비로 개기 장면을 보지 못한 사람이 많았지만, 구름 사이로 어두워진 하늘을 지켜본 시민들도 있었다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 상하이 격자는 이슬비(WMO 55)에 최저 22.8°C·최고 28.9°C(일평균 25.3°C)였고, 강수량 9.3mm, 최대 풍속 19.5km/h였습니다. 2009년 7월 22일, 상하이의 비구름이 개기일식의 태양을 가렸지만 도시는 한낮의 어둠을 경험했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 중국 상하이 격자는 사건 현지 시각 9시 36분 기준 이슬비(WMO 53)에 24.2°C(이날 최저 22.8°C·최고 28.9°C)였고, 시간당 강수량 0.5mm, 최대 풍속 19.5km/h였습니다. 2009년 7월 22일, 상하이의 비구름이 개기일식의 태양을 가렸지만 도시는 한낮의 어둠을 경험했다.",
       "significance": "21세기 최장 개기일식으로, 동아시아 수억 명이 한낮의 밤하늘을 함께 경험했다.",
       "sources": [
         {
@@ -103,21 +103,21 @@
       "condition_code": "rain",
       "label": "비",
       "wmo_code": 63,
-      "temp_c": 25.1,
+      "temp_c": 23.0,
       "temp_min_c": 22.7,
       "temp_max_c": 28.5,
-      "precip_mm": 13.5,
+      "precip_mm": 4.3,
       "wind_kmh_max": 11.5,
       "station_distance_km": 2.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 48) 기준(격자 중심 거리 2.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9200&longitude=-89.9100&start_date=1993-07-22&end_date=1993-07-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9200&longitude=-89.9100&start_date=1993-07-22&end_date=1993-07-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1993년 7월 22일 오전 9시 48분, 미시시피강 대홍수로 일리노이주 카스카스키아섬을 지키던 16m 높이의 제방이 무너졌다. 주민들은 바지선으로 급히 대피했고, 섬은 하루 만에 6m가 넘는 물에 잠겼다. 1993년 대홍수는 4월부터 10월까지 이어져 50명 가까이 숨지고 수십억 달러의 피해를 냈다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 일리노이주 카스카스키아섬 격자는 비(WMO 63)에 최저 22.7°C·최고 28.5°C(일평균 25.1°C)였고, 강수량 13.5mm, 최대 풍속 11.5km/h였습니다. 1993년 7월 22일, 비가 내리는 미시시피강 유역의 하늘 아래에서 카스카스키아 제방이 무너졌다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 일리노이주 카스카스키아섬 격자는 사건 현지 시각 9시 48분 기준 비(WMO 63), 23.0°C(이날 최저 22.7°C·최고 28.5°C)였고, 시간당 강수량 4.3mm, 최대 풍속 11.5km/h였습니다. 1993년 7월 22일, 비가 내리는 미시시피강 유역의 하늘 아래에서 카스카스키아 제방이 무너졌다.",
       "significance": "미국 현대사 최악의 내륙 홍수 중 하나로, 미시시피·미주리강 유역의 재난 대응을 바꿨다.",
       "sources": [
         {
@@ -178,8 +178,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 22.7,
       "temp_min_c": 21.2,
@@ -195,7 +195,7 @@
     },
     "editorial": {
       "summary": "1933년 7월 22일, 윌리 포스트가 개조한 록히드 베가 비행기 '위니 메이'를 몰고 뉴욕 플로이드 베넷 공항에 착륙했다. 7월 15일 출발해 7일 18시간 49분 동안 25,000km 가까이 날아 세계 일주 단독 비행을 처음 해냈다. 앞서 1931년에도 동료와 함께 세계 일주를 한 그는 이 비행으로 밤과 악천후 속 단독 항법의 가능성을 보여줬다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕주 플로이드 베넷 공항 격자는 최저 21.2°C·최고 24.2°C, 강수량 0.3mm의 비 없음 날씨로 재분석됩니다. 1933년 7월 22일, 구름 조금 낀 뉴욕의 하늘로 윌리 포스트의 베가가 세계 일주를 마치고 내려왔다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 뉴욕주 플로이드 베넷 공항 격자는 최저 21.2°C·최고 24.2°C, 강수량 0.3mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1933년 7월 22일, 구름 조금 낀 뉴욕의 하늘로 윌리 포스트의 베가가 세계 일주를 마치고 내려왔다.",
       "significance": "세계 일주 단독 비행의 첫 성공으로, 장거리 항공과 기상 항법의 발전을 이끌었다.",
       "sources": [
         {
@@ -257,21 +257,21 @@
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
       "wmo_code": 1,
-      "temp_c": 23.7,
+      "temp_c": 28.1,
       "temp_min_c": 19.5,
       "temp_max_c": 28.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.6,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2009-07-22&end_date=2009-07-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2009-07-22&end_date=2009-07-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 7월 22일, 윤제균 감독의 《해운대》가 개봉했다. 1,000만 관객을 넘긴 한국형 재난 영화였다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 1)에 최저 19.5°C·최고 28.7°C(일평균 23.7°C)였고, 강수량 0.0mm, 최대 풍속 9.6km/h였습니다.",
+      "weather_context": "이날 대한민국 서울 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 28.1°C(이날 최저 19.5°C·최고 28.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.6km/h였습니다.",
       "significance": "《해운대》는 한국 재난 영화의 가능성을 열며 천만 관객을 동원했다.",
       "sources": [
         {

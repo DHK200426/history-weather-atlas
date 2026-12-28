@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -3.3,
       "temp_min_c": -6.1,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1895년 12월 30일(음력 11월 15일), 을미사변 이후 들어선 김홍집 내각이 고종의 조칙으로 단발령을 공포했다. '위생에 이롭고 작업에 편리하다'는 명분이었지만, 머리카락을 부모에게서 받은 것으로 여기는 유교 윤리와 맞부딪혀 큰 반발을 샀다. 이천·제천·강릉·진주·안동 등지에서 을미의병이 봉기했다.",
-      "weather_context": "20CRv3 재분석에서 이날 한성 격자는 흐림, 최저 −6.1°C·최고 −0.6°C(평균 −3.3°C), 강수 없음으로 나타났습니다. 영하의 흐린 겨울 날, 한성의 거리에는 단발령 포고가 내걸렸습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 한성 격자는 최저 −6.1°C·최고 −0.6°C, 강수 없음으로 나타났으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 영하의 겨울 날, 한성의 거리에는 단발령 포고가 내걸렸습니다.",
       "significance": "을미개혁의 대표 조치로, 백성의 반발을 불러 을미의병 등 한말 항일 의병 운동의 기폭제가 됐다.",
       "sources": [
         {
@@ -66,7 +66,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-27",
-    "whyThisDaySky": "1895년 12월 30일, 영하의 흐린 한성 겨울 하늘 아래 단발령이 포고됐다. 상투를 지키려는 유생들이 전국에서 의병으로 일어섰다."
+    "whyThisDaySky": "1895년 12월 30일, 영하의 한성 겨울 하늘 아래 단발령이 포고됐다. 상투를 지키려는 유생들이 전국에서 의병으로 일어섰다."
   },
   {
     "id": "world-ussr-formed-1922",
@@ -92,7 +92,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "snow",
-      "label": "눈 · 추위",
+      "label": "눈",
       "wmo_code": null,
       "temp_c": -1.6,
       "temp_min_c": -3.2,
@@ -156,24 +156,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 1.7,
+      "temp_c": 4.7,
       "temp_min_c": -1.5,
       "temp_max_c": 5.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 5.8,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1996-12-30&end_date=1996-12-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1996-12-30&end_date=1996-12-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1996년 12월 30일, 서울 지하철 5호선 여의도~왕십리 구간이 연결되며 5호선이 완전히 개통했다. 김포공항에서 하남까지 한 노선으로 이어졌다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -1.5°C·최고 5.1°C(일평균 1.7°C)였고, 강수량 0.0mm, 최대 풍속 5.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 4.7°C였고(이날 최저 -1.5°C·최고 5.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 5.8km/h였습니다.",
       "significance": "5호선 완전 개통으로 김포공항과 서울 동부를 잇는 간선이 완성됐다.",
       "sources": [
         {
@@ -182,7 +182,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
       "subway",
       "seoul-metro",
@@ -197,7 +197,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1996년 12월 30일, 쌀쌀하게 흐린 서울의 하늘 아래 여의도~왕십리 구간이 이어지며 5호선이 완전 개통했다.",
+    "whyThisDaySky": "1996년 12월 30일, 구름 많은 서울의 하늘 아래 여의도~왕십리 구간이 이어지며 5호선이 완전 개통했다.",
     "time_of_day": null,
     "local_time_label": null
   }

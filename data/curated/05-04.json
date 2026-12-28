@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 11.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 17.4,
       "temp_min_c": 6.1,
       "temp_max_c": 17.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.3,
       "station_distance_km": 2.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5597&longitude=126.9753&start_date=2013-05-04&end_date=2013-05-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5597&longitude=126.9753&start_date=2013-05-04&end_date=2013-05-04&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2008년 2월 10일 방화로 2층 누각이 무너진 국보 숭례문은 2013년 4월 29일 복구 공사를 마치고, 5월 4일 완공식을 열어 다시 시민에게 모습을 드러냈다. 조선 태조 때 세워진 서울 도성의 남쪽 대문이 5년 만에 원래 자리에 돌아온 것이다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 숭례문 격자는 흐림(WMO 3)에 최저 6.1°C·최고 17.9°C(일평균 11.5°C)였고, 강수량 0.0mm, 최대 풍속 14.3km/h였습니다. 2013년 5월 4일, 5년 세월을 새 나무로 이어 붙인 숭례문의 처마가 서울의 봄 하늘을 다시 받았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 숭례문 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 17.4°C(이날 최저 6.1°C·최고 17.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.3km/h였습니다. 2013년 5월 4일, 5년 세월을 새 나무로 이어 붙인 숭례문의 처마가 서울의 봄 하늘을 다시 받았다.",
       "significance": "국보 화재와 복원을 둘러싼 논의를 남긴 사건이자, 문화재 복원의 기준을 세운 사례다.",
       "sources": [
         {
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 19.2,
       "temp_min_c": 10.8,
@@ -115,7 +115,7 @@
     },
     "editorial": {
       "summary": "1919년 5월 4일, 베이징의 학생들이 톈안먼 앞에 모여 제1차 세계대전 종전 후 열린 파리 강화회의가 독일의 산둥 권익을 일본에 넘기려는 것에 항의했다. 시위는 전국으로 번져 상인과 노동자들의 파업·불매운동으로 이어졌고, 중국 사회에 반제국주의와 신문화 운동의 물결을 일으켰다.",
-      "weather_context": "20CRv3 재분석에서 이날 중국 베이징 톈안먼 격자는 최저 10.8°C·최고 27.6°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1919년 5월 4일, 베이징의 봄 하늘 아래 톈안먼에 모인 학생들의 함성이 도시로 퍼졌다.",
+      "weather_context": "20CRv3 재분석 기준 이날 중국 베이징 톈안먼 격자는 최저 10.8°C·최고 27.6°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1919년 5월 4일, 베이징의 봄 하늘 아래 톈안먼에 모인 학생들의 함성이 도시로 퍼졌다.",
       "significance": "중국 근대사의 전환점으로, 민족주의 대중운동과 중국 공산당 창당의 토대가 됐다.",
       "sources": [
         {

@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 16.1,
       "temp_min_c": 9.1,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1920년 6월 6~7일, 홍범도·최진동 등이 이끄는 대한북로독군부의 독립군 연합부대가 중국 간도 화룡현 봉오동 골짜기에서 일본군을 상대로 큰 승리를 거뒀다. 6월 7일 오후 일본군이 골짜기로 들어오자 매복한 독립군이 사방에서 사격을 퍼부었고, 전투는 세 시간 넘게 이어졌다. 대한민국 임시정부는 일본군 157명 전사, 독립군 4명 전사라고 발표했다.",
-      "weather_context": "20CRv3 재분석에서 이날 중국 지린성 화룡현 봉오동 격자는 최저 9.1°C·최고 23.1°C, 강수량 1.3mm의 비 없음 날씨로 재분석됩니다. 1920년 6월 7일, 봉오동 골짜기에 소나기가 쏟아지는 가운데 일본군이 독립군 매복진으로 들어왔다.",
+      "weather_context": "20CRv3 재분석에서 이날 중국 지린성 화룡현 봉오동 격자의 기온은 최저 9.1°C·최고 23.1°C, 강수량은 1.3mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1920년 6월 7일, 봉오동 골짜기에 소나기가 쏟아지는 가운데 일본군이 독립군 매복진으로 들어왔다.",
       "significance": "임시정부가 승전을 널리 알린 전투로, 청산리 전투로 이어지는 간도 독립군 항쟁의 물꼬를 텄다.",
       "sources": [
         {
@@ -179,21 +179,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 21.8,
+      "temp_c": 26.3,
       "temp_min_c": 16.8,
       "temp_max_c": 27.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.6,
       "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=2012-06-06&end_date=2012-06-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=2012-06-06&end_date=2012-06-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2012년 6월 6일 아침(한국 시간), 금성이 태양 앞을 작은 검은 점으로 지나가는 금성 일면통과가 관측됐다. 전 세계 기준으로는 6월 5일 22시 9분(UTC)에 시작해 6월 6일 4시 49분(UTC)에 끝났고, 서울에서는 해가 뜬 뒤부터 오후 1시 49분경까지 볼 수 있었다. 2004년 6월 8일에 이은 같은 쌍의 통과였고, 다음 통과는 2117년이다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 16.8°C·최고 27.2°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 11.6km/h였습니다. 2012년 6월 6일, 서울의 아침 하늘에서 작은 검은 점 금성이 태양면을 가로질러 갔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 흐림(WMO 3)에 26.3°C(이날 최저 16.8°C·최고 27.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 11.6km/h였습니다. 2012년 6월 6일, 서울의 아침 하늘에서 작은 검은 점 금성이 태양면을 가로질러 갔다.",
       "significance": "8년 만에 돌아온 금성 통과이자 이번 세기 마지막 통과로, 105년 전 1882년 이후 처음 관측된 쌍의 끝이었다.",
       "sources": [
         {
@@ -243,7 +243,7 @@
     "region": "world",
     "scope": "global",
     "title": "노르망디 상륙작전 (D-Day) — 기상 예보가 바꾼 24시간",
-    "one_liner": "폭풍으로 하루 연기된 상륙작전이 구름과 이슬비가 잠시 걷힌 틈을 타 새벽 노르망디 해안에서 개시되었습니다.",
+    "one_liner": "폭풍으로 하루 연기된 상륙작전이 악천후가 잠시 누그러진 틈을 타 새벽 노르망디 해안에서 개시되었습니다.",
     "location": {
       "name": "프랑스 노르망디 오마하 해변",
       "country": "프랑스",
@@ -253,24 +253,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비 · 강풍",
-      "wmo_code": 51,
-      "temp_c": 13.4,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.3,
       "temp_min_c": 12.0,
       "temp_max_c": 15.2,
-      "precip_mm": 0.6,
+      "precip_mm": 0.0,
       "wind_kmh_max": 22.7,
       "station_distance_km": 4.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 06시(분 30) 기준(격자 중심 거리 4.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3697&longitude=-0.8711&start_date=1944-06-06&end_date=1944-06-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe/Paris"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.3697&longitude=-0.8711&start_date=1944-06-06&end_date=1944-06-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1944년 6월 6일 새벽, 연합군 15만여 병력이 프랑스 노르망디 5개 해안에 상륙하며 서부전선을 열었습니다. 당초 6월 5일로 예정되었던 작전은 연합군 수석 기상예보관 제임스 스태그의 폭풍 경보로 24시간 연기된 끝에 단행되었습니다.",
-      "weather_context": "ERA5 재분석에 따르면 이날 오마하 해변 일대는 강수량 0.6mm의 약한 이슬비(WMO 51), 기온 12.0°C~15.2°C, 최대 풍속 22.7km/h였습니다. 독일군 기상대는 악천후가 이어질 것으로 보고 상륙이 불가능하다고 오판한 반면, 연합군은 짧게 열린 기상 호전 구간을 정확히 포착했습니다.",
+      "weather_context": "ERA5 시간별 재분석에 따르면 이날 오마하 해변 일대는 사건 현지 시각 6시 30분 기준 흐림(WMO 3), 기온 12.3°C(이날 최저 12.0°C·최고 15.2°C), 시간당 강수량 0.0mm, 최대 풍속 22.7km/h였습니다. 독일군 기상대는 악천후가 이어질 것으로 보고 상륙이 불가능하다고 오판한 반면, 연합군은 짧게 열린 기상 호전 구간을 정확히 포착했습니다.",
       "significance": "역사상 가장 유명한 '기상 예보가 승패를 가른 군사 작전'으로, 유럽 해방과 제2차 세계대전 종전의 결정적 분기점이 되었습니다.",
       "sources": [
         {
@@ -279,7 +279,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "world-war-ii",
       "d-day",
@@ -323,21 +323,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 18.5,
+      "temp_c": 22.1,
       "temp_min_c": 14.1,
       "temp_max_c": 22.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.8,
       "station_distance_km": 1.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5658&longitude=126.9750&start_date=1988-06-06&end_date=1988-06-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5658&longitude=126.9750&start_date=1988-06-06&end_date=1988-06-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1988년 6월 6일, 서울 정동 덕수궁 옆 옛 대법원 건물에 서울시립미술관이 개관했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 정동 서울시립미술관 격자는 흐림(WMO 3)에 최저 14.1°C·최고 22.3°C(일평균 18.5°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 정동 서울시립미술관 격자는 낮 12~15시 평균 흐림(WMO 3)에 22.1°C(이날 최저 14.1°C·최고 22.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
       "significance": "서울시립미술관은 서울을 대표하는 공립 미술관으로 자리 잡았다.",
       "sources": [
         {

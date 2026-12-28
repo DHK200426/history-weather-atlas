@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 16.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 18.2,
       "temp_min_c": 12.5,
       "temp_max_c": 19.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.8,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2006-01-19&end_date=2006-01-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=2006-01-19&end_date=2006-01-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2006년 1월 19일, NASA의 뉴 호라이즌스호가 케이프커내버럴에서 아틀라스 V 로켓으로 발사돼 명왕성을 향한 9년 반의 항해를 시작했다. 2015년 7월 명왕성에 근접해 최초로 그 표면의 자세한 사진을 지구로 보내왔다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 12.5°C·최고 19.3°C(일평균 16.3°C)였고, 강수량 0.0mm, 최대 풍속 21.8km/h였습니다. 케이프커내버럴의 겨울 하늘을 뚫고 뉴 호라이즌스호가 태양계 끝 명왕성을 향해 떠났다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 플로리다주 케이프커내버럴 격자는 낮 12~15시 평균 구름 조금(WMO 2), 18.2°C(이날 최저 12.5°C·최고 19.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 21.8km/h였습니다. 케이프커내버럴의 겨울 하늘을 뚫고 뉴 호라이즌스호가 태양계 끝 명왕성을 향해 떠났다.",
       "significance": "명왕성과 카이퍼대를 근접 탐사한 첫 우주선으로, 태양계에 대한 이해를 크게 넓혔다.",
       "sources": [
         {
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 8.1,
       "temp_min_c": 1.8,
@@ -114,8 +114,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1915_TMIN_2m.nc?var=tmin&latitude=38.8986&longitude=282.9702&time_start=1915-01-19T00:00:00Z&time_end=1915-01-19T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1915년 1월 19일, 미국 워싱턴 D.C. 미국특허청에서 '조지 클로드, 네온사인 특허'의 장면이 펼쳐졌습니다. 네온 방전관으로 빛나는 간판을 만드는 기술이 특허를 받아 도시 야경을 바꿨다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 미국특허청 격자는 최저 1.8°C·최고 14.4°C의 구름 조금 낀 날씨로 재분석됐으며, 강수량 자료는 제공되지 않았습니다.",
+      "summary": "1915년 1월 19일, 미국 워싱턴 D.C. 미국특허청에서 '조지 클로드, 네온사인 특허'의 한 장면이 펼쳐졌습니다. 네온 방전관으로 빛나는 간판을 만드는 기술이 특허를 받아 도시 야경을 바꿨다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 미국특허청 격자는 최저 1.8°C·최고 14.4°C로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없고 강수량 자료도 제공되지 않았습니다.",
       "significance": "네온 방전관으로 빛나는 간판을 만드는 기술이 특허를 받아 도시 야경을 바꿨다.",
       "sources": [
         {
@@ -139,6 +139,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1915년 1월 19일, 미국 워싱턴 D.C. 미국특허청의 하늘은 20CRv3 재분석 최저 1.8°C·최고 14.4°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '조지 클로드, 네온사인 특허'의 장면이 남았다."
+    "whyThisDaySky": "1915년 1월 19일, 미국 워싱턴 D.C. 미국특허청의 하늘은 20CRv3 재분석 최저 1.8°C·최고 14.4°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '조지 클로드, 네온사인 특허'의 장면이 남았다."
   }
 ]

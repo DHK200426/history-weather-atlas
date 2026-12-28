@@ -22,8 +22,8 @@
     "weather": {
       "grade": "C",
       "measurement": "documentary",
-      "condition_code": "cold",
-      "label": "이른 추위",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -91,24 +91,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 22.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 23.5,
       "temp_min_c": 21.0,
       "temp_max_c": 23.6,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 33.0,
       "station_distance_km": 6.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7100&longitude=-62.1800&start_date=1995-07-18&end_date=1995-07-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7100&longitude=-62.1800&start_date=1995-07-18&end_date=1995-07-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1995년 7월 18일, 카리브해 몬트세랫의 수프리에르힐스 화산이 20세기 들어 처음 분화를 시작했다. 화산재와 연기가 섬을 덮치며 수도 플리머스의 주민들이 대피했고, 이후 몇 년간 분화가 이어져 플리머스는 폐허가 됐다. 섬의 절반 이상이 거주 불가능해졌고 주민의 대다수가 섬을 떠났다.",
-      "weather_context": "ERA5 재분석에서 이날 영국령 몬트세랫섬 수프리에르힐스 격자는 이슬비(WMO 51)에 최저 21.0°C·최고 23.6°C(일평균 22.3°C)였고, 강수량 0.1mm, 최대 풍속 33.0km/h였습니다. 1995년 7월 18일, 몬트세랫의 하늘에서 수프리에르힐스 화산의 재와 연기가 피어올랐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 영국령 몬트세랫섬 수프리에르힐스 격자는 낮 12~15시 평균 구름 많음(WMO 3), 23.5°C(이날 최저 21.0°C·최고 23.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 33.0km/h였습니다. 1995년 7월 18일, 몬트세랫의 하늘에서 수프리에르힐스 화산의 재와 연기가 피어올랐다.",
       "significance": "20세기 후반 카리브해의 대표적 화산재해로, 수도가 폐허가 된 섬의 역사를 남겼다.",
       "sources": [
         {
@@ -117,7 +117,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "montserrat",
       "1995",
@@ -168,7 +168,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "heavy-rain",
-      "label": "장마 폭우",
+      "label": "폭우",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": 20.9,
@@ -231,24 +231,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 18.4,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 20.9,
       "temp_min_c": 14.9,
       "temp_max_c": 22.5,
-      "precip_mm": 1.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 22.8,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4985&longitude=-73.5840&start_date=1976-07-18&end_date=1976-07-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4985&longitude=-73.5840&start_date=1976-07-18&end_date=1976-07-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1976년 7월 18일, 캐나다 몬트리올 올림픽 체조 평행봉 경기에서 나디아 콤머네치가 올림픽 체조 사상 첫 10점 만점을 받았다. 14세 소녀의 완벽한 연기였다.",
-      "weather_context": "ERA5 재분석에서 이날 캐나다 몬트리올 포럼 격자는 이슬비(WMO 51)에 최저 14.9°C·최고 22.5°C(일평균 18.4°C)였고, 강수량 1.1mm, 최대 풍속 22.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 캐나다 몬트리올 포럼 격자는 낮 12~15시 평균 구름 많음(WMO 2), 20.9°C(이날 최저 14.9°C·최고 22.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 22.8km/h였습니다.",
       "significance": "체조 사상 첫 10점 만점으로, 이후 체조 심사와 경기 관람의 기준을 바꾼 상징적 순간이 됐다.",
       "sources": [
         {
@@ -257,7 +257,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "nadia-comaneci",
       "gymnastics",
@@ -272,7 +272,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1976년 7월 18일, 1.1mm의 가랑비가 내리는 몬트리올 올림픽 무대에서 첫 10.0점이 나왔다.",
+    "whyThisDaySky": "1976년 7월 18일, 구름 많은 몬트리올 올림픽 무대에서 첫 10.0점이 나왔다.",
     "time_of_day": null,
     "local_time_label": null
   }

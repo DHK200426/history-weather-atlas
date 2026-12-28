@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 21.6,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 27.4,
       "temp_min_c": 14.2,
       "temp_max_c": 28.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.4,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5600&longitude=-90.7700&start_date=2015-09-14&end_date=2015-09-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.5600&longitude=-90.7700&start_date=2015-09-14&end_date=2015-09-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2015년 9월 14일, 미국 워싱턴주와 루이지애나주의 LIGO 관측소가 거의 동시에 미세한 시공간의 떨림을 포착했다. 36태양질량과 29태양질량의 블랙홀이 합쳐지며 보낸 중력파였다. 이 관측은 2016년 2월 발표되어 일반상대성이론의 예측을 직접 확인했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 루이지애나주 리빙스턴 LIGO 격자는 흐림(WMO 3)에 최저 14.2°C·최고 28.5°C(일평균 21.6°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 2015년 9월 14일, 흐린 하늘 아래의 관측소가 13억 광년 너머의 시공간 물결을 받아냈다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 루이지애나주 리빙스턴 LIGO 격자는 낮 12~15시 평균 맑음(WMO 0)에 27.4°C였고(이날 최저 14.2°C·최고 28.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.4km/h였습니다. 2015년 9월 14일, 맑은 하늘 아래의 관측소가 13억 광년 너머의 시공간 물결을 받아냈다.",
       "significance": "중력파의 첫 직접 검출로, 우주를 관측하는 새로운 창이 열렸다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "usa",
       "2015",
@@ -103,7 +103,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1867_TMIN_2m.nc?var=tmin&latitude=53.5511&longitude=9.9937&time_start=1867-09-14T00:00:00Z&time_end=1867-09-14T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1867년 9월 14일, 독일 함부르크에서 '자본론 1권 출간'의 장면이 펼쳐졌습니다. 마르크스가 자본주의 체계를 분석한 책을 내놓아 사회주의 운동의 이론적 토대가 됐다.",
+      "summary": "1867년 9월 14일, 독일 함부르크에서 '자본론 1권 출간'의 순간이 기록됐습니다. 마르크스가 자본주의 체계를 분석한 책을 내놓아 사회주의 운동의 이론적 토대가 됐다.",
       "weather_context": "20CRv3 재분석에서 이날 독일 함부르크 격자는 최저 12.9°C·최고 17.7°C, 강수량 4.1mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "마르크스가 자본주의 체계를 분석한 책을 내놓아 사회주의 운동의 이론적 토대가 됐다.",
       "sources": [
@@ -128,6 +128,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1867년 9월 14일, 독일 함부르크의 하늘은 20CRv3 재분석 최저 12.9°C·최고 17.7°C의 비 내리는 날씨였다. 그 하늘 아래 '자본론 1권 출간'의 장면이 남았다."
+    "whyThisDaySky": "1867년 9월 14일, 독일 함부르크의 하늘은 20CRv3 재분석 기준 비였고, 최저 12.9°C·최고 17.7°C를 기록했다. 그날 '자본론 1권 출간'의 순간도 그 하늘 아래 있었다."
   }
 ]

@@ -99,7 +99,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "안데스의 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -165,22 +165,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 26.0,
+      "wmo_code": 61,
+      "temp_c": 27.9,
       "temp_min_c": 24.7,
       "temp_max_c": 28.2,
-      "precip_mm": 15.9,
+      "precip_mm": 1.82,
       "wind_kmh_max": 11.2,
       "station_distance_km": 4.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7800&longitude=96.1600&start_date=2007-09-18&end_date=2007-09-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=16.7800&longitude=96.1600&start_date=2007-09-18&end_date=2007-09-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2007년 9월 18일, 미얀마 양곤에서 승려들이 연료 가격 인상에 항의하는 시위에 합류했다. 승려들이 입은 샤프란 색 가사의 이름을 따 이 시위는 '샤프란 혁명'으로 불렸다. 시위는 수십만 명으로 늘었지만 같은 달 말 군부의 진압으로 멈췄다.",
-      "weather_context": "ERA5 재분석에서 이날 미얀마 양곤 격자는 비(WMO 63)에 최저 24.7°C·최고 28.2°C(일평균 26.0°C)였고, 강수량 15.9mm, 최대 풍속 11.2km/h였습니다. 2007년 9월 18일, 비 내리는 양곤의 거리로 샤프란 가사를 입은 승려들이 행진했다.",
+      "weather_context": "이날 미얀마 양곤 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 비(WMO 61), 27.9°C(이날 최저 24.7°C·최고 28.2°C), 시간당 평균 강수량 1.82mm, 최대 풍속 11.2km/h였습니다. 2007년 9월 18일, 비 내리는 양곤의 거리로 샤프란 가사를 입은 승려들이 행진했다.",
       "significance": "미얀마 군부 독재에 맞선 평화적 시위로, 국제사회의 미얀마 민주화 논의를 촉발했다.",
       "sources": [
         {
@@ -239,8 +239,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 19.4,
       "temp_min_c": 16.6,
@@ -255,8 +255,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1899_TMIN_2m.nc?var=tmin&latitude=37.5130&longitude=126.9430&time_start=1899-09-18T00:00:00Z&time_end=1899-09-18T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1899년 9월 18일, 조선 노량진역~제물포역에서 '경인선 개통'의 장면이 펼쳐졌습니다. 제물포–노량진 구간이 열려 한반도 최초의 철도 운행이 시작됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 조선 노량진역~제물포역 격자는 최저 16.6°C·최고 22.2°C, 강수량 0.6mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1899년 9월 18일, 조선 노량진역~제물포역에서 '경인선 개통'의 장면이 그날의 하늘 아래 남았습니다. 제물포–노량진 구간이 열려 한반도 최초의 철도 운행이 시작됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 노량진역~제물포역 격자는 최저 16.6°C·최고 22.2°C, 강수량 0.6mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "제물포–노량진 구간이 열려 한반도 최초의 철도 운행이 시작됐다.",
       "sources": [
         {
@@ -280,7 +280,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1899년 9월 18일, 조선 노량진역~제물포역의 하늘은 20CRv3 재분석 최저 16.6°C·최고 22.2°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '경인선 개통'의 장면이 남았다."
+    "whyThisDaySky": "1899년 9월 18일, 조선 노량진역~제물포역의 하늘은 20CRv3 재분석 최저 16.6°C·최고 22.2°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '경인선 개통'의 순간이 기록됐다."
   },
   {
     "id": "world-mukden-incident-1931",
@@ -346,6 +346,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1931년 9월 18일, 중국 선양 류탸오후의 하늘은 20CRv3 재분석 최저 6.9°C·최고 21.0°C의 비 내리는 날씨였다. 그 하늘 아래 '만주사변'의 장면이 남았다."
+    "whyThisDaySky": "1931년 9월 18일, 중국 선양 류탸오후의 하늘은 20CRv3 재분석 최저 6.9°C·최고 21.0°C의 비 날씨였다. '만주사변'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

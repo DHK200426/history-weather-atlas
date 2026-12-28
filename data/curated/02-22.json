@@ -86,24 +86,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 8.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 8.7,
       "temp_min_c": 7.9,
       "temp_max_c": 9.0,
-      "precip_mm": 0.2,
+      "precip_mm": 0.03,
       "wind_kmh_max": 36.5,
       "station_distance_km": 2.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.8619&longitude=-3.1590&start_date=1997-02-22&end_date=1997-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.8619&longitude=-3.1590&start_date=1997-02-22&end_date=1997-02-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1997년 2월 22일, 에든버러 근교 로슬린 연구소는 1996년 7월 성체 양의 체세포를 이용해 복제한 양 '돌리'의 존재를 발표했다. 포유류 성체 세포로 새 개체를 만들 수 있다는 사실이 처음 확인되면서 생명과학과 윤리 논쟁이 함께 촉발됐다.",
-      "weather_context": "ERA5 재분석에서 이날 로슬린 격자는 이슬비(WMO 51), 최저 7.9°C·최고 9.0°C(평균 8.5°C), 강수량 0.2mm, 최대 풍속 36.5km/h로 나타났습니다. 바람이 센 스코틀랜드의 겨울 날, 연구소가 발표문을 냈습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 로슬린 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 8.7°C(이날 최저 7.9°C·최고 9.0°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 36.5km/h였습니다. 바람이 센 스코틀랜드의 겨울 날, 연구소가 발표문을 냈습니다.",
       "significance": "성체 포유류 복제의 첫 성공으로, 줄기세포 연구와 생명윤리 논의의 출발점이 됐다.",
       "sources": [
         {
@@ -112,7 +112,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "dolly",
       "cloning",
@@ -153,22 +153,22 @@
       "measurement": "reanalysis",
       "condition_code": "snow",
       "label": "눈",
-      "wmo_code": 75,
-      "temp_c": -8.8,
+      "wmo_code": 73,
+      "temp_c": -4.7,
       "temp_min_c": -16.5,
       "temp_max_c": -2.1,
-      "precip_mm": 9.7,
+      "precip_mm": 0.3,
       "wind_kmh_max": 17.3,
       "station_distance_km": 6.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.2833&longitude=-73.9833&start_date=1980-02-22&end_date=1980-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.2833&longitude=-73.9833&start_date=1980-02-22&end_date=1980-02-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1980년 2월 22일, 미국 뉴욕 레이크플래시드 올림픽 센터에서 '레이크 플래시드의 기적'의 장면이 펼쳐졌습니다. 미국 대학 아이스하키팀이 소련을 꺾어 냉전 시대 스포츠의 상징이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 레이크플래시드 올림픽 센터 격자는 눈(WMO 75)에 최저 -16.5°C·최고 -2.1°C(일평균 -8.8°C)였고, 강수량 9.7mm, 최대 풍속 17.3km/h였습니다.",
+      "summary": "1980년 2월 22일, 미국 뉴욕 레이크플래시드 올림픽 센터에서 '레이크 플래시드의 기적'의 한 장면이 펼쳐졌습니다. 미국 대학 아이스하키팀이 소련을 꺾어 냉전 시대 스포츠의 상징이 됐다.",
+      "weather_context": "이날 미국 뉴욕 레이크플래시드 올림픽 센터 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 눈(WMO 73), -4.7°C(이날 최저 -16.5°C·최고 -2.1°C), 시간당 평균 강수량 0.3mm, 최대 풍속 17.3km/h였습니다.",
       "significance": "미국 대학 아이스하키팀이 소련을 꺾어 냉전 시대 스포츠의 상징이 됐다.",
       "sources": [
         {
@@ -193,7 +193,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1980년 2월 22일, 미국 뉴욕 레이크플래시드 올림픽 센터의 하늘은 ERA5 재분석 최저 -16.5°C·최고 -2.1°C의 눈 날씨였다. 그 하늘 아래 '레이크 플래시드의 기적'의 장면이 남았다."
+    "whyThisDaySky": "1980년 2월 22일, 미국 뉴욕 레이크플래시드 올림픽 센터의 하늘은 ERA5 재분석 최저 -16.5°C·최고 -2.1°C의 눈 날씨였다. 그 하늘 아래 '레이크 플래시드의 기적'의 순간이 기록됐다."
   },
   {
     "id": "kr-exhuma-film-2024",
@@ -218,24 +218,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 73,
-      "temp_c": -0.4,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 0.8,
       "temp_min_c": -1.8,
       "temp_max_c": 1.2,
-      "precip_mm": 5.7,
+      "precip_mm": 0.03,
       "wind_kmh_max": 20.4,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2024-02-22&end_date=2024-02-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2024-02-22&end_date=2024-02-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2024년 2월 22일, 장재현 감독의 《파묘》가 개봉했다. 오컬트 소재로 2024년 최고 흥행 화제작이 된 영화였다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 눈(WMO 73)에 최저 -1.8°C·최고 1.2°C(일평균 -0.4°C)였고, 강수량 5.7mm, 최대 풍속 20.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 흐림(WMO 3), 0.8°C(이날 최저 -1.8°C·최고 1.2°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 20.4km/h였습니다.",
       "significance": "《파묘》는 2024년 한국 영화 흥행을 이끌며 K-오컬트 장르의 가능성을 보여줬다.",
       "sources": [
         {
@@ -244,7 +244,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "cloud-cold",
     "tags": [
       "film",
       "exhuma",
@@ -259,7 +259,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2024년 2월 22일, 눈이 흩날리던 서울의 하늘 아래 장재현 감독의 《파묘》가 개봉하며 2024년 최고 흥행 화제작이 됐다.",
+    "whyThisDaySky": "2024년 2월 22일, 흐린 서울의 하늘 아래 장재현 감독의 《파묘》가 개봉하며 2024년 최고 흥행 화제작이 됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

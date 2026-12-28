@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 24.9,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 25.6,
       "temp_min_c": 23.6,
       "temp_max_c": 25.8,
-      "precip_mm": 4.7,
+      "precip_mm": 0.0,
       "wind_kmh_max": 19.2,
       "station_distance_km": 3.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 21시(분 38) 기준(격자 중심 거리 3.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.1030&longitude=105.4230&start_date=2018-12-22&end_date=2018-12-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.1030&longitude=105.4230&start_date=2018-12-22&end_date=2018-12-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2018년 12월 22일 밤 9시 38분(현지 시간), 아낙 크라카타우 화산의 남서쪽 사면이 붕괴하며 생긴 해일이 자와섬 서부와 수마트라섬 남부 순다 해협 연안을 덮쳤다. 전날 화산은 2분 넘게 분화해 높은 화산재 구름을 냈다. 야간에 경보 없이 덮친 해일로 426명이 숨지고 14,059명이 다쳤으며, 2,752채의 집과 510척의 배가 피해를 입었다.",
-      "weather_context": "ERA5 재분석에서 이날 인도네시아 순다 해협 격자는 이슬비(WMO 53)에 최저 23.6°C·최고 25.8°C(일평균 24.9°C)였고, 강수량 4.7mm, 최대 풍속 19.2km/h였습니다. 2018년 12월 22일 밤, 아낙 크라카타우의 붕괴가 순다 해협의 검은 바다를 뒤집어 해일이 연안 마을을 덮쳤다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 인도네시아 순다 해협 격자는 사건 현지 시각 21시 38분 기준 흐림(WMO 3), 25.6°C(이날 최저 23.6°C·최고 25.8°C)였고, 시간당 강수량 0.0mm, 최대 풍속 19.2km/h였습니다. 2018년 12월 22일 밤, 아낙 크라카타우의 붕괴가 순다 해협의 검은 바다를 뒤집어 해일이 연안 마을을 덮쳤다.",
       "significance": "화산 활동이 직접 해일을 일으켜 큰 인명 피해를 낸 사례로, 인도네시아의 해일 경보 체계를 다시 묻는 계기가 됐다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "tsunami",
       "krakatoa",
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 10.5,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 10.9,
       "temp_min_c": 9.9,
       "temp_max_c": 11.5,
-      "precip_mm": 8.3,
+      "precip_mm": 0.35,
       "wind_kmh_max": 21.7,
       "station_distance_km": 4.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5163&longitude=13.3777&start_date=1989-12-22&end_date=1989-12-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5163&longitude=13.3777&start_date=1989-12-22&end_date=1989-12-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 12월 22일, 1961년 베를린 장벽 설치 이후 28년 동안 닫혀 있던 브란덴부르크 문의 국경 통행이 재개됐다. 헬무트 콜 서독 총리가 걸어서 문을 통과했고 한스 모드로 동독 총리가 그를 맞았다. 11월 9일 장벽 붕괴 이후 두 독일의 통일 논의가 본격화되는 상징적 장면이었다.",
-      "weather_context": "ERA5 재분석에서 이날 동독 베를린 브란덴부르크 문 격자는 비(WMO 61)에 최저 9.9°C·최고 11.5°C(일평균 10.5°C)였고, 강수량 8.3mm, 최대 풍속 21.7km/h였습니다. 1989년 12월 22일, 28년 만에 열린 브란덴부르크 문 앞에 모인 사람들이 겨울 하늘 아래 통일을 맞이했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 동독 베를린 브란덴부르크 문 격자는 낮 12~15시 평균 이슬비(WMO 53)에 10.9°C였고(이날 최저 9.9°C·최고 11.5°C), 시간당 평균 강수량 0.35mm, 최대 풍속 21.7km/h였습니다. 1989년 12월 22일, 28년 만에 열린 브란덴부르크 문 앞에 모인 사람들이 겨울 하늘 아래 통일을 맞이했다.",
       "significance": "냉전 분단의 상징이었던 브란덴부르크 문이 열리며 독일 통일과 동유럽 냉전 종식의 상징이 됐다.",
       "sources": [
         {
@@ -126,7 +126,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "berlin-wall",
       "1989",

@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 20.9,
+      "wmo_code": 61,
+      "temp_c": 20.0,
       "temp_min_c": 19.4,
       "temp_max_c": 23.0,
-      "precip_mm": 17.9,
+      "precip_mm": 2.4,
       "wind_kmh_max": 22.3,
       "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 00시(분 00) 기준(격자 중심 거리 3.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8800&longitude=128.6220&start_date=1953-06-18&end_date=1953-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.8800&longitude=128.6220&start_date=1953-06-18&end_date=1953-06-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1953년 6월 18일, 휴전 협상이 진행되던 가운데 이승만 대통령은 원용덕 헌병총사령관에게 송환을 거부하는 반공포로를 풀어주도록 지시했다. 자정을 전후해 부산·마산·대구·거제 등 수용소에서 2만 7천여 명이 석방됐고, 탈출 과정에서 61명이 희생됐다. 이 사건으로 휴전 협상은 다시 흔들렸고, 이승만은 미국에 한미상호방위조약을 약속받았다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 경상남도 거제도 격자는 비(WMO 63)에 최저 19.4°C·최고 23.0°C(일평균 20.9°C)였고, 강수량 17.9mm, 최대 풍속 22.3km/h였습니다. 1953년 6월 18일 자정을 전후해 거제도 수용소의 문이 열리고 포로들이 밤길로 나섰다.",
+      "weather_context": "이날 대한민국 경상남도 거제도 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 0시 기준 비(WMO 61), 20.0°C(이날 최저 19.4°C·최고 23.0°C), 시간당 강수량 2.4mm, 최대 풍속 22.3km/h였습니다. 1953년 6월 18일 자정을 전후해 거제도 수용소의 문이 열리고 포로들이 밤길로 나섰다.",
       "significance": "휴전 협상을 흔들어 한미상호방위조약을 이끌어낸 사건으로, 전쟁 직후 한미 동맹의 출발점이 됐다.",
       "sources": [
         {
@@ -101,7 +101,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "rain",
-      "label": "비 · 질척한 땅",
+      "label": "비",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -165,24 +165,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 25.4,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 26.7,
       "temp_min_c": 23.7,
       "temp_max_c": 27.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.6,
       "station_distance_km": 7.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1983-06-18&end_date=1983-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=1983-06-18&end_date=1983-06-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1983년 6월 18일, 우주왕복선 챌린저호가 STS-7 임무로 발사돼 샐리 라이드가 미국 여성 최초로 우주에 올랐다. 그녀는 32세로 당시 미국 최연소 우주비행사였고, 로봇 팔을 조작해 위성을 배치했다. 임무는 닷새간 이어졌고, 1995년에는 우주왕복선 임무를 지휘하는 첫 여성이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 23.7°C·최고 27.1°C(일평균 25.4°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다. 1983년 6월 18일, 챌린저호가 플로리다의 아침 하늘을 가르며 샐리 라이드를 궤도로 올렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 낮 12~15시 평균 구름 조금(WMO 2)에 26.7°C(이날 최저 23.7°C·최고 27.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 15.6km/h였습니다. 1983년 6월 18일, 챌린저호가 플로리다의 아침 하늘을 가르며 샐리 라이드를 궤도로 올렸다.",
       "significance": "미국 여성 최초의 우주비행으로, 이후 여성 우주비행사의 길을 넓혔다.",
       "sources": [
         {
@@ -241,24 +241,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 27.7,
       "temp_min_c": 17.4,
       "temp_max_c": 28.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.4,
       "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3650&longitude=127.3250&start_date=2002-06-18&end_date=2002-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.3650&longitude=127.3250&start_date=2002-06-18&end_date=2002-06-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2002년 6월 18일, 대전월드컵경기장에서 열린 16강전에서 연장 전반 117분 안정환의 헤딩 골든골로 한국이 이탈리아를 2-1로 꺾었다. 한국은 사상 처음 월드컵 8강에 올랐다.",
-      "weather_context": "ERA5 재분석에서 이날 대전월드컵경기장 격자는 흐림(WMO 3)에 최저 17.4°C·최고 28.7°C(일평균 22.5°C)였고, 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대전월드컵경기장 격자는 낮 12~15시 평균 구름 조금(WMO 0)에 27.7°C(이날 최저 17.4°C·최고 28.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
       "significance": "월드컵 우승국 이탈리아를 꺾고 처음 8강에 오르며, 한국 축구의 가능성을 세계에 각인시켰다.",
       "sources": [
         {
@@ -312,21 +312,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 18.5,
+      "temp_c": 22.5,
       "temp_min_c": 10.8,
       "temp_max_c": 23.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.4,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3397&longitude=12.3731&start_date=2006-06-18&end_date=2006-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.3397&longitude=12.3731&start_date=2006-06-18&end_date=2006-06-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2006년 6월 18일, 라이프치히에서 열린 2006 독일 월드컵 조별리그 프랑스전에서 한국이 1-1 무승부를 거뒀다. 박지성이 후반 동점골을 터뜨리며 라이프치히의 늦은 저녁을 달궜다.",
-      "weather_context": "ERA5 재분석에서 이날 독일 라이프치히 격자는 흐림(WMO 3)에 최저 10.8°C·최고 23.9°C(일평균 18.5°C)였고, 강수량 0.0mm, 최대 풍속 9.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 독일 라이프치히 격자는 낮 12~15시 평균 흐림(WMO 3)에 22.5°C였고(이날 최저 10.8°C·최고 23.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.4km/h였습니다.",
       "significance": "2006 월드컵 조별리그에서 한국이 프랑스를 상대로 승점을 따낸 경기였다.",
       "sources": [
         {
@@ -377,24 +377,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 27.1,
       "temp_min_c": 17.5,
       "temp_max_c": 27.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.2,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5440&longitude=127.0380&start_date=2005-06-18&end_date=2005-06-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5440&longitude=127.0380&start_date=2005-06-18&end_date=2005-06-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2005년 6월 18일, 서울 성동구 뚝섬의 옛 경마장·골프장 자리에 서울숲이 개원했다. 115만㎡ 규모의 도심 공원이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울숲 격자는 흐림(WMO 3)에 최저 17.5°C·최고 27.4°C(일평균 22.0°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다.",
+      "weather_context": "이날 대한민국 서울숲 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 2), 27.1°C(이날 최저 17.5°C·최고 27.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.2km/h였습니다.",
       "significance": "서울숲은 뚝섬 일대를 시민의 휴식처로 바꾸며 도심 공원의 새 기준을 세웠다.",
       "sources": [
         {
@@ -418,7 +418,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2005년 6월 18일, 흐린 서울의 하늘 아래 옛 경마장·골프장 자리에 115만㎡ 공원 서울숲이 문을 열었다.",
+    "whyThisDaySky": "2005년 6월 18일, 구름 많은 서울의 하늘 아래 옛 경마장·골프장 자리에 115만㎡ 공원 서울숲이 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   }

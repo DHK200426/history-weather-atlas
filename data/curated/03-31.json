@@ -101,21 +101,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 7.3,
+      "temp_c": 11.7,
       "temp_min_c": 1.2,
       "temp_max_c": 13.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 38.4,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1966-03-31&end_date=1966-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1966-03-31&end_date=1966-03-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1966년 3월 31일, 소련의 루나 10호가 바이코누르에서 발사돼 4월 3일 달 궤도에 진입했다. 달의 인공위성이 된 첫 우주선으로, 20일간 달 궤도를 돌며 라디오로 '인터내셔널'을 보내왔다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 흐림(WMO 3)에 최저 1.2°C·최고 13.1°C(일평균 7.3°C)였고, 강수량 0.0mm, 최대 풍속 38.4km/h였습니다. 1966년 3월 31일, 루나 10호가 바이코누르의 봄 하늘을 올라 달의 첫 인공위성이 됐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 카자흐스탄 바이코누르 우주기지 격자는 낮 12~15시 평균 흐림(WMO 3), 11.7°C(이날 최저 1.2°C·최고 13.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 38.4km/h였습니다. 1966년 3월 31일, 루나 10호가 바이코누르의 봄 하늘을 올라 달의 첫 인공위성이 됐다.",
       "significance": "최초로 달 궤도에 진입한 인공위성으로, 이후 달 탐사와 궤도 비행 기술의 토대가 됐다.",
       "sources": [
         {
@@ -174,24 +174,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 11.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 14.8,
       "temp_min_c": 7.8,
       "temp_max_c": 15.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 26.7,
       "station_distance_km": 1.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1999-03-31&end_date=1999-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1999-03-31&end_date=1999-03-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1999년 3월 31일, 미국 캘리포니아 로스앤젤레스에서 '매트릭스 개봉'의 장면이 펼쳐졌습니다. 워쇼스키 자매의 SF 영화가 개봉해 가상현실과 사이버 문화의 상징이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 로스앤젤레스 격자는 흐림(WMO 3)에 최저 7.8°C·최고 15.0°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 26.7km/h였습니다.",
+      "summary": "1999년 3월 31일, 미국 캘리포니아 로스앤젤레스에서 '매트릭스 개봉'의 한 장면이 펼쳐졌습니다. 워쇼스키 자매의 SF 영화가 개봉해 가상현실과 사이버 문화의 상징이 됐다.",
+      "weather_context": "이날 미국 캘리포니아 로스앤젤레스 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 2), 14.8°C(이날 최저 7.8°C·최고 15.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 26.7km/h였습니다.",
       "significance": "워쇼스키 자매의 SF 영화가 개봉해 가상현실과 사이버 문화의 상징이 됐다.",
       "sources": [
         {
@@ -215,7 +215,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1999년 3월 31일, 미국 캘리포니아 로스앤젤레스의 하늘은 ERA5 재분석 최저 7.8°C·최고 15.0°C의 흐림 날씨였다. 그 하늘 아래 '매트릭스 개봉'의 장면이 남았다."
+    "whyThisDaySky": "1999년 3월 31일, 미국 캘리포니아 로스앤젤레스의 하늘은 ERA5 재분석 기준 구름 많음이었고, 최저 7.8°C·최고 15.0°C를 기록했다. 그 하늘 아래 '매트릭스 개봉'의 순간이 기록됐다."
   },
   {
     "id": "kr-chingu-film-2001",
@@ -240,24 +240,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 3.6,
+      "temp_c": 9.6,
       "temp_min_c": -1.8,
       "temp_max_c": 10.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 24.5,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2001-03-31&end_date=2001-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2001-03-31&end_date=2001-03-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2001년 3월 31일, 곽경택 감독의 《친구》가 개봉했다. 800만 관객을 동원한 조폭 영화의 원조로 2001년 한국 영화 흥행 판도를 바꿨다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -1.8°C·최고 10.0°C(일평균 3.6°C)였고, 강수량 0.0mm, 최대 풍속 24.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 많음(WMO 3), 9.6°C(이날 최저 -1.8°C·최고 10.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 24.5km/h였습니다.",
       "significance": "《친구》는 한국 조폭 영화의 대표작이자 2000년대 한국 영화 흥행 신화의 시작이었다.",
       "sources": [
         {
@@ -281,7 +281,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2001년 3월 31일, 흐린 서울의 하늘 아래 곽경택 감독의 《친구》가 개봉하며 2001년 흥행 판을 바꿨다.",
+    "whyThisDaySky": "2001년 3월 31일, 구름 많은 서울의 하늘 아래 곽경택 감독의 《친구》가 개봉하며 2001년 흥행 판을 바꿨다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -308,24 +308,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 11.4,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.4,
       "temp_min_c": 7.8,
       "temp_max_c": 14.7,
-      "precip_mm": 15.1,
+      "precip_mm": 0.28,
       "wind_kmh_max": 19.5,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=1998-03-31&end_date=1998-03-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=1998-03-31&end_date=1998-03-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1998년 3월 31일, 블리자드가 《스타크래프트》를 출시했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 어바인 격자는 비(WMO 63)에 최저 7.8°C·최고 14.7°C(일평균 11.4°C)였고, 강수량 15.1mm, 최대 풍속 19.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 캘리포니아주 어바인 격자는 낮 12~15시 평균 이슬비(WMO 51), 14.4°C(이날 최저 7.8°C·최고 14.7°C)였고, 시간당 평균 강수량 0.28mm, 최대 풍속 19.5km/h였습니다.",
       "significance": "《스타크래프트》는 한국에서 PC방과 e스포츠 문화를 탄생시킨 게임이 됐다.",
       "sources": [
         {
@@ -334,7 +334,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "video-games",
       "starcraft",
@@ -349,7 +349,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1998년 3월 31일, 15.1mm 비가 내리던 어바인의 하늘 아래 블리자드가 《스타크래프트》를 출시하며 한국 PC방 문화의 시작을 알렸다.",
+    "whyThisDaySky": "1998년 3월 31일, 0.28mm의 이슬비가 내리던 어바인의 하늘 아래 블리자드가 《스타크래프트》를 출시하며 한국 PC방 문화의 시작을 알렸다.",
     "time_of_day": null,
     "local_time_label": null
   }

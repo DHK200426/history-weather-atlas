@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 8.2,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.6,
       "temp_min_c": 6.4,
       "temp_max_c": 10.0,
-      "precip_mm": 1.5,
+      "precip_mm": 0.0,
       "wind_kmh_max": 19.2,
       "station_distance_km": 0.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 0.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9200&longitude=139.0400&start_date=1959-12-14&end_date=1959-12-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9200&longitude=139.0400&start_date=1959-12-14&end_date=1959-12-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1959년 12월 14일, 일본 니가타항에서 재일 조선인 북송사업의 첫 귀환선이 출항했다. 북송사업은 1959년 일본·북한 적십자 협정을 거쳐 시작돼 1984년까지 이어졌으며, 모두 93,340명이 북으로 갔다. 그 가운데 6,839명은 일본인 아내와 그 자녀들이었다. 북으로 간 이들 상당수는 경상도·전라도·제주도 등 한반도 남부 출신이었다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 니가타현 니가타항 격자는 이슬비(WMO 51)에 최저 6.4°C·최고 10.0°C(일평균 8.2°C)였고, 강수량 1.5mm, 최대 풍속 19.2km/h였습니다. 1959년 12월 14일, 겨울 동해를 마주한 니가타항의 하늘 아래로 첫 북송선이 떠났다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 일본 니가타현 니가타항 격자는 낮 12~15시 평균 흐림(WMO 3)에 9.6°C(이날 최저 6.4°C·최고 10.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 19.2km/h였습니다. 1959년 12월 14일, 겨울 동해를 마주한 니가타항의 하늘 아래로 첫 북송선이 떠났다.",
       "significance": "재일 조선인과 일본 사회에 깊은 상처를 남긴 냉전기 인구 이동으로, 오늘날까지 기억과 재조명이 이어지고 있다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "korean-diaspora",
       "japan",
@@ -88,24 +88,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 13.4,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 14.9,
       "temp_min_c": 10.0,
       "temp_max_c": 15.3,
-      "precip_mm": 7.1,
+      "precip_mm": 0.5,
       "wind_kmh_max": 24.0,
       "station_distance_km": 9.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 9.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-38.7800&longitude=-73.4000&start_date=2020-12-14&end_date=2020-12-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-38.7800&longitude=-73.4000&start_date=2020-12-14&end_date=2020-12-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2020년 12월 14일(월요일), 달의 본그림자가 칠레 푸에르토 사아베드라에 상륙해 아라우카니아·로스리오스·바이오바이오주 일부를 지나 아르헨티나와 남대서양으로 이어졌다. 개기일식의 식분은 1.0254였다. 테무코, 비야리카, 푸콘 등 칠레 도시들도 개기일식 경로에 들었다.",
-      "weather_context": "ERA5 재분석에서 이날 칠레 라 아라우카니아주 푸에르토 사아베드라 격자는 비(WMO 61)에 최저 10.0°C·최고 15.3°C(일평균 13.4°C)였고, 강수량 7.1mm, 최대 풍속 24.0km/h였습니다. 2020년 12월 14일, 칠레 남부의 하늘을 지나간 달의 그림자가 한낮을 잠시 어둠으로 바꿨다.",
+      "weather_context": "이날 칠레 라 아라우카니아주 푸에르토 사아베드라 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 14.9°C(이날 최저 10.0°C·최고 15.3°C), 시간당 평균 강수량 0.5mm, 최대 풍속 24.0km/h였습니다. 2020년 12월 14일, 칠레 남부의 하늘을 지나간 달의 그림자가 한낮을 잠시 어둠으로 바꿨다.",
       "significance": "2019년 7월 이후 다시 찾아온 남미 개기일식으로, 칠레와 아르헨티나의 남부 지역이 관측의 중심이 됐다.",
       "sources": [
         {
@@ -114,7 +114,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "solar-eclipse",
       "chile",
@@ -165,8 +165,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "cold",
-      "label": "남극 백야 한파",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": -24.7,
@@ -273,7 +273,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1900년 12월 14일, 독일 베를린의 하늘은 20CRv3 재분석 최저 4.7°C·최고 7.5°C의 비 내리는 날씨였다. 그 하늘 아래 '플랑크 양자가설'의 장면이 남았다."
+    "whyThisDaySky": "1900년 12월 14일, 독일 베를린의 하늘은 20CRv3 재분석 최저 4.7°C·최고 7.5°C의 비 날씨였다. 그 하늘 아래 '플랑크 양자가설'의 장면이 남았다."
   },
   {
     "id": "kr-yoon-impeached-2024",
@@ -298,24 +298,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": -1.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 0.9,
       "temp_min_c": -4.6,
       "temp_max_c": 1.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.1,
       "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=2024-12-14&end_date=2024-12-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=2024-12-14&end_date=2024-12-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2024년 12월 14일, 대한민국 서울 국회의사당에서 '윤석열 대통령 탄핵소추 가결'의 장면이 펼쳐졌습니다. 국회가 윤석열 대통령 탄핵소추안을 가결해 직무가 정지됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 국회의사당 격자는 흐림(WMO 3)에 최저 -4.6°C·최고 1.4°C(일평균 -1.9°C)였고, 강수량 0.0mm, 최대 풍속 12.1km/h였습니다.",
+      "summary": "2024년 12월 14일, 대한민국 서울 국회의사당에서 '윤석열 대통령 탄핵소추 가결'의 한 장면이 펼쳐졌습니다. 국회가 윤석열 대통령 탄핵소추안을 가결해 직무가 정지됐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 국회의사당 격자는 낮 12~15시 평균 맑음(WMO 0), 0.9°C(이날 최저 -4.6°C·최고 1.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 12.1km/h였습니다.",
       "significance": "국회가 윤석열 대통령 탄핵소추안을 가결해 직무가 정지됐다.",
       "sources": [
         {
@@ -324,7 +324,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "clear-cold",
     "tags": [
       "kr",
       "overcast",
@@ -339,6 +339,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2024년 12월 14일, 대한민국 서울 국회의사당의 하늘은 ERA5 재분석 최저 -4.6°C·최고 1.4°C의 흐림 날씨였다. 그 하늘 아래 '윤석열 대통령 탄핵소추 가결'의 장면이 남았다."
+    "whyThisDaySky": "2024년 12월 14일, 대한민국 서울 국회의사당의 하늘은 ERA5 재분석 최저 -4.6°C·최고 1.4°C의 맑음 날씨였다. '윤석열 대통령 탄핵소추 가결'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

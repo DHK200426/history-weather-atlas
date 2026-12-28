@@ -25,21 +25,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 5.3,
+      "temp_c": 8.4,
       "temp_min_c": -0.4,
       "temp_max_c": 9.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 19.1,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7530&longitude=37.6200&start_date=1987-05-28&end_date=1987-05-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7530&longitude=37.6200&start_date=1987-05-28&end_date=1987-05-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1987년 5월 28일, 서독의 19세 아마추어 조종사 마티아스 루스트가 헬싱키에서 경비행기를 몰고 소련 영공을 가로질러 모스크바에 도착해 크렘린 옆 볼쇼이 모스크바레츠키 다리에 착륙했다. 소련 방공망이 내내 그를 추적했지만 요격 명령은 없었다. 루스트는 4년형을 선고받고 1년여 만에 석방됐다.",
-      "weather_context": "ERA5 재분석에서 이날 소비에트 연방 모스크바 격자는 흐림(WMO 3)에 최저 -0.4°C·최고 9.1°C(일평균 5.3°C)였고, 강수량 0.0mm, 최대 풍속 19.1km/h였습니다. 1987년 5월 28일, 모스크바의 봄 하늘을 낯선 서독 경비행기가 가로지르며 붉은광장 옆에 내려앉았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 소비에트 연방 모스크바 격자는 낮 12~15시 평균 흐림(WMO 3)에 8.4°C였고(이날 최저 -0.4°C·최고 9.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 19.1km/h였습니다. 1987년 5월 28일, 모스크바의 봄 하늘을 낯선 서독 경비행기가 가로지르며 붉은광장 옆에 내려앉았다.",
       "significance": "소련 방공망의 허점을 드러낸 사건으로, 고르바초프의 군 지도부 개편을 불러왔다.",
       "sources": [
         {
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.1,
       "temp_min_c": 11.1,
@@ -115,7 +115,7 @@
     },
     "editorial": {
       "summary": "1932년 5월 28일 오후 1시 30분, 네덜란드가 32km 길이의 아프슬라위트다이크 마지막 물길 블리터를 막아 줄더제 만을 바다에서 떼어냈다. 조수와 파도의 힘을 계산해 썰물 때를 골라 막은 이 제방으로 소금물 만은 민물 호수 에이설호로 변했고, 1953년 북해 대홍수 이후 높이가 더해졌다.",
-      "weather_context": "20CRv3 재분석에서 이날 네덜란드 아프슬라위트다이크 격자는 최저 11.1°C·최고 13.0°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1932년 5월 28일 썰물 때, 마지막 물길이 막히며 줄더제의 하늘이 민물 호수의 하늘로 바뀌었다.",
+      "weather_context": "20CRv3 재분석에서 이날 네덜란드 아프슬라위트다이크 격자는 최저 11.1°C·최고 13.0°C, 강수량 0.6mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1932년 5월 28일 썰물 때, 마지막 물길이 막히며 줄더제의 하늘이 민물 호수의 하늘로 바뀌었다.",
       "significance": "네덜란드의 대홍수 방어와 국토 개발을 이끈 대공사로, 에이설호의 탄생을 알렸다.",
       "sources": [
         {
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 25.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 28.2,
       "temp_min_c": 20.4,
       "temp_max_c": 29.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.2,
       "station_distance_km": 7.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.5528&longitude=7.0174&start_date=2022-05-28&end_date=2022-05-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.5528&longitude=7.0174&start_date=2022-05-28&end_date=2022-05-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2022년 5월 28일, 제75회 칸 영화제에서 박찬욱 감독이 《헤어질 결심》으로 감독상을 수상했다. 박찬욱 감독의 첫 칸 감독상이었다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 칸 격자는 흐림(WMO 3)에 최저 20.4°C·최고 29.0°C(일평균 25.1°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다.",
+      "weather_context": "이날 프랑스 칸 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 0), 28.2°C(이날 최저 20.4°C·최고 29.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.2km/h였습니다.",
       "significance": "박찬욱 감독이 2004년 그랑프리 이후 다시 칸의 주요 상을 받으며 세계적 감독의 위상을 이어갔다.",
       "sources": [
         {

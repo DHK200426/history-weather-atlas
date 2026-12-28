@@ -25,21 +25,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 16.1,
+      "temp_c": 14.1,
       "temp_min_c": 12.7,
       "temp_max_c": 20.2,
-      "precip_mm": 1.7,
+      "precip_mm": 0.1,
       "wind_kmh_max": 18.0,
       "station_distance_km": 4.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 08시(분 45) 기준(격자 중심 거리 4.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-05-29&end_date=1960-05-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5586&longitude=126.7906&start_date=1960-05-29&end_date=1960-05-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1960년 5월 29일 오전 8시 45분, 4·19 혁명으로 물러난 이승만 전 대통령과 프란체스카 여사가 김포공항에서 전세기를 타고 하와이로 떠났다. 배웅한 사람은 허정 과도정부 수반과 외무차관, 경호원 등 몇 사람뿐이었다. 전세기 조종사는 이날 기상과 비행 조건이 아주 좋다고 말했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 김포국제공항 격자는 이슬비(WMO 51)에 최저 12.7°C·최고 20.2°C(일평균 16.1°C)였고, 강수량 1.7mm, 최대 풍속 18.0km/h였습니다. 1960년 5월 29일 아침, 김포공항의 하늘은 비행하기 좋은 날이었고, 이승만은 조용히 전세기를 타고 떠났다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 김포국제공항 격자는 사건 현지 시각 8시 45분 기준 이슬비(WMO 51)에 14.1°C였고(이날 최저 12.7°C·최고 20.2°C), 시간당 강수량 0.1mm, 최대 풍속 18.0km/h였습니다. 1960년 5월 29일 아침, 김포공항의 하늘은 비행하기 좋은 날이었고, 이승만은 조용히 전세기를 타고 떠났다.",
       "significance": "4·19 혁명의 결과로 12년 집권이 끝난 뒤 맞은 출국으로, 제2공화국의 출발을 알렸다.",
       "sources": [
         {
@@ -104,8 +104,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 5.2,
       "temp_min_c": 0.6,
@@ -121,7 +121,7 @@
     },
     "editorial": {
       "summary": "1914년 5월 29일 새벽, 세인트로렌스강 하구에 짙은 안개가 깔린 가운데 캐나다 퍼시픽 여객선 엠프리스 오브 아일랜드호가 석탄 화물선 스토르스타드호와 충돌했다. 배는 14분 만에 가라앉아 탑승자 1,477명 가운데 1,012명이 숨졌다. 캐나다 평화시 해난 사상 최악의 참사였다.",
-      "weather_context": "20CRv3 재분석에서 이날 캐나다 세인트로렌스강 하구 격자는 최저 0.6°C·최고 9.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1914년 5월 29일 새벽, 세인트로렌스강 하구의 짙은 안개가 두 배를 서로 마주 보게 했다.",
+      "weather_context": "20CRv3 재분석 기준 이날 캐나다 세인트로렌스강 하구 격자는 최저 0.6°C·최고 9.9°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1914년 5월 29일 새벽, 세인트로렌스강 하구의 짙은 안개가 두 배를 서로 마주 보게 했다.",
       "significance": "타이타닉호 참사 2년 뒤 또다시 큰 여객선 참사가 나며 해상 안전과 안개 항해 규정이 강화됐다.",
       "sources": [
         {
@@ -181,24 +181,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "고산 한파 · 약한 눈",
-      "wmo_code": 71,
-      "temp_c": -21.7,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -19.6,
       "temp_min_c": -25.4,
       "temp_max_c": -19.0,
-      "precip_mm": 0.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 5.8,
       "station_distance_km": 4.0,
-      "uncertainty": "ERA5 ~25km 격자 재분석 (극고산 지형 특성상 정상 실제 풍속·기온과 편차 가능)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 11시(분 30) 기준(격자 중심 거리 4.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.925&start_date=1953-05-29&end_date=1953-05-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Kathmandu"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1953-05-29&end_date=1953-05-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1953년 5월 29일 오전 11시 30분, 영국 원정대의 에드먼드 힐러리와 셰르파 텐징 노르가이가 사우스 콜 루트를 거쳐 세계 최고봉 에베레스트 정상에 인류 최초로 도달했습니다.",
-      "weather_context": "ERA5 재분석에서 이날 에베레스트 격자는 최저 -25.4°C, 최고 -19.0°C의 극한 저온이었으나 최대 풍속이 5.8km/h로 극도로 잔잔했습니다. 제트기류와 여름 몬순 사이 잠깐 열리는 '등정 기상창'의 전형적 단면입니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 에베레스트 격자는 사건 현지 시각 11시 30분 기준 흐림(WMO 3)에 -19.6°C(이날 최저 -25.4°C·최고 -19.0°C)로 극한 저온이었으나, 최대 풍속이 5.8km/h로 극도로 잔잔했습니다. 제트기류와 여름 몬순 사이 잠깐 열리는 '등정 기상창'의 전형적 단면입니다.",
       "significance": "지구상 가장 높은 지점에 인간의 발자국을 남긴 20세기 탐험사의 금자탑으로 기록됩니다.",
       "sources": [
         {
@@ -207,7 +207,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "cloud-cold",
     "tags": [
       "everest",
       "expedition",
@@ -259,7 +259,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "heavy-rain",
-      "label": "열대 폭우 · 구름",
+      "label": "폭우",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": 26.7,
@@ -324,8 +324,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 19.4,
       "temp_min_c": 13.4,
@@ -340,8 +340,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1913_TMIN_2m.nc?var=tmin&latitude=48.8665&longitude=2.3127&time_start=1913-05-29T00:00:00Z&time_end=1913-05-29T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1913년 5월 29일, 프랑스 파리 테아트르 데 샹젤리제에서 '봄의 제전 초연'의 장면이 펼쳐졌습니다. 스트라빈스키의 발레가 파리에서 초연돼 격렬한 소동과 함께 현대 음악의 분수령이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 테아트르 데 샹젤리제 격자는 최저 13.4°C·최고 25.5°C, 강수량 0.2mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1913년 5월 29일, 프랑스 파리 테아트르 데 샹젤리제에서 '봄의 제전 초연'의 장면이 그날의 하늘 아래 남았습니다. 스트라빈스키의 발레가 파리에서 초연돼 격렬한 소동과 함께 현대 음악의 분수령이 됐다.",
+      "weather_context": "20CRv3 재분석 기준 이날 프랑스 파리 테아트르 데 샹젤리제 격자는 최저 13.4°C·최고 25.5°C, 강수량 0.2mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다.",
       "significance": "스트라빈스키의 발레가 파리에서 초연돼 격렬한 소동과 함께 현대 음악의 분수령이 됐다.",
       "sources": [
         {
@@ -366,6 +366,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1913년 5월 29일, 프랑스 파리 테아트르 데 샹젤리제의 하늘은 20CRv3 재분석 최저 13.4°C·최고 25.5°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '봄의 제전 초연'의 장면이 남았다."
+    "whyThisDaySky": "1913년 5월 29일, 프랑스 파리 테아트르 데 샹젤리제의 하늘은 20CRv3 재분석 최저 13.4°C·최고 25.5°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '봄의 제전 초연'의 장면이 남았다."
   }
 ]

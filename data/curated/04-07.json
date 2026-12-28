@@ -101,21 +101,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 13.7,
+      "temp_c": 14.1,
       "temp_min_c": 12.6,
       "temp_max_c": 14.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 19.4,
       "station_distance_km": 4.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.3700&longitude=128.0700&start_date=1945-04-07&end_date=1945-04-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.3700&longitude=128.0700&start_date=1945-04-07&end_date=1945-04-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 4월 7일, 일본 해군의 초대형 전함 야마토는 오키나와를 지원하려다 규슈 서쪽 동중국해에서 미국 항공모함 함재기의 연속 공습을 받았다. 어뢰와 폭탄을 맞고 폭발하며 침몰했고, 승조원 3,000명 이상이 숨졌다.",
-      "weather_context": "ERA5 재분석에서 이날 동중국해 격자는 흐림(WMO 3)에 최저 12.6°C·최고 14.9°C(일평균 13.7°C)였고, 강수량 0.0mm, 최대 풍속 19.4km/h였습니다. 1945년 4월 7일 오후, 규슈 서쪽 바다의 하늘은 야마토를 덮친 함재기들로 가득 찼다.",
+      "weather_context": "이날 동중국해 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 14.1°C(이날 최저 12.6°C·최고 14.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 19.4km/h였습니다. 1945년 4월 7일 오후, 규슈 서쪽 바다의 하늘은 야마토를 덮친 함재기들로 가득 찼다.",
       "significance": "세계 최대의 전함이 항공기 앞에서 무력함을 드러내며, 전함 시대의 막을 내린 사건이 됐다.",
       "sources": [
         {
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 21.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.6,
       "temp_min_c": 19.4,
       "temp_max_c": 24.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.0,
       "station_distance_km": 9.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 9.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=2001-04-07&end_date=2001-04-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=2001-04-07&end_date=2001-04-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2001년 4월 7일, NASA의 2001 마스 오디세이 궤도선이 케이프커내버럴에서 델타 II 로켓으로 발사됐다. 그해 10월 화성 궤도에 들어가 이듬해부터 본격 관측을 시작했고, 물과 얼음의 흔적을 찾아내 지금까지도 화성에서 가장 오래 활동한 궤도선으로 남아 있다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 19.4°C·최고 24.0°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 17.0km/h였습니다. 2001년 4월 7일, 케이프커내버럴의 아침 하늘로 화성을 향한 오디세이호가 올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 낮 12~15시 평균 맑음(WMO 0)에 23.6°C(이날 최저 19.4°C·최고 24.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 17.0km/h였습니다. 2001년 4월 7일, 케이프커내버럴의 아침 하늘로 화성을 향한 오디세이호가 올랐다.",
       "significance": "화성에 물과 얼음이 존재한다는 증거를 제시한 장수 궤도선으로, 이후 화성 탐사의 기반을 만들었다.",
       "sources": [
         {
@@ -201,7 +201,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "mars",
       "2001",

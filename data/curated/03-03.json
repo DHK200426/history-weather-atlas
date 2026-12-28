@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 16.4,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 19.1,
       "temp_min_c": 13.4,
       "temp_max_c": 19.4,
-      "precip_mm": 11.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 33.6,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 11시(분 00) 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1969-03-03&end_date=1969-03-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1969-03-03&end_date=1969-03-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1969년 3월 3일, 아폴로 9호가 케네디 우주센터에서 발사됐다. 짐 맥디비트·데이비드 스콧·러스티 슈바이카트는 지구 궤도에서 달 착륙선을 떼어내고 다시 도킹하는 시험을 해냈다. 두 달 뒤 아폴로 10호와 11호의 달 착륙을 앞둔 최종 점검이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 비(WMO 61)에 최저 13.4°C·최고 19.4°C(일평균 16.4°C)였고, 강수량 11.3mm, 최대 풍속 33.6km/h였습니다. 1969년 3월 3일, 케네디 우주센터의 하늘로 아폴로 9호가 올라 지구 궤도에서 달 착륙선을 떼어내고 도킹하는 연습을 했다.",
+      "weather_context": "이날 미국 플로리다주 케네디 우주센터 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 11시 기준 흐림(WMO 3), 19.1°C(이날 최저 13.4°C·최고 19.4°C), 시간당 강수량 0.0mm, 최대 풍속 33.6km/h였습니다. 1969년 3월 3일, 케네디 우주센터의 하늘로 아폴로 9호가 올라 지구 궤도에서 달 착륙선을 떼어내고 도킹하는 연습을 했다.",
       "significance": "달 착륙선의 첫 유인 비행 시험으로, 아폴로 11호 달 착륙의 기술적 토대를 확인했다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "apollo-9",
       "1969",
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 7.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 5.7,
       "temp_min_c": -0.6,
       "temp_max_c": 18.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.9,
       "station_distance_km": 1.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 11) 기준(격자 중심 거리 1.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8400&longitude=-97.6100&start_date=2005-03-03&end_date=2005-03-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8400&longitude=-97.6100&start_date=2005-03-03&end_date=2005-03-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2005년 3월 3일, 스티브 포셋이 버진 아틀란틱 글로벌플라이어호를 몰고 67시간 만에 캔자스주 살리나에 내렸다. 2월 28일 출발한 비행은 36,000km가 넘는 거리를 한 번도 멈추지 않고 돌아, 동력 비행으로는 첫 단독 무급유 세계 일주가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캔자스주 살리나 격자는 구름 조금(WMO 1)에 최저 -0.6°C·최고 18.0°C(일평균 7.9°C)였고, 강수량 0.0mm, 최대 풍속 10.9km/h였습니다. 2005년 3월 3일, 67시간을 하늘에 떠 있던 글로벌플라이어호가 캔자스의 아침 하늘로 돌아와 활주로에 내렸다.",
+      "weather_context": "이날 미국 캔자스주 살리나 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 9시 11분 기준 맑음(WMO 0), 5.7°C(이날 최저 -0.6°C·최고 18.0°C), 시간당 강수량 0.0mm, 최대 풍속 10.9km/h였습니다. 2005년 3월 3일, 67시간을 하늘에 떠 있던 글로벌플라이어호가 캔자스의 아침 하늘로 돌아와 활주로에 내렸다.",
       "significance": "동력 비행으로 이뤄진 첫 단독·무착륙·무급유 세계 일주로, 항공 기록사에 남았다.",
       "sources": [
         {
@@ -126,7 +126,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "aviator",
       "2005",
@@ -178,24 +178,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 5.7,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 9.1,
       "temp_min_c": 0.3,
       "temp_max_c": 9.6,
-      "precip_mm": 0.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 20.0,
       "station_distance_km": 4.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=2017-03-03&end_date=2017-03-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=2017-03-03&end_date=2017-03-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2017년 3월 3일, 닌텐도가 스위치를 출시했다. 거치형과 휴대형을 오가는 하이브리드 콘솔이었다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 교토 격자는 이슬비(WMO 51)에 최저 0.3°C·최고 9.6°C(일평균 5.7°C)였고, 강수량 0.3mm, 최대 풍속 20.0km/h였습니다.",
+      "weather_context": "이날 일본 교토 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 9.1°C(이날 최저 0.3°C·최고 9.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 20.0km/h였습니다.",
       "significance": "닌텐도 스위치는 콘솔과 휴대용 게임기의 경계를 허문 기종이 됐다.",
       "sources": [
         {
@@ -204,7 +204,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "video-games",
       "nintendo-switch",
@@ -219,7 +219,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2017년 3월 3일, 0.3mm 이슬비가 내리던 교토의 하늘 아래 닌텐도가 스위치를 출시하며 거치형과 휴대형을 오가는 하이브리드 콘솔을 선보였다.",
+    "whyThisDaySky": "2017년 3월 3일, 흐린 교토의 하늘 아래 닌텐도가 스위치를 출시하며 거치형과 휴대형을 오가는 하이브리드 콘솔을 선보였다.",
     "time_of_day": null,
     "local_time_label": null
   }

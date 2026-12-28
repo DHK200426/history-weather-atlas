@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 24.7,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 29.4,
       "temp_min_c": 17.9,
       "temp_max_c": 30.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.7,
       "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=1987-06-26&end_date=1987-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=1987-06-26&end_date=1987-06-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1987년 6월 26일, 민주헌법쟁취국민운동본부가 '민주헌법 쟁취를 위한 국민평화대행진'을 부르자 서울과 광주·부산·대구·전주 등 전국 37개 시·군에서 집회와 행진이 열렸다. 경찰은 5만 6천여 명을 배치해 막으려 했지만 시위는 밤까지 이어졌고, 이날 전국에서 3,467명이 연행됐다. 3일 뒤 노태우의 6·29 선언이 나왔다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 구름 조금(WMO 2)에 최저 17.9°C·최고 30.7°C(일평균 24.7°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1987년 6월 26일, 초여름 서울과 전국의 거리에서 시민들이 대행진에 나섰다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 맑음(WMO 0), 29.4°C(이날 최저 17.9°C·최고 30.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1987년 6월 26일, 초여름 서울과 전국의 거리에서 시민들이 대행진에 나섰다.",
       "significance": "6월 민주항쟁의 마지막 전국 동시 집회로, 6·29 선언을 이끌었다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "korea",
       "1987",
@@ -99,24 +99,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 17.3,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.6,
       "temp_min_c": 11.7,
       "temp_max_c": 24.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 20.0,
       "station_distance_km": 1.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=1945-06-26&end_date=1945-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=1945-06-26&end_date=1945-06-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 6월 26일, 샌프란시스코에서 열린 국제연합 헌장 회의에 참석한 50개 나라 대표가 유엔 헌장에 서명했다. 헌장은 2차 세계대전의 참상을 되풀이하지 않기 위해 국제 평화와 안전을 지키는 기구를 만들도록 했고, 같은 해 10월 24일 발효됐다. 폴란드는 뒤에 서명해 가입국은 51개국이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 흐림(WMO 3)에 최저 11.7°C·최고 24.9°C(일평균 17.3°C)였고, 강수량 0.0mm, 최대 풍속 20.0km/h였습니다. 1945년 6월 26일, 샌프란시스코의 여름 하늘 아래 50개 나라가 유엔 헌장에 서명했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 캘리포니아주 샌프란시스코 격자는 낮 12~15시 평균 맑음(WMO 0), 23.6°C(이날 최저 11.7°C·최고 24.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 20.0km/h였습니다. 1945년 6월 26일, 샌프란시스코의 여름 하늘 아래 50개 나라가 유엔 헌장에 서명했다.",
       "significance": "전후 국제질서의 법적 기초로, 오늘날 유엔과 국제기구들의 출발점이 됐다.",
       "sources": [
         {
@@ -125,7 +125,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "un",
       "1945",
@@ -164,24 +164,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 15.6,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 18.2,
       "temp_min_c": 10.6,
       "temp_max_c": 20.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 25.3,
       "station_distance_km": 1.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4730&longitude=13.4030&start_date=1948-06-26&end_date=1948-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4730&longitude=13.4030&start_date=1948-06-26&end_date=1948-06-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1948년 6월 24일 소련이 베를린 서부로 이어지는 육로를 막은 뒤, 6월 26일 서방 연합국이 베를린으로 첫 보급 비행을 보냈다. 이어진 베를린 공수작전으로 1949년 5월 봉쇄가 풀릴 때까지 하늘길로 식량과 연료가 날라졌다. 비행은 안개와 악천후 속에서도 이어져, 서베를린 시민들은 수송기 소리를 들으며 살아남았다.",
-      "weather_context": "ERA5 재분석에서 이날 독일 베를린 템펠호프 공항 격자는 흐림(WMO 3)에 최저 10.6°C·최고 20.6°C(일평균 15.6°C)였고, 강수량 0.0mm, 최대 풍속 25.3km/h였습니다. 1948년 6월 26일, 베를린 상공에 첫 보급 수송기가 나타나며 봉쇄된 도시에 하늘길이 열렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 독일 베를린 템펠호프 공항 격자는 낮 12~15시 평균 맑음(WMO 0)에 18.2°C였고(이날 최저 10.6°C·최고 20.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 25.3km/h였습니다. 1948년 6월 26일, 베를린 상공에 첫 보급 수송기가 나타나며 봉쇄된 도시에 하늘길이 열렸다.",
       "significance": "냉전 초기 서방의 결의를 보여준 공수작전으로, 서베를린이 버틸 수 있게 한 밑거름이 됐다.",
       "sources": [
         {
@@ -190,7 +190,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "cold-war",
       "1948",
@@ -240,24 +240,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 13.3,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 15.4,
       "temp_min_c": 10.5,
       "temp_max_c": 15.9,
-      "precip_mm": 13.0,
+      "precip_mm": 1.85,
       "wind_kmh_max": 23.3,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1997-06-26&end_date=1997-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1997-06-26&end_date=1997-06-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1997년 6월 26일, 영국 런던의 블룸즈버리 출판사에서 J. K. 롤링의 해리 포터와 마법사의 돌이 출간됐다. 호그와트 마법학교와 해리 포터의 이야기가 시작된 날이었다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 (블룸즈버리 출판사) 격자는 비(WMO 63)에 최저 10.5°C·최고 15.9°C(일평균 13.3°C)였고, 강수량 13.0mm, 최대 풍속 23.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 영국 런던 (블룸즈버리 출판사) 격자는 낮 12~15시 평균 이슬비(WMO 53)에 15.4°C(이날 최저 10.5°C·최고 15.9°C)였고, 시간당 평균 강수량 1.85mm, 최대 풍속 23.3km/h였습니다.",
       "significance": "전 세계적인 판타지 문학 열풍을 일으키며, 21세기 대중문화의 거대한 프랜차이즈가 됐다.",
       "sources": [
         {
@@ -266,7 +266,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "harry-potter",
       "j-k-rowling",
@@ -281,7 +281,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1997년 6월 26일, 13.0mm의 비가 내리는 런던에서 9와 4분의 3번 승강장의 문이 열렸다.",
+    "whyThisDaySky": "1997년 6월 26일, 1.85mm의 이슬비가 내리는 런던에서 9와 4분의 3번 승강장의 문이 열렸다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -311,21 +311,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 18.8,
+      "temp_c": 22.9,
       "temp_min_c": 11.9,
       "temp_max_c": 23.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.8,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1996-06-26&end_date=1996-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=1996-06-26&end_date=1996-06-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1996년 6월 26일, 스파이스 걸스가 《Wannabe》를 영국에서 발매했다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 (스파이스 걸스 《Wannabe》 영국 발매) 격자는 흐림(WMO 3)에 최저 11.9°C·최고 23.4°C(일평균 18.8°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 영국 런던 (스파이스 걸스 《Wannabe》 영국 발매) 격자는 낮 12~15시 평균 흐림(WMO 3), 22.9°C(이날 최저 11.9°C·최고 23.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 10.8km/h였습니다.",
       "significance": "《Wannabe》는 1990년대 걸그룹 열풍과 ‘Girl Power’ 신드롬의 시작이 됐다.",
       "sources": [
         {
@@ -376,24 +376,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 16.6,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 13.6,
       "temp_min_c": 12.1,
       "temp_max_c": 20.5,
-      "precip_mm": 0.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 13.4,
       "station_distance_km": 0.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 08시(분 09) 기준(격자 중심 거리 0.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.0395&longitude=-84.2033&start_date=1974-06-26&end_date=1974-06-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.0395&longitude=-84.2033&start_date=1974-06-26&end_date=1974-06-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1974년 6월 26일, 오하이오주 트로이의 마시 슈퍼마켓에서 껌 한 갑이 첫 UPC 바코드 스캔 대상이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 트로이 격자는 이슬비(WMO 51)에 최저 12.1°C·최고 20.5°C(일평균 16.6°C)였고, 강수량 0.9mm, 최대 풍속 13.4km/h였습니다.",
+      "weather_context": "이날 미국 오하이오주 트로이 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 8시 09분 기준 구름 조금(WMO 1), 13.6°C(이날 최저 12.1°C·최고 20.5°C), 시간당 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
       "significance": "미국 첫 바코드 스캔은 유통업의 디지털 혁명 시작을 알렸다.",
       "sources": [
         {
@@ -402,7 +402,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "technology",
       "barcode",
@@ -417,7 +417,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1974년 6월 26일, 가랑비가 내리던 오하이오주의 하늘 아래 오하이오주 트로이의 마시 슈퍼마켓에서 껌 한 갑이 첫 UPC 바코드 스캔 대상이 됐다.",
+    "whyThisDaySky": "1974년 6월 26일, 구름 조금 낀 오하이오주의 하늘 아래 오하이오주 트로이의 마시 슈퍼마켓에서 껌 한 갑이 첫 UPC 바코드 스캔 대상이 됐다.",
     "time_of_day": "morning",
     "local_time_label": "오전 8:09"
   }

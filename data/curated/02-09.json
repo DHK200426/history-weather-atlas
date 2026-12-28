@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": -3.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": -2.3,
       "temp_min_c": -7.6,
       "temp_max_c": 2.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.1,
       "station_distance_km": 2.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 00) 기준(격자 중심 거리 2.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6675&longitude=128.7056&start_date=2018-02-09&end_date=2018-02-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6675&longitude=128.7056&start_date=2018-02-09&end_date=2018-02-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2018년 2월 9일 오후 8시, 평창 올림픽 스타디움에서 2018 평창 동계올림픽 개막식이 열렸다. 2006년 토리노 이후 처음으로 야외 경기장에서 열린 동계올림픽 개막식이었고, 남북 선수단이 한반도기를 들고 공동 입장했다. 문재인 대통령이 대회의 개막을 선언했다.",
-      "weather_context": "ERA5 재분석에서 이날 강원도 평창 올림픽 스타디움 격자는 흐림(WMO 3)에 최저 -7.6°C·최고 2.5°C(일평균 -3.1°C)였고, 강수량 0.0mm, 최대 풍속 21.1km/h였습니다. 한겨울 평창의 밤하늘 아래, 관중들은 두꺼운 외투와 담요를 두르고 자리를 지켰다. 반짝이는 눈처럼 보이는 조명과 불꽃이 차가운 공기 위로 퍼졌다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 강원도 평창 올림픽 스타디움 격자는 사건 현지 시각 20시 기준 구름 조금(WMO 1), -2.3°C(이날 최저 -7.6°C·최고 2.5°C)였고, 시간당 강수량 0.0mm, 최대 풍속 21.1km/h였습니다. 한겨울 평창의 밤하늘 아래, 관중들은 두꺼운 외투와 담요를 두르고 자리를 지켰다. 반짝이는 눈처럼 보이는 조명과 불꽃이 차가운 공기 위로 퍼졌다.",
       "significance": "평화의 상징으로 남북 공동 입장을 이뤄낸 대회로, 평창은 아시아에서 세 번째로 동계올림픽을 연 도시가 됐다.",
       "sources": [
         {
@@ -104,24 +104,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 73,
-      "temp_c": 1.9,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 3.3,
       "temp_min_c": 0.7,
       "temp_max_c": 3.7,
-      "precip_mm": 4.2,
+      "precip_mm": 0.1,
       "wind_kmh_max": 16.0,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.9060&longitude=-122.2810&start_date=1969-02-09&end_date=1969-02-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.9060&longitude=-122.2810&start_date=1969-02-09&end_date=1969-02-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1969년 2월 9일, 보잉 747의 첫 시제기가 워싱턴주 에버렛의 페인 필드를 떠나 약 1시간 반 동안 첫 비행을 했다. 기존 여객기의 두 배 이상 크기를 갖춘 이 비행기는 1970년 1월 팬암의 뉴욕–런던 노선에 투입되며 장거리 대형 여객기의 시대를 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 에버렛 페인 필드 격자는 눈(WMO 73)에 최저 0.7°C·최고 3.7°C(일평균 1.9°C)였고, 강수량 4.2mm, 최대 풍속 16.0km/h였습니다. 워싱턴주의 흐린 겨울 하늘로 거대한 동체가 천천히 떠올랐다. 하늘을 나는 비행기의 크기에 대한 상식을 바꾼 첫 비행이었다.",
+      "weather_context": "이날 미국 워싱턴주 에버렛 페인 필드 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 3.3°C(이날 최저 0.7°C·최고 3.7°C), 시간당 평균 강수량 0.1mm, 최대 풍속 16.0km/h였습니다. 워싱턴주의 흐린 겨울 하늘로 거대한 동체가 천천히 떠올랐다. 하늘을 나는 비행기의 크기에 대한 상식을 바꾼 첫 비행이었다.",
       "significance": "민간 여객기의 대형화와 장거리 직항 노선 확산을 이끈 기종으로, 오늘날까지 50년 넘게 생산된 대표적 항공기다.",
       "sources": [
         {
@@ -130,7 +130,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "drizzle-night",
     "tags": [
       "aviation",
       "boeing-747",
@@ -171,8 +171,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -9.3,
       "temp_min_c": -12.6,
@@ -188,7 +188,7 @@
     },
     "editorial": {
       "summary": "1913년 2월 9일 밤, 캐나다와 미국 북동부, 버뮤다 및 남쪽 항해 중인 배들까지 아우르는 넓은 지역에서 밝은 유성들이 하늘을 가로질러 나란히 흘러내렸다. 이 현상은 '1913년 대유성 행렬'로 불리며, 보통 유성이 퍼져 나오는 복사점이 없어 오랫동안 천문학자들을 궁금하게 했다.",
-      "weather_context": "20CRv3 재분석에서 이날 캐나다 온타리오주 토론토 격자는 최저 -12.6°C·최고 -6.1°C, 강수량 1.0mm의 쌀쌀함 날씨로 재분석됩니다. 1913년 2월 9일 밤, 얼어붙은 북미의 밤하늘에 별똥별들이 기차 행렬처럼 줄을 이어 떨어졌다. 지금까지 기록된 지상 궤적만 11,000km가 넘었다.",
+      "weather_context": "20CRv3 재분석에서 이날 캐나다 온타리오주 토론토 격자의 기온은 최저 -12.6°C·최고 -6.1°C, 강수량은 1.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1913년 2월 9일 밤, 얼어붙은 북미의 밤하늘에 별똥별들이 기차 행렬처럼 줄을 이어 떨어졌다. 지금까지 기록된 지상 궤적만 11,000km가 넘었다.",
       "significance": "복사점 없는 유성 행렬이라는 특이한 천문 현상으로, 지구를 잠시 돌던 작은 물체와의 만남으로 해석되기도 한다.",
       "sources": [
         {
@@ -237,24 +237,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": -3.5,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -0.9,
       "temp_min_c": -6.2,
       "temp_max_c": 0.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 20.9,
       "station_distance_km": 5.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7637&longitude=-73.9824&start_date=1964-02-09&end_date=1964-02-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7637&longitude=-73.9824&start_date=1964-02-09&end_date=1964-02-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1964년 2월 9일, 미국 뉴욕 에드 설리번 극장에서 '비틀즈 에드 설리번 쇼 데뷔'의 장면이 펼쳐졌습니다. 비틀즈가 미국 TV에 처음 나와 7천만 명이 시청하며 브리티시 인베이전을 촉발했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 에드 설리번 극장 격자는 흐림(WMO 3)에 최저 -6.2°C·최고 0.4°C(일평균 -3.5°C)였고, 강수량 0.0mm, 최대 풍속 20.9km/h였습니다.",
+      "summary": "1964년 2월 9일, 미국 뉴욕 에드 설리번 극장에서 '비틀즈 에드 설리번 쇼 데뷔'의 장면이 그날의 하늘 아래 남았습니다. 비틀즈가 미국 TV에 처음 나와 7천만 명이 시청하며 브리티시 인베이전을 촉발했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴욕 에드 설리번 극장 격자는 낮 12~15시 평균 맑음(WMO 0)에 -0.9°C(이날 최저 -6.2°C·최고 0.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 20.9km/h였습니다.",
       "significance": "비틀즈가 미국 TV에 처음 나와 7천만 명이 시청하며 브리티시 인베이전을 촉발했다.",
       "sources": [
         {
@@ -263,7 +263,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "clear-cold",
     "tags": [
       "world",
       "overcast",
@@ -279,7 +279,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1964년 2월 9일, 미국 뉴욕 에드 설리번 극장의 하늘은 ERA5 재분석 최저 -6.2°C·최고 0.4°C의 흐림 날씨였다. 그 하늘 아래 '비틀즈 에드 설리번 쇼 데뷔'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1964년 2월 9일 미국 뉴욕 에드 설리번 극장의 하늘은 맑음이었고, 최저 -6.2°C·최고 0.4°C였다. 그 하늘 아래 '비틀즈 에드 설리번 쇼 데뷔'의 장면이 남았다."
   },
   {
     "id": "kr-parasite-best-picture-2020",
@@ -306,22 +306,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 11.4,
+      "wmo_code": 51,
+      "temp_c": 13.3,
       "temp_min_c": 8.6,
       "temp_max_c": 14.6,
-      "precip_mm": 3.4,
+      "precip_mm": 0.25,
       "wind_kmh_max": 15.7,
       "station_distance_km": 5.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3265&start_date=2020-02-09&end_date=2020-02-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3265&start_date=2020-02-09&end_date=2020-02-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2020년 2월 9일, 미국 로스앤젤레스 돌비 극장에서 열린 제92회 아카데미 시상식에서 기생충이 작품상을 수상했다. 비영어권 영화 최초의 아카데미 작품상이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 돌비 극장 격자는 이슬비(WMO 53)에 최저 8.6°C·최고 14.6°C(일평균 11.4°C)였고, 강수량 3.4mm, 최대 풍속 15.7km/h였습니다.",
+      "weather_context": "이날 미국 로스앤젤레스 돌비 극장 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 13.3°C(이날 최저 8.6°C·최고 14.6°C), 시간당 평균 강수량 0.25mm, 최대 풍속 15.7km/h였습니다.",
       "significance": "비영어권 영화 최초의 아카데미 작품상으로, 한국 영화의 세계적 위상을 높였다.",
       "sources": [
         {
@@ -372,24 +372,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": -0.7,
+      "temp_c": 5.7,
       "temp_min_c": -5.5,
       "temp_max_c": 6.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.4,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=2022-02-09&end_date=2022-02-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=2022-02-09&end_date=2022-02-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2022년 2월 9일, 베이징 동계올림픽 쇼트트랙 남자 1500m 결승에서 황대헌이 금메달을 차지했다. 1000m에서 실격으로 아쉬움을 남겼던 황대헌은 1500m에서 한국 쇼트트랙 남자의 자존심을 지켰다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 베이징 격자는 흐림(WMO 3)에 최저 -5.5°C·최고 6.8°C(일평균 -0.7°C)였고, 강수량 0.0mm, 최대 풍속 12.4km/h였습니다.",
+      "weather_context": "이날 중국 베이징 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 3), 5.7°C(이날 최저 -5.5°C·최고 6.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.4km/h였습니다.",
       "significance": "한국 남자 쇼트트랙이 베이징에서 다시 정상에 오르며 전통의 강세를 이어갔다.",
       "sources": [
         {
@@ -398,7 +398,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
       "short-track",
       "olympics",
@@ -413,7 +413,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2022년 2월 9일, 쌀쌀하게 흐린 중국의 하늘 아래 황대헌이 베이징 빙판 남자 쇼트트랙 1500m 결승에서 정상에 올랐다.",
+    "whyThisDaySky": "2022년 2월 9일, 구름 많은 중국의 하늘 아래 황대헌이 베이징 빙판 남자 쇼트트랙 1500m 결승에서 정상에 올랐다.",
     "time_of_day": null,
     "local_time_label": null
   }

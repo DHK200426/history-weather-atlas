@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "snow",
       "label": "눈",
-      "wmo_code": 75,
-      "temp_c": -5.7,
+      "wmo_code": 71,
+      "temp_c": -5.2,
       "temp_min_c": -6.7,
       "temp_max_c": -5.1,
-      "precip_mm": 11.2,
+      "precip_mm": 0.23,
       "wind_kmh_max": 16.6,
       "station_distance_km": 7.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=63.6330&longitude=-19.6200&start_date=2010-03-20&end_date=2010-03-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=63.6330&longitude=-19.6200&start_date=2010-03-20&end_date=2010-03-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 3월 20일, 아이슬란드 에이야프얄라요쿨 화산이 분화를 시작했다. 4월 14일 본격 분화로 화산재가 유럽 상공까지 퍼지며 유럽 공항 대부분이 닫히고 수만 편의 항공편이 취소됐다.",
-      "weather_context": "ERA5 재분석에서 이날 아이슬란드 에이야프얄라요쿨 빙하 격자는 눈(WMO 75)에 최저 -6.7°C·최고 -5.1°C(일평균 -5.7°C)였고, 강수량 11.2mm, 최대 풍속 16.6km/h였습니다. 2010년 3월 20일, 아이슬란드 남부의 화산이 몇 시간 만에 700m 길이의 균열을 내며 분화를 시작했다. 봄이 시작되던 섬의 하늘에 재구름이 솟았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 아이슬란드 에이야프얄라요쿨 빙하 격자는 낮 12~15시 평균 눈(WMO 71)에 -5.2°C(이날 최저 -6.7°C·최고 -5.1°C)였고, 시간당 평균 강수량 0.23mm, 최대 풍속 16.6km/h였습니다. 2010년 3월 20일, 아이슬란드 남부의 화산이 몇 시간 만에 700m 길이의 균열을 내며 분화를 시작했다. 봄이 시작되던 섬의 하늘에 재구름이 솟았다.",
       "significance": "화산재가 유럽 항공을 마비시킨 대표 사례로, 항공기 화산재 대응 기준이 정비됐다.",
       "sources": [
         {
@@ -100,22 +100,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 5.6,
+      "wmo_code": 51,
+      "temp_c": 6.5,
       "temp_min_c": 3.4,
       "temp_max_c": 7.0,
-      "precip_mm": 2.2,
+      "precip_mm": 0.2,
       "wind_kmh_max": 31.7,
       "station_distance_km": 14.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 14.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 41) 기준(격자 중심 거리 14.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=62.0100&longitude=-6.7700&start_date=2015-03-20&end_date=2015-03-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=62.0100&longitude=-6.7700&start_date=2015-03-20&end_date=2015-03-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2015년 3월 20일, 북대서양의 페로제도와 스발바르에서 개기일식이 일어났다. 이날은 춘분과 슈퍼문이 겹친 날이기도 해, 낮이 어두워진 하늘에서 해가 달에 완전히 가려졌다.",
-      "weather_context": "ERA5 재분석에서 이날 페로제도 토르스하운 격자는 이슬비(WMO 53)에 최저 3.4°C·최고 7.0°C(일평균 5.6°C)였고, 강수량 2.2mm, 최대 풍속 31.7km/h였습니다. 2015년 3월 20일, 춘분의 하늘에서 달이 해를 삼켜 페로제도의 낮이 잠시 어둠에 잠겼다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 페로제도 토르스하운 격자는 사건 현지 시각 9시 41분 기준 이슬비(WMO 51), 6.5°C(이날 최저 3.4°C·최고 7.0°C)였고, 시간당 강수량 0.2mm, 최대 풍속 31.7km/h였습니다. 2015년 3월 20일, 춘분의 하늘에서 달이 해를 삼켜 페로제도의 낮이 잠시 어둠에 잠겼다.",
       "significance": "춘분과 개기일식, 슈퍼문이 겹친 드문 천문 현상으로, 유럽 전역에서 큰 관심을 모았다.",
       "sources": [
         {
@@ -178,22 +178,22 @@
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 18.9,
+      "wmo_code": 0,
+      "temp_c": 22.9,
       "temp_min_c": 14.3,
       "temp_max_c": 23.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 20.3,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3152&longitude=44.3661&start_date=2003-03-20&end_date=2003-03-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3152&longitude=44.3661&start_date=2003-03-20&end_date=2003-03-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2003년 3월 20일, 이라크 바그다드에서 '이라크 전쟁 개전'의 장면이 펼쳐졌습니다. 미국·영국 주도 연합군이 이라크를 침공해 중동 질서가 재편됐다.",
-      "weather_context": "ERA5 재분석에서 이날 이라크 바그다드 격자는 구름 조금(WMO 2)에 최저 14.3°C·최고 23.6°C(일평균 18.9°C)였고, 강수량 0.0mm, 최대 풍속 20.3km/h였습니다.",
+      "summary": "2003년 3월 20일, 이라크 바그다드에서 '이라크 전쟁 개전'의 장면이 그날의 하늘 아래 남았습니다. 미국·영국 주도 연합군이 이라크를 침공해 중동 질서가 재편됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 이라크 바그다드 격자는 낮 12~15시 평균 구름 조금(WMO 0)에 22.9°C(이날 최저 14.3°C·최고 23.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 20.3km/h였습니다.",
       "significance": "미국·영국 주도 연합군이 이라크를 침공해 중동 질서가 재편됐다.",
       "sources": [
         {
@@ -217,6 +217,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2003년 3월 20일, 이라크 바그다드의 하늘은 ERA5 재분석 최저 14.3°C·최고 23.6°C의 구름 조금 날씨였다. 그 하늘 아래 '이라크 전쟁 개전'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 2003년 3월 20일 이라크 바그다드의 하늘은 구름 조금이었고, 최저 14.3°C·최고 23.6°C였다. 그날 '이라크 전쟁 개전'의 순간도 그 하늘 아래 있었다."
   }
 ]

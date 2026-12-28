@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 19.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 21.4,
       "temp_min_c": 15.9,
       "temp_max_c": 21.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.0,
       "station_distance_km": 9.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 9.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=1973-04-06&end_date=1973-04-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3920&longitude=-80.6080&start_date=1973-04-06&end_date=1973-04-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1973년 4월 6일, NASA의 파이오니어 11호가 케이프커내버럴에서 아틀라스-센타우르 로켓으로 발사됐다. 1974년 목성을 지나 1979년 토성에 도달해 최초로 토성을 근접 관측했고, 이후 태양계 밖으로 향하는 궤도에 올랐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 흐림(WMO 3)에 최저 15.9°C·최고 21.6°C(일평균 19.0°C)였고, 강수량 0.0mm, 최대 풍속 18.0km/h였습니다. 1973년 4월 6일, 케이프커내버럴의 아침 하늘을 가르며 파이오니어 11호가 토성을 향해 떠났다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 플로리다주 케이프커내버럴 격자는 낮 12~15시 평균 구름 많음(WMO 2), 21.4°C(이날 최저 15.9°C·최고 21.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.0km/h였습니다. 1973년 4월 6일, 케이프커내버럴의 아침 하늘을 가르며 파이오니어 11호가 토성을 향해 떠났다.",
       "significance": "토성을 처음 근접 탐사한 우주선으로, 외태양계 행성의 고리와 위성에 대한 첫 자료를 보내왔다.",
       "sources": [
         {
@@ -175,7 +175,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "snow",
-      "label": "눈 · 추위",
+      "label": "눈",
       "wmo_code": null,
       "temp_c": -24.2,
       "temp_min_c": -25.6,
@@ -191,7 +191,7 @@
     },
     "editorial": {
       "summary": "1909년 4월 6일, 로버트 피어리는 매슈 헨슨과 이누이트 대원들을 이끌고 북극점에 도달했다고 선언했다. 그러나 오늘날의 측량과 분석은 그들이 실제 북극점에 닿지 못했다고 본다. 어느 쪽이든 이 탐험은 북극 탐사의 상징이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 북극점 격자는 최저 -25.6°C·최고 -22.9°C, 강수량 1.5mm의 눈 · 추위 날씨로 재분석됩니다. 1909년 4월 6일, 얼어붙은 북극해 한가운데에서 피어리 일행이 세계의 꼭대기에 섰다고 선언했다.",
+      "weather_context": "20CRv3 재분석에서 이날 북극점 격자는 최저 -25.6°C·최고 -22.9°C, 강수량 1.5mm의 눈 날씨로 재분석됩니다. 1909년 4월 6일, 얼어붙은 북극해 한가운데에서 피어리 일행이 세계의 꼭대기에 섰다고 선언했다.",
       "significance": "북극점 도달 경쟁의 절정이자, 탐험의 진실성을 둘러싼 과학적 검증이 시작된 사례로 남았다.",
       "sources": [
         {
@@ -250,24 +250,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 10.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 1,
+      "temp_c": 13.2,
       "temp_min_c": 6.9,
       "temp_max_c": 13.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 27.0,
       "station_distance_km": 4.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8225&longitude=-0.1372&start_date=1974-04-06&end_date=1974-04-06&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8225&longitude=-0.1372&start_date=1974-04-06&end_date=1974-04-06&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1974년 4월 6일, 영국 브라이턴에서 열린 유로비전 송 콘테스트에서 스웨덴의 아바가 《Waterloo》로 우승했다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 브라이턴 격자는 흐림(WMO 3)에 최저 6.9°C·최고 13.6°C(일평균 10.1°C)였고, 강수량 0.0mm, 최대 풍속 27.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 영국 브라이턴 격자는 낮 12~15시 평균 맑음(WMO 1), 13.2°C(이날 최저 6.9°C·최고 13.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 27.0km/h였습니다.",
       "significance": "아바는 유로비전 우승을 발판으로 세계적 팝 그룹으로 성장했다.",
       "sources": [
         {
@@ -276,7 +276,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "music",
       "abba",
@@ -291,7 +291,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1974년 4월 6일, 흐린 브라이턴의 하늘 아래 아바가 《Waterloo》로 유로비전 송 콘테스트 우승을 차지하며 세계에 이름을 알렸다.",
+    "whyThisDaySky": "1974년 4월 6일, 맑은 브라이턴의 하늘 아래 아바가 《Waterloo》로 유로비전 송 콘테스트 우승을 차지하며 세계에 이름을 알렸다.",
     "time_of_day": null,
     "local_time_label": null
   }

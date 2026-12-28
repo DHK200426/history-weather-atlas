@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -22.0,
       "temp_min_c": -23.4,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1909년 1월 9일, 어니스트 섀클턴의 님로드 원정대(영국 남극 원정대)가 남극점에서 약 180km 못 미친 남위 88°23′에 도달했다. 극점 정복에는 실패했지만 당시 인류가 도달한 가장 남쪽 지점이었고, 식량 부족과 혹한 속에서 무사히 귀환했다.",
-      "weather_context": "20CRv3 재분석에서 이날 남극 대륙 남위 88°23′ 격자는 최저 -23.4°C·최고 -20.6°C, 강수량 Nonemm의 쌀쌀함 날씨로 재분석됩니다. 끝없이 펼쳐진 남극의 얼음벌판 위, 여름 햇살이 낮게 비스듬히 드리운 자리에서 깃발이 꽂혔다.",
+      "weather_context": "20CRv3 재분석에서 이날 남극 대륙 남위 88°23′ 격자는 최저 -23.4°C·최고 -20.6°C로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없고 강수량 자료도 제공되지 않았습니다. 끝없이 펼쳐진 남극의 얼음벌판 위, 여름 햇살이 낮게 비스듬히 드리운 자리에서 깃발이 꽂혔다.",
       "significance": "인류 최초의 최남단 기록으로, 3년 뒤 아문센과 스콧의 남극점 경쟁을 앞당긴 선구적 도전.",
       "sources": [
         {
@@ -87,8 +87,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 5.7,
       "temp_min_c": 1.7,
@@ -104,7 +104,7 @@
     },
     "editorial": {
       "summary": "1923년 1월 9일, 스페인 엔지니어 후안 데 라 시에르바가 마드리드 헤타페 비행장에서 회전날개 항공기 C.4 오토자이로를 처음으로 날렸다. 날개가 엔진이 아니라 바람을 받아 스스로 회전하며 양력을 만드는 방식으로, 헬리콥터와 회전익 항공 시대의 문을 열었다.",
-      "weather_context": "20CRv3 재분석에서 이날 스페인 마드리드 헤타페 비행장 격자는 최저 1.7°C·최고 9.7°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 겨울 마드리드의 맑은 하늘 아래, 바람을 받아 스스로 도는 날개를 단 비행기가 처음으로 떠올랐다.",
+      "weather_context": "20CRv3 재분석 기준 이날 스페인 마드리드 헤타페 비행장 격자는 최저 1.7°C·최고 9.7°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 겨울 마드리드의 맑은 하늘 아래, 바람을 받아 스스로 도는 날개를 단 비행기가 처음으로 떠올랐다.",
       "significance": "오토자이로(자전 회전익기)의 첫 비행으로, 현대 헬리콥터와 회전익 항공 기술의 출발점.",
       "sources": [
         {
@@ -179,7 +179,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1839_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1839-01-09T00:00:00Z&time_end=1839-01-09T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1839년 1월 9일, 프랑스 파리 프랑스 학술원에서 '다게르 사진술 공표'의 장면이 펼쳐졌습니다. 은판에 영상을 새기는 다게로타이프가 사진술의 시작이 됐다.",
+      "summary": "1839년 1월 9일, 프랑스 파리 프랑스 학술원에서 '다게르 사진술 공표'의 순간이 기록됐습니다. 은판에 영상을 새기는 다게로타이프가 사진술의 시작이 됐다.",
       "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 프랑스 학술원 격자는 최저 -2.4°C·최고 6.2°C, 강수량 8.8mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "은판에 영상을 새기는 다게로타이프가 사진술의 시작이 됐다.",
       "sources": [
@@ -204,7 +204,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1839년 1월 9일, 프랑스 파리 프랑스 학술원의 하늘은 20CRv3 재분석 최저 -2.4°C·최고 6.2°C의 비 내리는 날씨였다. 그 하늘 아래 '다게르 사진술 공표'의 장면이 남았다."
+    "whyThisDaySky": "1839년 1월 9일, 프랑스 파리 프랑스 학술원의 하늘은 20CRv3 재분석 최저 -2.4°C·최고 6.2°C의 비 날씨였다. 그날 '다게르 사진술 공표'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-iphone-announced-2007",
@@ -232,21 +232,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 9.1,
+      "temp_c": 15.1,
       "temp_min_c": 3.5,
       "temp_max_c": 16.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.7,
       "station_distance_km": 0.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 0.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7841&longitude=-122.4015&start_date=2007-01-09&end_date=2007-01-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7841&longitude=-122.4015&start_date=2007-01-09&end_date=2007-01-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2007년 1월 9일, 미국 캘리포니아 샌프란시스코 모스콘 센터에서 '애플 아이폰 발표'의 장면이 펼쳐졌습니다. 멀티터치 스마트폰이 등장해 모바일 인터넷 시대가 열렸다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 샌프란시스코 모스콘 센터 격자는 맑음(WMO 0)에 최저 3.5°C·최고 16.0°C(일평균 9.1°C)였고, 강수량 0.0mm, 최대 풍속 12.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 캘리포니아 샌프란시스코 모스콘 센터 격자는 낮 12~15시 평균 맑음(WMO 0), 15.1°C(이날 최저 3.5°C·최고 16.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 12.7km/h였습니다.",
       "significance": "멀티터치 스마트폰이 등장해 모바일 인터넷 시대가 열렸다.",
       "sources": [
         {
@@ -270,6 +270,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2007년 1월 9일, 미국 캘리포니아 샌프란시스코 모스콘 센터의 하늘은 ERA5 재분석 최저 3.5°C·최고 16.0°C의 맑음 날씨였다. 그 하늘 아래 '애플 아이폰 발표'의 장면이 남았다."
+    "whyThisDaySky": "2007년 1월 9일, 미국 캘리포니아 샌프란시스코 모스콘 센터의 하늘은 맑음 날씨였고, ERA5 재분석 최저 3.5°C·최고 16.0°C였다. '애플 아이폰 발표'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

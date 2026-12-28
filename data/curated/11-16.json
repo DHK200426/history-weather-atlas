@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 22.8,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 22.2,
       "temp_min_c": 20.2,
       "temp_max_c": 25.2,
-      "precip_mm": 1.5,
+      "precip_mm": 0.0,
       "wind_kmh_max": 19.6,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 01시(분 47) 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6270&longitude=-80.6210&start_date=2022-11-16&end_date=2022-11-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6270&longitude=-80.6210&start_date=2022-11-16&end_date=2022-11-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2022년 11월 16일 오전 1시 47분(EST), NASA의 아르테미스 1호가 플로리다 케네디 우주센터 39B 발사대에서 우주발사체 SLS의 첫 비행에 올랐다. 아폴로 이후 반세기 만의 달 유인 탐사 프로그램의 첫 임무로, 오리온 우주선은 무인으로 달 궤도를 돌고 12월 11일 귀환했다. 발사는 엔진 센서와 수소 누출 등 여러 차례 연기 끝에 이뤄졌다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다 케네디 우주센터 39B 발사대 격자는 이슬비(WMO 51)에 최저 20.2°C·최고 25.2°C(일평균 22.8°C)였고, 강수량 1.5mm, 최대 풍속 19.6km/h였습니다. 2022년 11월 16일 이른 아침, 케네디 우주센터의 밤하늘을 아르테미스 1호가 솟구쳤다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다 케네디 우주센터 39B 발사대 격자는 사건 현지 시각 1시 47분 기준 구름 많음(WMO 2)에 22.2°C(이날 최저 20.2°C·최고 25.2°C)였고, 시간당 강수량 0.0mm, 최대 풍속 19.6km/h였습니다. 2022년 11월 16일 이른 아침, 케네디 우주센터의 밤하늘을 아르테미스 1호가 솟구쳤다.",
       "significance": "아폴로 이후 반세기 만에 달을 향한 NASA의 새 유인 탐사 프로그램의 첫 비행.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "usa",
       "2022",
@@ -103,21 +103,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 23.4,
+      "temp_c": 26.1,
       "temp_min_c": 21.8,
       "temp_max_c": 26.6,
-      "precip_mm": 0.9,
+      "precip_mm": 0.15,
       "wind_kmh_max": 16.7,
       "station_distance_km": 5.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.3440&longitude=-66.7520&start_date=1974-11-16&end_date=1974-11-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.3440&longitude=-66.7520&start_date=1974-11-16&end_date=1974-11-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1974년 11월 16일, 푸에르토리코 아레시보 천문대의 305m 전파망원경이 개조 기념식에서 우주로 전파 메시지를 쏘아 보냈다. 메시지에는 1~10의 숫자, DNA 구조, 사람의 모습, 태양계와 망원경 등이 담겼고, 지구에서 약 2만 5천 광년 떨어진 구상성단 M13을 향했다. 외계 문명과의 대화라기보다 인류의 기술을 보여주는 실험이었고, 메시지는 단 한 번 발사됐다.",
-      "weather_context": "ERA5 재분석에서 이날 푸에르토리코 아레시보 천문대 격자는 이슬비(WMO 51)에 최저 21.8°C·최고 26.6°C(일평균 23.4°C)였고, 강수량 0.9mm, 최대 풍속 16.7km/h였습니다. 1974년 11월 16일, 아레시보의 거대 안테나가 25,000광년 밖 별무리를 향해 전파의 편지를 보냈다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 푸에르토리코 아레시보 천문대 격자는 낮 12~15시 평균 이슬비(WMO 51), 26.1°C(이날 최저 21.8°C·최고 26.6°C)였고, 시간당 평균 강수량 0.15mm, 최대 풍속 16.7km/h였습니다. 1974년 11월 16일, 아레시보의 거대 안테나가 25,000광년 밖 별무리를 향해 전파의 편지를 보냈다.",
       "significance": "인류가 우주로 보낸 대표적인 소식으로, 전파 천문학의 상징이 된 사건.",
       "sources": [
         {

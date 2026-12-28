@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "overcast",
-      "label": "화산재 하늘",
+      "label": "흐림",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 17.5,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.2,
       "temp_min_c": 17.0,
       "temp_max_c": 18.2,
-      "precip_mm": 1.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 20.9,
       "station_distance_km": 4.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 00) 기준(격자 중심 거리 4.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.7800&longitude=141.3200&start_date=1945-02-19&end_date=1945-02-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.7800&longitude=141.3200&start_date=1945-02-19&end_date=1945-02-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 2월 19일, 미 해병대가 태평양의 작은 화산섬 이오지마에 상륙했다. 상륙 초기에는 거의 저항이 없었지만, 섬 안쪽의 동굴과 지하 진지에 숨어 있던 일본군과의 전투가 본격화되며 3월 26일까지 5주간의 격전이 벌어졌다. 이 섬은 전투기와 폭격기의 이착륙 기지로 쓰였다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 이오지마 격자는 이슬비(WMO 53)에 최저 17.0°C·최고 18.2°C(일평균 17.5°C)였고, 강수량 1.2mm, 최대 풍속 20.9km/h였습니다. 2월의 태평양 하늘 아래, 화산재와 검은 모래가 덮인 섬 앞바다에 상륙정들이 몰려들었다. 수평선 너머 연기 기둥이 하늘을 가르며 상륙이 시작됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 일본 이오지마 격자는 사건 현지 시각 9시 기준 흐림(WMO 3)에 17.2°C(이날 최저 17.0°C·최고 18.2°C)였고, 시간당 강수량 0.0mm, 최대 풍속 20.9km/h였습니다. 2월의 태평양 하늘 아래, 화산재와 검은 모래가 덮인 섬 앞바다에 상륙정들이 몰려들었다. 수평선 너머 연기 기둥이 하늘을 가르며 상륙이 시작됐다.",
       "significance": "태평양 전쟁 후반의 대표적 상륙전으로, 섬을 빼앗은 뒤 군사 기지로 활용됐다.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "wwii",
       "iwo-jima",

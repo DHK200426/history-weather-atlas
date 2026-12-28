@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 22.5,
+      "wmo_code": 1,
+      "temp_c": 22.9,
       "temp_min_c": 20.0,
       "temp_max_c": 25.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 20.7,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 49) 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1972-03-02&end_date=1972-03-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1972-03-02&end_date=1972-03-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1972년 3월 2일, NASA의 파이오니어 10호가 케이프커내버럴에서 발사됐다. 이듬해 12월 목성에 접근해 처음으로 목성의 근접 사진을 보내왔고, 1983년에는 태양계를 벗어난 첫 인공 물체가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 구름 조금(WMO 2)에 최저 20.0°C·최고 25.1°C(일평균 22.5°C)였고, 강수량 0.0mm, 최대 풍속 20.7km/h였습니다. 1972년 3월 2일 밤, 케이프커내버럴의 하늘로 파이오니어 10호를 실은 로켓이 솟구쳤다. 소행성대를 뚫고 목성 너머로 향하는 항해였다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 사건 현지 시각 20시 49분 기준 구름 조금(WMO 1)에 22.9°C(이날 최저 20.0°C·최고 25.1°C)였고, 시간당 강수량 0.0mm, 최대 풍속 20.7km/h였습니다. 1972년 3월 2일 밤, 케이프커내버럴의 하늘로 파이오니어 10호를 실은 로켓이 솟구쳤다. 소행성대를 뚫고 목성 너머로 향하는 항해였다.",
       "significance": "소행성대를 처음 통과하고 목성을 근접 관측한 탐사선으로, 이후 외행성 탐사의 길을 열었다.",
       "sources": [
         {
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 8.7,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 13.4,
       "temp_min_c": 4.4,
       "temp_max_c": 13.5,
-      "precip_mm": 0.8,
+      "precip_mm": 0.0,
       "wind_kmh_max": 17.6,
       "station_distance_km": 1.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 15시(분 38) 기준(격자 중심 거리 1.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.6290&longitude=1.3680&start_date=1969-03-02&end_date=1969-03-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.6290&longitude=1.3680&start_date=1969-03-02&end_date=1969-03-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1969년 3월 2일, 영국과 프랑스가 공동 개발한 초음속 여객기 콩코드가 툴루즈 블라냑 공항에서 첫 시험 비행을 마쳤다. 첫 비행은 약 27분간 이어졌고, 콩코드는 1976년부터 런던·파리와 뉴욕을 잇는 정기 노선에 취항했다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 툴루즈 블라냑 공항 격자는 이슬비(WMO 51)에 최저 4.4°C·최고 13.5°C(일평균 8.7°C)였고, 강수량 0.8mm, 최대 풍속 17.6km/h였습니다. 1969년 3월 2일 오후, 툴루즈의 봄 하늘을 콩코드가 처음 가르며 초음속 여객기의 시대를 열었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 프랑스 툴루즈 블라냑 공항 격자는 사건 현지 시각 15시 38분 기준 흐림(WMO 3), 13.4°C(이날 최저 4.4°C·최고 13.5°C)였고, 시간당 강수량 0.0mm, 최대 풍속 17.6km/h였습니다. 1969년 3월 2일 오후, 툴루즈의 봄 하늘을 콩코드가 처음 가르며 초음속 여객기의 시대를 열었다.",
       "significance": "세계 최초의 초음속 여객기로, 1976년부터 2003년까지 정기 운항하며 항공 기술의 상징이 됐다.",
       "sources": [
         {
@@ -126,7 +126,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "concorde",
       "1969",
@@ -194,7 +194,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=40.7594&longitude=286.0205&time_start=1933-03-02T00:00:00Z&time_end=1933-03-02T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1933년 3월 2일, 미국 뉴욕 라디오 시티 뮤직홀에서 '영화 《킹콩》 개봉'의 장면이 펼쳐졌습니다. 뉴욕에서 개봉한 괴수 영화가 특수효과와 대중문화의 전설이 됐다.",
+      "summary": "1933년 3월 2일, 미국 뉴욕 라디오 시티 뮤직홀에서 '영화 《킹콩》 개봉'의 순간이 기록됐습니다. 뉴욕에서 개봉한 괴수 영화가 특수효과와 대중문화의 전설이 됐다.",
       "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 라디오 시티 뮤직홀 격자는 최저 -1.3°C·최고 3.8°C, 강수량 4.2mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "뉴욕에서 개봉한 괴수 영화가 특수효과와 대중문화의 전설이 됐다.",
       "sources": [
@@ -220,6 +220,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1933년 3월 2일, 미국 뉴욕 라디오 시티 뮤직홀의 하늘은 20CRv3 재분석 최저 -1.3°C·최고 3.8°C의 비 내리는 날씨였다. 그 하늘 아래 '영화 《킹콩》 개봉'의 장면이 남았다."
+    "whyThisDaySky": "1933년 3월 2일, 미국 뉴욕 라디오 시티 뮤직홀의 하늘은 비 날씨였고, 20CRv3 재분석 최저 -1.3°C·최고 3.8°C였다. 그 하늘 아래 '영화 《킹콩》 개봉'의 장면이 남았다."
   }
 ]

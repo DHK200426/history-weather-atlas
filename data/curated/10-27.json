@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 11.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.4,
       "temp_min_c": 4.6,
       "temp_max_c": 16.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.7,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1987-10-27&end_date=1987-10-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1987-10-27&end_date=1987-10-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1987년 10월 27일, 6월 민주 항쟁과 6·29 선언 뒤 마련된 9차 개헌안이 국민투표에 부쳐졌다. 투표율 78.2%, 찬성률 93.1%로 확정된 새 헌법은 대통령 직선제와 5년 단임을 담았다. 헌법 제10호는 10월 29일 공포돼 이듬해 2월 25일 시행됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 4.6°C·최고 16.9°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1987년 10월 27일, 전국의 투표소에 가을 하늘이 드리워진 가운데 93.1%가 직선제 헌법을 택했다.",
+      "weather_context": "이날 대한민국 서울 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 16.4°C(이날 최저 4.6°C·최고 16.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 1987년 10월 27일, 전국의 투표소에 가을 하늘이 드리워진 가운데 93.1%가 직선제 헌법을 택했다.",
       "significance": "대통령 직선제를 헌법으로 확정하며 87년 체제를 연 국민투표다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "korea",
       "1987",
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 7.8,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 17.6,
       "temp_min_c": -0.3,
       "temp_max_c": 18.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 6.2,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1762&longitude=-79.8555&start_date=1948-10-27&end_date=1948-10-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1762&longitude=-79.8555&start_date=1948-10-27&end_date=1948-10-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1948년 10월 27일부터 5일간, 펜실베이니아주 도노라의 몬온가힐라강 계곡에 대기 역전층이 깔리며 제철·아연 공장의 매연이 빠져나가지 못했다. 짙은 안개와 이산화황, 불화수소가 마을을 덮치며 20명이 숨지고 주민 1만 4천 명 가운데 6천 명 이상이 호흡기 병을 앓았다. 이 사건은 미국 대기오염 관리법의 계기가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아주 도노라 격자는 흐림(WMO 3)에 최저 -0.3°C·최고 18.9°C(일평균 7.8°C)였고, 강수량 0.0mm, 최대 풍속 6.2km/h였습니다. 1948년 10월 27일, 도노라 계곡의 하늘에 안개가 뚜껑처럼 덮이며 공기가 독해졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 펜실베이니아주 도노라 격자는 낮 12~15시 평균 구름 조금(WMO 0)에 17.6°C였고(이날 최저 -0.3°C·최고 18.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 6.2km/h였습니다. 1948년 10월 27일, 도노라 계곡의 하늘에 안개가 뚜껑처럼 덮이며 공기가 독해졌다.",
       "significance": "대기 역전과 공해가 결합한 재난으로, 미국 대기오염 규제의 출발점이 됐다.",
       "sources": [
         {
@@ -164,8 +164,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 6.5,
       "temp_min_c": 2.4,
@@ -180,8 +180,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1904_TMIN_2m.nc?var=tmin&latitude=40.7132&longitude=285.9938&time_start=1904-10-27T00:00:00Z&time_end=1904-10-27T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1904년 10월 27일, 미국 뉴욕 시청역에서 '뉴욕 지하철 개통'의 장면이 펼쳐졌습니다. 맨해튼 지하철이 처음 문을 열어 대도시 대중교통의 새 시대를 열었다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 시청역 격자는 최저 2.4°C·최고 10.6°C, 강수량 0.4mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1904년 10월 27일, 미국 뉴욕 시청역에서 '뉴욕 지하철 개통'의 순간이 기록됐습니다. 맨해튼 지하철이 처음 문을 열어 대도시 대중교통의 새 시대를 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 시청역 격자의 기온은 최저 2.4°C·최고 10.6°C, 강수량은 0.4mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "맨해튼 지하철이 처음 문을 열어 대도시 대중교통의 새 시대를 열었다.",
       "sources": [
         {
@@ -206,7 +206,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1904년 10월 27일, 미국 뉴욕 시청역의 하늘은 20CRv3 재분석 최저 2.4°C·최고 10.6°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '뉴욕 지하철 개통'의 장면이 남았다."
+    "whyThisDaySky": "1904년 10월 27일, 미국 뉴욕 시청역의 하늘은 20CRv3 재분석 최저 2.4°C·최고 10.6°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '뉴욕 지하철 개통'의 순간이 기록됐다."
   },
   {
     "id": "kr-uiri-jeok-guto-1919",
@@ -231,8 +231,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 13.6,
       "temp_min_c": 9.8,
@@ -248,7 +248,7 @@
     },
     "editorial": {
       "summary": "1919년 10월 27일, 서울 종로 단성사에서 김도산의 연쇄극 의리적 구토가 상영됐다. 한국 영화의 시작으로 여겨지는 공연이었다.",
-      "weather_context": "20CRv3 재분석에서 이날 서울 종로 단성사 격자는 최저 9.8°C·최고 17.4°C, 강수량 0.3mm의 비 없음 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석에서 이날 서울 종로 단성사 격자의 기온은 최저 9.8°C·최고 17.4°C, 강수량은 0.3mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "한국 영화사의 출발점으로, 이후 조선 영화 운동의 씨앗이 됐다.",
       "sources": [
         {
@@ -272,7 +272,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1919년 10월 27일, 가을 구름이 흐르는 서울 단성사에서 한국 첫 영화가 스크린에 걸렸다.",
+    "whyThisDaySky": "1919년 10월 27일, 가을날 서울 단성사에서 한국 첫 영화가 스크린에 걸렸다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -302,21 +302,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 18.0,
+      "temp_c": 24.3,
       "temp_min_c": 13.0,
       "temp_max_c": 24.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 25.3,
       "station_distance_km": 1.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=2009-10-27&end_date=2009-10-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=2009-10-27&end_date=2009-10-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 10월 27일, 라이엇 게임즈가 《리그 오브 레전드》를 출시했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 흐림(WMO 3)에 최저 13.0°C·최고 24.7°C(일평균 18.0°C)였고, 강수량 0.0mm, 최대 풍속 25.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 로스앤젤레스 격자는 낮 12~15시 평균 흐림(WMO 3)에 24.3°C(이날 최저 13.0°C·최고 24.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 25.3km/h였습니다.",
       "significance": "《리그 오브 레전드》는 e스포츠의 새 장을 연 세계적 게임이 됐다.",
       "sources": [
         {

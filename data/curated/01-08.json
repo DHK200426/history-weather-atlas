@@ -90,21 +90,21 @@
       "condition_code": "snow",
       "label": "눈",
       "wmo_code": 73,
-      "temp_c": -1.1,
+      "temp_c": 0.2,
       "temp_min_c": -10.7,
       "temp_max_c": 0.3,
-      "precip_mm": 6.6,
+      "precip_mm": 0.53,
       "wind_kmh_max": 50.6,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1973-01-08&end_date=1973-01-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1973-01-08&end_date=1973-01-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1973년 1월 8일, 소련의 루나 21호가 바이코누르에서 발사됐다. 1월 15일 달 앞면의 레몬티예르 분화구에 착륙해 달 탐사 로봇 루노호트 2호를 내려놓았고, 루노호트 2호는 4개월간 39km를 이동하며 달 표면을 탐사했다.",
-      "weather_context": "ERA5 재분석에서 이날 카자흐스탄 바이코누르 우주기지 격자는 눈(WMO 73)에 최저 -10.7°C·최고 0.3°C(일평균 -1.1°C)였고, 강수량 6.6mm, 최대 풍속 50.6km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 떠올라, 달 위를 누비는 두 번째 바퀴 달린 탐사로봇을 실어 날랐다.",
+      "weather_context": "이날 카자흐스탄 바이코누르 우주기지 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 눈(WMO 73), 0.2°C(이날 최저 -10.7°C·최고 0.3°C), 시간당 평균 강수량 0.53mm, 최대 풍속 50.6km/h였습니다. 한겨울 바이코누르의 하늘을 뚫고 로켓이 떠올라, 달 위를 누비는 두 번째 바퀴 달린 탐사로봇을 실어 날랐다.",
       "significance": "달 표면 탐사로봇 루노호트 2호를 실은 임무로, 루나 21호는 무인 달 착륙과 탐사 기술의 정점을 보여줬다.",
       "sources": [
         {
@@ -163,8 +163,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -2.8,
       "temp_min_c": -7.1,
@@ -179,8 +179,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1918_TMIN_2m.nc?var=tmin&latitude=38.8899&longitude=282.9909&time_start=1918-01-08T00:00:00Z&time_end=1918-01-08T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1918년 1월 8일, 미국 워싱턴 D.C. 국회의사당에서 '윌슨의 14개조 평화 원칙'의 장면이 펼쳐졌습니다. 민족자결과 국제연맹 구상을 제시해 1차대전 후 국제 질서의 청사진이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 -7.1°C·최고 1.4°C, 강수량 0.7mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1918년 1월 8일, 미국 워싱턴 D.C. 국회의사당에서 '윌슨의 14개조 평화 원칙'의 한 장면이 펼쳐졌습니다. 민족자결과 국제연맹 구상을 제시해 1차대전 후 국제 질서의 청사진이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자의 기온은 최저 -7.1°C·최고 1.4°C, 강수량은 0.7mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "민족자결과 국제연맹 구상을 제시해 1차대전 후 국제 질서의 청사진이 됐다.",
       "sources": [
         {
@@ -205,6 +205,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1918년 1월 8일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 -7.1°C·최고 1.4°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '윌슨의 14개조 평화 원칙'의 장면이 남았다."
+    "whyThisDaySky": "1918년 1월 8일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 -7.1°C·최고 1.4°C의 기온이었고, 하늘 상태는 기록이 없었다. '윌슨의 14개조 평화 원칙'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

@@ -101,21 +101,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 9.7,
+      "temp_c": 14.4,
       "temp_min_c": 4.8,
       "temp_max_c": 15.0,
-      "precip_mm": 1.1,
+      "precip_mm": 0.08,
       "wind_kmh_max": 12.8,
       "station_distance_km": 2.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.4428&longitude=-70.6536&start_date=1973-09-11&end_date=1973-09-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.4428&longitude=-70.6536&start_date=1973-09-11&end_date=1973-09-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1973년 9월 11일, 칠레 산티아고 라 모네다 궁에서 '칠레 군사쿠데타'의 장면이 펼쳐졌습니다. 피노체트 군부가 아옌데 정부를 무너뜨려 17년 독재가 시작됐다.",
-      "weather_context": "ERA5 재분석에서 이날 칠레 산티아고 라 모네다 궁 격자는 이슬비(WMO 51)에 최저 4.8°C·최고 15.0°C(일평균 9.7°C)였고, 강수량 1.1mm, 최대 풍속 12.8km/h였습니다.",
+      "summary": "1973년 9월 11일, 칠레 산티아고 라 모네다 궁에서 '칠레 군사쿠데타'의 한 장면이 펼쳐졌습니다. 피노체트 군부가 아옌데 정부를 무너뜨려 17년 독재가 시작됐다.",
+      "weather_context": "이날 칠레 산티아고 라 모네다 궁 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 14.4°C(이날 최저 4.8°C·최고 15.0°C), 시간당 평균 강수량 0.08mm, 최대 풍속 12.8km/h였습니다.",
       "significance": "피노체트 군부가 아옌데 정부를 무너뜨려 17년 독재가 시작됐다.",
       "sources": [
         {
@@ -139,7 +139,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1973년 9월 11일, 칠레 산티아고 라 모네다 궁의 하늘은 ERA5 재분석 최저 4.8°C·최고 15.0°C의 이슬비 날씨였다. 그 하늘 아래 '칠레 군사쿠데타'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1973년 9월 11일 칠레 산티아고 라 모네다 궁의 하늘은 이슬비였고, 최저 4.8°C·최고 15.0°C였다. 그 하늘 아래 '칠레 군사쿠데타'의 장면이 남았다."
   },
   {
     "id": "world-september-11-attacks-2001",
@@ -164,24 +164,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 21.5,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 17.6,
       "temp_min_c": 16.8,
       "temp_max_c": 26.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.8,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 08시(분 46) 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7127&longitude=-74.0134&start_date=2001-09-11&end_date=2001-09-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7127&longitude=-74.0134&start_date=2001-09-11&end_date=2001-09-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2001년 9월 11일, 미국 뉴욕 월드트레이드센터에서 '9·11 테러'의 장면이 펼쳐졌습니다. 뉴욕·워싱턴 동시 다발 공격으로 테러와의 전쟁 시대가 열렸다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 월드트레이드센터 격자는 구름 조금(WMO 1)에 최저 16.8°C·최고 26.7°C(일평균 21.5°C)였고, 강수량 0.0mm, 최대 풍속 15.8km/h였습니다.",
+      "summary": "2001년 9월 11일, 미국 뉴욕 월드트레이드센터에서 '9·11 테러'의 장면이 그날의 하늘 아래 남았습니다. 뉴욕·워싱턴 동시 다발 공격으로 테러와의 전쟁 시대가 열렸다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴욕 월드트레이드센터 격자는 사건 현지 시각 8시 46분 기준 맑음(WMO 0), 17.6°C(이날 최저 16.8°C·최고 26.7°C)였고, 시간당 강수량 0.0mm, 최대 풍속 15.8km/h였습니다.",
       "significance": "뉴욕·워싱턴 동시 다발 공격으로 테러와의 전쟁 시대가 열렸다.",
       "sources": [
         {
@@ -190,7 +190,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world",
       "partly-cloudy",
@@ -206,6 +206,6 @@
     "sensitive": true,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2001년 9월 11일, 미국 뉴욕 월드트레이드센터의 하늘은 ERA5 재분석 최저 16.8°C·최고 26.7°C의 구름 조금 날씨였다. 그 하늘 아래 '9·11 테러'의 장면이 남았다."
+    "whyThisDaySky": "2001년 9월 11일, 미국 뉴욕 월드트레이드센터의 하늘은 ERA5 재분석 최저 16.8°C·최고 26.7°C의 맑음 날씨였다. '9·11 테러'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

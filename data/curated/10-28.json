@@ -114,7 +114,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1922_TMIN_2m.nc?var=tmin&latitude=41.9028&longitude=12.4964&time_start=1922-10-28T00:00:00Z&time_end=1922-10-28T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1922년 10월 28일, 이탈리아 로마에서 '무솔리니의 로마 진군'의 장면이 펼쳐졌습니다. 파시스트가 로마로 진군해 집권하며 유럽 파시즘의 모델이 됐다.",
+      "summary": "1922년 10월 28일, 이탈리아 로마에서 '무솔리니의 로마 진군'의 한 장면이 펼쳐졌습니다. 파시스트가 로마로 진군해 집권하며 유럽 파시즘의 모델이 됐다.",
       "weather_context": "20CRv3 재분석에서 이날 이탈리아 로마 격자는 최저 10.9°C·최고 16.0°C, 강수량 1.7mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "파시스트가 로마로 진군해 집권하며 유럽 파시즘의 모델이 됐다.",
       "sources": [
@@ -140,7 +140,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1922년 10월 28일, 이탈리아 로마의 하늘은 20CRv3 재분석 최저 10.9°C·최고 16.0°C의 비 내리는 날씨였다. 그 하늘 아래 '무솔리니의 로마 진군'의 장면이 남았다."
+    "whyThisDaySky": "1922년 10월 28일, 이탈리아 로마의 하늘은 20CRv3 재분석 최저 10.9°C·최고 16.0°C의 비 날씨였다. 그날 '무솔리니의 로마 진군'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "kr-shinbundang-line-opening-2011",
@@ -165,24 +165,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 12.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 16.3,
       "temp_min_c": 8.1,
       "temp_max_c": 17.3,
-      "precip_mm": 0.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 8.4,
       "station_distance_km": 0.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 0.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4979&longitude=127.0276&start_date=2011-10-28&end_date=2011-10-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4979&longitude=127.0276&start_date=2011-10-28&end_date=2011-10-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2011년 10월 28일, 신분당선 강남~정자 구간이 개통했다. 성남 분당에서 서울 강남까지 15분대에 오갈 수 있게 된 날이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 강남역 (신분당선) 격자는 이슬비(WMO 51)에 최저 8.1°C·최고 17.3°C(일평균 12.0°C)였고, 강수량 0.4mm, 최대 풍속 8.4km/h였습니다.",
+      "weather_context": "이날 대한민국 서울 강남역 (신분당선) 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 16.3°C(이날 최저 8.1°C·최고 17.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 8.4km/h였습니다.",
       "significance": "신분당선 개통으로 분당과 강남의 통근 시간이 크게 줄었다.",
       "sources": [
         {
@@ -191,7 +191,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "subway",
       "shinbundang",
@@ -206,7 +206,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2011년 10월 28일, 0.4mm 가랑비가 내리던 서울 강남역의 하늘 아래 강남~정자 구간이 열리며 분당에서 강남까지 15분대 시대가 열렸다.",
+    "whyThisDaySky": "2011년 10월 28일, 구름 조금 낀 서울 강남역의 하늘 아래 강남~정자 구간이 열리며 분당에서 강남까지 15분대 시대가 열렸다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -233,24 +233,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 12.0,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.3,
       "temp_min_c": 8.5,
       "temp_max_c": 15.6,
-      "precip_mm": 0.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 19.5,
       "station_distance_km": 4.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5239&longitude=126.9803&start_date=2005-10-28&end_date=2005-10-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5239&longitude=126.9803&start_date=2005-10-28&end_date=2005-10-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2005년 10월 28일, 서울 용산의 옛 미군기지 자리에 국립중앙박물관 새 청사가 개관했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 용산 국립중앙박물관 격자는 이슬비(WMO 53)에 최저 8.5°C·최고 15.6°C(일평균 12.0°C)였고, 강수량 0.9mm, 최대 풍속 19.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 용산 국립중앙박물관 격자는 낮 12~15시 평균 흐림(WMO 3), 15.3°C(이날 최저 8.5°C·최고 15.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 19.5km/h였습니다.",
       "significance": "국립중앙박물관 용산 이전으로 한국 최대 규모의 국립 박물관 시대가 열렸다.",
       "sources": [
         {
@@ -259,7 +259,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "museum",
       "national-museum",
@@ -274,7 +274,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2005년 10월 28일, 가랑비가 내리던 서울의 하늘 아래 옛 미군기지 자리에 국립중앙박물관 새 청사가 문을 열었다.",
+    "whyThisDaySky": "2005년 10월 28일, 흐린 서울의 하늘 아래 옛 미군기지 자리에 국립중앙박물관 새 청사가 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   }

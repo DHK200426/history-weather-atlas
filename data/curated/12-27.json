@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 26.3,
+      "wmo_code": 61,
+      "temp_c": 25.4,
       "temp_min_c": 25.2,
       "temp_max_c": 26.9,
-      "precip_mm": 18.9,
+      "precip_mm": 1.8,
       "wind_kmh_max": 33.6,
       "station_distance_km": 3.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 04시(분 51) 기준(격자 중심 거리 3.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=8.1333&longitude=-165.0167&start_date=1968-12-27&end_date=1968-12-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=8.1333&longitude=-165.0167&start_date=1968-12-27&end_date=1968-12-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1968년 12월 27일 15시 51분(UTC), 아폴로 8호의 사령선이 하와이 남서쪽 북태평양 해상(북위 8도 8분, 서경 165도 1분)에 착수했습니다. 약 10피트의 너울 속에서 우주비행사들은 구조를 기다렸고, 43분 뒤 해군 잠수부가 도착해 약 6분 만에 캡슐을 바로 세운 뒤 요크타운호로 구조했습니다.",
-      "weather_context": "ERA5 재분석에서 이날 착수 해역 격자는 비(WMO 63)가 내리고 최저 25.2°C·최고 26.9°C, 강수량 18.9mm, 최대 풍속 33.6km/h로 열대 해상의 흐린 날씨를 보였습니다. 기록에 따르면 캡슐은 해가 뜨기 전인 현지 새벽에 바다에 내렸습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 착수 해역 격자는 사건 현지 시각 4시 51분 기준 비(WMO 61)가 내리고 25.4°C(이날 최저 25.2°C·최고 26.9°C), 시간당 강수량 1.8mm, 최대 풍속 33.6km/h로 열대 해상의 흐린 날씨를 보였습니다. 기록에 따르면 캡슐은 해가 뜨기 전인 현지 새벽에 바다에 내렸습니다.",
       "significance": "인류 최초로 달 궤도를 돌고 귀환한 유인 우주선으로, 아폴로 11호의 달 착륙을 가능하게 한 임무였습니다.",
       "sources": [
         {
@@ -101,7 +101,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "clear",
-      "label": "맑고 바람 좋은 겨울날",
+      "label": "맑음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -116,7 +116,7 @@
       "source_url": "https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=365&itemID=EH88202366&viewtype=side"
     },
     "editorial": {
-      "summary": "1831년 12월 27일, 영국 플리머스 데본포트에서 '비글호 항해 출항'의 장면이 펼쳐졌습니다. 다윈이 탑승한 비글호가 플리머스에서 출항해 진화론의 토대가 된 5년 항해를 시작했다.",
+      "summary": "1831년 12월 27일, 영국 플리머스 데본포트에서 '비글호 항해 출항'의 한 장면이 펼쳐졌습니다. 다윈이 탑승한 비글호가 플리머스에서 출항해 진화론의 토대가 된 5년 항해를 시작했다.",
       "weather_context": "다윈의 비글호 일기에는 1831년 12월 27일이 '오랫동안 기다린 동풍과 함께한 아름다운 날'이었다고 적혀 있습니다. 두 차례 남서풍 폭풍에 밀려났던 비글호는 이날 플리머스에서 출항했습니다.",
       "significance": "다윈이 탑승한 비글호가 플리머스에서 출항해 진화론의 토대가 된 5년 항해를 시작했다.",
       "sources": [

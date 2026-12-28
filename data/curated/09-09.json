@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "리스본의 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 21.8,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 24.7,
       "temp_min_c": 18.8,
       "temp_max_c": 24.8,
-      "precip_mm": 0.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.9,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1945-09-09&end_date=1945-09-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1945-09-09&end_date=1945-09-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 9월 9일, 아베 노부유키 조선총독이 서울의 총독부에서 하지 중장이 이끄는 미군에 항복 문서에 서명했다. 38선 이남의 일본군과 조선총독부의 통치가 공식 종료되는 순간이었다. 같은 달 미군정이 행정권을 이어받았다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 경복궁 조선총독부 격자는 이슬비(WMO 51)에 최저 18.8°C·최고 24.8°C(일평균 21.8°C)였고, 강수량 0.2mm, 최대 풍속 14.9km/h였습니다. 1945년 9월 9일, 이슬비 내리는 서울의 하늘 아래에서 조선총독부의 항복 서명이 이뤄졌다.",
+      "weather_context": "이날 서울 경복궁 조선총독부 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 24.7°C(이날 최저 18.8°C·최고 24.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.9km/h였습니다. 1945년 9월 9일, 구름 조금 낀 서울의 하늘 아래에서 조선총독부의 항복 서명이 이뤄졌다.",
       "significance": "한반도 남부에서 35년에 걸친 일본 식민 통치의 공식 종료를 알린 날이다.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "korea",
       "1945",

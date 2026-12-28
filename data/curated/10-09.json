@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "clear",
-      "label": "맑은 밤하늘",
+      "label": "맑음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -88,24 +88,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
       "temp_c": 24.1,
       "temp_min_c": 23.4,
       "temp_max_c": 25.9,
-      "precip_mm": 73.1,
+      "precip_mm": 5.83,
       "wind_kmh_max": 82.6,
       "station_distance_km": 8.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 8.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.2700&longitude=-82.5500&start_date=2024-10-09&end_date=2024-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.2700&longitude=-82.5500&start_date=2024-10-09&end_date=2024-10-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2024년 10월 9일 밤, 허리케인 밀턴이 플로리다 서해안 시에스타키 부근에 상륙했다. 멕시코만에서 카테고리 5까지 커졌다가 조금 약해진 채 상륙했으나, 탬파 일대에 큰 비와 돌풍을 몰아왔다. 허리케인 헬렌이 플로리다를 강타한 지 2주 만에 찾아온 폭풍이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 시에스타키 격자는 폭우(WMO 65)에 최저 23.4°C·최고 25.9°C(일평균 24.1°C)였고, 강수량 73.1mm, 최대 풍속 82.6km/h였습니다. 2024년 10월 9일, 허리케인 밀턴이 플로리다 서해안의 밤하늘을 갈라놓았다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 플로리다주 시에스타키 격자는 낮 12~15시 평균 비(WMO 63), 24.1°C(이날 최저 23.4°C·최고 25.9°C)였고, 시간당 평균 강수량 5.83mm, 최대 풍속 82.6km/h였습니다. 2024년 10월 9일, 허리케인 밀턴이 플로리다 서해안의 밤하늘을 갈라놓았다.",
       "significance": "헬렌에 이어 플로리다를 강타한 대형 허리케인으로, 2024년 대서양 허리케인 시즌의 강도를 보여줬다.",
       "sources": [
         {
@@ -114,7 +114,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "usa",
       "2024",
@@ -165,24 +165,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 17.9,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 24.6,
       "temp_min_c": 13.5,
       "temp_max_c": 25.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.9,
       "station_distance_km": 4.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.4900&longitude=-64.1100&start_date=1967-10-09&end_date=1967-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.4900&longitude=-64.1100&start_date=1967-10-09&end_date=1967-10-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1967년 10월 8일 볼리비아 정부군에 붙잡힌 에르네스토 '체' 게바라는 이튿날 라 이게라의 학교에서 총살됐다. 쿠바 혁명의 주요 인물이자 혁명 이론가였던 그는 볼리비아에서 게릴라 운동을 이끌다 목숨을 잃었다. 사망한 모습의 사진은 세계적으로 퍼지며 저항의 상징이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 볼리비아 라 이게라 격자는 흐림(WMO 3)에 최저 13.5°C·최고 25.2°C(일평균 17.9°C)였고, 강수량 0.0mm, 최대 풍속 21.9km/h였습니다. 1967년 10월 9일, 볼리비아 산골 학교의 하늘 아래에서 체 게바라의 생이 끝났다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 볼리비아 라 이게라 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 24.6°C(이날 최저 13.5°C·최고 25.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 21.9km/h였습니다. 1967년 10월 9일, 볼리비아 산골 학교의 하늘 아래에서 체 게바라의 생이 끝났다.",
       "significance": "냉전 시대 라틴아메리카 혁명 운동의 상징적 인물의 죽음을 알린 사건이다.",
       "sources": [
         {
@@ -230,24 +230,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 9.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.8,
       "temp_min_c": 2.2,
       "temp_max_c": 17.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 7.7,
       "station_distance_km": 5.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2660&longitude=12.3390&start_date=1963-10-09&end_date=1963-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2660&longitude=12.3390&start_date=1963-10-09&end_date=1963-10-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1963년 10월 9일, 이탈리아 롱가로네 (바이온트 댐)에서 '바이온트 댐 산사태'의 장면이 펼쳐졌습니다. 댐 저수지 산사태로 밀려온 물이 마을을 덮쳐 2천 명 가까이 희생됐다.",
-      "weather_context": "ERA5 재분석에서 이날 이탈리아 롱가로네 (바이온트 댐) 격자는 흐림(WMO 3)에 최저 2.2°C·최고 17.0°C(일평균 9.9°C)였고, 강수량 0.0mm, 최대 풍속 7.7km/h였습니다.",
+      "weather_context": "이날 이탈리아 롱가로네 (바이온트 댐) 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 16.8°C(이날 최저 2.2°C·최고 17.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 7.7km/h였습니다.",
       "significance": "댐 저수지 산사태로 밀려온 물이 마을을 덮쳐 2천 명 가까이 희생됐다.",
       "sources": [
         {
@@ -256,7 +256,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world",
       "overcast",
@@ -272,7 +272,7 @@
     "sensitive": true,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1963년 10월 9일, 이탈리아 롱가로네 (바이온트 댐)의 하늘은 ERA5 재분석 최저 2.2°C·최고 17.0°C의 흐림 날씨였다. 그 하늘 아래 '바이온트 댐 산사태'의 장면이 남았다."
+    "whyThisDaySky": "1963년 10월 9일, 이탈리아 롱가로네 (바이온트 댐)의 하늘은 ERA5 재분석 기준 맑음이었고, 최저 2.2°C·최고 17.0°C를 기록했다. 그 하늘 아래 '바이온트 댐 산사태'의 순간이 기록됐다."
   },
   {
     "id": "world-phantom-of-the-opera-1986",
@@ -300,21 +300,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 14.4,
+      "temp_c": 18.0,
       "temp_min_c": 12.0,
       "temp_max_c": 19.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.9,
       "station_distance_km": 2.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5079&longitude=-0.1310&start_date=1986-10-09&end_date=1986-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5079&longitude=-0.1310&start_date=1986-10-09&end_date=1986-10-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1986년 10월 9일, 영국 런던 허 마제스티스 극장에서 앤드루 로이드 웨버의 뮤지컬 오페라의 유령이 초연됐다. 가스통 르루의 소설을 각색한 이 뮤지컬은 세계적인 히트작이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 허 마제스티스 극장 격자는 흐림(WMO 3)에 최저 12.0°C·최고 19.0°C(일평균 14.4°C)였고, 강수량 0.0mm, 최대 풍속 17.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 영국 런던 허 마제스티스 극장 격자는 낮 12~15시 평균 흐림(WMO 3)에 18.0°C였고(이날 최저 12.0°C·최고 19.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 17.9km/h였습니다.",
       "significance": "브로드웨이와 웨스트엔드 역사상 최장기 공연 뮤지컬 중 하나로, 세계 뮤지컬 시장을 이끌었다.",
       "sources": [
         {
@@ -365,24 +365,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 16.2,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 22.0,
       "temp_min_c": 9.6,
       "temp_max_c": 22.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.0,
       "station_distance_km": 5.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5252&longitude=126.9805&start_date=2014-10-09&end_date=2014-10-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5252&longitude=126.9805&start_date=2014-10-09&end_date=2014-10-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2014년 10월 9일 한글날, 서울 용산에 국립한글박물관이 개관했다. 한글의 가치를 담은 첫 전용 박물관이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 용산 국립한글박물관 격자는 흐림(WMO 3)에 최저 9.6°C·최고 22.6°C(일평균 16.2°C)였고, 강수량 0.0mm, 최대 풍속 9.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 용산 국립한글박물관 격자는 낮 12~15시 평균 맑음(WMO 0)에 22.0°C(이날 최저 9.6°C·최고 22.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 9.0km/h였습니다.",
       "significance": "국립한글박물관은 한글과 한글 문화를 널리 알리는 전용 기관으로 출발했다.",
       "sources": [
         {
@@ -391,7 +391,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "museum",
       "hangeul",
@@ -406,7 +406,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2014년 10월 9일, 흐린 서울의 하늘 아래 한글날에 문을 연 국립한글박물관이 한글의 가치를 담은 첫 전용 박물관이 됐다.",
+    "whyThisDaySky": "2014년 10월 9일, 맑은 서울의 하늘 아래 한글날에 문을 연 국립한글박물관이 한글의 가치를 담은 첫 전용 박물관이 됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

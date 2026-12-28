@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 28.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 35.0,
       "temp_min_c": 19.2,
       "temp_max_c": 36.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 16.7,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.8500&longitude=-106.1000&start_date=1949-06-14&end_date=1949-06-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.8500&longitude=-106.1000&start_date=1949-06-14&end_date=1949-06-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1949년 6월 14일, 미국 뉴멕시코주 홀로먼 공군기지에서 발사된 V-2 로켓이 붉은털원숭이 앨버트 2세를 태우고 고도 134km까지 올라갔다. 카르만 선을 훌쩍 넘는 높이로, 포유류가 우주에 간 첫 비행이었다. 앨버트 2세는 낙하산이 펴지지 않아 착지 과정에서 목숨을 잃었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 홀로먼 공군기지 격자는 구름 조금(WMO 2)에 최저 19.2°C·최고 36.0°C(일평균 28.1°C)였고, 강수량 0.0mm, 최대 풍속 16.7km/h였습니다. 1949년 6월 14일, 홀로먼의 하늘을 가른 V-2 로켓이 작은 원숭이를 우주로 데려갔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴멕시코주 홀로먼 공군기지 격자는 낮 12~15시 평균 맑음(WMO 0)에 35.0°C(이날 최저 19.2°C·최고 36.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 16.7km/h였습니다. 1949년 6월 14일, 홀로먼의 하늘을 가른 V-2 로켓이 작은 원숭이를 우주로 데려갔다.",
       "significance": "우주로 간 첫 포유류 실험으로, 이후 인간 우주비행을 준비한 생체 실험의 출발점이 됐다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "space",
       "1949",
@@ -90,21 +90,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 16.2,
+      "temp_c": 19.5,
       "temp_min_c": 10.8,
       "temp_max_c": 20.2,
-      "precip_mm": 0.3,
+      "precip_mm": 0.05,
       "wind_kmh_max": 11.5,
       "station_distance_km": 6.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=1940-06-14&end_date=1940-06-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=1940-06-14&end_date=1940-06-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1940년 6월 14일, 프랑스 정부가 보르도로 옮겨간 뒤 독일군이 파리에 진입했다. 파리는 큰 전투 없이 점령됐고, 시민 대부분은 이미 피난을 떠난 상태였다. 파리 점령은 나치 독일의 프랑스 전역을 굳히는 상징이 됐고, 6월 22일 프랑스는 정전협정을 맺었다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 파리 격자는 이슬비(WMO 51)에 최저 10.8°C·최고 20.2°C(일평균 16.2°C)였고, 강수량 0.3mm, 최대 풍속 11.5km/h였습니다. 1940년 6월 14일, 여름 하늘 아래 파리의 거리를 독일군 차량이 가로지르기 시작했다.",
+      "weather_context": "이날 프랑스 파리 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 19.5°C(이날 최저 10.8°C·최고 20.2°C), 시간당 평균 강수량 0.05mm, 최대 풍속 11.5km/h였습니다. 1940년 6월 14일, 여름 하늘 아래 파리의 거리를 독일군 차량이 가로지르기 시작했다.",
       "significance": "프랑스 항복을 앞둔 상징적 장면으로, 파리는 1944년 8월 해방될 때까지 점령 상태에 놓였다.",
       "sources": [
         {
@@ -163,24 +163,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 14.4,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 16.7,
       "temp_min_c": 10.3,
       "temp_max_c": 17.4,
-      "precip_mm": 0.8,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.4,
       "station_distance_km": 5.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7683&longitude=-111.9011&start_date=1998-06-14&end_date=1998-06-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7683&longitude=-111.9011&start_date=1998-06-14&end_date=1998-06-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1998년 6월 14일, 솔트레이크시티에서 열린 NBA 파이널 6차전에서 시카고 불스의 마이클 조던이 종료 5.2초 전 점프슛을 성공시켜 유타 재즈를 87-86으로 꺾었다. 불스의 6번째 우승을 확정한 ‘라스트 샷’이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 유타주 솔트레이크시티 델타 센터 격자는 이슬비(WMO 51)에 최저 10.3°C·최고 17.4°C(일평균 14.4°C)였고, 강수량 0.8mm, 최대 풍속 16.4km/h였습니다.",
+      "weather_context": "이날 미국 유타주 솔트레이크시티 델타 센터 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 16.7°C(이날 최저 10.3°C·최고 17.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.4km/h였습니다.",
       "significance": "조던의 ‘라스트 샷’은 NBA 역사상 가장 유명한 마지막 슛으로 남았다.",
       "sources": [
         {
@@ -193,7 +193,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "nba",
       "basketball",
@@ -208,7 +208,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1998년 6월 14일, 0.8mm 가랑비가 내리던 솔트레이크시티 델타 센터의 하늘 아래 종료 5.2초 전 조던이 점프슛을 꽂아 유타를 87-86으로 꺾고 6번째 우승을 확정했다.",
+    "whyThisDaySky": "1998년 6월 14일, 구름 조금 낀 솔트레이크시티 델타 센터의 하늘 아래 종료 5.2초 전 조던이 점프슛을 꽂아 유타를 87-86으로 꺾고 6번째 우승을 확정했다.",
     "time_of_day": null,
     "local_time_label": null
   }

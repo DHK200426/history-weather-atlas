@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "서식스 구릉의 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 15.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 18.7,
       "temp_min_c": 7.9,
       "temp_max_c": 22.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.9,
       "station_distance_km": 1.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 10시(분 30) 기준(격자 중심 거리 1.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=-117.8800&start_date=1947-10-14&end_date=1947-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=-117.8800&start_date=1947-10-14&end_date=1947-10-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1947년 10월 14일, 미국 공군의 시험 비행사 척 예거가 벨 X-1 로켓기 '글레머러스 글레니스'를 몰고 머록 육군 비행장 상공에서 마하 1.05로 수평 비행에 성공했다. 갈비뼈가 부러진 채 말을 탄 비행사는 B-29에서 공중 투하된 X-1로 로켓 모터를 점화해 음속의 벽을 넘었다. 이 비행은 초음속 항공 시대의 문을 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 머록 육군 비행장 격자는 흐림(WMO 3)에 최저 7.9°C·최고 22.3°C(일평균 15.1°C)였고, 강수량 0.0mm, 최대 풍속 17.9km/h였습니다. 1947년 10월 14일, 모하비 사막 상공에서 벨 X-1이 '쾅' 소리와 함께 음속을 넘었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 캘리포니아주 머록 육군 비행장 격자는 사건 현지 시각 10시 30분 기준 맑음(WMO 0), 18.7°C(이날 최저 7.9°C·최고 22.3°C)였고, 시간당 강수량 0.0mm, 최대 풍속 17.9km/h였습니다. 1947년 10월 14일, 모하비 사막 상공에서 벨 X-1이 '쾅' 소리와 함께 음속을 넘었다.",
       "significance": "유인 항공기의 첫 수평 초음속 비행으로, 초음속 비행 시대의 출발점이다.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "usa",
       "1947",
@@ -168,21 +168,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 17.2,
+      "temp_c": 23.1,
       "temp_min_c": 9.5,
       "temp_max_c": 24.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.8,
       "station_distance_km": 5.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3943&longitude=-104.5230&start_date=2012-10-14&end_date=2012-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3943&longitude=-104.5230&start_date=2012-10-14&end_date=2012-10-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2012년 10월 14일, 오스트리아 출신 펠릭스 바움가르트너가 미국 뉴멕시코주 상공 39km 성층권에서 자유낙하해 음속을 돌파했다. 레드불 스트라토스 프로젝트의 일환이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 로즈웰 격자는 맑음(WMO 0)에 최저 9.5°C·최고 24.3°C(일평균 17.2°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴멕시코주 로즈웰 격자는 낮 12~15시 평균 맑음(WMO 0), 23.1°C(이날 최저 9.5°C·최고 24.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
       "significance": "인간이 음속의 벽을 넘은 최초의 자유낙하로, 항공우주와 스포츠 한계에 도전한 기록이 됐다.",
       "sources": [
         {
@@ -301,24 +301,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 15.2,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 20.9,
       "temp_min_c": 8.2,
       "temp_max_c": 21.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.5,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2016-10-14&end_date=2016-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2016-10-14&end_date=2016-10-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 10월 14일, 조남주 작가의 장편소설 《82년생 김지영》이 민음사에서 출간됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 8.2°C·최고 21.4°C(일평균 15.2°C)였고, 강수량 0.0mm, 최대 풍속 8.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 맑음(WMO 0), 20.9°C(이날 최저 8.2°C·최고 21.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 8.5km/h였습니다.",
       "significance": "《82년생 김지영》은 한국 사회의 젠더 담론과 세대 공감을 불러일으킨 대표 소설이 됐다.",
       "sources": [
         {
@@ -327,7 +327,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "book",
       "cho-nam-joo",
@@ -342,7 +342,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2016년 10월 14일, 잔뜩 흐린 서울의 하늘 아래 조남주의 장편소설 《82년생 김지영》이 민음사에서 출간됐다.",
+    "whyThisDaySky": "2016년 10월 14일, 맑은 서울의 하늘 아래 조남주의 장편소설 《82년생 김지영》이 민음사에서 출간됐다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -369,24 +369,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 23.0,
+      "temp_c": 28.9,
       "temp_min_c": 16.4,
       "temp_max_c": 29.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 6.5,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3230&longitude=-122.0322&start_date=2011-10-14&end_date=2011-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3230&longitude=-122.0322&start_date=2011-10-14&end_date=2011-10-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2011년 10월 14일, 음성 비서 시리를 탑재한 아이폰 4S가 출시됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 쿠퍼티노 격자는 흐림(WMO 3)에 최저 16.4°C·최고 29.3°C(일평균 23.0°C)였고, 강수량 0.0mm, 최대 풍속 6.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 캘리포니아주 쿠퍼티노 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 28.9°C(이날 최저 16.4°C·최고 29.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 6.5km/h였습니다.",
       "significance": "아이폰 4S의 시리는 스마트폰 음성 인터페이스의 대중화를 이끌었다.",
       "sources": [
         {
@@ -410,7 +410,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2011년 10월 14일, 흐린 쿠퍼티노의 하늘 아래 음성 비서 시리를 탑재한 아이폰 4S가 출시되며 스마트폰과의 대화가 시작됐다.",
+    "whyThisDaySky": "2011년 10월 14일, 구름 많은 쿠퍼티노의 하늘 아래 음성 비서 시리를 탑재한 아이폰 4S가 출시되며 스마트폰과의 대화가 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -437,24 +437,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 24.2,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.7,
       "temp_min_c": 21.4,
       "temp_max_c": 28.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.4,
       "station_distance_km": 7.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 12시(분 06) 기준(격자 중심 거리 7.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2024-10-14&end_date=2024-10-14&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2024-10-14&end_date=2024-10-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2024년 10월 14일, NASA의 유로파 클리퍼가 목성의 얼음 위성 유로파를 향해 발사됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 LC-39A (유로파 클리퍼 발사) 격자는 구름 조금(WMO 1)에 최저 21.4°C·최고 28.4°C(일평균 24.2°C)였고, 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
+      "weather_context": "이날 미국 플로리다주 케네디 우주센터 LC-39A (유로파 클리퍼 발사) 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 12시 06분 기준 맑음(WMO 0), 25.7°C(이날 최저 21.4°C·최고 28.4°C), 시간당 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
       "significance": "유로파 클리퍼는 얼음 아래 바다를 품은 유로파의 생명 가능성을 탐사할 임무다.",
       "sources": [
         {
@@ -463,7 +463,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "space",
       "europa-clipper",
@@ -478,7 +478,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2024년 10월 14일, 구름 조금 낀 케네디 우주센터 LC-39A의 하늘 아래 NASA의 유로파 클리퍼가 목성의 얼음 위성 유로파를 향해 발사됐다.",
+    "whyThisDaySky": "2024년 10월 14일, 맑은 케네디 우주센터 LC-39A의 하늘 아래 NASA의 유로파 클리퍼가 목성의 얼음 위성 유로파를 향해 발사됐다.",
     "time_of_day": "afternoon",
     "local_time_label": "오후 12:06 (EDT)"
   }

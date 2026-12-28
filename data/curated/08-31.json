@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
-      "temp_c": 24.2,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 24.5,
       "temp_min_c": 23.6,
       "temp_max_c": 24.8,
-      "precip_mm": 167.5,
+      "precip_mm": 5.4,
       "wind_kmh_max": 54.4,
       "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 17시(분 00) 기준(격자 중심 거리 2.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6000&longitude=127.2800&start_date=2002-08-31&end_date=2002-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6000&longitude=127.2800&start_date=2002-08-31&end_date=2002-08-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2002년 8월 31일, 태풍 루사가 전남 고흥 부근에 상륙해 한반도를 가로질렀다. 강릉에서는 하루 강수량 870.5mm를 기록해 대한민국 일강수량 최고 기록이 됐다. 이 태풍으로 사망·실종 246명과 5조 원이 넘는 재산 피해가 났다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 전남 고흥 격자는 폭우(WMO 65)에 최저 23.6°C·최고 24.8°C(일평균 24.2°C)였고, 강수량 167.5mm, 최대 풍속 54.4km/h였습니다. 2002년 8월 31일, 폭우가 쏟아지는 고흥의 하늘 아래로 태풍 루사가 상륙했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 전남 고흥 격자는 사건 현지 시각 17시 기준 비(WMO 63), 24.5°C(이날 최저 23.6°C·최고 24.8°C)였고, 시간당 강수량 5.4mm, 최대 풍속 54.4km/h였습니다. 2002년 8월 31일, 비 내리는 고흥의 하늘 아래로 태풍 루사가 상륙했다.",
       "significance": "한국 기상 관측 사상 최고의 일강수량을 남긴 태풍으로, 집중호우 대응과 재난 예보 체계를 바꿨다.",
       "sources": [
         {
@@ -52,7 +52,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "korea",
       "2002",
@@ -77,7 +77,7 @@
       "captionKo": "2002년 8월 31일 한반도에 상륙한 태풍 루사 — 기상위성 촬영",
       "verified": true
     },
-    "whyThisDaySky": "2002년 8월 31일, 폭우가 쏟아지는 고흥의 하늘 아래로 태풍 루사가 상륙해 하루 870.5mm의 비를 남겼다.",
+    "whyThisDaySky": "2002년 8월 31일, 비 내리는 고흥의 하늘 아래로 태풍 루사가 상륙해 하루 870.5mm의 비를 남겼다.",
     "time_of_day": "afternoon",
     "local_time_label": "오후 5시 무렵"
   },
@@ -106,22 +106,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 16.0,
+      "wmo_code": 51,
+      "temp_c": 18.6,
       "temp_min_c": 13.7,
       "temp_max_c": 19.2,
-      "precip_mm": 2.2,
+      "precip_mm": 0.4,
       "wind_kmh_max": 17.1,
       "station_distance_km": 2.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 16시(분 40) 기준(격자 중심 거리 2.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.4000&longitude=18.6700&start_date=1980-08-31&end_date=1980-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.4000&longitude=18.6700&start_date=1980-08-31&end_date=1980-08-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1980년 8월 31일, 폴란드 그단스크의 레닌 조선소에서 정부 대표와 연합파업위원회가 그단스크 협정에 서명했다. 협정은 자유 노조 결성 권리를 인정했고, 이는 9월 독립자치노동조합 '연대'(솔리다르노시치)의 창설로 이어졌다. 1980년 여름 파업 물결의 절정이었다.",
-      "weather_context": "ERA5 재분석에서 이날 폴란드 그단스크 조선소 격자는 이슬비(WMO 55)에 최저 13.7°C·최고 19.2°C(일평균 16.0°C)였고, 강수량 2.2mm, 최대 풍속 17.1km/h였습니다. 1980년 8월 31일, 이슬비가 흩날리는 그단스크의 하늘 아래에서 정부와 노동자 대표가 서명했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 폴란드 그단스크 조선소 격자는 사건 현지 시각 16시 40분 기준 이슬비(WMO 51)에 18.6°C(이날 최저 13.7°C·최고 19.2°C)였고, 시간당 강수량 0.4mm, 최대 풍속 17.1km/h였습니다. 1980년 8월 31일, 이슬비가 흩날리는 그단스크의 하늘 아래에서 정부와 노동자 대표가 서명했다.",
       "significance": "동유럽 공산권에서 처음 자유 노조가 인정된 날로, 폴란드 민주화와 냉전 종식의 물꼬를 텄다.",
       "sources": [
         {
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 25.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 23.4,
       "temp_min_c": 22.4,
       "temp_max_c": 28.4,
-      "precip_mm": 4.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 8.4,
       "station_distance_km": 1.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 00시(분 00) 기준(격자 중심 거리 1.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=3.1390&longitude=101.6870&start_date=1957-08-31&end_date=1957-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=3.1390&longitude=101.6870&start_date=1957-08-31&end_date=1957-08-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1957년 8월 31일, 말라야 연방이 영국 식민 통치에서 독립했다. 쿠알라룸푸르의 메르데카 경기장에서 자정 무렵 영국 국기가 내려가고 새 국가의 국기가 게양됐다. 초대 총리 툰쿠 압둘 라만이 '메르데카(독립)'를 세 번 외친 순간은 말레이시아 국가 형성의 상징이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 말라야 쿠알라룸푸르 격자는 비(WMO 61)에 최저 22.4°C·최고 28.4°C(일평균 25.3°C)였고, 강수량 4.1mm, 최대 풍속 8.4km/h였습니다. 1957년 8월 31일, 비가 흩날리는 쿠알라룸푸르의 밤하늘 아래에서 말라야의 새 국기가 올라갔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 말라야 쿠알라룸푸르 격자는 사건 현지 시각 0시 기준 구름 조금(WMO 1)에 23.4°C였고(이날 최저 22.4°C·최고 28.4°C), 시간당 강수량 0.0mm, 최대 풍속 8.4km/h였습니다. 1957년 8월 31일, 구름 조금 낀 쿠알라룸푸르의 밤하늘 아래에서 말라야의 새 국기가 올라갔다.",
       "significance": "영국 식민지 동남아의 독립을 대표하는 날로, 훗날 말레이시아 연방의 출발점이 됐다.",
       "sources": [
         {
@@ -201,7 +201,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "malaysia",
       "1957",
@@ -253,24 +253,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 26.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 3,
+      "temp_c": 28.8,
       "temp_min_c": 24.0,
       "temp_max_c": 29.7,
-      "precip_mm": 0.5,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.3,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2020-08-31&end_date=2020-08-31&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2020-08-31&end_date=2020-08-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2020년 8월 31일, 대한민국 서울에서 'BTS 빌보드 핫100 1위'의 장면이 펼쳐졌습니다. 한국 가수로는 처음으로 빌보드 싱글 차트 정상에 올라 K팝의 세계적 확산을 보여줬다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 51)에 최저 24.0°C·최고 29.7°C(일평균 26.3°C)였고, 강수량 0.5mm, 최대 풍속 16.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 조금(WMO 3), 28.8°C(이날 최저 24.0°C·최고 29.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 16.3km/h였습니다.",
       "significance": "한국 가수로는 처음으로 빌보드 싱글 차트 정상에 올라 K팝의 세계적 확산을 보여줬다.",
       "sources": [
         {
@@ -279,7 +279,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "kr",
       "drizzle",
@@ -295,6 +295,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2020년 8월 31일, 대한민국 서울의 하늘은 ERA5 재분석 최저 24.0°C·최고 29.7°C의 이슬비 날씨였다. 그 하늘 아래 'BTS 빌보드 핫100 1위'의 장면이 남았다."
+    "whyThisDaySky": "2020년 8월 31일, 대한민국 서울의 하늘은 ERA5 재분석 최저 24.0°C·최고 29.7°C의 구름 조금 날씨였다. 그 하늘 아래 'BTS 빌보드 핫100 1위'의 장면이 남았다."
   }
 ]

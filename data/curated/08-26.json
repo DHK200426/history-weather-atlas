@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "출항 기록",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 14.4,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.1,
       "temp_min_c": 10.4,
       "temp_max_c": 17.8,
-      "precip_mm": 0.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 6.9,
       "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1700&longitude=11.5500&start_date=1972-08-26&end_date=1972-08-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.1700&longitude=11.5500&start_date=1972-08-26&end_date=1972-08-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1972년 8월 26일, 제20회 하계 올림픽이 서독 뮌헨의 올림픽 경기장에서 개막했다. 1936년 베를린 대회 이후 독일에서 열린 두 번째 하계 올림픽이었다. 대회는 9월 11일까지 이어졌으나, 9월 5일 팔레스타인 무장단체의 이스라엘 선수단 인질 사건으로 비극을 겪었다.",
-      "weather_context": "ERA5 재분석에서 이날 서독 뮌헨 격자는 이슬비(WMO 51)에 최저 10.4°C·최고 17.8°C(일평균 14.4°C)였고, 강수량 0.2mm, 최대 풍속 6.9km/h였습니다. 1972년 8월 26일, 이슬비가 내리는 뮌헨 올림픽 공원의 하늘 아래에서 개회식이 열렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서독 뮌헨 격자는 낮 12~15시 평균 흐림(WMO 3)에 17.1°C(이날 최저 10.4°C·최고 17.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 6.9km/h였습니다. 1972년 8월 26일, 흐린 뮌헨 올림픽 공원의 하늘 아래에서 개회식이 열렸다.",
       "significance": "전후 독일의 민주적 이미지를 보여주려던 대회로, 스포츠와 국제 정치의 어두운 측면을 함께 남겼다.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "germany",
       "1972",
@@ -138,7 +138,7 @@
       "captionKo": "1972년 8월 26일 뮌헨 올림픽 개회식 입장 행렬",
       "verified": true
     },
-    "whyThisDaySky": "1972년 8월 26일, 이슬비 내리는 뮌헨의 하늘 아래에서 제20회 올림픽이 개막했다."
+    "whyThisDaySky": "1972년 8월 26일, 흐린 뮌헨의 하늘 아래에서 제20회 올림픽이 개막했다."
   },
   {
     "id": "world-19th-amendment-certified-1920",
@@ -163,8 +163,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 19.2,
       "temp_min_c": 13.6,
@@ -179,8 +179,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1920_TMIN_2m.nc?var=tmin&latitude=38.8950&longitude=282.9680&time_start=1920-08-26T00:00:00Z&time_end=1920-08-26T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1920년 8월 26일, 미국 워싱턴 D.C.에서 '여성참정권 수정헌법 인증'의 장면이 펼쳐졌습니다. 미국 헌법 19조가 인증돼 여성의 투표권이 연방 차원에서 보장됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 격자는 최저 13.6°C·최고 24.9°C, 강수량 0.4mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1920년 8월 26일, 미국 워싱턴 D.C.에서 '여성참정권 수정헌법 인증'의 장면이 그날의 하늘 아래 남았습니다. 미국 헌법 19조가 인증돼 여성의 투표권이 연방 차원에서 보장됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 격자의 기온은 최저 13.6°C·최고 24.9°C, 강수량은 0.4mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "미국 헌법 19조가 인증돼 여성의 투표권이 연방 차원에서 보장됐다.",
       "sources": [
         {
@@ -205,7 +205,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1920년 8월 26일, 미국 워싱턴 D.C.의 하늘은 20CRv3 재분석 최저 13.6°C·최고 24.9°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '여성참정권 수정헌법 인증'의 장면이 남았다."
+    "whyThisDaySky": "1920년 8월 26일, 미국 워싱턴 D.C.의 하늘은 20CRv3 재분석 최저 13.6°C·최고 24.9°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '여성참정권 수정헌법 인증'의 장면이 남았다."
   },
   {
     "id": "world-your-name-release-2016",
@@ -232,22 +232,22 @@
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 26.5,
+      "wmo_code": 1,
+      "temp_c": 29.9,
       "temp_min_c": 23.2,
       "temp_max_c": 30.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.7,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2016-08-26&end_date=2016-08-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2016-08-26&end_date=2016-08-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 8월 26일, 신카이 마코토 감독의 《너의 이름은》이 일본에서 개봉했다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 격자는 구름 조금(WMO 2)에 최저 23.2°C·최고 30.2°C(일평균 26.5°C)였고, 강수량 0.0mm, 최대 풍속 18.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 일본 도쿄 격자는 낮 12~15시 평균 구름 조금(WMO 1), 29.9°C(이날 최저 23.2°C·최고 30.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.7km/h였습니다.",
       "significance": "《너의 이름은》은 신카이 마코토를 세계적 감독으로 만든 2016년 최고 화제작이 됐다.",
       "sources": [
         {

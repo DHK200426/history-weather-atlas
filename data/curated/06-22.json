@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.6,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 27.9,
       "temp_min_c": 17.8,
       "temp_max_c": 28.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.8,
       "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=1965-06-22&end_date=1965-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5660&longitude=126.9780&start_date=1965-06-22&end_date=1965-06-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1965년 6월 22일, 대한민국과 일본은 서울에서 '대한민국과 일본국 간의 기본관계에 관한 조약'(한일기본조약)을 조인했다. 1951년부터 다섯 차례에 걸친 회담 끝에 이뤄진 국교 정상화였고, 조약에는 청구권 협정 등 네 개의 협정과 25개 문서가 딸렸다. 이 조약은 같은 해 12월 발효됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 17.8°C·최고 28.4°C(일평균 22.6°C)였고, 강수량 0.0mm, 최대 풍속 15.8km/h였습니다. 1965년 6월 22일, 초여름 서울에서 한일 양국의 대표가 조약에 서명했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 맑음(WMO 0)에 27.9°C였고(이날 최저 17.8°C·최고 28.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 15.8km/h였습니다. 1965년 6월 22일, 초여름 서울에서 한일 양국의 대표가 조약에 서명했다.",
       "significance": "한일 국교 정상화의 법적 기초로, 이후 양국 관계의 틀을 정했다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "korea",
       "1965",
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 17.6,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 21.7,
       "temp_min_c": 10.9,
       "temp_max_c": 22.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.8,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.1000&longitude=23.7000&start_date=1941-06-22&end_date=1941-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.1000&longitude=23.7000&start_date=1941-06-22&end_date=1941-06-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1941년 6월 22일 새벽, 독일과 추축국 군대가 길이 2,900km의 국경을 따라 소련을 침공했다. 380만 명이 넘는 병력이 동원된 인류 역사상 최대 규모의 군사 공격이었다. 독일군은 초반에 크게 진격했지만, 소련의 반격과 겨울, 긴 보급선에 부딪혀 결국 모스크바 앞에서 멈췄다.",
-      "weather_context": "ERA5 재분석에서 이날 소련 서부 국경 격자는 흐림(WMO 3)에 최저 10.9°C·최고 22.3°C(일평균 17.6°C)였고, 강수량 0.0mm, 최대 풍속 18.8km/h였습니다. 1941년 6월 22일 새벽, 소련 서부 국경의 하늘에 포화가 번지며 침공이 시작됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 소련 서부 국경 격자는 낮 12~15시 평균 맑음(WMO 0)에 21.7°C(이날 최저 10.9°C·최고 22.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.8km/h였습니다. 1941년 6월 22일 새벽, 소련 서부 국경의 하늘에 포화가 번지며 침공이 시작됐다.",
       "significance": "제2차 세계대전의 최대 전선을 연 공격으로, 이후 독일의 패배로 이어지는 전환의 출발점이 됐다.",
       "sources": [
         {
@@ -124,7 +124,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "ww2",
       "1941",
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 17.9,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 23.9,
       "temp_min_c": 11.3,
       "temp_max_c": 24.5,
-      "precip_mm": 2.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.2,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4147&longitude=2.8261&start_date=1940-06-22&end_date=1940-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.4147&longitude=2.8261&start_date=1940-06-22&end_date=1940-06-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1940년 6월 22일, 프랑스 콩피에뉴에서 '프랑스 항복'의 장면이 펼쳐졌습니다. 독일이 서유럽을 제압하며 전쟁의 판도가 나치 우세로 기울었다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 콩피에뉴 격자는 비(WMO 61)에 최저 11.3°C·최고 24.5°C(일평균 17.9°C)였고, 강수량 2.9mm, 최대 풍속 14.2km/h였습니다.",
+      "summary": "1940년 6월 22일, 프랑스 콩피에뉴에서 '프랑스 항복'의 장면이 그날의 하늘 아래 남았습니다. 독일이 서유럽을 제압하며 전쟁의 판도가 나치 우세로 기울었다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 프랑스 콩피에뉴 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 23.9°C(이날 최저 11.3°C·최고 24.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.2km/h였습니다.",
       "significance": "독일이 서유럽을 제압하며 전쟁의 판도가 나치 우세로 기울었다.",
       "sources": [
         {
@@ -201,7 +201,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "rain",
@@ -216,7 +216,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1940년 6월 22일, 프랑스 콩피에뉴의 하늘은 ERA5 재분석 최저 11.3°C·최고 24.5°C의 비 날씨였다. 그 하늘 아래 '프랑스 항복'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1940년 6월 22일 프랑스 콩피에뉴의 하늘은 구름 조금이었고, 최저 11.3°C·최고 24.5°C였다. 그 하늘 아래 '프랑스 항복'의 순간이 기록됐다."
   },
   {
     "id": "kr-world-cup-spain-shootout-2002",
@@ -244,21 +244,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 23.1,
+      "temp_c": 29.2,
       "temp_min_c": 17.7,
       "temp_max_c": 29.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.5,
       "station_distance_km": 4.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1681&longitude=126.8889&start_date=2002-06-22&end_date=2002-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1681&longitude=126.8889&start_date=2002-06-22&end_date=2002-06-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2002년 6월 22일, 광주월드컵경기장에서 열린 8강전에서 한국은 스페인과 0-0으로 비긴 뒤 승부차기에서 5-3으로 이기며 월드컵 4강에 올랐다. 골키퍼 이운재가 승부차기에서 선방을 보여줬다.",
-      "weather_context": "ERA5 재분석에서 이날 광주월드컵경기장 격자는 흐림(WMO 3)에 최저 17.7°C·최고 29.8°C(일평균 23.1°C)였고, 강수량 0.0mm, 최대 풍속 9.5km/h였습니다.",
+      "weather_context": "이날 광주월드컵경기장 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 29.2°C(이날 최저 17.7°C·최고 29.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.5km/h였습니다.",
       "significance": "아시아 최초의 월드컵 4강 진출로, 2002년 한일 월드컵 한국의 돌풍을 절정에 이르게 했다.",
       "sources": [
         {
@@ -309,24 +309,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 15.7,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 19.6,
       "temp_min_c": 12.2,
       "temp_max_c": 19.9,
-      "precip_mm": 12.7,
+      "precip_mm": 0.12,
       "wind_kmh_max": 6.9,
       "station_distance_km": 6.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3029&longitude=-99.1505&start_date=1986-06-22&end_date=1986-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3029&longitude=-99.1505&start_date=1986-06-22&end_date=1986-06-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1986년 6월 22일, 멕시코시티 아즈테카 스타디움에서 열린 월드컵 8강 아르헨티나와 잉글랜드전에서 마라도나가 신의 손 골과 세기의 골을 잇달아 터뜨렸다. 아르헨티나는 2-1로 이겼다.",
-      "weather_context": "ERA5 재분석에서 이날 멕시코 멕시코시티 아즈테카 스타디움 격자는 비(WMO 63)에 최저 12.2°C·최고 19.9°C(일평균 15.7°C)였고, 강수량 12.7mm, 최대 풍속 6.9km/h였습니다.",
+      "weather_context": "이날 멕시코 멕시코시티 아즈테카 스타디움 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 19.6°C(이날 최저 12.2°C·최고 19.9°C), 시간당 평균 강수량 0.12mm, 최대 풍속 6.9km/h였습니다.",
       "significance": "축구 역사상 가장 유명한 골들로 남은 경기로, 마라도나의 전성기를 상징한다.",
       "sources": [
         {
@@ -335,7 +335,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "diego-maradona",
       "hand-of-god",
@@ -350,7 +350,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1986년 6월 22일, 12.7mm의 비가 내리는 멕시코시티에서 마라도나의 왼손과 왼발이 역사를 썼다.",
+    "whyThisDaySky": "1986년 6월 22일, 0.12mm의 이슬비가 내리는 멕시코시티에서 마라도나의 왼손과 왼발이 역사를 썼다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -377,24 +377,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 16.8,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 20.9,
       "temp_min_c": 12.1,
       "temp_max_c": 21.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 19.9,
       "station_distance_km": 4.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.8587&longitude=31.0218&start_date=2010-06-22&end_date=2010-06-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.8587&longitude=31.0218&start_date=2010-06-22&end_date=2010-06-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 6월 22일, 더반에서 열린 2010 남아공 월드컵 조별리그 나이지리아전에서 한국이 2-2 무승부를 거뒀다. 이정수와 박주영이 골을 넣으며 원정 월드컵 첫 16강 진출을 확정했다.",
-      "weather_context": "ERA5 재분석에서 이날 남아프리카공화국 더반 격자는 흐림(WMO 3)에 최저 12.1°C·최고 21.4°C(일평균 16.8°C)였고, 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
+      "weather_context": "이날 남아프리카공화국 더반 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 2), 20.9°C(이날 최저 12.1°C·최고 21.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
       "significance": "2010년 남아공에서 한국이 사상 첫 원정 월드컵 16강에 오른 밤이었다.",
       "sources": [
         {
@@ -418,7 +418,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2010년 6월 22일, 잔뜩 흐린 더반의 하늘 아래 이정수와 박주영의 골로 한국이 나이지리아와 2-2로 비기며 사상 첫 원정 16강에 올랐다.",
+    "whyThisDaySky": "2010년 6월 22일, 구름 조금 낀 더반의 하늘 아래 이정수와 박주영의 골로 한국이 나이지리아와 2-2로 비기며 사상 첫 원정 16강에 올랐다.",
     "time_of_day": null,
     "local_time_label": null
   }

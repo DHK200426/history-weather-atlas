@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 19.2,
       "temp_min_c": 12.8,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1894년 5월 31일(음력 4월 27일), 황룡촌 전투에서 승리한 전봉준의 동학농민군이 전주성에 들어갔다. 농민군은 전주성을 장악하고 폐정 개혁을 요구했고, 정부는 청국군을 끌어들이는 한편 농민군과 전주화약을 맺었다. 이 과정에서 조선에 들어온 일본군이 이후 청일전쟁의 도화선이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 조선 전라도 전주성 격자는 최저 12.8°C·최고 25.6°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1894년 5월 31일, 전주성의 성문이 열리고 동학농민군이 호남의 중심 도시로 들어섰다.",
+      "weather_context": "20CRv3 재분석에서 이날 조선 전라도 전주성 격자의 기온은 최저 12.8°C·최고 25.6°C, 강수량은 0.1mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1894년 5월 31일, 전주성의 성문이 열리고 동학농민군이 호남의 중심 도시로 들어섰다.",
       "significance": "동학 농민 혁명의 절정으로, 전주화약과 청·일 양군의 개입을 불러왔다.",
       "sources": [
         {
@@ -179,7 +179,7 @@
       "grade": "S",
       "measurement": "instrumental",
       "condition_code": "rain",
-      "label": "약한 비 · 선선함",
+      "label": "비",
       "wmo_code": null,
       "temp_c": 19.9,
       "temp_min_c": 16.4,

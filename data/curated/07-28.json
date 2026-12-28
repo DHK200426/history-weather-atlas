@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 24.1,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.1,
       "temp_min_c": 22.6,
       "temp_max_c": 26.1,
-      "precip_mm": 15.3,
+      "precip_mm": 0.2,
       "wind_kmh_max": 15.7,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 03시(분 42) 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6300&longitude=118.1800&start_date=1976-07-28&end_date=1976-07-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6300&longitude=118.1800&start_date=1976-07-28&end_date=1976-07-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1976년 7월 28일 새벽 3시 42분, 중국 허베이성 탕산에서 규모 7.6의 지진이 일어났다. 도시 건물의 85%가 무너지고 전력·통신·철도가 끊겼으며, 공식 집계로 24만2천 명이 숨졌다. 역사학자들은 30만 명 이상이 숨진 것으로 보기도 하며, 20세기 최악의 지진 중 하나로 남았다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 허베이성 탕산 격자는 비(WMO 61)에 최저 22.6°C·최고 26.1°C(일평균 24.1°C)였고, 강수량 15.3mm, 최대 풍속 15.7km/h였습니다. 1976년 7월 28일 새벽, 비가 내리는 탕산의 하늘 아래에서 도시가 순식간에 무너져 내렸다.",
+      "weather_context": "이날 중국 허베이성 탕산 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 3시 42분 기준 이슬비(WMO 51), 23.1°C(이날 최저 22.6°C·최고 26.1°C), 시간당 강수량 0.2mm, 최대 풍속 15.7km/h였습니다. 1976년 7월 28일 새벽, 이슬비 내리는 탕산의 하늘 아래에서 도시가 순식간에 무너져 내렸다.",
       "significance": "20세기 최악의 지진 참사 중 하나로, 중국의 지진 예보와 건축 기준에 큰 과제를 남겼다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "china",
       "1976",
@@ -116,7 +116,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1914_TMIN_2m.nc?var=tmin&latitude=48.2082&longitude=16.3738&time_start=1914-07-28T00:00:00Z&time_end=1914-07-28T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1914년 7월 28일, 오스트리아-헝가리 빈에서 '제1차 세계대전 발발'의 장면이 펼쳐졌습니다. 오스트리아-헝가리가 세르비아에 선전포고하며 유럽 대전이 시작됐다.",
+      "summary": "1914년 7월 28일, 오스트리아-헝가리 빈에서 '제1차 세계대전 발발'의 장면이 그날의 하늘 아래 남았습니다. 오스트리아-헝가리가 세르비아에 선전포고하며 유럽 대전이 시작됐다.",
       "weather_context": "20CRv3 재분석에서 이날 오스트리아-헝가리 빈 격자는 최저 9.4°C·최고 17.9°C, 강수량 4.1mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "오스트리아-헝가리가 세르비아에 선전포고하며 유럽 대전이 시작됐다.",
       "sources": [
@@ -141,7 +141,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1914년 7월 28일, 오스트리아-헝가리 빈의 하늘은 20CRv3 재분석 최저 9.4°C·최고 17.9°C의 비 내리는 날씨였다. 그 하늘 아래 '제1차 세계대전 발발'의 장면이 남았다."
+    "whyThisDaySky": "20CRv3 재분석에서 1914년 7월 28일 오스트리아-헝가리 빈의 하늘은 비였고, 최저 9.4°C·최고 17.9°C였다. '제1차 세계대전 발발'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "world-ikea-founded-1943",
@@ -169,21 +169,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 20.4,
+      "temp_c": 24.3,
       "temp_min_c": 15.7,
       "temp_max_c": 24.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.0,
       "station_distance_km": 5.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.5544&longitude=14.3490&start_date=1943-07-28&end_date=1943-07-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.5544&longitude=14.3490&start_date=1943-07-28&end_date=1943-07-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1943년 7월 28일, 잉바르 캄프라드가 17세의 나이로 스웨덴 엘름훌트에서 이케아를 창업했다.",
-      "weather_context": "ERA5 재분석에서 이날 스웨덴 엘름훌트 격자는 흐림(WMO 3)에 최저 15.7°C·최고 24.7°C(일평균 20.4°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 스웨덴 엘름훌트 격자는 낮 12~15시 평균 흐림(WMO 3)에 24.3°C였고(이날 최저 15.7°C·최고 24.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
       "significance": "이케아는 세계 최대 가구 기업으로 성장해 주거 문화를 바꿨다.",
       "sources": [
         {

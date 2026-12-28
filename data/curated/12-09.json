@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -9.2,
       "temp_min_c": -12.5,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1935년 12월 9일 이른 아침, 경찰과 군대가 학생들을 막기 위해 여러 학교를 포위하고 시청자이먼(西直門) 문을 닫았다. 학생들은 봉쇄선을 뚫고 시다이와 동 장안가로 행진했고, 경찰과 군대의 봉쇄에 막힌 칭화대·베이징대 학생들은 도성 밖에서 추위를 견디며 길을 지켰다. 이 시위는 곧 전국으로 번져 항일 구국운동이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 중화민국 베이핑 격자는 최저 -12.5°C·최고 -5.9°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1935년 12월 9일, 베이핑의 매서운 추위 속에서 문 밖으로 밀려난 학생들이 성벽 앞 거리에서 하루를 버텼다.",
+      "weather_context": "20CRv3 재분석에서 이날 중화민국 베이핑 격자의 기온은 최저 -12.5°C·최고 -5.9°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1935년 12월 9일, 베이핑의 매서운 추위 속에서 문 밖으로 밀려난 학생들이 성벽 앞 거리에서 하루를 버텼다.",
       "significance": "일본의 화북 침략에 맞선 전국적 항일 운동의 출발점으로, 1936년 시안 사건 등에 영향을 주었다.",
       "sources": [
         {
@@ -99,24 +99,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 26.3,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 28.5,
       "temp_min_c": 24.2,
       "temp_max_c": 28.8,
-      "precip_mm": 19.0,
+      "precip_mm": 0.68,
       "wind_kmh_max": 10.0,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.8000&longitude=39.2800&start_date=1961-12-09&end_date=1961-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.8000&longitude=39.2800&start_date=1961-12-09&end_date=1961-12-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1961년 12월 9일, 영국령이던 탕가니카가 독립해 엘리자베스 2세를 국가원수로 둔 영연방 자치령이 됐다. 탕가니카는 오늘날 탄자니아의 본토 부분으로, 1963년 공화국이 됐고 1964년 잔지바르와 합쳐 탄자니아가 됐다. 독립 선언은 수도 다르에스살람에서 열렸다.",
-      "weather_context": "ERA5 재분석에서 이날 탄자니아 다르에스살람 격자는 비(WMO 63)에 최저 24.2°C·최고 28.8°C(일평균 26.3°C)였고, 강수량 19.0mm, 최대 풍속 10.0km/h였습니다. 1961년 12월 9일, 인도양을 마주한 다르에스살람의 하늘 위로 독립한 탕가니카의 새 국기가 올랐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 탄자니아 다르에스살람 격자는 낮 12~15시 평균 이슬비(WMO 53), 28.5°C(이날 최저 24.2°C·최고 28.8°C)였고, 시간당 평균 강수량 0.68mm, 최대 풍속 10.0km/h였습니다. 1961년 12월 9일, 인도양을 마주한 다르에스살람의 하늘 위로 독립한 탕가니카의 새 국기가 올랐다.",
       "significance": "동아프리카 탈식민화의 첫 물결이자 오늘날 탄자니아의 출발점이 된 독립이었다.",
       "sources": [
         {
@@ -125,7 +125,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "africa",
       "1961",
@@ -167,21 +167,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 13.3,
+      "temp_c": 15.9,
       "temp_min_c": 10.9,
       "temp_max_c": 16.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.8,
       "station_distance_km": 1.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7793&longitude=-122.4192&start_date=1968-12-09&end_date=1968-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7793&longitude=-122.4192&start_date=1968-12-09&end_date=1968-12-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1968년 12월 9일, 미국 캘리포니아 샌프란시스코 시빅 오디토리엄에서 '엥겔바트 모든 악마의 어머니 시연'의 장면이 펼쳐졌습니다. 마우스·하이퍼텍스트·화상회의를 선보여 개인용 컴퓨터의 미래를 보여줬다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 샌프란시스코 시빅 오디토리엄 격자는 흐림(WMO 3)에 최저 10.9°C·최고 16.1°C(일평균 13.3°C)였고, 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
+      "summary": "1968년 12월 9일, 미국 캘리포니아 샌프란시스코 시빅 오디토리엄에서 '엥겔바트 모든 악마의 어머니 시연'의 순간이 기록됐습니다. 마우스·하이퍼텍스트·화상회의를 선보여 개인용 컴퓨터의 미래를 보여줬다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 캘리포니아 샌프란시스코 시빅 오디토리엄 격자는 낮 12~15시 평균 흐림(WMO 3)에 15.9°C(이날 최저 10.9°C·최고 16.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
       "significance": "마우스·하이퍼텍스트·화상회의를 선보여 개인용 컴퓨터의 미래를 보여줬다.",
       "sources": [
         {
@@ -206,7 +206,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1968년 12월 9일, 미국 캘리포니아 샌프란시스코 시빅 오디토리엄의 하늘은 ERA5 재분석 최저 10.9°C·최고 16.1°C의 흐림 날씨였다. 그 하늘 아래 '엥겔바트 모든 악마의 어머니 시연'의 장면이 남았다."
+    "whyThisDaySky": "1968년 12월 9일, 미국 캘리포니아 샌프란시스코 시빅 오디토리엄의 하늘은 ERA5 재분석 기준 흐림이었고, 최저 10.9°C·최고 16.1°C를 기록했다. 그 하늘 아래 '엥겔바트 모든 악마의 어머니 시연'의 순간이 기록됐다."
   },
   {
     "id": "kr-park-hee-impeachment-vote-2016",
@@ -231,24 +231,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 71,
-      "temp_c": 1.2,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 2.8,
       "temp_min_c": -3.5,
       "temp_max_c": 3.3,
-      "precip_mm": 1.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.6,
       "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=2016-12-09&end_date=2016-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5320&longitude=126.9140&start_date=2016-12-09&end_date=2016-12-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 12월 9일, 대한민국 서울 국회의사당에서 '박근혜 대통령 탄핵소추 가결'의 장면이 펼쳐졌습니다. 촛불 시민운동 끝에 국회가 박근혜 대통령 탄핵소추안을 가결했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 국회의사당 격자는 눈(WMO 71)에 최저 -3.5°C·최고 3.3°C(일평균 1.2°C)였고, 강수량 1.9mm, 최대 풍속 16.6km/h였습니다.",
+      "weather_context": "이날 대한민국 서울 국회의사당 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 2.8°C(이날 최저 -3.5°C·최고 3.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.6km/h였습니다.",
       "significance": "촛불 시민운동 끝에 국회가 박근혜 대통령 탄핵소추안을 가결했다.",
       "sources": [
         {
@@ -257,7 +257,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "clear-cold",
     "tags": [
       "kr",
       "snow",
@@ -273,7 +273,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2016년 12월 9일, 대한민국 서울 국회의사당의 하늘은 ERA5 재분석 최저 -3.5°C·최고 3.3°C의 눈 날씨였다. 그 하늘 아래 '박근혜 대통령 탄핵소추 가결'의 장면이 남았다."
+    "whyThisDaySky": "2016년 12월 9일, 대한민국 서울 국회의사당의 하늘은 ERA5 재분석 기준 맑음이었고, 최저 -3.5°C·최고 3.3°C를 기록했다. 그 하늘 아래 '박근혜 대통령 탄핵소추 가결'의 장면이 남았다."
   },
   {
     "id": "kr-sbs-tv-opening-1991",
@@ -298,24 +298,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": -1.4,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -1.7,
       "temp_min_c": -3.9,
       "temp_max_c": 1.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.7,
       "station_distance_km": 2.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 10시(분 00) 기준(격자 중심 거리 2.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5250&longitude=126.9210&start_date=1991-12-09&end_date=1991-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5250&longitude=126.9210&start_date=1991-12-09&end_date=1991-12-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1991년 12월 9일, 서울 여의도에서 SBS-TV가 개국하며 한국에 민영 TV 방송과 TV 3사 시대가 열렸다. 오전 10시 탄생! SBS TV로 첫 전파를 보냈다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 여의도 SBS 격자는 구름 조금(WMO 1)에 최저 -3.9°C·최고 1.7°C(일평균 -1.4°C)였고, 강수량 0.0mm, 최대 풍속 14.7km/h였습니다.",
+      "weather_context": "이날 서울 여의도 SBS 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 10시 기준 맑음(WMO 0), -1.7°C(이날 최저 -3.9°C·최고 1.7°C), 시간당 강수량 0.0mm, 최대 풍속 14.7km/h였습니다.",
       "significance": "민영 방송 개국으로 방송 시장의 다원화와 경쟁이 시작됐다.",
       "sources": [
         {
@@ -324,7 +324,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "clear-cold",
     "tags": [
       "sbs",
       "television",
@@ -366,24 +366,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": -6.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": -2.6,
       "temp_min_c": -9.7,
       "temp_max_c": -2.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 28.6,
       "station_distance_km": 5.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2411&longitude=-83.6130&start_date=1960-12-09&end_date=1960-12-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.2411&longitude=-83.6130&start_date=1960-12-09&end_date=1960-12-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1960년 12월 9일, 톰 모나건이 미시간주 입실랜티에 도미노피자 1호점을 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 미시간주 입실랜티 격자는 흐림(WMO 3)에 최저 -9.7°C·최고 -2.3°C(일평균 -6.1°C)였고, 강수량 0.0mm, 최대 풍속 28.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 미시간주 입실랜티 격자는 낮 12~15시 평균 구름 조금(WMO 0), -2.6°C(이날 최저 -9.7°C·최고 -2.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 28.6km/h였습니다.",
       "significance": "도미노피자는 1호점에서 출발해 세계적 피자 체인으로 성장했다.",
       "sources": [
         {
@@ -407,7 +407,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1960년 12월 9일, 차갑게 흐린 미시간주의 하늘 아래 톰 모나건이 미시간주 입실랜티에 도미노피자 1호점을 열었다.",
+    "whyThisDaySky": "1960년 12월 9일, 구름 조금 낀 미시간주의 하늘 아래 톰 모나건이 미시간주 입실랜티에 도미노피자 1호점을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   }

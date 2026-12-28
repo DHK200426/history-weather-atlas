@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "wind",
-      "label": "폭풍 해일",
+      "label": "강풍",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -180,7 +180,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1928_TMIN_2m.nc?var=tmin&latitude=40.7640&longitude=286.0170&time_start=1928-11-18T00:00:00Z&time_end=1928-11-18T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1928년 11월 18일, 미국 뉴욕 콜로니 극장에서 '스팀보트 윌리 개봉'의 장면이 펼쳐졌습니다. 미키 마우스가 처음 등장한 유성 만화가 공개돼 애니메이션 산업의 출발점이 됐다.",
+      "summary": "1928년 11월 18일, 미국 뉴욕 콜로니 극장에서 '스팀보트 윌리 개봉'의 순간이 기록됐습니다. 미키 마우스가 처음 등장한 유성 만화가 공개돼 애니메이션 산업의 출발점이 됐다.",
       "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 콜로니 극장 격자는 최저 12.5°C·최고 18.8°C, 강수량 2.0mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "미키 마우스가 처음 등장한 유성 만화가 공개돼 애니메이션 산업의 출발점이 됐다.",
       "sources": [
@@ -205,7 +205,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1928년 11월 18일, 미국 뉴욕 콜로니 극장의 하늘은 20CRv3 재분석 최저 12.5°C·최고 18.8°C의 비 내리는 날씨였다. 그 하늘 아래 '스팀보트 윌리 개봉'의 장면이 남았다."
+    "whyThisDaySky": "1928년 11월 18일, 미국 뉴욕 콜로니 극장의 하늘은 20CRv3 재분석 기준 비였고, 최저 12.5°C·최고 18.8°C를 기록했다. 그 하늘 아래 '스팀보트 윌리 개봉'의 장면이 남았다."
   },
   {
     "id": "world-leonids-meteor-storm-2001",
@@ -230,24 +230,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 5.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 10.3,
       "temp_min_c": -0.7,
       "temp_max_c": 10.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 7.8,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2001-11-18&end_date=2001-11-18&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2001-11-18&end_date=2001-11-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2001년 11월 18일, 레오니드 유성우가 폭풍 수준으로 쏟아졌다. 시간당 최대 3,000개 이상의 별똥별이 관측된 해였다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 (레오니드 유성우 관측) 격자는 흐림(WMO 3)에 최저 -0.7°C·최고 10.7°C(일평균 5.1°C)였고, 강수량 0.0mm, 최대 풍속 7.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 (레오니드 유성우 관측) 격자는 낮 12~15시 평균 맑음(WMO 0), 10.3°C(이날 최저 -0.7°C·최고 10.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 7.8km/h였습니다.",
       "significance": "2001년 레오니드 유성폭풍은 1966년 이후 가장 강력한 유성 폭풍 중 하나로 기록됐다.",
       "sources": [
         {
@@ -256,7 +256,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "astronomy",
       "leonids",
@@ -271,7 +271,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2001년 11월 18일, 구름 잔뜩 낀 서울의 하늘 아래 레오니드 유성우가 시간당 최대 3,000개 이상의 별똥별을 쏟아 냈다.",
+    "whyThisDaySky": "2001년 11월 18일, 맑은 서울의 하늘 아래 레오니드 유성우가 시간당 최대 3,000개 이상의 별똥별을 쏟아 냈다.",
     "time_of_day": null,
     "local_time_label": null
   }

@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "overcast",
-      "label": "검은 화산구름",
+      "label": "흐림",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -87,8 +87,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "hot",
-      "label": "더위",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 27.4,
       "temp_min_c": 17.9,
@@ -104,7 +104,7 @@
     },
     "editorial": {
       "summary": "1932년 8월 24일 저녁, 아멜리아 에어하트는 로스앤젤레스 공항을 떠나 19시간 5분 만에 뉴저지주 뉴어크에 착륙했다. 여성 최초의 무착륙 대륙 횡단 비행이었다. 그해 5월 여성 최초로 대서양 단독 무착륙 비행을 한 데 이은 기록이었다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 로스앤젤레스 격자는 최저 17.9°C·최고 37.0°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1932년 8월 24일, 37도의 무더위가 남은 로스앤젤레스의 저녁 하늘로 에어하트의 비행기가 떠올랐다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 캘리포니아주 로스앤젤레스 격자는 최저 17.9°C·최고 37.0°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1932년 8월 24일, 37도의 무더위가 남은 로스앤젤레스의 저녁 하늘로 에어하트의 비행기가 떠올랐다.",
       "significance": "여성 최초의 무착륙 대륙 횡단 비행으로, 20세기 여성 항공사들의 문을 열었다.",
       "sources": [
         {
@@ -154,24 +154,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 24.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 30.3,
       "temp_min_c": 17.9,
       "temp_max_c": 31.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.2,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=1992-08-24&end_date=1992-08-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=1992-08-24&end_date=1992-08-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1992년 8월 24일, 중국 베이징에서 '한중 수교'의 장면이 펼쳐졌습니다. 한국과 중국이 국교를 맺어 동아시아 외교 지형이 크게 바뀌었다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 베이징 격자는 흐림(WMO 3)에 최저 17.9°C·최고 31.4°C(일평균 24.2°C)였고, 강수량 0.0mm, 최대 풍속 9.2km/h였습니다.",
+      "summary": "1992년 8월 24일, 중국 베이징에서 '한중 수교'의 한 장면이 펼쳐졌습니다. 한국과 중국이 국교를 맺어 동아시아 외교 지형이 크게 바뀌었다.",
+      "weather_context": "이날 중국 베이징 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 0), 30.3°C(이날 최저 17.9°C·최고 31.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.2km/h였습니다.",
       "significance": "한국과 중국이 국교를 맺어 동아시아 외교 지형이 크게 바뀌었다.",
       "sources": [
         {
@@ -196,7 +196,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1992년 8월 24일, 중국 베이징의 하늘은 ERA5 재분석 최저 17.9°C·최고 31.4°C의 흐림 날씨였다. 그 하늘 아래 '한중 수교'의 장면이 남았다."
+    "whyThisDaySky": "1992년 8월 24일, 중국 베이징의 하늘은 ERA5 재분석 최저 17.9°C·최고 31.4°C의 구름 조금 날씨였다. 그날 '한중 수교'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-windows-95-release-1995",
@@ -221,24 +221,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 14.6,
+      "temp_c": 17.5,
       "temp_min_c": 10.6,
       "temp_max_c": 18.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.9,
       "station_distance_km": 4.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.6740&longitude=-122.1215&start_date=1995-08-24&end_date=1995-08-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.6740&longitude=-122.1215&start_date=1995-08-24&end_date=1995-08-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1995년 8월 24일, 마이크로소프트가 운영체제 윈도우 95를 출시했다. 스타트 버튼과 작업 표시줄을 도입한 이 운영체제는 PC 대중화의 상징이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 레드먼드 격자는 흐림(WMO 3)에 최저 10.6°C·최고 18.5°C(일평균 14.6°C)였고, 강수량 0.0mm, 최대 풍속 8.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 워싱턴주 레드먼드 격자는 낮 12~15시 평균 구름 많음(WMO 3), 17.5°C(이날 최저 10.6°C·최고 18.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 8.9km/h였습니다.",
       "significance": "개인용 컴퓨터 운영체제의 대중화를 이끌며, 인터넷 시대의 PC 환경을 만들었다.",
       "sources": [
         {
@@ -262,7 +262,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1995년 8월 24일, 흐린 레드먼드의 늦여름에 스타트 버튼이 처음 세상에 나왔다.",
+    "whyThisDaySky": "1995년 8월 24일, 구름 많은 레드먼드의 늦여름에 스타트 버튼이 처음 세상에 나왔다.",
     "time_of_day": null,
     "local_time_label": null
   }

@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "파리 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 13.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 14.9,
       "temp_min_c": 8.9,
       "temp_max_c": 18.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.7,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 19시(분 00) 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1962-10-22&end_date=1962-10-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8977&longitude=-77.0365&start_date=1962-10-22&end_date=1962-10-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1962년 10월 22일 저녁, 존 F. 케네디 대통령은 TV 연설로 쿠바에 소련의 핵미사일 기지가 건설되고 있음을 공개했다. 그는 쿠바로 향하는 공격용 무기를 차단하는 '해상 검역'(봉쇄)을 선언하고 소련의 철수를 요구했다. 13일간 이어진 쿠바 미사일 위기는 냉전이 핵전쟁 직전까지 갔던 사건으로 남았다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 백악관 격자는 구름 조금(WMO 1)에 최저 8.9°C·최고 18.0°C(일평균 13.8°C)였고, 강수량 0.0mm, 최대 풍속 13.7km/h였습니다. 1962년 10월 22일 저녁, 워싱턴의 가을 하늘 아래로 쿠바 미사일 위기를 알리는 연설이 전파를 탔다.",
+      "weather_context": "이날 미국 워싱턴 D.C. 백악관 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 19시 기준 맑음(WMO 0), 14.9°C(이날 최저 8.9°C·최고 18.0°C), 시간당 강수량 0.0mm, 최대 풍속 13.7km/h였습니다. 1962년 10월 22일 저녁, 워싱턴의 가을 하늘 아래로 쿠바 미사일 위기를 알리는 연설이 전파를 탔다.",
       "significance": "냉전 최대의 핵 위기로, 미소 간 핫라인 설치와 군비 통제 논의의 계기가 됐다.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "usa",
       "1962",
@@ -156,22 +156,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 26.0,
+      "wmo_code": 61,
+      "temp_c": 25.4,
       "temp_min_c": 25.2,
       "temp_max_c": 27.1,
-      "precip_mm": 44.1,
+      "precip_mm": 1.7,
       "wind_kmh_max": 16.2,
       "station_distance_km": 7.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 06시(분 22) 기준(격자 중심 거리 7.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7200&longitude=80.2300&start_date=2008-10-22&end_date=2008-10-22&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7200&longitude=80.2300&start_date=2008-10-22&end_date=2008-10-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2008년 10월 22일 00시 52분(UTC), 인도 우주연구기구(ISRO)가 스리하리코타에서 첫 달 탐사선 찬드라얀 1호를 PSLV-XL 로켓에 실어 발사했다. 11월 달 궤도에 들어간 탐사선은 달 표면을 관측하며 물의 흔적을 찾아냈다. 인도는 이 탐사로 달 탐사에 나선 첫 아시아 개도국이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 인도 안드라프라데시 스리하리코타 우주센터 격자는 비(WMO 63)에 최저 25.2°C·최고 27.1°C(일평균 26.0°C)였고, 강수량 44.1mm, 최대 풍속 16.2km/h였습니다. 2008년 10월 22일, 벵골만의 새벽 하늘을 찬드라얀 1호가 달을 향해 떠올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 인도 안드라프라데시 스리하리코타 우주센터 격자는 사건 현지 시각 6시 22분 기준 비(WMO 61)에 25.4°C(이날 최저 25.2°C·최고 27.1°C)였고, 시간당 강수량 1.7mm, 최대 풍속 16.2km/h였습니다. 2008년 10월 22일, 벵골만의 새벽 하늘을 찬드라얀 1호가 달을 향해 떠올랐다.",
       "significance": "인도의 첫 달 탐사 성공으로, 달 표면의 물 흔적을 밝히는 관측을 했다.",
       "sources": [
         {
@@ -237,7 +237,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1879_TMIN_2m.nc?var=tmin&latitude=40.5187&longitude=285.5879&time_start=1879-10-22T00:00:00Z&time_end=1879-10-22T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1879년 10월 22일, 미국 뉴저지 멘로파크에서 '에디슨 전구 실험 성공'의 장면이 펼쳐졌습니다. 탄소 필라멘트 전구가 오래 빛나 전등의 실용화를 앞당겼다.",
+      "summary": "1879년 10월 22일, 미국 뉴저지 멘로파크에서 '에디슨 전구 실험 성공'의 한 장면이 펼쳐졌습니다. 탄소 필라멘트 전구가 오래 빛나 전등의 실용화를 앞당겼다.",
       "weather_context": "20CRv3 재분석에서 이날 미국 뉴저지 멘로파크 격자는 최저 10.2°C·최고 17.6°C, 강수량 5.0mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "탄소 필라멘트 전구가 오래 빛나 전등의 실용화를 앞당겼다.",
       "sources": [
@@ -262,6 +262,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1879년 10월 22일, 미국 뉴저지 멘로파크의 하늘은 20CRv3 재분석 최저 10.2°C·최고 17.6°C의 비 내리는 날씨였다. 그 하늘 아래 '에디슨 전구 실험 성공'의 장면이 남았다."
+    "whyThisDaySky": "1879년 10월 22일, 미국 뉴저지 멘로파크의 하늘은 20CRv3 재분석 최저 10.2°C·최고 17.6°C의 비 날씨였다. 그 하늘 아래 '에디슨 전구 실험 성공'의 순간이 기록됐다."
   }
 ]

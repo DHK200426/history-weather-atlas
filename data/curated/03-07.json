@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 5.9,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 8.2,
       "temp_min_c": 2.1,
       "temp_max_c": 9.0,
-      "precip_mm": 5.0,
+      "precip_mm": 0.7,
       "wind_kmh_max": 17.4,
       "station_distance_km": 4.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.4070&longitude=-87.0200&start_date=1965-03-07&end_date=1965-03-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.4070&longitude=-87.0200&start_date=1965-03-07&end_date=1965-03-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1965년 3월 7일, 앨라배마주 셀마에서 몽고메리로 향하던 유권자 등록 행진대 600여 명이 에드먼드 페터스 다리에서 주 경찰의 최루탄과 곤봉 공격을 받았다. '피의 일요일'로 불린 이날의 모습은 전국적 분노를 불러일으켜 시민권 운동을 다시 끌어올렸다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 앨라배마주 셀마 격자는 비(WMO 61)에 최저 2.1°C·최고 9.0°C(일평균 5.9°C)였고, 강수량 5.0mm, 최대 풍속 17.4km/h였습니다. 1965년 3월 7일, 셀마의 다리 위로 평화 행진대가 들어섰다. 봄 햇살 아래에서 경찰의 최루탄이 터졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 앨라배마주 셀마 격자는 낮 12~15시 평균 이슬비(WMO 51)에 8.2°C(이날 최저 2.1°C·최고 9.0°C)였고, 시간당 평균 강수량 0.7mm, 최대 풍속 17.4km/h였습니다. 1965년 3월 7일, 셀마의 다리 위로 평화 행진대가 들어섰다. 봄 햇살 아래에서 경찰의 최루탄이 터졌다.",
       "significance": "유권자권리법(1965) 제정의 결정적 계기가 된 사건으로, 미국 시민권 운동의 대표적 장면으로 남았다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "selma",
       "1965",
@@ -99,8 +99,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 3.8,
       "temp_min_c": -0.1,
@@ -116,7 +116,7 @@
     },
     "editorial": {
       "summary": "1936년 3월 7일, 히틀러의 지시로 독일군 소규모 부대가 비무장지대로 규정된 라인란트로 진입했다. 프랑스와 영국은 군사 대응을 하지 않았고, 독일은 이날 베르사유 조약을 공개적으로 깨고 재무장에 나섰다.",
-      "weather_context": "20CRv3 재분석에서 이날 독일 마인츠 격자는 최저 -0.1°C·최고 7.6°C, 강수량 0.3mm의 쌀쌀함 날씨로 재분석됩니다. 1936년 3월 7일, 독일군이 라인강을 다시 건너 라인란트의 도시들에 들어섰다. 유럽의 하늘이 다시 전운으로 짙어지기 시작했다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 마인츠 격자는 최저 -0.1°C·최고 7.6°C, 강수량 0.3mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1936년 3월 7일, 독일군이 라인강을 다시 건너 라인란트의 도시들에 들어섰다. 유럽의 하늘이 다시 전운으로 짙어지기 시작했다.",
       "significance": "나치 독일의 재무장이 본격화된 분기점으로, 제2차 세계대전으로 가는 길목이 됐다.",
       "sources": [
         {

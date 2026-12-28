@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 29.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 34.9,
       "temp_min_c": 22.0,
       "temp_max_c": 35.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.5,
       "station_distance_km": 4.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9494&longitude=-8.2456&start_date=2017-06-17&end_date=2017-06-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9494&longitude=-8.2456&start_date=2017-06-17&end_date=2017-06-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2017년 6월 17일 오후, 포르투갈 중부에서 산불 네 건이 거의 동시에 시작됐다. 폭염과 마른 숲이 불을 키웠고, 페드로그랑드그란드에서는 대피하던 차량들이 불길에 휩싸여 가장 많은 희생이 나왔다. 이날 산불로 66명 이상이 숨지고 200명 넘게 다쳤다.",
-      "weather_context": "ERA5 재분석에서 이날 포르투갈 페드로그랑드그란드 격자는 흐림(WMO 3)에 최저 22.0°C·최고 35.5°C(일평균 29.3°C)였고, 강수량 0.0mm, 최대 풍속 14.5km/h였습니다. 2017년 6월 17일 오후, 더위에 마른 포르투갈의 숲에 불이 붙어 하늘이 검게 덮였다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 포르투갈 페드로그랑드그란드 격자는 낮 12~15시 평균 구름 조금(WMO 2)에 34.9°C였고(이날 최저 22.0°C·최고 35.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.5km/h였습니다. 2017년 6월 17일 오후, 더위에 마른 포르투갈의 숲에 불이 붙어 하늘이 검게 덮였다.",
       "significance": "포르투갈 현대사 최악의 산불 중 하나로, 기후 변화와 산림 관리의 위험을 드러냈다.",
       "sources": [
         {
@@ -252,24 +252,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 27.7,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 30.9,
       "temp_min_c": 23.1,
       "temp_max_c": 32.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.8,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7767&longitude=-96.7970&start_date=1994-06-17&end_date=1994-06-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7767&longitude=-96.7970&start_date=1994-06-17&end_date=1994-06-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1994년 6월 17일, 댈러스에서 열린 1994 미국 월드컵 조별리그 스페인전에서 한국이 0-2 열세를 뒤집어 2-2 무승부를 거뒀다. 홍명보와 서정원이 연달아 골을 넣으며 미국 여름을 뜨겁게 달궜다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 댈러스 격자는 구름 조금(WMO 1)에 최저 23.1°C·최고 32.3°C(일평균 27.7°C)였고, 강수량 0.0mm, 최대 풍속 15.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 텍사스주 댈러스 격자는 낮 12~15시 평균 맑음(WMO 0), 30.9°C(이날 최저 23.1°C·최고 32.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 15.8km/h였습니다.",
       "significance": "1994년 월드컵에서 한국이 세계 강호 스페인을 상대로 거둔 인상적인 무승부였다.",
       "sources": [
         {
@@ -278,7 +278,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world-cup",
       "football",
@@ -323,21 +323,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 16.3,
+      "temp_c": 19.9,
       "temp_min_c": 10.7,
       "temp_max_c": 21.0,
-      "precip_mm": 0.8,
+      "precip_mm": 0.05,
       "wind_kmh_max": 5.4,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.3769&longitude=8.5417&start_date=1954-06-17&end_date=1954-06-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.3769&longitude=8.5417&start_date=1954-06-17&end_date=1954-06-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1954년 6월 17일, 스위스 취리히에서 열린 1954 스위스 월드컵 조별리그에서 한국이 헝가리에 0-9로 패했다. 광복 이후 한국이 월드컵 본선 무대를 처음 밟은 경기였다.",
-      "weather_context": "ERA5 재분석에서 이날 스위스 취리히 격자는 이슬비(WMO 51)에 최저 10.7°C·최고 21.0°C(일평균 16.3°C)였고, 강수량 0.8mm, 최대 풍속 5.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 스위스 취리히 격자는 낮 12~15시 평균 이슬비(WMO 51), 19.9°C(이날 최저 10.7°C·최고 21.0°C)였고, 시간당 평균 강수량 0.05mm, 최대 풍속 5.4km/h였습니다.",
       "significance": "광복 이후 한국 축구가 월드컵 본선에 처음 나선 역사적인 날이었다.",
       "sources": [
         {
@@ -361,7 +361,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1954년 6월 17일, 0.8mm 가랑비가 내리던 취리히의 하늘 아래 대한민국이 스위스 월드컵에서 헝가리에 0-9로 졌지만 월드컵 본선 첫 경기를 치렀다.",
+    "whyThisDaySky": "1954년 6월 17일, 0.05mm의 이슬비가 내리던 취리히의 하늘 아래 대한민국이 스위스 월드컵에서 헝가리에 0-9로 졌지만 월드컵 본선 첫 경기를 치렀다.",
     "time_of_day": null,
     "local_time_label": null
   }

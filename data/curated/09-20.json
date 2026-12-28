@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
-      "temp_c": 25.2,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 25.6,
       "temp_min_c": 24.0,
       "temp_max_c": 26.4,
-      "precip_mm": 249.2,
+      "precip_mm": 7.17,
       "wind_kmh_max": 117.8,
       "station_distance_km": 5.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.0500&longitude=-65.8800&start_date=2017-09-20&end_date=2017-09-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.0500&longitude=-65.8800&start_date=2017-09-20&end_date=2017-09-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2017년 9월 20일, 허리케인 마리아가 푸에르토리코 남동부를 강타했다. 이틀 전 5등급으로 최성기를 맞은 마리아는 섬의 전력망과 통신을 무너뜨렸다. 이후 집계된 사망자는 약 3천 명에 달했다.",
-      "weather_context": "ERA5 재분석에서 이날 푸에르토리코 야부코아 격자는 폭우(WMO 65)에 최저 24.0°C·최고 26.4°C(일평균 25.2°C)였고, 강수량 249.2mm, 최대 풍속 117.8km/h였습니다. 2017년 9월 20일, 야부코아의 하늘을 허리케인 마리아가 덮치며 폭우를 쏟았다.",
+      "weather_context": "이날 푸에르토리코 야부코아 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 비(WMO 63), 25.6°C(이날 최저 24.0°C·최고 26.4°C), 시간당 평균 강수량 7.17mm, 최대 풍속 117.8km/h였습니다. 2017년 9월 20일, 야부코아의 하늘을 허리케인 마리아가 덮치며 폭우를 쏟았다.",
       "significance": "푸에르토리코 역사상 최악의 허리케인으로, 전력망 복구에 수개월이 걸렸다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "puerto-rico",
       "2017",
@@ -99,7 +99,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "강화도 앞바다",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -163,24 +163,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 16.0,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 17.1,
       "temp_min_c": 14.9,
       "temp_max_c": 17.4,
-      "precip_mm": 18.7,
+      "precip_mm": 1.02,
       "wind_kmh_max": 16.2,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5158&longitude=127.0728&start_date=1986-09-20&end_date=1986-09-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5158&longitude=127.0728&start_date=1986-09-20&end_date=1986-09-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1986년 9월 20일, 서울 잠실 종합운동장에서 아시아 27개국이 참가한 제10회 아시안게임이 개막했다. 88 서울올림픽을 앞두고 열린 이 대회는 10월 5일까지 27개 종목에서 벌어졌다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 잠실 종합운동장 격자는 비(WMO 61)에 최저 14.9°C·최고 17.4°C(일평균 16.0°C)였고, 강수량 18.7mm, 최대 풍속 16.2km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 서울 잠실 종합운동장 격자는 낮 12~15시 평균 이슬비(WMO 53), 17.1°C(이날 최저 14.9°C·최고 17.4°C)였고, 시간당 평균 강수량 1.02mm, 최대 풍속 16.2km/h였습니다.",
       "significance": "88 서울올림픽을 예비하는 대회로, 서울의 스포츠 인프라와 운영 역량을 국제 무대에 보여줬다.",
       "sources": [
         {
@@ -189,7 +189,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "asian-games",
       "seoul",
@@ -204,7 +204,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1986년 9월 20일, 18.7mm의 가을비가 잠실 종합운동장을 적시며 서울 아시안게임 개막식이 열렸다.",
+    "whyThisDaySky": "1986년 9월 20일, 1.02mm의 이슬비가 잠실 종합운동장을 적시며 서울 아시안게임 개막식이 열렸다.",
     "time_of_day": null,
     "local_time_label": null
   }

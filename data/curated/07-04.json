@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "partly-cloudy",
-      "label": "맑다가 구름 늘어남",
+      "label": "구름 조금",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -38,7 +38,7 @@
       "source_url": "https://www.capitalweather.com/july-4-weather-1776/"
     },
     "editorial": {
-      "summary": "1776년 7월 4일, 미국 펜실베이니아 필라델피아 독립기념관에서 '미국 독립선언서 채택'의 장면이 펼쳐졌습니다. 모든 인간은 평등하게 태어났다는 선언이 근대 민주주의의 상징이 됐다.",
+      "summary": "1776년 7월 4일, 미국 펜실베이니아 필라델피아 독립기념관에서 '미국 독립선언서 채택'의 장면이 그날의 하늘 아래 남았습니다. 모든 인간은 평등하게 태어났다는 선언이 근대 민주주의의 상징이 됐다.",
       "weather_context": "토머스 제퍼슨의 기상일지에 따르면 1776년 7월 4일 필라델피아는 아침 6시 화씨 68도의 맑은 하늘로 시작해 낮 1시 화씨 76도까지 오르는 온화한 여름날이었고, 오후에는 구름이 늘었습니다. 그날 대륙회의가 독립선언서를 채택했습니다.",
       "significance": "모든 인간은 평등하게 태어났다는 선언이 근대 민주주의의 상징이 됐다.",
       "sources": [
@@ -95,22 +95,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 22.9,
+      "wmo_code": 53,
+      "temp_c": 24.6,
       "temp_min_c": 21.2,
       "temp_max_c": 25.3,
-      "precip_mm": 6.7,
+      "precip_mm": 0.62,
       "wind_kmh_max": 21.1,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1972-07-04&end_date=1972-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1972-07-04&end_date=1972-07-04&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1972년 7월 4일, 대한민국 서울에서 '7·4 남북공동성명'의 장면이 펼쳐졌습니다. 남북 당국이 국토 분단 이후 처음으로 통일 원칙에 합의해 발표했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 55)에 최저 21.2°C·최고 25.3°C(일평균 22.9°C)였고, 강수량 6.7mm, 최대 풍속 21.1km/h였습니다.",
+      "summary": "1972년 7월 4일, 대한민국 서울에서 '7·4 남북공동성명'의 한 장면이 펼쳐졌습니다. 남북 당국이 국토 분단 이후 처음으로 통일 원칙에 합의해 발표했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 이슬비(WMO 53)에 24.6°C였고(이날 최저 21.2°C·최고 25.3°C), 시간당 평균 강수량 0.62mm, 최대 풍속 21.1km/h였습니다.",
       "significance": "남북 당국이 국토 분단 이후 처음으로 통일 원칙에 합의해 발표했다.",
       "sources": [
         {
@@ -135,7 +135,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1972년 7월 4일, 대한민국 서울의 하늘은 ERA5 재분석 최저 21.2°C·최고 25.3°C의 이슬비 날씨였다. 그 하늘 아래 '7·4 남북공동성명'의 장면이 남았다."
+    "whyThisDaySky": "1972년 7월 4일, 대한민국 서울의 하늘은 ERA5 재분석 최저 21.2°C·최고 25.3°C의 이슬비 날씨였다. '7·4 남북공동성명'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "world-higgs-boson-2012",
@@ -163,21 +163,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 20.3,
+      "temp_c": 23.5,
       "temp_min_c": 14.1,
       "temp_max_c": 25.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 7.0,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2330&longitude=6.0550&start_date=2012-07-04&end_date=2012-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2330&longitude=6.0550&start_date=2012-07-04&end_date=2012-07-04&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2012년 7월 4일, 스위스 제네바 CERN에서 '힉스 보손 발견'의 장면이 펼쳐졌습니다. LHC 실험으로 힉스 보손이 확인돼 물질 질량의 기원에 다가갔다.",
-      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 CERN 격자는 흐림(WMO 3)에 최저 14.1°C·최고 25.1°C(일평균 20.3°C)였고, 강수량 0.0mm, 최대 풍속 7.0km/h였습니다.",
+      "summary": "2012년 7월 4일, 스위스 제네바 CERN에서 '힉스 보손 발견'의 순간이 기록됐습니다. LHC 실험으로 힉스 보손이 확인돼 물질 질량의 기원에 다가갔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 스위스 제네바 CERN 격자는 낮 12~15시 평균 흐림(WMO 3)에 23.5°C(이날 최저 14.1°C·최고 25.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 7.0km/h였습니다.",
       "significance": "LHC 실험으로 힉스 보손이 확인돼 물질 질량의 기원에 다가갔다.",
       "sources": [
         {
@@ -201,7 +201,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2012년 7월 4일, 스위스 제네바 CERN의 하늘은 ERA5 재분석 최저 14.1°C·최고 25.1°C의 흐림 날씨였다. 그 하늘 아래 '힉스 보손 발견'의 장면이 남았다."
+    "whyThisDaySky": "2012년 7월 4일, 스위스 제네바 CERN의 하늘은 흐림 날씨였고, ERA5 재분석 최저 14.1°C·최고 25.1°C였다. 그날 '힉스 보손 발견'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-bern-miracle-1954",
@@ -226,24 +226,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 13.9,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 18.4,
       "temp_min_c": 10.7,
       "temp_max_c": 19.0,
-      "precip_mm": 6.8,
+      "precip_mm": 0.1,
       "wind_kmh_max": 16.3,
       "station_distance_km": 3.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.9633&longitude=7.4647&start_date=1954-07-04&end_date=1954-07-04&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.9633&longitude=7.4647&start_date=1954-07-04&end_date=1954-07-04&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1954년 7월 4일, 스위스 베른에서 열린 1954 월드컵 결승에서 서독이 헝가리를 3-2로 꺾었다. ‘베른의 기적’이라 불리는 서독의 첫 월드컵 우승이었다.",
-      "weather_context": "ERA5 재분석에서 이날 스위스 베른 반크도르프 스타디움 격자는 비(WMO 61)에 최저 10.7°C·최고 19.0°C(일평균 13.9°C)였고, 강수량 6.8mm, 최대 풍속 16.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 스위스 베른 반크도르프 스타디움 격자는 낮 12~15시 평균 이슬비(WMO 51)에 18.4°C였고(이날 최저 10.7°C·최고 19.0°C), 시간당 평균 강수량 0.1mm, 최대 풍속 16.3km/h였습니다.",
       "significance": "‘베른의 기적’은 월드컵 역사에 남은 대표적 이변으로 기록됐다.",
       "sources": [
         {
@@ -252,7 +252,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "world-cup",
       "football",
@@ -267,7 +267,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1954년 7월 4일, 비가 내리던 베른 반크도르프 스타디움의 하늘 아래 서독이 강호 헝가리를 3-2로 꺾고 첫 월드컵 우승을 차지했다.",
+    "whyThisDaySky": "1954년 7월 4일, 이슬비 내리는 베른 반크도르프 스타디움의 하늘 아래 서독이 강호 헝가리를 3-2로 꺾고 첫 월드컵 우승을 차지했다.",
     "time_of_day": null,
     "local_time_label": null
   }

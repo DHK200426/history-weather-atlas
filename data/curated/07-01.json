@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 26.8,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 26.5,
       "temp_min_c": 25.6,
       "temp_max_c": 28.3,
-      "precip_mm": 19.7,
+      "precip_mm": 0.6,
       "wind_kmh_max": 13.9,
       "station_distance_km": 5.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 00시(분 00) 기준(격자 중심 거리 5.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.2819&longitude=114.1580&start_date=1997-07-01&end_date=1997-07-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.2819&longitude=114.1580&start_date=1997-07-01&end_date=1997-07-01&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1997년 7월 1일 자정, 홍콩 컨벤션 센터에서 열린 반환식에서 영국 국기가 내려가고 중국 국기가 올라갔다. 1841년 제1차 아편전쟁 때 홍콩섬을 점령한 뒤 156년 만이었고, 중국은 '일국양제' 아래 50년간 홍콩의 자치를 약속했다. 비가 내리는 밤이었지만 전 세계가 지켜보는 가운데 주권 이양이 이뤄졌다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 홍콩 컨벤션 센터 격자는 비(WMO 63)에 최저 25.6°C·최고 28.3°C(일평균 26.8°C)였고, 강수량 19.7mm, 최대 풍속 13.9km/h였습니다. 1997년 6월 30일 밤부터 7월 1일 자정 무렵까지 비가 내리는 홍콩의 하늘 아래에서 깃발이 바뀌었다.",
+      "summary": "1997년 7월 1일 자정, 홍콩 컨벤션 센터에서 열린 반환식에서 영국 국기가 내려가고 중국 국기가 올라갔다. 1841년 제1차 아편전쟁 때 홍콩섬을 점령한 뒤 156년 만이었고, 중국은 '일국양제' 아래 50년간 홍콩의 자치를 약속했다. 이슬비가 내리는 밤이었지만 전 세계가 지켜보는 가운데 주권 이양이 이뤄졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 중국 홍콩 컨벤션 센터 격자는 사건 현지 시각 0시 기준 이슬비(WMO 53)에 26.5°C였고(이날 최저 25.6°C·최고 28.3°C), 시간당 강수량 0.6mm, 최대 풍속 13.9km/h였습니다. 1997년 6월 30일 밤부터 7월 1일 자정 무렵까지 이슬비 내리는 홍콩의 하늘 아래에서 깃발이 바뀌었다.",
       "significance": "아시아의 대표적 식민 도시가 주권을 돌려받은 사건으로, '일국양제'의 시험대가 열렸다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "hong-kong",
       "1997",
@@ -62,7 +62,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-25",
-    "whyThisDaySky": "1997년 7월 1일 자정, 비 내리는 홍콩의 하늘 아래에서 156년 영국 통치가 끝났다.",
+    "whyThisDaySky": "1997년 7월 1일 자정, 이슬비 내리는 홍콩의 하늘 아래에서 156년 영국 통치가 끝났다.",
     "time_of_day": "night",
     "local_time_label": "자정"
   },
@@ -92,21 +92,21 @@
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
       "wmo_code": 1,
-      "temp_c": 16.9,
+      "temp_c": 21.4,
       "temp_min_c": 11.5,
       "temp_max_c": 21.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.6,
       "station_distance_km": 1.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.2580&longitude=-71.4400&start_date=1944-07-01&end_date=1944-07-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.2580&longitude=-71.4400&start_date=1944-07-01&end_date=1944-07-01&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1944년 7월 1일, 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔에서 '브레턴우즈 회의 개막'의 장면이 펼쳐졌습니다. 44개국 대표가 모여 전후 국제 통화 질서와 IMF·세계은행 구상을 확정했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔 격자는 구름 조금(WMO 1)에 최저 11.5°C·최고 21.7°C(일평균 16.9°C)였고, 강수량 0.0mm, 최대 풍속 13.6km/h였습니다.",
+      "summary": "1944년 7월 1일, 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔에서 '브레턴우즈 회의 개막'의 한 장면이 펼쳐졌습니다. 44개국 대표가 모여 전후 국제 통화 질서와 IMF·세계은행 구상을 확정했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 21.4°C(이날 최저 11.5°C·최고 21.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.6km/h였습니다.",
       "significance": "44개국 대표가 모여 전후 국제 통화 질서와 IMF·세계은행 구상을 확정했다.",
       "sources": [
         {
@@ -131,7 +131,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1944년 7월 1일, 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔의 하늘은 ERA5 재분석 최저 11.5°C·최고 21.7°C의 구름 조금 날씨였다. 그 하늘 아래 '브레턴우즈 회의 개막'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1944년 7월 1일 미국 뉴햄프셔 브레턴우즈 마운트워싱턴호텔의 하늘은 구름 조금이었고, 최저 11.5°C·최고 21.7°C였다. '브레턴우즈 회의 개막'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "world-first-tour-de-france-1903",
@@ -156,8 +156,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 16.9,
       "temp_min_c": 10.9,
@@ -173,7 +173,7 @@
     },
     "editorial": {
       "summary": "1903년 7월 1일, 프랑스 몽제롱에서 제1회 투르 드 프랑스가 출발했다. 6개 구간 2,428km를 달리는 첫 대회는 오후 3시 16분에 출발했다.",
-      "weather_context": "20CRv3 재분석에서 이날 프랑스 몽제롱 격자는 최저 10.9°C·최고 22.9°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 몽제롱 격자는 최저 10.9°C·최고 22.9°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "세계 최대 사이클 대회로 성장한 투르 드 프랑스의 출발점이었다.",
       "sources": [
         {
@@ -197,7 +197,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1903년 7월 1일, 구름 조금 낀 프랑스 몽제롱에서 오후 3시 16분, 투르 드 프랑스의 첫 페달이 돌기 시작했다.",
+    "whyThisDaySky": "1903년 7월 1일, 프랑스 몽제롱에서 오후 3시 16분, 투르 드 프랑스의 첫 페달이 돌기 시작했다.",
     "time_of_day": "afternoon",
     "local_time_label": "오후 15:16"
   },
@@ -224,24 +224,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 28.2,
       "temp_min_c": 17.6,
       "temp_max_c": 28.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.4,
       "station_distance_km": 4.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5200&longitude=127.0830&start_date=1972-07-01&end_date=1972-07-01&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5200&longitude=127.0830&start_date=1972-07-01&end_date=1972-07-01&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1972년 7월 1일, 한강 남북을 잇는 잠실대교가 개통했다. 6차선 다리가 잠실 개발을 앞당겼다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 잠실대교 격자는 흐림(WMO 3)에 최저 17.6°C·최고 28.6°C(일평균 22.8°C)였고, 강수량 0.0mm, 최대 풍속 14.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 잠실대교 격자는 낮 12~15시 평균 맑음(WMO 0), 28.2°C(이날 최저 17.6°C·최고 28.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.4km/h였습니다.",
       "significance": "잠실대교 개통은 잠실 일대 대단지 개발의 출발점이 됐다.",
       "sources": [
         {
@@ -250,7 +250,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "bridge",
       "jamsil-bridge",
@@ -265,7 +265,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1972년 7월 1일, 잔뜩 흐린 서울의 하늘 아래 한강 남북을 잇는 6차선 잠실대교가 개통하며 잠실 개발에 물꼬가 텄다.",
+    "whyThisDaySky": "1972년 7월 1일, 맑은 서울의 하늘 아래 한강 남북을 잇는 6차선 잠실대교가 개통하며 잠실 개발에 물꼬가 텄다.",
     "time_of_day": null,
     "local_time_label": null
   }

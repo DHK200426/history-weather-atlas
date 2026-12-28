@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 11.3,
       "temp_min_c": 9.1,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1915년 5월 7일 오후, 리버풀을 향하던 영국 여객선 루시타니아호가 아일랜드 남부 앞바다에서 독일 잠수함 U-20의 어뢰를 맞았다. 배는 18분 만에 가라앉았고 탑승자 1,960명 가운데 1,197명이 숨졌다. 승객에는 미국인 128명이 포함돼 있었고, 미국 여론이 크게 흔들렸다.",
-      "weather_context": "20CRv3 재분석에서 이날 아일랜드 킨세일 옛머리 앞바다 격자는 최저 9.1°C·최고 13.5°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1915년 5월 7일 오후, 아일랜드 앞바다의 하늘 아래에서 루시타니아호가 18분 만에 물속으로 사라졌다.",
+      "weather_context": "20CRv3 재분석 기준 이날 아일랜드 킨세일 옛머리 앞바다 격자는 최저 9.1°C·최고 13.5°C, 강수량 0.2mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1915년 5월 7일 오후, 아일랜드 앞바다의 하늘 아래에서 루시타니아호가 18분 만에 물속으로 사라졌다.",
       "significance": "미국 여론을 독일 쪽으로 격분시켜, 2년 뒤 미국의 1차 세계대전 참전에 영향을 미쳤다.",
       "sources": [
         {
@@ -102,21 +102,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 8.3,
+      "temp_c": 8.9,
       "temp_min_c": 6.8,
       "temp_max_c": 9.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.2,
       "station_distance_km": 7.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.9160&longitude=10.7370&start_date=1994-05-07&end_date=1994-05-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.9160&longitude=10.7370&start_date=1994-05-07&end_date=1994-05-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1994년 5월 7일, 노르웨이 국립미술관에서 도난당했던 에드바르 뭉크의 《절규》가 온전한 상태로 회수됐다. 그림은 릴레함메르 동계올림픽 개막일인 2월 12일 두 남성에게 도난당했고, 미술관이 몸값 요구를 거절하자 노르웨이 경찰이 영국 경찰과 게티 미술관의 도움을 받은 함정 수사 끝에 되찾았다.",
-      "weather_context": "ERA5 재분석에서 이날 노르웨이 오슬로 국립미술관 격자는 흐림(WMO 3)에 최저 6.8°C·최고 9.3°C(일평균 8.3°C)였고, 강수량 0.0mm, 최대 풍속 12.2km/h였습니다. 1994년 5월 7일, 소용돌이치는 붉은 하늘을 그린 《절규》가 도난 3개월 만에 오슬로로 돌아왔다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 노르웨이 오슬로 국립미술관 격자는 낮 12~15시 평균 흐림(WMO 3), 8.9°C(이날 최저 6.8°C·최고 9.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 12.2km/h였습니다. 1994년 5월 7일, 소용돌이치는 붉은 하늘을 그린 《절규》가 도난 3개월 만에 오슬로로 돌아왔다.",
       "significance": "국제 공조 수사로 문화재를 되찾은 사례로, 세계 미술품 도난 대응의 관심을 높였다.",
       "sources": [
         {

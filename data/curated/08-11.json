@@ -25,21 +25,21 @@
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
       "wmo_code": 1,
-      "temp_c": 28.5,
+      "temp_c": 33.1,
       "temp_min_c": 23.5,
       "temp_max_c": 33.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.3,
       "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6800&longitude=39.2200&start_date=1999-08-11&end_date=1999-08-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6800&longitude=39.2200&start_date=1999-08-11&end_date=1999-08-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1999년 8월 11일, 달의 본그림자가 대서양에서 유럽·튀르키예·인도까지 이어지며 20세기의 마지막 개기일식이 일어났다. 최대 식은 루마니아 람니쿠 블체아 부근에서 관측됐고, 유럽에서는 1990년 이후 처음으로 개기일식이 보였다. 많은 사람이 개기식을 지켜봤다.",
-      "weather_context": "ERA5 재분석에서 이날 튀르키예 엘라즈이 격자는 구름 조금(WMO 1)에 최저 23.5°C·최고 33.9°C(일평균 28.5°C)였고, 강수량 0.0mm, 최대 풍속 9.3km/h였습니다. 1999년 8월 11일, 구름 조금 낀 튀르키예 엘라즈이의 하늘에서 해가 달 뒤로 완전히 숨었다.",
+      "weather_context": "이날 튀르키예 엘라즈이 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 33.1°C(이날 최저 23.5°C·최고 33.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.3km/h였습니다. 1999년 8월 11일, 구름 조금 낀 튀르키예 엘라즈이의 하늘에서 해가 달 뒤로 완전히 숨었다.",
       "significance": "20세기 마지막 개기일식으로, 수백만 명이 관측하며 대중 천문학의 상징적 장면이 됐다.",
       "sources": [
         {
@@ -167,21 +167,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 25.2,
+      "temp_c": 31.8,
       "temp_min_c": 19.4,
       "temp_max_c": 32.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 16.4,
       "station_distance_km": 1.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1984-08-11&end_date=1984-08-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1984-08-11&end_date=1984-08-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1984년 8월 11일, 로스앤젤레스 올림픽 양궁 여자 개인전에서 서향순이 금메달을 차지했다. 17세 고교 2학년의 깜짝 우승은 한국 여자 선수 최초의 올림픽 금메달이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 맑음(WMO 0)에 최저 19.4°C·최고 32.3°C(일평균 25.2°C)였고, 강수량 0.0mm, 최대 풍속 16.4km/h였습니다.",
+      "weather_context": "이날 미국 로스앤젤레스 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 31.8°C(이날 최저 19.4°C·최고 32.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.4km/h였습니다.",
       "significance": "한국 양궁이 세계 정상에 오르는 문을 연 금메달이었다.",
       "sources": [
         {

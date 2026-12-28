@@ -99,7 +99,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "출항 기록",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -163,24 +163,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 10.3,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.6,
       "temp_min_c": 4.2,
       "temp_max_c": 17.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 24.5,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.2340&longitude=27.9820&start_date=2010-07-11&end_date=2010-07-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.2340&longitude=27.9820&start_date=2010-07-11&end_date=2010-07-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 7월 11일, 요하네스버그 사커시티에서 열린 2010 남아공 월드컵 결승에서 스페인이 연장 후반 안드레스 이니에스타의 결승골로 네덜란드를 1-0으로 꺾었다. 스페인의 첫 월드컵 우승이었다.",
-      "weather_context": "ERA5 재분석에서 이날 남아프리카공화국 요하네스버그 사커시티 격자는 구름 조금(WMO 1)에 최저 4.2°C·최고 17.0°C(일평균 10.3°C)였고, 강수량 0.0mm, 최대 풍속 24.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 남아프리카공화국 요하네스버그 사커시티 격자는 낮 12~15시 평균 맑음(WMO 0)에 16.6°C(이날 최저 4.2°C·최고 17.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 24.5km/h였습니다.",
       "significance": "스페인은 이 우승으로 월드컵 우승국 목록에 처음 이름을 올렸다.",
       "sources": [
         {
@@ -189,7 +189,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world-cup",
       "football",
@@ -204,7 +204,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2010년 7월 11일, 구름 조금 낀 요하네스버그 사커시티의 하늘 아래 연장 후반 안드레스 이니에스타의 결승골로 스페인이 첫 월드컵을 품에 안았다.",
+    "whyThisDaySky": "2010년 7월 11일, 맑은 요하네스버그 사커시티의 하늘 아래 연장 후반 안드레스 이니에스타의 결승골로 스페인이 첫 월드컵을 품에 안았다.",
     "time_of_day": null,
     "local_time_label": null
   }

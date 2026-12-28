@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 14.3,
       "temp_min_c": 11.2,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1897년 10월 12일, 고종은 한성 남산 기슭에 환구단을 지어 하늘에 천제를 올린 뒤 국호를 대한제국, 연호를 광무로 정하고 초대 황제로 즉위했다. 청의 봉건 질서에서 벗어나 독자적인 황제국임을 대내외에 선포한 것이다. 대한제국은 1910년 경술국치까지 13년간 이어졌다.",
-      "weather_context": "20CRv3 재분석에서 이날 한성부 환구단 격자는 최저 11.2°C·최고 17.4°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1897년 10월 12일, 환구단에서 하늘에 제를 올린 자리에서 고종이 황제로 섰다.",
+      "weather_context": "20CRv3 재분석에서 이날 한성부 환구단 격자의 기온은 최저 11.2°C·최고 17.4°C, 강수량은 0.1mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1897년 10월 12일, 환구단에서 하늘에 제를 올린 자리에서 고종이 황제로 섰다.",
       "significance": "조선을 황제국 대한제국으로 바꾸며 자주 독립국임을 선포한 날이다.",
       "sources": [
         {
@@ -101,21 +101,21 @@
       "condition_code": "heavy-rain",
       "label": "폭우",
       "wmo_code": 65,
-      "temp_c": 21.3,
+      "temp_c": 22.6,
       "temp_min_c": 18.6,
       "temp_max_c": 23.0,
-      "precip_mm": 312.2,
+      "precip_mm": 16.68,
       "wind_kmh_max": 37.4,
       "station_distance_km": 4.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=138.9500&start_date=2019-10-12&end_date=2019-10-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9000&longitude=138.9500&start_date=2019-10-12&end_date=2019-10-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2019년 10월 12일, 제19호 태풍 하기비스가 시즈오카현 이즈반도에 상륙해 간토와 도호쿠 지방을 휩쓸었다. 기록적인 호우로 치바현에서 큰 토네이도가 관측됐고, 지바현에서 불어난 강물로 주택이 물에 잠겼다. 럭비 월드컵 일정에도 영향을 줄 만큼 큰 태풍으로 '레이와 1년 동일본 태풍'이라 불렸다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 시즈오카현 이즈반도 격자는 폭우(WMO 65)에 최저 18.6°C·최고 23.0°C(일평균 21.3°C)였고, 강수량 312.2mm, 최대 풍속 37.4km/h였습니다. 2019년 10월 12일, 태풍 하기비스가 이즈반도의 하늘에서 도쿄를 향해 북상했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 일본 시즈오카현 이즈반도 격자는 낮 12~15시 평균 폭우(WMO 65)에 22.6°C였고(이날 최저 18.6°C·최고 23.0°C), 시간당 평균 강수량 16.68mm, 최대 풍속 37.4km/h였습니다. 2019년 10월 12일, 태풍 하기비스가 이즈반도의 하늘에서 도쿄를 향해 북상했다.",
       "significance": "일본에 큰 피해를 남긴 대형 태풍으로, 기상 관측과 재난 대응의 기록이 남았다.",
       "sources": [
         {
@@ -175,7 +175,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "clear",
-      "label": "대서양의 맑은 아침",
+      "label": "맑음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,

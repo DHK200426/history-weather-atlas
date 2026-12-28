@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 4.8,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 5.1,
       "temp_min_c": 2.8,
       "temp_max_c": 7.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 28.2,
       "station_distance_km": 2.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 14시(분 30) 기준(격자 중심 거리 2.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6600&longitude=125.7000&start_date=2010-11-23&end_date=2010-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6600&longitude=125.7000&start_date=2010-11-23&end_date=2010-11-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 11월 23일 오후 2시 30분경, 북한이 남북장성급 군사회담 통지문을 보낸 뒤 대연평도에 포탄을 퍼부었다. 대한민국 해병대는 즉시 대응사격에 나섰고 서해 5도에 '진돗개 하나'가 발령됐다. 이 포격으로 해병대원 2명과 민간인 2명이 목숨을 잃고 19명이 다쳤으며, 연평도 주민들이 대피하는 등 남북 관계가 다시 긴장에 휩싸였다.",
-      "weather_context": "ERA5 재분석에서 이날 인천광역시 옹진군 대연평도 격자는 흐림(WMO 3)에 최저 2.8°C·최고 7.2°C(일평균 4.8°C)였고, 강수량 0.0mm, 최대 풍속 28.2km/h였습니다. 2010년 11월 23일, 대연평도의 맑은 오후 하늘 아래로 포탄이 떨어지며 섬이 연기로 덮였다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 인천광역시 옹진군 대연평도 격자는 사건 현지 시각 14시 30분 기준 구름 많음(WMO 2)에 5.1°C(이날 최저 2.8°C·최고 7.2°C)였고, 시간당 강수량 0.0mm, 최대 풍속 28.2km/h였습니다. 2010년 11월 23일, 대연평도의 맑은 오후 하늘 아래로 포탄이 떨어지며 섬이 연기로 덮였다.",
       "significance": "서해 5도에서 민간 피해까지 낸 무력 도발로, 남북 군사적 긴장의 상징이 됐다.",
       "sources": [
         {
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
       "wmo_code": 3,
-      "temp_c": 9.0,
+      "temp_c": 14.2,
       "temp_min_c": 3.9,
       "temp_max_c": 14.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 4.6,
       "station_distance_km": 5.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.8400&longitude=15.2800&start_date=1980-11-23&end_date=1980-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.8400&longitude=15.2800&start_date=1980-11-23&end_date=1980-11-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1980년 11월 23일 저녁, 이탈리아 남부 캄파니아와 바실리카타를 규모 6.9의 지진이 덮쳤다. 산탄젤로 데이 롬바르디 일대가 거의 전파됐고 2,483명 이상이 목숨을 잃었으며 25만 명이 집을 잃었다. 느린 구조와 허술한 구호가 이탈리아 정부에 대한 큰 비판을 불러일으켰다.",
-      "weather_context": "ERA5 재분석에서 이날 이탈리아 캄파니아주 산탄젤로 데이 롬바르디 격자는 흐림(WMO 3)에 최저 3.9°C·최고 14.5°C(일평균 9.0°C)였고, 강수량 0.0mm, 최대 풍속 4.6km/h였습니다. 1980년 11월 23일 저녁, 이탈리아 남부 이르피니아의 하늘 아래 땅이 크게 흔들렸다.",
+      "weather_context": "이날 이탈리아 캄파니아주 산탄젤로 데이 롬바르디 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 3), 14.2°C(이날 최저 3.9°C·최고 14.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 4.6km/h였습니다. 1980년 11월 23일 저녁, 이탈리아 남부 이르피니아의 하늘 아래 땅이 크게 흔들렸다.",
       "significance": "이탈리아 현대사에서 가장 큰 피해를 남긴 지진 중 하나.",
       "sources": [
         {
@@ -169,21 +169,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 11.1,
+      "temp_c": 15.6,
       "temp_min_c": 6.8,
       "temp_max_c": 16.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.4,
       "station_distance_km": 5.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.4200&longitude=-104.7600&start_date=2015-11-23&end_date=2015-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.4200&longitude=-104.7600&start_date=2015-11-23&end_date=2015-11-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2015년 11월 23일, 제프 베이조스의 블루 오리진은 텍사스 서부 발사장에서 준궤도 로켓 뉴 셰퍼드를 발사했다. 로켓은 우주 경계를 넘었다가 다시 내려와 발사대에서 몇 km 떨어진 곳에 수직으로 착륙했다. 우주에 올라간 로켓을 통째로 회수하는 데 성공한 첫 사례였다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 밴혼 격자는 흐림(WMO 3)에 최저 6.8°C·최고 16.4°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 10.4km/h였습니다. 2015년 11월 23일, 텍사스 서부 하늘을 뚫고 올라간 뉴 셰퍼드가 같은 하늘 아래 수직으로 돌아와 섰다.",
+      "weather_context": "이날 미국 텍사스주 밴혼 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 15.6°C(이날 최저 6.8°C·최고 16.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 10.4km/h였습니다. 2015년 11월 23일, 텍사스 서부 하늘을 뚫고 올라간 뉴 셰퍼드가 같은 하늘 아래 수직으로 돌아와 섰다.",
       "significance": "우주까지 올라간 로켓을 재사용 가능한 형태로 수직 착륙시킨 첫 성공.",
       "sources": [
         {
@@ -233,22 +233,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 3.0,
+      "wmo_code": 51,
+      "temp_c": 7.0,
       "temp_min_c": -1.6,
       "temp_max_c": 7.3,
-      "precip_mm": 3.3,
+      "precip_mm": 0.1,
       "wind_kmh_max": 12.7,
       "station_distance_km": 4.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5133&longitude=127.1000&start_date=1996-11-23&end_date=1996-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5133&longitude=127.1000&start_date=1996-11-23&end_date=1996-11-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1996년 11월 23일, 서울 지하철 8호선 잠실~모란 구간이 개통했다. 서울 잠실과 경기 성남 모란을 잇는 노선이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 송파 (지하철 8호선) 격자는 이슬비(WMO 55)에 최저 -1.6°C·최고 7.3°C(일평균 3.0°C)였고, 강수량 3.3mm, 최대 풍속 12.7km/h였습니다.",
+      "weather_context": "이날 대한민국 서울 송파 (지하철 8호선) 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 7.0°C(이날 최저 -1.6°C·최고 7.3°C), 시간당 평균 강수량 0.1mm, 최대 풍속 12.7km/h였습니다.",
       "significance": "8호선 개통으로 성남 모란까지 서울 지하철망이 연장됐다.",
       "sources": [
         {
@@ -272,7 +272,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1996년 11월 23일, 3.3mm 이슬비가 내리던 서울 송파의 하늘 아래 잠실~모란 구간이 개통하며 성남 모란까지 지하철이 이어졌다.",
+    "whyThisDaySky": "1996년 11월 23일, 0.1mm의 이슬비가 내리던 서울 송파의 하늘 아래 잠실~모란 구간이 개통하며 성남 모란까지 지하철이 이어졌다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -299,24 +299,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 12.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 15.5,
       "temp_min_c": 7.8,
       "temp_max_c": 15.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.7,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=2004-11-23&end_date=2004-11-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.6846&longitude=-117.8265&start_date=2004-11-23&end_date=2004-11-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2004년 11월 23일, 블리자드가 《월드 오브 워크래프트》를 출시했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 어바인 격자는 흐림(WMO 3)에 최저 7.8°C·최고 15.6°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 8.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 캘리포니아주 어바인 격자는 낮 12~15시 평균 구름 조금(WMO 2), 15.5°C(이날 최저 7.8°C·최고 15.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 8.7km/h였습니다.",
       "significance": "《월드 오브 워크래프트》는 MMORPG를 대중적으로 만든 대표작이 됐다.",
       "sources": [
         {
@@ -340,7 +340,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2004년 11월 23일, 흐린 어바인의 하늘 아래 블리자드가 《월드 오브 워크래프트》를 출시하며 아제로스의 문을 열었다.",
+    "whyThisDaySky": "2004년 11월 23일, 구름 조금 낀 어바인의 하늘 아래 블리자드가 《월드 오브 워크래프트》를 출시하며 아제로스의 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   }

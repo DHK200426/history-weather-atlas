@@ -23,23 +23,23 @@
       "grade": "A",
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
-      "label": "구름 조금",
+      "label": "구름 많음",
       "wmo_code": 2,
-      "temp_c": 25.3,
+      "temp_c": 29.0,
       "temp_min_c": 17.2,
       "temp_max_c": 32.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 42.9,
       "station_distance_km": 4.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0200&longitude=32.5800&start_date=2021-03-23&end_date=2021-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0200&longitude=32.5800&start_date=2021-03-23&end_date=2021-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2021년 3월 23일, 초대형 컨테이너선 에버기븐호가 수에즈 운하를 지나다 옆으로 돌아서며 운하 양쪽을 막아섰다. 거센 모래바람으로 시야가 나빠진 가운데 배는 6일간 운하를 막아 세계 해운을 멈췄다.",
-      "weather_context": "ERA5 재분석에서 이날 이집트 수에즈 운하 격자는 구름 조금(WMO 2)에 최저 17.2°C·최고 32.3°C(일평균 25.3°C)였고, 강수량 0.0mm, 최대 풍속 42.9km/h였습니다. 2021년 3월 23일, 수에즈 운하에 모래바람이 불며 시야가 흐려졌다. 그 바람 속에서 거대한 배가 운하 가운데에 걸려 앉았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 이집트 수에즈 운하 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 29.0°C(이날 최저 17.2°C·최고 32.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 42.9km/h였습니다. 2021년 3월 23일, 수에즈 운하에 모래바람이 불며 시야가 흐려졌다. 그 바람 속에서 거대한 배가 운하 가운데에 걸려 앉았다.",
       "significance": "세계 해운의 핵심 통로가 6일간 막히며 공급망이 흔들려, 해상 물류의 취약성을 드러냈다.",
       "sources": [
         {
@@ -99,24 +99,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
       "temp_c": 21.4,
       "temp_min_c": 19.9,
       "temp_max_c": 23.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 22.2,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 24) 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1965-03-23&end_date=1965-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1965-03-23&end_date=1965-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1965년 3월 23일, NASA의 제미니 3호가 케네디 우주센터에서 발사돼 거스 그리섬과 존 영이 미국 첫 유인 2인 우주 비행을 했다. 두 사람은 지구 궤도를 세 바퀴 돌고 돌아왔다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 흐림(WMO 3)에 최저 19.9°C·최고 23.1°C(일평균 21.4°C)였고, 강수량 0.0mm, 최대 풍속 22.2km/h였습니다. 1965년 3월 23일, 제미니 3호가 플로리다의 하늘을 올라 미국 첫 2인 우주 비행을 시작했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 사건 현지 시각 9시 24분 기준 구름 많음(WMO 2)에 21.4°C였고(이날 최저 19.9°C·최고 23.1°C), 시간당 강수량 0.0mm, 최대 풍속 22.2km/h였습니다. 1965년 3월 23일, 제미니 3호가 플로리다의 하늘을 올라 미국 첫 2인 우주 비행을 시작했다.",
       "significance": "미국 유인 우주 비행의 첫 2인 임무로, 달 착륙을 향한 제미니 계획의 출발점이 됐다.",
       "sources": [
         {
@@ -177,8 +177,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 1.4,
       "temp_min_c": -3.3,
@@ -193,8 +193,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=52.5186&longitude=13.3761&time_start=1933-03-23T00:00:00Z&time_end=1933-03-23T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1933년 3월 23일, 독일 베를린 크롤 오페라에서 '전권위임법 통과'의 장면이 펼쳐졌습니다. 의회가 정부에 입법권을 넘기며 나치 독재가 법적으로 완성됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 크롤 오페라 격자는 최저 -3.3°C·최고 6.0°C, 강수량 0.0mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1933년 3월 23일, 독일 베를린 크롤 오페라에서 '전권위임법 통과'의 한 장면이 펼쳐졌습니다. 의회가 정부에 입법권을 넘기며 나치 독재가 법적으로 완성됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 크롤 오페라 격자의 기온은 최저 -3.3°C·최고 6.0°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "의회가 정부에 입법권을 넘기며 나치 독재가 법적으로 완성됐다.",
       "sources": [
         {
@@ -218,7 +218,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1933년 3월 23일, 독일 베를린 크롤 오페라의 하늘은 20CRv3 재분석 최저 -3.3°C·최고 6.0°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '전권위임법 통과'의 장면이 남았다."
+    "whyThisDaySky": "1933년 3월 23일, 독일 베를린 크롤 오페라의 하늘은 20CRv3 재분석 최저 -3.3°C·최고 6.0°C의 기온이었고, 하늘 상태는 기록이 없었다. '전권위임법 통과'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "kr-arex-opening-2007",
@@ -243,24 +243,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 8.3,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 13.3,
       "temp_min_c": 2.5,
       "temp_max_c": 14.3,
-      "precip_mm": 0.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 9.7,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5620&longitude=126.8015&start_date=2007-03-23&end_date=2007-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5620&longitude=126.8015&start_date=2007-03-23&end_date=2007-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2007년 3월 23일, 인천국제공항과 김포공항을 잇는 공항철도가 개통했다. 서울역 연장은 2010년에 이뤄졌다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 김포공항역 (공항철도) 격자는 이슬비(WMO 51)에 최저 2.5°C·최고 14.3°C(일평균 8.3°C)였고, 강수량 0.9mm, 최대 풍속 9.7km/h였습니다.",
+      "weather_context": "이날 서울 김포공항역 (공항철도) 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 13.3°C(이날 최저 2.5°C·최고 14.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.7km/h였습니다.",
       "significance": "공항과 도심을 잇는 철도 교통이 생기며 인천공항 접근성이 크게 좋아졌다.",
       "sources": [
         {
@@ -269,7 +269,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "arex",
       "airport-railroad",
@@ -284,7 +284,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2007년 3월 23일, 0.9mm의 봄비가 내리는 날 인천공항과 김포공항을 잇는 첫 전동차가 출발했다.",
+    "whyThisDaySky": "2007년 3월 23일, 흐린 날 인천공항과 김포공항을 잇는 첫 전동차가 출발했다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -314,21 +314,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 53,
-      "temp_c": 5.9,
+      "temp_c": 6.8,
       "temp_min_c": 2.7,
       "temp_max_c": 8.1,
-      "precip_mm": 7.8,
+      "precip_mm": 0.7,
       "wind_kmh_max": 11.5,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1992-03-23&end_date=1992-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1992-03-23&end_date=1992-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1992년 3월 23일, 서태지와 아이들이 1집 서태지와 아이들을 발매하며 데뷔했다. 수록곡 난 알아요가 큰 인기를 끌며 한국 대중음악의 흐름을 바꿨다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 (서태지와 아이들 1집 발매) 격자는 이슬비(WMO 53)에 최저 2.7°C·최고 8.1°C(일평균 5.9°C)였고, 강수량 7.8mm, 최대 풍속 11.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서울 (서태지와 아이들 1집 발매) 격자는 낮 12~15시 평균 이슬비(WMO 53)에 6.8°C였고(이날 최저 2.7°C·최고 8.1°C), 시간당 평균 강수량 0.7mm, 최대 풍속 11.5km/h였습니다.",
       "significance": "랩과 댄스가 결합된 새로운 음악으로 1990년대 한국 대중문화의 전환점을 만들었다.",
       "sources": [
         {
@@ -352,7 +352,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1992년 3월 23일, 7.8mm의 봄비가 내리는 서울에서 서태지와 아이들의 1집이 세상에 나왔다.",
+    "whyThisDaySky": "1992년 3월 23일, 0.7mm의 이슬비가 내리는 서울에서 서태지와 아이들의 1집이 세상에 나왔다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -382,21 +382,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 12.1,
+      "temp_c": 19.1,
       "temp_min_c": 3.8,
       "temp_max_c": 20.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.4,
       "station_distance_km": 1.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0739&longitude=-118.2400&start_date=2009-03-23&end_date=2009-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0739&longitude=-118.2400&start_date=2009-03-23&end_date=2009-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 3월 23일, 로스앤젤레스 다저 스타디움에서 열린 제2회 월드 베이스볼 클래식 결승에서 한국이 일본에 3-5로 패했다. 준우승에 그쳤지만 2009년 봄을 뜨겁게 달군 명승부였다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 다저 스타디움 격자는 맑음(WMO 0)에 최저 3.8°C·최고 20.9°C(일평균 12.1°C)였고, 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 로스앤젤레스 다저 스타디움 격자는 낮 12~15시 평균 맑음(WMO 0), 19.1°C(이날 최저 3.8°C·최고 20.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
       "significance": "한국 야구가 WBC 무대에서 세계 정상과 어깨를 나란히 한 대표적 순간이었다.",
       "sources": [
         {
@@ -447,24 +447,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 17.7,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 23.6,
       "temp_min_c": 12.9,
       "temp_max_c": 23.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.6,
       "station_distance_km": 5.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0246&longitude=-118.2815&start_date=1998-03-23&end_date=1998-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0246&longitude=-118.2815&start_date=1998-03-23&end_date=1998-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1998년 3월 23일, 제70회 아카데미 시상식에서 《타이타닉》이 작품상을 포함해 11개 부문을 수상했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 슈라인 오디토리움 격자는 흐림(WMO 3)에 최저 12.9°C·최고 23.8°C(일평균 17.7°C)였고, 강수량 0.0mm, 최대 풍속 10.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 로스앤젤레스 슈라인 오디토리움 격자는 낮 12~15시 평균 구름 조금(WMO 2)에 23.6°C(이날 최저 12.9°C·최고 23.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 10.6km/h였습니다.",
       "significance": "《타이타닉》의 11관왕은 아카데미 역사상 가장 많은 수상 기록 중 하나로 남았다.",
       "sources": [
         {
@@ -518,21 +518,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 7.6,
+      "temp_c": 12.8,
       "temp_min_c": 3.0,
       "temp_max_c": 13.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.4,
       "station_distance_km": 2.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4200&longitude=127.1265&start_date=2017-03-23&end_date=2017-03-23&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4200&longitude=127.1265&start_date=2017-03-23&end_date=2017-03-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2017년 3월 23일, 성남의 블루홀이 《배틀그라운드》 얼리 액세스를 시작했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 성남 격자는 흐림(WMO 3)에 최저 3.0°C·최고 13.6°C(일평균 7.6°C)였고, 강수량 0.0mm, 최대 풍속 14.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 성남 격자는 낮 12~15시 평균 흐림(WMO 3), 12.8°C(이날 최저 3.0°C·최고 13.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.4km/h였습니다.",
       "significance": "《배틀그라운드》는 ‘치킨 먹자’ 열풍과 함께 배틀로얄 장르를 대중화한 게임이 됐다.",
       "sources": [
         {

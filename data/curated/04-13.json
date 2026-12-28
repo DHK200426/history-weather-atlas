@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 20.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 20.6,
       "temp_min_c": 17.2,
       "temp_max_c": 24.7,
-      "precip_mm": 0.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.2,
       "station_distance_km": 1.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 21시(분 07) 기준(격자 중심 거리 1.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5590&longitude=-95.0900&start_date=1970-04-13&end_date=1970-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5590&longitude=-95.0900&start_date=1970-04-13&end_date=1970-04-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1970년 4월 13일 밤, 아폴로 13호의 서비스 모듈 산소 탱크가 폭발했다. 세 우주비행사는 달 착륙을 포기하고 달 착륙선을 구명정 삼아 지구로 돌아왔으며, 4월 17일 태평양에 무사히 귀환했다. 이 사고는 우주 개발 역사상 가장 극적인 구조 작전으로 남았다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 격자는 이슬비(WMO 51)에 최저 17.2°C·최고 24.7°C(일평균 20.9°C)였고, 강수량 0.4mm, 최대 풍속 14.2km/h였습니다. 1970년 4월 13일 밤, 지구에서 33만km 떨어진 우주에서 '휴스턴, 문제가 생겼습니다'라는 무전이 울렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 텍사스주 휴스턴 격자는 사건 현지 시각 21시 07분 기준 맑음(WMO 0)에 20.6°C(이날 최저 17.2°C·최고 24.7°C)였고, 시간당 강수량 0.0mm, 최대 풍속 14.2km/h였습니다. 1970년 4월 13일 밤, 지구에서 33만km 떨어진 우주에서 '휴스턴, 문제가 생겼습니다'라는 무전이 울렸다.",
       "significance": "우주 비행의 위험성과 지상 관제의 역할을 보여 준 사례로, 이후 우주선 안전 설계가 크게 바뀌었다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "apollo-13",
       "1970",
@@ -103,21 +103,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 17.8,
+      "temp_c": 20.4,
       "temp_min_c": 11.9,
       "temp_max_c": 20.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.0,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5031&longitude=-82.0219&start_date=1997-04-13&end_date=1997-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5031&longitude=-82.0219&start_date=1997-04-13&end_date=1997-04-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1997년 4월 13일, 미국 오거스타 내셔널 골프클럽에서 열린 마스터스에서 21세의 타이거 우즈가 최연소 우승을 차지했다. 270타 18언더파로 대회 기록도 세웠다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 오거스타 내셔널 골프클럽 격자는 흐림(WMO 3)에 최저 11.9°C·최고 20.8°C(일평균 17.8°C)였고, 강수량 0.0mm, 최대 풍속 21.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 조지아주 오거스타 내셔널 골프클럽 격자는 낮 12~15시 평균 흐림(WMO 3)에 20.4°C(이날 최저 11.9°C·최고 20.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 21.0km/h였습니다.",
       "significance": "최연소 마스터스 우승과 기록으로 골프의 세대 교체와 대중화를 이끌었다.",
       "sources": [
         {
@@ -171,21 +171,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 12.0,
+      "temp_c": 18.2,
       "temp_min_c": 7.5,
       "temp_max_c": 19.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.3,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-04-13&end_date=1961-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-04-13&end_date=1961-04-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1961년 4월 13일, 유현목 감독의 《오발탄》이 개봉했다. 휴전 직후 서울의 삶을 담은 한국 영화의 고전이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 7.5°C·최고 19.8°C(일평균 12.0°C)였고, 강수량 0.0mm, 최대 풍속 11.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 흐림(WMO 3)에 18.2°C였고(이날 최저 7.5°C·최고 19.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 11.3km/h였습니다.",
       "significance": "《오발탄》은 한국 전후 문학과 영화를 대표하는 걸작으로 꼽힌다.",
       "sources": [
         {
@@ -238,22 +238,22 @@
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 18.8,
+      "wmo_code": 1,
+      "temp_c": 24.8,
       "temp_min_c": 11.6,
       "temp_max_c": 25.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.0,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5031&longitude=-82.0219&start_date=1986-04-13&end_date=1986-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5031&longitude=-82.0219&start_date=1986-04-13&end_date=1986-04-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1986년 4월 13일, 오거스타 내셔널에서 열린 마스터스 최종 라운드에서 46세의 잭 니클라우스가 65타를 치며 6번째 우승을 차지했다. 통산 18번째 메이저 우승이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 조지아주 오거스타 내셔널 골프클럽 격자는 구름 조금(WMO 2)에 최저 11.6°C·최고 25.8°C(일평균 18.8°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 조지아주 오거스타 내셔널 골프클럽 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 24.8°C였고(이날 최저 11.6°C·최고 25.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
       "significance": "니클라우스의 1986년 마스터스는 골프 역사상 가장 감동적인 우승 중 하나로 꼽힌다.",
       "sources": [
         {
@@ -307,21 +307,21 @@
       "condition_code": "rain",
       "label": "비",
       "wmo_code": 63,
-      "temp_c": 13.9,
+      "temp_c": 15.2,
       "temp_min_c": 9.3,
       "temp_max_c": 18.1,
-      "precip_mm": 21.4,
+      "precip_mm": 3.6,
       "wind_kmh_max": 25.0,
       "station_distance_km": 6.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6470&longitude=135.3930&start_date=2025-04-13&end_date=2025-04-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6470&longitude=135.3930&start_date=2025-04-13&end_date=2025-04-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2025년 4월 13일, 일본 오사카 요도하시마에서 오사카·간사이 엑스포가 개막했다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 오사카 유메시마 엑스포장 격자는 비(WMO 63)에 최저 9.3°C·최고 18.1°C(일평균 13.9°C)였고, 강수량 21.4mm, 최대 풍속 25.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 일본 오사카 유메시마 엑스포장 격자는 낮 12~15시 평균 비(WMO 63), 15.2°C(이날 최저 9.3°C·최고 18.1°C)였고, 시간당 평균 강수량 3.6mm, 최대 풍속 25.0km/h였습니다.",
       "significance": "오사카·간사이 엑스포는 2005년 아이치 이후 일본에서 열린 세계박람회가 됐다.",
       "sources": [
         {

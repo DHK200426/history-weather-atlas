@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 3.0,
       "temp_min_c": -1.8,
@@ -38,8 +38,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=38.8899&longitude=282.9909&time_start=1933-03-04T00:00:00Z&time_end=1933-03-04T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1933년 3월 4일, 미국 워싱턴 D.C. 국회의사당에서 '루스벨트 대통령 취임'의 장면이 펼쳐졌습니다. 대공황 한복판에서 프랭클린 루스벨트가 취임해 뉴딜 정책을 예고했다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 -1.8°C·최고 7.8°C, 강수량 0.0mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1933년 3월 4일, 미국 워싱턴 D.C. 국회의사당에서 '루스벨트 대통령 취임'의 한 장면이 펼쳐졌습니다. 대공황 한복판에서 프랭클린 루스벨트가 취임해 뉴딜 정책을 예고했다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 워싱턴 D.C. 국회의사당 격자는 최저 -1.8°C·최고 7.8°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다.",
       "significance": "대공황 한복판에서 프랭클린 루스벨트가 취임해 뉴딜 정책을 예고했다.",
       "sources": [
         {
@@ -63,6 +63,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1933년 3월 4일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 -1.8°C·최고 7.8°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '루스벨트 대통령 취임'의 장면이 남았다."
+    "whyThisDaySky": "1933년 3월 4일, 미국 워싱턴 D.C. 국회의사당의 하늘은 20CRv3 재분석 최저 -1.8°C·최고 7.8°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '루스벨트 대통령 취임'의 장면이 남았다."
   }
 ]

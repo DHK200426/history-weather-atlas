@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.1,
       "temp_min_c": 11.0,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1910년 3월 28일, 프랑스의 앙리 파브르가 마르티그 앞바다에서 수상비행기 파브르 수상기로 이륙해 800m를 날았다. 배에 날개를 단 '수상 비행기'로는 첫 비행이었다.",
-      "weather_context": "20CRv3 재분석에서 이날 프랑스 마르티그 에탕드베르 격자는 최저 11.0°C·최고 13.2°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1910년 3월 28일, 지중해의 하늘을 수상비행기가 처음으로 날아올랐다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 마르티그 에탕드베르 격자의 기온은 최저 11.0°C·최고 13.2°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1910년 3월 28일, 지중해의 하늘을 수상비행기가 처음으로 날아올랐다.",
       "significance": "세계 최초의 수상 비행기 비행으로, 해상 항공과 수륙양용 항공기의 출발점이 됐다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 3.2,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 8.4,
       "temp_min_c": -3.3,
       "temp_max_c": 9.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.3,
       "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1518&longitude=-76.7286&start_date=1979-03-28&end_date=1979-03-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.1518&longitude=-76.7286&start_date=1979-03-28&end_date=1979-03-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1979년 3월 28일, 미국 펜실베이니아 미들타운 스리마일섬에서 '스리마일 섬 원자력 사고'의 장면이 펼쳐졌습니다. 미국 원자력 발전소에서 냉각수 사고가 일어나 원전 안전 규제가 강화됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아 미들타운 스리마일섬 격자는 흐림(WMO 3)에 최저 -3.3°C·최고 9.8°C(일평균 3.2°C)였고, 강수량 0.0mm, 최대 풍속 15.3km/h였습니다.",
+      "summary": "1979년 3월 28일, 미국 펜실베이니아 미들타운 스리마일섬에서 '스리마일 섬 원자력 사고'의 장면이 그날의 하늘 아래 남았습니다. 미국 원자력 발전소에서 냉각수 사고가 일어나 원전 안전 규제가 강화됐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 펜실베이니아 미들타운 스리마일섬 격자는 낮 12~15시 평균 맑음(WMO 0), 8.4°C(이날 최저 -3.3°C·최고 9.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 15.3km/h였습니다.",
       "significance": "미국 원자력 발전소에서 냉각수 사고가 일어나 원전 안전 규제가 강화됐다.",
       "sources": [
         {
@@ -124,7 +124,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world",
       "overcast",
@@ -140,7 +140,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1979년 3월 28일, 미국 펜실베이니아 미들타운 스리마일섬의 하늘은 ERA5 재분석 최저 -3.3°C·최고 9.8°C의 흐림 날씨였다. 그 하늘 아래 '스리마일 섬 원자력 사고'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1979년 3월 28일 미국 펜실베이니아 미들타운 스리마일섬의 하늘은 맑음이었고, 최저 -3.3°C·최고 9.8°C였다. 그 하늘 아래 '스리마일 섬 원자력 사고'의 순간이 기록됐다."
   },
   {
     "id": "kr-kim-yu-na-worlds-2009",
@@ -165,24 +165,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 16.6,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.7,
       "temp_min_c": 7.2,
       "temp_max_c": 25.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.6,
       "station_distance_km": 3.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0430&longitude=-118.2673&start_date=2009-03-28&end_date=2009-03-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0430&longitude=-118.2673&start_date=2009-03-28&end_date=2009-03-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 3월 28일, 로스앤젤레스 세계피겨선수권대회 여자 싱글에서 김연아가 쇼트·프리 합계 207.71점의 세계신기록으로 우승했다. 김연아의 첫 세계선수권 금메달이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 스테이플스 센터 격자는 흐림(WMO 3)에 최저 7.2°C·최고 25.1°C(일평균 16.6°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 로스앤젤레스 스테이플스 센터 격자는 낮 12~15시 평균 맑음(WMO 0)에 24.7°C였고(이날 최저 7.2°C·최고 25.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 15.6km/h였습니다.",
       "significance": "김연아가 2010 밴쿠버 올림픽 금메달로 이어지는 여자 피겨의 정점을 예고한 우승이었다.",
       "sources": [
         {
@@ -191,7 +191,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "figure-skating",
       "kim-yuna",
@@ -206,7 +206,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2009년 3월 28일, 구름 잔뜩 낀 로스앤젤레스 스테이플스 센터의 하늘 아래 김연아가 LA 세계피겨선수권 여자 싱글에서 207.71점 세계신기록으로 첫 세계선수권 금메달을 땄다.",
+    "whyThisDaySky": "2009년 3월 28일, 맑은 로스앤젤레스 스테이플스 센터의 하늘 아래 김연아가 LA 세계피겨선수권 여자 싱글에서 207.71점 세계신기록으로 첫 세계선수권 금메달을 땄다.",
     "time_of_day": null,
     "local_time_label": null
   }

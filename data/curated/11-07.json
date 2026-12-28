@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 0.6,
       "temp_min_c": -0.5,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1917년 11월 7일(율리우스력 10월 25일), 레닌이 이끄는 볼셰비키가 페트로그라드에서 무장 봉기를 일으켜 임시정부를 전복했다. 적위대와 수병들이 밤사이 주요 시설을 장악하고 겨울궁전을 공격했으며, 이날 제2차 전러시아 소비에트 대회에서 소비에트 권력 수립이 선포됐다. 10월 혁명은 러시아 제국을 소련으로 이끄는 출발점이자 20세기 세계 질서를 뒤흔든 사건이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 러시아 페트로그라드 겨울궁전 격자는 최저 -0.5°C·최고 1.6°C, 강수량 0.5mm의 쌀쌀함 날씨로 재분석됩니다. 1917년 11월 7일(율리우스력 10월 25일), 페트로그라드의 어두운 저녁 하늘 아래로 봉기가 시작됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 페트로그라드 겨울궁전 격자는 최저 -0.5°C·최고 1.6°C, 강수량 0.5mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1917년 11월 7일(율리우스력 10월 25일), 페트로그라드의 어두운 저녁 하늘 아래로 봉기가 시작됐다.",
       "significance": "러시아 임시정부를 무너뜨리고 세계 최초의 사회주의 국가를 세운 혁명.",
       "sources": [
         {
@@ -102,21 +102,21 @@
       "condition_code": "rain",
       "label": "비",
       "wmo_code": 61,
-      "temp_c": 8.6,
+      "temp_c": 8.7,
       "temp_min_c": 6.8,
       "temp_max_c": 11.2,
-      "precip_mm": 18.1,
+      "precip_mm": 1.05,
       "wind_kmh_max": 30.4,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.2667&longitude=-122.5500&start_date=1940-11-07&end_date=1940-11-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.2667&longitude=-122.5500&start_date=1940-11-07&end_date=1940-11-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1940년 11월 7일 오전, 미국 워싱턴주 타코마 내로즈 해협의 현수교가 시속 약 64km의 바람 속에서 뒤틀리다 무너져 내렸다. 개통한 지 넉 달 만이었고, 차량 위에서 비틀거리는 모습 때문에 '갤러핑 거티'라 불렸다. 다리의 붕괴는 장대 현수교의 공력 탄성 문제를 드러내며 구조 공학과 바람 공학을 바꿔 놓았다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 타코마 내로즈 해협 격자는 비(WMO 61)에 최저 6.8°C·최고 11.2°C(일평균 8.6°C)였고, 강수량 18.1mm, 최대 풍속 30.4km/h였습니다. 1940년 11월 7일, 타코마 내로즈 해협의 강한 바람이 현수교를 비틀어 무너뜨렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 워싱턴주 타코마 내로즈 해협 격자는 낮 12~15시 평균 비(WMO 61)에 8.7°C였고(이날 최저 6.8°C·최고 11.2°C), 시간당 평균 강수량 1.05mm, 최대 풍속 30.4km/h였습니다. 1940년 11월 7일, 타코마 내로즈 해협의 강한 바람이 현수교를 비틀어 무너뜨렸다.",
       "significance": "장대 현수교의 공력 불안정을 드러내 구조 공학의 기준을 바꾼 붕괴.",
       "sources": [
         {
@@ -175,8 +175,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 7.8,
       "temp_min_c": 3.8,
@@ -191,8 +191,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1929_TMIN_2m.nc?var=tmin&latitude=40.7614&longitude=286.0224&time_start=1929-11-07T00:00:00Z&time_end=1929-11-07T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1929년 11월 7일, 미국 뉴욕 현대미술관에서 'MoMA 개관'의 장면이 펼쳐졌습니다. 뉴욕 현대미술관이 문을 열어 20세기 현대미술의 중심 기관이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 현대미술관 격자는 최저 3.8°C·최고 11.7°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1929년 11월 7일, 미국 뉴욕 현대미술관에서 'MoMA 개관'의 장면이 그날의 하늘 아래 남았습니다. 뉴욕 현대미술관이 문을 열어 20세기 현대미술의 중심 기관이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 뉴욕 현대미술관 격자는 최저 3.8°C·최고 11.7°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "뉴욕 현대미술관이 문을 열어 20세기 현대미술의 중심 기관이 됐다.",
       "sources": [
         {
@@ -216,6 +216,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1929년 11월 7일, 미국 뉴욕 현대미술관의 하늘은 20CRv3 재분석 최저 3.8°C·최고 11.7°C의 구름 조금 낀 날씨였다. 그 하늘 아래 'MoMA 개관'의 장면이 남았다."
+    "whyThisDaySky": "1929년 11월 7일, 미국 뉴욕 현대미술관의 하늘은 20CRv3 재분석 최저 3.8°C·최고 11.7°C의 기온이었고, 하늘 상태는 기록이 없었다. 'MoMA 개관'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

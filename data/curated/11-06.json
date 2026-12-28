@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 4.8,
       "temp_min_c": 0.8,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1860년 11월 6일, 미국 일리노이 스프링필드에서 '링컨 대통령 당선'의 장면이 펼쳐졌습니다. 에이브러햄 링컨이 대통령에 당선되며 남부 주들의 분리 독립 움직임이 시작됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 일리노이 스프링필드 격자는 최저 0.8°C·최고 8.7°C, 강수량 0.2mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 일리노이 스프링필드 격자는 최저 0.8°C·최고 8.7°C, 강수량 0.2mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "에이브러햄 링컨이 대통령에 당선되며 남부 주들의 분리 독립 움직임이 시작됐다.",
       "sources": [
         {
@@ -63,6 +63,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1860년 11월 6일, 미국 일리노이 스프링필드의 하늘은 20CRv3 재분석 최저 0.8°C·최고 8.7°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '링컨 대통령 당선'의 장면이 남았다."
+    "whyThisDaySky": "1860년 11월 6일, 미국 일리노이 스프링필드의 하늘은 20CRv3 재분석 최저 0.8°C·최고 8.7°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '링컨 대통령 당선'의 순간이 기록됐다."
   }
 ]

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 75,
-      "temp_c": -8.0,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -5.8,
       "temp_min_c": -14.5,
       "temp_max_c": -5.1,
-      "precip_mm": 3.7,
+      "precip_mm": 0.0,
       "wind_kmh_max": 25.8,
       "station_distance_km": 5.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8900&longitude=-77.0100&start_date=1961-01-20&end_date=1961-01-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.8900&longitude=-77.0100&start_date=1961-01-20&end_date=1961-01-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1961년 1월 20일, 존 F. 케네디가 미국 제35대 대통령으로 취임해 '국가가 그대를 위해 무엇을 할 수 있는지 묻지 말라'는 취임사를 남겼다. 전날 밤 내린 눈이 워싱턴을 덮은 가운데 국회의사당 앞 야외 연단에서 식이 치러졌다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 국회의사당 격자는 눈(WMO 75)에 최저 -14.5°C·최고 -5.1°C(일평균 -8.0°C)였고, 강수량 3.7mm, 최대 풍속 25.8km/h였습니다. 전날 밤 내린 눈이 국회의사당 앞뜰을 덮은 가운데, 케네디는 추운 겨울 공기 속에서 취임사를 읽었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 워싱턴 D.C. 국회의사당 격자는 낮 12~15시 평균 맑음(WMO 0), -5.8°C(이날 최저 -14.5°C·최고 -5.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 25.8km/h였습니다. 전날 밤 내린 눈이 국회의사당 앞뜰을 덮은 가운데, 케네디는 추운 겨울 공기 속에서 취임사를 읽었다.",
       "significance": "냉전 시대 미국의 방향을 제시한 취임사로, '국가에 바란 것을 묻지 말라'는 문구가 유명하다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "clear-cold",
     "tags": [
       "inauguration",
       "kennedy",
@@ -101,21 +101,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": -1.7,
+      "temp_c": -1.8,
       "temp_min_c": -8.2,
       "temp_max_c": 5.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.5,
       "station_distance_km": 4.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 00) 기준(격자 중심 거리 4.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0844&longitude=-106.6504&start_date=2008-01-20&end_date=2008-01-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0844&longitude=-106.6504&start_date=2008-01-20&end_date=2008-01-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2008년 1월 20일, AMC에서 《브레이킹 배드》가 첫 방송을 시작했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴멕시코주 앨버커키 격자는 맑음(WMO 0)에 최저 -8.2°C·최고 5.7°C(일평균 -1.7°C)였고, 강수량 0.0mm, 최대 풍속 10.5km/h였습니다.",
+      "weather_context": "이날 미국 뉴멕시코주 앨버커키 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 20시 기준 맑음(WMO 0), -1.8°C(이날 최저 -8.2°C·최고 5.7°C), 시간당 강수량 0.0mm, 최대 풍속 10.5km/h였습니다.",
       "significance": "《브레이킹 배드》는 2010년대 미국 드라마의 대표작으로 평가받았다.",
       "sources": [
         {

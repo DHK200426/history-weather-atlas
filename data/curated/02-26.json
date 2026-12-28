@@ -104,8 +104,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -0.7,
       "temp_min_c": -2.3,
@@ -121,7 +121,7 @@
     },
     "editorial": {
       "summary": "1876년 2월 26일, 조선의 개항을 요구한 일본과의 협상 끝에 강화도에서 '조일수호조규(강화도 조약)'가 체결됐다. 이 조약으로 부산과 원산, 인천이 차례로 개항됐고, 일본은 해안 측량권과 영사재판권 등 불평등한 조항을 얻었다. 이 조약은 조선이 외국과 맺은 첫 근대적 조약이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 경기도 강화도 격자는 최저 -2.3°C·최고 0.8°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1876년 2월 26일, 한강 하구 강화도의 차가운 겨울 하늘 아래 회담장이 차려졌다. 바다 건너온 군함과 외교관들이 머문 자리에서 조선의 첫 근대 조약이 서명됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 경기도 강화도 격자는 최저 -2.3°C·최고 0.8°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1876년 2월 26일, 한강 하구 강화도의 차가운 겨울 하늘 아래 회담장이 차려졌다. 바다 건너온 군함과 외교관들이 머문 자리에서 조선의 첫 근대 조약이 서명됐다.",
       "significance": "조선이 외국과 맺은 첫 근대적 조약이자 개항의 출발점으로, 이후 열강의 침투가 본격화됐다.",
       "sources": [
         {
@@ -184,24 +184,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 9.7,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 12.3,
       "temp_min_c": 7.7,
       "temp_max_c": 13.2,
-      "precip_mm": 3.8,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.4,
       "station_distance_km": 5.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3265&start_date=2017-02-26&end_date=2017-02-26&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3265&start_date=2017-02-26&end_date=2017-02-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2017년 2월 26일, 제89회 아카데미 시상식 작품상 발표에서 《라라랜드》가 호명됐지만 실제 수상은 《문라이트》였다. 오스카 역사상 최악의 오발표로 남은 순간이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 돌비 극장 격자는 이슬비(WMO 55)에 최저 7.7°C·최고 13.2°C(일평균 9.7°C)였고, 강수량 3.8mm, 최대 풍속 14.4km/h였습니다.",
+      "weather_context": "이날 미국 로스앤젤레스 돌비 극장 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 12.3°C(이날 최저 7.7°C·최고 13.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.4km/h였습니다.",
       "significance": "《문라이트》의 작품상 수상은 오발표 사건과 함께 아카데미 역사에 기억됐다.",
       "sources": [
         {
@@ -210,7 +210,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "film",
       "academy-awards",
@@ -225,7 +225,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2017년 2월 26일, 3.8mm 이슬비가 내리던 로스앤젤레스 돌비 극장의 하늘 아래 작품상 발표자가 《라라랜드》를 읽었지만 실제 수상은 《문라이트》 — 오스카 최악의 오발표가 벌어졌다.",
+    "whyThisDaySky": "2017년 2월 26일, 흐린 로스앤젤레스 돌비 극장의 하늘 아래 작품상 발표자가 《라라랜드》를 읽었지만 실제 수상은 《문라이트》 — 오스카 최악의 오발표가 벌어졌다.",
     "time_of_day": null,
     "local_time_label": null
   }

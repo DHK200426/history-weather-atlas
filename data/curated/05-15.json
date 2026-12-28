@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 10.2,
       "temp_min_c": 6.2,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1836년 5월 15일, 영국 스코틀랜드 제드버러에서 관측된 금환일식에서 천문학자 프랜시스 베일리가 달 가장자리로 햇빛이 점처럼 빛나는 현상을 관찰하고 설명했다. 이후 이 현상은 그의 이름을 따 '베일리의 진주알'로 불리며, 달 표면의 요철을 알아내는 단서가 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 영국 스코틀랜드 제드버러 격자는 최저 6.2°C·최고 14.2°C, 강수량 1.1mm의 비 없음 날씨로 재분석됩니다. 1836년 5월 15일, 금환일식이 진행된 스코틀랜드의 하늘에서 달 가장자리를 따라 햇빛의 점들이 줄지어 빛났다.",
+      "weather_context": "20CRv3 재분석 기준 이날 영국 스코틀랜드 제드버러 격자는 최저 6.2°C·최고 14.2°C, 강수량 1.1mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1836년 5월 15일, 금환일식이 진행된 스코틀랜드의 하늘에서 달 가장자리를 따라 햇빛의 점들이 줄지어 빛났다.",
       "significance": "일식 관측으로 달 표면의 요철을 읽어내는 계기가 된 현상에 그의 이름이 붙었다.",
       "sources": [
         {
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 28.3,
       "temp_min_c": 15.3,
       "temp_max_c": 28.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.7,
       "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5550&longitude=69.2070&start_date=1988-05-15&end_date=1988-05-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5550&longitude=69.2070&start_date=1988-05-15&end_date=1988-05-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1988년 5월 15일, 소련군이 8년 넘게 이어온 아프가니스탄 주둔을 끝내고 철수를 시작했다. 제네바 협정에 따른 철수는 1989년 2월까지 이어졌고, 소련은 10만 명 가까운 병력을 잃은 전쟁에서 물러났다. 이후 아프가니스탄 내전이 격화됐다.",
-      "weather_context": "ERA5 재분석에서 이날 아프가니스탄 카불 격자는 흐림(WMO 3)에 최저 15.3°C·최고 28.9°C(일평균 22.2°C)였고, 강수량 0.0mm, 최대 풍속 9.7km/h였습니다. 1988년 5월 15일, 카불의 먼지 낀 하늘 아래에서 소련군의 차량 행렬이 국경을 향해 움직이기 시작했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 아프가니스탄 카불 격자는 낮 12~15시 평균 구름 많음(WMO 2), 28.3°C(이날 최저 15.3°C·최고 28.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 9.7km/h였습니다. 1988년 5월 15일, 카불의 먼지 낀 하늘 아래에서 소련군의 차량 행렬이 국경을 향해 움직이기 시작했다.",
       "significance": "냉전 후반 소련의 군사적 한계를 드러낸 철수로, 아프가니스탄 내전과 이후의 혼란을 남겼다.",
       "sources": [
         {

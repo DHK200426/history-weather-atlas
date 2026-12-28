@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "여름 벌판",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -90,21 +90,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 34.3,
+      "temp_c": 39.4,
       "temp_min_c": 27.7,
       "temp_max_c": 39.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 16.0,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.3759&longitude=47.9774&start_date=1990-08-02&end_date=1990-08-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.3759&longitude=47.9774&start_date=1990-08-02&end_date=1990-08-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1990년 8월 2일, 쿠웨이트 쿠웨이트시티에서 '이라크의 쿠웨이트 침공'의 장면이 펼쳐졌습니다. 걸프전이 촉발돼 냉전 이후 첫 대규모 다국적 군사 작전이 이뤄졌다.",
-      "weather_context": "ERA5 재분석에서 이날 쿠웨이트 쿠웨이트시티 격자는 맑음(WMO 0)에 최저 27.7°C·최고 39.5°C(일평균 34.3°C)였고, 강수량 0.0mm, 최대 풍속 16.0km/h였습니다.",
+      "summary": "1990년 8월 2일, 쿠웨이트 쿠웨이트시티에서 '이라크의 쿠웨이트 침공'의 한 장면이 펼쳐졌습니다. 걸프전이 촉발돼 냉전 이후 첫 대규모 다국적 군사 작전이 이뤄졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 쿠웨이트 쿠웨이트시티 격자는 낮 12~15시 평균 맑음(WMO 0)에 39.4°C였고(이날 최저 27.7°C·최고 39.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.0km/h였습니다.",
       "significance": "걸프전이 촉발돼 냉전 이후 첫 대규모 다국적 군사 작전이 이뤄졌다.",
       "sources": [
         {
@@ -129,6 +129,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1990년 8월 2일, 쿠웨이트 쿠웨이트시티의 하늘은 ERA5 재분석 최저 27.7°C·최고 39.5°C의 맑음 날씨였다. 그 하늘 아래 '이라크의 쿠웨이트 침공'의 장면이 남았다."
+    "whyThisDaySky": "1990년 8월 2일, 쿠웨이트 쿠웨이트시티의 하늘은 ERA5 재분석 기준 맑음이었고, 최저 27.7°C·최고 39.5°C를 기록했다. 그날 '이라크의 쿠웨이트 침공'의 순간도 그 하늘 아래 있었다."
   }
 ]

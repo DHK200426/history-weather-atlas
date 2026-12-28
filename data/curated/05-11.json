@@ -103,24 +103,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 25.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 1,
+      "temp_c": 27.4,
       "temp_min_c": 23.0,
       "temp_max_c": 27.8,
-      "precip_mm": 0.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 18.3,
       "station_distance_km": 7.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 7.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2009-05-11&end_date=2009-05-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.6080&longitude=-80.6040&start_date=2009-05-11&end_date=2009-05-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 5월 11일, 아틀란티스호가 STS-125 임무로 발사돼 허블 우주망원경을 향했다. 승무원들은 다섯 차례 우주유영으로 새 관측 장비인 COS와 WFC3를 설치하고 자이로스코프와 배터리를 교체했다. 허블을 수리한 마지막 우주왕복선 임무였다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 이슬비(WMO 51)에 최저 23.0°C·최고 27.8°C(일평균 25.1°C)였고, 강수량 0.4mm, 최대 풍속 18.3km/h였습니다. 2009년 5월 11일 오후, 아틀란티스호가 플로리다의 하늘을 가르며 허블을 만나러 떠났다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 낮 12~15시 평균 맑음(WMO 1)에 27.4°C였고(이날 최저 23.0°C·최고 27.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 18.3km/h였습니다. 2009년 5월 11일 오후, 아틀란티스호가 플로리다의 하늘을 가르며 허블을 만나러 떠났다.",
       "significance": "허블의 수명을 수년 더 늘린 임무로, 이후 우주의 나이와 외계행성 연구에 큰 성과를 남겼다.",
       "sources": [
         {
@@ -129,7 +129,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "sts-125",
       "2009",
@@ -183,21 +183,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 12.9,
+      "temp_c": 17.6,
       "temp_min_c": 7.6,
       "temp_max_c": 18.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.0,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4180&longitude=127.0180&start_date=1988-05-11&end_date=1988-05-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4180&longitude=127.0180&start_date=1988-05-11&end_date=1988-05-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1988년 5월 11일, 경기도 과천 서울대공원 안에 종합 놀이공원 서울랜드가 개장했다. 88 서울올림픽을 앞둔 봄이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 과천 서울랜드 격자는 흐림(WMO 3)에 최저 7.6°C·최고 18.2°C(일평균 12.9°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
+      "weather_context": "이날 대한민국 과천 서울랜드 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 17.6°C(이날 최저 7.6°C·최고 18.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
       "significance": "서울랜드는 1980년대 후반 서울 근교 놀이공원 문화를 이끌었다.",
       "sources": [
         {

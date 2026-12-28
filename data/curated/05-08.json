@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 18.6,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 22.1,
       "temp_min_c": 12.9,
       "temp_max_c": 24.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.6,
       "station_distance_km": 2.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5070&longitude=-0.1280&start_date=1945-05-08&end_date=1945-05-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5070&longitude=-0.1280&start_date=1945-05-08&end_date=1945-05-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 5월 8일, 연합국이 나치 독일의 무조건 항복을 공식 수락하며 유럽의 제2차 세계대전이 끝났다. 5월 7일 랭스에서 서명된 항복 문서가 8일 발효됐고, 런던·뉴욕·파리·모스크바의 거리에는 수십만 명이 쏟아져 나와 승리를 축하했다. 독일 항복이 모스크바 시각으로는 9일 0시 1분에 발효돼 소련과 러시아는 5월 9일을 승전기념일로 기린다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 흐림(WMO 3)에 최저 12.9°C·최고 24.0°C(일평균 18.6°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다. 1945년 5월 8일, 런던의 거리와 광장마다 승리의 깃발이 하늘 높이 휘날렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 영국 런던 격자는 낮 12~15시 평균 구름 조금(WMO 2)에 22.1°C(이날 최저 12.9°C·최고 24.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 15.6km/h였습니다. 1945년 5월 8일, 런던의 거리와 광장마다 승리의 깃발이 하늘 높이 휘날렸다.",
       "significance": "유럽전쟁을 공식적으로 끝낸 날로, 전후 유엔과 냉전 질서의 출발점이 됐다.",
       "sources": [
         {
@@ -177,21 +177,21 @@
       "condition_code": "snow",
       "label": "눈",
       "wmo_code": 73,
-      "temp_c": -24.1,
+      "temp_c": -22.5,
       "temp_min_c": -27.9,
       "temp_max_c": -22.1,
-      "precip_mm": 2.5,
+      "precip_mm": 0.25,
       "wind_kmh_max": 3.8,
       "station_distance_km": 4.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1978-05-08&end_date=1978-05-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1978-05-08&end_date=1978-05-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1978년 5월 8일, 이탈리아의 라인홀트 메스너와 오스트리아의 페터 하벨러가 보충 산소 없이 에베레스트 정상에 올랐다. 당시에는 8,000m 이상에서 산소통 없이 오를 수 없다는 것이 상식이었고, 이 등정은 마지막 800m를 산소 없이 오를 수 있음을 보여 줬다.",
-      "weather_context": "ERA5 재분석에서 이날 네팔 에베레스트산 격자는 눈(WMO 73)에 최저 -27.9°C·최고 -22.1°C(일평균 -24.1°C)였고, 강수량 2.5mm, 최대 풍속 3.8km/h였습니다. 1978년 5월 8일, 희박한 공기와 바람만 남은 에베레스트 정상의 하늘 아래 두 사람이 산소통 없이 섰다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 네팔 에베레스트산 격자는 낮 12~15시 평균 눈(WMO 73), -22.5°C(이날 최저 -27.9°C·최고 -22.1°C)였고, 시간당 평균 강수량 0.25mm, 최대 풍속 3.8km/h였습니다. 1978년 5월 8일, 희박한 공기와 바람만 남은 에베레스트 정상의 하늘 아래 두 사람이 산소통 없이 섰다.",
       "significance": "고산 등반의 한계를 다시 쓴 등정으로, 이후 알파인 스타일 극한 등반의 문을 열었다.",
       "sources": [
         {
@@ -250,24 +250,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 9.8,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 11.8,
       "temp_min_c": 7.1,
       "temp_max_c": 14.1,
-      "precip_mm": 11.9,
+      "precip_mm": 0.33,
       "wind_kmh_max": 13.1,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2322&longitude=6.1383&start_date=1980-05-08&end_date=1980-05-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2322&longitude=6.1383&start_date=1980-05-08&end_date=1980-05-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1980년 5월 8일, 스위스 제네바 WHO 본부에서 '천연두 박멸 선언'의 장면이 펼쳐졌습니다. WHO가 천연두의 지구적 박멸을 선언해 인류가 처음 질병을 퇴치했다.",
-      "weather_context": "ERA5 재분석에서 이날 스위스 제네바 WHO 본부 격자는 비(WMO 61)에 최저 7.1°C·최고 14.1°C(일평균 9.8°C)였고, 강수량 11.9mm, 최대 풍속 13.1km/h였습니다.",
+      "summary": "1980년 5월 8일, 스위스 제네바 WHO 본부에서 '천연두 박멸 선언'의 장면이 그날의 하늘 아래 남았습니다. WHO가 천연두의 지구적 박멸을 선언해 인류가 처음 질병을 퇴치했다.",
+      "weather_context": "이날 스위스 제네바 WHO 본부 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 11.8°C(이날 최저 7.1°C·최고 14.1°C), 시간당 평균 강수량 0.33mm, 최대 풍속 13.1km/h였습니다.",
       "significance": "WHO가 천연두의 지구적 박멸을 선언해 인류가 처음 질병을 퇴치했다.",
       "sources": [
         {
@@ -276,7 +276,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "world",
       "rain",
@@ -291,7 +291,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1980년 5월 8일, 스위스 제네바 WHO 본부의 하늘은 ERA5 재분석 최저 7.1°C·최고 14.1°C의 비 날씨였다. 그 하늘 아래 '천연두 박멸 선언'의 장면이 남았다."
+    "whyThisDaySky": "1980년 5월 8일, 스위스 제네바 WHO 본부의 하늘은 ERA5 재분석 최저 7.1°C·최고 14.1°C의 이슬비 날씨였다. 그날 '천연두 박멸 선언'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "kr-k-league-opening-1983",
@@ -319,21 +319,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 12.8,
+      "temp_c": 16.6,
       "temp_min_c": 9.0,
       "temp_max_c": 17.6,
-      "precip_mm": 0.5,
+      "precip_mm": 0.12,
       "wind_kmh_max": 23.1,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=127.0069&start_date=1983-05-08&end_date=1983-05-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=127.0069&start_date=1983-05-08&end_date=1983-05-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1983년 5월 8일, 서울운동장에서 할렐루야 독수리와 유공 코끼리의 개막전으로 한국 프로축구 슈퍼리그가 출범했다. 3만 관중이 모인 가운데 유공 박윤기가 프로축구 1호 골을 기록했다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 서울운동장 (동대문) 격자는 이슬비(WMO 51)에 최저 9.0°C·최고 17.6°C(일평균 12.8°C)였고, 강수량 0.5mm, 최대 풍속 23.1km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서울 서울운동장 (동대문) 격자는 낮 12~15시 평균 이슬비(WMO 51)에 16.6°C(이날 최저 9.0°C·최고 17.6°C)였고, 시간당 평균 강수량 0.12mm, 최대 풍속 23.1km/h였습니다.",
       "significance": "K리그의 전신인 프로축구 슈퍼리그가 출범하며 한국 축구의 프로화가 시작됐다.",
       "sources": [
         {
@@ -384,8 +384,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 16.8,
       "temp_min_c": 9.6,
@@ -401,7 +401,7 @@
     },
     "editorial": {
       "summary": "1886년 5월 8일, 미국 조지아주 애틀랜타의 제이콥스 약국에서 코카콜라가 처음 판매됐다. 약사 존 펨버턴이 만든 진갈색 탄산음료는 한 잔에 5센트였다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 조지아주 애틀랜타 제이콥스 약국 격자는 최저 9.6°C·최고 23.9°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 조지아주 애틀랜타 제이콥스 약국 격자의 기온은 최저 9.6°C·최고 23.9°C, 강수량은 0.6mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "세계에서 가장 유명한 탄산음료의 시작으로, 현대 소비 문화와 브랜드 마케팅의 상징이 됐다.",
       "sources": [
         {
@@ -425,7 +425,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1886년 5월 8일, 구름 조금 낀 애틀랜타의 봄날 약국 카운터에 5센트짜리 탄산음료가 올라갔다.",
+    "whyThisDaySky": "1886년 5월 8일, 애틀랜타의 봄날 약국 카운터에 5센트짜리 탄산음료가 올라갔다.",
     "time_of_day": null,
     "local_time_label": null
   }

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 2.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 6.4,
       "temp_min_c": -1.7,
       "temp_max_c": 6.8,
-      "precip_mm": 1.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 17.3,
       "station_distance_km": 4.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=1997-12-11&end_date=1997-12-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=1997-12-11&end_date=1997-12-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1997년 12월 11일, 일본 교토에서 '교토의정서 채택'의 장면이 펼쳐졌습니다. 온실가스 감축에 처음으로 구속력 있는 국제 목표를 세웠다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 교토 격자는 이슬비(WMO 51)에 최저 -1.7°C·최고 6.8°C(일평균 2.2°C)였고, 강수량 1.1mm, 최대 풍속 17.3km/h였습니다.",
+      "weather_context": "이날 일본 교토 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 2), 6.4°C(이날 최저 -1.7°C·최고 6.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 17.3km/h였습니다.",
       "significance": "온실가스 감축에 처음으로 구속력 있는 국제 목표를 세웠다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "drizzle",
@@ -63,7 +63,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1997년 12월 11일, 일본 교토의 하늘은 ERA5 재분석 최저 -1.7°C·최고 6.8°C의 이슬비 날씨였다. 그 하늘 아래 '교토의정서 채택'의 장면이 남았다."
+    "whyThisDaySky": "1997년 12월 11일, 일본 교토의 하늘은 ERA5 재분석 기준 구름 많음이었고, 최저 -1.7°C·최고 6.8°C를 기록했다. 그 하늘 아래 '교토의정서 채택'의 순간이 기록됐다."
   },
   {
     "id": "world-china-wto-accession-2001",
@@ -88,24 +88,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 71,
-      "temp_c": -1.6,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 1.2,
       "temp_min_c": -3.8,
       "temp_max_c": 1.9,
-      "precip_mm": 0.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 7.6,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=2001-12-11&end_date=2001-12-11&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=2001-12-11&end_date=2001-12-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2001년 12월 11일, 중국 베이징에서 '중국 WTO 가입'의 장면이 펼쳐졌습니다. 중국이 세계무역기구 회원국이 돼 세계 경제 질서에 편입됐다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 베이징 격자는 눈(WMO 71)에 최저 -3.8°C·최고 1.9°C(일평균 -1.6°C)였고, 강수량 0.3mm, 최대 풍속 7.6km/h였습니다.",
+      "summary": "2001년 12월 11일, 중국 베이징에서 '중국 WTO 가입'의 순간이 기록됐습니다. 중국이 세계무역기구 회원국이 돼 세계 경제 질서에 편입됐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 중국 베이징 격자는 낮 12~15시 평균 흐림(WMO 3), 1.2°C(이날 최저 -3.8°C·최고 1.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 7.6km/h였습니다.",
       "significance": "중국이 세계무역기구 회원국이 돼 세계 경제 질서에 편입됐다.",
       "sources": [
         {
@@ -114,7 +114,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "cloud-cold",
     "tags": [
       "world",
       "snow",
@@ -130,6 +130,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2001년 12월 11일, 중국 베이징의 하늘은 ERA5 재분석 최저 -3.8°C·최고 1.9°C의 눈 날씨였다. 그 하늘 아래 '중국 WTO 가입'의 장면이 남았다."
+    "whyThisDaySky": "2001년 12월 11일, 중국 베이징의 하늘은 ERA5 재분석 기준 흐림이었고, 최저 -3.8°C·최고 1.9°C를 기록했다. 그 하늘 아래 '중국 WTO 가입'의 순간이 기록됐다."
   }
 ]

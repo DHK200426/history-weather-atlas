@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 16.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 21.6,
       "temp_min_c": 10.3,
       "temp_max_c": 22.5,
-      "precip_mm": 3.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.3,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1960-04-25&end_date=1960-04-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5700&longitude=126.9800&start_date=1960-04-25&end_date=1960-04-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1960년 4월 25일, 서울 각 대학의 교수 400여 명이 3·15 부정선거에 항의하는 시국 선언문을 발표하고 거리로 나섰다. 교수들은 대통령과 국회의원, 대법관의 사퇴를 요구했고 시민들도 함께 행진에 합류했다. 이 시위로 4·19 항쟁이 다시 불붙어 이튿날 이승만 대통령이 하야했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 비(WMO 61)에 최저 10.3°C·최고 22.5°C(일평균 16.3°C)였고, 강수량 3.2mm, 최대 풍속 14.3km/h였습니다. 1960년 4월 25일, 서울의 봄 하늘 아래 교수들이 학생들과 나란히 거리를 걸으며 정부에 물러날 것을 요구했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 조금(WMO 0)에 21.6°C였고(이날 최저 10.3°C·최고 22.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.3km/h였습니다. 1960년 4월 25일, 서울의 봄 하늘 아래 교수들이 학생들과 나란히 거리를 걸으며 정부에 물러날 것을 요구했다.",
       "significance": "4·19 혁명의 결정적 전환점으로, 이튿날 이승만의 하야와 제2공화국의 문을 열었다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "korea",
       "1960",
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.9,
       "temp_min_c": 10.9,
@@ -115,7 +115,7 @@
     },
     "editorial": {
       "summary": "1915년 4월 25일, 연합군이 다르다넬스 해협을 열기 위해 갈리폴리 반도에 상륙했다. 호주·뉴질랜드 군단(ANZAC)이 해안 절벽에 상륙했지만 오스만 군의 거센 저항에 막혔다. 8개월 넘는 전투 끝에 연합군은 철수했고 양쪽에서 50만 명 가까운 사상자가 나왔다.",
-      "weather_context": "20CRv3 재분석에서 이날 터키 갈리폴리 반도 격자는 최저 10.9°C·최고 14.8°C, 강수량 1.4mm의 비 없음 날씨로 재분석됩니다. 1915년 4월 25일 새벽, 갈리폴리 해변의 어둠 속에서 상륙정들이 절벽을 향해 밀려 들어왔다.",
+      "weather_context": "20CRv3 재분석에서 이날 터키 갈리폴리 반도 격자의 기온은 최저 10.9°C·최고 14.8°C, 강수량은 1.4mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1915년 4월 25일 새벽, 갈리폴리 해변의 어둠 속에서 상륙정들이 절벽을 향해 밀려 들어왔다.",
       "significance": "호주·뉴질랜드의 국가적 기억이 된 전투이자, 처칠의 실각과 1차 세계대전 전략을 바꾼 참패였다.",
       "sources": [
         {
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 13.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 14.7,
       "temp_min_c": 11.6,
       "temp_max_c": 14.9,
-      "precip_mm": 1.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.5,
       "station_distance_km": 5.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.7220&longitude=-9.1390&start_date=1974-04-25&end_date=1974-04-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.7220&longitude=-9.1390&start_date=1974-04-25&end_date=1974-04-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1974년 4월 25일, 포르투갈 군대가 일으킨 '4월 25일 혁명'이 살라자르 이래 이어진 에스타두 노부 독재 정권을 무너뜨렸다. 승리한 장병들의 총구에 시민들이 카네이션을 꽂아 준 데서 '카네이션 혁명'이라 불렸다. 포르투갈은 식민지 전쟁을 끝내고 민주 선거를 치렀다.",
-      "weather_context": "ERA5 재분석에서 이날 포르투갈 리스본 격자는 이슬비(WMO 53)에 최저 11.6°C·최고 14.9°C(일평균 13.3°C)였고, 강수량 1.9mm, 최대 풍속 16.5km/h였습니다. 1974년 4월 25일, 리스본의 봄 아침 거리에서 시민들이 군인들의 총구에 카네이션을 꽂았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 포르투갈 리스본 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 14.7°C였고(이날 최저 11.6°C·최고 14.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.5km/h였습니다. 1974년 4월 25일, 리스본의 봄 아침 거리에서 시민들이 군인들의 총구에 카네이션을 꽂았다.",
       "significance": "유럽 최후의 독재 정권 중 하나를 거의 무혈로 무너뜨려, 포르투갈 식민지들의 독립과 민주화를 이끌었다.",
       "sources": [
         {
@@ -201,7 +201,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "portugal",
       "1974",
@@ -255,21 +255,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 7.5,
+      "temp_c": 10.2,
       "temp_min_c": 2.7,
       "temp_max_c": 10.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.6,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.2053&longitude=0.1218&start_date=1953-04-25&end_date=1953-04-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.2053&longitude=0.1218&start_date=1953-04-25&end_date=1953-04-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1953년 4월 25일, 영국 케임브리지 카벤디시 연구소에서 'DNA 이중나선 논문'의 장면이 펼쳐졌습니다. 왓슨과 크릭이 DNA 구조를 밝혀 분자생물학과 유전공학의 문을 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 케임브리지 카벤디시 연구소 격자는 흐림(WMO 3)에 최저 2.7°C·최고 10.6°C(일평균 7.5°C)였고, 강수량 0.0mm, 최대 풍속 15.6km/h였습니다.",
+      "summary": "1953년 4월 25일, 영국 케임브리지 카벤디시 연구소에서 'DNA 이중나선 논문'의 순간이 기록됐습니다. 왓슨과 크릭이 DNA 구조를 밝혀 분자생물학과 유전공학의 문을 열었다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 영국 케임브리지 카벤디시 연구소 격자는 낮 12~15시 평균 흐림(WMO 3)에 10.2°C였고(이날 최저 2.7°C·최고 10.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 15.6km/h였습니다.",
       "significance": "왓슨과 크릭이 DNA 구조를 밝혀 분자생물학과 유전공학의 문을 열었다.",
       "sources": [
         {

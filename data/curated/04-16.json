@@ -25,21 +25,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 24.4,
+      "temp_c": 26.7,
       "temp_min_c": 20.8,
       "temp_max_c": 26.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 16.3,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1972-04-16&end_date=1972-04-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5720&longitude=-80.6490&start_date=1972-04-16&end_date=1972-04-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1972년 4월 16일, 아폴로 16호가 케네디 우주센터에서 새턴 V 로켓으로 발사됐다. 존 영과 찰스 듀크가 달의 데카르트 고원에 착륙해 71시간가량 머무르며 월면차를 처음으로 고지대에서 운용했고, 4월 27일 지구로 귀환했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 맑음(WMO 0)에 최저 20.8°C·최고 26.9°C(일평균 24.4°C)였고, 강수량 0.0mm, 최대 풍속 16.3km/h였습니다. 1972년 4월 16일 오후, 케네디 우주센터의 하늘로 아폴로 16호가 올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케네디 우주센터 격자는 낮 12~15시 평균 맑음(WMO 0)에 26.7°C였고(이날 최저 20.8°C·최고 26.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.3km/h였습니다. 1972년 4월 16일 오후, 케네디 우주센터의 하늘로 아폴로 16호가 올랐다.",
       "significance": "아폴로 계획의 다섯 번째 달 착륙 임무로, 달 고지대의 지질을 처음 조사했다.",
       "sources": [
         {
@@ -99,8 +99,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 7.9,
       "temp_min_c": 5.0,
@@ -116,7 +116,7 @@
     },
     "editorial": {
       "summary": "1912년 4월 16일, 미국의 여성 비행사 해리엇 퀌비가 모노코트 비행기를 몰고 잉글랜드 두버를 이륙해 프랑스 칼레 부근에 착륙했다. 약 59분 만에 영국해협을 건너 여성 최초로 이 해로를 비행했다. 불과 3개월 뒤 비행 사고로 세상을 떠났다.",
-      "weather_context": "20CRv3 재분석에서 이날 영국해협 격자는 최저 5.0°C·최고 10.8°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1912년 4월 16일, 안개 낀 영국해협의 하늘을 작은 비행기 한 대가 홀로 건너갔다.",
+      "weather_context": "20CRv3 재분석 기준 이날 영국해협 격자는 최저 5.0°C·최고 10.8°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1912년 4월 16일, 안개 낀 영국해협의 하늘을 작은 비행기 한 대가 홀로 건너갔다.",
       "significance": "여성 항공사의 선구자로, 여성도 장거리 비행을 할 수 있음을 세계에 보여 줬다.",
       "sources": [
         {
@@ -175,8 +175,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 5.8,
       "temp_min_c": 1.6,
@@ -192,7 +192,7 @@
     },
     "editorial": {
       "summary": "1917년 4월 16일, 블라디미르 레닌이 독일의 허락으로 '봉인 열차'를 타고 스위스에서 페트로그라드로 돌아왔다. 핀란드역에 도착하자 군중이 그를 맞았고, 그는 이튿날 '4월 테제'를 발표해 소비에트 권력 장악을 주장했다. 이는 볼셰비키 혁명의 방향을 결정지었다.",
-      "weather_context": "20CRv3 재분석에서 이날 러시아 페트로그라드 격자는 최저 1.6°C·최고 10.0°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1917년 4월 16일 밤, 페트로그라드 핀란드역의 지붕 아래로 레닌이 검은 차에서 내렸다.",
+      "weather_context": "20CRv3 재분석 기준 이날 러시아 페트로그라드 격자는 최저 1.6°C·최고 10.0°C, 강수량 0.6mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1917년 4월 16일 밤, 페트로그라드 핀란드역의 지붕 아래로 레닌이 검은 차에서 내렸다.",
       "significance": "볼셰비키가 임시정부와 결별하고 권력 장악으로 나아가는 전환점이 됐다.",
       "sources": [
         {
@@ -244,21 +244,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 12.6,
+      "temp_c": 12.9,
       "temp_min_c": 12.0,
       "temp_max_c": 13.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.2,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2500&longitude=125.9300&start_date=2014-04-16&end_date=2014-04-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.2500&longitude=125.9300&start_date=2014-04-16&end_date=2014-04-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2014년 4월 16일, 전라남도 진도 앞바다 맹골수도에서 '세월호 참사'의 장면이 펼쳐졌습니다. 진도 앞바다에서 여객선 세월호가 침몰해 304명이 희생됐다.",
-      "weather_context": "ERA5 재분석에서 이날 전라남도 진도 앞바다 맹골수도 격자는 흐림(WMO 3)에 최저 12.0°C·최고 13.6°C(일평균 12.6°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다.",
+      "summary": "2014년 4월 16일, 전라남도 진도 앞바다 맹골수도에서 '세월호 참사'의 순간이 기록됐습니다. 진도 앞바다에서 여객선 세월호가 침몰해 304명이 희생됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 전라남도 진도 앞바다 맹골수도 격자는 낮 12~15시 평균 흐림(WMO 3)에 12.9°C(이날 최저 12.0°C·최고 13.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.2km/h였습니다.",
       "significance": "진도 앞바다에서 여객선 세월호가 침몰해 304명이 희생됐다.",
       "sources": [
         {
@@ -283,7 +283,7 @@
     "sensitive": true,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2014년 4월 16일, 전라남도 진도 앞바다 맹골수도의 하늘은 ERA5 재분석 최저 12.0°C·최고 13.6°C의 흐림 날씨였다. 그 하늘 아래 '세월호 참사'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 2014년 4월 16일 전라남도 진도 앞바다 맹골수도의 하늘은 흐림이었고, 최저 12.0°C·최고 13.6°C였다. 그 하늘 아래 '세월호 참사'의 순간이 기록됐다."
   },
   {
     "id": "world-my-neighbor-totoro-1988",
@@ -308,24 +308,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 11.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 17.2,
       "temp_min_c": 5.4,
       "temp_max_c": 17.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.2,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1988-04-16&end_date=1988-04-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1988-04-16&end_date=1988-04-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1988년 4월 16일, 미야자키 하야오 감독의 애니메이션 영화 이웃집 토토로가 일본에서 개봉했다. 시골 마을에 이사 온 자매와 숲의 토토로가 만나는 이야기였다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 도쿄 (《이웃집 토토로》 개봉) 격자는 구름 조금(WMO 2)에 최저 5.4°C·최고 17.6°C(일평균 11.9°C)였고, 강수량 0.0mm, 최대 풍속 21.2km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 일본 도쿄 (《이웃집 토토로》 개봉) 격자는 낮 12~15시 평균 맑음(WMO 0), 17.2°C(이날 최저 5.4°C·최고 17.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 21.2km/h였습니다.",
       "significance": "스튜디오 지브리의 대표작으로, 일본을 넘어 전 세계적으로 사랑받는 애니메이션이 됐다.",
       "sources": [
         {
@@ -334,7 +334,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "my-neighbor-totoro",
       "studio-ghibli",
@@ -349,7 +349,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1988년 4월 16일, 구름 조금 낀 도쿄의 봄날 버스 정류장에 토토로가 처음 모습을 보였다.",
+    "whyThisDaySky": "1988년 4월 16일, 맑은 도쿄의 봄날 버스 정류장에 토토로가 처음 모습을 보였다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -378,22 +378,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 61,
-      "temp_c": 15.7,
+      "wmo_code": 3,
+      "temp_c": 17.1,
       "temp_min_c": 14.0,
       "temp_max_c": 19.0,
-      "precip_mm": 5.4,
+      "precip_mm": 0.3,
       "wind_kmh_max": 21.5,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9296&longitude=-77.0497&start_date=1972-04-16&end_date=1972-04-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9296&longitude=-77.0497&start_date=1972-04-16&end_date=1972-04-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1972년 4월 16일, 중국이 선물한 자이언트 판다 링링과 싱싱이 워싱턴 D.C. 국립동물원에 도착했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴 D.C. 국립동물원 격자는 비(WMO 61)에 최저 14.0°C·최고 19.0°C(일평균 15.7°C)였고, 강수량 5.4mm, 최대 풍속 21.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 워싱턴 D.C. 국립동물원 격자는 낮 12~15시 평균 비(WMO 3), 17.1°C(이날 최저 14.0°C·최고 19.0°C)였고, 시간당 평균 강수량 0.3mm, 최대 풍속 21.5km/h였습니다.",
       "significance": "링링과 싱싱의 도착은 미국과 중국의 ‘판다 외교’를 상징하는 순간이 됐다.",
       "sources": [
         {

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 29.7,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 38.5,
       "temp_min_c": 20.9,
       "temp_max_c": 41.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 32.0,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-37.5300&longitude=145.3400&start_date=2009-02-07&end_date=2009-02-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-37.5300&longitude=145.3400&start_date=2009-02-07&end_date=2009-02-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 2월 7일, 호주 빅토리아주에서 최대 400건의 산불이 한꺼번에 번져 173명이 숨지고 수천 채의 집이 불탔다. 이날 멜버른 기온은 역대 최고인 46.4°C까지 오르고 습도는 2%까지 떨어졌으며, 강한 바람이 불길을 빠르게 몰았다. 이날은 '검은 토요일'로 불린다.",
-      "weather_context": "ERA5 재분석에서 이날 호주 빅토리아주 킹레이크 격자는 구름 조금(WMO 2)에 최저 20.9°C·최고 41.0°C(일평균 29.7°C)였고, 강수량 0.0mm, 최대 풍속 32.0km/h였습니다. 타는 듯한 폭염으로 하늘은 주황빛으로 물들고, 뜨겁고 마른 바람이 산불을 산등성이 너머로 몰아붙였다. 연기가 하늘을 덮은 채 해가 지지 않았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 호주 빅토리아주 킹레이크 격자는 낮 12~15시 평균 맑음(WMO 0)에 38.5°C(이날 최저 20.9°C·최고 41.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 32.0km/h였습니다. 타는 듯한 폭염으로 하늘은 주황빛으로 물들고, 뜨겁고 마른 바람이 산불을 산등성이 너머로 몰아붙였다. 연기가 하늘을 덮은 채 해가 지지 않았다.",
       "significance": "호주 역사상 가장 많은 인명을 앗아간 산불로, 극단적 폭염과 산불 위험의 관계를 보여준 사례로 남았다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "bushfire",
       "australia",
@@ -103,21 +103,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": -4.8,
+      "temp_c": -4.1,
       "temp_min_c": -10.1,
       "temp_max_c": -0.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.3,
       "station_distance_km": 10.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 10.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 30) 기준(격자 중심 거리 10.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6600&longitude=124.7100&start_date=2016-02-07&end_date=2016-02-07&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6600&longitude=124.7100&start_date=2016-02-07&end_date=2016-02-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 2월 7일 오전 9시 30분경, 북한이 평안북도 철산군 동창리 서해위성발사장에서 장거리 로켓(광명성 4호)을 발사했다. 로켓은 남쪽으로 날아가 제주도 서쪽 해상을 지났고, 발사장에서는 차량을 촬영한 관측 풍선이 서쪽으로 흘러갔다. 발사는 국제사회의 거센 비판을 받았고, 한 달 뒤 개성공단 가동이 중단되는 계기가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 평안북도 철산군 동창리 미사일 기지 격자는 맑음(WMO 0)에 최저 -10.1°C·최고 -0.6°C(일평균 -4.8°C)였고, 강수량 0.0mm, 최대 풍속 13.3km/h였습니다. 겨울의 맑고 차가운 하늘 아래, 동창리의 발사대에서 로켓이 불꽃을 뿜으며 솟아올라 남쪽 하늘로 흘러갔다.",
+      "weather_context": "이날 평안북도 철산군 동창리 미사일 기지 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 9시 30분 기준 맑음(WMO 0), -4.1°C(이날 최저 -10.1°C·최고 -0.6°C), 시간당 강수량 0.0mm, 최대 풍속 13.3km/h였습니다. 겨울의 맑고 차가운 하늘 아래, 동창리의 발사대에서 로켓이 불꽃을 뿜으며 솟아올라 남쪽 하늘로 흘러갔다.",
       "significance": "북한이 2012년 광명성 3호 이후 다시 시도한 장거리 로켓 발사로, 탄도미사일 기술 시험으로 여겨져 국제 제재의 대상이 됐다.",
       "sources": [
         {

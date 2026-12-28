@@ -22,8 +22,8 @@
     "weather": {
       "grade": "C",
       "measurement": "documentary",
-      "condition_code": "cold",
-      "label": "혹한",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -100,21 +100,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 2.9,
+      "temp_c": 4.9,
       "temp_min_c": 0.8,
       "temp_max_c": 5.3,
-      "precip_mm": 0.9,
+      "precip_mm": 0.1,
       "wind_kmh_max": 9.0,
       "station_distance_km": 3.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.4501&longitude=30.5234&start_date=2022-02-24&end_date=2022-02-24&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.4501&longitude=30.5234&start_date=2022-02-24&end_date=2022-02-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2022년 2월 24일, 우크라이나 키이우에서 '러시아의 우크라이나 침공'의 장면이 펼쳐졌습니다. 유럽 안보 질서가 뒤흔들리고 국제 사회의 대규모 제재가 이어졌다.",
-      "weather_context": "ERA5 재분석에서 이날 우크라이나 키이우 격자는 이슬비(WMO 51)에 최저 0.8°C·최고 5.3°C(일평균 2.9°C)였고, 강수량 0.9mm, 최대 풍속 9.0km/h였습니다.",
+      "summary": "2022년 2월 24일, 우크라이나 키이우에서 '러시아의 우크라이나 침공'의 장면이 그날의 하늘 아래 남았습니다. 유럽 안보 질서가 뒤흔들리고 국제 사회의 대규모 제재가 이어졌다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 우크라이나 키이우 격자는 낮 12~15시 평균 이슬비(WMO 51), 4.9°C(이날 최저 0.8°C·최고 5.3°C)였고, 시간당 평균 강수량 0.1mm, 최대 풍속 9.0km/h였습니다.",
       "significance": "유럽 안보 질서가 뒤흔들리고 국제 사회의 대규모 제재가 이어졌다.",
       "sources": [
         {
@@ -139,6 +139,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2022년 2월 24일, 우크라이나 키이우의 하늘은 ERA5 재분석 최저 0.8°C·최고 5.3°C의 이슬비 날씨였다. 그 하늘 아래 '러시아의 우크라이나 침공'의 장면이 남았다."
+    "whyThisDaySky": "2022년 2월 24일, 우크라이나 키이우의 하늘은 ERA5 재분석 기준 이슬비였고, 최저 0.8°C·최고 5.3°C를 기록했다. 그 하늘 아래 '러시아의 우크라이나 침공'의 순간이 기록됐다."
   }
 ]

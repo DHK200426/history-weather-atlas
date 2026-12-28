@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "밤바다",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -168,22 +168,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 16.7,
+      "wmo_code": 61,
+      "temp_c": 18.1,
       "temp_min_c": 14.6,
       "temp_max_c": 19.3,
-      "precip_mm": 28.3,
+      "precip_mm": 2.48,
       "wind_kmh_max": 8.1,
       "station_distance_km": 6.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.2000&longitude=-111.6500&start_date=2003-08-27&end_date=2003-08-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.2000&longitude=-111.6500&start_date=2003-08-27&end_date=2003-08-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2003년 8월 27일, 화성이 지구에서 5,575만 8,006km 떨어진 곳까지 다가왔다. 약 6만 년 만에 가장 가까운 대접근이었고, 화성은 금성과 달을 제외한 밤하늘의 어떤 별보다 밝게 빛났다. 세계 곳곳의 천문대와 아마추어 천문인들이 화성을 관측했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 애리조나주 플래그스태프 격자는 비(WMO 63)에 최저 14.6°C·최고 19.3°C(일평균 16.7°C)였고, 강수량 28.3mm, 최대 풍속 8.1km/h였습니다. 2003년 8월 27일, 비가 내리는 플래그스태프의 하늘 아래에서도 화성은 밤하늘의 붉은 점으로 떠올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 애리조나주 플래그스태프 격자는 낮 12~15시 평균 비(WMO 61)에 18.1°C였고(이날 최저 14.6°C·최고 19.3°C), 시간당 평균 강수량 2.48mm, 최대 풍속 8.1km/h였습니다. 2003년 8월 27일, 비가 내리는 플래그스태프의 하늘 아래에서도 화성은 밤하늘의 붉은 점으로 떠올랐다.",
       "significance": "역대급 대접근으로, 행성 관측과 천문학 대중화의 큰 장면이 됐다.",
       "sources": [
         {
@@ -249,21 +249,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 17.7,
+      "temp_c": 20.1,
       "temp_min_c": 15.3,
       "temp_max_c": 20.9,
-      "precip_mm": 2.5,
+      "precip_mm": 0.08,
       "wind_kmh_max": 14.0,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5140&longitude=-0.1060&start_date=1955-08-27&end_date=1955-08-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5140&longitude=-0.1060&start_date=1955-08-27&end_date=1955-08-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1955년 8월 27일, 영국 런던 플리트가의 출판사에서 기네스 세계 기록 초판이 출간됐다. 198쪽 분량의 초판은 세계 기록을 모은 연감의 시작이었다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 플리트가 격자는 이슬비(WMO 51)에 최저 15.3°C·최고 20.9°C(일평균 17.7°C)였고, 강수량 2.5mm, 최대 풍속 14.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 영국 런던 플리트가 격자는 낮 12~15시 평균 이슬비(WMO 51), 20.1°C(이날 최저 15.3°C·최고 20.9°C)였고, 시간당 평균 강수량 0.08mm, 최대 풍속 14.0km/h였습니다.",
       "significance": "세계 기록을 대중적으로 집대성한 책으로, 기네스는 세계 기록의 대명사가 됐다.",
       "sources": [
         {
@@ -287,7 +287,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1955년 8월 27일, 2.5mm의 가랑비가 내리는 런던 플리트가에서 기네스 세계 기록 초판이 나왔다.",
+    "whyThisDaySky": "1955년 8월 27일, 0.08mm의 이슬비가 내리는 런던 플리트가에서 기네스 세계 기록 초판이 나왔다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -314,24 +314,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 16.3,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 18.2,
       "temp_min_c": 13.9,
       "temp_max_c": 18.8,
-      "precip_mm": 11.9,
+      "precip_mm": 0.0,
       "wind_kmh_max": 22.4,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.6761&longitude=12.5683&start_date=2023-08-27&end_date=2023-08-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.6761&longitude=12.5683&start_date=2023-08-27&end_date=2023-08-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2023년 8월 27일, 코펜하겐 BWF 세계선수권대회 여자 단식 결승에서 안세영이 우승했다. 한국 배드민턴 사상 첫 세계선수권 여자 단식 금메달이었다.",
-      "weather_context": "ERA5 재분석에서 이날 덴마크 코펜하겐 격자는 비(WMO 63)에 최저 13.9°C·최고 18.8°C(일평균 16.3°C)였고, 강수량 11.9mm, 최대 풍속 22.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 덴마크 코펜하겐 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 18.2°C(이날 최저 13.9°C·최고 18.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 22.4km/h였습니다.",
       "significance": "안세영이 세계 무대 정상에 오르며 한국 여자 배드민턴의 새 시대를 열었다.",
       "sources": [
         {
@@ -340,7 +340,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "badminton",
       "an-se-young",
@@ -355,7 +355,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2023년 8월 27일, 11.9mm 비가 내리던 덴마크의 하늘 아래 안세영이 코펜하겐 BWF 세계선수권 여자 단식 결승에서 우승했다.",
+    "whyThisDaySky": "2023년 8월 27일, 구름 많은 덴마크의 하늘 아래 안세영이 코펜하겐 BWF 세계선수권 여자 단식 결승에서 우승했다.",
     "time_of_day": null,
     "local_time_label": null
   }

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 22.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 25.8,
       "temp_min_c": 17.7,
       "temp_max_c": 26.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.3,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5260&longitude=126.9290&start_date=1987-06-29&end_date=1987-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5260&longitude=126.9290&start_date=1987-06-29&end_date=1987-06-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1987년 6월 29일, 민주정의당 노태우 대표가 6월 항쟁의 요구를 받아들여 대통령 직선제 개헌, 김대중 사면·복권, 유신 잔재 청산 등을 담은 특별 선언을 발표했다. 이 선언으로 같은 해 10월 개정 헌법이 국민투표를 통과했고, 12월 직선제 대선이 치러졌다. 6월 민주항쟁은 이 선언으로 일단락됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 여의도 격자는 흐림(WMO 3)에 최저 17.7°C·최고 26.6°C(일평균 22.1°C)였고, 강수량 0.0mm, 최대 풍속 12.3km/h였습니다. 1987년 6월 29일, 서울 여의도의 하늘 아래에서 직선제 개헌이 약속됐다.",
+      "weather_context": "이날 대한민국 서울 여의도 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 2), 25.8°C(이날 최저 17.7°C·최고 26.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.3km/h였습니다. 1987년 6월 29일, 서울 여의도의 하늘 아래에서 직선제 개헌이 약속됐다.",
       "significance": "대통령 직선제를 되찾은 6월 민주항쟁의 결실로, 한국 민주화의 이정표가 됐다.",
       "sources": [
         {
@@ -88,24 +88,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 19.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 19.9,
       "temp_min_c": 18.7,
       "temp_max_c": 21.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.4,
       "station_distance_km": 2.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6600&longitude=125.7000&start_date=2002-06-29&end_date=2002-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6600&longitude=125.7000&start_date=2002-06-29&end_date=2002-06-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2002년 6월 29일, 연평도 앞바다에서 '제2연평해전'의 장면이 펼쳐졌습니다. 연평도 앞바다에서 남북 해군이 교전해 참수리 357호가 침몰하고 6명이 전사했다.",
-      "weather_context": "ERA5 재분석에서 이날 연평도 앞바다 격자는 구름 조금(WMO 2)에 최저 18.7°C·최고 21.0°C(일평균 19.8°C)였고, 강수량 0.0mm, 최대 풍속 17.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 연평도 앞바다 격자는 낮 12~15시 평균 맑음(WMO 0)에 19.9°C(이날 최저 18.7°C·최고 21.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 17.4km/h였습니다.",
       "significance": "연평도 앞바다에서 남북 해군이 교전해 참수리 357호가 침몰하고 6명이 전사했다.",
       "sources": [
         {
@@ -114,7 +114,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "kr",
       "partly-cloudy",
@@ -130,7 +130,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2002년 6월 29일, 연평도 앞바다의 하늘은 ERA5 재분석 최저 18.7°C·최고 21.0°C의 구름 조금 날씨였다. 그 하늘 아래 '제2연평해전'의 장면이 남았다."
+    "whyThisDaySky": "2002년 6월 29일, 연평도 앞바다의 하늘은 ERA5 재분석 기준 맑음이었고, 최저 18.7°C·최고 21.0°C를 기록했다. 그 하늘 아래 '제2연평해전'의 순간이 기록됐다."
   },
   {
     "id": "kr-worldcup-third-place-2002",
@@ -158,21 +158,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 20.9,
+      "temp_c": 27.1,
       "temp_min_c": 13.4,
       "temp_max_c": 27.6,
-      "precip_mm": 0.5,
+      "precip_mm": 0.12,
       "wind_kmh_max": 14.3,
       "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8290&longitude=128.6900&start_date=2002-06-29&end_date=2002-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8290&longitude=128.6900&start_date=2002-06-29&end_date=2002-06-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2002년 6월 29일, 대구월드컵경기장에서 열린 2002 한일 월드컵 3·4위전에서 한국이 터키에 2-3으로 패했다. 홍명보의 마지막 월드컵 경기였고, 한국은 사상 첫 월드컵 4위로 마무리했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 대구월드컵경기장 격자는 이슬비(WMO 51)에 최저 13.4°C·최고 27.6°C(일평균 20.9°C)였고, 강수량 0.5mm, 최대 풍속 14.3km/h였습니다.",
+      "weather_context": "이날 대한민국 대구월드컵경기장 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 27.1°C(이날 최저 13.4°C·최고 27.6°C), 시간당 평균 강수량 0.12mm, 최대 풍속 14.3km/h였습니다.",
       "significance": "2002 월드컵 4강 신화의 마지막 경기로, 한국 축구의 최고 성적을 남겼다.",
       "sources": [
         {
@@ -196,7 +196,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2002년 6월 29일, 0.5mm 가랑비가 내리던 대구의 하늘 아래 대구월드컵경기장의 3·4위전에서 한국이 터키에 2-3으로 져 4위로 대회를 마쳤다.",
+    "whyThisDaySky": "2002년 6월 29일, 0.12mm의 이슬비가 내리던 대구의 하늘 아래 대구월드컵경기장의 3·4위전에서 한국이 터키에 2-3으로 져 4위로 대회를 마쳤다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -223,24 +223,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 16.8,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 18.3,
       "temp_min_c": 15.1,
       "temp_max_c": 18.6,
-      "precip_mm": 7.0,
+      "precip_mm": 1.1,
       "wind_kmh_max": 19.1,
       "station_distance_km": 0.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 0.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.3627&longitude=18.0006&start_date=1958-06-29&end_date=1958-06-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.3627&longitude=18.0006&start_date=1958-06-29&end_date=1958-06-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1958년 6월 29일, 스웨덴 솔나에서 열린 1958 월드컵 결승에서 브라질이 개최국 스웨덴을 5-2로 꺾고 첫 우승을 차지했다. 17세 펠레가 결승에서 2골을 넣었다.",
-      "weather_context": "ERA5 재분석에서 이날 스웨덴 솔나 라순다 스타디움 격자는 비(WMO 61)에 최저 15.1°C·최고 18.6°C(일평균 16.8°C)였고, 강수량 7.0mm, 최대 풍속 19.1km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 스웨덴 솔나 라순다 스타디움 격자는 낮 12~15시 평균 이슬비(WMO 53), 18.3°C(이날 최저 15.1°C·최고 18.6°C)였고, 시간당 평균 강수량 1.1mm, 최대 풍속 19.1km/h였습니다.",
       "significance": "이 우승은 펠레와 브라질 축구 왕조의 시작을 알렸다.",
       "sources": [
         {
@@ -249,7 +249,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "world-cup",
       "football",
@@ -264,7 +264,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1958년 6월 29일, 7.0mm 비가 내리던 솔나 라순다 스타디움의 하늘 아래 17세 펠레가 2골을 넣으며 브라질에 첫 월드컵 우승을 안겼다.",
+    "whyThisDaySky": "1958년 6월 29일, 1.1mm의 이슬비가 내리던 솔나 라순다 스타디움의 하늘 아래 17세 펠레가 2골을 넣으며 브라질에 첫 월드컵 우승을 안겼다.",
     "time_of_day": null,
     "local_time_label": null
   }

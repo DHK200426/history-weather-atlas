@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.9,
       "temp_min_c": 7.0,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1935년 12월 17일, 더글러스 항공의 수면 여객기 DST 시제기가 캘리포니아 산타모니카에서 수석 시험비행사 칼 커버의 조종으로 첫 비행을 했다. 이날은 라이트 형제의 첫 비행 32주년이었다. DST는 21석 여객기 DC-3의 원형이 되어, 이후 세계 최고의 상업용 여객기로 자리 잡았다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 캘리포니아주 산타모니카 격자는 최저 7.0°C·최고 18.8°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1935년 12월 17일, 산타모니카의 맑은 겨울 하늘을 더글러스 DST 시제기가 처음 날아 올랐다.",
+      "weather_context": "20CRv3 재분석 기준 이날 미국 캘리포니아주 산타모니카 격자는 최저 7.0°C·최고 18.8°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1935년 12월 17일, 산타모니카의 맑은 겨울 하늘을 더글러스 DST 시제기가 처음 날아 올랐다.",
       "significance": "DC-3의 등장으로 항공 여객 운송이 흑자 사업이 됐고, 현대 항공 교통의 토대가 마련됐다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 6.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 10.5,
       "temp_min_c": 3.9,
       "temp_max_c": 10.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 27.4,
       "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0400&longitude=9.4800&start_date=2010-12-17&end_date=2010-12-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0400&longitude=9.4800&start_date=2010-12-17&end_date=2010-12-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 12월 17일, 튀니지 시디부지드의 노점상 모하메드 부아지지가 당국에 가판대를 빼앗기고 모욕을 당한 뒤 분신했다. 그는 2011년 1월 4일 숨졌지만, 이 사건은 튀니지 전역의 시위로 번져 벤 알리 정권을 무너뜨렸고 이집트·리비아 등으로 확산돼 '아랍의 봄'을 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 튀니지 시디부지드 격자는 흐림(WMO 3)에 최저 3.9°C·최고 10.9°C(일평균 6.1°C)였고, 강수량 0.0mm, 최대 풍속 27.4km/h였습니다. 2010년 12월 17일, 튀니지 중부 시디부지드의 거리에서 한 노점상의 분신이 겨울 하늘 아래 번져 나갔다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 튀니지 시디부지드 격자는 낮 12~15시 평균 맑음(WMO 0), 10.5°C(이날 최저 3.9°C·최고 10.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 27.4km/h였습니다. 2010년 12월 17일, 튀니지 중부 시디부지드의 거리에서 한 노점상의 분신이 겨울 하늘 아래 번져 나갔다.",
       "significance": "아랍의 봄의 출발점으로 불리는 사건으로, 중동·북아프리카의 정치 지형을 바꿨다.",
       "sources": [
         {
@@ -124,7 +124,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "tunisia",
       "2010",
@@ -164,7 +164,7 @@
       "grade": "B",
       "measurement": "reanalysis",
       "condition_code": "wind",
-      "label": "차가운 맞바람",
+      "label": "강풍",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": -1.6,
@@ -229,8 +229,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -9.3,
       "temp_min_c": -11.3,
@@ -245,8 +245,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1938_TMIN_2m.nc?var=tmin&latitude=52.5200&longitude=13.4050&time_start=1938-12-17T00:00:00Z&time_end=1938-12-17T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1938년 12월 17일, 독일 베를린에서 '오토 한의 핵분열 발견'의 장면이 펼쳐졌습니다. 우라늄 원자핵이 쪼개지는 것을 확인해 원자력 시대의 출발점이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자는 최저 -11.3°C·최고 -7.3°C, 강수량 0.0mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1938년 12월 17일, 독일 베를린에서 '오토 한의 핵분열 발견'의 순간이 기록됐습니다. 우라늄 원자핵이 쪼개지는 것을 확인해 원자력 시대의 출발점이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자의 기온은 최저 -11.3°C·최고 -7.3°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "우라늄 원자핵이 쪼개지는 것을 확인해 원자력 시대의 출발점이 됐다.",
       "sources": [
         {
@@ -271,7 +271,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1938년 12월 17일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -11.3°C·최고 -7.3°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '오토 한의 핵분열 발견'의 장면이 남았다."
+    "whyThisDaySky": "1938년 12월 17일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -11.3°C·최고 -7.3°C의 기온이었고, 하늘 상태는 기록이 없었다. '오토 한의 핵분열 발견'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "world-change-5-return-2020",
@@ -299,21 +299,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": -15.3,
+      "temp_c": -10.5,
       "temp_min_c": -20.1,
       "temp_max_c": -10.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.3,
       "station_distance_km": 2.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.6500&longitude=111.4300&start_date=2020-12-17&end_date=2020-12-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.6500&longitude=111.4300&start_date=2020-12-17&end_date=2020-12-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2020년 12월 17일, 중국 네이멍구 시즈왕기 (창어 5호 귀환 지점)에서 '창어 5호 달 샘플 귀환'의 장면이 펼쳐졌습니다. 1976년 이후 44년 만에 달 표면 샘플을 지구로 가져왔다. 창어 5호는 UTC 2020년 12월 16일 지구에 도착했으며, 한국 시각(UTC+9)으로는 12월 17일입니다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 네이멍구 시즈왕기 (창어 5호 귀환 지점) 격자는 맑음(WMO 0)에 최저 -20.1°C·최고 -10.2°C(일평균 -15.3°C)였고, 강수량 0.0mm, 최대 풍속 18.3km/h였습니다.",
+      "summary": "2020년 12월 17일, 중국 네이멍구 시즈왕기 (창어 5호 귀환 지점)에서 '창어 5호 달 샘플 귀환'의 장면이 그날의 하늘 아래 남았습니다. 1976년 이후 44년 만에 달 표면 샘플을 지구로 가져왔다. 창어 5호는 UTC 2020년 12월 16일 지구에 도착했으며, 한국 시각(UTC+9)으로는 12월 17일입니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 중국 네이멍구 시즈왕기 (창어 5호 귀환 지점) 격자는 낮 12~15시 평균 맑음(WMO 0), -10.5°C(이날 최저 -20.1°C·최고 -10.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.3km/h였습니다.",
       "significance": "1976년 이후 44년 만에 달 표면 샘플을 지구로 가져왔다.",
       "sources": [
         {
@@ -338,7 +338,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2020년 12월 17일, 중국 네이멍구 시즈왕기 (창어 5호 귀환 지점)의 하늘은 ERA5 재분석 최저 -20.1°C·최고 -10.2°C의 맑음 날씨였다. 그 하늘 아래 '창어 5호 달 샘플 귀환'의 장면이 남았다."
+    "whyThisDaySky": "2020년 12월 17일, 중국 네이멍구 시즈왕기 (창어 5호 귀환 지점)의 하늘은 맑음 날씨였고, ERA5 재분석 최저 -20.1°C·최고 -10.2°C였다. 그날 '창어 5호 달 샘플 귀환'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-the-simpsons-first-broadcast-1989",
@@ -364,23 +364,23 @@
       "grade": "A",
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
-      "label": "구름 조금",
+      "label": "구름 많음",
       "wmo_code": 2,
-      "temp_c": 10.0,
+      "temp_c": 13.5,
       "temp_min_c": 3.7,
       "temp_max_c": 17.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.6,
       "station_distance_km": 1.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 17시(분 00) 기준(격자 중심 거리 1.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1989-12-17&end_date=1989-12-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1989-12-17&end_date=1989-12-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 12월 17일, 크리스마스 특집 에피소드로 《심슨 가족》이 첫 방송을 시작했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 로스앤젤레스 격자는 구름 조금(WMO 2)에 최저 3.7°C·최고 17.4°C(일평균 10.0°C)였고, 강수량 0.0mm, 최대 풍속 11.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 로스앤젤레스 격자는 사건 현지 시각 17시 기준 구름 많음(WMO 2)에 13.5°C였고(이날 최저 3.7°C·최고 17.4°C), 시간당 강수량 0.0mm, 최대 풍속 11.6km/h였습니다.",
       "significance": "《심슨 가족》은 미국 애니메이션 시트콤의 역사를 바꾼 장수 프로그램이 됐다.",
       "sources": [
         {

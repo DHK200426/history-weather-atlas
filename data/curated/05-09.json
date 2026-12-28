@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -11.6,
       "temp_min_c": -12.4,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1926년 5월 9일, 미국 해군의 리처드 버드와 조종사 플로이드 베넷이 3발 엔진 항공기 포커호를 몰고 노르웨이 스발바르에서 북극점 상공에 도달했다고 발표했다. 비행은 약 15시간 30분이 걸렸다. 다만 실제로 북극점에 닿았는지는 항속 거리 문제로 지금도 논쟁이며, 학계는 사흘 뒤 비행선 노르웨이호가 북극점 상공을 통과한 것을 첫 확인된 비행으로 본다.",
-      "weather_context": "20CRv3 재분석에서 이날 북극점 상공 격자는 최저 -12.4°C·최고 -10.8°C, 강수량 0.4mm의 쌀쌀함 날씨로 재분석됩니다. 1926년 5월 9일, 버드와 베넷의 포커호가 북극의 흰 하늘 위로 날아가 북극점 상공 도달을 알렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 북극점 상공 격자의 기온은 최저 -12.4°C·최고 -10.8°C, 강수량은 0.4mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1926년 5월 9일, 버드와 베넷의 포커호가 북극의 흰 하늘 위로 날아가 북극점 상공 도달을 알렸다.",
       "significance": "극지 항공시대의 도래를 알린 비행으로, 북극점을 향한 각국 경쟁을 불붙였다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 22.6,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.9,
       "temp_min_c": 18.7,
       "temp_max_c": 25.1,
-      "precip_mm": 17.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 35.8,
       "station_distance_km": 12.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 12.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 07시(분 34) 기준(격자 중심 거리 12.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.6250&longitude=-82.6590&start_date=1980-05-09&end_date=1980-05-09&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.6250&longitude=-82.6590&start_date=1980-05-09&end_date=1980-05-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1980년 5월 9일 오전 7시 34분, 탬파베이의 선샤인 스카이웨이 다리 아래를 지나던 화물선 서밋 벤처호가 강한 뇌우(시속 약 60노트) 속에 시야를 잃고 교각을 들이받았다. 다리 상판 400m 가까이가 45m 아래 바다로 무너져 버스와 승용차들이 떨어졌고 35명이 숨졌다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 탬파베이 선샤인 스카이웨이 격자는 비(WMO 63)에 최저 18.7°C·최고 25.1°C(일평균 22.6°C)였고, 강수량 17.2mm, 최대 풍속 35.8km/h였습니다. 1980년 5월 9일 아침, 탬파베이의 뇌우가 시야를 지운 사이 화물선이 교각을 들이받아 다리 상판이 바다로 내려앉았다.",
+      "weather_context": "이날 미국 플로리다주 탬파베이 선샤인 스카이웨이 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 7시 34분 기준 흐림(WMO 3), 22.9°C(이날 최저 18.7°C·최고 25.1°C), 시간당 강수량 0.0mm, 최대 풍속 35.8km/h였습니다. 1980년 5월 9일 아침, 탬파베이의 뇌우가 시야를 지운 사이 화물선이 교각을 들이받아 다리 상판이 바다로 내려앉았다.",
       "significance": "기상 경보의 공백과 교각 방호 시설의 부재가 함께 지적되며, 미국 항만·교량 안전 기준을 바꾼 재해다.",
       "sources": [
         {
@@ -128,7 +128,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "skyway",
       "1980",

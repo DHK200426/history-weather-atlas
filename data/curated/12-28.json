@@ -116,7 +116,7 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1895_TMIN_2m.nc?var=tmin&latitude=48.8710&longitude=2.3316&time_start=1895-12-28T00:00:00Z&time_end=1895-12-28T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1895년 12월 28일, 프랑스 파리 그랑 카페에서 '뤼미에르 형제 첫 영화 상영'의 장면이 펼쳐졌습니다. 파리의 그랑 카페에서 첫 유료 영화 상영이 이뤄져 영화 시대가 열렸다.",
+      "summary": "1895년 12월 28일, 프랑스 파리 그랑 카페에서 '뤼미에르 형제 첫 영화 상영'의 장면이 그날의 하늘 아래 남았습니다. 파리의 그랑 카페에서 첫 유료 영화 상영이 이뤄져 영화 시대가 열렸다.",
       "weather_context": "20CRv3 재분석에서 이날 프랑스 파리 그랑 카페 격자는 최저 0.1°C·최고 2.7°C, 강수량 4.6mm의 비 내리는 날씨로 재분석됩니다.",
       "significance": "파리의 그랑 카페에서 첫 유료 영화 상영이 이뤄져 영화 시대가 열렸다.",
       "sources": [
@@ -142,6 +142,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1895년 12월 28일, 프랑스 파리 그랑 카페의 하늘은 20CRv3 재분석 최저 0.1°C·최고 2.7°C의 비 내리는 날씨였다. 그 하늘 아래 '뤼미에르 형제 첫 영화 상영'의 장면이 남았다."
+    "whyThisDaySky": "1895년 12월 28일, 프랑스 파리 그랑 카페의 하늘은 20CRv3 재분석 기준 비였고, 최저 0.1°C·최고 2.7°C를 기록했다. '뤼미에르 형제 첫 영화 상영'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   }
 ]

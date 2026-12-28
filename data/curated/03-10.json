@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 1.6,
       "temp_min_c": -1.9,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1898년 3월 10일 오후 2시, 독립협회는 서울 종로에서 1만여 시민이 모인 만민공동회를 열었다. 미곡상 현덕호를 회장으로 추대한 시민들은 백목전 다락 위에서 러시아의 절영도 조차 요구와 한러은행, 외국인 고문의 철수를 규탄하는 연설을 이어갔다. 정부는 이틀 뒤 이 요구를 받아들여 러시아 고문과 교관을 돌려보냈다.",
-      "weather_context": "20CRv3 재분석에서 이날 서울 종로 격자는 최저 -1.9°C·최고 5.1°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1898년 3월 10일 오후, 서울 종로의 봄 하늘 아래로 1만 명이 넘는 시민이 모여들었다. 백목전 다락 위에서 자주 독립을 외치는 연설이 이어졌다.",
+      "weather_context": "20CRv3 재분석 기준 이날 서울 종로 격자는 최저 -1.9°C·최고 5.1°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1898년 3월 10일 오후, 서울 종로의 봄 하늘 아래로 1만 명이 넘는 시민이 모여들었다. 백목전 다락 위에서 자주 독립을 외치는 연설이 이어졌다.",
       "significance": "한국에서 처음 열린 근대적 시민 대회로 평가되는 만민공동회의 첫날이었다.",
       "sources": [
         {
@@ -104,8 +104,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 0.7,
       "temp_min_c": -2.5,
@@ -120,8 +120,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1876_TMIN_2m.nc?var=tmin&latitude=42.3601&longitude=288.9411&time_start=1876-03-10T00:00:00Z&time_end=1876-03-10T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1876년 3월 10일, 미국 매사추세츠 보스턴에서 '벨의 전화기 첫 통화'의 장면이 펼쳐졌습니다. 왓슨, 이리 오세요라는 첫 통화로 음성 통신 시대가 열렸다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠 보스턴 격자는 최저 -2.5°C·최고 3.9°C, 강수량 0.0mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1876년 3월 10일, 미국 매사추세츠 보스턴에서 '벨의 전화기 첫 통화'의 한 장면이 펼쳐졌습니다. 왓슨, 이리 오세요라는 첫 통화로 음성 통신 시대가 열렸다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 매사추세츠 보스턴 격자는 최저 -2.5°C·최고 3.9°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "왓슨, 이리 오세요라는 첫 통화로 음성 통신 시대가 열렸다.",
       "sources": [
         {
@@ -145,7 +145,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1876년 3월 10일, 미국 매사추세츠 보스턴의 하늘은 20CRv3 재분석 최저 -2.5°C·최고 3.9°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '벨의 전화기 첫 통화'의 장면이 남았다."
+    "whyThisDaySky": "1876년 3월 10일, 미국 매사추세츠 보스턴의 하늘은 20CRv3 재분석 최저 -2.5°C·최고 3.9°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '벨의 전화기 첫 통화'의 순간이 기록됐다."
   },
   {
     "id": "kr-park-hee-removed-2017",
@@ -173,21 +173,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 2.5,
+      "temp_c": 9.3,
       "temp_min_c": -4.1,
       "temp_max_c": 10.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.2,
       "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5765&longitude=126.9845&start_date=2017-03-10&end_date=2017-03-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5765&longitude=126.9845&start_date=2017-03-10&end_date=2017-03-10&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2017년 3월 10일, 대한민국 서울 헌법재판소에서 '박근혜 대통령 탄핵 파면'의 장면이 펼쳐졌습니다. 헌법재판소가 탄핵소추를 인용해 박근혜 대통령이 파면됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 헌법재판소 격자는 맑음(WMO 0)에 최저 -4.1°C·최고 10.2°C(일평균 2.5°C)였고, 강수량 0.0mm, 최대 풍속 17.2km/h였습니다.",
+      "summary": "2017년 3월 10일, 대한민국 서울 헌법재판소에서 '박근혜 대통령 탄핵 파면'의 순간이 기록됐습니다. 헌법재판소가 탄핵소추를 인용해 박근혜 대통령이 파면됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 헌법재판소 격자는 낮 12~15시 평균 맑음(WMO 0)에 9.3°C였고(이날 최저 -4.1°C·최고 10.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 17.2km/h였습니다.",
       "significance": "헌법재판소가 탄핵소추를 인용해 박근혜 대통령이 파면됐다.",
       "sources": [
         {
@@ -196,7 +196,7 @@
         }
       ]
     },
-    "card_tone": "clear-cold",
+    "card_tone": "clear-mild",
     "tags": [
       "kr",
       "clear",
@@ -212,6 +212,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2017년 3월 10일, 대한민국 서울 헌법재판소의 하늘은 ERA5 재분석 최저 -4.1°C·최고 10.2°C의 맑음 날씨였다. 그 하늘 아래 '박근혜 대통령 탄핵 파면'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 2017년 3월 10일 대한민국 서울 헌법재판소의 하늘은 맑음이었고, 최저 -4.1°C·최고 10.2°C였다. 그 하늘 아래 '박근혜 대통령 탄핵 파면'의 장면이 남았다."
   }
 ]

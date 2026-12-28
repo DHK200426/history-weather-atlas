@@ -99,7 +99,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "광장의 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -165,22 +165,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 23.8,
+      "wmo_code": 51,
+      "temp_c": 25.5,
       "temp_min_c": 22.3,
       "temp_max_c": 25.7,
-      "precip_mm": 4.7,
+      "precip_mm": 0.28,
       "wind_kmh_max": 18.4,
       "station_distance_km": 5.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4700&longitude=126.6200&start_date=1945-09-08&end_date=1945-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4700&longitude=126.6200&start_date=1945-09-08&end_date=1945-09-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 9월 8일, 존 하지 중장이 이끄는 미 제24군단이 인천에 상륙했다. 이튿날 서울에 들어간 미군은 조선총독부로부터 행정권을 넘겨받아 38선 이남에 군정을 세웠다. 남북 분단이 제도화되는 출발점이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 인천 격자는 이슬비(WMO 55)에 최저 22.3°C·최고 25.7°C(일평균 23.8°C)였고, 강수량 4.7mm, 최대 풍속 18.4km/h였습니다. 1945년 9월 8일, 이슬비 내리는 인천항의 하늘 아래로 미군이 상륙했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 인천 격자는 낮 12~15시 평균 이슬비(WMO 51)에 25.5°C(이날 최저 22.3°C·최고 25.7°C)였고, 시간당 평균 강수량 0.28mm, 최대 풍속 18.4km/h였습니다. 1945년 9월 8일, 이슬비 내리는 인천항의 하늘 아래로 미군이 상륙했다.",
       "significance": "38선 이남의 미군정이 시작된 날로, 남북 분단의 제도화가 본격화했다.",
       "sources": [
         {
@@ -242,21 +242,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 21.0,
+      "temp_c": 30.2,
       "temp_min_c": 13.6,
       "temp_max_c": 31.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 16.1,
       "station_distance_km": 1.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=1951-09-08&end_date=1951-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=1951-09-08&end_date=1951-09-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1951년 9월 8일, 미국 캘리포니아 샌프란시스코에서 '샌프란시스코 강화조약'의 장면이 펼쳐졌습니다. 일본과 연합국의 전후 처리와 동아시아 냉전 질서가 확정됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 샌프란시스코 격자는 맑음(WMO 0)에 최저 13.6°C·최고 31.6°C(일평균 21.0°C)였고, 강수량 0.0mm, 최대 풍속 16.1km/h였습니다.",
+      "summary": "1951년 9월 8일, 미국 캘리포니아 샌프란시스코에서 '샌프란시스코 강화조약'의 한 장면이 펼쳐졌습니다. 일본과 연합국의 전후 처리와 동아시아 냉전 질서가 확정됐다.",
+      "weather_context": "이날 미국 캘리포니아 샌프란시스코 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 30.2°C(이날 최저 13.6°C·최고 31.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 16.1km/h였습니다.",
       "significance": "일본과 연합국의 전후 처리와 동아시아 냉전 질서가 확정됐다.",
       "sources": [
         {
@@ -281,7 +281,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1951년 9월 8일, 미국 캘리포니아 샌프란시스코의 하늘은 ERA5 재분석 최저 13.6°C·최고 31.6°C의 맑음 날씨였다. 그 하늘 아래 '샌프란시스코 강화조약'의 장면이 남았다."
+    "whyThisDaySky": "1951년 9월 8일, 미국 캘리포니아 샌프란시스코의 하늘은 맑음 날씨였고, ERA5 재분석 최저 13.6°C·최고 31.6°C였다. 그 하늘 아래 '샌프란시스코 강화조약'의 순간이 기록됐다."
   },
   {
     "id": "kr-pieta-venice-golden-lion-2012",
@@ -309,21 +309,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 22.1,
+      "temp_c": 26.1,
       "temp_min_c": 16.9,
       "temp_max_c": 26.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.6,
       "station_distance_km": 8.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 8.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4408&longitude=12.3155&start_date=2012-09-08&end_date=2012-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4408&longitude=12.3155&start_date=2012-09-08&end_date=2012-09-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2012년 9월 8일, 제69회 베니스 영화제에서 김기덕 감독의 《피에타》가 황금사자상을 수상했다.",
-      "weather_context": "ERA5 재분석에서 이날 이탈리아 베니스 격자는 맑음(WMO 0)에 최저 16.9°C·최고 26.6°C(일평균 22.1°C)였고, 강수량 0.0mm, 최대 풍속 10.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 이탈리아 베니스 격자는 낮 12~15시 평균 맑음(WMO 0)에 26.1°C였고(이날 최저 16.9°C·최고 26.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 10.6km/h였습니다.",
       "significance": "《피에타》의 황금사자상은 한국 영화가 베니스 영화제 최고상에 오른 대표적 성과였다.",
       "sources": [
         {
@@ -378,24 +378,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 19.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 20.1,
       "temp_min_c": 16.4,
       "temp_max_c": 22.9,
-      "precip_mm": 0.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 16.5,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 30) 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1966-09-08&end_date=1966-09-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1966-09-08&end_date=1966-09-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1966년 9월 8일, NBC에서 《스타트렉》이 첫 방송을 시작했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 이슬비(WMO 51)에 최저 16.4°C·최고 22.9°C(일평균 19.2°C)였고, 강수량 0.3mm, 최대 풍속 16.5km/h였습니다.",
+      "weather_context": "이날 미국 뉴욕 격자의 ERA5 시간별 재분석 값은 사건 현지 시각 20시 30분 기준 구름 많음(WMO 2), 20.1°C(이날 최저 16.4°C·최고 22.9°C), 시간당 강수량 0.0mm, 최대 풍속 16.5km/h였습니다.",
       "significance": "《스타트렉》은 SF TV 시리즈의 고전이자 세계적 프랜차이즈의 출발점이 됐다.",
       "sources": [
         {
@@ -404,7 +404,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "television",
       "star-trek",
@@ -419,7 +419,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1966년 9월 8일, 0.3mm 이슬비가 내리던 뉴욕의 하늘 아래 NBC에서 《스타트렉》이 첫 방송을 시작하며 커크 선장과 엔터프라이즈의 항해가 시작됐다.",
+    "whyThisDaySky": "1966년 9월 8일, 구름 많은 뉴욕의 하늘 아래 NBC에서 《스타트렉》이 첫 방송을 시작하며 커크 선장과 엔터프라이즈의 항해가 시작됐다.",
     "time_of_day": "night",
     "local_time_label": "저녁 8:30 (ET)"
   }

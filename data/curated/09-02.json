@@ -22,8 +22,8 @@
     "weather": {
       "grade": "C",
       "measurement": "documentary",
-      "condition_code": "unknown",
-      "label": "강한 동풍",
+      "condition_code": "wind",
+      "label": "강풍",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -89,24 +89,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 22.7,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 55,
+      "temp_c": 22.5,
       "temp_min_c": 21.4,
       "temp_max_c": 24.4,
-      "precip_mm": 24.0,
+      "precip_mm": 1.2,
       "wind_kmh_max": 16.8,
       "station_distance_km": 7.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 7.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 00) 기준(격자 중심 거리 7.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3547&longitude=139.7600&start_date=1945-09-02&end_date=1945-09-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3547&longitude=139.7600&start_date=1945-09-02&end_date=1945-09-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 9월 2일 오전 9시 무렵, 도쿄만의 USS 미주리 갑판에서 일본과 연합국 대표들이 항복 문서에 서명했다. 맥아더를 비롯한 연합국 대표와 일본 외무대신 시게미쓰 마모루 등이 참석했다. 이로써 제2차 세계대전의 교전이 공식적으로 끝났다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 도쿄만 USS 미주리 격자는 비(WMO 61)에 최저 21.4°C·최고 24.4°C(일평균 22.7°C)였고, 강수량 24.0mm, 최대 풍속 16.8km/h였습니다. 1945년 9월 2일 오전, 가을비 내리는 도쿄만의 하늘 아래에서 항복 문서에 서명이 이뤄졌다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 일본 도쿄만 USS 미주리 격자는 사건 현지 시각 9시 기준 이슬비(WMO 55), 22.5°C(이날 최저 21.4°C·최고 24.4°C)였고, 시간당 강수량 1.2mm, 최대 풍속 16.8km/h였습니다. 1945년 9월 2일 오전, 이슬비 내리는 도쿄만의 하늘 아래에서 항복 문서에 서명이 이뤄졌다.",
       "significance": "제2차 세계대전의 공식 종결을 알린 날이다.",
       "sources": [
         {
@@ -115,7 +115,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "japan",
       "1945",
@@ -140,7 +140,7 @@
       "captionKo": "1945년 9월 2일 도쿄만 USS 미주리 갑판에서 항복 문서에 서명하는 일본 외무대신 시게미쓰 마모루",
       "verified": true
     },
-    "whyThisDaySky": "1945년 9월 2일 오전, 가을비 내리는 도쿄만의 하늘 아래에서 전쟁이 공식 막을 내렸다.",
+    "whyThisDaySky": "1945년 9월 2일 오전, 이슬비 내리는 도쿄만의 하늘 아래에서 전쟁이 공식 막을 내렸다.",
     "time_of_day": "morning",
     "local_time_label": "오전 9시"
   },
@@ -169,22 +169,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 27.3,
+      "wmo_code": 51,
+      "temp_c": 30.9,
       "temp_min_c": 23.8,
       "temp_max_c": 31.2,
-      "precip_mm": 2.3,
+      "precip_mm": 0.08,
       "wind_kmh_max": 8.7,
       "station_distance_km": 5.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0300&longitude=105.8500&start_date=1945-09-02&end_date=1945-09-02&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0300&longitude=105.8500&start_date=1945-09-02&end_date=1945-09-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1945년 9월 2일, 호찌민은 하노이 바딘 광장에 모인 수십만 군중 앞에서 베트남 민주공화국의 독립을 선언했다. 연설은 미국 독립선언의 문구를 인용하며 시작됐다. 같은 날 사이공에서는 연합군을 위한 일본군 항복식이 열렸고, 베트남은 이후 제1차 인도차이나 전쟁으로 향했다.",
-      "weather_context": "ERA5 재분석에서 이날 베트남 하노이 바딘 광장 격자는 이슬비(WMO 55)에 최저 23.8°C·최고 31.2°C(일평균 27.3°C)였고, 강수량 2.3mm, 최대 풍속 8.7km/h였습니다. 1945년 9월 2일, 이슬비 내리는 하노이 바딘 광장의 하늘 아래에서 독립 선언이 낭독됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 베트남 하노이 바딘 광장 격자는 낮 12~15시 평균 이슬비(WMO 51)에 30.9°C(이날 최저 23.8°C·최고 31.2°C)였고, 시간당 평균 강수량 0.08mm, 최대 풍속 8.7km/h였습니다. 1945년 9월 2일, 이슬비 내리는 하노이 바딘 광장의 하늘 아래에서 독립 선언이 낭독됐다.",
       "significance": "베트남 민주공화국 수립을 알린 선언으로, 베트남 현대사의 출발점이다.",
       "sources": [
         {
@@ -285,6 +285,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1866년 9월 2일 (음력 7월 24일), 조선 평양 대동강의 하늘은 20CRv3 재분석 최저 16.8°C·최고 25.5°C의 비 내리는 날씨였다. 그 하늘 아래 '제너럴 셔먼호 사건'의 장면이 남았다."
+    "whyThisDaySky": "1866년 9월 2일 (음력 7월 24일), 조선 평양 대동강의 하늘은 20CRv3 재분석 기준 비였고, 최저 16.8°C·최고 25.5°C를 기록했다. 그 하늘 아래 '제너럴 셔먼호 사건'의 순간이 기록됐다."
   }
 ]

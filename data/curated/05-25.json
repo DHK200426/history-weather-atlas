@@ -25,21 +25,21 @@
       "condition_code": "snow",
       "label": "눈",
       "wmo_code": 73,
-      "temp_c": -20.3,
+      "temp_c": -19.3,
       "temp_min_c": -22.0,
       "temp_max_c": -18.6,
-      "precip_mm": 2.2,
+      "precip_mm": 0.3,
       "wind_kmh_max": 6.8,
       "station_distance_km": 4.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.7025&longitude=88.1470&start_date=1955-05-25&end_date=1955-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.7025&longitude=88.1470&start_date=1955-05-25&end_date=1955-05-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1955년 5월 25일, 찰스 에반스가 이끄는 영국 원정대의 조지 밴드와 조 브라운이 해발 8,586m의 칸첸중가 정상에 올랐다. 세계에서 세 번째로 높은 봉우리의 첫 등정이었고, 이들은 시킴 사람들의 신앙을 존중해 실제 최고점 대신 정상 바로 아래에서 멈췄다.",
-      "weather_context": "ERA5 재분석에서 이날 네팔·인도 시킴 칸첸중가 격자는 눈(WMO 73)에 최저 -22.0°C·최고 -18.6°C(일평균 -20.3°C)였고, 강수량 2.2mm, 최대 풍속 6.8km/h였습니다. 1955년 5월 25일, 8,586m 칸첸중가의 하늘 아래에 사람이 처음으로 서게 됐다.",
+      "weather_context": "이날 네팔·인도 시킴 칸첸중가 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 눈(WMO 73), -19.3°C(이날 최저 -22.0°C·최고 -18.6°C), 시간당 평균 강수량 0.3mm, 최대 풍속 6.8km/h였습니다. 1955년 5월 25일, 8,586m 칸첸중가의 하늘 아래에 사람이 처음으로 서게 됐다.",
       "significance": "세계 3위 봉우리의 첫 등정으로, 히말라야 8,000m 봉우리 등반의 초기 기록을 이어 갔다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 20.1,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.6,
       "temp_min_c": 15.1,
       "temp_max_c": 25.8,
-      "precip_mm": 9.9,
+      "precip_mm": 0.07,
       "wind_kmh_max": 16.8,
       "station_distance_km": 5.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6246&longitude=-90.1850&start_date=1968-05-25&end_date=1968-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.6246&longitude=-90.1850&start_date=1968-05-25&end_date=1968-05-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1968년 5월 25일, 세인트루이스의 게이트웨이 아치가 공식 헌정식을 열었다. 높이 192m로 서반구에서 가장 높은 기념물로 불리는 이 아치는 미국의 서부 개척을 기리기 위해 세워졌고, 1963년 착공해 1965년 10월 완공됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 미주리주 세인트루이스 격자는 비(WMO 63)에 최저 15.1°C·최고 25.8°C(일평균 20.1°C)였고, 강수량 9.9mm, 최대 풍속 16.8km/h였습니다. 1968년 5월 25일, 미시시피강변의 하늘을 향해 솟은 192m의 강철 아치 앞에 사람들이 모였다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 미주리주 세인트루이스 격자는 낮 12~15시 평균 흐림(WMO 3), 24.6°C(이날 최저 15.1°C·최고 25.8°C)였고, 시간당 평균 강수량 0.07mm, 최대 풍속 16.8km/h였습니다. 1968년 5월 25일, 미시시피강변의 하늘을 향해 솟은 192m의 강철 아치 앞에 사람들이 모였다.",
       "significance": "미국 서부 개척의 상징인 거대 기념물로, 세인트루이스의 경관을 바꿨다.",
       "sources": [
         {
@@ -124,7 +124,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "gateway-arch",
       "1968",
@@ -174,24 +174,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 14.9,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 19.6,
       "temp_min_c": 11.0,
       "temp_max_c": 20.5,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 15.2,
       "station_distance_km": 4.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3406&start_date=1977-05-25&end_date=1977-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.1022&longitude=-118.3406&start_date=1977-05-25&end_date=1977-05-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1977년 5월 25일, 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장에서 '스타워즈 개봉'의 장면이 펼쳐졌습니다. 조지 루카스의 SF 영화가 개봉해 블록버스터 시대와 대중문화의 새 지형을 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장 격자는 이슬비(WMO 51)에 최저 11.0°C·최고 20.5°C(일평균 14.9°C)였고, 강수량 0.1mm, 최대 풍속 15.2km/h였습니다.",
+      "summary": "1977년 5월 25일, 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장에서 '스타워즈 개봉'의 한 장면이 펼쳐졌습니다. 조지 루카스의 SF 영화가 개봉해 블록버스터 시대와 대중문화의 새 지형을 열었다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 19.6°C였고(이날 최저 11.0°C·최고 20.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 15.2km/h였습니다.",
       "significance": "조지 루카스의 SF 영화가 개봉해 블록버스터 시대와 대중문화의 새 지형을 열었다.",
       "sources": [
         {
@@ -200,7 +200,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "drizzle",
@@ -216,7 +216,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1977년 5월 25일, 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장의 하늘은 ERA5 재분석 최저 11.0°C·최고 20.5°C의 이슬비 날씨였다. 그 하늘 아래 '스타워즈 개봉'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1977년 5월 25일 미국 캘리포니아 할리우드 그라우먼즈 차이니즈 극장의 하늘은 구름 많음이었고, 최저 11.0°C·최고 20.5°C였다. 그날 '스타워즈 개봉'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "kr-parasite-palme-dor-2019",
@@ -244,21 +244,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 16.4,
+      "temp_c": 18.4,
       "temp_min_c": 13.3,
       "temp_max_c": 19.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.8,
       "station_distance_km": 8.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 8.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.5515&longitude=7.0170&start_date=2019-05-25&end_date=2019-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.5515&longitude=7.0170&start_date=2019-05-25&end_date=2019-05-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2019년 5월 25일, 봉준호 감독의 영화 기생충이 제72회 칸 영화제에서 황금종려상을 수상했다. 한국 영화 최초의 칸 황금종려상이었다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 칸 팔레 데 팔레스티네 격자는 흐림(WMO 3)에 최저 13.3°C·최고 19.4°C(일평균 16.4°C)였고, 강수량 0.0mm, 최대 풍속 8.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 프랑스 칸 팔레 데 팔레스티네 격자는 낮 12~15시 평균 흐림(WMO 3)에 18.4°C였고(이날 최저 13.3°C·최고 19.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 8.8km/h였습니다.",
       "significance": "한국 영화 최초의 팔메도르 수상으로, 한국 영화가 세계 영화의 정상에 섰음을 보여줬다.",
       "sources": [
         {
@@ -309,24 +309,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 17.0,
+      "temp_c": 20.6,
       "temp_min_c": 14.3,
       "temp_max_c": 20.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 23.3,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.0742&longitude=28.7650&start_date=2005-05-25&end_date=2005-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.0742&longitude=28.7650&start_date=2005-05-25&end_date=2005-05-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2005년 5월 25일, 튀르키예 이스탄불 아타튀르크 올림픽 스타디움에서 열린 UEFA 챔피언스리그 결승에서 리버풀이 전반 0-3으로 뒤진 경기를 후반 3-3으로 따라잡고 승부차기 끝에 우승했다.",
-      "weather_context": "ERA5 재분석에서 이날 튀르키예 이스탄불 아타튀르크 올림픽 스타디움 격자는 흐림(WMO 3)에 최저 14.3°C·최고 20.8°C(일평균 17.0°C)였고, 강수량 0.0mm, 최대 풍속 23.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 튀르키예 이스탄불 아타튀르크 올림픽 스타디움 격자는 낮 12~15시 평균 구름 많음(WMO 3), 20.6°C(이날 최저 14.3°C·최고 20.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 23.3km/h였습니다.",
       "significance": "챔피언스리그 결승 역사상 가장 극적인 역전극으로, 이스탄불의 기적이라 불린다.",
       "sources": [
         {
@@ -350,7 +350,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2005년 5월 25일, 흐린 이스탄불의 밤하늘 아래 리버풀이 0-3을 3-3으로 뒤집었다.",
+    "whyThisDaySky": "2005년 5월 25일, 구름 많은 이스탄불의 밤하늘 아래 리버풀이 0-3을 3-3으로 뒤집었다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -377,24 +377,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 17.4,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 18.9,
       "temp_min_c": 15.4,
       "temp_max_c": 20.1,
-      "precip_mm": 15.7,
+      "precip_mm": 0.0,
       "wind_kmh_max": 24.4,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1979-05-25&end_date=1979-05-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1979-05-25&end_date=1979-05-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1979년 5월 25일, 리들리 스콧 감독의 《에이리언》이 미국에서 개봉했다. “우주에서는 아무도 비명을 듣지 못한다”는 SF 공포의 고전이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 비(WMO 63)에 최저 15.4°C·최고 20.1°C(일평균 17.4°C)였고, 강수량 15.7mm, 최대 풍속 24.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴욕 격자는 낮 12~15시 평균 흐림(WMO 3), 18.9°C(이날 최저 15.4°C·최고 20.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 24.4km/h였습니다.",
       "significance": "《에이리언》은 SF와 공포를 결합한 장르의 기준을 세운 작품이 됐다.",
       "sources": [
         {
@@ -403,7 +403,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "film",
       "alien",
@@ -418,7 +418,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1979년 5월 25일, 15.7mm 비가 내리던 뉴욕의 하늘 아래 리들리 스콧의 《에이리언》이 미국에서 개봉하며 SF 공포의 새 기준을 세웠다.",
+    "whyThisDaySky": "1979년 5월 25일, 흐린 뉴욕의 하늘 아래 리들리 스콧의 《에이리언》이 미국에서 개봉하며 SF 공포의 새 기준을 세웠다.",
     "time_of_day": null,
     "local_time_label": null
   }

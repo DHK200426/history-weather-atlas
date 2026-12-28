@@ -28,18 +28,18 @@
       "temp_c": 19.6,
       "temp_min_c": 17.7,
       "temp_max_c": 21.0,
-      "precip_mm": 0.5,
+      "precip_mm": 0.1,
       "wind_kmh_max": 25.8,
       "station_distance_km": 2.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 09시(분 47) 기준(격자 중심 거리 2.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1962-02-20&end_date=1962-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5700&longitude=-80.6500&start_date=1962-02-20&end_date=1962-02-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1962년 2월 20일, 머큐리 계획의 '프렌드십 7호'를 탄 존 글렌이 플로리다 케이프커내버럴에서 발사돼 지구를 세 바퀴 돌고 4시간 55분 만에 귀환했다. 그는 미국인으로서 첫 궤도 비행을 이룬 우주인이 됐다. 비행 중 자세 제어 장치에 이상이 생겼지만 수동 조종으로 대기권에 재진입해 귀환했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 51)에 최저 17.7°C·최고 21.0°C(일평균 19.6°C)였고, 강수량 0.5mm, 최대 풍속 25.8km/h였습니다. 1962년 2월 20일 아침, 플로리다의 하늘을 아틀라스 로켓이 가르며 머큐리 우주선을 지구 궤도로 올렸다. 우주인은 창밖으로 지구의 푸른 낮과 어두운 밤이 세 번씩 바뀌는 모습을 보았다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 사건 현지 시각 9시 47분 기준 이슬비(WMO 51)에 19.6°C였고(이날 최저 17.7°C·최고 21.0°C), 시간당 강수량 0.1mm, 최대 풍속 25.8km/h였습니다. 1962년 2월 20일 아침, 플로리다의 하늘을 아틀라스 로켓이 가르며 머큐리 우주선을 지구 궤도로 올렸다. 우주인은 창밖으로 지구의 푸른 낮과 어두운 밤이 세 번씩 바뀌는 모습을 보았다.",
       "significance": "미국 최초의 유인 궤도 비행으로, 소련과의 우주 경쟁에서 미국이 궤도 비행의 문턱을 넘어선 사건이다.",
       "sources": [
         {
@@ -178,24 +178,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": -2.7,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 2.9,
       "temp_min_c": -12.0,
       "temp_max_c": 4.4,
-      "precip_mm": 0.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 33.5,
       "station_distance_km": 2.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1986-02-20&end_date=1986-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.9200&longitude=63.3400&start_date=1986-02-20&end_date=1986-02-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1986년 2월 20일, 소련 카자흐스탄 바이코누르 우주기지에서 '미르 우주정거장 발사'의 장면이 펼쳐졌습니다. 모듈형 우주정거장 미르가 발사돼 15년간 장기 우주 체류의 무대가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 소련 카자흐스탄 바이코누르 우주기지 격자는 이슬비(WMO 51)에 최저 -12.0°C·최고 4.4°C(일평균 -2.7°C)였고, 강수량 0.4mm, 최대 풍속 33.5km/h였습니다.",
+      "summary": "1986년 2월 20일, 소련 카자흐스탄 바이코누르 우주기지에서 '미르 우주정거장 발사'의 순간이 기록됐습니다. 모듈형 우주정거장 미르가 발사돼 15년간 장기 우주 체류의 무대가 됐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 소련 카자흐스탄 바이코누르 우주기지 격자는 낮 12~15시 평균 흐림(WMO 3), 2.9°C(이날 최저 -12.0°C·최고 4.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 33.5km/h였습니다.",
       "significance": "모듈형 우주정거장 미르가 발사돼 15년간 장기 우주 체류의 무대가 됐다.",
       "sources": [
         {
@@ -204,7 +204,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-cold",
     "tags": [
       "world",
       "drizzle",
@@ -219,7 +219,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1986년 2월 20일, 소련 카자흐스탄 바이코누르 우주기지의 하늘은 ERA5 재분석 최저 -12.0°C·최고 4.4°C의 이슬비 날씨였다. 그 하늘 아래 '미르 우주정거장 발사'의 장면이 남았다."
+    "whyThisDaySky": "1986년 2월 20일, 소련 카자흐스탄 바이코누르 우주기지의 하늘은 흐림 날씨였고, ERA5 재분석 최저 -12.0°C·최고 4.4°C였다. 그 하늘 아래 '미르 우주정거장 발사'의 장면이 남았다."
   },
   {
     "id": "kr-kim-ki-hoon-shorttrack-1992",
@@ -247,21 +247,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": -3.5,
+      "temp_c": 2.5,
       "temp_min_c": -10.0,
       "temp_max_c": 2.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 5.2,
       "station_distance_km": 2.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.6755&longitude=6.3922&start_date=1992-02-20&end_date=1992-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.6755&longitude=6.3922&start_date=1992-02-20&end_date=1992-02-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1992년 2월 20일, 알베르빌 동계올림픽 쇼트트랙 남자 1000m 결승에서 김기훈이 금메달을 차지했다. 쇼트트랙이 정식 메달 종목으로 처음 열린 대회에서 나온 한국의 첫 쇼트트랙 금메달이었다.",
-      "weather_context": "ERA5 재분석에서 이날 프랑스 알베르빌 격자는 맑음(WMO 0)에 최저 -10.0°C·최고 2.9°C(일평균 -3.5°C)였고, 강수량 0.0mm, 최대 풍속 5.2km/h였습니다.",
+      "weather_context": "이날 프랑스 알베르빌 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 2.5°C(이날 최저 -10.0°C·최고 2.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 5.2km/h였습니다.",
       "significance": "이 금메달은 한국 쇼트트랙 황금시대의 출발점이 됐다.",
       "sources": [
         {
@@ -315,21 +315,21 @@
       "condition_code": "snow",
       "label": "눈",
       "wmo_code": 73,
-      "temp_c": 1.7,
+      "temp_c": 3.0,
       "temp_min_c": -2.2,
       "temp_max_c": 3.6,
-      "precip_mm": 11.0,
+      "precip_mm": 0.57,
       "wind_kmh_max": 8.2,
       "station_distance_km": 6.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7608&longitude=-111.8910&start_date=2002-02-20&end_date=2002-02-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7608&longitude=-111.8910&start_date=2002-02-20&end_date=2002-02-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2002년 2월 20일, 솔트레이크시티 동계올림픽 쇼트트랙 남자 1500m 결승에서 김동성이 가장 먼저 결승선을 통과했지만 실격됐다. 아폴로 오노와의 접촉을 두고 벌어진 판정 논란으로 금메달은 오노에게 돌아갔다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 유타주 솔트레이크시티 격자는 눈(WMO 73)에 최저 -2.2°C·최고 3.6°C(일평균 1.7°C)였고, 강수량 11.0mm, 최대 풍속 8.2km/h였습니다.",
+      "weather_context": "이날 미국 유타주 솔트레이크시티 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 눈(WMO 73), 3.0°C(이날 최저 -2.2°C·최고 3.6°C), 시간당 평균 강수량 0.57mm, 최대 풍속 8.2km/h였습니다.",
       "significance": "2002년 솔트레이크시티의 판정 논란은 한국 쇼트트랙과 국제 무대 판정을 둘러싼 큰 화제로 남았다.",
       "sources": [
         {

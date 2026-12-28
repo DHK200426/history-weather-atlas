@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "여름 벌판",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -89,22 +89,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 27.4,
+      "wmo_code": 51,
+      "temp_c": 29.3,
       "temp_min_c": 25.9,
       "temp_max_c": 30.1,
-      "precip_mm": 1.6,
+      "precip_mm": 0.1,
       "wind_kmh_max": 16.5,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=1977-08-20&end_date=1977-08-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=1977-08-20&end_date=1977-08-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1977년 8월 20일, NASA는 케이프커내버럴에서 보이저 2호를 발사했다. 보이저 2호는 목성과 토성, 천왕성과 해왕성을 차례로 지나며 네 외행성을 모두 근접 탐사한 유일한 우주선이 됐다. 1989년 해왕성 통과 뒤에는 성간 공간으로 향했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 53)에 최저 25.9°C·최고 30.1°C(일평균 27.4°C)였고, 강수량 1.6mm, 최대 풍속 16.5km/h였습니다. 1977년 8월 20일, 이슬비가 흩날리는 플로리다의 하늘로 보이저 2호가 떠올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 낮 12~15시 평균 이슬비(WMO 51)에 29.3°C(이날 최저 25.9°C·최고 30.1°C)였고, 시간당 평균 강수량 0.1mm, 최대 풍속 16.5km/h였습니다. 1977년 8월 20일, 이슬비가 흩날리는 플로리다의 하늘로 보이저 2호가 떠올랐다.",
       "significance": "네 외행성을 모두 근접 탐사한 인류의 유일한 탐사선으로, 태양계 인식과 우주 탐사 기술을 넓혔다.",
       "sources": [
         {
@@ -166,21 +166,21 @@
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
       "wmo_code": 1,
-      "temp_c": 16.3,
+      "temp_c": 21.9,
       "temp_min_c": 9.6,
       "temp_max_c": 22.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 30.9,
       "station_distance_km": 0.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 0.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 0.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.6000&longitude=-110.5000&start_date=1988-08-20&end_date=1988-08-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.6000&longitude=-110.5000&start_date=1988-08-20&end_date=1988-08-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1988년 8월 20일, 옐로스톤 국립공원 산불이 가장 거세게 번진 '검은 토요일'이 됐다. 건조한 날씨와 거센 바람이 불길을 키우며 하루 동안 약 15만 에이커(6만 헥타르) 이상이 탔다. 그해 산불로 공원의 36%에 달하는 79만 에이커가 불탔다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 옐로스톤 국립공원 격자는 구름 조금(WMO 1)에 최저 9.6°C·최고 22.6°C(일평균 16.3°C)였고, 강수량 0.0mm, 최대 풍속 30.9km/h였습니다. 1988년 8월 20일, 건조하고 바람이 거센 옐로스톤의 하늘 아래에서 산불이 걷잡을 수 없이 번졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 옐로스톤 국립공원 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 21.9°C였고(이날 최저 9.6°C·최고 22.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 30.9km/h였습니다. 1988년 8월 20일, 건조하고 바람이 거센 옐로스톤의 하늘 아래에서 산불이 걷잡을 수 없이 번졌다.",
       "significance": "미국 국립공원 산불 관리 정책을 바꾼 대화재로, 자연 화재와 진화의 균형 논쟁을 촉발했다.",
       "sources": [
         {
@@ -239,24 +239,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 23.6,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 27.2,
       "temp_min_c": 21.2,
       "temp_max_c": 27.8,
-      "precip_mm": 0.7,
+      "precip_mm": 0.0,
       "wind_kmh_max": 18.9,
       "station_distance_km": 6.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.0084&longitude=-43.4050&start_date=2016-08-20&end_date=2016-08-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.0084&longitude=-43.4050&start_date=2016-08-20&end_date=2016-08-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 8월 20일, 브라질 리우데자네이루 올림픽 골프 여자 경기에서 박인비가 최종 합계 16언더파 268타로 금메달을 땄다. 1904년 이후 112년 만에 올림픽에 복귀한 골프 종목의 첫 여자 금메달리스트였다.",
-      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 올림픽 골프코스 격자는 이슬비(WMO 53)에 최저 21.2°C·최고 27.8°C(일평균 23.6°C)였고, 강수량 0.7mm, 최대 풍속 18.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 브라질 리우데자네이루 올림픽 골프코스 격자는 낮 12~15시 평균 흐림(WMO 3)에 27.2°C였고(이날 최저 21.2°C·최고 27.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 18.9km/h였습니다.",
       "significance": "112년 만의 올림픽 골프 복귀전에서 첫 여자 금메달을 차지하며 커리어 그랜드슬램을 완성했다.",
       "sources": [
         {
@@ -265,7 +265,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "inbee-park",
       "golf",
@@ -280,7 +280,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2016년 8월 20일, 가랑비가 내리는 리우의 골프 코스에서 박인비가 16언더파로 정상에 올랐다.",
+    "whyThisDaySky": "2016년 8월 20일, 흐린 리우의 골프 코스에서 박인비가 16언더파로 정상에 올랐다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -307,24 +307,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 23.9,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 30.1,
       "temp_min_c": 20.2,
       "temp_max_c": 30.7,
-      "precip_mm": 1.4,
+      "precip_mm": 0.0,
       "wind_kmh_max": 12.0,
       "station_distance_km": 4.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9121&longitude=-43.2302&start_date=2016-08-20&end_date=2016-08-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.9121&longitude=-43.2302&start_date=2016-08-20&end_date=2016-08-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 8월 20일, 리우데자네이루 마라카낭에서 열린 리우 올림픽 남자 축구 결승에서 브라질이 독일과 연장까지 1-1로 비긴 뒤 승부차기로 이겼다. 네이마르가 마지막 킥을 성공시키며 브라질에 첫 올림픽 축구 금메달을 안겼다.",
-      "weather_context": "ERA5 재분석에서 이날 브라질 리우데자네이루 마라카낭 격자는 이슬비(WMO 53)에 최저 20.2°C·최고 30.7°C(일평균 23.9°C)였고, 강수량 1.4mm, 최대 풍속 12.0km/h였습니다.",
+      "weather_context": "이날 브라질 리우데자네이루 마라카낭 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 30.1°C(이날 최저 20.2°C·최고 30.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.0km/h였습니다.",
       "significance": "브라질은 홈에서 열린 리우 올림픽에서 숙원이던 남자 축구 금메달을 차지했다.",
       "sources": [
         {
@@ -333,7 +333,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "olympics",
       "football",
@@ -348,7 +348,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2016년 8월 20일, 1.4mm 이슬비가 내리던 리우데자네이루의 하늘 아래 마라카낭 결승에서 독일을 승부차기로 꺾고 브라질이 첫 올림픽 축구 금메달을 땄다.",
+    "whyThisDaySky": "2016년 8월 20일, 흐린 리우데자네이루의 하늘 아래 마라카낭 결승에서 독일을 승부차기로 꺾고 브라질이 첫 올림픽 축구 금메달을 땄다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -375,24 +375,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 24.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 27.8,
       "temp_min_c": 20.9,
       "temp_max_c": 28.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.2,
       "station_distance_km": 8.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 8.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 8.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4408&longitude=12.3155&start_date=1953-08-20&end_date=1953-08-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=45.4408&longitude=12.3155&start_date=1953-08-20&end_date=1953-08-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1953년 8월 20일, 제14회 베니스 영화제에서 오드리 헵번 주연의 《로마의 휴일》이 첫선을 보였다. 헵번이 세계에 이름을 알린 날이었다.",
-      "weather_context": "ERA5 재분석에서 이날 이탈리아 베니스 격자는 흐림(WMO 3)에 최저 20.9°C·최고 28.1°C(일평균 24.9°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다.",
+      "weather_context": "이날 이탈리아 베니스 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 27.8°C(이날 최저 20.9°C·최고 28.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 13.2km/h였습니다.",
       "significance": "《로마의 휴일》은 오드리 헵번을 세계적 스타로 만든 작품이 됐다.",
       "sources": [
         {
@@ -401,7 +401,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "film",
       "roman-holiday",
@@ -416,7 +416,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1953년 8월 20일, 흐린 베니스의 하늘 아래 제14회 베니스 영화제에서 《로마의 휴일》이 상영되며 오드리 헵번이 세계에 얼굴을 비쳤다.",
+    "whyThisDaySky": "1953년 8월 20일, 맑은 베니스의 하늘 아래 제14회 베니스 영화제에서 《로마의 휴일》이 상영되며 오드리 헵번이 세계에 얼굴을 비쳤다.",
     "time_of_day": null,
     "local_time_label": null
   }

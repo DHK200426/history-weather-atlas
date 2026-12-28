@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 21.1,
       "temp_min_c": 19.0,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1932년 3월 19일, 호주 시드니만을 가로지르는 시드니 하버 브리지가 개통했다. 503m의 철제 아치교로, 대공황 시절 일자리를 만들며 8년 만에 완공됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 호주 시드니 격자는 최저 19.0°C·최고 23.2°C, 강수량 0.2mm의 비 없음 날씨로 재분석됩니다. 1932년 3월 19일, 시드니만의 하늘을 가로지르는 거대한 철제 아치가 문을 열었다.",
+      "weather_context": "20CRv3 재분석에서 이날 호주 시드니 격자의 기온은 최저 19.0°C·최고 23.2°C, 강수량은 0.2mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다. 1932년 3월 19일, 시드니만의 하늘을 가로지르는 거대한 철제 아치가 문을 열었다.",
       "significance": "시드니의 상징이자 대공황기 공공사업의 대표 사례로, 호주 경기 회복에 기여했다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 3.8,
+      "temp_c": 9.5,
       "temp_min_c": -2.5,
       "temp_max_c": 9.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.8,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1984-03-19&end_date=1984-03-19&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1984-03-19&end_date=1984-03-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1984년 3월 19일, 농심이 짜장라면 짜파게티를 출시했다. ‘짜장면+스파게티’라는 이름으로 등장한 짜파게티는 이후 40년 가까이 국민 야식으로 사랑받았다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -2.5°C·최고 9.8°C(일평균 3.8°C)였고, 강수량 0.0mm, 최대 풍속 13.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 많음(WMO 3), 9.5°C(이날 최저 -2.5°C·최고 9.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.8km/h였습니다.",
       "significance": "한국 짜장라면의 원조로, 짜파게티는 라면 시장의 대표 브랜드가 됐다.",
       "sources": [
         {
@@ -139,7 +139,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1984년 3월 19일, 잔뜩 흐린 서울의 하늘 아래 농심이 ‘짜장면과 스파게티’를 합친 짜장라면 짜파게티를 내놓았다.",
+    "whyThisDaySky": "1984년 3월 19일, 구름 많은 서울의 하늘 아래 농심이 ‘짜장면과 스파게티’를 합친 짜장라면 짜파게티를 내놓았다.",
     "time_of_day": null,
     "local_time_label": null
   }

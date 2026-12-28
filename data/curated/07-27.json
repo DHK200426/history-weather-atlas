@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "rain",
       "label": "비",
-      "wmo_code": 63,
-      "temp_c": 23.4,
+      "wmo_code": 61,
+      "temp_c": 24.1,
       "temp_min_c": 22.6,
       "temp_max_c": 24.7,
-      "precip_mm": 59.2,
+      "precip_mm": 2.45,
       "wind_kmh_max": 15.5,
       "station_distance_km": 4.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4700&longitude=127.0000&start_date=2011-07-27&end_date=2011-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4700&longitude=127.0000&start_date=2011-07-27&end_date=2011-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2011년 7월 27일 오전, 서울 관악구에 시간당 110.5mm의 비가 쏟아지는 등 중부 지방에 집중호우가 이어졌다. 서울 서초구 우면산과 강원 춘천 신북읍에서 산사태가 발생해 주민과 펜션 이용객이 숨졌고, 도심 하천이 범람해 도로와 지하철이 멈췄다. 7월 25일부터 28일까지 이어진 비로 69명이 숨지고 8명이 실종됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 서초구 우면산 격자는 비(WMO 63)에 최저 22.6°C·최고 24.7°C(일평균 23.4°C)였고, 강수량 59.2mm, 최대 풍속 15.5km/h였습니다. 2011년 7월 27일 오전, 시간당 110mm가 넘는 비가 쏟아진 서울과 춘천의 하늘 아래에서 산사태가 났다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 서초구 우면산 격자는 낮 12~15시 평균 비(WMO 61)에 24.1°C였고(이날 최저 22.6°C·최고 24.7°C), 시간당 평균 강수량 2.45mm, 최대 풍속 15.5km/h였습니다. 2011년 7월 27일 오전, 시간당 110mm가 넘는 비가 쏟아진 서울과 춘천의 하늘 아래에서 산사태가 났다.",
       "significance": "도심 산사태와 지하차도·하천 범람이 겹친 대형 재난으로, 도시 방재 체계의 문제를 드러냈다.",
       "sources": [
         {
@@ -88,8 +88,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 13.8,
       "temp_min_c": 11.9,
@@ -105,7 +105,7 @@
     },
     "editorial": {
       "summary": "1866년 7월 27일, 영국의 대형 증기선 그레이트 이스턴이 뉴펀들랜드의 하츠콘텐트에 닿아 대서양 해저 전신선을 연결했다. 1858년 시도는 며칠 만에 끊겼고 1865년 케이블도 중간에 파손됐지만, 이번에는 연결이 유지됐다. 이후 대서양을 오가던 배 편지보다 훨씬 빠르게 뉴스와 상업 정보가 전달됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 캐나다 뉴펀들랜드 하츠콘텐트 격자는 최저 11.9°C·최고 15.6°C, 강수량 0.6mm의 비 없음 날씨로 재분석됩니다. 1866년 7월 27일, 구름 조금 낀 하츠콘텐트의 하늘 아래로 대서양을 건넌 전신선이 상륙했다.",
+      "weather_context": "20CRv3 재분석 기준 이날 캐나다 뉴펀들랜드 하츠콘텐트 격자는 최저 11.9°C·최고 15.6°C, 강수량 0.6mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1866년 7월 27일, 구름 조금 낀 하츠콘텐트의 하늘 아래로 대서양을 건넌 전신선이 상륙했다.",
       "significance": "대서양 양안의 통신 시간을 며칠에서 몇 분으로 줄인 사건으로, 세계화의 초기 인프라가 됐다.",
       "sources": [
         {
@@ -164,24 +164,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 20.9,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 22.8,
       "temp_min_c": 17.7,
       "temp_max_c": 24.4,
-      "precip_mm": 0.1,
+      "precip_mm": 0.03,
       "wind_kmh_max": 22.3,
       "station_distance_km": 5.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.7600&longitude=-0.2400&start_date=1949-07-27&end_date=1949-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.7600&longitude=-0.2400&start_date=1949-07-27&end_date=1949-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1949년 7월 27일, 영국 드해빌랜드가 만든 제트 여객기 코멧 1호 프로토타입이 하트필드 비행장에서 첫 비행을 했다. 후퇴익과 4개의 터보제트 엔진을 갖춘 코멧은 프로펠러 여객기보다 훨씬 빠르고 조용했으며, 1952년 세계 최초로 정기 여객 운항을 시작했다. 이후 1954년 두 차례 추락으로 운항이 중단됐지만, 코멧은 제트 여객기 시대의 출발점이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 하트퍼드셔주 하트필드 격자는 이슬비(WMO 51)에 최저 17.7°C·최고 24.4°C(일평균 20.9°C)였고, 강수량 0.1mm, 최대 풍속 22.3km/h였습니다. 1949년 7월 27일, 이슬비가 흩뿌리는 하트필드의 하늘로 제트 여객기 코멧이 처음 떠올랐다.",
+      "weather_context": "이날 영국 하트퍼드셔주 하트필드 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 22.8°C(이날 최저 17.7°C·최고 24.4°C), 시간당 평균 강수량 0.03mm, 최대 풍속 22.3km/h였습니다. 1949년 7월 27일, 흐린 하트필드의 하늘로 제트 여객기 코멧이 처음 떠올랐다.",
       "significance": "세계 최초의 제트 여객기로, 장거리 항공 여행의 속도와 방식을 바꿨다.",
       "sources": [
         {
@@ -190,7 +190,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "aviation",
       "1949",
@@ -229,8 +229,8 @@
     "era": "korean-modern",
     "region": "kr",
     "scope": "global",
-    "title": "한국전쟁 정전협정 조인 — 장맛비 내린 판문점의 침묵",
-    "one_liner": "장맛비가 내린 7월 27일 오전 판문점에서 정전협정이 서명되었고, 그날 밤 10시 전선의 포성이 멈추었습니다.",
+    "title": "한국전쟁 정전협정 조인 — 흐린 하늘 아래 판문점의 침묵",
+    "one_liner": "흐린 하늘의 7월 27일 오전 판문점에서 정전협정이 서명되었고, 그날 밤 10시 전선의 포성이 멈추었습니다.",
     "location": {
       "name": "경기도 파주 판문점",
       "country": "한반도(판문점)",
@@ -240,24 +240,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "장맛비",
-      "wmo_code": 63,
-      "temp_c": 25.2,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.9,
       "temp_min_c": 22.2,
       "temp_max_c": 28.5,
-      "precip_mm": 8.2,
+      "precip_mm": 0.0,
       "wind_kmh_max": 12.6,
       "station_distance_km": 4.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 10시(분 00) 기준(격자 중심 거리 4.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9562&longitude=126.677&start_date=1953-07-27&end_date=1953-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Asia/Seoul"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.9562&longitude=126.6770&start_date=1953-07-27&end_date=1953-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1953년 7월 27일 오전 10시, 판문점에서 유엔군·북한군·중공군 대표가 한국전쟁 정전협정에 서명했습니다. 협정 발효 시각인 밤 10시를 기해 1,129일간 이어진 전쟁의 총성이 멎었습니다.",
-      "weather_context": "ERA5 재분석에 따르면 이날 판문점 일대에는 8.2mm의 장맛비(WMO 63)가 내렸으며 기온은 22.2°C~28.5°C(일평균 25.2°C)의 습한 한여름 날씨였습니다.",
+      "weather_context": "ERA5 시간별 재분석에 따르면 이날 판문점 일대는 사건 현지 시각 10시 기준 흐림(WMO 3)에 24.9°C(이날 최저 22.2°C·최고 28.5°C)였고, 시간당 강수량 0.0mm, 최대 풍속 12.6km/h의 무더운 한여름 날씨였습니다.",
       "significance": "비무장지대(DMZ)와 군사분계선이 설정되어 현재까지 한반도 정전 체제의 기준이 되고 있습니다.",
       "sources": [
         {
@@ -266,7 +266,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "korean-war",
       "armistice",
@@ -281,7 +281,7 @@
     "verified_date": "2026-12-24",
     "time_of_day": "morning",
     "local_time_label": "오전 10:00 조인",
-    "whyThisDaySky": "장맛비가 내린 판문점의 7월 27일 오전, 정전협정이 서명되고 그날 밤 전선의 포성이 멈췄다."
+    "whyThisDaySky": "흐린 하늘 아래 판문점의 7월 27일 오전, 정전협정이 서명되고 그날 밤 전선의 포성이 멈췄다."
   },
   {
     "id": "kr-63-building-opening-1985",
@@ -306,24 +306,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 26.7,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 29.9,
       "temp_min_c": 23.5,
       "temp_max_c": 30.2,
-      "precip_mm": 2.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 11.3,
       "station_distance_km": 3.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5197&longitude=126.9403&start_date=1985-07-27&end_date=1985-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5197&longitude=126.9403&start_date=1985-07-27&end_date=1985-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1985년 7월 27일, 서울 여의도 63빌딩이 전면 개장했다. 지상 60층, 높이 249m로 개장 당시 동양 최고층 빌딩이었다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 여의도 63빌딩 격자는 이슬비(WMO 55)에 최저 23.5°C·최고 30.2°C(일평균 26.7°C)였고, 강수량 2.3mm, 최대 풍속 11.3km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 서울 여의도 63빌딩 격자는 낮 12~15시 평균 흐림(WMO 3), 29.9°C(이날 최저 23.5°C·최고 30.2°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 11.3km/h였습니다.",
       "significance": "개장 당시 동양 최고층 빌딩이자 서울의 새 스카이라인을 대표하는 랜드마크가 됐다.",
       "sources": [
         {
@@ -332,7 +332,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "63-building",
       "yeouido",
@@ -347,7 +347,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1985년 7월 27일, 2.3mm의 가랑비가 내리는 여의도 하늘에 249m의 63빌딩이 모습을 드러냈다.",
+    "whyThisDaySky": "1985년 7월 27일, 흐린 여의도 하늘에 249m의 63빌딩이 모습을 드러냈다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -374,24 +374,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 28.3,
+      "temp_c": 31.3,
       "temp_min_c": 25.4,
       "temp_max_c": 31.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 25.0,
       "station_distance_km": 2.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5570&longitude=126.9380&start_date=1999-07-27&end_date=1999-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5570&longitude=126.9380&start_date=1999-07-27&end_date=1999-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1999년 7월 27일, 서울 신촌 이화여대 앞에 스타벅스 한국 1호점 이대점이 문을 열었다. 테이크아웃 커피 문화가 한국에 본격적으로 퍼진 시작점이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 이화여대 앞 (신촌) 격자는 흐림(WMO 3)에 최저 25.4°C·최고 31.5°C(일평균 28.3°C)였고, 강수량 0.0mm, 최대 풍속 25.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 이화여대 앞 (신촌) 격자는 낮 12~15시 평균 구름 많음(WMO 3), 31.3°C(이날 최저 25.4°C·최고 31.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 25.0km/h였습니다.",
       "significance": "스타벅스 1호점은 한국 커피 문화와 테이크아웃 시장을 바꾼 출발점이었다.",
       "sources": [
         {
@@ -419,7 +419,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1999년 7월 27일, 후텁지근하게 흐린 서울의 하늘 아래 이화여대 앞에 스타벅스 한국 1호점 이대점이 문을 열었다.",
+    "whyThisDaySky": "1999년 7월 27일, 후텁지근하게 구름 많은 서울의 하늘 아래 이화여대 앞에 스타벅스 한국 1호점 이대점이 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -446,24 +446,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
-      "temp_c": 21.8,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 22.4,
       "temp_min_c": 20.3,
       "temp_max_c": 23.2,
-      "precip_mm": 93.3,
+      "precip_mm": 2.8,
       "wind_kmh_max": 25.0,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2006-07-27&end_date=2006-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2006-07-27&end_date=2006-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2006년 7월 27일, 봉준호 감독의 《괴물》이 개봉했다. 한강에 나타난 괴수와 가족의 이야기로 여름 극장가를 사로잡은 영화였다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 폭우(WMO 65)에 최저 20.3°C·최고 23.2°C(일평균 21.8°C)였고, 강수량 93.3mm, 최대 풍속 25.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 비(WMO 63), 22.4°C(이날 최저 20.3°C·최고 23.2°C)였고, 시간당 평균 강수량 2.8mm, 최대 풍속 25.0km/h였습니다.",
       "significance": "《괴물》은 봉준호 감독의 대표작이자 2006년 한국 영화 최고 흥행작이 됐다.",
       "sources": [
         {
@@ -472,7 +472,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "film",
       "bong-joon-ho",
@@ -487,7 +487,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2006년 7월 27일, 93.3mm 장대비가 쏟아지던 서울의 하늘 아래 봉준호 감독의 《괴물》이 개봉해 여름 극장가를 삼켰다.",
+    "whyThisDaySky": "2006년 7월 27일, 2.8mm의 비가 내리던 서울의 하늘 아래 봉준호 감독의 《괴물》이 개봉해 여름 극장가를 삼켰다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -514,24 +514,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 10.7,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 17.2,
       "temp_min_c": 4.6,
       "temp_max_c": 18.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.0,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.2041&longitude=28.0473&start_date=2018-07-27&end_date=2018-07-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.2041&longitude=28.0473&start_date=2018-07-27&end_date=2018-07-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2018년 7월 27일, 달이 지구 그림자에 완전히 들어간 시간이 1시간 43분에 이르는 개기월식이 일어났다. 21세기 최장 개기월식이었다.",
-      "weather_context": "ERA5 재분석에서 이날 남아프리카공화국 요하네스버그 격자는 흐림(WMO 3)에 최저 4.6°C·최고 18.0°C(일평균 10.7°C)였고, 강수량 0.0mm, 최대 풍속 15.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 남아프리카공화국 요하네스버그 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 17.2°C였고(이날 최저 4.6°C·최고 18.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 15.0km/h였습니다.",
       "significance": "2018년 개기월식은 ‘블러드 문’으로 21세기 최장 기록을 세웠다.",
       "sources": [
         {
@@ -555,7 +555,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2018년 7월 27일, 잔뜩 흐린 요하네스버그의 하늘 아래 1시간 43분 동안 달이 지구 그림자에 완전히 들어간 21세기 최장 개기월식이 일어났다.",
+    "whyThisDaySky": "2018년 7월 27일, 구름 조금 낀 요하네스버그의 하늘 아래 1시간 43분 동안 달이 지구 그림자에 완전히 들어간 21세기 최장 개기월식이 일어났다.",
     "time_of_day": null,
     "local_time_label": null
   }

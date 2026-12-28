@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
-      "wmo_code": 2,
+      "wmo_code": 1,
       "temp_c": 13.1,
       "temp_min_c": 12.7,
       "temp_max_c": 13.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 28.8,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2420&longitude=131.8680&start_date=1954-11-21&end_date=1954-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2420&longitude=131.8680&start_date=1954-11-21&end_date=1954-11-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1954년 11월 21일, 일본 해상보안청의 무장 순시선 3척과 항공기가 독도에 접근하며 상륙을 시도했다. 민간인 33명으로 이뤄진 독도의용수비대는 박격포 9발과 기관총, 소총으로 맞서 순시선 1척을 중파시키고 최소 16명의 사상자를 내며 퇴각시켰다. 이 전투는 '독도 대첩'으로 불리며 이후 일본의 독도 침범을 사실상 막아냈다.",
-      "weather_context": "ERA5 재분석에서 이날 경상북도 울릉군 독도 격자는 구름 조금(WMO 2)에 최저 12.7°C·최고 13.6°C(일평균 13.1°C)였고, 강수량 0.0mm, 최대 풍속 28.8km/h였습니다. 1954년 11월 21일, 독도 앞바다의 하늘 아래에서 의용수비대가 일본 순시선을 향해 포를 쐈다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 경상북도 울릉군 독도 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 13.1°C(이날 최저 12.7°C·최고 13.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 28.8km/h였습니다. 1954년 11월 21일, 독도 앞바다의 하늘 아래에서 의용수비대가 일본 순시선을 향해 포를 쐈다.",
       "significance": "독도의용수비대가 일본 해상보안청을 격퇴하고 독도 수호를 굳힌 날.",
       "sources": [
         {
@@ -94,21 +94,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 51,
-      "temp_c": 7.8,
+      "temp_c": 9.5,
       "temp_min_c": 6.2,
       "temp_max_c": 9.6,
-      "precip_mm": 1.9,
+      "precip_mm": 0.15,
       "wind_kmh_max": 19.7,
       "station_distance_km": 3.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.4500&longitude=30.5200&start_date=2013-11-21&end_date=2013-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.4500&longitude=30.5200&start_date=2013-11-21&end_date=2013-11-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2013년 11월 21일 밤, 빅토르 야누코비치 대통령이 EU 연합협정 서명을 갑자기 중단하자 키이우 독립광장(마이단)에 사람들이 모이기 시작했다. 시위는 겨울 내내 이어지며 수십만 명이 참여하는 '유로마이단' 운동으로 커졌고, 2014년 2월 정권 교체와 크림반도 사태, 우크라이나 동부 전쟁의기점이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 우크라이나 키이우 독립광장 격자는 이슬비(WMO 51)에 최저 6.2°C·최고 9.6°C(일평균 7.8°C)였고, 강수량 1.9mm, 최대 풍속 19.7km/h였습니다. 2013년 11월 21일 밤, 키이우 독립광장의 차가운 하늘 아래에서 시민들이 모여들기 시작했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 우크라이나 키이우 독립광장 격자는 낮 12~15시 평균 이슬비(WMO 51), 9.5°C(이날 최저 6.2°C·최고 9.6°C)였고, 시간당 평균 강수량 0.15mm, 최대 풍속 19.7km/h였습니다. 2013년 11월 21일 밤, 키이우 독립광장의 차가운 하늘 아래에서 시민들이 모여들기 시작했다.",
       "significance": "우크라이나의 2014년 정권 교체와 이후 전쟁의 출발점이 된 시민 운동.",
       "sources": [
         {
@@ -236,24 +236,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": -0.7,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 0.9,
       "temp_min_c": -2.8,
       "temp_max_c": 1.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 23.8,
       "station_distance_km": 3.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5480&longitude=126.5830&start_date=2000-11-21&end_date=2000-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5480&longitude=126.5830&start_date=2000-11-21&end_date=2000-11-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2000년 11월 21일, 인천 영종도와 육지를 잇는 영종대교가 개통했다. 길이 4,420m의 다리로, 인천국제공항 개항을 앞둔 공사의 핵심 구간이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 인천 영종대교 격자는 구름 조금(WMO 2)에 최저 -2.8°C·최고 1.4°C(일평균 -0.7°C)였고, 강수량 0.0mm, 최대 풍속 23.8km/h였습니다.",
+      "weather_context": "이날 대한민국 인천 영종대교 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 0.9°C(이날 최저 -2.8°C·최고 1.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 23.8km/h였습니다.",
       "significance": "영종대교는 인천국제공항으로 가는 첫 육상 연결로가 됐다.",
       "sources": [
         {
@@ -262,7 +262,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "clear-cold",
     "tags": [
       "bridge",
       "yeongjong-bridge",
@@ -277,7 +277,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2000년 11월 21일, 조각구름 떠다니던 인천의 하늘 아래 인천국제공항 개항을 앞두고 영종도와 육지를 잇는 4,420m 영종대교가 문을 열었다.",
+    "whyThisDaySky": "2000년 11월 21일, 맑은 인천의 하늘 아래 인천국제공항 개항을 앞두고 영종도와 육지를 잇는 4,420m 영종대교가 문을 열었다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -304,24 +304,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 2.0,
+      "temp_c": 6.5,
       "temp_min_c": -2.0,
       "temp_max_c": 7.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 25.0,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1976-11-21&end_date=1976-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1976-11-21&end_date=1976-11-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1976년 11월 21일, 뉴욕 시네마 II에서 실베스터 스탤론 주연의 《록키》가 개봉했다. 필라델피아 미술관 계단의 달리기로 상징되는 언더독 영화였다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 흐림(WMO 3)에 최저 -2.0°C·최고 7.1°C(일평균 2.0°C)였고, 강수량 0.0mm, 최대 풍속 25.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴욕 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 6.5°C(이날 최저 -2.0°C·최고 7.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 25.0km/h였습니다.",
       "significance": "《록키》는 스포츠 영화와 아메리칸 드림 서사의 대표작이 됐다.",
       "sources": [
         {
@@ -330,7 +330,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
       "film",
       "rocky",
@@ -345,7 +345,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1976년 11월 21일, 차갑게 흐린 미국의 하늘 아래 실베스터 스탤론의 《록키》가 뉴욕 시네마 II에서 개봉하며 언더독의 계단 달리기가 시작됐다.",
+    "whyThisDaySky": "1976년 11월 21일, 구름 많은 미국의 하늘 아래 실베스터 스탤론의 《록키》가 뉴욕 시네마 II에서 개봉하며 언더독의 계단 달리기가 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -372,24 +372,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 9.1,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 8.8,
       "temp_min_c": 5.3,
       "temp_max_c": 14.2,
-      "precip_mm": 1.4,
+      "precip_mm": 0.03,
       "wind_kmh_max": 24.2,
       "station_distance_km": 4.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=1990-11-21&end_date=1990-11-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=1990-11-21&end_date=1990-11-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1990년 11월 21일, 닌텐도가 슈퍼 패미컴을 일본에서 발매했다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 교토 격자는 이슬비(WMO 53)에 최저 5.3°C·최고 14.2°C(일평균 9.1°C)였고, 강수량 1.4mm, 최대 풍속 24.2km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 일본 교토 격자는 낮 12~15시 평균 흐림(WMO 3)에 8.8°C였고(이날 최저 5.3°C·최고 14.2°C), 시간당 평균 강수량 0.03mm, 최대 풍속 24.2km/h였습니다.",
       "significance": "슈퍼 패미컴은 1990년대 16비트 콘솔 경쟁의 중심에 선 기종이 됐다.",
       "sources": [
         {
@@ -398,7 +398,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "video-games",
       "super-famicom",
@@ -413,7 +413,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1990년 11월 21일, 가랑비가 내리던 교토의 하늘 아래 닌텐도가 슈퍼 패미컴을 일본에서 발매하며 16비트 콘솔 시대의 막을 올렸다.",
+    "whyThisDaySky": "1990년 11월 21일, 흐린 교토의 하늘 아래 닌텐도가 슈퍼 패미컴을 일본에서 발매하며 16비트 콘솔 시대의 막을 올렸다.",
     "time_of_day": null,
     "local_time_label": null
   }

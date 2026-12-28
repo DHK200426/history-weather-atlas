@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 55,
-      "temp_c": 9.9,
+      "wmo_code": 53,
+      "temp_c": 12.1,
       "temp_min_c": 7.8,
       "temp_max_c": 12.7,
-      "precip_mm": 12.9,
+      "precip_mm": 0.9,
       "wind_kmh_max": 8.1,
       "station_distance_km": 2.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 14시(분 28) 기준(격자 중심 거리 2.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.0210&longitude=103.3670&start_date=2008-05-12&end_date=2008-05-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.0210&longitude=103.3670&start_date=2008-05-12&end_date=2008-05-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2008년 5월 12일 오후 2시 28분, 쓰촨성 원촨현 일대에서 규모 8.0의 지진이 일어났다. 진원 깊이 19km의 얕은 지진으로 산사태 20만 곳과 지진 댐 호수 800여 곳이 생겼고, 8만 명 가까운 사람이 숨지거나 실종됐다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 쓰촨성 원촨현 격자는 이슬비(WMO 55)에 최저 7.8°C·최고 12.7°C(일평균 9.9°C)였고, 강수량 12.9mm, 최대 풍속 8.1km/h였습니다. 2008년 5월 12일 오후, 쓰촨 산간의 하늘 아래 땅이 240km 넘게 갈라지며 산이 무너져 내렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 중국 쓰촨성 원촨현 격자는 사건 현지 시각 14시 28분 기준 이슬비(WMO 53)에 12.1°C(이날 최저 7.8°C·최고 12.7°C)였고, 시간당 강수량 0.9mm, 최대 풍속 8.1km/h였습니다. 2008년 5월 12일 오후, 쓰촨 산간의 하늘 아래 땅이 240km 넘게 갈라지며 산이 무너져 내렸다.",
       "significance": "베이징 올림픽을 앞두고 중국을 덮친 대재해로, 건축 안전 기준과 재난 대응 체계를 바꿨다.",
       "sources": [
         {
@@ -99,8 +99,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -11.1,
       "temp_min_c": -11.6,
@@ -116,7 +116,7 @@
     },
     "editorial": {
       "summary": "1926년 5월 11일부터 14일까지, 이탈리아의 움베르토 노빌레가 설계하고 로알 아문센이 이끈 비행선 노르웨이호가 스발바르에서 알래스카로 향하는 극지 횡단 비행에 나섰다. 5월 12일 비행선은 북극점 상공을 통과했고, 이는 사람이 북극점에 닿은 것으로 확인된 첫 기록이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 북극점 상공 격자는 최저 -11.6°C·최고 -10.6°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1926년 5월 12일, 비행선 노르웨이호가 북극의 끝없는 얼음 위 하늘을 지나갔다.",
+      "weather_context": "20CRv3 재분석에서 이날 북극점 상공 격자는 최저 -11.6°C·최고 -10.6°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1926년 5월 12일, 비행선 노르웨이호가 북극의 끝없는 얼음 위 하늘을 지나갔다.",
       "significance": "북극점 상공 비행이 실제로 확인된 첫 사례로, 극지 탐사와 항공의 새 장을 열었다.",
       "sources": [
         {
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 11.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 16.0,
       "temp_min_c": 6.0,
       "temp_max_c": 16.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 20.4,
       "station_distance_km": 1.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4730&longitude=13.4040&start_date=1949-05-12&end_date=1949-05-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4730&longitude=13.4040&start_date=1949-05-12&end_date=1949-05-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1949년 5월 12일, 소련이 11개월 가까이 이어온 베를린 봉쇄를 풀었다. 1948년 6월 육로가 막힌 서베를린에는 연합국의 공수 작전이 이어져 20만 회가 넘는 비행으로 식량과 연료가 실려 왔다. 봉쇄 해제일인 5월 12일, 베를린의 거리에는 서베를린 주민들이 환호하며 모였다.",
-      "weather_context": "ERA5 재분석에서 이날 독일 베를린 템펠호프 공항 격자는 흐림(WMO 3)에 최저 6.0°C·최고 16.4°C(일평균 11.5°C)였고, 강수량 0.0mm, 최대 풍속 20.4km/h였습니다. 1949년 5월 12일, 11개월간 베를린의 하늘을 오간 수송기들의 길이 마침내 열렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 독일 베를린 템펠호프 공항 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 16.0°C(이날 최저 6.0°C·최고 16.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 20.4km/h였습니다. 1949년 5월 12일, 11개월간 베를린의 하늘을 오간 수송기들의 길이 마침내 열렸다.",
       "significance": "냉전 초기 서방의 결속을 보여 준 사건으로, 베를린이 분단 유럽의 상징이 됐다.",
       "sources": [
         {
@@ -251,24 +251,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 11.7,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.1,
       "temp_min_c": 6.5,
       "temp_max_c": 16.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.6,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1956-05-12&end_date=1956-05-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1956-05-12&end_date=1956-05-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1956년 5월 12일, 한미 합작으로 세워진 대한민국 첫 텔레비전 방송국 HLKZ-TV가 개국했다. 이날 첫 TV 광고도 전파를 탔다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 6.5°C·최고 16.3°C(일평균 11.7°C)였고, 강수량 0.0mm, 최대 풍속 21.6km/h였습니다.",
+      "weather_context": "이날 대한민국 서울 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 16.1°C(이날 최저 6.5°C·최고 16.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 21.6km/h였습니다.",
       "significance": "HLKZ-TV 개국은 한국 텔레비전 방송의 출발점이었다.",
       "sources": [
         {
@@ -277,7 +277,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "television",
       "hlkz",
@@ -292,7 +292,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1956년 5월 12일, 구름 잔뜩 낀 서울의 하늘 아래 한미 합작으로 세워진 대한민국 첫 TV 방송국 HLKZ-TV가 개국했다.",
+    "whyThisDaySky": "1956년 5월 12일, 맑은 서울의 하늘 아래 한미 합작으로 세워진 대한민국 첫 TV 방송국 HLKZ-TV가 개국했다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -319,24 +319,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 14.0,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 16.1,
       "temp_min_c": 12.4,
       "temp_max_c": 16.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 23.2,
       "station_distance_km": 3.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.7500&longitude=127.7450&start_date=2012-05-12&end_date=2012-05-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.7500&longitude=127.7450&start_date=2012-05-12&end_date=2012-05-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2012년 5월 12일, 전라남도 여수에서 2012년 세계박람회(여수 엑스포)가 개막했다. 바다를 주제로 한 인정박람회였다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 여수세계박람회장 격자는 흐림(WMO 3)에 최저 12.4°C·최고 16.4°C(일평균 14.0°C)였고, 강수량 0.0mm, 최대 풍속 23.2km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 여수세계박람회장 격자는 낮 12~15시 평균 구름 조금(WMO 0)에 16.1°C였고(이날 최저 12.4°C·최고 16.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 23.2km/h였습니다.",
       "significance": "여수 엑스포는 한국이 두 번째로 개최한 세계박람회로 바다의 가치를 알렸다.",
       "sources": [
         {
@@ -360,7 +360,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2012년 5월 12일, 흐린 전라남도의 하늘 아래 전라남도 여수에서 ‘살아 있는 바다, 숨 쉬는 연안’을 주제로 2012년 세계박람회가 개막했다.",
+    "whyThisDaySky": "2012년 5월 12일, 구름 조금 낀 전라남도의 하늘 아래 전라남도 여수에서 ‘살아 있는 바다, 숨 쉬는 연안’을 주제로 2012년 세계박람회가 개막했다.",
     "time_of_day": null,
     "local_time_label": null
   }

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 6.7,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 10.1,
       "temp_min_c": 2.1,
       "temp_max_c": 10.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.3,
       "station_distance_km": 9.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 9.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 16시(분 00) 기준(격자 중심 거리 9.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5500&longitude=127.4300&start_date=2013-01-30&end_date=2013-01-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5500&longitude=127.4300&start_date=2013-01-30&end_date=2013-01-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2013년 1월 30일 오후 4시, 나로호(KSLV-I)가 전남 고흥 나로우주센터에서 발사돼 과학기술위성 2호를 궤도에 올렸다. 두 차례 실패 끝의 성공으로, 한국은 자국 발사체로 위성을 궤도에 올린 11번째 국가가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 전라남도 고흥 나로우주센터 격자는 흐림(WMO 3)에 최저 2.1°C·최고 10.2°C(일평균 6.7°C)였고, 강수량 0.0mm, 최대 풍속 11.3km/h였습니다. 전남 고흥 나로우주센터의 겨울 하늘을 나로호가 가르며 한국의 첫 위성을 궤도로 올려보냈다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 전라남도 고흥 나로우주센터 격자는 사건 현지 시각 16시 기준 구름 많음(WMO 2)에 10.1°C였고(이날 최저 2.1°C·최고 10.2°C), 시간당 강수량 0.0mm, 최대 풍속 11.3km/h였습니다. 전남 고흥 나로우주센터의 겨울 하늘을 나로호가 가르며 한국의 첫 위성을 궤도로 올려보냈다.",
       "significance": "한국 최초로 자국 발사체를 이용해 위성을 궤도에 올린 성공으로, 한국 우주 개발의 이정표가 됐다.",
       "sources": [
         {
@@ -92,21 +92,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 5.6,
+      "temp_c": 7.8,
       "temp_min_c": 2.1,
       "temp_max_c": 8.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 26.6,
       "station_distance_km": 2.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5140&longitude=-0.1400&start_date=1969-01-30&end_date=1969-01-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5140&longitude=-0.1400&start_date=1969-01-30&end_date=1969-01-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1969년 1월 30일 점심, 비틀즈가 런던 세빌로의 애플레코드 사옥 옥상에서 깜짝 공연을 열었다. 42분간 다섯 곡을 연주한 이 공연은 비틀즈의 마지막 공개 라이브로, 경찰의 중단 요청으로 끝났다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 세빌로 애플레코드 사옥 옥상 격자는 흐림(WMO 3)에 최저 2.1°C·최고 8.6°C(일평균 5.6°C)였고, 강수량 0.0mm, 최대 풍속 26.6km/h였습니다. 런던 사옥 옥상에 올라선 비틀즈가 겨울 하늘 아래에서 마지막 라이브를 연주했고, 거리에는 사람들이 몰려들었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 영국 런던 세빌로 애플레코드 사옥 옥상 격자는 낮 12~15시 평균 흐림(WMO 3), 7.8°C(이날 최저 2.1°C·최고 8.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 26.6km/h였습니다. 런던 사옥 옥상에 올라선 비틀즈가 겨울 하늘 아래에서 마지막 라이브를 연주했고, 거리에는 사람들이 몰려들었다.",
       "significance": "비틀즈의 마지막 공개 공연으로, 대중음악사에 남은 상징적 장면이 됐다.",
       "sources": [
         {
@@ -157,7 +157,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "snow",
-      "label": "눈 덮인 산",
+      "label": "눈",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -221,8 +221,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": -4.9,
       "temp_min_c": -9.3,
@@ -237,8 +237,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=52.5200&longitude=13.4050&time_start=1933-01-30T00:00:00Z&time_end=1933-01-30T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1933년 1월 30일, 독일 베를린에서 '히틀러 수상 취임'의 장면이 펼쳐졌습니다. 합법적 절차로 나치가 집권하며 독일이 독재 국가로 나아갔다.",
-      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자는 최저 -9.3°C·최고 -0.4°C, 강수량 0.7mm의 쌀쌀하고 흐린 날씨로 재분석됩니다.",
+      "summary": "1933년 1월 30일, 독일 베를린에서 '히틀러 수상 취임'의 장면이 그날의 하늘 아래 남았습니다. 합법적 절차로 나치가 집권하며 독일이 독재 국가로 나아갔다.",
+      "weather_context": "20CRv3 재분석에서 이날 독일 베를린 격자는 최저 -9.3°C·최고 -0.4°C, 강수량 0.7mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다.",
       "significance": "합법적 절차로 나치가 집권하며 독일이 독재 국가로 나아갔다.",
       "sources": [
         {
@@ -262,6 +262,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1933년 1월 30일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -9.3°C·최고 -0.4°C의 쌀쌀하고 흐린 날씨였다. 그 하늘 아래 '히틀러 수상 취임'의 장면이 남았다."
+    "whyThisDaySky": "1933년 1월 30일, 독일 베를린의 하늘은 20CRv3 재분석 최저 -9.3°C·최고 -0.4°C의 기온이었고, 하늘 상태는 기록이 없었다. 그날 '히틀러 수상 취임'의 순간도 그 하늘 아래 있었다."
   }
 ]

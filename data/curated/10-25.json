@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.7,
       "temp_min_c": 9.2,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1900년 10월 5일 제정되고 10월 25일 반포된 대한제국 칙령 제41호는 울릉도를 울도로 개칭하고 도감을 군수로 바꾸며 울도군의 관할 범위에 독도(석도)를 명시했다. 이는 근대적 법령으로 울릉도와 독도의 관할을 다시 확인한 문서로 평가된다. 1905년 일본의 독도 편입보다 5년 앞선 기록이다.",
-      "weather_context": "20CRv3 재분석에서 이날 대한제국 한성부 격자는 최저 9.2°C·최고 16.2°C, 강수량 0.1mm의 비 없음 날씨로 재분석됩니다. 1900년 10월 25일, 대한제국의 칙령 제41호가 울도군의 하늘과 바다에 속한 섬을 문서로 못 박았다.",
+      "weather_context": "20CRv3 재분석에서 이날 대한제국 한성부 격자는 최저 9.2°C·최고 16.2°C, 강수량 0.1mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1900년 10월 25일, 대한제국의 칙령 제41호가 울도군의 하늘과 바다에 속한 섬을 문서로 못 박았다.",
       "significance": "근대 국제법 체계에서 독도 영유권을 명시한 대한제국의 대표적 칙령이다.",
       "sources": [
         {
@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 16.6,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 17.9,
       "temp_min_c": 15.3,
       "temp_max_c": 18.7,
-      "precip_mm": 4.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 19.9,
       "station_distance_km": 4.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1971-10-25&end_date=1971-10-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1971-10-25&end_date=1971-10-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1971년 10월 25일, 미국 뉴욕 유엔 본부에서 '중국의 유엔 복귀'의 장면이 펼쳐졌습니다. 유엔이 베이징 정부를 중국의 유일한 합법 정부로 승인했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 유엔 본부 격자는 비(WMO 61)에 최저 15.3°C·최고 18.7°C(일평균 16.6°C)였고, 강수량 4.3mm, 최대 풍속 19.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴욕 유엔 본부 격자는 낮 12~15시 평균 흐림(WMO 3)에 17.9°C(이날 최저 15.3°C·최고 18.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 19.9km/h였습니다.",
       "significance": "유엔이 베이징 정부를 중국의 유일한 합법 정부로 승인했다.",
       "sources": [
         {
@@ -124,7 +124,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "rain",
@@ -140,7 +140,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1971년 10월 25일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 15.3°C·최고 18.7°C의 비 날씨였다. 그 하늘 아래 '중국의 유엔 복귀'의 장면이 남았다."
+    "whyThisDaySky": "1971년 10월 25일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 15.3°C·최고 18.7°C의 흐림 날씨였다. 그 하늘 아래 '중국의 유엔 복귀'의 순간이 기록됐다."
   },
   {
     "id": "kr-lotteria-sogong-1979",
@@ -165,24 +165,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 14.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 18.5,
       "temp_min_c": 12.5,
       "temp_max_c": 19.0,
-      "precip_mm": 0.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 10.2,
       "station_distance_km": 2.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5650&longitude=126.9820&start_date=1979-10-25&end_date=1979-10-25&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5650&longitude=126.9820&start_date=1979-10-25&end_date=1979-10-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1979년 10월 25일, 롯데백화점 본점 지하 1층에 롯데리아 소공점이 문을 열었다. 첫날 매출 17만 8,080원을 기록한 한국 첫 패스트푸드 프랜차이즈였다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 소공동 격자는 이슬비(WMO 51)에 최저 12.5°C·최고 19.0°C(일평균 14.9°C)였고, 강수량 0.3mm, 최대 풍속 10.2km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 소공동 격자는 낮 12~15시 평균 맑음(WMO 0)에 18.5°C였고(이날 최저 12.5°C·최고 19.0°C), 시간당 평균 강수량 0.0mm, 최대 풍속 10.2km/h였습니다.",
       "significance": "롯데리아 1호점은 한국 패스트푸드 외식 산업의 출발점이었다.",
       "sources": [
         {
@@ -195,7 +195,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "fast-food",
       "lotteria",
@@ -210,7 +210,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1979년 10월 25일, 가랑비가 내리던 서울 소공동의 하늘 아래 롯데백화점 본점 지하 1층에 문을 연 롯데리아 소공점이 한국 첫 패스트푸드 프랜차이즈가 됐다.",
+    "whyThisDaySky": "1979년 10월 25일, 맑은 서울 소공동의 하늘 아래 롯데백화점 본점 지하 1층에 문을 연 롯데리아 소공점이 한국 첫 패스트푸드 프랜차이즈가 됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

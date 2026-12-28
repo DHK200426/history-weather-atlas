@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
-      "temp_c": 25.7,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.4,
       "temp_min_c": 25.0,
       "temp_max_c": 26.7,
-      "precip_mm": 101.5,
+      "precip_mm": 2.12,
       "wind_kmh_max": 54.3,
       "station_distance_km": 5.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.3km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2400&longitude=125.0000&start_date=2013-11-08&end_date=2013-11-08&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2400&longitude=125.0000&start_date=2013-11-08&end_date=2013-11-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2013년 11월 8일, 관측 사상 최강급 태풍 중 하나인 하이옌(필리핀명 욜란다)이 필리핀 중부 비사야스를 덮쳤다. 상륙 당시 최대 풍속이 시속 300km를 넘었고, 5~7m의 폭풍 해일이 해안 마을을 휩쓸었다. 필리핀에서만 6,300명 이상이 목숨을 잃었고 타클로반 등이 초토화됐다.",
-      "weather_context": "ERA5 재분석에서 이날 필리핀 레이테섬 기우안~타클로반 격자는 폭우(WMO 65)에 최저 25.0°C·최고 26.7°C(일평균 25.7°C)였고, 강수량 101.5mm, 최대 풍속 54.3km/h였습니다. 2013년 11월 8일, 슈퍼태풍 하이옌이 필리핀 중부의 하늘을 덮으며 해일과 폭풍을 몰고 왔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 필리핀 레이테섬 기우안~타클로반 격자는 낮 12~15시 평균 비(WMO 63)에 26.4°C(이날 최저 25.0°C·최고 26.7°C)였고, 시간당 평균 강수량 2.12mm, 최대 풍속 54.3km/h였습니다. 2013년 11월 8일, 슈퍼태풍 하이옌이 필리핀 중부의 하늘을 덮으며 해일과 폭풍을 몰고 왔다.",
       "significance": "관측 사상 가장 강력한 상륙 태풍 중 하나로, 해안 도시의 재난 대비를 바꾼 재해.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "philippines",
       "2013",
@@ -139,6 +139,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1895년 11월 8일, 독일 뷔르츠부르크의 하늘은 20CRv3 재분석 최저 9.9°C·최고 14.4°C의 비 내리는 날씨였다. 그 하늘 아래 '뢴트겐 X선 발견'의 장면이 남았다."
+    "whyThisDaySky": "20CRv3 재분석에서 1895년 11월 8일 독일 뷔르츠부르크의 하늘은 비였고, 최저 9.9°C·최고 14.4°C였다. 그 하늘 아래 '뢴트겐 X선 발견'의 장면이 남았다."
   }
 ]

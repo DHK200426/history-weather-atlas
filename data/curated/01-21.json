@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": -8.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": -7.8,
       "temp_min_c": -12.0,
       "temp_max_c": -4.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.2,
       "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 21시(분 30) 기준(격자 중심 거리 2.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5920&longitude=126.9800&start_date=1968-01-21&end_date=1968-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5920&longitude=126.9800&start_date=1968-01-21&end_date=1968-01-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1968년 1월 21일 밤 9시 30분경, 북한 124부대 무장공비 31명이 청와대 앞 500m까지 침투해 경찰 검문에 불응하고 총격전을 벌였다. 이들은 나흘 전 얼어붙은 임진강을 건너 서울에 들어왔고, 군경은 조명탄을 쏘아 밤하늘을 대낮같이 밝히며 추적했다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 청운동 세검정·청와대 인근 격자는 흐림(WMO 3)에 최저 -12.0°C·최고 -4.0°C(일평균 -8.2°C)였고, 강수량 0.0mm, 최대 풍속 18.2km/h였습니다. 그날은 대한(大寒). 영하의 서울 밤하늘에 조명탄이 터지며 도망치는 공비들이 대낮처럼 드러났다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서울 청운동 세검정·청와대 인근 격자는 사건 현지 시각 21시 30분 기준 구름 조금(WMO 1)에 -7.8°C(이날 최저 -12.0°C·최고 -4.0°C)였고, 시간당 강수량 0.0mm, 최대 풍속 18.2km/h였습니다. 그날은 대한(大寒). 영하의 서울 밤하늘에 조명탄이 터지며 도망치는 공비들이 대낮처럼 드러났다.",
       "significance": "청와대 습격 미수 사건으로, 이후 향토예비군 창설과 주민등록증 제도 시행의 계기가 됐다.",
       "sources": [
         {
@@ -104,24 +104,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 6.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 8.2,
       "temp_min_c": 3.9,
       "temp_max_c": 8.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 34.2,
       "station_distance_km": 3.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=-0.4500&start_date=1976-01-21&end_date=1976-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4700&longitude=-0.4500&start_date=1976-01-21&end_date=1976-01-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1976년 1월 21일, 콩코드가 처음으로 상업 운항에 나서 영국항공은 런던–바레인, 에어프랑스는 파리–리우데자네이루 노선을 열었다. 마하 2의 초음속 여객기 시대가 열렸지만 운항 비용과 소음 문제로 2003년 운항을 끝냈다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 히스로 공항 격자는 흐림(WMO 3)에 최저 3.9°C·최고 8.4°C(일평균 6.2°C)였고, 강수량 0.0mm, 최대 풍속 34.2km/h였습니다. 런던 히스로의 겨울 하늘을 콩코드가 가르며 첫 상업 비행을 시작했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 영국 런던 히스로 공항 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 8.2°C였고(이날 최저 3.9°C·최고 8.4°C), 시간당 평균 강수량 0.0mm, 최대 풍속 34.2km/h였습니다. 런던 히스로의 겨울 하늘을 콩코드가 가르며 첫 상업 비행을 시작했다.",
       "significance": "마하 2 초음속 여객 운송의 시작으로, 항공사와 기술사의 상징이 된 기종.",
       "sources": [
         {
@@ -183,21 +183,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": -1.6,
+      "temp_c": 4.6,
       "temp_min_c": -6.0,
       "temp_max_c": 5.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.0,
       "station_distance_km": 3.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5610&longitude=126.9930&start_date=1967-01-21&end_date=1967-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5610&longitude=126.9930&start_date=1967-01-21&end_date=1967-01-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1967년 1월 21일, 신동헌 감독의 장편 애니메이션 홍길동이 서울 세기극장과 대한극장에서 개봉했다. 한국 최초의 장편 극장용 애니메이션이었다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 대한극장 (충무로) 격자는 맑음(WMO 0)에 최저 -6.0°C·최고 5.4°C(일평균 -1.6°C)였고, 강수량 0.0mm, 최대 풍속 9.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서울 대한극장 (충무로) 격자는 낮 12~15시 평균 맑음(WMO 0)에 4.6°C(이날 최저 -6.0°C·최고 5.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 9.0km/h였습니다.",
       "significance": "한국 장편 애니메이션의 출발점으로, 한국 애니메이션 산업의 원형이 됐다.",
       "sources": [
         {
@@ -206,7 +206,7 @@
         }
       ]
     },
-    "card_tone": "clear-cold",
+    "card_tone": "clear-mild",
     "tags": [
       "hong-gildong",
       "animation",
@@ -251,21 +251,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 0.1,
+      "temp_c": 4.8,
       "temp_min_c": -4.3,
       "temp_max_c": 5.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.7,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1995-01-21&end_date=1995-01-21&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1995-01-21&end_date=1995-01-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1995년 1월 21일, 김건모 3집 《Kim Gun Mo 3》에 실린 《잘못된 만남》이 발매됐다. 1995년을 대표하는 최고 히트곡이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 -4.3°C·최고 5.1°C(일평균 0.1°C)였고, 강수량 0.0mm, 최대 풍속 8.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 흐림(WMO 3)에 4.8°C(이날 최저 -4.3°C·최고 5.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 8.7km/h였습니다.",
       "significance": "《잘못된 만남》은 1990년대 한국 대중음악을 상징하는 메가히트곡이 됐다.",
       "sources": [
         {
@@ -274,7 +274,7 @@
         }
       ]
     },
-    "card_tone": "cloud-cold",
+    "card_tone": "cloud-mild",
     "tags": [
       "music",
       "kim-gun-mo",

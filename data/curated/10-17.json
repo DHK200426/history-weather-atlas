@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "요크타운의 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -90,21 +90,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 16.2,
+      "temp_c": 20.4,
       "temp_min_c": 11.9,
       "temp_max_c": 22.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.2,
       "station_distance_km": 5.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 17시(분 04) 기준(격자 중심 거리 5.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.0400&longitude=-121.8800&start_date=1989-10-17&end_date=1989-10-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.0400&longitude=-121.8800&start_date=1989-10-17&end_date=1989-10-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 10월 17일 오후 5시 4분, 산안드레아스 단층의 로마프리에타 구간이 규모 6.9로 흔들렸다. 샌프란시스코만 지역의 고속도로와 건물이 무너져 63명이 숨졌다. 마침 같은 시각 열리고 있던 미국 메이저리그 월드시리즈 3차전이 중단되며, 경기장의 관중들이 대피하는 장면이 생중계됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 산타크루즈 산맥 격자는 맑음(WMO 0)에 최저 11.9°C·최고 22.7°C(일평균 16.2°C)였고, 강수량 0.0mm, 최대 풍속 13.2km/h였습니다. 1989년 10월 17일, 샌프란시스코의 월드시리즈가 열린 오후에 땅이 흔들렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 캘리포니아주 산타크루즈 산맥 격자는 사건 현지 시각 17시 04분 기준 맑음(WMO 0)에 20.4°C였고(이날 최저 11.9°C·최고 22.7°C), 시간당 강수량 0.0mm, 최대 풍속 13.2km/h였습니다. 1989년 10월 17일, 샌프란시스코의 월드시리즈가 열린 오후에 땅이 흔들렸다.",
       "significance": "1989년 샌프란시스코 지진으로, 대규모 스포츠 경기와 재난이 겹친 사례로 기록됐다.",
       "sources": [
         {
@@ -165,24 +165,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 12.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.9,
       "temp_min_c": 7.6,
       "temp_max_c": 18.5,
-      "precip_mm": 0.2,
+      "precip_mm": 0.05,
       "wind_kmh_max": 9.4,
       "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5866&longitude=126.9747&start_date=1972-10-17&end_date=1972-10-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5866&longitude=126.9747&start_date=1972-10-17&end_date=1972-10-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1972년 10월 17일, 대한민국 서울 청와대에서 '10월 유신 선포'의 장면이 펼쳐졌습니다. 박정희 대통령이 비상조치를 발표하며 유신 체제가 시작됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 청와대 격자는 이슬비(WMO 51)에 최저 7.6°C·최고 18.5°C(일평균 12.8°C)였고, 강수량 0.2mm, 최대 풍속 9.4km/h였습니다.",
+      "summary": "1972년 10월 17일, 대한민국 서울 청와대에서 '10월 유신 선포'의 한 장면이 펼쳐졌습니다. 박정희 대통령이 비상조치를 발표하며 유신 체제가 시작됐다.",
+      "weather_context": "이날 대한민국 서울 청와대 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 16.9°C(이날 최저 7.6°C·최고 18.5°C), 시간당 평균 강수량 0.05mm, 최대 풍속 9.4km/h였습니다.",
       "significance": "박정희 대통령이 비상조치를 발표하며 유신 체제가 시작됐다.",
       "sources": [
         {
@@ -191,7 +191,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "kr",
       "drizzle",
@@ -206,7 +206,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1972년 10월 17일, 대한민국 서울 청와대의 하늘은 ERA5 재분석 최저 7.6°C·최고 18.5°C의 이슬비 날씨였다. 그 하늘 아래 '10월 유신 선포'의 장면이 남았다."
+    "whyThisDaySky": "1972년 10월 17일, 대한민국 서울 청와대의 하늘은 맑음 날씨였고, ERA5 재분석 최저 7.6°C·최고 18.5°C였다. 그날 '10월 유신 선포'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "world-first-oil-crisis-1973",
@@ -234,21 +234,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 29.1,
+      "temp_c": 35.6,
       "temp_min_c": 22.4,
       "temp_max_c": 35.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.7,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.3759&longitude=47.9774&start_date=1973-10-17&end_date=1973-10-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.3759&longitude=47.9774&start_date=1973-10-17&end_date=1973-10-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1973년 10월 17일, 쿠웨이트 쿠웨이트시티에서 '제1차 석유파동'의 장면이 펼쳐졌습니다. 아랍 산유국이 석유 금수를 선언해 세계 경제가 스태그플레이션에 빠졌다.",
-      "weather_context": "ERA5 재분석에서 이날 쿠웨이트 쿠웨이트시티 격자는 맑음(WMO 0)에 최저 22.4°C·최고 35.9°C(일평균 29.1°C)였고, 강수량 0.0mm, 최대 풍속 18.7km/h였습니다.",
+      "summary": "1973년 10월 17일, 쿠웨이트 쿠웨이트시티에서 '제1차 석유파동'의 순간이 기록됐습니다. 아랍 산유국이 석유 금수를 선언해 세계 경제가 스태그플레이션에 빠졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 쿠웨이트 쿠웨이트시티 격자는 낮 12~15시 평균 맑음(WMO 0)에 35.6°C였고(이날 최저 22.4°C·최고 35.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 18.7km/h였습니다.",
       "significance": "아랍 산유국이 석유 금수를 선언해 세계 경제가 스태그플레이션에 빠졌다.",
       "sources": [
         {
@@ -273,7 +273,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1973년 10월 17일, 쿠웨이트 쿠웨이트시티의 하늘은 ERA5 재분석 최저 22.4°C·최고 35.9°C의 맑음 날씨였다. 그 하늘 아래 '제1차 석유파동'의 장면이 남았다."
+    "whyThisDaySky": "1973년 10월 17일, 쿠웨이트 쿠웨이트시티의 하늘은 맑음 날씨였고, ERA5 재분석 최저 22.4°C·최고 35.9°C였다. 그 하늘 아래 '제1차 석유파동'의 장면이 남았다."
   },
   {
     "id": "kr-dream-forest-opening-2009",
@@ -298,24 +298,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 63,
-      "temp_c": 13.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 16.4,
       "temp_min_c": 10.5,
       "temp_max_c": 16.8,
-      "precip_mm": 16.5,
+      "precip_mm": 0.0,
       "wind_kmh_max": 25.7,
       "station_distance_km": 3.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6210&longitude=127.0410&start_date=2009-10-17&end_date=2009-10-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.6210&longitude=127.0410&start_date=2009-10-17&end_date=2009-10-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2009년 10월 17일, 서울 강북구의 드림랜드 자리에 북서울꿈의숲이 개장했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 북서울꿈의숲 격자는 비(WMO 63)에 최저 10.5°C·최고 16.8°C(일평균 13.5°C)였고, 강수량 16.5mm, 최대 풍속 25.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 북서울꿈의숲 격자는 낮 12~15시 평균 구름 조금(WMO 1), 16.4°C(이날 최저 10.5°C·최고 16.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 25.7km/h였습니다.",
       "significance": "북서울꿈의숲은 강북 지역의 대표 공원으로 자리 잡았다.",
       "sources": [
         {
@@ -324,7 +324,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "park",
       "dream-forest",
@@ -339,7 +339,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2009년 10월 17일, 16.5mm 비가 내리던 서울의 하늘 아래 드림랜드 자리에 문을 연 대형 공원 북서울꿈의숲이 강북의 새 숨구멍이 됐다.",
+    "whyThisDaySky": "2009년 10월 17일, 구름 조금 낀 서울의 하늘 아래 드림랜드 자리에 문을 연 대형 공원 북서울꿈의숲이 강북의 새 숨구멍이 됐다.",
     "time_of_day": null,
     "local_time_label": null
   }

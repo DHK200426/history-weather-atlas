@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 4.0,
       "temp_min_c": -2.4,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1920년 10월 21일부터 26일까지, 김좌진의 북로군정서군, 홍범도의 대한독립군, 신민단 독립군 등 만주 독립군 연합부대가 길림성 화룡현 청산리 일대에서 일본군과 싸웠다. 21일 백운평의 첫 전투를 시작으로 천수평과 완루구의 골짜기에서 열흘 가까이 이어진 전투에서 독립군은 큰 승리를 거뒀다.",
-      "weather_context": "20CRv3 재분석에서 이날 중화민국 길림성 화룡현 청산리 격자는 최저 -2.4°C·최고 10.4°C, 강수량 0.0mm의 쌀쌀함 날씨로 재분석됩니다. 1920년 10월 21일, 청산리 골짜기의 하늘 아래에서 독립군이 일본군을 향해 첫 총을 쏘았다.",
+      "weather_context": "20CRv3 재분석에서 이날 중화민국 길림성 화룡현 청산리 격자는 최저 -2.4°C·최고 10.4°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1920년 10월 21일, 청산리 골짜기의 하늘 아래에서 독립군이 일본군을 향해 첫 총을 쏘았다.",
       "significance": "1920년 만주 지역 한국 독립군의 최대 승리로, 무장 독립운동의 대표적 전과다.",
       "sources": [
         {
@@ -100,7 +100,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "wind",
-      "label": "해전 뒤의 폭풍",
+      "label": "강풍",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -165,7 +165,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "fog",
-      "label": "짙은 안개",
+      "label": "안개",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,

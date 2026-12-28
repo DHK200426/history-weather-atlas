@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": -2.7,
+      "temp_c": -1.1,
       "temp_min_c": -3.8,
       "temp_max_c": -1.0,
       "precip_mm": 0.0,
       "wind_kmh_max": 5.2,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0755&longitude=14.4378&start_date=1989-12-29&end_date=1989-12-29&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.0755&longitude=14.4378&start_date=1989-12-29&end_date=1989-12-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 12월 29일, 프라하의 연방의회가 극작가이자 인권운동가인 바츨라프 하벨을 체코슬로바키아의 대통령으로 만장일치로 선출했다. '벨벳 혁명'이 공산 정권을 물러나게 한 지 한 달여 만이었다. 하벨은 1990년 6월 자유선거 뒤 다시 대통령에 취임했고, 이는 1993년 체코와 슬로바키아의 평화적 분리로 이어졌다.",
-      "weather_context": "ERA5 재분석에서 이날 프라하 격자는 흐림(WMO 3), 최저 −3.8°C·최고 −1.0°C(평균 −2.7°C), 강수량 0.0mm, 최대 풍속 5.2km/h로 나타났습니다. 영하의 흐린 겨울 날, 프라하의 연방의회에서 투표가 이뤄졌습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 프라하 격자는 낮 12~15시 평균 구름 많음(WMO 3), -1.1°C(이날 최저 -3.8°C·최고 -1.0°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 5.2km/h였습니다. 영하의 구름 많은 겨울 날, 프라하의 연방의회에서 투표가 이뤄졌습니다.",
       "significance": "동유럽에서 평화적 민주화(벨벳 혁명)를 이끈 대표적 사례로, 공산 독재 붕괴의 상징이 됐다.",
       "sources": [
         {
@@ -62,7 +62,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-27",
-    "whyThisDaySky": "1989년 12월 29일, 영하의 흐린 프라하 하늘 아래에서 극작가 출신 하벨이 체코슬로바키아의 첫 민주 대통령으로 당선됐다."
+    "whyThisDaySky": "1989년 12월 29일, 영하의 구름 많은 프라하 하늘 아래에서 극작가 출신 하벨이 체코슬로바키아의 첫 민주 대통령으로 당선됐다."
   },
   {
     "id": "world-sun-yat-sen-president-1911",
@@ -87,8 +87,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 1.8,
       "temp_min_c": -1.0,
@@ -104,7 +104,7 @@
     },
     "editorial": {
       "summary": "1911년 12월 29일, 신해혁명으로 독립을 선언한 각 성의 대표들이 난징에 모여 쑨원을 중화민국 초대 임시대총통으로 선출했다. 이듬해 1월 1일 취임한 쑨원은 청 황실의 퇴위를 이끌어내고 2천 년 왕정을 끝냈다. 그가 세운 혁명 조직과 삼민주의는 중국 근현대사의 출발점이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 난징 격자는 흐림, 최저 −1.0°C·최고 4.6°C(평균 1.8°C), 강수 없음으로 나타났습니다. 흐린 겨울의 난징, 혁명 지도자들이 한자리에 모여 새 공화국의 수반을 뽑았습니다.",
+      "weather_context": "20CRv3 재분석에서 이날 난징 격자는 최저 −1.0°C·최고 4.6°C, 강수 없음으로 나타났으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 겨울의 난징, 혁명 지도자들이 한자리에 모여 새 공화국의 수반을 뽑았습니다.",
       "significance": "신해혁명의 결실로 2천 년 중국 왕정이 끝나고 아시아 최초의 공화국이 문을 열었다.",
       "sources": [
         {
@@ -127,6 +127,6 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-27",
-    "whyThisDaySky": "1911년 12월 29일, 흐린 겨울의 난징에서 쑨원이 중화민국 초대 임시대총통으로 선출됐다. 2천 년 왕정이 그해 끝났다."
+    "whyThisDaySky": "1911년 12월 29일, 겨울의 난징에서 쑨원이 중화민국 초대 임시대총통으로 선출됐다. 2천 년 왕정이 그해 끝났다."
   }
 ]

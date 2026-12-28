@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 24.3,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.7,
       "temp_min_c": 23.1,
       "temp_max_c": 26.2,
-      "precip_mm": 13.9,
+      "precip_mm": 0.3,
       "wind_kmh_max": 11.7,
       "station_distance_km": 6.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 00) 기준(격자 중심 거리 6.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.6052&longitude=-66.8495&start_date=1999-12-15&end_date=1999-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.6052&longitude=-66.8495&start_date=1999-12-15&end_date=1999-12-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1999년 12월 14~16일, 베네수엘라 북중부 해안에 극한의 폭우가 쏟아졌다. 15일 저녁 8시경부터 산에서 흘러내린 물이 토사류로 바뀌어 바르가스주 해안 마을들을 덮쳤고, 16일 오전까지 여러 차례 토사류가 이어졌다. 수만 명이 숨지고 주 전체의 기반 시설이 무너진 이 재난은 '바르가스 비극'으로 불린다.",
-      "weather_context": "ERA5 재분석에서 이날 베네수엘라 바르가스주 격자는 비(WMO 61)에 최저 23.1°C·최고 26.2°C(일평균 24.3°C)였고, 강수량 13.9mm, 최대 풍속 11.7km/h였습니다. 1999년 12월 15일 저녁, 며칠간 쏟아진 폭우로 물이 머금은 산지가 무너지며 카리브 해안의 하늘 아래로 토사류가 쏟아졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 베네수엘라 바르가스주 격자는 사건 현지 시각 20시 기준 이슬비(WMO 51)에 23.7°C였고(이날 최저 23.1°C·최고 26.2°C), 시간당 강수량 0.3mm, 최대 풍속 11.7km/h였습니다. 1999년 12월 15일 저녁, 며칠간 쏟아진 폭우로 물이 머금은 산지가 무너지며 카리브 해안의 하늘 아래로 토사류가 쏟아졌다.",
       "significance": "20세기 말 라틴아메리카 최악의 자연재해 중 하나로, 산사태 위험 지도와 재난 대비 체계를 바꾼 사건이다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "landslide",
       "venezuela",
@@ -103,21 +103,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 21.9,
+      "temp_c": 23.4,
       "temp_min_c": 19.8,
       "temp_max_c": 24.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.5,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5100&longitude=-80.5500&start_date=1965-12-15&end_date=1965-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5100&longitude=-80.5500&start_date=1965-12-15&end_date=1965-12-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1965년 12월 15일, 발사된 제미니 6A가 궤도에서 먼저 올라 있던 제미니 7호와 만나 두 유인 우주선의 첫 랑데부를 이뤘다. 발사는 예정보다 여러 차례 연기됐고, 당일 발사대에 문제가 생겨 몇 분 만에 다시 쏘아 올려졌다. 월리 시라와 톰 스태퍼드가 탄 제미니 6A는 16회 궤도를 돌고 대서양에 귀환했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프케네디 LC-19 격자는 흐림(WMO 3)에 최저 19.8°C·최고 24.1°C(일평균 21.9°C)였고, 강수량 0.0mm, 최대 풍속 18.5km/h였습니다. 1965년 12월 15일, 케이프케네디의 하늘로 올라간 제미니 6A가 몇 시간 뒤 궤도에서 제미니 7호와 마주 보았다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 플로리다주 케이프케네디 LC-19 격자는 낮 12~15시 평균 흐림(WMO 3), 23.4°C(이날 최저 19.8°C·최고 24.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.5km/h였습니다. 1965년 12월 15일, 케이프케네디의 하늘로 올라간 제미니 6A가 몇 시간 뒤 궤도에서 제미니 7호와 마주 보았다.",
       "significance": "아폴로 계획의 달 랑데부와 도킹을 가능하게 한 첫 유인 궤도 랑데부였다.",
       "sources": [
         {
@@ -176,8 +176,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 5.5,
       "temp_min_c": 1.1,
@@ -192,8 +192,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1939_TMIN_2m.nc?var=tmin&latitude=33.7570&longitude=275.6150&time_start=1939-12-15T00:00:00Z&time_end=1939-12-15T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1939년 12월 15일, 미국 조지아 애틀랜타 로우스 그랜드 극장에서 '바람과 함께 사라지다 초연'의 장면이 펼쳐졌습니다. 애틀랜타에서 초연된 영화가 할리우드 고전기의 대표작이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 미국 조지아 애틀랜타 로우스 그랜드 극장 격자는 최저 1.1°C·최고 10.0°C, 강수량 0.0mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1939년 12월 15일, 미국 조지아 애틀랜타 로우스 그랜드 극장에서 '바람과 함께 사라지다 초연'의 장면이 그날의 하늘 아래 남았습니다. 애틀랜타에서 초연된 영화가 할리우드 고전기의 대표작이 됐다.",
+      "weather_context": "20CRv3 재분석에서 이날 미국 조지아 애틀랜타 로우스 그랜드 극장 격자의 기온은 최저 1.1°C·최고 10.0°C, 강수량은 0.0mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "애틀랜타에서 초연된 영화가 할리우드 고전기의 대표작이 됐다.",
       "sources": [
         {
@@ -218,7 +218,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1939년 12월 15일, 미국 조지아 애틀랜타 로우스 그랜드 극장의 하늘은 20CRv3 재분석 최저 1.1°C·최고 10.0°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '바람과 함께 사라지다 초연'의 장면이 남았다."
+    "whyThisDaySky": "1939년 12월 15일, 미국 조지아 애틀랜타 로우스 그랜드 극장의 하늘은 20CRv3 재분석 최저 1.1°C·최고 10.0°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '바람과 함께 사라지다 초연'의 순간이 기록됐다."
   },
   {
     "id": "kr-pager-service-1982",
@@ -243,24 +243,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 71,
-      "temp_c": -2.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 2.0,
       "temp_min_c": -7.1,
       "temp_max_c": 2.6,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 10.7,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1982-12-15&end_date=1982-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1982-12-15&end_date=1982-12-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1982년 12월 15일, 한국전기통신공사가 서울시내에서 무선호출기 서비스를 시작했다. 삐삐라는 별명의 무선호출기가 서울 거리 곳곳에 퍼지기 시작했다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 (무선호출기 서비스 개시) 격자는 눈(WMO 71)에 최저 -7.1°C·최고 2.6°C(일평균 -2.1°C)였고, 강수량 0.1mm, 최대 풍속 10.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 서울 (무선호출기 서비스 개시) 격자는 낮 12~15시 평균 구름 많음(WMO 3), 2.0°C(이날 최저 -7.1°C·최고 2.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 10.7km/h였습니다.",
       "significance": "이동 중에도 연락을 받는 첫 대중적 무선통신 수단으로, 개인 통신 시대의 문을 열었다.",
       "sources": [
         {
@@ -269,7 +269,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "cloud-cold",
     "tags": [
       "pager",
       "1982",
@@ -311,24 +311,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 5.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 9.4,
       "temp_min_c": 1.5,
       "temp_max_c": 9.8,
-      "precip_mm": 5.3,
+      "precip_mm": 0.03,
       "wind_kmh_max": 18.8,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2000-12-15&end_date=2000-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2000-12-15&end_date=2000-12-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2000년 12월 15일, 서울 지하철 6호선 상월곡~응암 구간이 개통했다. 이태원·약수 등 일부 구간은 2001년에 문을 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 53)에 최저 1.5°C·최고 9.8°C(일평균 5.5°C)였고, 강수량 5.3mm, 최대 풍속 18.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 9.4°C(이날 최저 1.5°C·최고 9.8°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 18.8km/h였습니다.",
       "significance": "6호선 개통으로 서울 동북부와 서남부를 잇는 노선이 생겼다.",
       "sources": [
         {
@@ -337,7 +337,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "subway",
       "seoul-metro",
@@ -352,7 +352,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2000년 12월 15일, 가랑비가 내리던 서울의 하늘 아래 상월곡~응암 구간이 이어지며 6호선이 대부분 개통했다.",
+    "whyThisDaySky": "2000년 12월 15일, 구름 조금 낀 서울의 하늘 아래 상월곡~응암 구간이 이어지며 6호선이 대부분 개통했다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -379,24 +379,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 4.3,
+      "temp_c": 9.0,
       "temp_min_c": 1.5,
       "temp_max_c": 9.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.8,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1991-12-15&end_date=1991-12-15&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1991-12-15&end_date=1991-12-15&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1991년 12월 15일, SBS 《인기가요》가 첫 방송을 시작했다. SBS 개국 직후 일요일 오후에 시작한 가요 순위 프로그램이었다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 1.5°C·최고 9.8°C(일평균 4.3°C)였고, 강수량 0.0mm, 최대 풍속 8.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 9.0°C(이날 최저 1.5°C·최고 9.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 8.8km/h였습니다.",
       "significance": "《인기가요》는 1990년대 이후 한국 가요 순위 프로그램의 대표로 자리 잡았다.",
       "sources": [
         {
@@ -420,7 +420,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1991년 12월 15일, 잔뜩 흐린 서울의 하늘 아래 SBS 개국 직후 일요일 오후에 《인기가요》가 첫 방송을 시작했다.",
+    "whyThisDaySky": "1991년 12월 15일, 구름 많은 서울의 하늘 아래 SBS 개국 직후 일요일 오후에 《인기가요》가 첫 방송을 시작했다.",
     "time_of_day": "afternoon",
     "local_time_label": "일요일 오후"
   }

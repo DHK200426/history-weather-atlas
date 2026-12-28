@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 17.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.2,
       "temp_min_c": 11.9,
       "temp_max_c": 23.7,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.5,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-05-16&end_date=1961-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-05-16&end_date=1961-05-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1961년 5월 16일 새벽, 박정희 소장을 중심으로 한 군부 세력이 공수특전단과 해병대 등을 동원해 서울·부산·대전 등 주요 도시의 요지를 장악했다. 장면 정권은 무너졌고 국가재건최고회의가 군정을 시작했다. 이 정변은 1979년까지 이어진 박정희 정권의 출발점이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 흐림(WMO 3)에 최저 11.9°C·최고 23.7°C(일평균 17.1°C)였고, 강수량 0.0mm, 최대 풍속 12.5km/h였습니다. 1961년 5월 16일 새벽, 서울의 어스름한 하늘 아래로 공수부대가 내려와 도심의 요지를 장악했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 격자는 낮 12~15시 평균 맑음(WMO 0), 23.2°C(이날 최저 11.9°C·최고 23.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 12.5km/h였습니다. 1961년 5월 16일 새벽, 서울의 어스름한 하늘 아래로 공수부대가 내려와 도심의 요지를 장악했다.",
       "significance": "제2공화국을 무너뜨리고 장기 군사정권을 연 사건으로, 현대 한국 정치사의 분기점이 됐다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "korea",
       "1961",
@@ -102,21 +102,21 @@
       "condition_code": "snow",
       "label": "눈",
       "wmo_code": 73,
-      "temp_c": -21.7,
+      "temp_c": -19.1,
       "temp_min_c": -25.3,
       "temp_max_c": -18.1,
-      "precip_mm": 1.8,
+      "precip_mm": 0.28,
       "wind_kmh_max": 4.0,
       "station_distance_km": 4.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1975-05-16&end_date=1975-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.9881&longitude=86.9250&start_date=1975-05-16&end_date=1975-05-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1975년 5월 16일, 일본의 다베이 준코가 셰르파 앙 체링과 함께 에베레스트 정상에 올라 여성으로서는 처음으로 세계 최고봉을 밟았다. 이 등정은 여성의 고산 등반을 가로막던 관념을 깨뜨렸고, 그녀는 훗날 세계 7대륙 최고봉을 모두 오른 첫 여성이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 네팔 에베레스트산 격자는 눈(WMO 73)에 최저 -25.3°C·최고 -18.1°C(일평균 -21.7°C)였고, 강수량 1.8mm, 최대 풍속 4.0km/h였습니다. 1975년 5월 16일, 에베레스트 정상의 하늘 아래에 여성으로서는 처음으로 다베이 준코가 섰다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 네팔 에베레스트산 격자는 낮 12~15시 평균 눈(WMO 73)에 -19.1°C였고(이날 최저 -25.3°C·최고 -18.1°C), 시간당 평균 강수량 0.28mm, 최대 풍속 4.0km/h였습니다. 1975년 5월 16일, 에베레스트 정상의 하늘 아래에 여성으로서는 처음으로 다베이 준코가 섰다.",
       "significance": "여성 최초의 에베레스트 등정으로, 등반사와 여성 스포츠의 이정표가 됐다.",
       "sources": [
         {
@@ -175,24 +175,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 17.6,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 21.4,
       "temp_min_c": 12.8,
       "temp_max_c": 22.4,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.6,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0259&longitude=-118.7798&start_date=1960-05-16&end_date=1960-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0259&longitude=-118.7798&start_date=1960-05-16&end_date=1960-05-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1960년 5월 16일, 미국 캘리포니아 말리부 휴즈연구소에서 '레이저 첫 작동'의 장면이 펼쳐졌습니다. 메이먼이 루비 레이저를 작동시켜 광통신·의료 레이저 시대를 열었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아 말리부 휴즈연구소 격자는 구름 조금(WMO 2)에 최저 12.8°C·최고 22.4°C(일평균 17.6°C)였고, 강수량 0.0mm, 최대 풍속 14.6km/h였습니다.",
+      "summary": "1960년 5월 16일, 미국 캘리포니아 말리부 휴즈연구소에서 '레이저 첫 작동'의 한 장면이 펼쳐졌습니다. 메이먼이 루비 레이저를 작동시켜 광통신·의료 레이저 시대를 열었다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 캘리포니아 말리부 휴즈연구소 격자는 낮 12~15시 평균 맑음(WMO 0)에 21.4°C(이날 최저 12.8°C·최고 22.4°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 14.6km/h였습니다.",
       "significance": "메이먼이 루비 레이저를 작동시켜 광통신·의료 레이저 시대를 열었다.",
       "sources": [
         {
@@ -201,7 +201,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world",
       "partly-cloudy",
@@ -216,7 +216,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1960년 5월 16일, 미국 캘리포니아 말리부 휴즈연구소의 하늘은 ERA5 재분석 최저 12.8°C·최고 22.4°C의 구름 조금 날씨였다. 그 하늘 아래 '레이저 첫 작동'의 장면이 남았다."
+    "whyThisDaySky": "1960년 5월 16일, 미국 캘리포니아 말리부 휴즈연구소의 하늘은 ERA5 재분석 최저 12.8°C·최고 22.4°C의 맑음 날씨였다. 그 하늘 아래 '레이저 첫 작동'의 장면이 남았다."
   },
   {
     "id": "world-cultural-revolution-1966",
@@ -241,24 +241,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 24.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 32.3,
       "temp_min_c": 14.3,
       "temp_max_c": 33.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.3,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=1966-05-16&end_date=1966-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=1966-05-16&end_date=1966-05-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1966년 5월 16일, 중국 베이징에서 '문화대혁명 시작'의 장면이 펼쳐졌습니다. 마오쩌둥이 대중 운동을 일으켜 10년간 중국 사회를 뒤흔든 격변이 시작됐다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 베이징 격자는 흐림(WMO 3)에 최저 14.3°C·최고 33.5°C(일평균 24.1°C)였고, 강수량 0.0mm, 최대 풍속 17.3km/h였습니다.",
+      "summary": "1966년 5월 16일, 중국 베이징에서 '문화대혁명 시작'의 장면이 그날의 하늘 아래 남았습니다. 마오쩌둥이 대중 운동을 일으켜 10년간 중국 사회를 뒤흔든 격변이 시작됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 중국 베이징 격자는 낮 12~15시 평균 맑음(WMO 0)에 32.3°C(이날 최저 14.3°C·최고 33.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 17.3km/h였습니다.",
       "significance": "마오쩌둥이 대중 운동을 일으켜 10년간 중국 사회를 뒤흔든 격변이 시작됐다.",
       "sources": [
         {
@@ -267,7 +267,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world",
       "overcast",
@@ -282,7 +282,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1966년 5월 16일, 중국 베이징의 하늘은 ERA5 재분석 최저 14.3°C·최고 33.5°C의 흐림 날씨였다. 그 하늘 아래 '문화대혁명 시작'의 장면이 남았다."
+    "whyThisDaySky": "1966년 5월 16일, 중국 베이징의 하늘은 맑음 날씨였고, ERA5 재분석 최저 14.3°C·최고 33.5°C였다. '문화대혁명 시작'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "kr-han-kang-booker-international-2016",
@@ -310,21 +310,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 11.8,
+      "temp_c": 14.9,
       "temp_min_c": 7.4,
       "temp_max_c": 16.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.4,
       "station_distance_km": 2.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=2016-05-16&end_date=2016-05-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=2016-05-16&end_date=2016-05-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 5월 16일, 런던에서 열린 맨부커 국제상 시상식에서 한강이 《채식주의자》로 수상했다. 한국 작가 최초의 맨부커 국제상이었다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 런던 격자는 흐림(WMO 3)에 최저 7.4°C·최고 16.1°C(일평균 11.8°C)였고, 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 영국 런던 격자는 낮 12~15시 평균 흐림(WMO 3)에 14.9°C였고(이날 최저 7.4°C·최고 16.1°C), 시간당 평균 강수량 0.0mm, 최대 풍속 13.4km/h였습니다.",
       "significance": "한강은 맨부커 국제상 수상으로 한국 문학의 세계적 위상을 높였다.",
       "sources": [
         {

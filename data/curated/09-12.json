@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 27.9,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 31.2,
       "temp_min_c": 23.7,
       "temp_max_c": 31.6,
-      "precip_mm": 0.2,
+      "precip_mm": 0.03,
       "wind_kmh_max": 9.8,
       "station_distance_km": 3.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.7200&longitude=-95.4000&start_date=1962-09-12&end_date=1962-09-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.7200&longitude=-95.4000&start_date=1962-09-12&end_date=1962-09-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1962년 9월 12일, 존 F. 케네디는 휴스턴 라이스 대학 경기장에서 달 탐사 계획을 지지해 달라는 연설을 했다. '우리는 달로 가기로 택했다'는 이 연설은 아폴로 계획의 추진력을 모은 전환점이 됐다. 7년 뒤 닐 암스트롱이 달에 발을 디뎠다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 텍사스주 휴스턴 라이스 경기장 격자는 이슬비(WMO 51)에 최저 23.7°C·최고 31.6°C(일평균 27.9°C)였고, 강수량 0.2mm, 최대 풍속 9.8km/h였습니다. 1962년 9월 12일, 이슬비 내리는 휴스턴 경기장의 하늘 아래에서 달 탐사 선언이 울려 퍼졌다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 텍사스주 휴스턴 라이스 경기장 격자는 낮 12~15시 평균 구름 조금(WMO 1), 31.2°C(이날 최저 23.7°C·최고 31.6°C)였고, 시간당 평균 강수량 0.03mm, 최대 풍속 9.8km/h였습니다. 1962년 9월 12일, 구름 조금 낀 휴스턴 경기장의 하늘 아래에서 달 탐사 선언이 울려 퍼졌다.",
       "significance": "아폴로 계획을 국가적 목표로 못 박은 연설로, 1960년대 우주 경쟁을 이끌었다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "usa",
       "1962",
@@ -174,24 +174,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 25.5,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 28.1,
       "temp_min_c": 21.9,
       "temp_max_c": 29.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.5,
       "station_distance_km": 3.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7767&longitude=-96.7970&start_date=1958-09-12&end_date=1958-09-12&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.7767&longitude=-96.7970&start_date=1958-09-12&end_date=1958-09-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1958년 9월 12일, 미국 텍사스 댈러스 텍사스인스트루먼트에서 '집적회로 시연'의 장면이 펼쳐졌습니다. 킬비가 여러 소자를 한 칩에 담아 반도체 혁명의 출발점이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 텍사스 댈러스 텍사스인스트루먼트 격자는 흐림(WMO 3)에 최저 21.9°C·최고 29.6°C(일평균 25.5°C)였고, 강수량 0.0mm, 최대 풍속 14.5km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 텍사스 댈러스 텍사스인스트루먼트 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 28.1°C였고(이날 최저 21.9°C·최고 29.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.5km/h였습니다.",
       "significance": "킬비가 여러 소자를 한 칩에 담아 반도체 혁명의 출발점이 됐다.",
       "sources": [
         {
@@ -215,6 +215,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1958년 9월 12일, 미국 텍사스 댈러스 텍사스인스트루먼트의 하늘은 ERA5 재분석 최저 21.9°C·최고 29.6°C의 흐림 날씨였다. 그 하늘 아래 '집적회로 시연'의 장면이 남았다."
+    "whyThisDaySky": "1958년 9월 12일, 미국 텍사스 댈러스 텍사스인스트루먼트의 하늘은 구름 많음 날씨였고, ERA5 재분석 최저 21.9°C·최고 29.6°C였다. 그 하늘 아래 '집적회로 시연'의 순간이 기록됐다."
   }
 ]

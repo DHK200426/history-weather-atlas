@@ -28,18 +28,18 @@
       "temp_c": 24.7,
       "temp_min_c": 23.0,
       "temp_max_c": 25.7,
-      "precip_mm": 131.6,
+      "precip_mm": 19.05,
       "wind_kmh_max": 79.0,
       "station_distance_km": 5.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.9km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.9km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9500&longitude=128.7500&start_date=1959-09-17&end_date=1959-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.9500&longitude=128.7500&start_date=1959-09-17&end_date=1959-09-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1959년 9월 17일, 태풍 사라가 부산 서쪽에 상륙했다. 상륙 당시 풍속은 시속 185km로 당시 한국에 상륙한 태풍 가운데 가장 강한 세력이었다. 사라는 전국에서 849명이 숨지고 2,500여 명이 다치는 피해를 냈다. 2003년 태풍 매미까지 최강의 상륙 태풍으로 남았다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 부산 격자는 폭우(WMO 65)에 최저 23.0°C·최고 25.7°C(일평균 24.7°C)였고, 강수량 131.6mm, 최대 풍속 79.0km/h였습니다. 1959년 9월 17일, 태풍 사라가 부산 앞바다의 하늘을 폭우로 채우며 상륙했다.",
+      "weather_context": "이날 대한민국 부산 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 폭우(WMO 65), 24.7°C(이날 최저 23.0°C·최고 25.7°C), 시간당 평균 강수량 19.05mm, 최대 풍속 79.0km/h였습니다. 1959년 9월 17일, 태풍 사라가 부산 앞바다의 하늘을 폭우로 채우며 상륙했다.",
       "significance": "1959년 한반도를 강타한 대형 태풍으로, 2003년 태풍 매미 전까지 최강의 상륙 태풍이었다.",
       "sources": [
         {
@@ -174,8 +174,8 @@
     "weather": {
       "grade": "S",
       "measurement": "instrumental",
-      "condition_code": "clear",
-      "label": "따스한 초가을",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 22.9,
       "temp_min_c": 17.5,
@@ -253,22 +253,22 @@
       "measurement": "reanalysis",
       "condition_code": "partly-cloudy",
       "label": "구름 조금",
-      "wmo_code": 2,
-      "temp_c": 26.4,
+      "wmo_code": 1,
+      "temp_c": 29.2,
       "temp_min_c": 21.5,
       "temp_max_c": 31.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 9.3,
       "station_distance_km": 1.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5630&longitude=106.5516&start_date=1940-09-17&end_date=1940-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.5630&longitude=106.5516&start_date=1940-09-17&end_date=1940-09-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1940년 9월 17일, 중국 충칭 대한민국 임시정부에서 '한국광복군 창설'의 장면이 펼쳐졌습니다. 대한민국 임시정부가 충칭에서 광복군 창설식을 열어 정규군 체제를 갖췄다.",
-      "weather_context": "ERA5 재분석에서 이날 중국 충칭 대한민국 임시정부 격자는 구름 조금(WMO 2)에 최저 21.5°C·최고 31.5°C(일평균 26.4°C)였고, 강수량 0.0mm, 최대 풍속 9.3km/h였습니다.",
+      "weather_context": "이날 중국 충칭 대한민국 임시정부 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 조금(WMO 1), 29.2°C(이날 최저 21.5°C·최고 31.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.3km/h였습니다.",
       "significance": "대한민국 임시정부가 충칭에서 광복군 창설식을 열어 정규군 체제를 갖췄다.",
       "sources": [
         {
@@ -293,7 +293,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1940년 9월 17일, 중국 충칭 대한민국 임시정부의 하늘은 ERA5 재분석 최저 21.5°C·최고 31.5°C의 구름 조금 날씨였다. 그 하늘 아래 '한국광복군 창설'의 장면이 남았다."
+    "whyThisDaySky": "1940년 9월 17일, 중국 충칭 대한민국 임시정부의 하늘은 ERA5 재분석 기준 구름 조금이었고, 최저 21.5°C·최고 31.5°C를 기록했다. 그날 '한국광복군 창설'의 순간도 그 하늘 아래 있었다."
   },
   {
     "id": "kr-un-both-koreas-1991",
@@ -318,24 +318,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 27.4,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 31.9,
       "temp_min_c": 23.7,
       "temp_max_c": 32.7,
-      "precip_mm": 0.8,
+      "precip_mm": 0.0,
       "wind_kmh_max": 14.8,
       "station_distance_km": 4.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1991-09-17&end_date=1991-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7489&longitude=-73.9680&start_date=1991-09-17&end_date=1991-09-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1991년 9월 17일, 미국 뉴욕 유엔 본부에서 '남북 유엔 동시 가입'의 장면이 펼쳐졌습니다. 남한과 북한이 같은 날 유엔 회원국이 돼 국제사회 진출의 물꼬가 트였다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 유엔 본부 격자는 이슬비(WMO 53)에 최저 23.7°C·최고 32.7°C(일평균 27.4°C)였고, 강수량 0.8mm, 최대 풍속 14.8km/h였습니다.",
+      "summary": "1991년 9월 17일, 미국 뉴욕 유엔 본부에서 '남북 유엔 동시 가입'의 순간이 기록됐습니다. 남한과 북한이 같은 날 유엔 회원국이 돼 국제사회 진출의 물꼬가 트였다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴욕 유엔 본부 격자는 낮 12~15시 평균 맑음(WMO 0)에 31.9°C였고(이날 최저 23.7°C·최고 32.7°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.8km/h였습니다.",
       "significance": "남한과 북한이 같은 날 유엔 회원국이 돼 국제사회 진출의 물꼬가 트였다.",
       "sources": [
         {
@@ -344,7 +344,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "kr",
       "drizzle",
@@ -360,7 +360,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1991년 9월 17일, 미국 뉴욕 유엔 본부의 하늘은 ERA5 재분석 최저 23.7°C·최고 32.7°C의 이슬비 날씨였다. 그 하늘 아래 '남북 유엔 동시 가입'의 장면이 남았다."
+    "whyThisDaySky": "1991년 9월 17일, 미국 뉴욕 유엔 본부의 하늘은 맑음 날씨였고, ERA5 재분석 최저 23.7°C·최고 32.7°C였다. 그 하늘 아래 '남북 유엔 동시 가입'의 순간이 기록됐다."
   },
   {
     "id": "kr-squid-game-release-2021",
@@ -385,24 +385,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 21.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.0,
       "temp_min_c": 18.8,
       "temp_max_c": 25.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 21.7,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2021-09-17&end_date=2021-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2021-09-17&end_date=2021-09-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2021년 9월 17일, 넷플릭스가 한국 드라마 오징어 게임을 전 세계에 공개했다. 이 드라마는 넷플릭스 역대 최고 시청 기록을 세우며 전 세계적 신드롬을 일으켰다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 (《오징어 게임》 공개) 격자는 흐림(WMO 3)에 최저 18.8°C·최고 25.5°C(일평균 21.8°C)였고, 강수량 0.0mm, 최대 풍속 21.7km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서울 (《오징어 게임》 공개) 격자는 낮 12~15시 평균 맑음(WMO 0)에 25.0°C(이날 최저 18.8°C·최고 25.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 21.7km/h였습니다.",
       "significance": "한국 콘텐츠가 글로벌 스트리밍 시장의 주류로 자리 잡는 신호탄이 됐다.",
       "sources": [
         {
@@ -411,7 +411,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "squid-game",
       "netflix",
@@ -426,7 +426,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2021년 9월 17일, 흐린 늦여름 서울에서 오징어 게임이 전 세계 스크린에 공개됐다.",
+    "whyThisDaySky": "2021년 9월 17일, 맑은 늦여름 서울에서 오징어 게임이 전 세계 스크린에 공개됐다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -453,24 +453,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 9.9,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 12.9,
       "temp_min_c": 7.1,
       "temp_max_c": 13.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 14.0,
       "station_distance_km": 6.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 6.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=60.1699&longitude=24.9384&start_date=1991-09-17&end_date=1991-09-17&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=60.1699&longitude=24.9384&start_date=1991-09-17&end_date=1991-09-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1991년 9월 17일, 헬싱키의 리누스 토발즈가 리눅스 커널 0.01을 공개했다.",
-      "weather_context": "ERA5 재분석에서 이날 핀란드 헬싱키 격자는 흐림(WMO 3)에 최저 7.1°C·최고 13.6°C(일평균 9.9°C)였고, 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
+      "weather_context": "이날 핀란드 헬싱키 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 12.9°C(이날 최저 7.1°C·최고 13.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 14.0km/h였습니다.",
       "significance": "리눅스는 오픈소스 운영체제의 기둥이 되어 인터넷과 컴퓨팅 생태계를 떠받쳤다.",
       "sources": [
         {
@@ -479,7 +479,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "software",
       "linux",
@@ -494,7 +494,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1991년 9월 17일, 흐린 헬싱키의 하늘 아래 리누스 토발즈가 리눅스 커널 0.01을 세상에 공개했다.",
+    "whyThisDaySky": "1991년 9월 17일, 맑은 헬싱키의 하늘 아래 리누스 토발즈가 리눅스 커널 0.01을 세상에 공개했다.",
     "time_of_day": null,
     "local_time_label": null
   }

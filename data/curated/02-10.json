@@ -25,21 +25,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": -2.4,
+      "temp_c": -2.5,
       "temp_min_c": -7.2,
       "temp_max_c": 3.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.7,
       "station_distance_km": 2.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.1km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 40) 기준(격자 중심 거리 2.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5597&longitude=126.9753&start_date=2008-02-10&end_date=2008-02-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5597&longitude=126.9753&start_date=2008-02-10&end_date=2008-02-10&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2008년 2월 10일 오후 8시 40분경, 방화범 채종기가 숭례문 2층에 불을 질러 화재가 시작됐다. 소방차 32대와 소방관 128명이 출동했지만 불길을 잡지 못한 채 이튿날 0시 40분경 2층 누각 지붕이 무너지기 시작했고, 새벽 1시 54분경 화재 5시간 만에 석축을 제외한 1·2층 목조 누각이 대부분 타 버렸다. 1398년 완성된 국보 1호 숭례문이 그렇게 무너졌다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 숭례문 격자는 흐림(WMO 3)에 최저 -7.2°C·최고 3.5°C(일평균 -2.4°C)였고, 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 2008년 2월 10일, 영하로 내려간 겨울 밤 서울 도심의 하늘 아래에서 국보 1호의 누각이 불에 타 무너졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 숭례문 격자는 사건 현지 시각 20시 40분 기준 흐림(WMO 3)에 -2.5°C였고(이날 최저 -7.2°C·최고 3.5°C), 시간당 강수량 0.0mm, 최대 풍속 10.7km/h였습니다. 2008년 2월 10일, 영하로 내려간 겨울 밤 서울 도심의 하늘 아래에서 국보 1호의 누각이 불에 타 무너졌다.",
       "significance": "610년의 역사를 지닌 국보 1호 숭례문이 방화로 전소된 사건이다. 2013년 4월 29일 복구 공사가 끝나고 5월 4일 완공식과 함께 다시 시민에게 개방됐다.",
       "sources": [
         {
@@ -170,24 +170,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 3.0,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 3,
+      "temp_c": 6.6,
       "temp_min_c": -1.0,
       "temp_max_c": 7.5,
-      "precip_mm": 1.8,
+      "precip_mm": 0.2,
       "wind_kmh_max": 15.3,
       "station_distance_km": 1.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9526&longitude=-75.1652&start_date=1996-02-10&end_date=1996-02-10&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9526&longitude=-75.1652&start_date=1996-02-10&end_date=1996-02-10&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1996년 2월 10일, 미국 펜실베이니아 필라델피아에서 '딥 블루 체스 첫 승'의 장면이 펼쳐졌습니다. IBM 딥 블루가 세계 챔피언 카스파로프를 꺾어 인공지능 논쟁을 촉발했다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 펜실베이니아 필라델피아 격자는 이슬비(WMO 53)에 최저 -1.0°C·최고 7.5°C(일평균 3.0°C)였고, 강수량 1.8mm, 최대 풍속 15.3km/h였습니다.",
+      "summary": "1996년 2월 10일, 미국 펜실베이니아 필라델피아에서 '딥 블루 체스 첫 승'의 한 장면이 펼쳐졌습니다. IBM 딥 블루가 세계 챔피언 카스파로프를 꺾어 인공지능 논쟁을 촉발했다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 펜실베이니아 필라델피아 격자는 낮 12~15시 평균 비(WMO 3)에 6.6°C였고(이날 최저 -1.0°C·최고 7.5°C), 시간당 평균 강수량 0.2mm, 최대 풍속 15.3km/h였습니다.",
       "significance": "IBM 딥 블루가 세계 챔피언 카스파로프를 꺾어 인공지능 논쟁을 촉발했다.",
       "sources": [
         {
@@ -196,7 +196,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "rain",
     "tags": [
       "world",
       "drizzle",
@@ -212,6 +212,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1996년 2월 10일, 미국 펜실베이니아 필라델피아의 하늘은 ERA5 재분석 최저 -1.0°C·최고 7.5°C의 이슬비 날씨였다. 그 하늘 아래 '딥 블루 체스 첫 승'의 장면이 남았다."
+    "whyThisDaySky": "1996년 2월 10일, 미국 펜실베이니아 필라델피아의 하늘은 ERA5 재분석 기준 비였고, 최저 -1.0°C·최고 7.5°C를 기록했다. 그날 '딥 블루 체스 첫 승'의 순간도 그 하늘 아래 있었다."
   }
 ]

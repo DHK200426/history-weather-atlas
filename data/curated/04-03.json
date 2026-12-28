@@ -24,22 +24,22 @@
       "measurement": "reanalysis",
       "condition_code": "drizzle",
       "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 15.6,
+      "wmo_code": 51,
+      "temp_c": 18.3,
       "temp_min_c": 10.8,
       "temp_max_c": 19.3,
-      "precip_mm": 2.7,
+      "precip_mm": 0.35,
       "wind_kmh_max": 32.9,
       "station_distance_km": 4.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6850&longitude=-83.9300&start_date=1974-04-03&end_date=1974-04-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6850&longitude=-83.9300&start_date=1974-04-03&end_date=1974-04-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1974년 4월 3일 오후부터 4일까지 미국 13개 주와 캐나다 온타리오에 148개의 토네이도가 발생했다. 오하이오주 제니아를 비롯한 여러 도시가 F5 토네이도에 직격당했고 315명 이상이 숨지고 수천 명이 다쳤다. 당시 기록된 가장 격렬한 토네이도 대발생이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 오하이오주 제니아 격자는 이슬비(WMO 53)에 최저 10.8°C·최고 19.3°C(일평균 15.6°C)였고, 강수량 2.7mm, 최대 풍속 32.9km/h였습니다. 1974년 4월 3일 오후, 오하이오주 제니아의 하늘에서 F5 토네이도가 내려와 시내를 갈아엎었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 오하이오주 제니아 격자는 낮 12~15시 평균 이슬비(WMO 51), 18.3°C(이날 최저 10.8°C·최고 19.3°C)였고, 시간당 평균 강수량 0.35mm, 최대 풍속 32.9km/h였습니다. 1974년 4월 3일 오후, 오하이오주 제니아의 하늘에서 F5 토네이도가 내려와 시내를 갈아엎었다.",
       "significance": "하루에 30개의 폭력적(F4·F5) 토네이도가 발생한 역대급 대발생으로, 미국의 토네이도 경보 체계를 다시 설계하는 계기가 됐다.",
       "sources": [
         {
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "쌀쌀함",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 3.6,
       "temp_min_c": -0.8,
@@ -115,7 +115,7 @@
     },
     "editorial": {
       "summary": "1933년 4월 3일, 클라이즈데일 경과 데이비드 매킨타이어가 조종한 웨스트랜드 복엽기 두 대가 에베레스트 상공을 비행했다. 산소 부족과 난류 속에서도 정상 위를 넘어 처음으로 촬영에 성공했고, 이 비행은 히말라야 항공과 지도 제작에 새 장을 열었다.",
-      "weather_context": "20CRv3 재분석에서 이날 네팔·중국 국경 에베레스트산 격자는 최저 -0.8°C·최고 8.1°C, 강수량 0.4mm의 쌀쌀함 날씨로 재분석됩니다. 1933년 4월 3일, 8,848m의 에베레스트 정상 바로 위로 복엽기 두 대가 처음 날아올랐다.",
+      "weather_context": "20CRv3 재분석 기준 이날 네팔·중국 국경 에베레스트산 격자는 최저 -0.8°C·최고 8.1°C, 강수량 0.4mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1933년 4월 3일, 8,848m의 에베레스트 정상 바로 위로 복엽기 두 대가 처음 날아올랐다.",
       "significance": "세계 최고봉 상공을 처음 개척한 비행으로, 고고도 항공과 히말라야 탐험의 가능성을 넓혔다.",
       "sources": [
         {
@@ -251,24 +251,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 8.9,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 12.0,
       "temp_min_c": 5.2,
       "temp_max_c": 13.0,
-      "precip_mm": 2.5,
+      "precip_mm": 0.57,
       "wind_kmh_max": 13.7,
       "station_distance_km": 5.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7561&longitude=-73.9860&start_date=1973-04-03&end_date=1973-04-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7561&longitude=-73.9860&start_date=1973-04-03&end_date=1973-04-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1973년 4월 3일, 미국 뉴욕 맨해튼 6번가에서 '첫 휴대전화 통화'의 장면이 펼쳐졌습니다. 마틴 쿱이 뉴욕 거리에서 첫 휴대전화 통화에 성공해 이동통신 시대가 시작됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 맨해튼 6번가 격자는 비(WMO 61)에 최저 5.2°C·최고 13.0°C(일평균 8.9°C)였고, 강수량 2.5mm, 최대 풍속 13.7km/h였습니다.",
+      "summary": "1973년 4월 3일, 미국 뉴욕 맨해튼 6번가에서 '첫 휴대전화 통화'의 장면이 그날의 하늘 아래 남았습니다. 마틴 쿱이 뉴욕 거리에서 첫 휴대전화 통화에 성공해 이동통신 시대가 시작됐다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴욕 맨해튼 6번가 격자는 낮 12~15시 평균 이슬비(WMO 51), 12.0°C(이날 최저 5.2°C·최고 13.0°C)였고, 시간당 평균 강수량 0.57mm, 최대 풍속 13.7km/h였습니다.",
       "significance": "마틴 쿱이 뉴욕 거리에서 첫 휴대전화 통화에 성공해 이동통신 시대가 시작됐다.",
       "sources": [
         {
@@ -277,7 +277,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "world",
       "rain",
@@ -293,7 +293,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1973년 4월 3일, 미국 뉴욕 맨해튼 6번가의 하늘은 ERA5 재분석 최저 5.2°C·최고 13.0°C의 비 날씨였다. 그 하늘 아래 '첫 휴대전화 통화'의 장면이 남았다."
+    "whyThisDaySky": "1973년 4월 3일, 미국 뉴욕 맨해튼 6번가의 하늘은 ERA5 재분석 기준 이슬비였고, 최저 5.2°C·최고 13.0°C를 기록했다. 그 하늘 아래 '첫 휴대전화 통화'의 장면이 남았다."
   },
   {
     "id": "kr-lotte-world-tower-opening-2017",
@@ -321,21 +321,21 @@
       "condition_code": "clear",
       "label": "맑음",
       "wmo_code": 0,
-      "temp_c": 9.4,
+      "temp_c": 17.0,
       "temp_min_c": 2.0,
       "temp_max_c": 17.6,
       "precip_mm": 0.0,
       "wind_kmh_max": 18.2,
       "station_distance_km": 4.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5125&longitude=127.1025&start_date=2017-04-03&end_date=2017-04-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5125&longitude=127.1025&start_date=2017-04-03&end_date=2017-04-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2017년 4월 3일, 서울 잠실에 123층, 555m 높이의 롯데월드타워가 개장했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 잠실 롯데월드타워 격자는 맑음(WMO 0)에 최저 2.0°C·최고 17.6°C(일평균 9.4°C)였고, 강수량 0.0mm, 최대 풍속 18.2km/h였습니다.",
+      "weather_context": "이날 대한민국 서울 잠실 롯데월드타워 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 맑음(WMO 0), 17.0°C(이날 최저 2.0°C·최고 17.6°C), 시간당 평균 강수량 0.0mm, 최대 풍속 18.2km/h였습니다.",
       "significance": "롯데월드타워는 서울의 새 마천루이자 잠실의 랜드마크가 됐다.",
       "sources": [
         {
@@ -389,21 +389,21 @@
       "condition_code": "drizzle",
       "label": "이슬비",
       "wmo_code": 53,
-      "temp_c": 12.6,
+      "temp_c": 14.0,
       "temp_min_c": 9.5,
       "temp_max_c": 14.4,
-      "precip_mm": 3.9,
+      "precip_mm": 0.5,
       "wind_kmh_max": 15.0,
       "station_distance_km": 3.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2940&longitude=127.2020&start_date=2024-04-03&end_date=2024-04-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.2940&longitude=127.2020&start_date=2024-04-03&end_date=2024-04-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2024년 4월 3일, 에버랜드 판다월드를 떠난 자이언트 판다 푸바오가 인천공항을 거쳐 중국 쓰촨성으로 돌아갔다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 용인 에버랜드 판다월드 (푸바오 출발) 격자는 이슬비(WMO 53)에 최저 9.5°C·최고 14.4°C(일평균 12.6°C)였고, 강수량 3.9mm, 최대 풍속 15.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 용인 에버랜드 판다월드 (푸바오 출발) 격자는 낮 12~15시 평균 이슬비(WMO 53), 14.0°C(이날 최저 9.5°C·최고 14.4°C)였고, 시간당 평균 강수량 0.5mm, 최대 풍속 15.0km/h였습니다.",
       "significance": "푸바오의 귀환은 한국에서 큰 이별 열풍을 일으키며 ‘판다 외교’의 한 장면으로 기억됐다.",
       "sources": [
         {
@@ -427,7 +427,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2024년 4월 3일, 3.9mm 이슬비가 내리던 용인의 하늘 아래 에버랜드 판다월드를 떠난 푸바오가 인천공항을 거쳐 중국 쓰촨으로 돌아갔다.",
+    "whyThisDaySky": "2024년 4월 3일, 0.5mm의 이슬비가 내리던 용인의 하늘 아래 에버랜드 판다월드를 떠난 푸바오가 인천공항을 거쳐 중국 쓰촨으로 돌아갔다.",
     "time_of_day": null,
     "local_time_label": null
   }

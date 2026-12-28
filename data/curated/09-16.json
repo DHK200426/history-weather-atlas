@@ -23,7 +23,7 @@
       "grade": "C",
       "measurement": "documentary",
       "condition_code": "unknown",
-      "label": "새벽 하늘",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": null,
       "temp_min_c": null,
@@ -89,24 +89,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 6.5,
+      "temp_c": 9.5,
       "temp_min_c": 2.8,
       "temp_max_c": 10.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.5,
       "station_distance_km": 4.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.3313&longitude=11.6703&start_date=1979-09-16&end_date=1979-09-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.3313&longitude=11.6703&start_date=1979-09-16&end_date=1979-09-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1979년 9월 16일 밤, 동독의 두 가족 8명이 손수 만든 열기구를 타고 국경을 넘어 서독에 내렸다. 1년 반 넘게 세 대의 열기구를 만들며 준비한 탈출이었다. 이듬해에도 비슷한 탈출이 이어져 1980년대 동독의 탈출 열풍을 키웠다.",
-      "weather_context": "ERA5 재분석에서 이날 독일 동독-서독 국경 부근 격자는 흐림(WMO 3)에 최저 2.8°C·최고 10.3°C(일평균 6.5°C)였고, 강수량 0.0mm, 최대 풍속 13.5km/h였습니다. 1979년 9월 16일 밤, 구름 낀 하늘 아래로 손수 만든 열기구가 국경을 넘었다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 독일 동독-서독 국경 부근 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 9.5°C(이날 최저 2.8°C·최고 10.3°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.5km/h였습니다. 1979년 9월 16일 밤, 구름 낀 하늘 아래로 손수 만든 열기구가 국경을 넘었다.",
       "significance": "동독 주민들이 스스로 만든 탈출 수단으로 국경을 넘은 사례로, 분단의 현장을 보여준다.",
       "sources": [
         {
@@ -167,24 +167,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
-      "temp_c": 25.2,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
+      "temp_c": 26.8,
       "temp_min_c": 19.6,
       "temp_max_c": 28.5,
-      "precip_mm": 42.7,
+      "precip_mm": 7.35,
       "wind_kmh_max": 58.6,
       "station_distance_km": 1.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6900&longitude=135.5000&start_date=1961-09-16&end_date=1961-09-16&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6900&longitude=135.5000&start_date=1961-09-16&end_date=1961-09-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1961년 9월 16일, 제2무로토 태풍으로 불린 태풍 낸시가 오사카에 상륙했다. 낸시는 관측 사상 가장 강한 바람을 동반한 태풍으로 기록됐고, 간사이 지역에 큰 피해를 냈다. 일본에 상륙한 태풍 가운데 가장 강력한 축에 드는 폭풍이었다.",
-      "weather_context": "ERA5 재분석에서 이날 일본 오사카 격자는 폭우(WMO 65)에 최저 19.6°C·최고 28.5°C(일평균 25.2°C)였고, 강수량 42.7mm, 최대 풍속 58.6km/h였습니다. 1961년 9월 16일, 오사카의 하늘을 태풍 낸시가 덮치며 역사적인 강풍이 불었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 일본 오사카 격자는 낮 12~15시 평균 비(WMO 63), 26.8°C(이날 최저 19.6°C·최고 28.5°C)였고, 시간당 평균 강수량 7.35mm, 최대 풍속 58.6km/h였습니다. 1961년 9월 16일, 오사카의 하늘을 태풍 낸시가 덮치며 역사적인 강풍이 불었다.",
       "significance": "관측 사상 최강 풍속을 기록한 태풍으로, 일본의 태풍 대비를 바꾼 재해다.",
       "sources": [
         {
@@ -193,7 +193,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "japan",
       "1961",

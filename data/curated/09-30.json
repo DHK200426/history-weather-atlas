@@ -98,24 +98,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 12.8,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 17.3,
       "temp_min_c": 8.5,
       "temp_max_c": 17.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 10.8,
       "station_distance_km": 3.3,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.3km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.9200&longitude=-122.2800&start_date=1968-09-30&end_date=1968-09-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.9200&longitude=-122.2800&start_date=1968-09-30&end_date=1968-09-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1968년 9월 30일, 보잉은 워싱턴주 에버렛의 새 공장에서 첫 747을 공개했다. 4발의 넓은 동체 항공기 '점보 제트'는 1970년 첫 상업 운항을 시작했다. 세계를 훨씬 싸고 많은 사람이 오가게 한 항공기의 탄생이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 워싱턴주 에버렛 격자는 흐림(WMO 3)에 최저 8.5°C·최고 17.9°C(일평균 12.8°C)였고, 강수량 0.0mm, 최대 풍속 10.8km/h였습니다. 1968년 9월 30일, 흐린 에버렛의 하늘 아래로 거대한 747의 동체가 모습을 드러냈다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 워싱턴주 에버렛 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 17.3°C(이날 최저 8.5°C·최고 17.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 10.8km/h였습니다. 1968년 9월 30일, 구름 많은 에버렛의 하늘 아래로 거대한 747의 동체가 모습을 드러냈다.",
       "significance": "대중 항공 여행 시대를 연 대형 여객기로, 국제 항공의 규모를 바꿨다.",
       "sources": [
         {
@@ -174,24 +174,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "폭우",
-      "wmo_code": 65,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 63,
       "temp_c": 27.7,
       "temp_min_c": 26.7,
       "temp_max_c": 28.3,
-      "precip_mm": 96.1,
+      "precip_mm": 3.4,
       "wind_kmh_max": 88.7,
       "station_distance_km": 5.1,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.1km) — 격자 평균값으로 국지 기상과 차이가 있을 수 있음",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.1km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.5000&longitude=-72.0000&start_date=2016-09-30&end_date=2016-09-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.5000&longitude=-72.0000&start_date=2016-09-30&end_date=2016-09-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2016년 9월 30일, 허리케인 매튜가 5등급으로 세력을 키워 카리브해 남부를 지나갔다. 매튜는 이어 아이티와 쿠바, 바하마를 강타하며 큰 인명 피해를 냈고, 미국 남동부 해안까지 위협했다. 2007년 이후 첫 5등급 허리케인이었다.",
-      "weather_context": "ERA5 재분석에서 이날 카리브해 남부 해상 격자는 폭우(WMO 65)에 최저 26.7°C·최고 28.3°C(일평균 27.7°C)였고, 강수량 96.1mm, 최대 풍속 88.7km/h였습니다. 2016년 9월 30일, 카리브해 남부의 하늘 아래로 허리케인 매튜가 5등급으로 커졌다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 카리브해 남부 해상 격자는 낮 12~15시 평균 비(WMO 63)에 27.7°C였고(이날 최저 26.7°C·최고 28.3°C), 시간당 평균 강수량 3.4mm, 최대 풍속 88.7km/h였습니다. 2016년 9월 30일, 카리브해 남부의 하늘 아래로 허리케인 매튜가 5등급으로 커졌다.",
       "significance": "2016년 카리브해와 미국 남동부를 위협한 대형 허리케인으로, 아이티에 큰 피해를 냈다.",
       "sources": [
         {
@@ -200,7 +200,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "rain",
     "tags": [
       "caribbean",
       "2016",
@@ -250,24 +250,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
       "wmo_code": 3,
-      "temp_c": 12.1,
+      "temp_c": 16.9,
       "temp_min_c": 6.8,
       "temp_max_c": 17.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 8.0,
       "station_distance_km": 1.9,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.9km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7656&longitude=8.2398&start_date=1981-09-30&end_date=1981-09-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7656&longitude=8.2398&start_date=1981-09-30&end_date=1981-09-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1981년 9월 30일, 서독 바덴바덴에서 열린 IOC 총회에서 서울이 1988년 하계올림픽 개최지로 결정됐다. 경합한 일본 나고야를 52표 대 27표로 꺾은 투표였다.",
-      "weather_context": "ERA5 재분석에서 이날 서독 바덴바덴 격자는 흐림(WMO 3)에 최저 6.8°C·최고 17.5°C(일평균 12.1°C)였고, 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서독 바덴바덴 격자는 낮 12~15시 평균 구름 많음(WMO 3)에 16.9°C였고(이날 최저 6.8°C·최고 17.5°C), 시간당 평균 강수량 0.0mm, 최대 풍속 8.0km/h였습니다.",
       "significance": "1964년 도쿄에 이어 아시아 두 번째 하계올림픽 개최로, 한국이 세계 무대에 이름을 올린 계기였다.",
       "sources": [
         {

@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 22.4,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 26.4,
       "temp_min_c": 19.6,
       "temp_max_c": 27.5,
-      "precip_mm": 6.3,
+      "precip_mm": 0.0,
       "wind_kmh_max": 13.2,
       "station_distance_km": 3.7,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.7km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1989-06-30&end_date=1989-06-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1989-06-30&end_date=1989-06-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1989년 6월 30일, 전국대학생대표자협의회(전대협) 대표 임수경이 평양에 도착해 제13차 세계청년학생축전에 참석했다. 그는 정부의 허가 없이 동베를린을 거쳐 북한으로 들어갔고, 8월 15일 문규현 신부와 함께 판문점을 통해 귀환하며 공개적으로 휴전선을 넘은 첫 민간인으로 기록됐다. 방북 사실이 알려지며 남한 사회에 큰 논란이 일었고, 그는 국가보안법 위반으로 처벌받았다.",
-      "weather_context": "ERA5 재분석에서 이날 조선민주주의인민공화국 평양 격자는 비(WMO 61)에 최저 19.6°C·최고 27.5°C(일평균 22.4°C)였고, 강수량 6.3mm, 최대 풍속 13.2km/h였습니다. 1989년 6월 30일, 여름 장마가 시작된 평양의 하늘 아래 임수경이 도착했다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 조선민주주의인민공화국 평양 격자는 낮 12~15시 평균 구름 많음(WMO 3), 26.4°C(이날 최저 19.6°C·최고 27.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.2km/h였습니다. 1989년 6월 30일, 여름 장마가 시작된 평양의 하늘 아래 임수경이 도착했다.",
       "significance": "1980년대 학생 통일운동의 상징적 사건으로, 남북 민간 교류 논쟁을 촉발했다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "cloud-mild",
     "tags": [
       "korea",
       "1989",
@@ -98,8 +98,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "hot",
-      "label": "더위",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 21.4,
       "temp_min_c": 13.7,
@@ -115,7 +115,7 @@
     },
     "editorial": {
       "summary": "1908년 6월 30일 아침 7시 14분경, 러시아 시베리아 툰구스카강 상공에서 거대한 천체가 폭발했다. 폭발의 충격파로 200km 밖의 창문이 깨지고 2,000제곱킬로미터가 넘는 숲의 나무들이 쓰러졌으며, 3명 이상이 숨진 것으로 알려졌다. 이 '툰구스카 사건'은 기록된 역사상 가장 큰 천체 충돌 폭발로, 원인이 무엇이었는지는 지금도 연구 중이다.",
-      "weather_context": "20CRv3 재분석에서 이날 러시아 시베리아 툰구스카강 격자는 최저 13.7°C·최고 29.2°C, 강수량 0.0mm의 더위 날씨로 재분석됩니다. 1908년 6월 30일 아침, 시베리아의 하늘을 지나간 거대한 불덩이가 숲 위에서 터졌다.",
+      "weather_context": "20CRv3 재분석에서 이날 러시아 시베리아 툰구스카강 격자는 최저 13.7°C·최고 29.2°C, 강수량 0.0mm로 재분석됐으며, 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 기록이 없습니다. 1908년 6월 30일 아침, 시베리아의 하늘을 지나간 거대한 불덩이가 숲 위에서 터졌다.",
       "significance": "기록상 가장 큰 천체 충돌 폭발로, 지구를 지키는 충돌 감시의 필요성을 일깨웠다.",
       "sources": [
         {
@@ -207,7 +207,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1905년 6월 30일, 스위스 베른의 하늘은 20CRv3 재분석 최저 11.5°C·최고 22.4°C의 비 내리는 날씨였다. 그 하늘 아래 '아인슈타인 특수상대성이론'의 장면이 남았다."
+    "whyThisDaySky": "20CRv3 재분석에서 1905년 6월 30일 스위스 베른의 하늘은 비였고, 최저 11.5°C·최고 22.4°C였다. 그 하늘 아래 '아인슈타인 특수상대성이론'의 순간이 기록됐다."
   },
   {
     "id": "world-congo-independence-1960",
@@ -232,24 +232,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 51,
-      "temp_c": 23.6,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 29.0,
       "temp_min_c": 18.0,
       "temp_max_c": 29.7,
-      "precip_mm": 0.1,
+      "precip_mm": 0.0,
       "wind_kmh_max": 6.8,
       "station_distance_km": 2.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.4419&longitude=15.2663&start_date=1960-06-30&end_date=1960-06-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.4419&longitude=15.2663&start_date=1960-06-30&end_date=1960-06-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1960년 6월 30일, 콩고 레오폴드빌(킨샤사)에서 '콩고 독립'의 장면이 펼쳐졌습니다. 벨기에 식민지가 독립하며 아프리카 17개국 독립의 물결이 거세졌다.",
-      "weather_context": "ERA5 재분석에서 이날 콩고 레오폴드빌(킨샤사) 격자는 이슬비(WMO 51)에 최저 18.0°C·최고 29.7°C(일평균 23.6°C)였고, 강수량 0.1mm, 최대 풍속 6.8km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 콩고 레오폴드빌(킨샤사) 격자는 낮 12~15시 평균 구름 많음(WMO 2)에 29.0°C(이날 최저 18.0°C·최고 29.7°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 6.8km/h였습니다.",
       "significance": "벨기에 식민지가 독립하며 아프리카 17개국 독립의 물결이 거세졌다.",
       "sources": [
         {
@@ -258,7 +258,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "world",
       "drizzle",
@@ -273,7 +273,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1960년 6월 30일, 콩고 레오폴드빌(킨샤사)의 하늘은 ERA5 재분석 최저 18.0°C·최고 29.7°C의 이슬비 날씨였다. 그 하늘 아래 '콩고 독립'의 장면이 남았다."
+    "whyThisDaySky": "1960년 6월 30일, 콩고 레오폴드빌(킨샤사)의 하늘은 ERA5 재분석 최저 18.0°C·최고 29.7°C의 구름 많음 날씨였다. '콩고 독립'의 장면도 같은 하늘 아래에서 펼쳐졌다."
   },
   {
     "id": "kr-tower-of-god-webtoon-start-2010",
@@ -298,24 +298,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 22.9,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 3,
+      "temp_c": 24.6,
       "temp_min_c": 20.0,
       "temp_max_c": 25.1,
-      "precip_mm": 1.4,
+      "precip_mm": 0.28,
       "wind_kmh_max": 7.6,
       "station_distance_km": 1.8,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.8km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2010-06-30&end_date=2010-06-30&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2010-06-30&end_date=2010-06-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2010년 6월 30일, SIU 작가의 《신의 탑》이 네이버 웹툰에서 연재를 시작했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 격자는 이슬비(WMO 53)에 최저 20.0°C·최고 25.1°C(일평균 22.9°C)였고, 강수량 1.4mm, 최대 풍속 7.6km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 격자는 낮 12~15시 평균 비(WMO 3)에 24.6°C(이날 최저 20.0°C·최고 25.1°C)였고, 시간당 평균 강수량 0.28mm, 최대 풍속 7.6km/h였습니다.",
       "significance": "《신의 탑》은 세계적으로 읽히는 한국 웹툰의 대표작으로 자리 잡았다.",
       "sources": [
         {
@@ -324,7 +324,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "rain",
     "tags": [
       "webtoon",
       "tower-of-god",
@@ -339,7 +339,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2010년 6월 30일, 가랑비가 내리던 서울의 하늘 아래 SIU의 《신의 탑》이 네이버 웹툰에서 첫 연재를 시작했다.",
+    "whyThisDaySky": "2010년 6월 30일, 비 내리는 서울의 하늘 아래 SIU의 《신의 탑》이 네이버 웹툰에서 첫 연재를 시작했다.",
     "time_of_day": null,
     "local_time_label": null
   }

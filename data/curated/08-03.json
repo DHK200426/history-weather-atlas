@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 25.4,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 29.2,
       "temp_min_c": 20.9,
       "temp_max_c": 29.8,
       "precip_mm": 0.0,
       "wind_kmh_max": 13.8,
       "station_distance_km": 3.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8600&longitude=128.5000&start_date=1950-08-03&end_date=1950-08-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8600&longitude=128.5000&start_date=1950-08-03&end_date=1950-08-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1950년 8월 3일, 유엔군은 마산-왜관-영덕을 잇는 낙동강 방어선을 형성하고 북한군의 남진에 맞섰다. 칠곡 다부동 일대에서는 국군 제1사단이 북한군의 대공세를 막아냈고, 이날 왜관 철교도 폭파됐다. 다부동 전투는 대구로 향하던 북한군의 진출을 꺾은 격전으로 꼽힌다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 경상북도 칠곡 다부동 격자는 흐림(WMO 3)에 최저 20.9°C·최고 29.8°C(일평균 25.4°C)였고, 강수량 0.0mm, 최대 풍속 13.8km/h였습니다. 1950년 8월 3일, 흐린 여름 하늘 아래 낙동강 방어선의 다부동에서 국군과 북한군이 맞붙었다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 경상북도 칠곡 다부동 격자는 낮 12~15시 평균 구름 조금(WMO 2), 29.2°C(이날 최저 20.9°C·최고 29.8°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 13.8km/h였습니다. 1950년 8월 3일, 구름 조금 낀 여름 하늘 아래 낙동강 방어선의 다부동에서 국군과 북한군이 맞붙었다.",
       "significance": "낙동강 방어선을 지켜낸 대표 전투로, 인천상륙작전과 반격의 발판이 됐다.",
       "sources": [
         {
@@ -62,7 +62,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-25",
-    "whyThisDaySky": "1950년 8월 3일, 흐린 여름 하늘 아래 다부동에서 낙동강 방어선이 세워졌다."
+    "whyThisDaySky": "1950년 8월 3일, 구름 조금 낀 여름 하늘 아래 다부동에서 낙동강 방어선이 세워졌다."
   },
   {
     "id": "world-messenger-launch-2004",
@@ -87,24 +87,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 26.9,
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 3,
+      "temp_c": 28.5,
       "temp_min_c": 25.5,
       "temp_max_c": 29.0,
-      "precip_mm": 0.9,
+      "precip_mm": 0.15,
       "wind_kmh_max": 21.7,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=2004-08-03&end_date=2004-08-03&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4700&longitude=-80.5600&start_date=2004-08-03&end_date=2004-08-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2004년 8월 3일, NASA의 메신저(MESSENGER) 탐사선이 플로리다주 케이프커내버럴에서 델타 II 로켓으로 발사됐다. 메신저호는 지구·금성·수성을 여러 번 돌며 속도를 줄인 끝에 2011년 수성 궤도에 진입했다. 수성의 지질·자기장·대기를 조사한 첫 궤도 탐사 임무였다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 이슬비(WMO 53)에 최저 25.5°C·최고 29.0°C(일평균 26.9°C)였고, 강수량 0.9mm, 최대 풍속 21.7km/h였습니다. 2004년 8월 3일, 이슬비가 내리는 케이프커내버럴의 하늘로 메신저호가 떠올랐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 플로리다주 케이프커내버럴 격자는 낮 12~15시 평균 비(WMO 3)에 28.5°C였고(이날 최저 25.5°C·최고 29.0°C), 시간당 평균 강수량 0.15mm, 최대 풍속 21.7km/h였습니다. 2004년 8월 3일, 비 내리는 케이프커내버럴의 하늘로 메신저호가 떠올랐다.",
       "significance": "수성 궤도에 들어간 첫 탐사선으로, 태양계 안쪽 행성 연구의 문을 열었다.",
       "sources": [
         {
@@ -113,7 +113,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "rain",
     "tags": [
       "space",
       "2004",
@@ -138,6 +138,6 @@
       "captionKo": "2004년 8월 3일 델타 II 로켓으로 발사되는 수성 탐사선 메신저호",
       "verified": true
     },
-    "whyThisDaySky": "2004년 8월 3일, 이슬비 내리는 플로리다 하늘을 수성 탐사선 메신저호가 가르며 올랐다."
+    "whyThisDaySky": "2004년 8월 3일, 비 내리는 플로리다 하늘을 수성 탐사선 메신저호가 가르며 올랐다."
   }
 ]

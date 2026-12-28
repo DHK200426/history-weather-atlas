@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 23.0,
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.3,
       "temp_min_c": 19.2,
       "temp_max_c": 26.0,
-      "precip_mm": 4.8,
+      "precip_mm": 0.0,
       "wind_kmh_max": 22.1,
       "station_distance_km": 4.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 02시(분 30) 기준(격자 중심 거리 4.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5175&longitude=126.9588&start_date=1950-06-28&end_date=1950-06-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5175&longitude=126.9588&start_date=1950-06-28&end_date=1950-06-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1950년 6월 28일 새벽 2시 30분, 국군이 북한군의 남진을 늦추기 위해 한강 인도교를 폭파했다. 폭파는 피난민과 군인, 물자로 붐비던 다리 위에서 일어나 500~800명이 숨진 것으로 추정됐고, 서울은 같은 날 북한군에게 점령됐다. 조기 폭파로 많은 시민과 병력이 강북에 남겨졌다는 비판이 뒤따랐다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 한강 인도교 격자는 이슬비(WMO 53)에 최저 19.2°C·최고 26.0°C(일평균 23.0°C)였고, 강수량 4.8mm, 최대 풍속 22.1km/h였습니다. 1950년 6월 28일 새벽, 한강 위로 폭음이 울리며 서울의 마지막 다리가 끊어졌다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 대한민국 서울 한강 인도교 격자는 사건 현지 시각 2시 30분 기준 흐림(WMO 3), 21.3°C(이날 최저 19.2°C·최고 26.0°C)였고, 시간당 강수량 0.0mm, 최대 풍속 22.1km/h였습니다. 1950년 6월 28일 새벽, 한강 위로 폭음이 울리며 서울의 마지막 다리가 끊어졌다.",
       "significance": "한국전쟁 초기의 비극적 장면으로, 서울 함락과 피난민의 참상을 상징한다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "cloud-mild",
     "tags": [
       "korea",
       "1950",
@@ -89,8 +89,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 14.7,
       "temp_min_c": 8.2,
@@ -106,7 +106,7 @@
     },
     "editorial": {
       "summary": "1914년 6월 28일, 오스트리아-헝가리 제국의 황위 계승자 프란츠 페르디난트 대공과 아내 소피가 보스니아의 사라예보를 방문했다가 세르비아계 청년 가브릴로 프린치프가 쏜 총에 맞아 숨졌다. 이날 오전 첫 폭탄 공격을 피한 대공 부부는 기사를 바꾸는 과정에서 우연히 다시 암살자의 앞에 섰다. 한 달 뒤 오스트리아-헝가리가 세르비아에 선전포고하며 1차 세계대전이 시작됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 오스트리아-헝가리 사라예보 격자는 최저 8.2°C·최고 21.2°C, 강수량 1.4mm의 비 없음 날씨로 재분석됩니다. 1914년 6월 28일, 사라예보의 여름 하늘 아래 대공 부부의 차가 길 위에 멈춰 섰다.",
+      "weather_context": "20CRv3 재분석 기준 이날 오스트리아-헝가리 사라예보 격자는 최저 8.2°C·최고 21.2°C, 강수량 1.4mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1914년 6월 28일, 사라예보의 여름 하늘 아래 대공 부부의 차가 길 위에 멈춰 섰다.",
       "significance": "1차 세계대전의 직접적 도화선으로, 20세기 세계사의 방향을 바꿨다.",
       "sources": [
         {
@@ -165,8 +165,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 12.9,
       "temp_min_c": 7.9,
@@ -181,8 +181,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=48.8049&longitude=2.1204&time_start=1919-06-28T00:00:00Z&time_end=1919-06-28T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1919년 6월 28일, 프랑스 베르사유 궁전에서 '베르사유 조약'의 장면이 펼쳐졌습니다. 제1차 세계대전을 공식 종결하고 독일에 배상과 영토 할양을 강요했다.",
-      "weather_context": "20CRv3 재분석에서 이날 프랑스 베르사유 궁전 격자는 최저 7.9°C·최고 18.0°C, 강수량 0.7mm의 구름 조금 낀 날씨로 재분석됩니다.",
+      "summary": "1919년 6월 28일, 프랑스 베르사유 궁전에서 '베르사유 조약'의 한 장면이 펼쳐졌습니다. 제1차 세계대전을 공식 종결하고 독일에 배상과 영토 할양을 강요했다.",
+      "weather_context": "20CRv3 재분석에서 이날 프랑스 베르사유 궁전 격자의 기온은 최저 7.9°C·최고 18.0°C, 강수량은 0.7mm였습니다. 구름 정보가 없는 20CRv3에서는 하늘 상태가 기록 없음으로 남습니다.",
       "significance": "제1차 세계대전을 공식 종결하고 독일에 배상과 영토 할양을 강요했다.",
       "sources": [
         {
@@ -206,7 +206,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1919년 6월 28일, 프랑스 베르사유 궁전의 하늘은 20CRv3 재분석 최저 7.9°C·최고 18.0°C의 구름 조금 낀 날씨였다. 그 하늘 아래 '베르사유 조약'의 장면이 남았다."
+    "whyThisDaySky": "1919년 6월 28일, 프랑스 베르사유 궁전의 하늘은 20CRv3 재분석 최저 7.9°C·최고 18.0°C의 기온이었고, 하늘 상태는 기록이 없었다. 그 하늘 아래 '베르사유 조약'의 장면이 남았다."
   },
   {
     "id": "world-stonewall-riots-1969",
@@ -231,24 +231,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 26.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 31.8,
       "temp_min_c": 21.1,
       "temp_max_c": 33.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 17.0,
       "station_distance_km": 3.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 3.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7336&longitude=-74.0027&start_date=1969-06-28&end_date=1969-06-28&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7336&longitude=-74.0027&start_date=1969-06-28&end_date=1969-06-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1969년 6월 28일, 미국 뉴욕 스톤월 인에서 '스톤월 항쟁'의 장면이 펼쳐졌습니다. 경찰 단속에 맞선 항쟁으로 현대 LGBTQ+ 권리 운동이 시작됐다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 스톤월 인 격자는 흐림(WMO 3)에 최저 21.1°C·최고 33.1°C(일평균 26.8°C)였고, 강수량 0.0mm, 최대 풍속 17.0km/h였습니다.",
+      "summary": "1969년 6월 28일, 미국 뉴욕 스톤월 인에서 '스톤월 항쟁'의 한 장면이 펼쳐졌습니다. 경찰 단속에 맞선 항쟁으로 현대 LGBTQ+ 권리 운동이 시작됐다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 미국 뉴욕 스톤월 인 격자는 낮 12~15시 평균 맑음(WMO 0)에 31.8°C(이날 최저 21.1°C·최고 33.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 17.0km/h였습니다.",
       "significance": "경찰 단속에 맞선 항쟁으로 현대 LGBTQ+ 권리 운동이 시작됐다.",
       "sources": [
         {
@@ -257,7 +257,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "world",
       "overcast",
@@ -272,6 +272,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1969년 6월 28일, 미국 뉴욕 스톤월 인의 하늘은 ERA5 재분석 최저 21.1°C·최고 33.1°C의 흐림 날씨였다. 그 하늘 아래 '스톤월 항쟁'의 장면이 남았다."
+    "whyThisDaySky": "ERA5 재분석에서 1969년 6월 28일 미국 뉴욕 스톤월 인의 하늘은 맑음이었고, 최저 21.1°C·최고 33.1°C였다. 그 하늘 아래 '스톤월 항쟁'의 장면이 남았다."
   }
 ]

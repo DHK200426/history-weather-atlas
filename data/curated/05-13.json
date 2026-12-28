@@ -22,8 +22,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "비 없음",
+      "condition_code": "unknown",
+      "label": "기록 없음",
       "wmo_code": null,
       "temp_c": 10.7,
       "temp_min_c": 5.7,
@@ -39,7 +39,7 @@
     },
     "editorial": {
       "summary": "1861년 5월 13일, 호주 윈저의 존 테벗이 밝은 혜성(C/1861 J1)을 발견했다. 혜성은 6월 말 북반구에서도 눈으로 보일 만큼 밝아졌고, 길고 밝은 꼬리가 한 달 이상 하늘을 가로질러 19세기 가장 밝은 혜성 중 하나로 기록됐다. 남북전쟁이 시작된 해여서 많은 사람이 이를 전조로 여겼다.",
-      "weather_context": "20CRv3 재분석에서 이날 호주 뉴사우스웨일스 윈저 격자는 최저 5.7°C·최고 15.6°C, 강수량 0.0mm의 비 없음 날씨로 재분석됩니다. 1861년 5월 13일, 호주의 밤하늘에 새로운 혜성이 나타나 석 달 동안 맨눈으로 보였다.",
+      "weather_context": "20CRv3 재분석 기준 이날 호주 뉴사우스웨일스 윈저 격자는 최저 5.7°C·최고 15.6°C, 강수량 0.0mm로 나타났습니다. 20CRv3는 구름 정보를 제공하지 않아 하늘 상태는 '기록 없음'입니다. 1861년 5월 13일, 호주의 밤하늘에 새로운 혜성이 나타나 석 달 동안 맨눈으로 보였다.",
       "significance": "19세기 8대 대혜성 중 하나로, 맨눈 천문 관측의 역사에 남은 대상이다.",
       "sources": [
         {
@@ -99,24 +99,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "partly-cloudy",
-      "label": "구름 조금",
-      "wmo_code": 1,
-      "temp_c": 11.1,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.0,
       "temp_min_c": 6.1,
       "temp_max_c": 16.9,
       "precip_mm": 0.0,
       "wind_kmh_max": 20.4,
       "station_distance_km": 2.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.0692&longitude=-1.0220&start_date=1950-05-13&end_date=1950-05-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.0692&longitude=-1.0220&start_date=1950-05-13&end_date=1950-05-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1950년 5월 13일, 영국 실버스톤 서킷에서 제1회 F1 세계선수권 그랑프리가 열렸다. 주세페 파리나가 첫 우승을 차지했다.",
-      "weather_context": "ERA5 재분석에서 이날 영국 실버스톤 서킷 격자는 구름 조금(WMO 1)에 최저 6.1°C·최고 16.9°C(일평균 11.1°C)였고, 강수량 0.0mm, 최대 풍속 20.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 영국 실버스톤 서킷 격자는 낮 12~15시 평균 맑음(WMO 0), 16.0°C(이날 최저 6.1°C·최고 16.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 20.4km/h였습니다.",
       "significance": "실버스톤의 첫 그랑프리는 F1 세계선수권의 출발점이 됐다.",
       "sources": [
         {
@@ -125,7 +125,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "formula-1",
       "silverstone",
@@ -140,7 +140,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1950년 5월 13일, 구름 조금 낀 영국의 하늘 아래 실버스톤에서 열린 첫 F1 세계선수권 대회에서 주세페 파리나가 첫 우승을 차지했다.",
+    "whyThisDaySky": "1950년 5월 13일, 맑은 영국의 하늘 아래 실버스톤에서 열린 첫 F1 세계선수권 대회에서 주세페 파리나가 첫 우승을 차지했다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -170,21 +170,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 12.9,
+      "temp_c": 15.0,
       "temp_min_c": 10.7,
       "temp_max_c": 15.3,
       "precip_mm": 0.0,
       "wind_kmh_max": 25.3,
       "station_distance_km": 1.5,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.5km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.5km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2024-05-13&end_date=2024-05-13&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2024-05-13&end_date=2024-05-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "2024년 5월 13일, 오픈AI가 GPT-4o를 공개했다. 실시간 음성 대화가 가능해진 모델이었다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 캘리포니아주 샌프란시스코 격자는 흐림(WMO 3)에 최저 10.7°C·최고 15.3°C(일평균 12.9°C)였고, 강수량 0.0mm, 최대 풍속 25.3km/h였습니다.",
+      "weather_context": "이날 미국 캘리포니아주 샌프란시스코 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 흐림(WMO 3), 15.0°C(이날 최저 10.7°C·최고 15.3°C), 시간당 평균 강수량 0.0mm, 최대 풍속 25.3km/h였습니다.",
       "significance": "GPT-4o는 AI와 목소리로 대화하는 시대를 앞당긴 발표로 평가됐다.",
       "sources": [
         {

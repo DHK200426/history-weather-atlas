@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 15.1,
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 16.2,
       "temp_min_c": 14.0,
       "temp_max_c": 16.5,
       "precip_mm": 0.0,
       "wind_kmh_max": 19.5,
       "station_distance_km": 5.4,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 5.4km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 17시(분 06) 기준(격자 중심 거리 5.4km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4800&longitude=-16.3400&start_date=1977-03-27&end_date=1977-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4800&longitude=-16.3400&start_date=1977-03-27&end_date=1977-03-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1977년 3월 27일, 카나리아 제도 테네리페의 로스 로데오스 공항에서 KLM 4805편과 팬암 1736편 두 대의 보잉 747이 안개로 시야가 가려진 활주로에서 충돌했다. 탑승자 583명이 숨져 항공 역사상 최악의 참사로 남았다.",
-      "weather_context": "ERA5 재분석에서 이날 스페인 카나리아 제도 테네리페 로스 로데오스 공항 격자는 흐림(WMO 3)에 최저 14.0°C·최고 16.5°C(일평균 15.1°C)였고, 강수량 0.0mm, 최대 풍속 19.5km/h였습니다. 1977년 3월 27일, 짙은 안개가 테네리페의 활주로를 덮은 사이 두 대의 점보 제트기가 부딪혔다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 스페인 카나리아 제도 테네리페 로스 로데오스 공항 격자는 사건 현지 시각 17시 06분 기준 구름 많음(WMO 2)에 16.2°C(이날 최저 14.0°C·최고 16.5°C)였고, 시간당 강수량 0.0mm, 최대 풍속 19.5km/h였습니다. 1977년 3월 27일, 짙은 안개가 테네리페의 활주로를 덮은 사이 두 대의 점보 제트기가 부딪혔다.",
       "significance": "항공 역사상 최악의 참사로, 공항의 안개 대비 절차와 조종사 간 통신 규정이 바뀌었다.",
       "sources": [
         {
@@ -100,24 +100,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
-      "wmo_code": 61,
-      "temp_c": 4.7,
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 4.5,
       "temp_min_c": 3.9,
       "temp_max_c": 6.0,
-      "precip_mm": 7.6,
+      "precip_mm": 0.15,
       "wind_kmh_max": 57.3,
       "station_distance_km": 2.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.5000&longitude=3.2000&start_date=1980-03-27&end_date=1980-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.5000&longitude=3.2000&start_date=1980-03-27&end_date=1980-03-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1980년 3월 27일, 북해 에코피스크 유전에 있던 노르웨이 반잠수식 시추선 알렉산더 L. 키엘란드호가 거센 파도와 강풍 속에서 뒤집혔다. 승선원 212명 중 123명이 숨져 제2차 세계대전 이후 노르웨이 바다 최악의 참사가 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 북해 에코피스크 유전 격자는 비(WMO 61)에 최저 3.9°C·최고 6.0°C(일평균 4.7°C)였고, 강수량 7.6mm, 최대 풍속 57.3km/h였습니다. 1980년 3월 27일, 북해의 10m 파도와 강풍 앞에서 거대한 시추선이 기울어 뒤집혔다.",
+      "weather_context": "이날 북해 에코피스크 유전 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 이슬비(WMO 51), 4.5°C(이날 최저 3.9°C·최고 6.0°C), 시간당 평균 강수량 0.15mm, 최대 풍속 57.3km/h였습니다. 1980년 3월 27일, 북해의 10m 파도와 강풍 앞에서 거대한 시추선이 기울어 뒤집혔다.",
       "significance": "북해 석유 시추의 안전 규정과 구조 장비 기준을 전면적으로 바꾼 참사였다.",
       "sources": [
         {
@@ -126,7 +126,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "drizzle-night",
     "tags": [
       "oil-rig",
       "1980",
@@ -177,24 +177,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 5.2,
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 10.7,
       "temp_min_c": -1.1,
       "temp_max_c": 11.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 11.4,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5667&longitude=127.0064&start_date=1982-03-27&end_date=1982-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5667&longitude=127.0064&start_date=1982-03-27&end_date=1982-03-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1982년 3월 27일, 서울 동대문야구장에서 MBC 청룡과 삼성 라이온즈의 경기로 한국 프로야구가 개막했다. 이날 이종도는 끝내기 만루홈런을 터뜨려 MBC의 11-7 역전승을 이끌었다.",
-      "weather_context": "ERA5 재분석에서 이날 서울 동대문야구장 격자는 흐림(WMO 3)에 최저 -1.1°C·최고 11.2°C(일평균 5.2°C)였고, 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 서울 동대문야구장 격자는 낮 12~15시 평균 구름 조금(WMO 2)에 10.7°C였고(이날 최저 -1.1°C·최고 11.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 11.4km/h였습니다.",
       "significance": "한국 프로야구 원년 개막전으로, 1982년 6개 구단 출범과 함께 야구가 국민 스포츠로 자리 잡는 문을 열었다.",
       "sources": [
         {
@@ -218,7 +218,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1982년 3월 27일, 살짝 얼었던 아침을 지나 흐린 봄 하늘 아래 동대문야구장에 프로야구 첫 공이 떨어졌다.",
+    "whyThisDaySky": "1982년 3월 27일, 살짝 얼었던 아침을 지나 구름 조금 낀 봄 하늘 아래 동대문야구장에 프로야구 첫 공이 떨어졌다.",
     "time_of_day": null,
     "local_time_label": null
   },
@@ -245,24 +245,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "overcast",
-      "label": "흐림",
-      "wmo_code": 3,
-      "temp_c": 6.4,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 11.9,
       "temp_min_c": 1.0,
       "temp_max_c": 13.1,
       "precip_mm": 0.0,
       "wind_kmh_max": 15.1,
       "station_distance_km": 4.2,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 4.2km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1952-03-27&end_date=1952-03-27&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1952-03-27&end_date=1952-03-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1952년 3월 27일, 뉴욕 라디오시티 뮤직홀에서 진 켈리 주연의 뮤지컬 영화 《사랑은 비를 타고》가 개봉했다. 우산을 들고 빗속을 걷는 장면이 영화사에 남았다.",
-      "weather_context": "ERA5 재분석에서 이날 미국 뉴욕 격자는 흐림(WMO 3)에 최저 1.0°C·최고 13.1°C(일평균 6.4°C)였고, 강수량 0.0mm, 최대 풍속 15.1km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석 기준 이날 미국 뉴욕 격자는 낮 12~15시 평균 맑음(WMO 0), 11.9°C(이날 최저 1.0°C·최고 13.1°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 15.1km/h였습니다.",
       "significance": "《사랑은 비를 타고》는 뮤지컬 영화의 고전으로 오늘날까지 사랑받고 있다.",
       "sources": [
         {
@@ -271,7 +271,7 @@
         }
       ]
     },
-    "card_tone": "cloud-mild",
+    "card_tone": "clear-mild",
     "tags": [
       "film",
       "singin-in-the-rain",
@@ -286,7 +286,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1952년 3월 27일, 잔뜩 흐린 뉴욕의 하늘 아래 진 켈리가 우산을 들고 빗속을 걷는 장면으로 기억되는 뮤지컬 영화가 라디오시티에서 개봉했다.",
+    "whyThisDaySky": "1952년 3월 27일, 맑은 뉴욕의 하늘 아래 진 켈리가 우산을 들고 빗속을 걷는 장면으로 기억되는 뮤지컬 영화가 라디오시티에서 개봉했다.",
     "time_of_day": null,
     "local_time_label": null
   }

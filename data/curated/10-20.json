@@ -22,24 +22,24 @@
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "drizzle",
-      "label": "이슬비",
-      "wmo_code": 53,
-      "temp_c": 21.8,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.6,
       "temp_min_c": 17.1,
       "temp_max_c": 25.9,
-      "precip_mm": 1.3,
+      "precip_mm": 0.05,
       "wind_kmh_max": 30.9,
       "station_distance_km": 2.0,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 2.0km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.0km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.8568&longitude=151.2151&start_date=1973-10-20&end_date=1973-10-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.8568&longitude=151.2151&start_date=1973-10-20&end_date=1973-10-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1973년 10월 20일, 엘리자베스 2세 영국 여왕이 14년 공사 끝에 완공된 시드니 오페라 하우스를 공식 개관했다. 덴마크 건축가 예른 우촌이 설계한 조개껍질 모양의 지붕이 시드니 하버의 풍경을 바꿔 놓았다. 2007년 유네스코 세계유산이 됐고, 호주의 대표적 상징이 됐다.",
-      "weather_context": "ERA5 재분석에서 이날 호주 시드니 베넬롱 포인트 격자는 이슬비(WMO 53)에 최저 17.1°C·최고 25.9°C(일평균 21.8°C)였고, 강수량 1.3mm, 최대 풍속 30.9km/h였습니다. 1973년 10월 20일, 시드니 하버의 하늘 아래로 오페라 하우스의 흰 지붕이 열렸다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 호주 시드니 베넬롱 포인트 격자는 낮 12~15시 평균 맑음(WMO 0)에 25.6°C였고(이날 최저 17.1°C·최고 25.9°C), 시간당 평균 강수량 0.05mm, 최대 풍속 30.9km/h였습니다. 1973년 10월 20일, 시드니 하버의 하늘 아래로 오페라 하우스의 흰 지붕이 열렸다.",
       "significance": "20세기 건축의 걸작이자 호주의 상징이 된 공공 건축물의 개관이다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "drizzle-night",
+    "card_tone": "clear-mild",
     "tags": [
       "australia",
       "1973",
@@ -101,21 +101,21 @@
       "condition_code": "overcast",
       "label": "흐림",
       "wmo_code": 3,
-      "temp_c": 14.1,
+      "temp_c": 20.2,
       "temp_min_c": 7.2,
       "temp_max_c": 21.2,
       "precip_mm": 0.0,
       "wind_kmh_max": 12.9,
       "station_distance_km": 1.6,
-      "uncertainty": "ERA5 ~25km 격자 일별 재분석 값 (격자 중심 거리 1.6km)",
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.6km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5796&longitude=126.9770&start_date=1969-10-20&end_date=1969-10-20&daily=weather_code,temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5796&longitude=126.9770&start_date=1969-10-20&end_date=1969-10-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1969년 10월 20일, 경복궁 뒷뜰의 옛 조선총독부 미술관 건물에서 국립현대미술관이 공식 개관했다.",
-      "weather_context": "ERA5 재분석에서 이날 대한민국 서울 경복궁 격자는 흐림(WMO 3)에 최저 7.2°C·최고 21.2°C(일평균 14.1°C)였고, 강수량 0.0mm, 최대 풍속 12.9km/h였습니다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 대한민국 서울 경복궁 격자는 낮 12~15시 평균 흐림(WMO 3)에 20.2°C였고(이날 최저 7.2°C·최고 21.2°C), 시간당 평균 강수량 0.0mm, 최대 풍속 12.9km/h였습니다.",
       "significance": "국립현대미술관은 한국 현대미술의 중심 기관으로 성장했다.",
       "sources": [
         {
