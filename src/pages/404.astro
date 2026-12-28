@@ -6,8 +6,29 @@ import { getWeatherEmoji } from '@/lib/theme';
 
 const t = getMessages('ko');
 const index = loadAtlasIndexSync('ko');
-const FEATURED_SAMPLE_DAYS = ['01-01', '02-29', '03-01', '06-25', '07-20', '08-15', '11-09', '12-24'];
-const availableDays = FEATURED_SAMPLE_DAYS.filter((d) => Boolean(index.days[d]));
+const allDays = Object.keys(index.days).sort();
+const SAMPLE_SLOTS = 8;
+const availableDays: string[] = [];
+if (allDays.length <= SAMPLE_SLOTS) {
+  availableDays.push(...allDays);
+} else {
+  const bucketSize = allDays.length / SAMPLE_SLOTS;
+  for (let i = 0; i < SAMPLE_SLOTS; i++) {
+    const start = Math.floor(i * bucketSize);
+    const end = Math.min(allDays.length, Math.floor((i + 1) * bucketSize));
+    let best = allDays[start];
+    let bestCount = index.days[best]?.count ?? 0;
+    for (let j = start + 1; j < end; j++) {
+      const candidate = allDays[j];
+      const c = index.days[candidate]?.count ?? 0;
+      if (c > bestCount) {
+        best = candidate;
+        bestCount = c;
+      }
+    }
+    availableDays.push(best);
+  }
+}
 ---
 
 <BaseLayout

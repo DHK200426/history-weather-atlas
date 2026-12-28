@@ -91,6 +91,7 @@ export function EventDetailView({
   const capturedElRef = useRef<HTMLElement | null>(null);
   const axisRef = useRef<'none' | 'x' | 'y'>('none');
   const slideRefs = useRef<Record<string, HTMLElement | null>>({});
+  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const didMountRef = useRef(false);
 
   useFocusTrap(Boolean(onClose) && transitionPhase === 'enter', rootRef);
@@ -441,7 +442,8 @@ export function EventDetailView({
       try {
         await navigator.share(shareData);
         return;
-      } catch {
+      } catch (err) {
+        if (err instanceof Error && err.name === 'AbortError') return;
         // Fallback to clipboard copy
       }
     }
@@ -573,6 +575,7 @@ export function EventDetailView({
         timeOfDay={event.time_of_day}
         moonPhase={moonPhase}
         blurProgress={blurProgress}
+        paused={trustOpen}
       />
 
       {/* 360px-safe Liquid Glass Top Header with Sliding Segmented Tabs */}
@@ -624,12 +627,29 @@ export function EventDetailView({
               return (
                 <button
                   key={s.key}
+                  ref={(el) => {
+                    tabRefs.current[idx] = el;
+                  }}
                   id={`hwa-tab-${s.key}`}
                   type="button"
                   role="tab"
+                  tabIndex={active ? 0 : -1}
                   aria-selected={active}
                   aria-controls={`hwa-panel-${s.key}`}
                   onClick={() => goToSlide(idx)}
+                  onKeyDown={(e) => {
+                    let nextIdx: number | null = null;
+                    if (e.key === 'ArrowRight') nextIdx = (idx + 1) % totalSlides;
+                    else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + totalSlides) % totalSlides;
+                    else if (e.key === 'Home') nextIdx = 0;
+                    else if (e.key === 'End') nextIdx = totalSlides - 1;
+                    if (nextIdx !== null) {
+                      e.preventDefault();
+                      e.stopPropagation();
+                      goToSlide(nextIdx);
+                      tabRefs.current[nextIdx]?.focus({ preventScroll: true });
+                    }
+                  }}
                   class={`relative z-10 min-h-[44px] whitespace-nowrap rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors duration-200 sm:min-h-[36px] sm:px-4 ${
                     active
                       ? 'text-[var(--hwa-chip-active-text)]'

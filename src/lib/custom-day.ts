@@ -421,6 +421,68 @@ export function formatKoreanIsoDate(dateIso: string): string {
   return `${y}년 ${m}월 ${d}일`;
 }
 
+const ALLOWED_CONDITION_CODES: ReadonlySet<string> = new Set<ConditionCode>([
+  'clear',
+  'partly-cloudy',
+  'overcast',
+  'fog',
+  'drizzle',
+  'rain',
+  'heavy-rain',
+  'shower',
+  'snow',
+  'sleet',
+  'wind',
+  'thunderstorm',
+  'hot',
+  'cold',
+  'unknown',
+]);
+
+function isNullableFinite(val: unknown): val is number | null {
+  return val === null || isFiniteNumber(val);
+}
+
+function isValidCustomDayRecord(item: unknown): item is CustomDayRecord {
+  if (!item || typeof item !== 'object') return false;
+  const r = item as Record<string, unknown>;
+  if (
+    typeof r.id !== 'string' ||
+    r.id.length === 0 ||
+    typeof r.title !== 'string' ||
+    typeof r.date !== 'string' ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(r.date) ||
+    typeof r.city !== 'string' ||
+    r.city.length === 0 ||
+    typeof r.country !== 'string' ||
+    !isFiniteNumber(r.lat) ||
+    r.lat < -90 ||
+    r.lat > 90 ||
+    !isFiniteNumber(r.lon) ||
+    r.lon < -180 ||
+    r.lon > 180 ||
+    typeof r.createdAt !== 'string'
+  ) {
+    return false;
+  }
+  const w = r.weather;
+  if (!w || typeof w !== 'object') return false;
+  const wo = w as Record<string, unknown>;
+  return (
+    typeof wo.conditionCode === 'string' &&
+    ALLOWED_CONDITION_CODES.has(wo.conditionCode) &&
+    typeof wo.label === 'string' &&
+    isNullableFinite(wo.wmoCode) &&
+    isNullableFinite(wo.tempMeanC) &&
+    isNullableFinite(wo.tempMinC) &&
+    isNullableFinite(wo.tempMaxC) &&
+    isNullableFinite(wo.precipMm) &&
+    isNullableFinite(wo.windKmhMax) &&
+    isNullableFinite(wo.stationDistanceKm) &&
+    typeof wo.sourceUrl === 'string'
+  );
+}
+
 export function loadCustomDays(): CustomDayRecord[] {
   if (typeof window === 'undefined') return [];
   try {
@@ -428,10 +490,7 @@ export function loadCustomDays(): CustomDayRecord[] {
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
-    return parsed.filter(
-      (item): item is CustomDayRecord =>
-        Boolean(item && typeof item.id === 'string' && typeof item.date === 'string' && item.weather),
-    );
+    return parsed.filter(isValidCustomDayRecord).slice(0, MAX_SAVED_CUSTOM_DAYS);
   } catch {
     return [];
   }
@@ -483,12 +542,14 @@ export function parseCustomShareParams(search: string): CustomShareParams | null
   if (params.get('custom') !== '1') return null;
 
   const date = (params.get('d') ?? '').trim();
-  const lat = Number.parseFloat(params.get('lat') ?? '');
-  const lon = Number.parseFloat(params.get('lon') ?? '');
+  const latRaw = (params.get('lat') ?? '').trim();
+  const lonRaw = (params.get('lon') ?? '').trim();
+  const lat = latRaw === '' ? Number.NaN : Number(latRaw);
+  const lon = lonRaw === '' ? Number.NaN : Number(lonRaw);
   const city = (params.get('city') ?? '').trim().slice(0, 48);
   const title = (params.get('t') ?? '').trim().slice(0, 48) || DEFAULT_CUSTOM_TITLE;
 
-  if (!city || !isFiniteNumber(lat) || !isFiniteNumber(lon)) return null;
+  if (!city || !Number.isFinite(lat) || !Number.isFinite(lon)) return null;
   if (lat < -90 || lat > 90 || lon < -180 || lon > 180) return null;
   const dateCheck = validateCustomDate(date);
   if (!dateCheck.ok) return null;

@@ -83,7 +83,7 @@
     --hwa-text: #0f172a;
     --hwa-text-secondary: #1e293b;
     --hwa-text-muted: #475569;
-    --hwa-text-subtle: #94a3b8;
+    --hwa-text-subtle: #64748b;
 
     --hwa-accent: #0284c7;
     --hwa-accent-text: #0369a1;
@@ -344,7 +344,7 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--hwa-text-secondary);
 }
@@ -373,7 +373,7 @@
 }
 
 .hwa-point-card-year {
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
@@ -383,7 +383,7 @@
 }
 
 .hwa-point-card-metric {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--hwa-text);

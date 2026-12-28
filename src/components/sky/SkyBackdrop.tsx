@@ -149,6 +149,10 @@ export interface SkyBackdropProps {
   blurProgress?: number;
   /** Imperative hook: forces an immediate 1-frame render and returns the live WebGL + FX canvases */
   captureRef?: { current: (() => SkyCaptureResult | null) | null };
+  /** Enable preserveDrawingBuffer only when canvas capture is needed (e.g. 9:16 postcard export) */
+  preserveDrawingBuffer?: boolean;
+  /** Pause rAF animation loop when occluded by an overlay (e.g. TrustDrawer) */
+  paused?: boolean;
   className?: string;
 }
 
@@ -766,11 +770,16 @@ export function SkyBackdrop({
   cloudCoverPct = null,
   blurProgress = 0,
   captureRef,
+  preserveDrawingBuffer,
+  paused = false,
   className = '',
 }: SkyBackdropProps) {
   const glCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const fxCanvasRef = useRef<HTMLCanvasElement | null>(null);
+  const pausedPropRef = useRef(paused);
+  const resumeLoopRef = useRef<(() => void) | null>(null);
   const clampedBlur = Math.max(0, Math.min(1, blurProgress));
+  const shouldPreserveBuffer = preserveDrawingBuffer ?? Boolean(captureRef);
 
   const isJoseon =
     tone === 'joseon-ink' ||
@@ -864,6 +873,14 @@ export function SkyBackdrop({
     isWindy,
   ]);
 
+  // Synchronize external paused prop (stops/resumes rAF loop cleanly without idle spinning)
+  useEffect(() => {
+    pausedPropRef.current = paused;
+    if (!paused) {
+      resumeLoopRef.current?.();
+    }
+  }, [paused]);
+
   // Persistent WebGL context + smooth lerp animation loop (mounts once — zero flicker on time-slot switch)
   useEffect(() => {
     const glCanvas = glCanvasRef.current;
@@ -885,7 +902,7 @@ export function SkyBackdrop({
       antialias: false,
       depth: false,
       stencil: false,
-      preserveDrawingBuffer: true,
+      preserveDrawingBuffer: shouldPreserveBuffer,
       powerPreference: 'default',
     });
 
@@ -1045,11 +1062,19 @@ export function SkyBackdrop({
     let rafId = 0;
     let tick = 12.4;
     let lastTime = performance.now();
-    let paused = false;
+    let hidden = typeof document !== 'undefined' ? document.hidden : false;
+
+    const isPaused = () => hidden || pausedPropRef.current;
 
     const handleVisibility = () => {
-      paused = document.hidden;
-      if (!paused) lastTime = performance.now();
+      hidden = document.hidden;
+      if (!isPaused()) {
+        lastTime = performance.now();
+        scheduleNextFrame();
+      } else if (rafId) {
+        window.cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
     };
     document.addEventListener('visibilitychange', handleVisibility);
 
@@ -1290,20 +1315,24 @@ export function SkyBackdrop({
     };
 
     const drawLoop = (now: number) => {
+      rafId = 0;
+      if (isPaused()) return;
       stepAndRender(now, false);
-      if (!prefersReducedMotion) {
-        rafId = window.requestAnimationFrame((t) => {
-          if (paused) {
-            rafId = window.requestAnimationFrame(drawLoop);
-            return;
-          }
-          drawLoop(t);
-        });
+      if (!prefersReducedMotion && !isPaused()) {
+        rafId = window.requestAnimationFrame(drawLoop);
       }
     };
 
+    const scheduleNextFrame = () => {
+      if (prefersReducedMotion || rafId || isPaused()) return;
+      lastTime = performance.now();
+      rafId = window.requestAnimationFrame(drawLoop);
+    };
+
+    resumeLoopRef.current = scheduleNextFrame;
+
     forceDrawRef.current = () => {
-      if (prefersReducedMotion) {
+      if (prefersReducedMotion || isPaused()) {
         stepAndRender(performance.now(), true);
       }
     };
@@ -1316,13 +1345,16 @@ export function SkyBackdrop({
       };
     }
 
-    drawLoop(performance.now());
+    // Always render initial frame immediately, then continue rAF only when active
+    stepAndRender(performance.now(), false);
+    scheduleNextFrame();
 
     return () => {
       window.removeEventListener('resize', resize);
       document.removeEventListener('visibilitychange', handleVisibility);
       if (rafId) window.cancelAnimationFrame(rafId);
       if (captureRef) captureRef.current = null;
+      resumeLoopRef.current = null;
       rebuildFxRef.current = null;
       forceDrawRef.current = null;
     };

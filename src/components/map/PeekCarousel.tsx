@@ -439,12 +439,21 @@ export function PeekCarousel({
             return (
               <article
                 key={ev.id}
+                tabIndex={isVisible ? 0 : -1}
                 ref={(el) => {
                   const node = el as (HTMLElement & { inert?: boolean }) | null;
                   if (!node) return;
                   node.inert = !isVisible;
                   if (!isVisible) node.setAttribute('inert', '');
                   else node.removeAttribute('inert');
+                }}
+                onKeyDown={(e) => {
+                  if (e.target !== e.currentTarget) return;
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    if (isActive) onOpenEvent(ev);
+                    else onSelectEvent(ev.id);
+                  }
                 }}
                 onPointerDown={handleCardPointerDown}
                 onPointerMove={handleCardPointerMove}
@@ -473,7 +482,7 @@ export function PeekCarousel({
                     ? 'border-color 0.2s ease, box-shadow 0.2s ease'
                     : 'transform 0.46s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease, filter 0.32s ease, border-color 0.22s ease, box-shadow 0.26s ease',
                 }}
-                class={`hwa-deck-card absolute w-[86vw] max-w-[356px] rounded-[22px] p-4 sm:w-[420px] sm:max-w-[420px] sm:p-5 ${
+                class={`hwa-deck-card absolute w-[86vw] max-w-[356px] rounded-[22px] p-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)] sm:w-[420px] sm:max-w-[420px] sm:p-5 ${
                   isDragging ? 'cursor-grabbing' : 'cursor-pointer'
                 } ${
                   isActive

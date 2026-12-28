@@ -194,7 +194,8 @@ export function CustomDayResultView({
       try {
         await navigator.share(shareData);
         return;
-      } catch {
+      } catch (err) {
+        if (err instanceof Error && err.name === 'AbortError') return;
         // Fallback to clipboard copy
       }
     }
@@ -231,6 +232,7 @@ export function CustomDayResultView({
         moonPhase={moonPhase}
         cloudCoverPct={displayCloudPct}
         blurProgress={0}
+        preserveDrawingBuffer={true}
         captureRef={skyCaptureRef}
       />
 

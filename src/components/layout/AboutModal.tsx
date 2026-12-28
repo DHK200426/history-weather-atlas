@@ -43,7 +43,7 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
       class={`hwa-liquid-popover absolute right-0 z-50 mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)] ${
         phase === 'enter' ? 'hwa-popover-in' : 'hwa-popover-out'
       }`}
-      role="dialog"
+      role="region"
       aria-labelledby="about-modal-title"
     >
       <div class="flex items-center justify-between gap-2">

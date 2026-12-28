@@ -1,22 +1,16 @@
 import type { Locale } from '@/types/event';
 import { ko, type Messages } from './ko';
-import { en } from './en';
 
 export const DEFAULT_LOCALE: Locale = 'ko';
-export const SUPPORTED_LOCALES: readonly Locale[] = ['ko', 'en'] as const;
+/** Only Korean routes are currently generated; keep locale helpers consistent until /en/ routes ship. */
+export const SUPPORTED_LOCALES: readonly Locale[] = ['ko'] as const;
 
-const DICTIONARIES: Record<Locale, Messages> = { ko, en };
-
-export function getMessages(locale: Locale = DEFAULT_LOCALE): Messages {
-  return DICTIONARIES[locale] ?? ko;
+export function getMessages(_locale: Locale = DEFAULT_LOCALE): Messages {
+  return ko;
 }
 
-/**
- * MVP serves Korean at root ('/'), while preserving clean prefix expansion
- * for '/en/...' without rewriting component link builders.
- */
-export function localePrefix(locale: Locale = DEFAULT_LOCALE): string {
-  return locale === DEFAULT_LOCALE ? '' : `/${locale}`;
+export function localePrefix(_locale: Locale = DEFAULT_LOCALE): string {
+  return '';
 }
 
 export function buildDayPath(mmdd: string, locale: Locale = DEFAULT_LOCALE): string {
@@ -29,5 +23,6 @@ export function buildEventPath(mmdd: string, slug: string, locale: Locale = DEFA
 
 export function buildDataUrl(path: string, locale: Locale = DEFAULT_LOCALE): string {
   const clean = path.replace(/^\/+/, '');
-  return `/data/${locale}/${clean}`;
+  const activeLocale = SUPPORTED_LOCALES.includes(locale) ? locale : DEFAULT_LOCALE;
+  return `/data/${activeLocale}/${clean}`;
 }

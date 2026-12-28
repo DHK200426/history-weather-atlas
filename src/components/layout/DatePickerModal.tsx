@@ -223,7 +223,7 @@ export function DatePickerModal({
               onInput={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}
               onChange={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}
               aria-label="날짜 선택 (연도와 무관하게 월·일만 반영)"
-              class="h-10 min-w-0 flex-1 rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] focus:border-[var(--hwa-accent)] focus:outline-none"
+              class="h-10 min-w-0 flex-1 rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] focus:border-[var(--hwa-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)]"
             />
             <button
               type="submit"

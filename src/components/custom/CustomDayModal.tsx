@@ -235,7 +235,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
               value={title}
               onInput={(e) => setTitle((e.currentTarget as HTMLInputElement).value)}
               placeholder={DEFAULT_CUSTOM_TITLE}
-              class="h-10 w-full rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium text-[var(--hwa-text)] placeholder:text-[var(--hwa-text-muted)] focus:border-[var(--hwa-accent)] focus:outline-none"
+              class="h-10 w-full rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium text-[var(--hwa-text)] placeholder:text-[var(--hwa-text-muted)] focus:border-[var(--hwa-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)]"
             />
           </div>
 
@@ -251,7 +251,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
               max={yesterdayIso}
               value={dateIso}
               onInput={(e) => handleDateChange((e.currentTarget as HTMLInputElement).value)}
-              class="h-10 w-full rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] focus:border-[var(--hwa-accent)] focus:outline-none"
+              class="h-10 w-full rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] focus:border-[var(--hwa-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)]"
               required
             />
             {dateValidation && !dateValidation.ok && (
@@ -281,7 +281,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
                 }}
                 placeholder="도시 이름 검색 (예: 서울, 부산, 도쿄)"
                 autocomplete="off"
-                class="h-10 w-full rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 pr-9 text-sm font-medium text-[var(--hwa-text)] placeholder:text-[var(--hwa-text-muted)] focus:border-[var(--hwa-accent)] focus:outline-none"
+                class="h-10 w-full rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 pr-9 text-sm font-medium text-[var(--hwa-text)] placeholder:text-[var(--hwa-text-muted)] focus:border-[var(--hwa-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)]"
                 required
               />
               {searchingCity && (

@@ -157,12 +157,46 @@ export function getHistoricalNumericTemp(event: HistoricalEvent): number | null 
   return null;
 }
 
+const VALID_COMPARISON_MODES = new Set<ComparisonMode>([
+  'today',
+  'this-year',
+  'last-year',
+  'recent-leap-year',
+]);
+
+function isNullableFiniteNumber(val: unknown): val is number | null {
+  return val === null || isFiniteNumber(val);
+}
+
+function isValidComparisonResult(raw: unknown): raw is ComparisonWeatherResult {
+  if (!raw || typeof raw !== 'object') return false;
+  const r = raw as Record<string, unknown>;
+  return (
+    typeof r.mode === 'string' &&
+    VALID_COMPARISON_MODES.has(r.mode as ComparisonMode) &&
+    typeof r.targetDate === 'string' &&
+    /^\d{4}-\d{2}-\d{2}$/.test(r.targetDate) &&
+    isFiniteNumber(r.targetYear) &&
+    typeof r.labelKo === 'string' &&
+    typeof r.conditionLabel === 'string' &&
+    isNullableFiniteNumber(r.wmoCode) &&
+    isNullableFiniteNumber(r.tempMeanC) &&
+    isNullableFiniteNumber(r.tempMinC) &&
+    isNullableFiniteNumber(r.tempMaxC) &&
+    isNullableFiniteNumber(r.precipMm) &&
+    typeof r.isCurrentLive === 'boolean' &&
+    typeof r.sourceName === 'string' &&
+    typeof r.sourceUrl === 'string'
+  );
+}
+
 function readSessionCache(key: string): ComparisonWeatherResult | null {
   if (MEMORY_CACHE.has(key)) return MEMORY_CACHE.get(key)!;
   try {
     const raw = window.sessionStorage.getItem(`hwa_cmp_${key}`);
     if (!raw) return null;
-    const parsed = JSON.parse(raw) as ComparisonWeatherResult;
+    const parsed: unknown = JSON.parse(raw);
+    if (!isValidComparisonResult(parsed)) return null;
     MEMORY_CACHE.set(key, parsed);
     return parsed;
   } catch {
