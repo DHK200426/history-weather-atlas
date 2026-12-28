@@ -1,9 +1,10 @@
-import { useEffect } from 'preact/hooks';
+import { useEffect, useRef } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
 import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
 import { useAnimatedValue } from '@/lib/use-animated-presence';
+import { useFocusTrap } from '@/lib/use-focus-trap';
 
 export interface TrustDrawerProps {
   event: HistoricalEvent | null;
@@ -14,11 +15,18 @@ export interface TrustDrawerProps {
 export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps) {
   const t = getMessages(locale);
   const { displayValue: activeEvent, phase } = useAnimatedValue(event, 210);
+  const panelRef = useRef<HTMLDivElement | null>(null);
+
+  useFocusTrap(Boolean(event), panelRef);
 
   useEffect(() => {
     if (!event) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        e.stopPropagation();
+        onClose();
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -44,6 +52,7 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
       }}
     >
       <div
+        ref={panelRef}
         class={`max-h-[88dvh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-[var(--hwa-border)] bg-[var(--hwa-surface)] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] shadow-[var(--hwa-shadow-card)] sm:rounded-3xl ${
           phase === 'enter' ? 'hwa-sheet-in' : 'hwa-sheet-out'
         }`}

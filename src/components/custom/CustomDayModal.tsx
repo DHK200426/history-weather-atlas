@@ -17,6 +17,7 @@ import {
 import { getWeatherEmoji } from '@/lib/theme';
 import { isFiniteNumber } from '@/lib/safe-url';
 import { useAnimatedPresence } from '@/lib/use-animated-presence';
+import { useFocusTrap } from '@/lib/use-focus-trap';
 
 export interface CustomDayModalProps {
   open: boolean;
@@ -39,7 +40,10 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
   const [savedDays, setSavedDays] = useState<CustomDayRecord[]>([]);
 
   const searchAbortRef = useRef<AbortController | null>(null);
+  const panelRef = useRef<HTMLDivElement | null>(null);
   const { mounted, phase } = useAnimatedPresence(open, 210);
+
+  useFocusTrap(open, panelRef);
 
   useEffect(() => {
     if (!open) return;
@@ -52,6 +56,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        if (e.defaultPrevented) return;
         e.preventDefault();
         onClose();
       }
@@ -193,6 +198,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
       }}
     >
       <div
+        ref={panelRef}
         class={`hwa-liquid-popover max-h-[90dvh] w-full max-w-[440px] overflow-y-auto rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6 ${
           phase === 'enter' ? 'hwa-sheet-in' : 'hwa-sheet-out'
         }`}

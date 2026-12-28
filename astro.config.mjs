@@ -6,11 +6,11 @@ function resolveSiteUrl() {
   const raw =
     process.env.PUBLIC_SITE_URL?.trim() ||
     process.env.CF_PAGES_URL?.trim() ||
-    'https://history-weather-atlas.pages.dev';
+    'https://skyofthatday.dhkim200426.workers.dev';
   try {
     return new URL(raw).toString().replace(/\/+$/, '');
   } catch {
-    return 'https://history-weather-atlas.pages.dev';
+    return 'https://skyofthatday.dhkim200426.workers.dev';
   }
 }
 

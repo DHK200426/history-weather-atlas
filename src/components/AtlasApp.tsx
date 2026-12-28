@@ -71,6 +71,7 @@ export function AtlasApp({
 
   const [openMenu, setOpenMenu] = useState<'none' | 'map' | 'about'>('none');
   const rightControlsRef = useRef<HTMLDivElement | null>(null);
+  const mainBgRef = useRef<HTMLDivElement | null>(null);
 
   const cacheRef = useRef<Record<string, HistoricalEvent[]>>({
     [initialMmdd]: initialEvents,
@@ -85,11 +86,17 @@ export function AtlasApp({
   const [activeEventId, setActiveEventId] = useState<string | null>(initialEvents[0]?.id ?? null);
   const [hoveredEventId, setHoveredEventId] = useState<string | null>(null);
   const [openEvent, setOpenEvent] = useState<HistoricalEvent | null>(null);
+  const [trustOpen, setTrustOpen] = useState(false);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [customModalOpen, setCustomModalOpen] = useState(false);
   const [customRecord, setCustomRecord] = useState<CustomDayRecord | null>(null);
   const [customLoading, setCustomLoading] = useState(false);
   const [customNotice, setCustomNotice] = useState<string | null>(null);
+
+  const openEventRef = useRef<HistoricalEvent | null>(openEvent);
+  openEventRef.current = openEvent;
+  const mmddRef = useRef(mmdd);
+  mmddRef.current = mmdd;
 
   // Rolling random date reel + directional date step transition state
   const [rollingMmdd, setRollingMmdd] = useState<string | null>(null);
@@ -101,6 +108,20 @@ export function AtlasApp({
   const mapMenuAnim = useAnimatedPresence(openMenu === 'map', 180);
   const detailOverlay = useAnimatedValue(openEvent, 240);
   const customOverlay = useAnimatedValue(customRecord, 240);
+  const modalOpen = pickerOpen || customModalOpen || Boolean(customRecord) || Boolean(openEvent);
+
+  useEffect(() => {
+    const el = mainBgRef.current as (HTMLDivElement & { inert?: boolean }) | null;
+    if (!el) return;
+    el.inert = modalOpen;
+    if (modalOpen) {
+      el.setAttribute('inert', '');
+      el.setAttribute('aria-hidden', 'true');
+    } else {
+      el.removeAttribute('inert');
+      el.removeAttribute('aria-hidden');
+    }
+  }, [modalOpen]);
 
   const clearRollTimers = () => {
     for (const id of rollTimersRef.current) {
@@ -277,22 +298,30 @@ export function AtlasApp({
 
       if (e.key === 'Escape') {
         if (openMenu !== 'none') {
+          e.preventDefault();
           setOpenMenu('none');
           return;
         }
         if (pickerOpen) {
+          e.preventDefault();
           setPickerOpen(false);
           return;
         }
         if (customModalOpen) {
+          e.preventDefault();
           setCustomModalOpen(false);
           return;
         }
         if (customRecord) {
+          e.preventDefault();
           handleCloseCustomRecord();
           return;
         }
+        if (trustOpen) {
+          return;
+        }
         if (openEvent) {
+          e.preventDefault();
           handleCloseEvent();
           return;
         }
@@ -319,17 +348,23 @@ export function AtlasApp({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [mmdd, dayEvents, activeEventId, openEvent, pickerOpen, customModalOpen, customRecord, openMenu]);
+  }, [mmdd, dayEvents, activeEventId, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
 
   useEffect(() => {
     const onPopState = () => {
       const segs = window.location.pathname.split('/').filter(Boolean);
       if (segs.length === 0) {
         setOpenEvent(null);
-        void loadDate(initialMmdd, false);
+        setTrustOpen(false);
+        if (mmddRef.current !== todayKst.mmdd) {
+          void loadDate(todayKst.mmdd, false);
+        }
       } else if (segs.length === 1 && /^\d{2}-\d{2}$/.test(segs[0])) {
         setOpenEvent(null);
-        void loadDate(segs[0], false);
+        setTrustOpen(false);
+        if (segs[0] !== mmddRef.current) {
+          void loadDate(segs[0], false);
+        }
       } else if (segs.length === 2 && /^\d{2}-\d{2}$/.test(segs[0])) {
         const target = cacheRef.current[segs[0]]?.find((e) => e.slug === segs[1]) ?? null;
         setOpenEvent(target);
@@ -337,9 +372,10 @@ export function AtlasApp({
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
-  }, [initialMmdd]);
+  }, [todayKst.mmdd]);
 
   const handleOpenEvent = (ev: HistoricalEvent) => {
+    const alreadyInOverlay = Boolean(openEventRef.current);
     setActiveEventId(ev.id);
     setHoveredEventId(null);
     setOpenMenu('none');
@@ -347,17 +383,35 @@ export function AtlasApp({
     if (typeof window !== 'undefined') {
       const eventUrl = buildEventPath(ev.mmdd, ev.slug, locale);
       if (window.location.pathname !== eventUrl) {
-        window.history.pushState({ mmdd: ev.mmdd, slug: ev.slug }, '', eventUrl);
+        if (alreadyInOverlay && window.history.state?.openedFromOverlay) {
+          window.history.replaceState(
+            { mmdd: ev.mmdd, slug: ev.slug, openedFromOverlay: true },
+            '',
+            eventUrl,
+          );
+        } else {
+          window.history.pushState(
+            { mmdd: ev.mmdd, slug: ev.slug, openedFromOverlay: true },
+            '',
+            eventUrl,
+          );
+        }
       }
     }
   };
 
   const handleCloseEvent = () => {
+    if (!openEventRef.current) return;
     setOpenEvent(null);
+    setTrustOpen(false);
     if (typeof window !== 'undefined') {
-      const dayUrl = buildDayPath(mmdd, locale);
-      if (window.location.pathname !== dayUrl) {
-        window.history.pushState({ mmdd }, '', dayUrl);
+      if (window.history.state?.openedFromOverlay) {
+        window.history.back();
+      } else {
+        const dayUrl = buildDayPath(mmddRef.current, locale);
+        if (window.location.pathname !== dayUrl) {
+          window.history.replaceState({ mmdd: mmddRef.current }, '', dayUrl);
+        }
       }
     }
   };
@@ -508,64 +562,124 @@ export function AtlasApp({
 
   return (
     <div class="relative h-dvh w-full overflow-hidden bg-[var(--hwa-bg)]">
-      {/* Layer 0: World Map */}
-      <WorldMap
-        events={dayEvents}
-        activeEventId={activeEventId}
-        hoveredEventId={hoveredEventId}
-        theme={theme}
-        mapStyleId={mapStyleId}
-        projection={mapProjection}
-        onSelectEvent={(id) => setActiveEventId(id)}
-        onOpenEvent={handleOpenEvent}
-        onHoverEvent={(id) => setHoveredEventId(id)}
-      />
+      {/* Background stage made inert while any modal or fullscreen overlay is open */}
+      <div ref={mainBgRef} id="hwa-main" class="relative h-dvh w-full overflow-hidden">
+        {/* Layer 0: World Map */}
+        <WorldMap
+          events={dayEvents}
+          activeEventId={activeEventId}
+          hoveredEventId={hoveredEventId}
+          theme={theme}
+          mapStyleId={mapStyleId}
+          projection={mapProjection}
+          onSelectEvent={(id) => setActiveEventId(id)}
+          onOpenEvent={handleOpenEvent}
+          onHoverEvent={(id) => setHoveredEventId(id)}
+        />
 
-      {/* Layer 40: Compact 360px-safe Single-Row Liquid Glass Header */}
-      <header class="pointer-events-none fixed inset-x-0 top-0 z-40 px-2 pt-[max(0.6rem,env(safe-area-inset-top))] sm:px-5 sm:pt-4">
-        <div class="mx-auto flex max-w-6xl flex-nowrap items-center justify-between gap-1 sm:gap-2">
-          {/* Left Group: Brand (icon-only on <640px) + Date Stepper + Random */}
-          <div class="pointer-events-auto flex min-w-0 items-center gap-1 sm:gap-2">
-            <a
-              href="/"
-              onClick={(e) => {
-                e.preventDefault();
-                selectDateWithMotion(todayKst.mmdd);
-              }}
-              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition hover:border-[var(--hwa-border-strong)] active:scale-95 sm:h-10 sm:w-auto sm:gap-2 sm:px-3.5"
-              title={t.site.name}
-              aria-label={t.site.name}
-            >
-              <span class="shrink-0 text-sm leading-none" aria-hidden="true">
-                {getWeatherEmoji(activeEvent?.weather.condition_code)}
-              </span>
-              <span class="hidden whitespace-nowrap text-sm font-bold tracking-[-0.02em] text-[var(--hwa-text)] sm:inline">
-                {t.site.name}
-              </span>
-            </a>
-
-            {/* Date Stepper with rolling reel clip & expanded touch hit areas */}
-            <div class="hwa-liquid-glass flex h-9 shrink-0 items-center rounded-full p-0.5 sm:h-10 sm:p-1">
-              <button
-                type="button"
-                onClick={() => stepDateWithMotion(-1)}
-                class="relative flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90"
-                aria-label={t.nav.prevDay}
-                title="이전 날 (Shift+←)"
-              >
-                ‹
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setOpenMenu('none');
-                  setPickerOpen(true);
+        {/* Layer 40: Compact 320px/360px-safe Single-Row Liquid Glass Header */}
+        <header class="pointer-events-none fixed inset-x-0 top-0 z-40 px-2 pt-[max(0.6rem,env(safe-area-inset-top))] max-[359px]:px-1.5 sm:px-5 sm:pt-4">
+          <div class="mx-auto flex max-w-6xl flex-nowrap items-center justify-between gap-1 max-[359px]:gap-0.5 sm:gap-2">
+            {/* Left Group: Brand (icon-only on <640px) + Date Stepper + Random */}
+            <div class="pointer-events-auto flex shrink-0 items-center gap-1 max-[359px]:gap-0.5 sm:gap-2">
+              <a
+                href="/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  selectDateWithMotion(todayKst.mmdd);
                 }}
-                class="flex h-8 items-center gap-1.5 rounded-full px-1 text-[11.5px] font-bold tabular-nums text-[var(--hwa-text)] transition hover:bg-[var(--hwa-surface-subtle)] active:scale-95 sm:px-3 sm:text-sm"
-                aria-label={t.nav.selectDate}
+                class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition hover:border-[var(--hwa-border-strong)] active:scale-95 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:gap-2 sm:px-3.5"
+                title={t.site.name}
+                aria-label={t.site.name}
+              >
+                <span class="shrink-0 text-sm leading-none" aria-hidden="true">
+                  {getWeatherEmoji(activeEvent?.weather.condition_code)}
+                </span>
+                <span class="hidden whitespace-nowrap text-sm font-bold tracking-[-0.02em] text-[var(--hwa-text)] sm:inline">
+                  {t.site.name}
+                </span>
+              </a>
+
+              {/* Date Stepper with rolling reel clip & <390px compact mode to prevent overlap */}
+              <div class="hwa-liquid-glass flex h-9 shrink-0 items-center rounded-full p-0.5 max-[359px]:h-8 sm:h-10 sm:p-1">
+                <button
+                  type="button"
+                  onClick={() => stepDateWithMotion(-1)}
+                  class="relative flex h-8 w-7 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90 max-[389px]:hidden sm:w-8"
+                  aria-label={t.nav.prevDay}
+                  title="이전 날 (Shift+←)"
+                >
+                  ‹
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpenMenu('none');
+                    setPickerOpen(true);
+                  }}
+                  class="flex h-8 items-center gap-1.5 rounded-full px-1.5 text-[11.5px] font-bold tabular-nums text-[var(--hwa-text)] transition hover:bg-[var(--hwa-surface-subtle)] active:scale-95 max-[389px]:px-2.5 max-[359px]:h-7 max-[359px]:px-2 sm:px-3 sm:text-sm"
+                  aria-label={t.nav.selectDate}
+                >
+                  <svg
+                    class="hidden h-3.5 w-3.5 shrink-0 text-[var(--hwa-text-muted)] sm:block"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                  <span class="relative inline-flex h-5 min-w-[3.2rem] items-center justify-center overflow-hidden sm:min-w-[4.5rem]">
+                    <span
+                      key={dateAnimKey}
+                      class={`whitespace-nowrap ${
+                        dateMotion === 'roll'
+                          ? 'hwa-date-roll-tick text-[var(--hwa-accent-text)]'
+                          : dateMotion === 'land'
+                            ? 'hwa-date-roll-land text-[var(--hwa-accent-text)]'
+                            : dateMotion === 'next'
+                              ? 'hwa-date-step-next'
+                              : dateMotion === 'prev'
+                                ? 'hwa-date-step-prev'
+                                : ''
+                      }`}
+                    >
+                      {formatKoreanMmdd(rollingMmdd ?? mmdd)}
+                    </span>
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => stepDateWithMotion(1)}
+                  class="relative flex h-8 w-7 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-1.5 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90 max-[389px]:hidden sm:w-8"
+                  aria-label={t.nav.nextDay}
+                  title="다음 날 (Shift+→)"
+                >
+                  ›
+                </button>
+              </div>
+
+              {/* Random Date (triggers decelerating slot-reel cascade) */}
+              <button
+                type="button"
+                onClick={triggerRandomDate}
+                class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition active:scale-95 max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
+                  rollingMmdd
+                    ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
+                    : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
+                }`}
+                title={t.nav.randomDate}
+                aria-label={t.nav.randomDate}
               >
                 <svg
-                  class="hidden h-3.5 w-3.5 shrink-0 text-[var(--hwa-text-muted)] sm:block"
+                  key={shuffleSpinKey}
+                  class={`h-3.5 w-3.5 shrink-0 ${shuffleSpinKey > 0 ? 'hwa-shuffle-spin' : ''}`}
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -574,102 +688,44 @@ export function AtlasApp({
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <rect x="3" y="4" width="18" height="18" rx="2" />
-                  <line x1="16" y1="2" x2="16" y2="6" />
-                  <line x1="8" y1="2" x2="8" y2="6" />
-                  <line x1="3" y1="10" x2="21" y2="10" />
+                  <polyline points="16 3 21 3 21 8" />
+                  <line x1="4" y1="20" x2="21" y2="3" />
+                  <polyline points="21 16 21 21 16 21" />
+                  <line x1="15" y1="15" x2="21" y2="21" />
+                  <line x1="4" y1="4" x2="9" y2="9" />
                 </svg>
-                <span class="relative inline-flex h-5 min-w-[3.4rem] items-center justify-center overflow-hidden sm:min-w-[4.5rem]">
-                  <span
-                    key={dateAnimKey}
-                    class={`whitespace-nowrap ${
-                      dateMotion === 'roll'
-                        ? 'hwa-date-roll-tick text-[var(--hwa-accent-text)]'
-                        : dateMotion === 'land'
-                          ? 'hwa-date-roll-land text-[var(--hwa-accent-text)]'
-                          : dateMotion === 'next'
-                            ? 'hwa-date-step-next'
-                            : dateMotion === 'prev'
-                              ? 'hwa-date-step-prev'
-                              : ''
-                    }`}
-                  >
-                    {formatKoreanMmdd(rollingMmdd ?? mmdd)}
-                  </span>
-                </span>
-              </button>
-              <button
-                type="button"
-                onClick={() => stepDateWithMotion(1)}
-                class="relative flex h-8 w-8 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90"
-                aria-label={t.nav.nextDay}
-                title="다음 날 (Shift+→)"
-              >
-                ›
+                <span class="hidden sm:inline">랜덤</span>
               </button>
             </div>
 
-            {/* Random Date (triggers decelerating slot-reel cascade) */}
-            <button
-              type="button"
-              onClick={triggerRandomDate}
-              class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition active:scale-95 sm:h-10 sm:w-auto sm:px-3.5 ${
-                rollingMmdd
-                  ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
-                  : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
-              }`}
-              title={t.nav.randomDate}
-              aria-label={t.nav.randomDate}
-            >
-              <svg
-                key={shuffleSpinKey}
-                class={`h-3.5 w-3.5 shrink-0 ${shuffleSpinKey > 0 ? 'hwa-shuffle-spin' : ''}`}
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <polyline points="16 3 21 3 21 8" />
-                <line x1="4" y1="20" x2="21" y2="3" />
-                <polyline points="21 16 21 21 16 21" />
-                <line x1="15" y1="15" x2="21" y2="21" />
-                <line x1="4" y1="4" x2="9" y2="9" />
-              </svg>
-              <span class="hidden sm:inline">랜덤</span>
-            </button>
-          </div>
-
-          {/* Right Group: My Day (🎂), Map Style, Theme Toggle, About */}
-          <div ref={rightControlsRef} class="pointer-events-auto relative flex shrink-0 items-center gap-1 sm:gap-1.5">
-            <button
-              type="button"
-              onClick={() => {
-                setOpenMenu('none');
-                setCustomModalOpen(true);
-              }}
-              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-accent-border)] hover:text-[var(--hwa-accent-text)] sm:h-10 sm:w-auto sm:px-3.5"
-              title="내 날의 하늘 등록"
-              aria-label="내 날의 하늘 등록"
-            >
-              <span class="text-sm leading-none" aria-hidden="true">🎂</span>
-              <span class="hidden sm:inline">내 날</span>
-            </button>
-            <div class="relative">
+            {/* Right Group: My Day (🎂), Map Style, Theme Toggle, About */}
+            <div ref={rightControlsRef} class="pointer-events-auto relative flex shrink-0 items-center gap-1 max-[359px]:gap-0.5 sm:gap-1.5">
               <button
                 type="button"
-                onClick={() => setOpenMenu((m) => (m === 'map' ? 'none' : 'map'))}
-                class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold transition sm:h-10 sm:w-auto sm:px-3.5 ${
-                  openMenu === 'map'
-                    ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
-                    : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
-                }`}
-                aria-label="지도 선택"
-                aria-expanded={openMenu === 'map'}
-                title="지도"
+                onClick={() => {
+                  setOpenMenu('none');
+                  setCustomModalOpen(true);
+                }}
+                class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-accent-border)] hover:text-[var(--hwa-accent-text)] max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5"
+                title="내 날의 하늘 등록"
+                aria-label="내 날의 하늘 등록"
               >
+                <span class="text-sm leading-none" aria-hidden="true">🎂</span>
+                <span class="hidden sm:inline">내 날</span>
+              </button>
+              <div class="relative">
+                <button
+                  type="button"
+                  onClick={() => setOpenMenu((m) => (m === 'map' ? 'none' : 'map'))}
+                  class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold transition max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
+                    openMenu === 'map'
+                      ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
+                      : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
+                  }`}
+                  aria-label="지도 선택"
+                  aria-expanded={openMenu === 'map'}
+                  title="지도"
+                >
                 <svg
                   class="h-3.5 w-3.5 shrink-0"
                   viewBox="0 0 24 24"
@@ -771,7 +827,7 @@ export function AtlasApp({
             <button
               type="button"
               onClick={(e) => toggleTheme(e)}
-              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] sm:h-10 sm:w-10"
+              class="hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--hwa-text-secondary)] transition hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-10"
               aria-label={theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'}
               title={theme === 'dark' ? '라이트 모드' : '다크 모드'}
             >
@@ -817,13 +873,14 @@ export function AtlasApp({
               <button
                 type="button"
                 onClick={() => setOpenMenu((m) => (m === 'about' ? 'none' : 'about'))}
-                class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition sm:h-10 sm:w-auto sm:px-3.5 ${
+                class={`hwa-liquid-glass flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition max-[359px]:h-8 max-[359px]:w-8 sm:h-10 sm:w-auto sm:px-3.5 ${
                   openMenu === 'about'
                     ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                     : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
                 }`}
                 aria-label="소개"
                 aria-expanded={openMenu === 'about'}
+                aria-controls="about-modal-popover"
                 title="소개"
               >
                 <svg
@@ -894,6 +951,7 @@ export function AtlasApp({
           </div>
         </div>
       )}
+      </div>
 
       {/* Layer 70: Fullscreen Detail View Overlay (with smooth page-in / page-out motion) */}
       {detailOverlay.displayValue && (() => {
@@ -905,6 +963,7 @@ export function AtlasApp({
             locale={locale}
             transitionPhase={detailOverlay.phase}
             onClose={handleCloseEvent}
+            onTrustOpenChange={setTrustOpen}
             onPrevEvent={curIdx > 0 ? () => handleOpenEvent(dayEvents[curIdx - 1]) : undefined}
             onNextEvent={
               curIdx >= 0 && curIdx < dayEvents.length - 1

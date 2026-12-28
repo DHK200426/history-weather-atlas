@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { AtlasIndex, Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import {
@@ -9,6 +9,7 @@ import {
   pickRandomActiveDay,
 } from '@/lib/date-utils';
 import { useAnimatedPresence } from '@/lib/use-animated-presence';
+import { useFocusTrap } from '@/lib/use-focus-trap';
 
 export interface DatePickerModalProps {
   open: boolean;
@@ -76,6 +77,10 @@ export function DatePickerModal({
   const [monthGridOpen, setMonthGridOpen] = useState(false);
   const [inputValue, setInputValue] = useState(`${REF_LEAP_YEAR}-${currentMmdd}`);
   const [inputError, setInputError] = useState<string | null>(null);
+  const panelRef = useRef<HTMLDivElement | null>(null);
+  const dateInputRef = useRef<HTMLInputElement | null>(null);
+
+  useFocusTrap(open, panelRef, dateInputRef);
 
   useEffect(() => {
     if (open) {
@@ -92,6 +97,7 @@ export function DatePickerModal({
       const target = e.target as HTMLElement | null;
       const inInput = target && target.tagName === 'INPUT';
       if (e.key === 'Escape') {
+        if (e.defaultPrevented) return;
         e.preventDefault();
         if (monthGridOpen) {
           setMonthGridOpen(false);
@@ -180,13 +186,14 @@ export function DatePickerModal({
       }`}
       role="dialog"
       aria-modal="true"
-      aria-label={t.nav.selectDate}
+      aria-labelledby="date-picker-title"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
       <div
-        class={`hwa-liquid-popover w-full max-w-[400px] rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6 ${
+        ref={panelRef}
+        class={`hwa-liquid-popover max-h-[90dvh] w-full max-w-[400px] overflow-y-auto rounded-t-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-[var(--hwa-text)] sm:rounded-3xl sm:p-6 ${
           phase === 'enter' ? 'hwa-sheet-in' : 'hwa-sheet-out'
         }`}
       >
@@ -194,7 +201,7 @@ export function DatePickerModal({
 
         {/* Header */}
         <div class="flex items-center justify-between gap-2">
-          <h2 class="text-base font-bold tracking-[-0.02em] text-[var(--hwa-text)]">
+          <h2 id="date-picker-title" class="text-base font-bold tracking-[-0.02em] text-[var(--hwa-text)]">
             {t.nav.selectDate}
           </h2>
           <button
@@ -210,6 +217,7 @@ export function DatePickerModal({
         <form onSubmit={handleDirectSubmit} class="mt-3.5">
           <div class="flex items-center gap-1.5">
             <input
+              ref={dateInputRef}
               type="date"
               value={inputValue}
               onInput={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}

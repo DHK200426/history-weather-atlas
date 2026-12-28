@@ -1,9 +1,11 @@
+import { useRef } from 'preact/hooks';
 import type { Locale } from '@/types/event';
 import { getMessages } from '@/i18n';
 import { getGradeToken } from '@/lib/theme';
 import { getSupportUrl } from '@/lib/support';
 import { toSafeExternalUrl } from '@/lib/safe-url';
 import { useAnimatedPresence } from '@/lib/use-animated-presence';
+import { useFocusTrap } from '@/lib/use-focus-trap';
 
 export interface AboutModalProps {
   open: boolean;
@@ -28,19 +30,24 @@ export function AboutModal({ open, locale = 'ko', onClose }: AboutModalProps) {
   const t = getMessages(locale);
   const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
   const { mounted, phase } = useAnimatedPresence(open, 180);
+  const panelRef = useRef<HTMLDivElement | null>(null);
+
+  useFocusTrap(open, panelRef);
 
   if (!mounted) return null;
 
   return (
     <div
+      id="about-modal-popover"
+      ref={panelRef}
       class={`hwa-liquid-popover absolute right-0 z-50 mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)] ${
         phase === 'enter' ? 'hwa-popover-in' : 'hwa-popover-out'
       }`}
       role="dialog"
-      aria-label={t.site.name}
+      aria-labelledby="about-modal-title"
     >
       <div class="flex items-center justify-between gap-2">
-        <h2 class="text-sm font-bold tracking-[-0.02em] text-[var(--hwa-text)]">
+        <h2 id="about-modal-title" class="text-sm font-bold tracking-[-0.02em] text-[var(--hwa-text)]">
           {t.site.name}
         </h2>
         <button

@@ -430,7 +430,7 @@ export function buildCustomShareUrl(record: CustomDayRecord): string {
   const base =
     typeof window !== 'undefined'
       ? `${window.location.origin}/`
-      : 'https://history-weather-atlas.pages.dev/';
+      : 'https://skyofthatday.dhkim200426.workers.dev/';
   const params = new URLSearchParams();
   params.set('custom', '1');
   params.set('d', record.date);

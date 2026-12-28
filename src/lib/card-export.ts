@@ -561,9 +561,25 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
 
   ctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
   ctx.font = `400 15px ${SANS}`;
+  const configuredSiteUrl =
+    typeof import.meta !== 'undefined' &&
+    import.meta.env &&
+    typeof import.meta.env.PUBLIC_SITE_URL === 'string'
+      ? import.meta.env.PUBLIC_SITE_URL.trim()
+      : '';
+  let siteHost = 'skyofthatday.dhkim200426.workers.dev';
+  if (configuredSiteUrl) {
+    try {
+      siteHost = new URL(configuredSiteUrl).host;
+    } catch {
+      siteHost = configuredSiteUrl.replace(/^https?:\/\//, '').replace(/\/.*$/, '') || siteHost;
+    }
+  } else if (typeof window !== 'undefined' && window.location.host) {
+    siteHost = window.location.host;
+  }
   const footerUrl = event.id.startsWith('custom-')
-    ? 'history-weather-atlas.pages.dev'
-    : `history-weather-atlas.pages.dev/${event.mmdd}/${event.slug}/`;
+    ? siteHost
+    : `${siteHost}/${event.mmdd}/${event.slug}/`;
   ctx.fillText(footerUrl, W - M, ftY + 54);
   ctx.textAlign = 'left';
 

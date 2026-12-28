@@ -9,6 +9,7 @@ import { EventStoryPanel } from '@/components/detail/EventStoryPanel';
 import { downloadEventCardPng } from '@/lib/card-export';
 import { computeMoonPhase, parseLocalNightHour } from '@/lib/moon-phase';
 import { isFiniteNumber, toSafeExternalUrl, toSafeImageUrl } from '@/lib/safe-url';
+import { useFocusTrap } from '@/lib/use-focus-trap';
 import {
   fetchComparisonWeather,
   getHistoricalNumericTemp,
@@ -20,6 +21,7 @@ export interface EventDetailViewProps {
   locale?: Locale;
   transitionPhase?: 'enter' | 'exit';
   onClose?: () => void;
+  onTrustOpenChange?: (open: boolean) => void;
   onPrevEvent?: () => void;
   onNextEvent?: () => void;
   backHref?: string;
@@ -62,6 +64,7 @@ export function EventDetailView({
   locale = 'ko',
   transitionPhase = 'enter',
   onClose,
+  onTrustOpenChange,
   onPrevEvent,
   onNextEvent,
   backHref,
@@ -78,6 +81,7 @@ export function EventDetailView({
   const [comparison, setComparison] = useState<ComparisonWeatherResult | null>(null);
   const [comparisonLoading, setComparisonLoading] = useState(true);
 
+  const rootRef = useRef<HTMLDivElement | null>(null);
   const viewportRef = useRef<HTMLDivElement | null>(null);
   const pointerStartRef = useRef<{ x: number; y: number; time: number; id: number } | null>(null);
   const lastPointerXRef = useRef(0);
@@ -86,6 +90,16 @@ export function EventDetailView({
   const axisRef = useRef<'none' | 'x' | 'y'>('none');
   const slideRefs = useRef<Record<string, HTMLElement | null>>({});
   const didMountRef = useRef(false);
+
+  useFocusTrap(Boolean(onClose) && transitionPhase === 'enter', rootRef);
+
+  useEffect(() => {
+    onTrustOpenChange?.(trustOpen);
+  }, [trustOpen, onTrustOpenChange]);
+
+  useEffect(() => () => {
+    onTrustOpenChange?.(false);
+  }, [onTrustOpenChange]);
 
   const sensitive = Boolean(event.sensitive);
   const plate = resolveSkyPlate(
@@ -154,6 +168,7 @@ export function EventDetailView({
     setSlideIndex(0);
     setDragX(0);
     setIsDragging(false);
+    setTrustOpen(false);
   }, [event.id, event.archivalPhoto?.thumbUrl, event.archivalPhoto?.url]);
 
   useEffect(() => {
@@ -220,6 +235,8 @@ export function EventDetailView({
         return;
       }
       if (e.key === 'Escape' && onClose) {
+        if (e.defaultPrevented) return;
+        e.preventDefault();
         onClose();
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
@@ -525,6 +542,7 @@ export function EventDetailView({
 
   return (
     <div
+      ref={rootRef}
       class={`${
         onClose
           ? 'fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[var(--hwa-bg)] text-[var(--hwa-text)]'

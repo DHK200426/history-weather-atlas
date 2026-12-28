@@ -43,7 +43,7 @@ function getSiteHostWatermark(): string {
   if (typeof window !== 'undefined' && window.location.host) {
     return window.location.host;
   }
-  return 'history-weather-atlas.pages.dev';
+  return 'skyofthatday.dhkim200426.workers.dev';
 }
 
 function drawCover(

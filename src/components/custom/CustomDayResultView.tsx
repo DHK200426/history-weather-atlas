@@ -16,6 +16,7 @@ import { getGradeToken, getWeatherEmoji } from '@/lib/theme';
 import { useThemeMode } from '@/lib/theme-mode';
 import { formatSolarYearShort } from '@/lib/date-utils';
 import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
+import { useFocusTrap } from '@/lib/use-focus-trap';
 
 export interface CustomDayResultViewProps {
   record: CustomDayRecord;
@@ -56,6 +57,9 @@ export function CustomDayResultView({
   const [toast, setToast] = useState<string | null>(null);
 
   const skyCaptureRef = useRef<(() => SkyCaptureResult | null) | null>(null);
+  const rootRef = useRef<HTMLDivElement | null>(null);
+
+  useFocusTrap(transitionPhase === 'enter', rootRef);
 
   const mmdd = record.date.slice(5, 10);
   const { weather } = record;
@@ -98,6 +102,7 @@ export function CustomDayResultView({
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        if (e.defaultPrevented) return;
         e.preventDefault();
         onClose();
       }
@@ -209,6 +214,7 @@ export function CustomDayResultView({
 
   return (
     <div
+      ref={rootRef}
       class={`fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[#060b14] ${
         transitionPhase === 'exit' ? 'hwa-page-out' : 'hwa-page-in'
       }`}
