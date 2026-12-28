@@ -236,6 +236,11 @@
   backface-visibility: hidden;
 }
 
+.hwa-detail-slide {
+  touch-action: pan-y;
+  -webkit-user-drag: none;
+}
+
 @keyframes hwa-card-activate {
   0% {
     box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 0 0 var(--hwa-accent-soft);
@@ -505,7 +510,8 @@
 }
 
 .maplibregl-ctrl-attrib.maplibregl-compact-show {
-  max-width: min(240px, calc(100vw - 1.5rem)) !important;
+  box-sizing: border-box !important;
+  max-width: min(260px, calc(100vw - 1.5rem)) !important;
   border-radius: 14px !important;
   padding: 6px 32px 6px 12px !important;
   background-color: var(--hwa-surface-popover) !important;
@@ -518,6 +524,22 @@
   display: block !important;
   white-space: normal !important;
   word-break: break-word !important;
+}
+
+/* 기본 닫힘 보장: compact-show가 없으면 내부 텍스트 절대 표시하지 않음 */
+.maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show) .maplibregl-ctrl-attrib-inner {
+  display: none !important;
+}
+
+/* 접힌 ⓘ 버튼 터치 타겟 확장(28px 시각 크기 유지, 히트영역 44px) */
+.maplibregl-ctrl-attrib.maplibregl-compact .maplibregl-ctrl-attrib-button {
+  pointer-events: auto;
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact .maplibregl-ctrl-attrib-button::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
 }
 
 .maplibregl-ctrl-attrib a {

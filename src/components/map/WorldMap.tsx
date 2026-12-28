@@ -316,6 +316,18 @@ export function WorldMap({
           'bottom-right',
         );
 
+        // MapLibre 5: compact 컨트롤은 처음 추가될 때 maplibregl-compact-show가 붙어 펼쳐진 채로 시작한다.
+        // 기본은 접힌 ⓘ 버튼만 보이도록 즉시 접고, 지도 load 시점에 한 번 더 보장한다.
+        // MapLibre 자신의 접힘 상태와 같게: open 속성은 유지하고 compact-show만 제거한다.
+        const collapseAttribution = () => {
+          const attrib = container.querySelector<HTMLElement>('.maplibregl-ctrl-attrib');
+          if (!attrib) return;
+          attrib.classList.remove('maplibregl-compact-show');
+          attrib.setAttribute('open', '');
+        };
+        collapseAttribution();
+        map.once('load', collapseAttribution);
+
         const handleStyleLoad = () => {
           if (!map || cancelled) return;
           try {

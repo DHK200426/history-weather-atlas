@@ -20,6 +20,8 @@ export interface EventDetailViewProps {
   locale?: Locale;
   transitionPhase?: 'enter' | 'exit';
   onClose?: () => void;
+  onPrevEvent?: () => void;
+  onNextEvent?: () => void;
   backHref?: string;
 }
 
@@ -60,6 +62,8 @@ export function EventDetailView({
   locale = 'ko',
   transitionPhase = 'enter',
   onClose,
+  onPrevEvent,
+  onNextEvent,
   backHref,
 }: EventDetailViewProps) {
   const t = getMessages(locale);
@@ -74,7 +78,10 @@ export function EventDetailView({
   const [comparison, setComparison] = useState<ComparisonWeatherResult | null>(null);
   const [comparisonLoading, setComparisonLoading] = useState(true);
 
+  const viewportRef = useRef<HTMLDivElement | null>(null);
   const pointerStartRef = useRef<{ x: number; y: number; time: number; id: number } | null>(null);
+  const lastPointerXRef = useRef(0);
+  const wasDraggedRef = useRef(false);
   const capturedElRef = useRef<HTMLElement | null>(null);
   const axisRef = useRef<'none' | 'x' | 'y'>('none');
   const slideRefs = useRef<Record<string, HTMLElement | null>>({});
@@ -226,10 +233,65 @@ export function EventDetailView({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [onClose, trustOpen, totalSlides]);
 
+  // iOS Safari 보강: 수평 스와이프 의도 감지 시 네이티브 팬 억제(수직 스크롤 유지)
+  useEffect(() => {
+    const el = viewportRef.current;
+    if (!el) return;
+
+    let touchStart: { x: number; y: number; axis: 'none' | 'x' | 'y' } | null = null;
+
+    const onTouchStart = (e: TouchEvent) => {
+      if (e.touches.length !== 1) {
+        touchStart = null;
+        return;
+      }
+      const target = e.target as HTMLElement | null;
+      if (target?.closest('button, input, textarea, select, [contenteditable="true"]')) {
+        touchStart = null;
+        return;
+      }
+      const t0 = e.touches[0];
+      touchStart = { x: t0.clientX, y: t0.clientY, axis: 'none' };
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      if (!touchStart || e.touches.length !== 1) return;
+      const t0 = e.touches[0];
+      const dx = t0.clientX - touchStart.x;
+      const dy = t0.clientY - touchStart.y;
+
+      if (touchStart.axis === 'none') {
+        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+        touchStart.axis = Math.abs(dx) > Math.abs(dy) * 1.15 ? 'x' : 'y';
+      }
+
+      if (touchStart.axis === 'x' && e.cancelable) {
+        e.preventDefault();
+      }
+    };
+
+    const onTouchEnd = () => {
+      touchStart = null;
+    };
+
+    el.addEventListener('touchstart', onTouchStart, { passive: true });
+    el.addEventListener('touchmove', onTouchMove, { passive: false });
+    el.addEventListener('touchend', onTouchEnd, { passive: true });
+    el.addEventListener('touchcancel', onTouchEnd, { passive: true });
+    return () => {
+      el.removeEventListener('touchstart', onTouchStart);
+      el.removeEventListener('touchmove', onTouchMove);
+      el.removeEventListener('touchend', onTouchEnd);
+      el.removeEventListener('touchcancel', onTouchEnd);
+    };
+  }, []);
+
   const handlePointerDown = (e: PointerEvent) => {
     const target = e.target as HTMLElement | null;
-    if (target?.closest('button, a, input, textarea')) return;
+    if (target?.closest('button, input, textarea, select, [contenteditable="true"]')) return;
     pointerStartRef.current = { x: e.clientX, y: e.clientY, time: Date.now(), id: e.pointerId };
+    lastPointerXRef.current = e.clientX;
+    wasDraggedRef.current = false;
     capturedElRef.current = null;
     axisRef.current = 'none';
   };
@@ -238,6 +300,7 @@ export function EventDetailView({
     const start = pointerStartRef.current;
     if (!start || start.id !== e.pointerId) return;
 
+    lastPointerXRef.current = e.clientX;
     const dx = e.clientX - start.x;
     const dy = e.clientY - start.y;
 
@@ -245,6 +308,7 @@ export function EventDetailView({
       if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
       if (Math.abs(dx) > Math.abs(dy) * 1.15) {
         axisRef.current = 'x';
+        wasDraggedRef.current = true;
         setIsDragging(true);
         const el = e.currentTarget as HTMLElement | null;
         if (el && typeof el.setPointerCapture === 'function') {
@@ -284,17 +348,36 @@ export function EventDetailView({
     }
     capturedElRef.current = null;
 
+    const dragged = wasDraggedRef.current;
+
+    if (e.type === 'pointercancel') {
+      pointerStartRef.current = null;
+      axisRef.current = 'none';
+      setIsDragging(false);
+      setDragX(0);
+      if (dragged) {
+        window.setTimeout(() => {
+          wasDraggedRef.current = false;
+        }, 60);
+      }
+      return;
+    }
+
     if (axisRef.current === 'x') {
-      const dx = e.clientX - start.x;
+      const dx = lastPointerXRef.current - start.x;
       const elapsed = Math.max(1, Date.now() - start.time);
       const velocity = dx / elapsed;
       const shouldNext = dx < -56 || (dx < -24 && velocity < -0.35);
       const shouldPrev = dx > 56 || (dx > 24 && velocity > 0.35);
 
-      if (shouldNext && safeIndex < totalSlides - 1) {
-        setSlideIndex(safeIndex + 1);
-      } else if (shouldPrev && safeIndex > 0) {
-        setSlideIndex(safeIndex - 1);
+      if (shouldNext) {
+        if (safeIndex < totalSlides - 1) setSlideIndex(safeIndex + 1);
+        else if (onNextEvent) onNextEvent();
+        else setSlideIndex(0);
+      } else if (shouldPrev) {
+        if (safeIndex > 0) setSlideIndex(safeIndex - 1);
+        else if (onPrevEvent) onPrevEvent();
+        else setSlideIndex(totalSlides - 1);
       }
     }
 
@@ -302,6 +385,11 @@ export function EventDetailView({
     axisRef.current = 'none';
     setIsDragging(false);
     setDragX(0);
+    if (dragged) {
+      window.setTimeout(() => {
+        wasDraggedRef.current = false;
+      }, 60);
+    }
   };
 
   const showToast = (msg: string) => {
@@ -572,14 +660,27 @@ export function EventDetailView({
         </div>
       </header>
 
+      {/* Screen reader live announcement for active slide */}
+      <div class="sr-only" aria-live="polite" aria-atomic="true">
+        {slides[safeIndex]?.label} ({safeIndex + 1}/{totalSlides})
+      </div>
+
       {/* Horizontal Slide Viewport */}
       <div
+        ref={viewportRef}
         class={`relative z-10 min-h-0 flex-1 overflow-hidden ${isDragging ? 'cursor-grabbing' : ''}`}
         style={{ touchAction: 'pan-y' }}
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={finishPointerDrag}
         onPointerCancel={finishPointerDrag}
+        onClickCapture={(e) => {
+          if (wasDraggedRef.current) {
+            e.preventDefault();
+            e.stopPropagation();
+            wasDraggedRef.current = false;
+          }
+        }}
       >
         {/* Flanking Prev/Next Slide Arrows (Desktop/Tablet) */}
         {safeIndex > 0 && (
@@ -622,7 +723,7 @@ export function EventDetailView({
               slideRefs.current.weather = el;
             }}
             tabIndex={-1}
-            class="h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
+            class="hwa-detail-slide h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
             aria-hidden={safeIndex !== 0}
           >
             <div class="mx-auto flex min-h-full max-w-3xl flex-col justify-center px-5 py-6 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-8">
@@ -764,7 +865,7 @@ export function EventDetailView({
                 slideRefs.current.photo = el;
               }}
               tabIndex={-1}
-              class="h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
+              class="hwa-detail-slide h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
               aria-hidden={safeIndex !== 1}
             >
               <div class="mx-auto flex min-h-full max-w-3xl flex-col justify-center px-4 py-6 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-8">
@@ -774,6 +875,7 @@ export function EventDetailView({
                       href={safePhotoPageUrl}
                       target="_blank"
                       rel="noopener noreferrer"
+                      draggable={false}
                       class="block overflow-hidden rounded-[18px] bg-slate-950/50"
                     >
                       <img
@@ -781,6 +883,7 @@ export function EventDetailView({
                         alt={photo.captionKo || event.title}
                         loading="lazy"
                         decoding="async"
+                        draggable={false}
                         referrerPolicy="no-referrer"
                         onError={handlePhotoError}
                         class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
@@ -793,6 +896,7 @@ export function EventDetailView({
                         alt={photo.captionKo || event.title}
                         loading="lazy"
                         decoding="async"
+                        draggable={false}
                         referrerPolicy="no-referrer"
                         onError={handlePhotoError}
                         class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
@@ -839,7 +943,7 @@ export function EventDetailView({
               slideRefs.current.story = el;
             }}
             tabIndex={-1}
-            class="h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
+            class="hwa-detail-slide h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
             aria-hidden={safeIndex !== storySlideIdx}
           >
             <EventStoryPanel
