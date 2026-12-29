@@ -6,11 +6,11 @@ function resolveSiteUrl() {
   const raw =
     process.env.PUBLIC_SITE_URL?.trim() ||
     process.env.CF_PAGES_URL?.trim() ||
-    'https://skyofthatday.dhkim200426.workers.dev';
+    'https://skyofthatday.wayvedev.workers.dev';
   try {
     return new URL(raw).toString().replace(/\/+$/, '');
   } catch {
-    return 'https://skyofthatday.dhkim200426.workers.dev';
+    return 'https://skyofthatday.wayvedev.workers.dev';
   }
 }
 

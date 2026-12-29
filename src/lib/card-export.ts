@@ -567,7 +567,7 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
     typeof import.meta.env.PUBLIC_SITE_URL === 'string'
       ? import.meta.env.PUBLIC_SITE_URL.trim()
       : '';
-  let siteHost = 'skyofthatday.dhkim200426.workers.dev';
+  let siteHost = 'skyofthatday.wayvedev.workers.dev';
   if (configuredSiteUrl) {
     try {
       siteHost = new URL(configuredSiteUrl).host;

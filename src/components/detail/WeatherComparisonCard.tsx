@@ -112,7 +112,7 @@ export function WeatherComparisonCard({
                   {comparison.labelKo}
                 </span>
                 {comparison.isCurrentLive && (
-                  <span class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 dark:text-emerald-300">
+                  <span class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     LIVE
                   </span>

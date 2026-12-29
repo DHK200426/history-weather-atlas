@@ -43,7 +43,7 @@ function getSiteHostWatermark(): string {
   if (typeof window !== 'undefined' && window.location.host) {
     return window.location.host;
   }
-  return 'skyofthatday.dhkim200426.workers.dev';
+  return 'skyofthatday.wayvedev.workers.dev';
 }
 
 function drawCover(

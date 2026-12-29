@@ -89,6 +89,7 @@ export function EventDetailView({
   const slideRefs = useRef<Record<string, HTMLElement | null>>({});
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const didMountRef = useRef(false);
+  const focusFromTabRef = useRef(false);
 
   useFocusTrap(Boolean(onClose) && transitionPhase === 'enter', rootRef);
 
@@ -191,11 +192,17 @@ export function EventDetailView({
     });
 
     if (didMountRef.current) {
-      const activeKey = slides[safeIndex]?.key;
-      const activeEl = activeKey ? slideRefs.current[activeKey] : null;
-      activeEl?.focus({ preventScroll: true });
+      if (focusFromTabRef.current) {
+        // Keyboard tab switch (ArrowLeft/Right/Home/End): keep focus on the new tab button
+        focusFromTabRef.current = false;
+      } else {
+        const activeKey = slides[safeIndex]?.key;
+        const activeEl = activeKey ? slideRefs.current[activeKey] : null;
+        activeEl?.focus({ preventScroll: true });
+      }
     } else {
       didMountRef.current = true;
+      focusFromTabRef.current = false;
     }
   }, [safeIndex, slides]);
 
@@ -638,6 +645,9 @@ export function EventDetailView({
                     if (nextIdx !== null) {
                       e.preventDefault();
                       e.stopPropagation();
+                      if (nextIdx !== safeIndex) {
+                        focusFromTabRef.current = true;
+                      }
                       goToSlide(nextIdx);
                       tabRefs.current[nextIdx]?.focus({ preventScroll: true });
                     }

@@ -1,6 +1,6 @@
 # 그날의 하늘 (Sky of That Day)
 
-**라이브:** https://skyofthatday.dhkim200426.workers.dev/  
+**라이브:** https://skyofthatday.wayvedev.workers.dev/  
 날짜 하나를 고르면 세계 지도 위에 그날의 역사적 사건이 좌표로 켜지고, 그 자리의 실제 기상 기록이 함께 펼쳐지는 웹 아카이브입니다. 삼국시대 사료부터 어제의 재분석 데이터까지, 2,000년의 하늘을 한 지도에서 봅니다.
 
 ## 핵심 기능

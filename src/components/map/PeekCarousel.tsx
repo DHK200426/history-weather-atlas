@@ -224,7 +224,7 @@ export function PeekCarousel({
           <button
             type="button"
             onClick={() => setCollapsed(false)}
-            class="flex min-w-0 flex-1 items-center gap-2 py-1 text-left"
+            class="relative flex min-w-0 flex-1 items-center gap-2 py-1 text-left after:absolute after:inset-x-0 after:-inset-y-3"
           >
             <span class="shrink-0 text-sm leading-none" aria-hidden="true">
               {getWeatherEmoji(activeEvent.weather.condition_code)}
@@ -242,7 +242,7 @@ export function PeekCarousel({
               <button
                 type="button"
                 onClick={() => stepCard(-1)}
-                class="flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+                class="relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
                 aria-label="이전 사건"
               >
                 ‹
@@ -253,7 +253,7 @@ export function PeekCarousel({
               <button
                 type="button"
                 onClick={() => stepCard(1)}
-                class="flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
+                class="relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)]"
                 aria-label="다음 사건"
               >
                 ›
@@ -264,7 +264,7 @@ export function PeekCarousel({
           <button
             type="button"
             onClick={() => setCollapsed(false)}
-            class="inline-flex h-9 shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)]"
+            class="relative inline-flex h-9 shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:inset-x-0 after:-inset-y-1.5 hover:border-[var(--hwa-border-strong)]"
             aria-label="카드 펼치기"
           >
             <span>펼치기</span>
@@ -297,24 +297,24 @@ export function PeekCarousel({
       }`}
     >
       {/* Slim Top Controls: Counter + Region Filter Chips + Collapse */}
-      <div class="mx-auto mb-2.5 flex max-w-[420px] items-center justify-between gap-1.5 px-3 sm:max-w-[560px] sm:px-0">
+      <div class="mx-auto mb-2.5 flex max-w-[420px] items-center justify-between gap-1.5 px-3 max-[359px]:gap-1 max-[359px]:px-2 sm:max-w-[560px] sm:px-0">
         {events.length > 1 ? (
-          <div class="pointer-events-auto flex shrink-0 items-center gap-1">
+          <div class="pointer-events-auto flex shrink-0 items-center gap-1 max-[359px]:gap-0">
             <button
               type="button"
               onClick={() => stepCard(-1)}
-              class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:hidden"
+              class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-border-strong)] max-[359px]:hidden sm:hidden"
               aria-label="이전 사건 카드"
             >
               ‹
             </button>
-            <span class="hwa-liquid-glass whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-bold tabular-nums text-[var(--hwa-text)] sm:px-3">
+            <span class="hwa-liquid-glass whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-bold tabular-nums text-[var(--hwa-text)] max-[359px]:px-2 sm:px-3">
               {activeIndex + 1} / {events.length}
             </span>
             <button
               type="button"
               onClick={() => stepCard(1)}
-              class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:hidden"
+              class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-base text-[var(--hwa-text)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-border-strong)] max-[359px]:hidden sm:hidden"
               aria-label="다음 사건 카드"
             >
               ›
@@ -344,7 +344,7 @@ export function PeekCarousel({
                   type="button"
                   aria-pressed={selected}
                   onClick={() => onRegionFilterChange(chip.key)}
-                  class={`relative rounded-full px-2 py-1 text-[11px] font-semibold whitespace-nowrap transition after:absolute after:-inset-y-1.5 after:inset-x-0 sm:px-2.5 ${
+                  class={`relative rounded-full px-2 py-1 text-[11px] font-semibold whitespace-nowrap transition after:absolute after:-inset-x-0.5 after:-inset-y-3 max-[389px]:px-1.5 max-[389px]:text-[10px] min-[390px]:min-w-[44px] sm:px-2.5 ${
                     selected
                       ? 'bg-[var(--hwa-chip-active-bg)] text-[var(--hwa-chip-active-text)] shadow-sm'
                       : 'text-[var(--hwa-text-secondary)] hover:text-[var(--hwa-text)]'
@@ -360,7 +360,7 @@ export function PeekCarousel({
         <button
           type="button"
           onClick={() => setCollapsed(true)}
-          class="hwa-liquid-glass pointer-events-auto relative inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+          class="hwa-liquid-glass pointer-events-auto relative inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-2 sm:after:inset-x-0 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           aria-label="하단 카드 접기"
         >
           <span>접기</span>

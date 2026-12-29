@@ -23,7 +23,7 @@ const {
 } = Astro.props;
 
 const t = getMessages(locale);
-const siteBase = Astro.site ?? new URL('https://skyofthatday.dhkim200426.workers.dev');
+const siteBase = Astro.site ?? new URL('https://skyofthatday.wayvedev.workers.dev');
 const fullTitle = title ? `${title} — ${t.site.name}` : `${t.site.name} (${t.site.englishName})`;
 const metaDescription = description ?? t.site.description;
 const canonicalUrl = new URL(canonicalPath, siteBase).toString();

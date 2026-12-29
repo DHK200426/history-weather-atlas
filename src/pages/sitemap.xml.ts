@@ -11,7 +11,7 @@ function escapeXml(value: string): string {
 }
 
 export const GET: APIRoute = ({ site }) => {
-  const base = (site ?? new URL('https://skyofthatday.dhkim200426.workers.dev'))
+  const base = (site ?? new URL('https://skyofthatday.wayvedev.workers.dev'))
     .toString()
     .replace(/\/+$/, '');
 

@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://skyofthatday.dhkim200426.workers.dev/sitemap.xml
