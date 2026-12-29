@@ -328,6 +328,10 @@ def lightweight_sanity_filter(events: list[dict]) -> tuple[list[dict], list[str]
         # 공개 스냅샷의 카드 에셋 경로는 항상 null — 공유 미리보기(og:image)는 /og-default.png 단일 폴백을 쓴다.
         ev_copy["assets"]["card_slide1"] = None
         ev_copy["assets"]["card_slide2"] = None
+        # 미검수 기록 사진(verified !== true)은 공개 스냅샷에 포함하지 않는다.
+        ap = ev_copy.get("archivalPhoto")
+        if isinstance(ap, dict) and ap.get("verified") is not True:
+            ev_copy.pop("archivalPhoto", None)
 
         clean.append(ev_copy)
 

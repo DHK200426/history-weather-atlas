@@ -54,16 +54,21 @@ export function CustomDayResultView({
   const [sameDayEvents, setSameDayEvents] = useState<HistoricalEvent[]>([]);
   const [historyLoaded, setHistoryLoaded] = useState(false);
   const [exporting, setExporting] = useState(false);
-  const [toast, setToast] = useState<string | null>(null);
+  const [toast, setToast] = useState<{
+    message: string;
+    kind: 'success' | 'loading' | 'error';
+  } | null>(null);
 
   const skyCaptureRef = useRef<(() => SkyCaptureResult | null) | null>(null);
   const rootRef = useRef<HTMLDivElement | null>(null);
 
   useFocusTrap(transitionPhase === 'enter', rootRef);
 
-  const mmdd = record.date.slice(5, 10);
+  const effectiveDate = record.weather.resolvedDate ?? record.date;
+  const mmdd = effectiveDate.slice(5, 10);
   const { weather } = record;
   const safeSourceUrl = toSafeExternalUrl(weather.sourceUrl);
+  const sourceLabel = weather.sourceName ?? 'Open-Meteo · ERA5 재분석';
 
   // Reset selected slot when record changes
   useEffect(() => {
@@ -124,8 +129,8 @@ export function CustomDayResultView({
   const skyTimeOfDay = customSlotToSkyTime(selectedSlot);
   const moonPhase = useMemo(() => {
     if (skyTimeOfDay !== 'night') return null;
-    return computeMoonPhaseFromIso(record.date, record.lat, record.lon, 22.0);
-  }, [skyTimeOfDay, record.date, record.lat, record.lon]);
+    return computeMoonPhaseFromIso(effectiveDate, record.lat, record.lon, 22.0);
+  }, [skyTimeOfDay, effectiveDate, record.lat, record.lon]);
   const activeTone = useMemo(
     () => inferCustomTone(displayConditionCode, displayTempC),
     [displayConditionCode, displayTempC],
@@ -146,18 +151,21 @@ export function CustomDayResultView({
 
   const slotTimeHint = activeSlotData?.timeLabel ?? null;
 
-  const showToast = (msg: string) => {
-    setToast(msg);
-    window.setTimeout(() => setToast((cur) => (cur === msg ? null : cur)), 2500);
+  const showToast = (message: string, kind: 'success' | 'loading' | 'error' = 'success') => {
+    setToast({ message, kind });
+    window.setTimeout(
+      () => setToast((cur) => (cur && cur.message === message && cur.kind === kind ? null : cur)),
+      kind === 'error' ? 3200 : 2500,
+    );
   };
 
   const handleSaveStoryPostcard = async () => {
     if (exporting) return;
     setExporting(true);
     try {
-      showToast(t.customDay.generatingPostcard);
+      showToast(t.customDay.generatingPostcard, 'loading');
       const outcome = await exportStoryPostcardPng({
-        dateIso: record.date,
+        dateIso: effectiveDate,
         city: record.city,
         country: record.country,
         title: record.title,
@@ -172,22 +180,24 @@ export function CustomDayResultView({
         captureSky: () => skyCaptureRef.current?.() ?? null,
       });
       if (outcome === 'shared') {
-        showToast(t.customDay.sharedPostcard);
+        showToast(t.customDay.sharedPostcard, 'success');
       } else if (outcome === 'downloaded') {
-        showToast(t.customDay.savedPostcard);
+        showToast(t.customDay.savedPostcard, 'success');
+      } else {
+        setToast(null);
       }
     } catch {
-      showToast(t.customDay.postcardError);
+      showToast(t.customDay.postcardError, 'error');
     } finally {
       setExporting(false);
     }
   };
 
   const handleShareUrl = async () => {
-    const shareUrl = buildCustomShareUrl(record);
+    const shareUrl = buildCustomShareUrl({ ...record, date: effectiveDate });
     const shareData = {
-      title: `${record.title} (${formatKoreanIsoDate(record.date)}) — ${t.site.name}`,
-      text: `${formatKoreanIsoDate(record.date)} ${record.city}의 하늘: ${displayConditionLabel}`,
+      title: `${record.title} (${formatKoreanIsoDate(effectiveDate)}) — ${t.site.name}`,
+      text: `${formatKoreanIsoDate(effectiveDate)} ${record.city}의 하늘: ${displayConditionLabel}`,
       url: shareUrl,
     };
     if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
@@ -201,9 +211,9 @@ export function CustomDayResultView({
     }
     try {
       await navigator.clipboard.writeText(shareUrl);
-      showToast(t.customDay.copiedLink);
+      showToast(t.customDay.copiedLink, 'success');
     } catch {
-      showToast(shareUrl);
+      showToast('클립보드 복사를 지원하지 않는 환경입니다', 'error');
     }
   };
 
@@ -287,7 +297,7 @@ export function CustomDayResultView({
           {/* Section 1: Sky Hero + Time-of-Day Chips + Postcard/Share Actions */}
           <section class="max-w-3xl space-y-6">
             <p class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold tabular-nums text-white/85 drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]">
-              <span>{formatKoreanIsoDate(record.date)}</span>
+              <span>{formatKoreanIsoDate(effectiveDate)}</span>
               <span class="text-white/40">·</span>
               <span>
                 {record.city}
@@ -374,10 +384,10 @@ export function CustomDayResultView({
                     rel="noopener noreferrer"
                     class="underline decoration-white/35 underline-offset-4 hover:text-white"
                   >
-                    Open-Meteo · ERA5 재분석 ↗
+                    {sourceLabel} ↗
                   </a>
                 ) : (
-                  <span>Open-Meteo · ERA5 재분석</span>
+                  <span>{sourceLabel}</span>
                 )}
                 {isFiniteNumber(weather.stationDistanceKm)
                   ? ` · 격자 거리 ${weather.stationDistanceKm}km`
@@ -547,12 +557,19 @@ export function CustomDayResultView({
       {/* Toast */}
       {toast && (
         <div
-          role="status"
-          aria-live="polite"
+          role={toast.kind === 'error' ? 'alert' : 'status'}
+          aria-live={toast.kind === 'error' ? 'assertive' : 'polite'}
           class="pointer-events-none fixed inset-x-0 bottom-[max(1.25rem,env(safe-area-inset-bottom))] z-[80] flex justify-center px-4"
         >
-          <div class="hwa-liquid-popover rounded-full px-4 py-2 text-xs font-semibold text-[var(--hwa-text)]">
-            ✓ {toast}
+          <div
+            class={`hwa-liquid-popover rounded-full px-4 py-2 text-xs font-semibold ${
+              toast.kind === 'error'
+                ? 'border-rose-400/50 text-rose-600 dark:text-rose-200'
+                : 'text-[var(--hwa-text)]'
+            }`}
+          >
+            {toast.kind === 'success' ? '✓ ' : toast.kind === 'error' ? '⚠ ' : ''}
+            {toast.message}
           </div>
         </div>
       )}

@@ -104,6 +104,8 @@ export function DatePickerModal({
         } else {
           onClose();
         }
+      } else if (e.altKey || e.ctrlKey || e.metaKey) {
+        return;
       } else if (!inInput && !monthGridOpen && e.key === 'ArrowLeft') {
         e.preventDefault();
         setViewMonth((m) => (m === 1 ? 12 : m - 1));

@@ -26,6 +26,7 @@ interface CachedMarkerEntry {
   marker: Marker;
   wrap: HTMLDivElement;
   card: HTMLButtonElement;
+  stem: HTMLDivElement;
   anchor: HTMLDivElement;
   pulse: HTMLSpanElement;
 }
@@ -191,10 +192,13 @@ function buildMapPillMarker(
   anchor.appendChild(core);
 
   wrap.append(card, stem, anchor);
-  return { event, wrap, card, anchor, pulse };
+  return { event, wrap, card, stem, anchor, pulse };
 }
 
-/** Apply vertical stagger offset for markers projecting within 36px of each other on screen */
+/**
+ * Stagger overlapping pills by extending `.hwa-point-stem` height while keeping
+ * `marker.setOffset([0, 6])` fixed so `.hwa-point-anchor-dot` stays locked to exact coordinates.
+ */
 function staggerOverlappingMarkers(
   map: MapLibreMap,
   entries: Map<string, CachedMarkerEntry>,
@@ -228,7 +232,8 @@ function staggerOverlappingMarkers(
     } else {
       placed.push({ x: pt.x, y: pt.y, count: 1 });
     }
-    entry.marker.setOffset([0, 6 - stackIdx * 32]);
+    entry.marker.setOffset([0, 6]);
+    entry.stem.style.height = `${8 + stackIdx * 32}px`;
   }
 }
 
@@ -300,9 +305,6 @@ export function WorldMap({
           pitchWithRotate: true,
           dragRotate: true,
           attributionControl: false,
-          canvasContextAttributes: {
-            preserveDrawingBuffer: true,
-          },
         });
 
         mapRef.current = map;
@@ -339,14 +341,17 @@ export function WorldMap({
           setMapReady(true);
         };
 
-        const handleZoomEnd = () => {
+        const handleViewportChange = () => {
           if (!map || cancelled) return;
           staggerOverlappingMarkers(map, markerMapRef.current, activeIdRef.current);
         };
 
         map.on('style.load', handleStyleLoad);
         map.on('load', handleStyleLoad);
-        map.on('zoomend', handleZoomEnd);
+        map.on('zoomend', handleViewportChange);
+        map.on('moveend', handleViewportChange);
+        map.on('rotateend', handleViewportChange);
+        map.on('pitchend', handleViewportChange);
 
         map.on('error', (ev) => {
           if (!ev.error) return;

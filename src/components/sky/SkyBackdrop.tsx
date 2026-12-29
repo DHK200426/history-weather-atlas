@@ -906,12 +906,35 @@ export function SkyBackdrop({
       powerPreference: 'default',
     });
 
+    let vs: WebGLShader | null = null;
+    let fs: WebGLShader | null = null;
     let prog: WebGLProgram | null = null;
+    let buf: WebGLBuffer | null = null;
+    let glContextLost = false;
     const uniforms: Record<string, WebGLUniformLocation | null> = {};
 
-    if (gl) {
-      const vs = compileShader(gl, gl.VERTEX_SHADER, VERTEX_SHADER_SRC);
-      const fs = compileShader(gl, gl.FRAGMENT_SHADER, FRAGMENT_SHADER_SRC);
+    const disposeGlResources = () => {
+      if (!gl || gl.isContextLost()) {
+        prog = null;
+        vs = null;
+        fs = null;
+        buf = null;
+        return;
+      }
+      if (buf) gl.deleteBuffer(buf);
+      if (prog) gl.deleteProgram(prog);
+      if (vs) gl.deleteShader(vs);
+      if (fs) gl.deleteShader(fs);
+      buf = null;
+      prog = null;
+      vs = null;
+      fs = null;
+    };
+
+    const initGlResources = () => {
+      if (!gl || gl.isContextLost()) return;
+      vs = compileShader(gl, gl.VERTEX_SHADER, VERTEX_SHADER_SRC);
+      fs = compileShader(gl, gl.FRAGMENT_SHADER, FRAGMENT_SHADER_SRC);
       if (vs && fs) {
         prog = gl.createProgram();
         if (prog) {
@@ -926,7 +949,7 @@ export function SkyBackdrop({
       }
       if (prog) {
         gl.useProgram(prog);
-        const buf = gl.createBuffer();
+        buf = gl.createBuffer();
         gl.bindBuffer(gl.ARRAY_BUFFER, buf);
         gl.bufferData(
           gl.ARRAY_BUFFER,
@@ -950,6 +973,11 @@ export function SkyBackdrop({
           uniforms[n] = gl.getUniformLocation(prog, n);
         }
       }
+    };
+
+    initGlResources();
+    if (!gl || !prog) {
+      glCanvas.style.opacity = '0';
     }
 
     const resize = () => {
@@ -962,7 +990,7 @@ export function SkyBackdrop({
       glCanvas.height = Math.max(1, Math.round(height * glScale));
       glCanvas.style.width = `${width}px`;
       glCanvas.style.height = `${height}px`;
-      if (gl) gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+      if (gl && !glContextLost) gl.viewport(0, 0, glCanvas.width, glCanvas.height);
 
       fxCanvas.width = Math.round(width * fxDpr);
       fxCanvas.height = Math.round(height * fxDpr);
@@ -1149,7 +1177,7 @@ export function SkyBackdrop({
         lightning.boltAlpha = 0;
       }
 
-      if (gl && prog) {
+      if (gl && prog && !glContextLost) {
         gl.useProgram(prog);
         gl.uniform2f(uniforms.uRes, glCanvas.width, glCanvas.height);
         gl.uniform1f(uniforms.uTime, tick);
@@ -1329,6 +1357,31 @@ export function SkyBackdrop({
       rafId = window.requestAnimationFrame(drawLoop);
     };
 
+    const handleContextLost = (e: Event) => {
+      e.preventDefault();
+      glContextLost = true;
+      prog = null;
+      vs = null;
+      fs = null;
+      buf = null;
+      // Reveal parent CSS sky gradient fallback instead of showing an opaque black canvas
+      glCanvas.style.opacity = '0';
+    };
+
+    const handleContextRestored = () => {
+      glContextLost = false;
+      initGlResources();
+      resize();
+      if (prog) {
+        glCanvas.style.opacity = '';
+      }
+      stepAndRender(performance.now(), true);
+      scheduleNextFrame();
+    };
+
+    glCanvas.addEventListener('webglcontextlost', handleContextLost, false);
+    glCanvas.addEventListener('webglcontextrestored', handleContextRestored, false);
+
     resumeLoopRef.current = scheduleNextFrame;
 
     forceDrawRef.current = () => {
@@ -1340,7 +1393,7 @@ export function SkyBackdrop({
     if (captureRef) {
       captureRef.current = () => {
         stepAndRender(performance.now(), true);
-        if (gl) gl.finish();
+        if (gl && !glContextLost) gl.finish();
         return { glCanvas, fxCanvas };
       };
     }
@@ -1352,11 +1405,14 @@ export function SkyBackdrop({
     return () => {
       window.removeEventListener('resize', resize);
       document.removeEventListener('visibilitychange', handleVisibility);
+      glCanvas.removeEventListener('webglcontextlost', handleContextLost, false);
+      glCanvas.removeEventListener('webglcontextrestored', handleContextRestored, false);
       if (rafId) window.cancelAnimationFrame(rafId);
       if (captureRef) captureRef.current = null;
       resumeLoopRef.current = null;
       rebuildFxRef.current = null;
       forceDrawRef.current = null;
+      disposeGlResources();
     };
   }, []);
 

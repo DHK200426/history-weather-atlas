@@ -42,6 +42,8 @@ export interface CustomDayWeather {
   windKmhMax: number | null;
   stationDistanceKm: number | null;
   sourceUrl: string;
+  sourceName?: string | null;
+  resolvedDate?: string | null;
   sunrise?: string | null;
   sunset?: string | null;
   hourlySlots?: Partial<Record<CustomTimeSlot, CustomHourlySlotWeather>>;
@@ -265,64 +267,72 @@ export function inferCustomTone(condition: ConditionCode, tempC: number | null):
   return inferTone(condition, tempC);
 }
 
-/** Open-Meteo Archive API (1940-01-01 ~ yesterday, ERA5 daily + hourly + sunrise/sunset) */
-export async function fetchArchiveDayWeather(
+interface OpenMeteoDayPayload {
+  latitude?: number;
+  longitude?: number;
+  daily?: {
+    time?: string[];
+    weather_code?: Array<number | null>;
+    temperature_2m_max?: Array<number | null>;
+    temperature_2m_min?: Array<number | null>;
+    temperature_2m_mean?: Array<number | null>;
+    precipitation_sum?: Array<number | null>;
+    wind_speed_10m_max?: Array<number | null>;
+    sunrise?: Array<string | null>;
+    sunset?: Array<string | null>;
+  };
+  hourly?: {
+    time?: string[];
+    temperature_2m?: Array<number | null>;
+    weather_code?: Array<number | null>;
+    cloud_cover?: Array<number | null>;
+    precipitation?: Array<number | null>;
+    wind_speed_10m?: Array<number | null>;
+  };
+}
+
+function diffDaysFromKstToday(dateIso: string, now: Date = new Date()): number {
+  const today = getKstTodayParts(now);
+  const [y, m, d] = dateIso.split('-').map((n) => Number.parseInt(n, 10));
+  const todayMs = Date.UTC(today.year, today.month - 1, today.day);
+  const targetMs = Date.UTC(y, m - 1, d);
+  return Math.round((todayMs - targetMs) / (24 * 60 * 60 * 1000));
+}
+
+function parseOpenMeteoDayPayload(
+  data: OpenMeteoDayPayload,
   lat: number,
   lon: number,
-  dateIso: string,
-  signal?: AbortSignal,
-): Promise<CustomDayWeather> {
-  const sourceUrl =
-    `https://archive-api.open-meteo.com/v1/archive` +
-    `?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}` +
-    `&start_date=${dateIso}&end_date=${dateIso}` +
-    `&daily=weather_code,temperature_2m_max,temperature_2m_min,temperature_2m_mean,precipitation_sum,wind_speed_10m_max,sunrise,sunset` +
-    `&hourly=temperature_2m,weather_code,cloud_cover,precipitation,wind_speed_10m` +
-    `&timezone=auto`;
-
-  const res = await fetchWithTimeout(sourceUrl, signal);
-  if (!res.ok) {
-    throw new Error(`기상 데이터를 불러오지 못했습니다 (HTTP ${res.status})`);
-  }
-  const data = (await res.json()) as {
-    latitude?: number;
-    longitude?: number;
-    daily?: {
-      weather_code?: Array<number | null>;
-      temperature_2m_max?: Array<number | null>;
-      temperature_2m_min?: Array<number | null>;
-      temperature_2m_mean?: Array<number | null>;
-      precipitation_sum?: Array<number | null>;
-      wind_speed_10m_max?: Array<number | null>;
-      sunrise?: Array<string | null>;
-      sunset?: Array<string | null>;
-    };
-    hourly?: {
-      time?: string[];
-      temperature_2m?: Array<number | null>;
-      weather_code?: Array<number | null>;
-      cloud_cover?: Array<number | null>;
-      precipitation?: Array<number | null>;
-      wind_speed_10m?: Array<number | null>;
-    };
-  };
-
+  expectedDateIso: string,
+  sourceUrl: string,
+  sourceName: string,
+  dayIndex: number,
+): CustomDayWeather | null {
   const daily = data.daily;
-  if (!daily) {
-    throw new Error('해당 날짜의 기상 데이터가 비어 있습니다.');
-  }
+  if (!daily) return null;
 
-  // Graceful null fallback for weather_code, precipitation_sum, wind, and temperatures
-  const rawWmo = daily.weather_code?.[0];
+  const rawTime = daily.time?.[dayIndex];
+  const resolvedDate =
+    typeof rawTime === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(rawTime.trim())
+      ? rawTime.trim()
+      : expectedDateIso;
+
+  const rawWmo = daily.weather_code?.[dayIndex];
   const wmoCode = typeof rawWmo === 'number' && Number.isFinite(rawWmo) ? Math.round(rawWmo) : null;
-  const tempMinC = toNullableNumber(daily.temperature_2m_min?.[0]);
-  const tempMaxC = toNullableNumber(daily.temperature_2m_max?.[0]);
-  let tempMeanC = toNullableNumber(daily.temperature_2m_mean?.[0]);
+  const tempMinC = toNullableNumber(daily.temperature_2m_min?.[dayIndex]);
+  const tempMaxC = toNullableNumber(daily.temperature_2m_max?.[dayIndex]);
+  let tempMeanC = toNullableNumber(daily.temperature_2m_mean?.[dayIndex]);
   if (tempMeanC === null && tempMinC !== null && tempMaxC !== null) {
     tempMeanC = Number(((tempMinC + tempMaxC) / 2).toFixed(1));
   }
-  const precipMm = toNullableNumber(daily.precipitation_sum?.[0]);
-  const windKmhMax = toNullableNumber(daily.wind_speed_10m_max?.[0]);
+
+  // Reject empty / unpopulated daily temperature payloads so callers can fall back or surface an error
+  if (tempMeanC === null && tempMinC === null && tempMaxC === null) {
+    return null;
+  }
+
+  const precipMm = toNullableNumber(daily.precipitation_sum?.[dayIndex]);
+  const windKmhMax = toNullableNumber(daily.wind_speed_10m_max?.[dayIndex]);
 
   const conditionCode = wmoCodeToConditionCode(wmoCode);
   const label = wmoCode !== null ? wmoCodeToKoreanLabel(wmoCode) : '관측 기록';
@@ -332,15 +342,17 @@ export async function fetchArchiveDayWeather(
       ? haversineKm(lat, lon, data.latitude, data.longitude)
       : null;
 
-  const sunriseParsed = extractHm(daily.sunrise?.[0]);
-  const sunsetParsed = extractHm(daily.sunset?.[0]);
+  const sunriseParsed = extractHm(daily.sunrise?.[dayIndex]);
+  const sunsetParsed = extractHm(daily.sunset?.[dayIndex]);
 
-  // Extract representative hourly records for Dawn / Day / Dusk / Night (gracefully omitted if unavailable)
+  // Extract representative hourly records strictly for resolvedDate (avoids mixing multi-day past_days responses)
   const hourlySlots: Partial<Record<CustomTimeSlot, CustomHourlySlotWeather>> = {};
   const hourly = data.hourly;
   if (hourly && Array.isArray(hourly.time) && hourly.time.length > 0) {
     const byHour = new Map<number, number>();
+    const datePrefix = `${resolvedDate}T`;
     hourly.time.forEach((iso, idx) => {
+      if (typeof iso !== 'string' || !iso.startsWith(datePrefix)) return;
       const hm = extractHm(iso);
       if (hm && !byHour.has(hm.hour)) byHour.set(hm.hour, idx);
     });
@@ -348,16 +360,18 @@ export async function fetchArchiveDayWeather(
     const pickSlot = (
       slot: CustomTimeSlot,
       preferredHours: number[],
-      displayHm: string,
+      preferredHm: string | null,
     ): void => {
+      let pickedHour: number | undefined;
       let idx: number | undefined;
       for (const h of preferredHours) {
         if (byHour.has(h)) {
+          pickedHour = h;
           idx = byHour.get(h);
           break;
         }
       }
-      if (idx === undefined) return;
+      if (idx === undefined || pickedHour === undefined) return;
 
       const tC = toNullableNumber(hourly.temperature_2m?.[idx]);
       const hRawWmo = hourly.weather_code?.[idx];
@@ -372,6 +386,10 @@ export async function fetchArchiveDayWeather(
 
       const hCond = hWmo !== null ? wmoCodeToConditionCode(hWmo) : conditionCode;
       const hLabel = hWmo !== null ? wmoCodeToKoreanLabel(hWmo) : label;
+      const displayHm =
+        preferredHm && pickedHour === preferredHours[0]
+          ? preferredHm
+          : `${String(pickedHour).padStart(2, '0')}:00`;
 
       hourlySlots[slot] = {
         slot,
@@ -386,11 +404,11 @@ export async function fetchArchiveDayWeather(
       };
     };
 
-    const dawnHour = sunriseParsed ? sunriseParsed.hour : 5;
-    const duskHour = sunsetParsed ? sunsetParsed.hour : 18;
-    pickSlot('dawn', [dawnHour, 5, 6], sunriseParsed?.hm ?? '05:00');
+    const validSunrise = sunriseParsed && sunriseParsed.hour >= 3 && sunriseParsed.hour <= 10 ? sunriseParsed : null;
+    const validSunset = sunsetParsed && sunsetParsed.hour >= 15 && sunsetParsed.hour <= 22 ? sunsetParsed : null;
+    pickSlot('dawn', [validSunrise ? validSunrise.hour : 5, 5, 6], validSunrise?.hm ?? '05:00');
     pickSlot('day', [14, 13, 12], '14:00');
-    pickSlot('dusk', [duskHour, 18, 19], sunsetParsed?.hm ?? '18:00');
+    pickSlot('dusk', [validSunset ? validSunset.hour : 18, 18, 19], validSunset?.hm ?? '18:00');
     pickSlot('night', [22, 21, 23], '22:00');
   }
 
@@ -405,10 +423,99 @@ export async function fetchArchiveDayWeather(
     windKmhMax,
     stationDistanceKm,
     sourceUrl,
+    sourceName,
+    resolvedDate,
     sunrise: sunriseParsed?.hm ?? null,
     sunset: sunsetParsed?.hm ?? null,
     hourlySlots: Object.keys(hourlySlots).length > 0 ? hourlySlots : undefined,
   };
+}
+
+/**
+ * Open-Meteo Archive API (1940-01-01 ~ yesterday, ERA5 daily + hourly + sunrise/sunset)
+ * with automatic Forecast API (`past_days`) fallback for recent 7-day latency or null daily temperatures.
+ */
+export async function fetchArchiveDayWeather(
+  lat: number,
+  lon: number,
+  dateIso: string,
+  signal?: AbortSignal,
+): Promise<CustomDayWeather> {
+  const daysAgo = diffDaysFromKstToday(dateIso);
+
+  const tryForecastPastDays = async (): Promise<CustomDayWeather | null> => {
+    const pastDays = Math.min(14, Math.max(2, daysAgo + 2));
+    const url =
+      `https://api.open-meteo.com/v1/forecast` +
+      `?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}` +
+      `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max,sunrise,sunset` +
+      `&hourly=temperature_2m,weather_code,cloud_cover,precipitation,wind_speed_10m` +
+      `&past_days=${pastDays}&forecast_days=1&timezone=auto`;
+    const res = await fetchWithTimeout(url, signal);
+    if (!res.ok) return null;
+    const data = (await res.json()) as OpenMeteoDayPayload;
+    const times = Array.isArray(data.daily?.time) ? data.daily!.time! : [];
+    const idx = times.indexOf(dateIso);
+    if (idx === -1) return null;
+    return parseOpenMeteoDayPayload(data, lat, lon, dateIso, url, 'Open-Meteo 최근 기상 기록', idx);
+  };
+
+  const tryArchive = async (): Promise<CustomDayWeather | null> => {
+    const sourceUrl =
+      `https://archive-api.open-meteo.com/v1/archive` +
+      `?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}` +
+      `&start_date=${dateIso}&end_date=${dateIso}` +
+      `&daily=weather_code,temperature_2m_max,temperature_2m_min,temperature_2m_mean,precipitation_sum,wind_speed_10m_max,sunrise,sunset` +
+      `&hourly=temperature_2m,weather_code,cloud_cover,precipitation,wind_speed_10m` +
+      `&timezone=auto`;
+    const res = await fetchWithTimeout(sourceUrl, signal);
+    if (!res.ok) {
+      throw new Error(`기상 데이터를 불러오지 못했습니다 (HTTP ${res.status})`);
+    }
+    const data = (await res.json()) as OpenMeteoDayPayload;
+    const times = Array.isArray(data.daily?.time) ? data.daily!.time! : [];
+    const idx = times.length > 0 ? Math.max(0, times.indexOf(dateIso)) : 0;
+    return parseOpenMeteoDayPayload(data, lat, lon, dateIso, sourceUrl, 'Open-Meteo · ERA5 재분석', idx);
+  };
+
+  const isRecentWindow = daysAgo >= 0 && daysAgo <= 7;
+
+  if (isRecentWindow) {
+    try {
+      const recent = await tryForecastPastDays();
+      if (recent) return recent;
+    } catch (err) {
+      if (signal?.aborted) throw err;
+    }
+    const archived = await tryArchive();
+    if (archived) return archived;
+    throw new Error('해당 날짜의 기상 데이터가 아직 집계되지 않았습니다. 잠시 후 다시 시도하거나 다른 날짜를 선택해 주세요.');
+  }
+
+  let archived: CustomDayWeather | null = null;
+  let archiveErr: unknown = null;
+  try {
+    archived = await tryArchive();
+  } catch (err) {
+    if (signal?.aborted) throw err;
+    archiveErr = err;
+  }
+  if (archived) return archived;
+
+  // Fallback to Forecast API past_days if Archive daily temperatures are null (e.g., delayed ERA5 backfill within ~14 days)
+  if (daysAgo >= 0 && daysAgo <= 14) {
+    try {
+      const recent = await tryForecastPastDays();
+      if (recent) return recent;
+    } catch (err) {
+      if (signal?.aborted) throw err;
+    }
+  }
+
+  if (archiveErr instanceof Error) {
+    throw archiveErr;
+  }
+  throw new Error('해당 날짜의 기온·기상 데이터가 비어 있어 기록을 생성할 수 없습니다. 다른 날짜를 선택해 주세요.');
 }
 
 export function buildCustomRecordId(dateIso: string, lat: number, lon: number): string {
