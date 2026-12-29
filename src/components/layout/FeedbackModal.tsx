@@ -119,7 +119,7 @@ export function FeedbackModal({
   const sending = status === 'sending';
   const cooldownSeconds = Math.ceil(cooldownLeft / 1000);
   const inCooldown = cooldownLeft > 0;
-  const canSubmit = Boolean(message.trim()) || rating !== null;
+  const canSubmit = rating !== null;
   const submitDisabled = !configured || sending || inCooldown || !canSubmit;
   const submitLabel = sending
     ? '보내는 중…'
@@ -135,7 +135,7 @@ export function FeedbackModal({
       return;
     }
     if (!canSubmit) {
-      setError('내용을 조금 적거나 별점을 선택해 주세요.');
+      setError('별점을 선택해 주세요.');
       return;
     }
     const remaining = getFeedbackCooldownRemainingMs();
@@ -172,7 +172,7 @@ export function FeedbackModal({
     } else if (result.reason === 'disabled') {
       setError('피드백 창구 연결 대기 중이에요. 지금은 의견을 보낼 수 없어요.');
     } else if (result.reason === 'empty') {
-      setError('내용을 조금 적거나 별점을 선택해 주세요.');
+      setError('별점을 선택해 주세요.');
     } else {
       setError('전송하지 못했어요. 잠시 후 다시 시도해 주세요');
     }
@@ -295,11 +295,9 @@ export function FeedbackModal({
               })}
             </div>
 
-            {/* Optional star rating */}
+            {/* Required star rating */}
             <div class="mt-4 flex items-center justify-between gap-2">
-              <p class="text-[11px] font-bold text-[var(--hwa-text-muted)]">
-                별점 <span class="font-medium">(선택)</span>
-              </p>
+              <p class="text-[11px] font-bold text-[var(--hwa-text-muted)]">별점</p>
               {rating !== null && (
                 <span class="text-[11px] font-medium tabular-nums text-[var(--hwa-text-muted)]" aria-live="polite">
                   {rating} / 5
@@ -316,7 +314,7 @@ export function FeedbackModal({
                     type="button"
                     aria-label={`${value}점`}
                     aria-pressed={selected}
-                    onClick={() => setRating((prev) => (prev === value ? null : value))}
+                    onClick={() => setRating(value)}
                     class={`flex h-10 w-10 items-center justify-center rounded-full transition ${
                       active
                         ? 'text-amber-500 dark:text-amber-300'
@@ -339,11 +337,16 @@ export function FeedbackModal({
                 );
               })}
             </div>
+            {rating === null && (
+              <p class="mt-1 text-[11px] font-medium text-[var(--hwa-text-muted)]" role="status">
+                별점을 선택해 주세요
+              </p>
+            )}
 
-            {/* Message */}
+            {/* Message (optional) */}
             <div class="mt-4">
               <label for="feedback-message" class="text-[11px] font-bold text-[var(--hwa-text-muted)]">
-                내용
+                내용 (선택)
               </label>
               <textarea
                 id="feedback-message"
@@ -352,7 +355,7 @@ export function FeedbackModal({
                 maxLength={FEEDBACK_MESSAGE_MAX}
                 value={message}
                 onInput={(e) => setMessage(e.currentTarget.value.slice(0, FEEDBACK_MESSAGE_MAX))}
-                placeholder="어떤 점이 아쉬웠는지 간단히 적어 주세요"
+                placeholder="어떤 점이 아쉬웠는지 간단히 적어 주세요 (선택)"
                 class="mt-1.5 block w-full resize-none rounded-2xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 py-2.5 text-sm leading-relaxed text-[var(--hwa-text)] placeholder:text-[var(--hwa-text-muted)] transition focus:border-[var(--hwa-accent)] focus:outline-none focus:ring-2 focus:ring-[var(--hwa-accent)]/30"
               />
               <div class="mt-1 flex items-center justify-end text-[11px] tabular-nums text-[var(--hwa-text-muted)]">

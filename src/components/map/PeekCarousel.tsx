@@ -99,6 +99,14 @@ export function PeekCarousel({
     events.findIndex((e) => e.id === activeEventId),
   );
   const activeEvent = events[activeIndex] ?? events[0] ?? null;
+  // A region filter (한국사 / 세계사) is active and matched nothing, but the day itself has records:
+  // keep the control bar (filter chips + 접기) visible and show only a quiet empty note below it.
+  const isEmptyFilter =
+    events.length === 0 && regionFilter !== 'all' && !!regionCounts && regionCounts.all > 0;
+
+  useEffect(() => {
+    if (isEmptyFilter && collapsed) setCollapsed(false);
+  }, [isEmptyFilter, collapsed]);
 
   const stepCard = (delta: -1 | 1) => {
     if (events.length <= 1) return;
@@ -219,10 +227,10 @@ export function PeekCarousel({
     );
   }
 
-  if (events.length === 0 || !activeEvent) return null;
+  if (!isEmptyFilter && (events.length === 0 || !activeEvent)) return null;
 
   // Slim Liquid Glass collapsed bar (enlarged h-9 w-9 tap targets)
-  if (collapsed) {
+  if (collapsed && activeEvent) {
     const isDoc = activeEvent.weather.measurement === 'documentary';
     const compactTemp = formatCompactPeekTemp(activeEvent);
     return (
@@ -420,6 +428,16 @@ export function PeekCarousel({
           role="region"
           aria-label="날짜별 역사 사건 카드"
         >
+          {isEmptyFilter && (
+            <div
+              class="pointer-events-auto mx-auto flex h-full w-full max-w-[420px] items-center justify-center px-5"
+              role="status"
+            >
+              <p class="hwa-liquid-glass break-keep rounded-2xl px-5 py-3.5 text-center text-sm font-bold text-[var(--hwa-text)]">
+                이 날짜에는 {regionFilter === 'kr' ? '한국사' : '세계사'} 기록이 없습니다
+              </p>
+            </div>
+          )}
           {events.map((ev, idx) => {
             const offset = idx - activeIndex;
             const pos = offset + dragProgress;

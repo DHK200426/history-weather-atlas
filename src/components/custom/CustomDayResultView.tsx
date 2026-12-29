@@ -239,7 +239,7 @@ export function CustomDayResultView({
   return (
     <div
       ref={rootRef}
-      class={`fixed inset-0 z-[70] flex flex-col overflow-hidden bg-[#060b14] ${
+      class={`fixed inset-x-0 top-0 z-[70] flex h-dvh w-full flex-col overflow-hidden bg-[#060b14] ${
         transitionPhase === 'exit' ? 'hwa-page-out' : 'hwa-page-in'
       }`}
       role="dialog"
@@ -257,6 +257,7 @@ export function CustomDayResultView({
         blurProgress={0}
         preserveDrawingBuffer={true}
         captureRef={skyCaptureRef}
+        positioning="absolute"
       />
 
       {/* Top Liquid Glass Bar */}

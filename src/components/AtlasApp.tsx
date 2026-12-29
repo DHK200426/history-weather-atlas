@@ -1373,8 +1373,8 @@ export function AtlasApp({
         )}
       </header>
 
-      {/* Layer 20: Bottom Liquid Glass 3D Coverflow Deck */}
-      {deckEvents.length > 0 || loadingDay ? (
+      {/* Layer 20: Bottom Liquid Glass 3D Coverflow Deck (also kept for a filter that matched 0 records, so the filter bar never disappears) */}
+      {deckEvents.length > 0 || loadingDay || (dayEvents.length > 0 && regionFilter !== 'all') ? (
         <PeekCarousel
           events={deckEvents}
           activeEventId={activeEventId}
@@ -1393,26 +1393,6 @@ export function AtlasApp({
           onSaveSharedMyDay={handleSaveSharedMyDay}
           onDismissSharedMyDay={handleDismissSharedMyDay}
         />
-      ) : dayEvents.length > 0 && regionFilter !== 'all' ? (
-        <div class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
-          <div class="hwa-liquid-popover pointer-events-auto w-full max-w-sm rounded-2xl p-5 text-center">
-            <p class="break-keep text-sm font-bold text-[var(--hwa-text)]">
-              이 날짜에는 {regionFilter === 'kr' ? '한국사' : '세계사'} 기록이 없습니다
-            </p>
-            <p class="mt-1 break-keep text-xs text-[var(--hwa-text-muted)]">
-              전체 기록 {dayEvents.length}건을 보거나 다른 날짜로 이동해 보세요.
-            </p>
-            <div class="mt-3.5 flex items-center justify-center gap-2">
-              <button
-                type="button"
-                onClick={() => setRegionFilter('all')}
-                class="rounded-full bg-[var(--hwa-chip-active-bg)] px-4 py-2 text-xs font-bold text-[var(--hwa-chip-active-text)] transition hover:opacity-90 active:scale-95"
-              >
-                전체 보기 ({dayEvents.length})
-              </button>
-            </div>
-          </div>
-        </div>
       ) : (
         <div class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
           <div class="hwa-liquid-popover pointer-events-auto w-full max-w-sm rounded-2xl p-5 text-center">

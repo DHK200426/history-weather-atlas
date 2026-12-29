@@ -153,6 +153,12 @@ export interface SkyBackdropProps {
   preserveDrawingBuffer?: boolean;
   /** Pause rAF animation loop when occluded by an overlay (e.g. TrustDrawer) */
   paused?: boolean;
+  /**
+   * 'fixed' (default) pins the backdrop to the viewport. 'absolute' fills the nearest positioned
+   * ancestor instead — use it inside fullscreen overlays (`fixed ... h-dvh`) so the sky, scrim
+   * and overlay box always share the exact same geometry (no mobile dynamic-viewport mismatch).
+   */
+  positioning?: 'fixed' | 'absolute';
   className?: string;
 }
 
@@ -772,8 +778,10 @@ export function SkyBackdrop({
   captureRef,
   preserveDrawingBuffer,
   paused = false,
+  positioning = 'fixed',
   className = '',
 }: SkyBackdropProps) {
+  const backdropRef = useRef<HTMLDivElement | null>(null);
   const glCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const fxCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const pausedPropRef = useRef(paused);
@@ -893,8 +901,14 @@ export function SkyBackdrop({
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    let width = window.innerWidth;
-    let height = window.innerHeight;
+    const measure = () => {
+      const box = backdropRef.current;
+      const w = box?.clientWidth || window.innerWidth;
+      const h = box?.clientHeight || window.innerHeight;
+      return { w: Math.max(1, w), h: Math.max(1, h) };
+    };
+
+    let { w: width, h: height } = measure();
     let fxDpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const gl = glCanvas.getContext('webgl', {
@@ -980,26 +994,38 @@ export function SkyBackdrop({
       glCanvas.style.opacity = '0';
     }
 
+    // Canvases are sized purely by CSS (absolute inset-0 h-full w-full) so they always match the
+    // backdrop box exactly; the drawing buffers follow the measured box (ResizeObserver + dynamic
+    // viewport events), never a stale window.innerHeight snapshot from mount time.
+    let resizeInitialized = false;
     const resize = () => {
-      width = window.innerWidth;
-      height = window.innerHeight;
-      fxDpr = Math.min(window.devicePixelRatio || 1, 2);
+      const next = measure();
+      const nextDpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (resizeInitialized && next.w === width && next.h === height && nextDpr === fxDpr) {
+        return;
+      }
+      resizeInitialized = true;
+      width = next.w;
+      height = next.h;
+      fxDpr = nextDpr;
 
       const glScale = Math.min(window.devicePixelRatio || 1, 1.25) * 0.85;
       glCanvas.width = Math.max(1, Math.round(width * glScale));
       glCanvas.height = Math.max(1, Math.round(height * glScale));
-      glCanvas.style.width = `${width}px`;
-      glCanvas.style.height = `${height}px`;
       if (gl && !glContextLost) gl.viewport(0, 0, glCanvas.width, glCanvas.height);
 
       fxCanvas.width = Math.round(width * fxDpr);
       fxCanvas.height = Math.round(height * fxDpr);
-      fxCanvas.style.width = `${width}px`;
-      fxCanvas.style.height = `${height}px`;
       fxCtx.setTransform(fxDpr, 0, 0, fxDpr, 0, 0);
     };
     resize();
     window.addEventListener('resize', resize);
+    window.visualViewport?.addEventListener('resize', resize);
+    const resizeObserver =
+      typeof ResizeObserver !== 'undefined' && backdropRef.current
+        ? new ResizeObserver(() => resize())
+        : null;
+    if (resizeObserver && backdropRef.current) resizeObserver.observe(backdropRef.current);
 
     // Clone initial target state as live interpolated shader state
     const cur: SkyShaderState = {
@@ -1404,6 +1430,8 @@ export function SkyBackdrop({
 
     return () => {
       window.removeEventListener('resize', resize);
+      window.visualViewport?.removeEventListener('resize', resize);
+      resizeObserver?.disconnect();
       document.removeEventListener('visibilitychange', handleVisibility);
       glCanvas.removeEventListener('webglcontextlost', handleContextLost, false);
       glCanvas.removeEventListener('webglcontextrestored', handleContextRestored, false);
@@ -1446,7 +1474,8 @@ export function SkyBackdrop({
 
   return (
     <div
-      class={`pointer-events-none fixed inset-0 overflow-hidden bg-[#060b14] ${className}`}
+      ref={backdropRef}
+      class={`pointer-events-none ${positioning === 'absolute' ? 'absolute' : 'fixed'} inset-0 overflow-hidden bg-[#060b14] ${className}`}
       style={{ background: buildSkyGradientCss(tone) }}
       aria-hidden="true"
     >

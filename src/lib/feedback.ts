@@ -166,7 +166,8 @@ export async function submitFeedback(payload: FeedbackPayload): Promise<Feedback
   const remaining = getFeedbackCooldownRemainingMs();
   if (remaining > 0) return { ok: false, reason: 'cooldown', retryAfterMs: remaining };
 
-  if (!payload.message.trim() && payload.rating === null) {
+  // Rating (1~5) is required; the written message is optional.
+  if (normalizeFeedbackRating(payload.rating) === null) {
     return { ok: false, reason: 'empty' };
   }
 
