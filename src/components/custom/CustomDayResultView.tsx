@@ -2,17 +2,17 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { HistoricalEvent, Locale } from '@/types/event';
 import { buildDataUrl, buildDayPath, buildEventPath, getMessages } from '@/i18n';
 import {
-  buildCustomShareUrl,
   customSlotToSkyTime,
   formatKoreanIsoDate,
   inferCustomTone,
   type CustomDayRecord,
   type CustomTimeSlot,
 } from '@/lib/custom-day';
+import { buildMyDayShareUrl, buildPinFromRecord, type MyDayPin } from '@/lib/my-day-pins';
 import { exportStoryPostcardPng } from '@/lib/postcard-export';
 import { computeMoonPhaseFromIso } from '@/lib/moon-phase';
 import { SkyBackdrop, resolveSkyPlate, type SkyCaptureResult } from '@/components/sky/SkyBackdrop';
-import { getGradeToken, getWeatherEmoji } from '@/lib/theme';
+import { getWeatherEmoji } from '@/lib/theme';
 import { useThemeMode } from '@/lib/theme-mode';
 import { formatSolarYearShort } from '@/lib/date-utils';
 import { isFiniteNumber, toSafeExternalUrl } from '@/lib/safe-url';
@@ -24,6 +24,13 @@ export interface CustomDayResultViewProps {
   transitionPhase?: 'enter' | 'exit';
   onClose: () => void;
   onRegisterAnother: () => void;
+  /** Local my-day pin matching this record (null if not pinned to the map yet) */
+  myDayPin?: MyDayPin | null;
+  /** Opened from a shared link (?my=...) that is not saved to the local list yet */
+  isSharedPin?: boolean;
+  onShowOnMap?: () => void;
+  onUnpin?: () => void;
+  onSaveSharedPin?: () => void;
 }
 
 const TIME_SLOT_ORDER: CustomTimeSlot[] = ['dawn', 'day', 'dusk', 'night'];
@@ -46,6 +53,11 @@ export function CustomDayResultView({
   transitionPhase = 'enter',
   onClose,
   onRegisterAnother,
+  myDayPin = null,
+  isSharedPin = false,
+  onShowOnMap,
+  onUnpin,
+  onSaveSharedPin,
 }: CustomDayResultViewProps) {
   const t = getMessages(locale);
   const { theme, toggleTheme } = useThemeMode();
@@ -194,7 +206,8 @@ export function CustomDayResultView({
   };
 
   const handleShareUrl = async () => {
-    const shareUrl = buildCustomShareUrl({ ...record, date: effectiveDate });
+    const pinForShare = myDayPin ?? buildPinFromRecord({ ...record, date: effectiveDate });
+    const shareUrl = buildMyDayShareUrl(pinForShare);
     const shareData = {
       title: `${record.title} (${formatKoreanIsoDate(effectiveDate)}) — ${t.site.name}`,
       text: `${formatKoreanIsoDate(effectiveDate)} ${record.city}의 하늘: ${displayConditionLabel}`,
@@ -303,6 +316,7 @@ export function CustomDayResultView({
                 {record.city}
                 {record.country ? `, ${record.country}` : ''}
               </span>
+              {isSharedPin && <span class="hwa-myday-chip">{t.customDay.sharedPinTag}</span>}
             </p>
 
             {/* Primary Temperature + Basis Indicator */}
@@ -426,22 +440,59 @@ export function CustomDayResultView({
             {/* 9:16 Story Postcard PNG + Share URL + Privacy Caution */}
             <div class="space-y-3 border-t border-white/18 pt-5">
               <div class="flex flex-wrap items-center gap-2.5">
+                {isSharedPin && onSaveSharedPin && (
+                  <button
+                    type="button"
+                    onClick={onSaveSharedPin}
+                    class="hwa-myday-cta inline-flex h-9 items-center gap-1.5 rounded-full px-5 text-xs font-bold transition active:scale-95 sm:h-10"
+                  >
+                    <span>{t.customDay.saveSharedPin}</span>
+                  </button>
+                )}
+                {!isSharedPin && onShowOnMap && (
+                  <button
+                    type="button"
+                    onClick={onShowOnMap}
+                    class="hwa-myday-cta inline-flex h-9 items-center gap-1.5 rounded-full px-5 text-xs font-bold transition active:scale-95 sm:h-10"
+                  >
+                    <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" />
+                      <circle cx="12" cy="10" r="2.4" />
+                    </svg>
+                    <span>{myDayPin ? t.customDay.showOnMap : t.customDay.pinOnMap}</span>
+                  </button>
+                )}
                 <button
                   type="button"
                   disabled={exporting}
                   onClick={handleSaveStoryPostcard}
-                  class="hwa-liquid-glass inline-flex h-10 items-center gap-1.5 rounded-full px-5 text-xs font-bold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] disabled:opacity-60"
+                  class="hwa-liquid-glass inline-flex h-9 items-center gap-1.5 rounded-full px-5 text-xs font-bold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] disabled:opacity-60 sm:h-10"
                 >
                   <span>{t.customDay.saveStoryCard}</span>
                 </button>
                 <button
                   type="button"
                   onClick={handleShareUrl}
-                  class="hwa-liquid-glass inline-flex h-10 items-center gap-1.5 rounded-full px-5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)]"
+                  class="hwa-liquid-glass inline-flex h-9 items-center gap-1.5 rounded-full px-5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10"
                 >
                   <span>{t.customDay.copyShareLink}</span>
                 </button>
+                {!isSharedPin && myDayPin && onUnpin && (
+                  <button
+                    type="button"
+                    onClick={onUnpin}
+                    class="relative inline-flex h-9 items-center rounded-full px-2 text-xs font-semibold text-white/75 underline decoration-white/30 underline-offset-4 transition after:absolute after:-inset-1 hover:text-white sm:h-10"
+                  >
+                    {t.customDay.unpinPin}
+                  </button>
+                )}
               </div>
+              {!isSharedPin && myDayPin && (
+                <p class="flex items-center gap-1.5 text-[11px] font-medium text-white/75">
+                  <span class="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: 'var(--hwa-myday)' }} aria-hidden="true" />
+                  <span>{t.customDay.pinnedNote}</span>
+                </p>
+              )}
               <p class="break-keep text-[11px] leading-relaxed text-white/75">
                 {t.customDay.privacyCaution}
               </p>
@@ -468,7 +519,6 @@ export function CustomDayResultView({
               {sameDayEvents.length > 0 ? (
                 <div class="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-3">
                   {sameDayEvents.map((ev) => {
-                    const gradeToken = getGradeToken(ev.weather.grade);
                     const isDoc = ev.weather.measurement === 'documentary' || ev.weather.grade === 'C';
                     const tempText = formatHistoryCardTemp(ev);
 
@@ -479,22 +529,11 @@ export function CustomDayResultView({
                         class="hwa-liquid-sheet group flex w-[78vw] max-w-[300px] shrink-0 snap-start flex-col justify-between rounded-2xl p-4 text-[var(--hwa-text)] transition hover:-translate-y-0.5 hover:border-[var(--hwa-accent-border)] sm:w-auto sm:max-w-none"
                       >
                         <div class="space-y-2">
-                          {/* Top row: Year · Location + Grade Badge */}
+                          {/* Top row: Year · Location (grade stays in the 출처 drawer only) */}
                           <div class="flex items-center justify-between gap-2">
                             <p class="min-w-0 truncate text-[11px] font-semibold tabular-nums text-[var(--hwa-text-muted)]">
                               {formatSolarYearShort(ev.solar_year)} · {ev.location.name}
                             </p>
-                            <span
-                              class="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold leading-none"
-                              style={{
-                                color: gradeToken.color,
-                                background: gradeToken.bg,
-                                border: `1px solid ${gradeToken.border}`,
-                              }}
-                              title={t.weather.grades[ev.weather.grade].name}
-                            >
-                              {ev.weather.grade}
-                            </span>
                           </div>
 
                           {/* Event Title */}

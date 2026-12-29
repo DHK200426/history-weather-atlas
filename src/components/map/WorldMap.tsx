@@ -6,6 +6,7 @@ import type { ThemeMode } from '@/lib/theme-mode';
 import { formatSolarYearShort } from '@/lib/date-utils';
 import { getWeatherEmoji } from '@/lib/theme';
 import { isFiniteNumber } from '@/lib/safe-url';
+import { isMyDayEventId } from '@/lib/my-day-pins';
 
 type MapLibreModule = typeof import('maplibre-gl');
 
@@ -192,6 +193,7 @@ function buildEventsGeoJson(events: HistoricalEvent[], activeEventId: string | n
         title: ev.title,
         grade: ev.weather.grade,
         region: ev.region,
+        myday: isMyDayEventId(ev.id) ? 1 : 0,
         active: ev.id === activeEventId ? 1 : 0,
       },
       geometry: {
@@ -225,10 +227,15 @@ function attachEventLayers(
       paint: {
         'circle-radius': ['case', ['==', ['get', 'active'], 1], 16, 7],
         'circle-color': [
-          'match',
-          ['get', 'region'],
-          'kr', 'rgba(224, 122, 95, 0.36)',
-          'rgba(56, 189, 248, 0.34)',
+          'case',
+          ['==', ['get', 'myday'], 1],
+          'rgba(242, 184, 75, 0.42)',
+          [
+            'match',
+            ['get', 'region'],
+            'kr', 'rgba(224, 122, 95, 0.36)',
+            'rgba(56, 189, 248, 0.34)',
+          ],
         ],
         'circle-blur': 0.75,
       },
@@ -249,47 +256,84 @@ function buildMapPillMarker(
 ): Omit<CachedMarkerEntry, 'marker'> {
   const regionColor = event.region === 'kr' ? '#e07a5f' : '#38bdf8';
   const isDoc = event.weather.measurement === 'documentary';
+  const isMyDay = isMyDayEventId(event.id);
 
   const wrap = document.createElement('div');
-  wrap.className = 'hwa-point-card-wrap';
-  wrap.style.setProperty('--pin-color', regionColor);
-  wrap.style.setProperty(
-    '--pin-glow',
-    event.region === 'kr' ? 'rgba(224, 122, 95, 0.38)' : 'rgba(56, 189, 248, 0.38)',
-  );
+  wrap.className = `hwa-point-card-wrap${isMyDay ? ' is-myday' : ''}`;
+  if (!isMyDay) {
+    wrap.style.setProperty('--pin-color', regionColor);
+    wrap.style.setProperty(
+      '--pin-glow',
+      event.region === 'kr' ? 'rgba(224, 122, 95, 0.38)' : 'rgba(56, 189, 248, 0.38)',
+    );
+  }
 
   const card = document.createElement('button');
   card.type = 'button';
-  card.className = 'hwa-point-card';
-  card.title = `${event.title} (${event.location.name}) — 상세 보기`;
-  card.setAttribute('aria-label', `${event.title} (${event.location.name})`);
+  card.className = `hwa-point-card${isMyDay ? ' is-myday' : ''}`;
+  card.title = isMyDay
+    ? `${event.title} (${event.location.name}) — 내 날 상세 보기`
+    : `${event.title} (${event.location.name}) — 상세 보기`;
+  card.setAttribute(
+    'aria-label',
+    isMyDay
+      ? `내 날 핀: ${event.title} (${event.location.name})`
+      : `${event.title} (${event.location.name})`,
+  );
 
-  const yearSpan = document.createElement('span');
-  yearSpan.className = 'hwa-point-card-year';
-  yearSpan.textContent = formatSolarYearShort(event.solar_year);
-
-  const metricSpan = document.createElement('span');
-  metricSpan.className = `hwa-point-card-metric${isDoc ? ' is-doc' : ''}`;
   const emoji = getWeatherEmoji(event.weather.condition_code);
-  if (isDoc) {
-    metricSpan.textContent = `${emoji} ${event.weather.label}`;
-  } else if (isFiniteNumber(event.weather.temp_c)) {
-    metricSpan.textContent = `${emoji} ${event.weather.temp_c.toFixed(1)}°`;
-  } else if (isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c)) {
-    metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(0)}°~${event.weather.temp_max_c.toFixed(0)}°`;
-  } else if (isFiniteNumber(event.weather.temp_max_c)) {
-    metricSpan.textContent = `${emoji} ${event.weather.temp_max_c.toFixed(1)}°`;
-  } else if (isFiniteNumber(event.weather.temp_min_c)) {
-    metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(1)}°`;
-  } else {
-    metricSpan.textContent = `${emoji} ${event.weather.label}`;
-  }
 
   const placeSpan = document.createElement('span');
   placeSpan.className = 'hwa-point-card-place';
   placeSpan.textContent = event.location.name;
 
-  card.append(yearSpan, metricSpan, placeSpan);
+  if (isMyDay) {
+    // Warm "내 날" marker: small tag + optional temp/label (no year, no grade badge)
+    const tag = document.createElement('span');
+    tag.className = 'hwa-myday-tag';
+    tag.textContent = '내 날';
+    card.appendChild(tag);
+
+    let metricText = '';
+    if (isFiniteNumber(event.weather.temp_c)) {
+      metricText = `${emoji} ${event.weather.temp_c.toFixed(1)}°`;
+    } else if (
+      event.weather.condition_code !== 'unknown' ||
+      isFiniteNumber(event.weather.temp_min_c) ||
+      isFiniteNumber(event.weather.temp_max_c)
+    ) {
+      metricText = `${emoji} ${event.weather.label}`;
+    }
+    if (metricText) {
+      const metricSpan = document.createElement('span');
+      metricSpan.className = 'hwa-point-card-metric';
+      metricSpan.textContent = metricText;
+      card.appendChild(metricSpan);
+    }
+    card.appendChild(placeSpan);
+  } else {
+    const yearSpan = document.createElement('span');
+    yearSpan.className = 'hwa-point-card-year';
+    yearSpan.textContent = formatSolarYearShort(event.solar_year);
+
+    const metricSpan = document.createElement('span');
+    metricSpan.className = `hwa-point-card-metric${isDoc ? ' is-doc' : ''}`;
+    if (isDoc) {
+      metricSpan.textContent = `${emoji} ${event.weather.label}`;
+    } else if (isFiniteNumber(event.weather.temp_c)) {
+      metricSpan.textContent = `${emoji} ${event.weather.temp_c.toFixed(1)}°`;
+    } else if (isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c)) {
+      metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(0)}°~${event.weather.temp_max_c.toFixed(0)}°`;
+    } else if (isFiniteNumber(event.weather.temp_max_c)) {
+      metricSpan.textContent = `${emoji} ${event.weather.temp_max_c.toFixed(1)}°`;
+    } else if (isFiniteNumber(event.weather.temp_min_c)) {
+      metricSpan.textContent = `${emoji} ${event.weather.temp_min_c.toFixed(1)}°`;
+    } else {
+      metricSpan.textContent = `${emoji} ${event.weather.label}`;
+    }
+
+    card.append(yearSpan, metricSpan, placeSpan);
+  }
 
   card.addEventListener('click', (e) => {
     e.stopPropagation();

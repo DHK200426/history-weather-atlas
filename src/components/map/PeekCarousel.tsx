@@ -3,6 +3,7 @@ import type { HistoricalEvent, Locale } from '@/types/event';
 import { getWeatherEmoji } from '@/lib/theme';
 import { formatSolarYearKo } from '@/lib/date-utils';
 import { isFiniteNumber } from '@/lib/safe-url';
+import { myDayPinIdFromEventId } from '@/lib/my-day-pins';
 
 export type RegionFilter = 'all' | 'kr' | 'world';
 
@@ -19,6 +20,11 @@ export interface PeekCarouselProps {
   onSelectEvent: (eventId: string) => void;
   onOpenEvent: (event: HistoricalEvent) => void;
   onHoverEvent: (eventId: string | null) => void;
+  /** Shared (received) my-day pin id — not yet saved in the local list */
+  sharedMyDayPinId?: string | null;
+  onRemoveMyDay?: (pinId: string) => void;
+  onSaveSharedMyDay?: (pinId: string) => void;
+  onDismissSharedMyDay?: (pinId: string) => void;
 }
 
 function formatCompactPeekTemp(ev: HistoricalEvent): string | null {
@@ -45,6 +51,10 @@ export function PeekCarousel({
   onSelectEvent,
   onOpenEvent,
   onHoverEvent,
+  sharedMyDayPinId = null,
+  onRemoveMyDay,
+  onSaveSharedMyDay,
+  onDismissSharedMyDay,
 }: PeekCarouselProps) {
   const [collapsed, setCollapsed] = useState(false);
   const [dragX, setDragX] = useState(0);
@@ -435,6 +445,9 @@ export function PeekCarousel({
 
             const isDoc = ev.weather.measurement === 'documentary';
             const tempText = formatCompactPeekTemp(ev);
+            const myDayPinId = myDayPinIdFromEventId(ev.id);
+            const isMyDay = myDayPinId !== null;
+            const isSharedMyDay = isMyDay && myDayPinId === sharedMyDayPinId;
 
             return (
               <article
@@ -484,7 +497,7 @@ export function PeekCarousel({
                 }}
                 class={`hwa-deck-card absolute w-[86vw] max-w-[356px] rounded-[22px] p-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)] sm:w-[420px] sm:max-w-[420px] sm:p-5 ${
                   isDragging ? 'cursor-grabbing' : 'cursor-pointer'
-                } ${
+                } ${isMyDay ? 'is-myday' : ''} ${
                   isActive
                     ? `hwa-liquid-card-active${pulsingId === ev.id ? ' hwa-card-pulse' : ''}`
                     : isMapHovered
@@ -492,15 +505,45 @@ export function PeekCarousel({
                       : 'hwa-liquid-card hover:border-[var(--hwa-border-strong)]'
                 }`}
               >
+                {isMyDay && myDayPinId && (isSharedMyDay ? onDismissSharedMyDay : onRemoveMyDay) && (
+                  <button
+                    type="button"
+                    tabIndex={isVisible ? 0 : -1}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      if (isSharedMyDay) onDismissSharedMyDay?.(myDayPinId);
+                      else onRemoveMyDay?.(myDayPinId);
+                    }}
+                    class="absolute top-3 right-3 flex h-8 w-8 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-[11px] text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-myday-border)] hover:text-[var(--hwa-myday-text)] sm:top-4 sm:right-4 sm:h-9 sm:w-9"
+                    aria-label={isSharedMyDay ? '공유받은 핀 닫기' : '내 날 핀 삭제'}
+                    title={isSharedMyDay ? '공유받은 핀 닫기' : '핀 삭제'}
+                  >
+                    ✕
+                  </button>
+                )}
                 <div class="min-w-0">
-                  <p class="flex items-center gap-2 truncate">
-                    <span class="shrink-0 rounded-md border border-[var(--hwa-accent-border)] bg-[var(--hwa-accent-soft)] px-1.5 py-0.5 text-xs font-extrabold tracking-tight tabular-nums text-[var(--hwa-accent-text)]">
-                      {formatSolarYearKo(ev.solar_year)}
-                    </span>
-                    <span class="truncate text-xs font-medium text-[var(--hwa-text-muted)]">
-                      {ev.location.name}
-                    </span>
-                  </p>
+                  {isMyDay ? (
+                    <p class="flex items-center gap-2 truncate pr-9">
+                      <span class="hwa-myday-chip">내 날</span>
+                      <span class="truncate text-xs font-medium text-[var(--hwa-text-muted)]">
+                        {ev.location.name}
+                      </span>
+                      {isSharedMyDay && (
+                        <span class="shrink-0 whitespace-nowrap text-[10px] font-semibold text-[var(--hwa-text-muted)]">
+                          공유받음
+                        </span>
+                      )}
+                    </p>
+                  ) : (
+                    <p class="flex items-center gap-2 truncate">
+                      <span class="shrink-0 rounded-md border border-[var(--hwa-accent-border)] bg-[var(--hwa-accent-soft)] px-1.5 py-0.5 text-xs font-extrabold tracking-tight tabular-nums text-[var(--hwa-accent-text)]">
+                        {formatSolarYearKo(ev.solar_year)}
+                      </span>
+                      <span class="truncate text-xs font-medium text-[var(--hwa-text-muted)]">
+                        {ev.location.name}
+                      </span>
+                    </p>
+                  )}
                   <h2 class="mt-1.5 line-clamp-1 text-[15px] font-bold tracking-[-0.02em] text-[var(--hwa-text)] sm:text-[17px]">
                     {ev.title}
                   </h2>
@@ -531,18 +574,33 @@ export function PeekCarousel({
                     )}
                   </div>
 
-                  <button
-                    type="button"
-                    tabIndex={isVisible ? 0 : -1}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onSelectEvent(ev.id);
-                      onOpenEvent(ev);
-                    }}
-                    class="relative flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-[var(--hwa-glass-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-bold text-[var(--hwa-text)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-accent-border)] hover:bg-[var(--hwa-accent-soft)] hover:text-[var(--hwa-accent-text)] sm:h-9 sm:px-4"
-                  >
-                    상세 →
-                  </button>
+                  <div class="flex shrink-0 items-center gap-1.5">
+                    {isSharedMyDay && myDayPinId && onSaveSharedMyDay && (
+                      <button
+                        type="button"
+                        tabIndex={isVisible ? 0 : -1}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onSaveSharedMyDay(myDayPinId);
+                        }}
+                        class="relative flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-[var(--hwa-myday-border)] bg-[var(--hwa-myday-soft)] px-3 text-xs font-bold text-[var(--hwa-myday-text)] transition after:absolute after:-inset-1.5 hover:brightness-110 sm:h-9 sm:px-3.5"
+                      >
+                        저장
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      tabIndex={isVisible ? 0 : -1}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onSelectEvent(ev.id);
+                        onOpenEvent(ev);
+                      }}
+                      class="relative flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border border-[var(--hwa-glass-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-bold text-[var(--hwa-text)] transition after:absolute after:-inset-1.5 hover:border-[var(--hwa-accent-border)] hover:bg-[var(--hwa-accent-soft)] hover:text-[var(--hwa-accent-text)] sm:h-9 sm:px-4"
+                    >
+                      상세 →
+                    </button>
+                  </div>
                 </div>
 
                 <p class="mt-2.5 hidden line-clamp-2 break-keep text-xs font-medium leading-relaxed text-[var(--hwa-text-secondary)] sm:block">

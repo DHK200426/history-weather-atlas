@@ -115,6 +115,21 @@ export interface Messages {
     sharedPostcard: string;
     postcardError: string;
     copiedLink: string;
+    pinBadge: string;
+    pinOnMap: string;
+    showOnMap: string;
+    unpinPin: string;
+    pinnedNote: string;
+    saveSharedPin: string;
+    savedSharedPin: string;
+    sharedPinTag: string;
+    removedPin: string;
+    dismissedSharedPin: string;
+    invalidMyDayLink: string;
+    deletePinLabel: string;
+    dismissSharedPinLabel: string;
+    loadingSharedLink: string;
+    sharedPinLoadError: string;
   };
 }
 
@@ -276,5 +291,20 @@ export const ko: Messages = {
     sharedPostcard: '9:16 엽서 이미지를 공유했어요',
     postcardError: '엽서 이미지를 생성하지 못했습니다',
     copiedLink: '공유 링크를 복사했어요',
+    pinBadge: '내 날',
+    pinOnMap: '지도에 핀 표시',
+    showOnMap: '지도에서 보기',
+    unpinPin: '핀 해제',
+    pinnedNote: '지도에 내 날 핀으로 표시됨',
+    saveSharedPin: '내 목록에 저장',
+    savedSharedPin: '내 날 목록에 저장했어요',
+    sharedPinTag: '공유받은 핀',
+    removedPin: '내 날 핀을 삭제했어요',
+    dismissedSharedPin: '공유받은 핀을 닫았어요',
+    invalidMyDayLink: '유효하지 않은 공유 링크입니다 (1940년~어제 날짜만 지원).',
+    deletePinLabel: '내 날 핀 삭제',
+    dismissSharedPinLabel: '공유받은 핀 닫기',
+    loadingSharedLink: '공유된 날의 하늘을 불러오는 중…',
+    sharedPinLoadError: '공유된 날의 기상 정보를 불러오지 못했습니다.',
   },
 };

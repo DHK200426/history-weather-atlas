@@ -29,8 +29,26 @@ import {
   buildCustomRecordId,
   fetchArchiveDayWeather,
   parseCustomShareParams,
+  saveCustomDay,
   type CustomDayRecord,
 } from '@/lib/custom-day';
+import {
+  buildMyDaySharePath,
+  buildPinFromRecord,
+  buildRecordFromPin,
+  deleteMyDayPin,
+  findSavedRecordForPin,
+  isMyDayEventId,
+  loadMyDayPins,
+  myDayEventId,
+  myDayPinIdFromEventId,
+  myDayPinFromShareParams,
+  myDayPinToEvent,
+  parseMyDayShareParams,
+  saveMyDayPin,
+  summarizeMyDayWeather,
+  type MyDayPin,
+} from '@/lib/my-day-pins';
 import { useAnimatedPresence, useAnimatedValue } from '@/lib/use-animated-presence';
 
 export interface AtlasAppProps {
@@ -120,6 +138,11 @@ export function AtlasApp({
   const [customRecord, setCustomRecord] = useState<CustomDayRecord | null>(null);
   const [customLoading, setCustomLoading] = useState(false);
   const [customNotice, setCustomNotice] = useState<string | null>(null);
+  const [customViewSource, setCustomViewSource] = useState<'own' | 'shared' | null>(null);
+
+  // Local "내 날" map pins (hwa_my_days_v1) + optional shared pin received via ?my=...
+  const [myPins, setMyPins] = useState<MyDayPin[]>(() => loadMyDayPins());
+  const [sharedPin, setSharedPin] = useState<MyDayPin | null>(null);
 
   const openEventRef = useRef<HistoricalEvent | null>(openEvent);
   openEventRef.current = openEvent;
@@ -127,6 +150,13 @@ export function AtlasApp({
   customRecordRef.current = customRecord;
   const mmddRef = useRef(mmdd);
   mmddRef.current = mmdd;
+  const myPinsRef = useRef<MyDayPin[]>(myPins);
+  myPinsRef.current = myPins;
+  const sharedPinRef = useRef<MyDayPin | null>(sharedPin);
+  sharedPinRef.current = sharedPin;
+  const sharedRecordRef = useRef<CustomDayRecord | null>(null);
+  const customViewSourceRef = useRef<'own' | 'shared' | null>(customViewSource);
+  customViewSourceRef.current = customViewSource;
 
   // Rolling random date reel + directional date step transition state
   const [rollingMmdd, setRollingMmdd] = useState<string | null>(null);
@@ -186,6 +216,23 @@ export function AtlasApp({
     [dayEvents, regionFilter],
   );
 
+  // "내 날" pins for the visible MM-DD (own list + received shared pin) join the map & bottom deck
+  const myDayDeckEvents = useMemo(() => {
+    const byId = new Map<string, MyDayPin>();
+    for (const pin of myPins) {
+      if (pin.date.slice(5, 10) === mmdd) byId.set(pin.id, pin);
+    }
+    if (sharedPin && sharedPin.date.slice(5, 10) === mmdd && !byId.has(sharedPin.id)) {
+      byId.set(sharedPin.id, sharedPin);
+    }
+    return Array.from(byId.values()).map(myDayPinToEvent);
+  }, [myPins, sharedPin, mmdd]);
+
+  const deckEvents = useMemo(
+    () => [...filteredEvents, ...myDayDeckEvents],
+    [filteredEvents, myDayDeckEvents],
+  );
+
   useEffect(() => {
     // While the About popover is open, hide the map attribution ⓘ (and its render layer) so nothing
     // bleeds through or peeks out behind the popover.
@@ -213,25 +260,97 @@ export function AtlasApp({
   }, [atlasIndex, pickerOpen, locale]);
 
   useEffect(() => {
-    if (filteredEvents.length === 0) {
+    if (deckEvents.length === 0) {
       setActiveEventId(null);
       return;
     }
-    if (!filteredEvents.some((e) => e.id === activeEventId)) {
-      setActiveEventId(filteredEvents[0].id);
+    if (!deckEvents.some((e) => e.id === activeEventId)) {
+      setActiveEventId(deckEvents[0].id);
     }
-  }, [filteredEvents, activeEventId]);
+  }, [deckEvents, activeEventId]);
+
+  const flashNotice = (message: string, ms: number = 3000) => {
+    setCustomNotice(message);
+    window.setTimeout(() => {
+      setCustomNotice((cur) => (cur === message ? null : cur));
+    }, ms);
+  };
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const isRoot = window.location.pathname === '/' || window.location.pathname === '';
+    const search = window.location.search;
+    const params = search ? new URLSearchParams(search) : null;
+
+    // Shared "내 날" pin URL: ?my=1&date=YYYY-MM-DD&lat=..&lng=..&place=..&title=..
+    if (params?.has('my')) {
+      const parsedMy = parseMyDayShareParams(search);
+      if (!parsedMy) {
+        flashNotice(t.customDay.invalidMyDayLink, 3500);
+        // Strip the malformed query and fall back to the normal map view
+        window.history.replaceState({}, '', window.location.pathname);
+        if (isRoot && !hasInitialEvents) {
+          void loadDate(todayKst.mmdd, false);
+        }
+        return;
+      }
+
+      const targetMmdd = parsedMy.date.slice(5, 10);
+      const parsedPin = myDayPinFromShareParams(parsedMy);
+      const ownExisting = myPinsRef.current.find((p) => p.id === parsedPin.id) ?? null;
+      const activePin = ownExisting ?? parsedPin;
+      if (!ownExisting) {
+        sharedPinRef.current = parsedPin;
+        setSharedPin(parsedPin);
+      }
+
+      // Reload-safe deep link: /MM-DD/?my=1&date=...
+      const canonicalPath = buildMyDaySharePath(parsedMy);
+      if (`${window.location.pathname}${window.location.search}` !== canonicalPath) {
+        window.history.replaceState({ mmdd: targetMmdd }, '', canonicalPath);
+      }
+      setActiveEventId(myDayEventId(activePin.id));
+
+      if (mmddRef.current !== targetMmdd || !hasInitialEvents) {
+        void loadDate(targetMmdd, false).then((loaded) => {
+          if (loaded) setActiveEventId(myDayEventId(activePin.id));
+        });
+      }
+
+      if (!ownExisting) {
+        // Recipient side re-fetches the day's real weather via the existing Open-Meteo Archive API
+        // (no weather numbers ride inside the share URL).
+        const controller = new AbortController();
+        setCustomLoading(true);
+        fetchArchiveDayWeather(parsedMy.lat, parsedMy.lon, parsedMy.date, controller.signal)
+          .then((weather) => {
+            if (controller.signal.aborted) return;
+            const rec = buildRecordFromPin(parsedPin, weather);
+            sharedRecordRef.current = rec;
+            const summary = summarizeMyDayWeather(weather);
+            setSharedPin((prev) => {
+              if (!prev || prev.id !== parsedPin.id) return prev;
+              const next = { ...prev, weather: summary };
+              sharedPinRef.current = next;
+              return next;
+            });
+          })
+          .catch(() => {
+            // Pin still shows on the map; opening its detail view retries the fetch.
+          })
+          .finally(() => {
+            if (!controller.signal.aborted) setCustomLoading(false);
+          });
+        return () => controller.abort();
+      }
+      return;
+    }
+
     if (isRoot && !hasInitialEvents) {
       void loadDate(todayKst.mmdd, false);
     }
 
-    // Hydrate shared custom day URL (?custom=1&d=...&lat=...&lon=...&city=...&t=...)
-    const search = window.location.search;
-    const params = search ? new URLSearchParams(search) : null;
+    // Legacy shared custom day URL (?custom=1&d=...&lat=...&lon=...&city=...&t=...)
     if (params?.get('custom') !== '1') {
       if (!hasSeenOnboarding()) {
         setOnboardingOpen(true);
@@ -241,8 +360,7 @@ export function AtlasApp({
 
     const parsed = parseCustomShareParams(search);
     if (!parsed) {
-      setCustomNotice('유효하지 않은 공유 링크입니다 (1940년~어제 날짜만 지원).');
-      window.setTimeout(() => setCustomNotice(null), 3500);
+      flashNotice('유효하지 않은 공유 링크입니다 (1940년~어제 날짜만 지원).', 3500);
       return;
     }
 
@@ -264,6 +382,8 @@ export function AtlasApp({
           createdAt: new Date().toISOString(),
         };
         customRecordRef.current = rec;
+        customViewSourceRef.current = 'own';
+        setCustomViewSource('own');
         setCustomRecord(rec);
       })
       .catch(() => {
@@ -485,6 +605,23 @@ export function AtlasApp({
   }, [todayKst.mmdd]);
 
   const handleOpenEvent = (ev: HistoricalEvent) => {
+    if (isMyDayEventId(ev.id)) {
+      const pinId = myDayPinIdFromEventId(ev.id);
+      if (!pinId) return;
+      setActiveEventId(ev.id);
+      setHoveredEventId(null);
+      setOpenMenu('none');
+      const own = myPinsRef.current.find((p) => p.id === pinId);
+      if (own) {
+        void openMyDayPinResult(own, 'own');
+        return;
+      }
+      const shared = sharedPinRef.current;
+      if (shared && shared.id === pinId) {
+        void openMyDayPinResult(shared, 'shared');
+      }
+      return;
+    }
     const alreadyInOverlay = Boolean(openEventRef.current);
     setActiveEventId(ev.id);
     setHoveredEventId(null);
@@ -528,9 +665,11 @@ export function AtlasApp({
     }
   };
 
-  const handleOpenCustomRecord = (rec: CustomDayRecord) => {
+  const handleOpenCustomRecord = (rec: CustomDayRecord, source: 'own' | 'shared' = 'own') => {
     const alreadyOpen = Boolean(customRecordRef.current);
     customRecordRef.current = rec;
+    customViewSourceRef.current = source;
+    setCustomViewSource(source);
     setCustomModalOpen(false);
     setCustomRecord(rec);
     if (typeof window !== 'undefined') {
@@ -658,6 +797,124 @@ export function AtlasApp({
     saveStoredMapProjection(next);
   };
 
+  /** Open the existing CustomDayResultView for a map pin (own list or received shared pin). */
+  const openMyDayPinResult = async (pin: MyDayPin, source: 'own' | 'shared') => {
+    if (source === 'shared' && sharedRecordRef.current && sharedRecordRef.current.date === pin.date) {
+      handleOpenCustomRecord(sharedRecordRef.current, 'shared');
+      return;
+    }
+    const saved = findSavedRecordForPin(pin);
+    if (saved) {
+      handleOpenCustomRecord({ ...saved, title: pin.title, city: pin.place }, source);
+      return;
+    }
+    setCustomLoading(true);
+    try {
+      const weather = await fetchArchiveDayWeather(pin.lat, pin.lon, pin.date);
+      const rec = buildRecordFromPin(pin, weather);
+      const summary = summarizeMyDayWeather(weather);
+      if (source === 'shared') {
+        sharedRecordRef.current = rec;
+        const nextPin: MyDayPin = { ...pin, weather: summary };
+        sharedPinRef.current = nextPin;
+        setSharedPin((prev) => (prev && prev.id === pin.id ? nextPin : prev));
+      } else {
+        const next = saveMyDayPin({ ...pin, weather: summary });
+        myPinsRef.current = next;
+        setMyPins(next);
+        saveCustomDay(rec);
+      }
+      handleOpenCustomRecord(rec, source);
+    } catch {
+      flashNotice(t.customDay.sharedPinLoadError);
+    } finally {
+      setCustomLoading(false);
+    }
+  };
+
+  /** "지도에서 보기" — pin the viewed day (if needed), close the result view, land on its map with the pin selected. */
+  const handleShowMyDayOnMap = () => {
+    const rec = customRecordRef.current;
+    if (!rec) return;
+    if (customViewSourceRef.current === 'shared') {
+      handleCloseCustomRecord();
+      return;
+    }
+    const basePin = buildPinFromRecord(rec);
+    const existing = myPinsRef.current.find((p) => p.id === basePin.id) ?? null;
+    const pin = buildPinFromRecord(rec, existing);
+    const next = saveMyDayPin(pin);
+    myPinsRef.current = next;
+    setMyPins(next);
+
+    customRecordRef.current = null;
+    setCustomRecord(null);
+    const targetMmdd = pin.date.slice(5, 10);
+    if (typeof window !== 'undefined') {
+      window.history.replaceState({ mmdd: targetMmdd }, '', buildDayPath(targetMmdd, locale));
+    }
+    if (mmddRef.current !== targetMmdd) {
+      void loadDate(targetMmdd, false).then(() => {
+        setActiveEventId(myDayEventId(pin.id));
+      });
+    } else {
+      setActiveEventId(myDayEventId(pin.id));
+    }
+  };
+
+  const handleUnpinMyDay = () => {
+    const rec = customRecordRef.current;
+    if (!rec) return;
+    const pinId = buildPinFromRecord(rec).id;
+    const next = deleteMyDayPin(pinId);
+    myPinsRef.current = next;
+    setMyPins(next);
+    flashNotice(t.customDay.removedPin);
+  };
+
+  const handleRemoveMyDayPin = (pinId: string) => {
+    const next = deleteMyDayPin(pinId);
+    myPinsRef.current = next;
+    setMyPins(next);
+    flashNotice(t.customDay.removedPin);
+  };
+
+  const handleSaveSharedMyDay = (pinId?: string) => {
+    const shared = sharedPinRef.current;
+    if (!shared || (pinId && shared.id !== pinId)) return;
+    const full = sharedRecordRef.current;
+    const pinToSave: MyDayPin = full
+      ? { ...shared, weather: summarizeMyDayWeather(full.weather) }
+      : shared;
+    const next = saveMyDayPin(pinToSave);
+    myPinsRef.current = next;
+    setMyPins(next);
+    if (full) saveCustomDay(full);
+    sharedPinRef.current = null;
+    setSharedPin(null);
+    sharedRecordRef.current = null;
+    if (customViewSourceRef.current === 'shared') {
+      customViewSourceRef.current = 'own';
+      setCustomViewSource('own');
+    }
+    flashNotice(t.customDay.savedSharedPin);
+  };
+
+  const handleDismissSharedMyDay = (pinId?: string) => {
+    const shared = sharedPinRef.current;
+    if (!shared || (pinId && shared.id !== pinId)) return;
+    sharedPinRef.current = null;
+    setSharedPin(null);
+    sharedRecordRef.current = null;
+    if (typeof window !== 'undefined' && window.location.search.includes('my=')) {
+      window.history.replaceState({ mmdd: mmddRef.current }, '', buildDayPath(mmddRef.current, locale));
+    }
+    if (customRecordRef.current && customViewSourceRef.current === 'shared') {
+      handleCloseCustomRecord();
+    }
+    flashNotice(t.customDay.dismissedSharedPin);
+  };
+
   const renderPresetIcon = (kind: MapStylePreset['kind']) => {
     switch (kind) {
       case 'satellite':
@@ -702,6 +959,10 @@ export function AtlasApp({
   };
 
   const activePreset = mapPresets.find((p) => p.id === mapStyleId) ?? mapPresets[0];
+  const resultRecord = customOverlay.displayValue;
+  const resultOwnPin = resultRecord
+    ? (myPins.find((p) => p.id === buildPinFromRecord(resultRecord).id) ?? null)
+    : null;
 
   return (
     <div class="relative h-dvh w-full overflow-hidden bg-[var(--hwa-bg)]">
@@ -714,7 +975,7 @@ export function AtlasApp({
 
         {/* Layer 0: World Map */}
         <WorldMap
-          events={filteredEvents}
+          events={deckEvents}
           activeEventId={activeEventId}
           hoveredEventId={hoveredEventId}
           theme={theme}
@@ -1101,9 +1362,9 @@ export function AtlasApp({
       </header>
 
       {/* Layer 20: Bottom Liquid Glass 3D Coverflow Deck */}
-      {filteredEvents.length > 0 || loadingDay ? (
+      {deckEvents.length > 0 || loadingDay ? (
         <PeekCarousel
-          events={filteredEvents}
+          events={deckEvents}
           activeEventId={activeEventId}
           hoveredEventId={hoveredEventId}
           dateKey={`${mmdd}-${regionFilter}`}
@@ -1115,6 +1376,10 @@ export function AtlasApp({
           onSelectEvent={(id) => setActiveEventId(id)}
           onOpenEvent={handleOpenEvent}
           onHoverEvent={(id) => setHoveredEventId(id)}
+          sharedMyDayPinId={sharedPin?.id ?? null}
+          onRemoveMyDay={handleRemoveMyDayPin}
+          onSaveSharedMyDay={handleSaveSharedMyDay}
+          onDismissSharedMyDay={handleDismissSharedMyDay}
         />
       ) : dayEvents.length > 0 && regionFilter !== 'all' ? (
         <div class="hwa-panel-swap pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4 sm:pb-5">
@@ -1232,6 +1497,11 @@ export function AtlasApp({
               handleCloseCustomRecord();
               setCustomModalOpen(true);
             }}
+            myDayPin={resultOwnPin}
+            isSharedPin={customViewSource === 'shared'}
+            onShowOnMap={handleShowMyDayOnMap}
+            onUnpin={handleUnpinMyDay}
+            onSaveSharedPin={() => handleSaveSharedMyDay()}
           />
         </Suspense>
       )}
