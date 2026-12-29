@@ -153,5 +153,132 @@
     },
     "whyThisDaySky": "1989년 12월 22일, 베를린에는 이슬비가 내렸다. 28년 만에 열린 브란덴부르크 문 앞에서 사람들이 독일 통일의 첫걸음을 함께했다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-beethoven-fifth-premiere-1808",
+    "slug": "beethoven-fifth-premiere-1808",
+    "mmdd": "12-22",
+    "year": 1808,
+    "solar_year": 1808,
+    "display_date": "1808년 12월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "베토벤 교향곡 5·6번 초연",
+    "one_liner": "1808년 12월 22일, 베토벤의 교향곡 5번과 6번이 빈에서 함께 초연됐다.",
+    "location": {
+      "name": "오스트리아 빈",
+      "country": "오스트리아",
+      "lat": 48.2082,
+      "lng": 16.3738
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": null,
+      "temp_c": -4.0,
+      "temp_min_c": -6.4,
+      "temp_max_c": -1.6,
+      "precip_mm": 3.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.5,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.5km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1808_TMIN_2m.nc?var=tmin&latitude=48.2082&longitude=16.3738&time_start=1808-12-22T00:00:00Z&time_end=1808-12-22T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1808년 12월 22일, 루트비히 판 베토벤이 빈의 테아터 안 데어 빈에서 자신이 지휘하는 대규모 연주회를 열었다. 이 자리에서 교향곡 5번 '운명'과 6번 '전원'이 함께 초연됐고, 피아노 협주곡 4번과 환상곡 합창도 무대에 올랐다. 네 시간이 넘는 긴 연주회였지만 이날 초연된 '운명'의 네 음 동기는 세상을 넘어 널리 알려지게 됐다.",
+      "weather_context": "1808년 12월 22일 오스트리아 빈은 하루 종일 눈이 이어졌다. 기온은 최저 -6.4°C에서 최고 -1.6°C 사이였으며, 하루 평균은 -4.0°C였다. 강수량 3.2mm가 더해졌다.",
+      "significance": "고전주의 교향곡의 정점이자 베토벤의 대표작 두 곡이 태어난 초연으로, 서양 음악사의 이정표다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Symphony No. 5 (Beethoven) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "beethoven",
+      "fifth",
+      "premiere",
+      "1808"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1808년 12월 22일, 오스트리아 빈은 눈이 내렸다. 베토벤의 교향곡 5번과 6번이 빈에서 함께 초연됐다."
+  },
+  {
+    "id": "world-msf-founded-1971",
+    "slug": "msf-founded-1971",
+    "mmdd": "12-22",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 12월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "국경없는 의사회(MSF) 창설",
+    "one_liner": "1971년 12월 22일, 의사와 기자들이 인도주의 의료 구호 단체 국경없는 의사회(MSF)를 창설했다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 11.3,
+      "temp_min_c": 9.2,
+      "temp_max_c": 11.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.9,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=1971-12-22&end_date=1971-12-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 12월 22일, 프랑스 파리에서 의사와 기자 등 300여 명이 모여 인도주의 의료 구호 단체 국경없는 의사회(MSF)를 창설했다. 비아프라 전쟁과 기근 현장에서 국경을 넘어 부상자를 돌봐 온 경험이 바탕이 됐다. MSF는 이후 분쟁과 재난 지역에서 의료 지원을 이어 갔고, 1999년 노벨 평화상을 받았다.",
+      "weather_context": "1971년 12월 22일, 프랑스 파리는 흐린 하늘이었다. 기온은 최저 9.2°C에서 최고 11.4°C까지 오르는 가운데 낮 12~15시 평균 11.3°C를 보였다. 비는 내리지 않아 강수량은 0.0mm였고, 최대 풍속은 9.9km/h였다.",
+      "significance": "국경을 넘어 중립적으로 의료 구호를 제공하는 국제 비정부 기구의 출발점으로, 인도주의 의료의 기준을 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Médecins Sans Frontières (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "msf",
+      "founded",
+      "1971"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1971년 12월 22일, 프랑스 파리는 짙게 흐렸다. 의사와 기자들이 인도주의 의료 구호 단체 국경없는 의사회(MSF)를 창설했다."
   }
 ]

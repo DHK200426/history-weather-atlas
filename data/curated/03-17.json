@@ -140,5 +140,131 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1861년 3월 17일, 기온은 최저 0.1°C에서 최고 9.6°C 사이였다. 1861년 3월 17일, 이탈리아 토리노에서 비토리오 에마누엘레 2세가 이탈리아 국왕으로 선포됐다."
+  },
+  {
+    "id": "world-vanguard-1-1958",
+    "slug": "vanguard-1-1958",
+    "mmdd": "03-17",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 3월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뱅가드 1호 발사 — 첫 태양광 인공위성",
+    "one_liner": "1958년 3월 17일, 미국의 뱅가드 1호가 발사돼 태양광 전지로 움직이는 첫 인공위성이 됐다.",
+    "location": {
+      "name": "미국 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.5729,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 19.1,
+      "temp_min_c": 10.8,
+      "temp_max_c": 20.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 23.4,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5729&longitude=-80.6490&start_date=1958-03-17&end_date=1958-03-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 3월 17일, 미국 해군이 케이프커내버럴에서 뱅가드 1호를 쏘아 올렸다. 스푸트니크 1호와 2호, 익스플로러 1호에 이은 네 번째 인공위성이었지만, 태양광 전지로 동력을 얻은 첫 위성이었다. 1964년 통신이 끊긴 뒤에도 궤도를 돌며, 오늘날까지 우주에 남아 있는 가장 오래된 인공물 가운데 하나가 됐다.",
+      "weather_context": "1958년 3월 17일, 미국 케이프커내버럴의 하늘은 구름이 조금 끼어 있었다. 한낮 기온을 대표하는 12~15시 평균은 19.1°C였고, 하루 기온은 최저 10.8°C에서 최고 20.0°C 사이였다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 23.4km/h로 불었다.",
+      "significance": "태양광을 우주선 동력원으로 쓴 첫 사례로, 이후 모든 인공위성의 전원 설계를 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Vanguard 1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vanguard_1"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "vanguard",
+      "1958"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1958년 3월 17일, 미국 케이프커내버럴은 구름이 조금 끼어 있었다. 미국의 뱅가드 1호가 발사돼 태양광 전지로 움직이는 첫 인공위성이 됐다."
+  },
+  {
+    "id": "world-dalai-lama-exile-1959",
+    "slug": "dalai-lama-exile-1959",
+    "mmdd": "03-17",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 3월 17일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "달라이 라마, 인도로 망명",
+    "one_liner": "1959년 3월 17일, 14대 달라이 라마가 티베트 봉기 진압을 피해 라사를 떠나 인도로 망명했다.",
+    "location": {
+      "name": "티베트 라사",
+      "country": "티베트",
+      "lat": 29.65,
+      "lng": 91.1
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 0.6,
+      "temp_min_c": -9.3,
+      "temp_max_c": 3.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 5.5,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.6500&longitude=91.1000&start_date=1959-03-17&end_date=1959-03-17&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 3월 17일, 티베트의 지도자 14대 달라이 라마가 라사를 떠났다. 3월 10일 라사에서 봉기가 일어나 중국군과 충돌했고, 그는 인도 국경을 넘어 다람살라에 정착했다. 이후 그는 망명 정부를 이끌며 티베트의 문화 보존과 비폭력 운동을 이어 갔고, 1989년 노벨 평화상을 받았다.",
+      "weather_context": "1959년 3월 17일 티베트 라사의 하늘은 구름이 조금 덮여 있었다. 정오부터 오후 3시 무렵까지 평균 0.6°C를 기록했으며, 이날 최저 -9.3°C에서 최고 3.3°C까지 오갔다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 5.5km/h였다. 쌀쌀한 날이었다.",
+      "significance": "티베트 문제의 국제적 쟁점화를 불러온 망명 사건으로, 망명 티베트 공동체의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 14th Dalai Lama (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "dalai",
+      "lama",
+      "exile",
+      "1959"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1959년 3월 17일, 티베트 라사는 구름이 조금 낀 하늘이었다. 14대 달라이 라마가 라사를 떠나 인도로 망명했다."
   }
 ]

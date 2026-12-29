@@ -134,5 +134,133 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1963년 8월 22일, 캘리포니아 사막의 맑은 하늘 위로 X-15가 우주 경계 107.96km까지 솟구쳤다."
+  },
+  {
+    "id": "world-first-geneva-convention-1864",
+    "slug": "first-geneva-convention-1864",
+    "mmdd": "08-22",
+    "year": 1864,
+    "solar_year": 1864,
+    "display_date": "1864년 8월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1차 제네바 협약 — 적십자와 전쟁법의 출발",
+    "one_liner": "1864년 8월 22일, 12개국이 제네바에서 전장의 부상병을 보호하는 제1차 제네바 협약을 맺었다.",
+    "location": {
+      "name": "스위스 제네바",
+      "country": "스위스",
+      "lat": 46.2044,
+      "lng": 6.1432
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.9,
+      "temp_min_c": 9.1,
+      "temp_max_c": 22.7,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 30.3,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 30.3km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1864_TMIN_2m.nc?var=tmin&latitude=46.2044&longitude=6.1432&time_start=1864-08-22T00:00:00Z&time_end=1864-08-22T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1864년 8월 22일, 유럽 12개국 대표가 스위스 제네바에서 전쟁 중 부상병과 군 의료 인력을 보호하는 협약에 서명했다. 앙리 뒤낭의 제안과 적십자 운동의 활동이 발판이 됐고, 부상병을 돌보는 시설과 사람은 중립으로 존중받는다는 원칙을 세웠다. 이 협약은 오늘날 국제 인도법과 제네바 협약 체계의 출발점이 됐다.",
+      "weather_context": "1864년 8월 22일, 스위스 제네바에는 비가 이어졌다. 최저 9.1°C에서 최고 22.7°C까지 오르내렸고, 하루 평균 기온은 15.9°C였다. 강수량 1.8mm를 기록했다.",
+      "significance": "전장에서도 지켜야 할 인도적 원칙을 처음 국제 조약으로 못 박은 국제 인도법의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First Geneva Convention (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_Geneva_Convention"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "first",
+      "geneva",
+      "convention",
+      "1864"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1864년 8월 22일, 스위스 제네바는 비가 내리는 날이었다. 유럽 12개국이 스위스 제네바에서 전장의 부상병을 보호하는 제1차 제네바 협약을 맺었다."
+  },
+  {
+    "id": "kr-japan-korea-annexation-1910",
+    "slug": "japan-korea-annexation-1910",
+    "mmdd": "08-22",
+    "year": 1910,
+    "solar_year": 1910,
+    "display_date": "1910년 8월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "한일 병합 조약 체결 — 국권 피탈",
+    "one_liner": "1910년 8월 22일, 대한제국과 일본이 병합 조약을 맺어 35년 식민 지배가 시작됐다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 19.4,
+      "temp_min_c": 17.8,
+      "temp_max_c": 20.9,
+      "precip_mm": 12.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 25.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 25.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1910_TMIN_2m.nc?var=tmin&latitude=37.5665&longitude=126.9780&time_start=1910-08-22T00:00:00Z&time_end=1910-08-22T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1910년 8월 22일, 대한제국과 일본 제국이 한일 병합 조약에 서명하며 국권을 빼앗겼다. 1905년 을사늑약과 1907년 정미7조약으로 외교권과 내정을 차례로 잃은 뒤 마지막으로 국호까지 사라졌다. 이 조약은 35년간 이어진 일제강점기의 시작이었고, 1965년 한일기본조약은 이 조약이 이미 무효였다고 확인했다.",
+      "weather_context": "1910년 8월 22일, 대한민국 서울의 하늘은 비가 이어지고 있었다. 기온은 최저 17.8°C에서 최고 20.9°C 사이였으며, 하루 평균은 19.4°C였다. 강수량은 12.9mm였다.",
+      "significance": "대한제국의 국권이 완전히 상실된 날로, 35년 식민 지배와 한국 근현대사의 굴곡이 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Japan–Korea Treaty of 1910 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1910"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "japan",
+      "korea",
+      "annexation",
+      "1910"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1910년 8월 22일, 대한민국 서울은 비가 내렸다. 대한제국과 일본이 병합 조약을 맺어 35년 식민 지배가 시작됐다."
   }
 ]

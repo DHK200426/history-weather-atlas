@@ -155,5 +155,132 @@
     },
     "whyThisDaySky": "1980년 5월 9일 아침, 뇌우가 탬파베이의 시야를 지우자 화물선이 교각을 들이받아 35명이 바다로 떨어졌다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-schuman-declaration-1950",
+    "slug": "schuman-declaration-1950",
+    "mmdd": "05-09",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 5월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "슈만 선언 — 유럽 통합의 출발",
+    "one_liner": "1950년 5월 9일, 프랑스 외무장관 로베르 슈만이 유럽 석탄철강공동체 구상을 제안하며 유럽 통합의 문을 열었다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 20.1,
+      "temp_min_c": 6.1,
+      "temp_max_c": 21.0,
+      "precip_mm": 0.03,
+      "wind_kmh_max": 18.7,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=1950-05-09&end_date=1950-05-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 5월 9일, 프랑스 외무장관 로베르 슈만이 파리에서 연설을 통해 프랑스와 서독의 석탄과 철강 생산을 하나의 기구 아래 두자고 제안했다. 제2차 세계대전의 적국이던 두 나라의 전쟁 물자를 공동 관리해 다시 전쟁이 일어나지 않게 하려는 구상이었다. 이 제안은 1951년 유럽석탄철강공동체 설립으로 이어졌고, 오늘날 유럽연합의 뿌리가 됐다.",
+      "weather_context": "1950년 5월 9일, 프랑스 파리의 하늘은 구름이 드문드문 떠 있었다. 강수량은 0.03mm였고, 최대 풍속은 18.7km/h였다. 기온은 낮 12~15시 평균 20.1°C였고, 최저 6.1°C에서 최고 21.0°C까지 오르내렸다.",
+      "significance": "전쟁의 상처를 공동 경제 관리로 극복하려 한 기획으로, 유럽연합의 출발점이자 5월 9일 '유럽의 날'의 유래다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Schuman Declaration (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Schuman_Declaration"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "schuman",
+      "declaration",
+      "1950"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1950년 5월 9일, 프랑스 파리는 구름이 드문드문 떠 있었다. 프랑스 외무장관 로베르 슈만이 유럽 석탄철강공동체 구상을 제안하며 유럽 통합의 문을 열었다."
+  },
+  {
+    "id": "kr-moon-jae-in-elected-2017",
+    "slug": "moon-jae-in-elected-2017",
+    "mmdd": "05-09",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 5월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "제19대 대통령 선거 — 문재인 당선",
+    "one_liner": "2017년 5월 9일, 박근혜 전 대통령 탄핵 뒤 치러진 조기 대선에서 문재인 후보가 41.1%로 당선됐다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 20.8,
+      "temp_min_c": 13.4,
+      "temp_max_c": 22.3,
+      "precip_mm": 0.12,
+      "wind_kmh_max": 22.9,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=2017-05-09&end_date=2017-05-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 5월 9일, 헌법재판소의 탄핵 인용으로 치러진 제19대 대통령 선거에서 더불어민주당 문재인 후보가 41.1%를 얻어 당선됐다. 5월 10일 바로 취임해 국정을 맡았으며, 대선 일정은 원래 12월에서 두 달 앞당겨졌다. 이 선거는 촛불 집회로 시작된 탄핵 정국을 선거로 마무리한 장면이었다.",
+      "weather_context": "2017년 5월 9일, 대한민국 서울에는 가느다란 이슬비가 내렸다. 낮 시간대인 12~15시 평균은 20.8°C였으며, 이날 최저 13.4°C에서 최고 22.3°C를 기록했다. 강수량은 0.12mm에 달했고, 바람은 최대 22.9km/h로 불었다.",
+      "significance": "대통령 탄핵 뒤 헌법 절차에 따라 새 대통령을 선출한 사례로, 한국 민주주의의 제도적 복원력을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2017 South Korean presidential election (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2017_South_Korean_presidential_election"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "moon",
+      "jae",
+      "elected",
+      "2017"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2017년 5월 9일, 대한민국 서울은 이슬비가 내리는 날이었다. 탄핵 정국 뒤 치러진 조기 대선에서 문재인 후보가 41.1%로 당선됐다."
   }
 ]

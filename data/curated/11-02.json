@@ -142,5 +142,132 @@
     "whyThisDaySky": "2008년 11월 2일 브라질 상파울루 인터라구스 서킷은 이슬비가 내리는 날이었다. 마지막 랩 마지막 코너에서 5위로 올라서며 해밀턴이 첫 월드 챔피언이 됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-balfour-declaration-1917",
+    "slug": "balfour-declaration-1917",
+    "mmdd": "11-02",
+    "year": 1917,
+    "solar_year": 1917,
+    "display_date": "1917년 11월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "밸푸어 선언 — 팔레스타인 유대인 국가 지지",
+    "one_liner": "1917년 11월 2일, 영국 외무장관 밸푸어가 팔레스타인에 유대인 민족 국가 수립을 지지하는 서한을 보냈다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 12.3,
+      "temp_min_c": 10.7,
+      "temp_max_c": 14.0,
+      "precip_mm": 2.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1917_TMIN_2m.nc?var=tmin&latitude=51.5074&longitude=0.0000&time_start=1917-11-02T00:00:00Z&time_end=1917-11-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1917년 11월 2일, 영국 외무장관 아서 밸푸어가 유대인 지도자 로스차일드 경에게 보낸 서한에서 팔레스타인에 유대인 민족 국가를 세우는 것을 지지한다고 밝혔다. 제1차 세계대전 중 영국의 전쟁 수행과 팔레스타인 주도권 확보를 겨냥한 선언이었다. 이 서한은 뒤에 이스라엘 건국과 아랍·유대 갈등의 중요한 출발점이 됐다.",
+      "weather_context": "1917년 11월 2일, 영국 런던에는 비가 내렸다. 기온은 최저 10.7°C에서 최고 14.0°C 사이였으며, 하루 평균은 12.3°C였다. 강수량 2.1mm를 기록했다.",
+      "significance": "이스라엘 건국의 국제적 토대가 된 선언으로, 팔레스타인 문제의 장기 갈등을 낳았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Balfour Declaration (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Balfour_Declaration"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "balfour",
+      "declaration",
+      "1917"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1917년 11월 2일, 영국 런던은 비가 내리는 날이었다. 영국 외무장관 밸푸어가 팔레스타인에 유대인 민족 국가 수립을 지지하는 서한을 보냈다."
+  },
+  {
+    "id": "world-bbc-tv-service-1936",
+    "slug": "bbc-tv-service-1936",
+    "mmdd": "11-02",
+    "year": 1936,
+    "solar_year": 1936,
+    "display_date": "1936년 11월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "BBC, 세계 최초의 정규 TV 방송 시작",
+    "one_liner": "1936년 11월 2일, BBC가 세계 최초의 고화질 정규 텔레비전 방송을 시작했다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.3,
+      "temp_min_c": 5.6,
+      "temp_max_c": 11.0,
+      "precip_mm": 1.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1936_TMIN_2m.nc?var=tmin&latitude=51.5074&longitude=0.0000&time_start=1936-11-02T00:00:00Z&time_end=1936-11-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1936년 11월 2일, BBC가 런던의 알렉산드라 팰리스에서 BBC 텔레비전 서비스라는 이름으로 정규 방송을 시작했다. 당시로는 고화질인 405줄 방식으로 하루 몇 시간 방송했고, 이는 세계 최초의 정규 고화질 텔레비전 서비스였다. 이 방송은 텔레비전이 실험 단계를 넘어 가정용 매체로 자리 잡는 출발점이 됐다.",
+      "weather_context": "1936년 11월 2일 영국 런던에는 빗방울이 떨어졌다. 강수량은 1.8mm를 기록했다. 하루 평균 기온은 8.3°C였고, 최저 5.6°C에서 최고 11.0°C까지 오갔다.",
+      "significance": "세계 최초의 정규 고화질 TV 방송 개시로, 현대 방송 매체의 원형이 세워졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — BBC One (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/BBC_One"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "bbc",
+      "tv",
+      "service",
+      "1936"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1936년 11월 2일, 영국 런던은 빗방울이 떨어졌다. BBC가 세계 최초의 고화질 정규 텔레비전 방송을 시작했다."
   }
 ]

@@ -142,5 +142,133 @@
     "whyThisDaySky": "1960년 9월 10일, 맑은 로마의 초가을 밤거리를 맨발의 아베베가 세계신기록으로 달렸다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-howe-sewing-machine-1846",
+    "slug": "howe-sewing-machine-1846",
+    "mmdd": "09-10",
+    "year": 1846,
+    "solar_year": 1846,
+    "display_date": "1846년 9월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엘리아스 하우, 재봉틀 특허 획득",
+    "one_liner": "1846년 9월 10일, 엘리아스 하우가 재봉틀 특허를 획득했다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9072,
+      "lng": -77.0369
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.2,
+      "temp_min_c": 11.9,
+      "temp_max_c": 18.6,
+      "precip_mm": 5.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1846_TMIN_2m.nc?var=tmin&latitude=38.9072&longitude=282.9631&time_start=1846-09-10T00:00:00Z&time_end=1846-09-10T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1846년 9월 10일, 미국 발명가 엘리아스 하우가 한쪽 바늘로 박음질을 하는 재봉틀 특허를 받았다. 앞서 나온 기계들과 달리 직물을 뒤집지 않고 고리 바늘 구조로 바느질할 수 있었지만 초기 판매는 부진했다. 특허를 둘러싼 싱거사와의 소송에서 승소한 그는 이후 로열티로 큰 재산을 얻었고, 재봉틀의 가정 보급이 이어졌다.",
+      "weather_context": "1846년 9월 10일, 가을의 미국 워싱턴 D.C.에는 비가 이어졌다. 하루 평균 15.2°C를 중심으로 최저 11.9°C와 최고 18.6°C 사이를 오갔다. 강수량은 5.0mm였다.",
+      "significance": "가정용 재봉틀과 의류 산업의 대량 생산을 가능하게 한 기계 특허다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Elias Howe (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Elias_Howe"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "howe",
+      "sewing",
+      "machine",
+      "1846"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1846년 9월 10일, 미국 워싱턴 D.C.는 비가 내리는 날이었다. 엘리아스 하우가 재봉틀 특허를 획득했다."
+  },
+  {
+    "id": "world-lhc-first-beam-2008",
+    "slug": "lhc-first-beam-2008",
+    "mmdd": "09-10",
+    "year": 2008,
+    "solar_year": 2008,
+    "display_date": "2008년 9월 10일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "대형 강입자 충돌기(LHC) 가동",
+    "one_liner": "2008년 9월 10일, 유럽입자물리연구소가 대형 강입자 충돌기(LHC)의 첫 번째 빔을 돌렸다.",
+    "location": {
+      "name": "스위스 제네바",
+      "country": "스위스",
+      "lat": 46.2339,
+      "lng": 6.0557
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 24.6,
+      "temp_min_c": 15.1,
+      "temp_max_c": 25.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 6.8,
+      "station_distance_km": 2.5,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.2339&longitude=6.0557&start_date=2008-09-10&end_date=2008-09-10&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2008년 9월 10일, 스위스 제네바 근처의 유럽입자물리연구소(CERN)가 대형 강입자 충돌기(LHC)에 처음으로 양성자 빔을 주입해 27km 환형 터널을 한 바퀴 돌리는 데 성공했다. 인류가 만든 가장 큰 입자 가속기가 가동을 시작한 순간이었다. 2012년 LHC 실험은 힉스 입자의 존재를 확인하며 우주 기본 입자를 이해하는 새 지평을 열었다.",
+      "weather_context": "2008년 9월 10일, 스위스 제네바는 맑은 하늘을 드러냈다. 12시에서 15시 사이 평균 기온은 24.6°C로 집계됐고, 최저 15.1°C에서 최고 25.6°C까지 오갔다. 비는 내리지 않아 강수량은 0.0mm였고, 최대 풍속은 6.8km/h였다.",
+      "significance": "세계 최대·최고에너지 입자 가속기의 가동으로, 우주의 기본 입자와 힘을 탐구하는 현대 물리학의 중심 도구가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Large Hadron Collider (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "lhc",
+      "first",
+      "beam",
+      "2008"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2008년 9월 10일, 스위스 제네바는 하늘이 맑게 트였다. 유럽입자물리연구소가 대형 강입자 충돌기(LHC)의 첫 번째 빔을 돌렸다."
   }
 ]

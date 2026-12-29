@@ -128,5 +128,132 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "whyThisDaySky": "1911년 12월 29일, 겨울의 난징에서 쑨원이 중화민국 초대 임시대총통으로 선출됐다. 2천 년 왕정이 그해 끝났다."
+  },
+  {
+    "id": "world-texas-statehood-1845",
+    "slug": "texas-statehood-1845",
+    "mmdd": "12-29",
+    "year": 1845,
+    "solar_year": 1845,
+    "display_date": "1845년 12월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "텍사스, 미국 28번째 주로 편입",
+    "one_liner": "1845년 12월 29일, 텍사스 공화국이 미국에 편입돼 28번째 주가 됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9072,
+      "lng": -77.0369
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": -1.5,
+      "temp_min_c": -5.0,
+      "temp_max_c": 2.0,
+      "precip_mm": 5.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1845_TMIN_2m.nc?var=tmin&latitude=38.9072&longitude=282.9631&time_start=1845-12-29T00:00:00Z&time_end=1845-12-29T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1845년 12월 29일, 텍사스 공화국이 미국 연방에 편입되어 28번째 주가 됐다. 1836년 멕시코에서 독립한 텍사스는 1845년 편입 법안이 통과된 뒤 주 정부를 세웠다. 이 편입은 멕시코와의 국경 분쟁을 불러 1846년 미국·멕시코 전쟁으로 이어졌고, 미국의 대륙 팽창을 본격화했다.",
+      "weather_context": "1845년 12월 29일, 겨울의 미국 워싱턴 D.C.에는 비가 이어졌다. 하루 평균 기온 -1.5°C, 최저 -5.0°C에서 최고 2.0°C까지의 기온 분포였다. 강수량 5.4mm를 기록했다.",
+      "significance": "미국의 영토가 태평양까지 넓어지는 대륙 팽창의 전환점이자 멕시코와의 전쟁을 부른 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Texas (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Texas"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "texas",
+      "statehood",
+      "1845"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1845년 12월 29일, 미국 워싱턴 D.C.는 비가 내리는 날이었다. 텍사스 공화국이 미국에 편입돼 28번째 주가 됐다."
+  },
+  {
+    "id": "kr-hyundai-motor-founded-1967",
+    "slug": "hyundai-motor-founded-1967",
+    "mmdd": "12-29",
+    "year": 1967,
+    "solar_year": 1967,
+    "display_date": "1967년 12월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "현대자동차 설립",
+    "one_liner": "1967년 12월 29일, 정주영이 현대자동차를 설립하며 한국 자동차 산업이 출발했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": -13.1,
+      "temp_min_c": -19.0,
+      "temp_max_c": -12.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1967-12-29&end_date=1967-12-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1967년 12월 29일, 현대그룹의 정주영 회장이 서울에서 현대자동차를 설립했다. 첫 차인 포니는 1975년에 나와 1976년 에콰도르 등에 수출되며 한국산 자동차의 첫 해외 진출을 열었다. 현대자동차는 울산 공장을 기반으로 세계적인 자동차 회사로 성장했다.",
+      "weather_context": "1967년 12월 29일, 대한민국 서울은 쾌청한 하늘을 드러냈다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 17.6km/h로 불었다. 평균 기온은 낮 12~15시 기준 -13.1°C였고, 최저 -19.0°C에서 최고 -12.4°C 사이였다.",
+      "significance": "한국 자동차 산업의 출발점이자 오늘날 세계적 완성차 기업이 된 현대자동차의 창업일이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hyundai Motor Company (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company"
+        }
+      ]
+    },
+    "card_tone": "clear-cold",
+    "tags": [
+      "hyundai",
+      "motor",
+      "founded",
+      "1967"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1967년 12월 29일, 대한민국 서울은 맑게 갰다. 정주영이 서울에서 현대자동차를 설립하며 한국 자동차 산업이 출발했다."
   }
 ]

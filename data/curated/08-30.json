@@ -69,5 +69,134 @@
     "whyThisDaySky": "1916년 8월 30일 남극 엘리펀트섬의 하루 기온은 최저 -6.8°C에서 최고 -4.2°C 사이였다. 구조선 옐초호가 나타났다.",
     "time_of_day": "morning",
     "local_time_label": "오전 11시 40분"
+  },
+  {
+    "id": "world-burgess-shale-discovery-1909",
+    "slug": "burgess-shale-discovery-1909",
+    "mmdd": "08-30",
+    "year": 1909,
+    "solar_year": 1909,
+    "display_date": "1909년 8월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "버제스 셰일 화석 발견",
+    "one_liner": "1909년 8월 30일, 찰스 월컷이 캐나다 브리티시컬럼비아의 버제스 셰일에서 캄브리아기 화석군을 발견했다.",
+    "location": {
+      "name": "캐나다 브리티시컬럼비아",
+      "country": "캐나다",
+      "lat": 51.4439,
+      "lng": -116.4725
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 11.4,
+      "temp_min_c": 5.2,
+      "temp_max_c": 17.6,
+      "precip_mm": 0.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 22.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 22.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1909_TMIN_2m.nc?var=tmin&latitude=51.4439&longitude=243.5275&time_start=1909-08-30T00:00:00Z&time_end=1909-08-30T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1909년 8월 30일, 스미스소니언 연구원 찰스 월컷이 캐나다 로키산맥의 버제스 셰일에서 연체 동물까지 보존된 캄브리아기 화석을 찾아냈다. 5억 년 전 바다 생물의 몸 구조가 세밀하게 남아 있던 이 화석군은 캄브리아기 대폭발을 이해하는 열쇠가 됐다. 버제스 셰일은 오늘날 세계 최고의 고생물 화석 산지로 꼽힌다.",
+      "weather_context": "1909년 8월 30일, 캐나다 브리티시컬럼비아의 최저 5.2°C에서 최고 17.6°C까지 오갔고, 하루 평균은 11.4°C였다. 강수량은 0.5mm로 집계됐다. 하늘 상태에 관한 기록은 남아 있지 않다.",
+      "significance": "초기 다세포 생물의 진화를 보여 주는 세계적 화석군의 발견으로, 고생물학의 시야를 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Burgess Shale (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Burgess_Shale"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "burgess",
+      "shale",
+      "discovery",
+      "1909"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1909년 8월 30일, 캐나다 브리티시컬럼비아의 기온은 최저 5.2°C에서 최고 17.6°C 사이였다. 찰스 월컷이 캐나다 브리티시컬럼비아의 버제스 셰일에서 캄브리아기 화석군을 발견했다."
+  },
+  {
+    "id": "kr-first-inter-korean-red-cross-1972",
+    "slug": "first-inter-korean-red-cross-1972",
+    "mmdd": "08-30",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 8월 30일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "제1차 남북적십자 회담 개막",
+    "one_liner": "1972년 8월 30일, 평양에서 제1차 남북적십자 회담이 열려 분단 이후 처음으로 남북이 공식 회담을 가졌다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평양",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.0392,
+      "lng": 125.7625
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.4,
+      "temp_min_c": 16.0,
+      "temp_max_c": 23.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1972-08-30&end_date=1972-08-30&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 8월 30일, 평양에서 제1차 남북적십자 회담이 개막했다. 7·4 남북공동성명으로 대화의 물꼬가 트인 뒤, 남북 적십자 대표들은 이산가족 찾기와 상봉을 안건으로 처음 공식 마주 앉았다. 회담은 이듬해 서울과 평양을 오가며 이어졌고, 1985년 이산가족 상봉으로 이어지는 출발점이 됐다.",
+      "weather_context": "1972년 8월 30일, 조선민주주의인민공화국 평양의 하늘은 흐렸다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 14.8km/h였다. 기온은 최저 16.0°C에서 최고 23.9°C까지 오르는 가운데 낮 12~15시 평균 23.4°C를 보였다.",
+      "significance": "분단 이후 첫 남북 공식 회담으로, 이산가족 문제가 남북 대화의 핵심 의제로 자리 잡는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "국가기록원 — 이달의 기록: 1972년 8월 30일 제1차 남북적십자 회담",
+          "url": "https://theme.archives.go.kr/next/daily/viewMain.do?selectDay=20150830"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "first",
+      "inter",
+      "korean",
+      "red",
+      "1972"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1972년 8월 30일, 조선민주주의인민공화국 평양은 구름이 하늘을 덮어 흐렸다. 평양에서 제1차 남북적십자 회담이 열려 분단 이후 처음으로 남북이 공식 회담을 가졌다."
   }
 ]

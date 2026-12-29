@@ -131,5 +131,131 @@
     "whyThisDaySky": "2002년 1월 14일, 0.6mm의 이슬비가 내리는 서울에서 겨울연가 첫 방송이 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-tosca-premiere-1900",
+    "slug": "tosca-premiere-1900",
+    "mmdd": "01-14",
+    "year": 1900,
+    "solar_year": 1900,
+    "display_date": "1900년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "푸치니 오페라 《토스카》 초연",
+    "one_liner": "1900년 1월 14일, 푸치니의 오페라 《토스카》가 로마 코스탄치 극장에서 초연됐다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "이탈리아",
+      "lat": 41.9028,
+      "lng": 12.4964
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 6.1,
+      "temp_min_c": 4.4,
+      "temp_max_c": 7.7,
+      "precip_mm": 3.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1900_TMIN_2m.nc?var=tmin&latitude=41.9028&longitude=12.4964&time_start=1900-01-14T00:00:00Z&time_end=1900-01-14T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1900년 1월 14일, 자코모 푸치니의 오페라 《토스카》가 로마의 코스탄치 극장에서 초연됐다. 빅토리앵 사르두의 희곡을 바탕으로 나폴레옹 침공 시기의 로마를 무대로 삼은 이 작품은 가수 토스카와 화가 카바라도시, 경찰 간부 스카르피아의 비극을 그렸다. 《푸니쿨리 푸니쿨라》와 《별은 빛나건만》 같은 아리아가 널리 사랑받으며 베리스모 오페라의 대표작이 됐다.",
+      "weather_context": "1900년 1월 14일 이탈리아 로마는 하루 종일 빗방울이 떨어졌다. 강수량 3.0mm가 더해졌다. 하루 평균 기온은 6.1°C였고, 최저 4.4°C에서 최고 7.7°C까지 오갔다.",
+      "significance": "베리스모 오페라의 걸작으로, 오늘날 세계 오페라 극장의 핵심 레퍼토리로 자리 잡았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tosca (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tosca"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "tosca",
+      "premiere",
+      "1900"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1900년 1월 14일, 이탈리아 로마는 빗방울이 떨어졌다. 푸치니의 오페라 《토스카》가 로마 코스탄치 극장에서 초연됐다."
+  },
+  {
+    "id": "world-aloha-from-hawaii-1973",
+    "slug": "aloha-from-hawaii-1973",
+    "mmdd": "01-14",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 1월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "엘비스 프레슬리 《알로하 프롬 하와이》 위성 생중계",
+    "one_liner": "1973년 1월 14일, 엘비스 프레슬리의 《알로하 프롬 하와이》 공연이 위성으로 생중계돼 전 세계에 방영됐다.",
+    "location": {
+      "name": "미국 호놀룰루",
+      "country": "미국",
+      "lat": 21.3069,
+      "lng": -157.8583
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 23.1,
+      "temp_min_c": 20.7,
+      "temp_max_c": 23.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.4,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.3069&longitude=-157.8583&start_date=1973-01-14&end_date=1973-01-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 1월 14일, 엘비스 프레슬리가 호놀룰루 국제센터에서 《알로하 프롬 하와이》 콘서트를 열고 위성을 통해 아시아와 오세아니아에 생중계했다. 유럽에는 녹화 방송이, 미국에는 4월에 편집본이 방영됐다. 밤 시간대에 가장 많은 시청자를 모은 방송 가운데 하나로 기록되며 방송 역사에 남은 콘서트가 됐다.",
+      "weather_context": "1973년 1월 14일 미국 호놀룰루는 구름이 드문드문 낀 날이었다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 17.4km/h를 기록했다. 평균 기온은 낮 12~15시 기준 23.1°C였고, 최저 20.7°C에서 최고 23.3°C 사이였다.",
+      "significance": "위성 생중계로 세계 방송의 가능성을 보여 준 음악 공연으로, 대중음악사를 빛낸 전환점으로 평가받는다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Aloha from Hawaii via Satellite (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Aloha_from_Hawaii_via_Satellite"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "aloha",
+      "hawaii",
+      "1973"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1973년 1월 14일, 미국 호놀룰루는 구름이 드문드문 떠 있었다. 엘비스 프레슬리가 호놀룰루에서 위성 생중계 콘서트 《알로하 프롬 하와이》를 열었다."
   }
 ]

@@ -139,5 +139,133 @@
       "verified": true
     },
     "whyThisDaySky": "2004년 8월 3일, 비 내리는 플로리다 하늘을 수성 탐사선 메신저호가 가르며 올랐다."
+  },
+  {
+    "id": "world-columbus-departs-palos-1492",
+    "slug": "columbus-departs-palos-1492",
+    "mmdd": "08-03",
+    "year": 1492,
+    "solar_year": 1492,
+    "display_date": "1492년 8월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "콜럼버스, 팔로스항을 출항하다",
+    "one_liner": "1492년 8월 3일, 콜럼버스가 팔로스항을 출항해 세 척의 배로 신대륙 항해에 나섰다.",
+    "location": {
+      "name": "스페인 팔로스 데 라 프론테라",
+      "country": "스페인",
+      "lat": 37.227,
+      "lng": -6.892
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "Columbus left the Port of Palos in August 1492 with three ships and made landfall in the Americas on 12 October.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Christopher Columbus)",
+      "source_url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+    },
+    "editorial": {
+      "summary": "1492년 8월 3일, 크리스토퍼 콜럼버스가 스페인 팔로스 데 라 프론테라항에서 배 세 척을 이끌고 출항했다. 카스티야 여왕 이사벨과 아라곤 왕 페르난도의 후원을 받아 인도로 가는 서쪽 항로를 찾겠다는 항해였다. 두 달 넘게 대서양을 건넌 그는 10월 12일 바하마 제도의 섬에 닿아 서구에 아메리카의 존재를 알렸다.",
+      "weather_context": "1492년 8월 3일, 팔로스항의 그날 날씨를 적은 기록은 확인되지 않는다. 출항을 다룬 기록에도 기온이나 바람을 수치로 적은 자료는 없다.",
+      "significance": "아메리카 대륙과 유럽의 연결을 열어 대항해 시대와 식민화의 물결을 촉발한 항해의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Christopher Columbus (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "columbus",
+      "departs",
+      "palos",
+      "1492"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1492년 8월 3일, 스페인 팔로스 데 라 프론테라의 그날 날씨는 기록으로 남아 있지 않다. 콜럼버스가 팔로스항을 출항해 세 척의 배로 신대륙 항해에 나섰다."
+  },
+  {
+    "id": "world-nautilus-north-pole-1958",
+    "slug": "nautilus-north-pole-1958",
+    "mmdd": "08-03",
+    "year": 1958,
+    "solar_year": 1958,
+    "display_date": "1958년 8월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "노틸러스호, 잠수 항해로 북극점 통과",
+    "one_liner": "1958년 8월 3일, 세계 첫 원자력 잠수함 노틸러스호가 수중 항해로 북극점을 통과했다.",
+    "location": {
+      "name": "북극점",
+      "country": "북극해",
+      "lat": 90.0,
+      "lng": 0.0
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": -0.7,
+      "temp_min_c": -1.2,
+      "temp_max_c": 1.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.3,
+      "station_distance_km": 5.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=90.0000&longitude=0.0000&start_date=1958-08-03&end_date=1958-08-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1958년 8월 3일, 미국 해군의 원자력 잠수함 USS 노틸러스호가 북극해 얼음 아래를 지나 처음으로 북극점을 통과했다. 윌리엄 앤더슨 함장이 이끄는 이 항해는 핵추진 잠수함이 오랫동안 수중에 머물 수 있음을 증명했다. 냉전기 미 해군의 전략 잠수함 전력과 북극 항로 탐사에 큰 의미를 남겼다.",
+      "weather_context": "1958년 8월 3일 하루, 북극점은 잔뜩 흐린 날이었다. 정오부터 오후 3시 무렵까지 평균 -0.7°C를 기록했으며, 이날 최저 -1.2°C에서 최고 1.1°C까지 오갔다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 10.3km/h를 기록했다.",
+      "significance": "원자력 잠수함의 항속력과 북극 수중 항로의 가능성을 입증한 세계적 항해 기록이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — USS Nautilus (SSN-571) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "nautilus",
+      "north",
+      "pole",
+      "1958"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1958년 8월 3일, 북극점은 짙게 흐렸다. 세계 첫 원자력 잠수함 노틸러스호가 수중 항해로 북극점을 통과했다."
   }
 ]

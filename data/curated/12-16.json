@@ -135,5 +135,132 @@
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1773년 12월 16일, '자유의 아들들'이 차 상자 340여 개를 바다로 던졌다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-cromwell-lord-protector-1653",
+    "slug": "cromwell-lord-protector-1653",
+    "mmdd": "12-16",
+    "year": 1653,
+    "solar_year": 1653,
+    "display_date": "1653년 12월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "올리버 크롬웰, 호국경 취임",
+    "one_liner": "1653년 12월 16일, 잉글랜드 공화국 의회가 올리버 크롬웰을 종신 호국경으로 임명했다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "In December 1653, he was named Lord Protector, a position he retained for the remaining five years of his life.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Oliver Cromwell)",
+      "source_url": "https://en.wikipedia.org/wiki/Oliver_Cromwell"
+    },
+    "editorial": {
+      "summary": "1653년 12월 16일, 올리버 크롬웰이 잉글랜드, 스코틀랜드, 아일랜드 연방의 호국경에 취임했다. 찰스 1세 처형 뒤 세워진 공화국 의회가 그를 사실상의 국가 원수로 앉힌 자리였다. 크롬웰은 청교도적 규율과 군사력으로 나라를 다스렸고, 1658년 그가 죽은 뒤 왕정이 복고되면서 호국경 체제도 막을 내렸다.",
+      "weather_context": "1653년 12월 16일, 런던의 그날 날씨를 적은 기상 기록은 확인되지 않는다. 취임식을 다룬 기록에도 기온이나 하늘 상태를 수치로 남긴 자료는 없다.",
+      "significance": "영국 공화정의 절정과 군사적 통치를 보여 주는 취임으로, 영국 혁명기의 핵심 장면이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Oliver Cromwell (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Oliver_Cromwell"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "cromwell",
+      "lord",
+      "protector",
+      "1653"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1653년 12월 16일, 영국 런던의 그날 날씨는 기록으로 남아 있지 않다. 잉글랜드 공화국 의회가 올리버 크롬웰을 종신 호국경으로 임명했다."
+  },
+  {
+    "id": "world-pokemon-porygon-1997",
+    "slug": "pokemon-porygon-1997",
+    "mmdd": "12-16",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 12월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《포켓몬스터》 38화 방영 후 집단 발작",
+    "one_liner": "1997년 12월 16일, 《포켓몬스터》 38화의 번쩍이는 화면을 본 어린이 600여 명이 광과민성 발작으로 병원에 실려 갔다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 10.8,
+      "temp_min_c": 2.8,
+      "temp_max_c": 11.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1997-12-16&end_date=1997-12-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 12월 16일, 일본 TV 도쿄에서 방영된 《포켓몬스터》 38화 '전뇌전사 폴리곤'에 빨강과 파랑이 빠르게 번쩍이는 장면이 나왔다. 방송을 본 어린이 600여 명이 두통과 경련 등 광과민성 발작 증세로 병원에 실려 갔다. 이 사고로 방송사는 영상 지침을 새로 마련했고, 에피소드는 다시 방영되지 않았다.",
+      "weather_context": "1997년 12월 16일 일본 도쿄는 맑은 날이었다. 이날 낮 12~15시 평균은 10.8°C로, 최저 2.8°C에서 최고 11.1°C 사이의 기온 분포를 보였다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 15.0km/h였다.",
+      "significance": "방송 영상과 건강의 관계를 사회적 논쟁으로 만든 사고로, 영상 제작 지침이 바뀌는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dennō Senshi Porygon (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "pokemon",
+      "porygon",
+      "1997"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1997년 12월 16일, 일본 도쿄는 하늘이 맑게 트였다. 《포켓몬스터》 38화의 번쩍이는 화면을 본 어린이 600여 명이 광과민성 발작으로 병원에 실려 갔다."
   }
 ]

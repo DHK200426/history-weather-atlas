@@ -150,5 +150,132 @@
       "verified": true
     },
     "whyThisDaySky": "1909년 4월 11일, 모래언덕에서 조개껍데기를 뽑던 66가구의 손끝에서 텔아비브의 첫 거리가 시작됐다."
+  },
+  {
+    "id": "world-eichmann-trial-1961",
+    "slug": "eichmann-trial-1961",
+    "mmdd": "04-11",
+    "year": 1961,
+    "solar_year": 1961,
+    "display_date": "1961년 4월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아돌프 아이히만 재판 개시",
+    "one_liner": "1961년 4월 11일, 나치의 유대인 대량 학살을 조직한 아돌프 아이히만의 재판이 예루살렘에서 시작됐다.",
+    "location": {
+      "name": "이스라엘 예루살렘",
+      "country": "이스라엘",
+      "lat": 31.7683,
+      "lng": 35.2137
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 25.6,
+      "temp_min_c": 12.6,
+      "temp_max_c": 26.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.7683&longitude=35.2137&start_date=1961-04-11&end_date=1961-04-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1961년 4월 11일, 아르헨티나에서 이스라엘 정보기관에 붙잡혀 온 아돌프 아이히만이 예루살렘 법원에서 재판을 받기 시작했다. 그는 제2차 세계대전 중 유대인을 강제 수용소로 보내는 일을 총괄한 책임자였다. 재판은 피해자들의 증언을 전 세계에 중계했고, 홀로코스트를 세계가 기억하는 계기가 됐다.",
+      "weather_context": "1961년 4월 11일 하루, 이스라엘 예루살렘은 구름이 잔뜩 낀 날이었다. 기온은 낮 12시에서 오후 3시 사이 평균 25.6°C를 기록했고, 최저 12.6°C와 최고 26.6°C 사이를 오갔다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 7.9km/h였다.",
+      "significance": "전후 홀로코스트 재판의 상징으로, 대량 학살 책임을 법정에서 묻는 국제적 기준을 세웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Adolf Eichmann (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Eichmann"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "eichmann",
+      "trial",
+      "1961"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1961년 4월 11일, 이스라엘 예루살렘은 구름이 많은 하늘이었다. 나치의 유대인 대량 학살을 조직한 아돌프 아이히만의 재판이 예루살렘에서 시작됐다."
+  },
+  {
+    "id": "world-apollo-13-launch-1970",
+    "slug": "apollo-13-launch-1970",
+    "mmdd": "04-11",
+    "year": 1970,
+    "solar_year": 1970,
+    "display_date": "1970년 4월 11일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아폴로 13호 발사 — 달로 향한 사고의 임무",
+    "one_liner": "1970년 4월 11일, 아폴로 13호가 달을 향해 발사됐으나 이틀 뒤 산소탱크가 폭발하며 기적적 귀환 임무가 됐다.",
+    "location": {
+      "name": "미국 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.5729,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 23.6,
+      "temp_min_c": 17.7,
+      "temp_max_c": 24.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.0,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5729&longitude=-80.6490&start_date=1970-04-11&end_date=1970-04-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1970년 4월 11일, 아폴로 13호가 케네디 우주센터에서 달 착륙을 목표로 발사됐다. 이틀 뒤 서비스 모듈의 산소탱크가 폭발해 달 착륙이 취소됐고, 승무원 3명은 달 궤도를 돌아 지구로 돌아오는 필사적 항로를 택했다. 지상의 지원과 우주선의 절약 운용으로 4월 17일 무사히 귀환하며 NASA 최고의 위기 극복으로 남았다.",
+      "weather_context": "1970년 4월 11일, 미국 케이프커내버럴의 하늘은 구름이 두껍게 끼어 흐렸다. 12시에서 15시 사이 평균 기온은 23.6°C로 집계됐고, 최저 17.7°C에서 최고 24.3°C까지 오갔다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 18.0km/h였다.",
+      "significance": "우주 개발사에서 위기 대응과 공학적 지혜를 보여 준 대표 사례로, 달 착륙 프로그램의 한계를 드러냈다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Apollo 13 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Apollo_13"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "apollo",
+      "13",
+      "launch",
+      "1970"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1970년 4월 11일, 미국 케이프커내버럴은 구름이 하늘을 덮어 흐렸다. 아폴로 13호가 달을 향해 발사됐으나 이틀 뒤 산소탱크가 폭발하며 귀환 임무로 바뀌었다."
   }
 ]

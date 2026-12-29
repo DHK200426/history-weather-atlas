@@ -140,5 +140,131 @@
     },
     "whyThisDaySky": "1982년 6월 24일, 화산재로 하늘이 뿌옇던 자바 상공에서 여객기의 엔진 네 개가 멎었다.",
     "time_of_day": "dusk"
+  },
+  {
+    "id": "world-cabot-newfoundland-1497",
+    "slug": "cabot-newfoundland-1497",
+    "mmdd": "06-24",
+    "year": 1497,
+    "solar_year": 1497,
+    "display_date": "1497년 6월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "존 캐벗, 북미 뉴펀들랜드 상륙",
+    "one_liner": "1497년 6월 24일, 잉글랜드 헨리 7세의 후원을 받은 존 캐벗이 북미 뉴펀들랜드 해안에 닿았다.",
+    "location": {
+      "name": "캐나다 뉴펀들랜드",
+      "country": "캐나다",
+      "lat": 48.65,
+      "lng": -53.11
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "His 1497 voyage to the coast of North America under the commission of Henry VII, King of England is the earliest known European exploration of coastal North America since the Norse visits to Vinland in the eleventh century.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — John Cabot)",
+      "source_url": "https://en.wikipedia.org/wiki/John_Cabot"
+    },
+    "editorial": {
+      "summary": "1497년 6월 24일, 이탈리아 출신 항해자 존 캐벗이 잉글랜드 왕 헨리 7세의 허가를 받아 이끈 탐험대가 북미 뉴펀들랜드 해안에 닿았다. 11세기 노르드인의 빈란드 방문 이후 유럽인이 북미 동해안을 탐험한 첫 기록으로 남았다. 이 항해를 근거로 잉글랜드는 뒤에 북미 대륙 영유권을 주장했다.",
+      "weather_context": "1497년 6월 24일, 뉴펀들랜드 해안의 그날 날씨를 적은 기록은 남아 있지 않다. 항해 일지에도 기온이나 바람을 수치로 적은 자료는 확인되지 않는다.",
+      "significance": "잉글랜드의 북미 진출을 연 첫 항해로, 훗날 영국 식민지와 캐나다의 역사적 기원이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — John Cabot (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/John_Cabot"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "cabot",
+      "newfoundland",
+      "1497"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1497년 6월 24일, 캐나다 뉴펀들랜드의 그날 날씨는 기록으로 남아 있지 않다. 잉글랜드의 후원을 받은 존 캐벗이 북미 뉴펀들랜드 해안에 닿았다."
+  },
+  {
+    "id": "world-humber-bridge-1981",
+    "slug": "humber-bridge-1981",
+    "mmdd": "06-24",
+    "year": 1981,
+    "solar_year": 1981,
+    "display_date": "1981년 6월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "험버 브리지 개통 — 당시 세계 최장 경간",
+    "one_liner": "1981년 6월 24일, 영국 헐의 험버 브리지가 개통돼 당시 세계 최장 경간 현수교가 됐다.",
+    "location": {
+      "name": "영국 헐",
+      "country": "영국",
+      "lat": 53.7167,
+      "lng": -0.45
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 15.1,
+      "temp_min_c": 10.6,
+      "temp_max_c": 15.4,
+      "precip_mm": 0.08,
+      "wind_kmh_max": 26.1,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.7167&longitude=-0.4500&start_date=1981-06-24&end_date=1981-06-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1981년 6월 24일, 잉글랜드 요크셔의 험버강 어귀를 잇는 험버 브리지가 개통됐다. 주경간 1,410m로 개통 당시 세계에서 가장 긴 현수교였고, 1998년 아카시 해협 대교가 이를 넘어섰다. 브리지는 북쪽 링컨셔와 남쪽 이스트라이딩오브요크셔를 이어 지역 경제와 교통을 바꿨다.",
+      "weather_context": "1981년 6월 24일 영국 헐은 이슬비가 부슬거린 날이었다. 강수량은 0.08mm를 기록했으며, 최대 풍속은 26.1km/h였다. 한낮 12~15시 평균 기온은 15.1°C, 이날 기온은 최저 10.6°C에서 최고 15.4°C 사이였다.",
+      "significance": "세계 최장 현수교 기록을 세우며 20세기 후반 대형 교량 공학의 기준을 높인 다리다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Humber Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Humber_Bridge"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "humber",
+      "bridge",
+      "1981"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1981년 6월 24일, 영국 헐은 이슬비가 내리는 날이었다. 영국 헐의 험버 브리지가 개통돼 당시 세계 최장 경간 현수교가 됐다."
   }
 ]

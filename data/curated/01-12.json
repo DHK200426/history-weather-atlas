@@ -140,5 +140,132 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2010년 1월 12일, 이슬비가 내렸다. 이날 아이티 수도 포르토프랭스 근처를 규모 7.0의 강진이 덮쳐 도시가 폐허가 됐다."
+  },
+  {
+    "id": "world-acheson-line-1950",
+    "slug": "acheson-line-1950",
+    "mmdd": "01-12",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 1월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애치슨 라인 선언 — 미국의 극동 방위선",
+    "one_liner": "1950년 1월 12일, 딘 애치슨 국무장관이 미국의 극동 방위선을 밝히며 한국을 범위 밖에 두었다는 해석을 낳았다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9072,
+      "lng": -77.0369
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 2.8,
+      "temp_min_c": -2.1,
+      "temp_max_c": 3.8,
+      "precip_mm": 0.45,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9072&longitude=-77.0369&start_date=1950-01-12&end_date=1950-01-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 1월 12일, 미국 국무장관 딘 애치슨이 워싱턴의 프레스클럽 연설에서 태평양 방어선을 일본에서 필리핀까지 잇는 선으로 설명했다. 그는 한국은 이미 미군이 철수한 곳이며 방어 범위에 들지 않는다고 말해 '애치슨 라인'으로 불렸다. 이 발언은 몇 달 뒤 한국전쟁이 터지자 미국의 대응 의지를 보여 준 것으로 거듭 해석됐다.",
+      "weather_context": "1950년 1월 12일 미국 워싱턴 D.C.는 하루 종일 옅은 이슬비가 떨어졌다. 기온은 낮 12시에서 오후 3시 사이 평균 2.8°C를 기록했고, 최저 -2.1°C와 최고 3.8°C 사이를 오갔다. 강수량은 0.45mm였고, 최대 풍속은 9.8km/h였다.",
+      "significance": "냉전 초기 미국의 극동 정책을 드러낸 연설로, 한국전쟁 전개와 이후 한미동맹을 이해하는 단초가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dean Acheson (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dean_Acheson"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "acheson",
+      "line",
+      "1950"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1950년 1월 12일, 미국 워싱턴 D.C.는 이슬비가 부슬거렸다. 미국 국무장관 딘 애치슨이 극동 방위선을 밝히며 한국을 범위 밖에 두었다는 해석이 나왔다."
+  },
+  {
+    "id": "world-sts-81-launch-1997",
+    "slug": "sts-81-launch-1997",
+    "mmdd": "01-12",
+    "year": 1997,
+    "solar_year": 1997,
+    "display_date": "1997년 1월 12일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "애틀랜티스호 STS-81 발사 — 미르 우주정거장으로",
+    "one_liner": "1997년 1월 12일, 우주왕복선 애틀랜티스호가 발사돼 러시아 미르 우주정거장과 도킹했다.",
+    "location": {
+      "name": "미국 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.5729,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 18.9,
+      "temp_min_c": 13.2,
+      "temp_max_c": 19.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.2,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5729&longitude=-80.6490&start_date=1997-01-12&end_date=1997-01-12&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1997년 1월 12일, 우주왕복선 애틀랜티스호가 STS-81 임무로 케네디 우주센터에서 발사됐다. 승무원 6명은 미르 우주정거장과 도킹해 물자와 연구 장비를 옮기고, 제리 리넹어가 미르에 남아 4개월 넘게 체류한 뒤 지구로 귀환했다. 이 임무는 우주왕복선과 미르가 함께 운영되던 미·러 우주 협력의 대표적 장면이었다.",
+      "weather_context": "1997년 1월 12일 미국 케이프커내버럴의 하늘은 구름이 두껍게 덮여 있었다. 낮 12~15시 평균 기온은 18.9°C이고, 하루 기온은 최저 13.2°C에서 최고 19.0°C 사이였다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 24.2km/h를 기록했다.",
+      "significance": "미·러 우주 협력의 상징인 미르 도킹 임무로, 국제우주정거장으로 이어지는 우주 공동 운영의 경험을 쌓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-81 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-81"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sts",
+      "81",
+      "launch",
+      "1997"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1997년 1월 12일, 미국 케이프커내버럴은 구름이 하늘을 절반 넘게 덮었다. 우주왕복선 애틀랜티스호가 발사돼 러시아 미르 우주정거장과 도킹했다."
   }
 ]

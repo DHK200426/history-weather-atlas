@@ -147,5 +147,133 @@
     "whyThisDaySky": "1958년 2월 28일, 비로 불어난 켄터키의 강물에 스쿨버스가 빠져 학생 26명이 숨졌다.",
     "time_of_day": "morning",
     "local_time_label": "오전 8시 10분 (EST)"
+  },
+  {
+    "id": "world-mash-finale-1983",
+    "slug": "mash-finale-1983",
+    "mmdd": "02-28",
+    "year": 1983,
+    "solar_year": 1983,
+    "display_date": "1983년 2월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《M*A*S*H》 마지막 회 방영 — 1억 600만 명 시청",
+    "one_liner": "1983년 2월 28일, 《M*A*S*H》의 2시간 반 최종회가 방영돼 1억 600만 명이 시청했다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.1,
+      "temp_min_c": 10.9,
+      "temp_max_c": 16.7,
+      "precip_mm": 0.78,
+      "wind_kmh_max": 20.7,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1983-02-28&end_date=1983-02-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1983년 2월 28일, 한국전쟁을 배경으로 한 CBS 시트콤 《M*A*S*H》의 마지막 회가 2시간 반 분량으로 방영됐다. 11년 동안 4077 야전병원 의료진의 이야기를 그린 시리즈를 닫는 회였다. 방영 당시 미국에서 1억 600만 명이 시청해 단일 TV 방송 시청률 최고 기록을 세웠다.",
+      "weather_context": "1983년 2월 28일 미국 로스앤젤레스에는 이슬비가 내렸다. 강수량은 0.78mm였고, 최대 풍속은 20.7km/h였다. 12~15시 평균 기온은 16.1°C였다. 이날 기온은 최저 10.9°C에서 최고 16.7°C까지 오르내렸다.",
+      "significance": "미국 방송 역사상 최고 시청률을 기록한 시리즈 최종회로, 전쟁과 평화를 다룬 텔레비전 드라마의 이정표다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Goodbye, Farewell and Amen (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Goodbye,_Farewell_and_Amen"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "mash",
+      "finale",
+      "1983"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1983년 2월 28일, 미국 로스앤젤레스는 이슬비가 부슬거렸다. 《M*A*S*H》의 마지막 회가 방영돼 1억 600만 명이 시청했다."
+  },
+  {
+    "id": "world-benedict-resignation-2013",
+    "slug": "benedict-resignation-2013",
+    "mmdd": "02-28",
+    "year": 2013,
+    "solar_year": 2013,
+    "display_date": "2013년 2월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "교황 베네딕토 16세 사임",
+    "one_liner": "2013년 2월 28일, 교황 베네딕토 16세가 사임을 발표한 지 17일 만에 자리에서 물러났다.",
+    "location": {
+      "name": "바티칸시국",
+      "country": "바티칸시국",
+      "lat": 41.9029,
+      "lng": 12.4534
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 9.0,
+      "temp_min_c": 1.1,
+      "temp_max_c": 12.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.7,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 00) 기준(격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.9029&longitude=12.4534&start_date=2013-02-28&end_date=2013-02-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2013년 2월 28일 오후 8시, 교황 베네딕토 16세의 사임이 효력을 얻어 바티칸의 교황직이 비었다. 그는 2월 11일 고령과 건강 악화를 이유로 사임을 발표했으며, 1415년 그레고리오 12세 이후 약 600년 만에 스스로 물러난 교황이 됐다. 3월 13일 열린 콘클라베에서 호르헤 베르골리오 추기경이 프란치스코 교황으로 선출됐다.",
+      "weather_context": "2013년 2월 28일, 바티칸시국의 하늘은 구름이 잔뜩 끼어 있었다. 강수량은 0.0mm로 비가 오지 않았고, 바람은 최대 7.7km/h였다. 사건 무렵 기온은 9.0°C(20시 무렵)로, 이날 최저 1.1°C에서 최고 12.9°C까지 오갔다.",
+      "significance": "근대 교황사에서 좀처럼 없던 자발적 사임으로, 교황직의 권한과 후계 구도를 둘러싼 논의를 촉발했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Resignation of Pope Benedict XVI (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Resignation_of_Pope_Benedict_XVI"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "benedict",
+      "resignation",
+      "2013"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "time_of_day": "night",
+    "local_time_label": "밤 8시",
+    "whyThisDaySky": "2013년 2월 28일, 바티칸시국은 구름이 잔뜩 낀 하늘이었다. 교황 베네딕토 16세의 사임이 효력을 얻으며 약 600년 만에 교황이 스스로 물러났다."
   }
 ]

@@ -142,5 +142,132 @@
     "whyThisDaySky": "2023년 10월 7일의 하늘은 이슬비가 부슬거리고 있었다. 항저우 아시안게임 남자 축구 결승에서 한국이 일본을 2-1로 꺾고 3회 연속 우승을 달성했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-klm-founded-1919",
+    "slug": "klm-founded-1919",
+    "mmdd": "10-07",
+    "year": 1919,
+    "solar_year": 1919,
+    "display_date": "1919년 10월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "KLM 창립 — 세계에서 가장 오래된 항공사",
+    "one_liner": "1919년 10월 7일, 네덜란드 국적 항공사 KLM이 헤이그에서 창립됐다.",
+    "location": {
+      "name": "네덜란드 헤이그",
+      "country": "네덜란드",
+      "lat": 52.0705,
+      "lng": 4.3007
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 13.2,
+      "temp_min_c": 11.4,
+      "temp_max_c": 15.0,
+      "precip_mm": 0.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.0,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.0km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1919_TMIN_2m.nc?var=tmin&latitude=52.0705&longitude=4.3007&time_start=1919-10-07T00:00:00Z&time_end=1919-10-07T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1919년 10월 7일, 네덜란드의 KLM이 헤이그에서 창립됐다. 1920년 암스테르담과 런던을 잇는 첫 정기 항공편을 운항하며 세계 최초의 정기 여객 항공사 가운데 하나가 됐다. KLM은 오늘날까지 같은 이름을 유지하는 세계에서 가장 오래된 운영 항공사로 남아 있다.",
+      "weather_context": "1919년 10월 7일, 네덜란드 헤이그의 기온은 최저 11.4°C와 최고 15.0°C 사이였고 평균은 13.2°C였다. 강수량은 0.3mm로 집계됐다. 구름이 어느 정도였는지는 기록이 남아 있지 않다.",
+      "significance": "민간 항공의 태동기에서 출발해 오늘날까지 이어진 세계 최고(最古) 항공사의 창립이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — KLM (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/KLM"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "klm",
+      "founded",
+      "1919"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1919년 10월 7일, 네덜란드 헤이그의 기온은 최저 11.4°C에서 최고 15.0°C 사이였다. 네덜란드 국적 항공사 KLM이 헤이그에서 창립됐다."
+  },
+  {
+    "id": "world-east-germany-founded-1949",
+    "slug": "east-germany-founded-1949",
+    "mmdd": "10-07",
+    "year": 1949,
+    "solar_year": 1949,
+    "display_date": "1949년 10월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일민주공화국(동독) 수립",
+    "one_liner": "1949년 10월 7일, 소련 점령지에 독일민주공화국(동독) 정부가 출범하며 독일 분단이 제도화됐다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.52,
+      "lng": 13.405
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 15.2,
+      "temp_min_c": 9.5,
+      "temp_max_c": 15.5,
+      "precip_mm": 0.05,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.5200&longitude=13.4050&start_date=1949-10-07&end_date=1949-10-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1949년 10월 7일, 소련 점령 지역에 독일민주공화국(동독)이 세워졌다. 4개국 연합 점령 아래 소련이 주도한 인민의회가 헌법을 채택하고 빌헬름 피크를 대통령으로 내각을 구성했다. 서쪽의 독일연방공화국과 마주 보며 냉전의 최전선인 두 개의 독일이 탄생했고, 분단은 1990년 통일까지 이어졌다.",
+      "weather_context": "1949년 10월 7일 독일 베를린에는 옅은 이슬비가 떨어졌다. 낮 12~15시 평균 기온은 15.2°C이고, 하루 기온은 최저 9.5°C에서 최고 15.5°C 사이였다. 강수량은 0.05mm로 집계됐고, 최대 풍속은 13.0km/h였다.",
+      "significance": "전후 독일 분단이 제도화된 날로, 냉전 유럽 질서의 상징이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — East Germany (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/East_Germany"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "east",
+      "germany",
+      "founded",
+      "1949"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1949년 10월 7일, 독일 베를린은 가느다란 이슬비가 떨어졌다. 소련 점령지에 독일민주공화국(동독) 정부가 출범하며 독일 분단이 제도화됐다."
   }
 ]

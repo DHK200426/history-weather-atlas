@@ -141,5 +141,132 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1980년 6월 1일, 미국 조지아 애틀랜타 CNN 센터는 구름이 두껍게 덮여 있었다. 이날 미국 조지아주 애틀랜타에서 세계 첫 24시간 뉴스 전문 채널 CNN이 개국했다."
+  },
+  {
+    "id": "world-fleurs-du-mal-1857",
+    "slug": "fleurs-du-mal-1857",
+    "mmdd": "06-01",
+    "year": 1857,
+    "solar_year": 1857,
+    "display_date": "1857년 6월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "보들레르 《악의 꽃》 출간",
+    "one_liner": "1857년 6월 1일, 샤를 보들레르의 시집 《악의 꽃》이 파리에서 출간됐다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 12.6,
+      "temp_min_c": 7.4,
+      "temp_max_c": 17.9,
+      "precip_mm": 0.4,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1857_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1857-06-01T00:00:00Z&time_end=1857-06-01T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1857년 6월 1일, 샤를 보들레르의 시집 《악의 꽃》이 파리에서 출간됐다. 우울과 도시의 풍경, 관능과 죽음을 다룬 시들은 전통적 시 형식을 깨며 당대의 도덕 관념을 자극했다. 출간 직후 일부 시가 음란 혐의로 문제가 되었지만, 이 시집은 이후 상징주의와 현대시의 출발점으로 자리 잡았다.",
+      "weather_context": "1857년 6월 1일 프랑스 파리의 하루 평균 12.6°C, 최저 7.4°C에서 최고 17.9°C까지 오르내렸다. 강수량은 0.4mm였다. 구름이 어느 정도였는지는 기록이 남아 있지 않다.",
+      "significance": "프랑스 상징주의의 기원으로, 현대시가 도시와 내면의 어둠을 다루는 길을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Les Fleurs du mal (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Les_Fleurs_du_mal"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "fleurs",
+      "du",
+      "mal",
+      "1857"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1857년 6월 1일, 프랑스 파리는 최저 7.4°C에서 최고 17.9°C까지 오르내린 날이었다. 샤를 보들레르의 시집 《악의 꽃》이 파리에서 출간됐다."
+  },
+  {
+    "id": "world-ecb-founded-1998",
+    "slug": "ecb-founded-1998",
+    "mmdd": "06-01",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 6월 1일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "유럽중앙은행(ECB) 출범",
+    "one_liner": "1998년 6월 1일, 단일 통화 유로를 관리할 유럽중앙은행이 프랑크푸르트에서 출범했다.",
+    "location": {
+      "name": "독일 프랑크푸르트",
+      "country": "독일",
+      "lat": 50.1109,
+      "lng": 8.6821
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 17.6,
+      "temp_min_c": 12.3,
+      "temp_max_c": 19.9,
+      "precip_mm": 0.03,
+      "wind_kmh_max": 16.1,
+      "station_distance_km": 3.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.1109&longitude=8.6821&start_date=1998-06-01&end_date=1998-06-01&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 6월 1일, 마스트리흐트 조약에 따라 유럽중앙은행(ECB)이 독일 프랑크푸르트에서 공식 출범했다. 네덜란드 중앙은행 총재 빔 뒤센베르크가 초대 총재를 맡았고, ECB는 유로존 11개국의 통화 정책을 총괄하게 됐다. 1999년 1월 유로가 출범하고 2002년 현금이 유통되며 ECB는 세계 금융의 핵심 기관으로 자리 잡았다.",
+      "weather_context": "1998년 6월 1일 독일 프랑크푸르트의 하늘은 구름이 조금 끼어 있었다. 최저 12.3°C, 최고 19.9°C를 오간 가운데 낮 12~15시 평균 기온은 17.6°C였다. 강수량은 0.03mm였고, 최대 풍속은 16.1km/h였다.",
+      "significance": "단일 통화 유로의 중앙은행이 세워지며 유럽 통합이 통화·금융 분야까지 넓어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — European Central Bank (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/European_Central_Bank"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ecb",
+      "founded",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1998년 6월 1일, 독일 프랑크푸르트는 구름이 조금 끼어 있었다. 단일 통화 유로를 관리할 유럽중앙은행이 프랑크푸르트에서 출범했다."
   }
 ]

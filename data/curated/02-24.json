@@ -140,5 +140,132 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2022년 2월 24일, 우크라이나 키이우에는 이슬비가 내렸다. 하루 기온은 최저 0.8°C에서 최고 5.3°C 사이였다. 이날 러시아가 우크라이나를 전면 침공했다."
+  },
+  {
+    "id": "world-gregorian-calendar-1582",
+    "slug": "gregorian-calendar-1582",
+    "mmdd": "02-24",
+    "year": 1582,
+    "solar_year": 1582,
+    "display_date": "1582년 2월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "교황 그레고리오 13세, 그레고리력 반포",
+    "one_liner": "1582년 2월 24일, 교황 그레고리오 13세가 칙서를 반포해 오늘날의 그레고리력을 확정했다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "이탈리아",
+      "lat": 41.9029,
+      "lng": 12.4534
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "Inter gravissimas ... was a papal bull issued by Pope Gregory XIII on 24 February 1582. The document, written in Latin, reformed the Julian calendar.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Inter gravissimas)",
+      "source_url": "https://en.wikipedia.org/wiki/Inter_gravissimas"
+    },
+    "editorial": {
+      "summary": "1582년 2월 24일, 교황 그레고리오 13세가 칙서 《Inter gravissimas》를 반포해 율리우스력을 고친 새 역법을 선포했다. 이 역법은 부활절 날짜를 정확히 계산하려는 논의에서 나와 윤년 규칙을 다듬고 날짜를 조정했다. 그레고리력은 가톨릭 국가에서 먼저 시행됐고, 수백 년에 걸쳐 세계 대부분 국가가 채택해 오늘날 국제 표준 달력이 됐다.",
+      "weather_context": "1582년 2월 24일, 로마의 그날 날씨를 적은 기록은 확인되지 않는다. 기온이나 하늘 상태를 남긴 동시대 기상 기록은 없다.",
+      "significance": "현대 세계가 공통으로 쓰는 달력의 기준이 세워진 날로, 일상 시간 질서와 역사 연대 표기에 깊은 흔적을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Inter gravissimas (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Inter_gravissimas"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "gregorian",
+      "calendar",
+      "1582"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1582년 2월 24일, 이탈리아 로마의 그날 날씨는 기록으로 남아 있지 않다. 교황 그레고리오 13세가 칙서 《Inter gravissimas》를 반포해 그레고리력이 세상에 나왔다."
+  },
+  {
+    "id": "world-sts-133-launch-2011",
+    "slug": "sts-133-launch-2011",
+    "mmdd": "02-24",
+    "year": 2011,
+    "solar_year": 2011,
+    "display_date": "2011년 2월 24일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "디스커버리호 STS-133 최종 발사",
+    "one_liner": "2011년 2월 24일, 우주왕복선 디스커버리호가 마지막 임무 STS-133을 위해 발사됐다.",
+    "location": {
+      "name": "미국 케이프커내버럴",
+      "country": "미국",
+      "lat": 28.5729,
+      "lng": -80.649
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 22.4,
+      "temp_min_c": 20.0,
+      "temp_max_c": 22.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 20.6,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.5729&longitude=-80.6490&start_date=2011-02-24&end_date=2011-02-24&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2011년 2월 24일, 미국 우주왕복선 디스커버리호가 국제우주정거장으로 향하는 STS-133 임무를 시작했다. 39번째이자 마지막 비행이었던 이 임무에서 디스커버리호는 화물 모듈과 로봇 등 실험 장비를 실어 나르고 6명의 승무원이 정거장에 합류했다. 3월 9일 귀환한 뒤 이 우주선은 30년 가까이 이어진 우주왕복선 시대의 상징으로 은퇴했다.",
+      "weather_context": "2011년 2월 24일 미국 케이프커내버럴은 구름이 잔뜩 낀 날이었다. 비는 내리지 않아 강수량은 0.0mm였고, 최대 풍속은 20.6km/h였다. 정오부터 오후 3시 무렵까지 평균 22.4°C를 기록했으며, 이날 최저 20.0°C에서 최고 22.5°C까지 오갔다.",
+      "significance": "가장 많은 임무를 수행한 우주왕복선 디스커버리호의 마지막 비행으로, 우주왕복선 프로그램의 후반부를 상징한다.",
+      "sources": [
+        {
+          "title": "Wikipedia — STS-133 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/STS-133"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "sts",
+      "133",
+      "launch",
+      "2011"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2011년 2월 24일, 미국 케이프커내버럴은 구름이 많은 하늘이었다. 우주왕복선 디스커버리호가 마지막 임무를 위해 발사됐다."
   }
 ]

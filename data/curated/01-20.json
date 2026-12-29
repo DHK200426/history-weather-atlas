@@ -142,5 +142,133 @@
     "whyThisDaySky": "2008년 1월 20일 밤, 미국 뉴멕시코주 앨버커키는 맑게 트였다. AMC에서 《브레이킹 배드》가 첫 방송하며 월터 화이트의 화학 수업이 시작됐다.",
     "time_of_day": "night",
     "local_time_label": "밤 22:00 (ET)"
+  },
+  {
+    "id": "world-first-fleet-botany-bay-1788",
+    "slug": "first-fleet-botany-bay-1788",
+    "mmdd": "01-20",
+    "year": 1788,
+    "solar_year": 1788,
+    "display_date": "1788년 1월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영국 제1함대, 보타니 베이 상륙",
+    "one_liner": "1788년 1월 20일, 영국 제1함대의 주력이 보타니 베이에 닿으며 호주 대륙의 영국 식민화가 시작됐다.",
+    "location": {
+      "name": "호주 시드니",
+      "country": "호주",
+      "lat": -33.9833,
+      "lng": 151.1833
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "On 13 May 1787, the ships, with over 1,400 convicts, marines, sailors, and colonial officials on board, left Portsmouth ... before arriving in Botany Bay, New South Wales, on 18 January 1788.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — First Fleet)",
+      "source_url": "https://en.wikipedia.org/wiki/First_Fleet"
+    },
+    "editorial": {
+      "summary": "1788년 1월 20일, 아서 필립 함장이 이끄는 영국 제1함대의 주력이 보타니 베이에 닿았다. 11척의 배에는 죄수와 해병, 관리 등 1,400여 명이 타고 있었다. 필립은 보타니 베이 대신 북쪽의 포트 잭슨을 새 식민지 터로 골랐고, 1월 26일 그곳에 뉴사우스웨일스 식민지가 세워졌다.",
+      "weather_context": "1788년 1월 20일, 보타니 베이의 그날 날씨를 수치로 적은 기록은 확인되지 않는다. 남반구 한여름이었지만 기온을 잰 기록은 남아 있지 않다.",
+      "significance": "호주 대륙에 영국 식민지가 세워지고 현대 호주의 역사가 시작된 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First Fleet (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_Fleet"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "first",
+      "fleet",
+      "botany",
+      "bay",
+      "1788"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1788년 1월 20일, 호주 시드니의 그날 날씨는 기록으로 남아 있지 않다. 영국 제1함대의 주력이 보타니 베이에 닿으며 호주 대륙의 식민화가 시작됐다."
+  },
+  {
+    "id": "world-wannsee-conference-1942",
+    "slug": "wannsee-conference-1942",
+    "mmdd": "01-20",
+    "year": 1942,
+    "solar_year": 1942,
+    "display_date": "1942년 1월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "반제(Wannsee) 회의 — 나치의 유대인 대량 학살 계획",
+    "one_liner": "1942년 1월 20일, 나치 고위 관료들이 베를린 교외 반제의 별장에 모여 유대인 대량 학살 계획을 정리했다.",
+    "location": {
+      "name": "독일 반제",
+      "country": "독일",
+      "lat": 52.4333,
+      "lng": 13.15
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": -12.3,
+      "temp_min_c": -16.6,
+      "temp_max_c": -12.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.9,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4333&longitude=13.1500&start_date=1942-01-20&end_date=1942-01-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1942년 1월 20일, 라인하르트 하이드리히가 소집한 회의가 베를린 교외 반제의 빌라에서 열렸다. 정부 부처와 친위대(SS) 간부 15명이 모여 유대인 문제의 '최종 해결'을 두고 유럽 유대인을 동부로 이송해 학살하는 계획을 조율했다. 이 회의록은 전후 뉘른베르크 재판에서 홀로코스트 조직화의 핵심 증거로 쓰였다.",
+      "weather_context": "1942년 1월 20일, 독일 반제의 하늘은 구름이 많은 상태였다. 최저 -16.6°C, 최고 -12.2°C를 오간 가운데 낮 12~15시 평균 기온은 -12.3°C였다. 강수량은 0.0mm에 그쳤으며, 바람은 최대 11.9km/h로 불었다.",
+      "significance": "나치의 유대인 대량 학살이 부처 간 공동 작업으로 제도화됐음을 보여 주는 회의로, 홀로코스트 연구의 핵심 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Wannsee Conference (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wannsee_Conference"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "wannsee",
+      "conference",
+      "1942"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1942년 1월 20일, 독일 반제는 구름이 많은 하늘이었다. 나치 고위 관료들이 베를린 교외 반제의 별장에 모여 유대인 문제의 '최종 해결'을 논의했다."
   }
 ]

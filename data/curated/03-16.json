@@ -150,5 +150,133 @@
       "verified": true
     },
     "whyThisDaySky": "1978년 3월 16일, 겨울 폭풍이 몰아치는 브르타뉴 앞바다에서 아모코 카디즈호가 암초에 걸려 원유를 쏟았다."
+  },
+  {
+    "id": "world-magellan-philippines-1521",
+    "slug": "magellan-philippines-1521",
+    "mmdd": "03-16",
+    "year": 1521,
+    "solar_year": 1521,
+    "display_date": "1521년 3월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마젤란, 필리핀 사마르섬에 닿다",
+    "one_liner": "1521년 3월 16일, 마젤란의 탐험대가 필리핀 사마르섬에 닿아 유럽인 최초로 필리핀에 도착했다.",
+    "location": {
+      "name": "필리핀 사마르",
+      "country": "필리핀",
+      "lat": 10.75,
+      "lng": 125.7
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "During this expedition, he became the first European to encounter the Strait of Magellan, performed the first European crossing of the Pacific Ocean, and made the first known European contact with the Philippines.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Ferdinand Magellan)",
+      "source_url": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+    },
+    "editorial": {
+      "summary": "1521년 3월 16일, 페르디난드 마젤란이 이끄는 스페인 탐험대가 필리핀 사마르섬 앞바다에 닿았다. 남아메리카 남단의 해협을 지나 태평양을 건넌 지 여러 달 만이었고, 이들은 유럽인으로서 처음 필리핀 제도에 발을 들였다. 마젤란은 한 달 뒤 막탄섬 전투에서 숨졌지만, 부하들은 항해를 이어 가 세계 일주를 마쳤다.",
+      "weather_context": "1521년 3월 16일, 사마르섬의 그날 날씨를 적은 기록은 확인되지 않는다. 열대 바다 위 항해 일지에도 기온이나 강수량을 잰 수치는 남아 있지 않다.",
+      "significance": "태평양 횡단 항해의 종착점을 열고 세계 일주가 가능함을 증명한 탐험의 장면이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Ferdinand Magellan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "magellan",
+      "philippines",
+      "1521"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1521년 3월 16일, 필리핀 사마르의 그날 날씨는 기록으로 남아 있지 않다. 마젤란의 탐험대가 필리핀 사마르섬에 닿아 유럽인 최초로 필리핀에 도착했다."
+  },
+  {
+    "id": "world-first-fa-cup-final-1872",
+    "slug": "first-fa-cup-final-1872",
+    "mmdd": "03-16",
+    "year": 1872,
+    "solar_year": 1872,
+    "display_date": "1872년 3월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제1회 FA컵 결승 — 세계에서 가장 오래된 축구 대회",
+    "one_liner": "1872년 3월 16일, 런던 켄닝턴 오벌에서 제1회 FA컵 결승이 열려 세계에서 가장 오래된 축구 토너먼트가 시작됐다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.4839,
+      "lng": -0.115
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 8.1,
+      "temp_min_c": 4.8,
+      "temp_max_c": 11.4,
+      "precip_mm": 1.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 13.1,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 13.1km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1872_TMIN_2m.nc?var=tmin&latitude=51.4839&longitude=0.0000&time_start=1872-03-16T00:00:00Z&time_end=1872-03-16T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1872년 3월 16일, 런던 남부의 켄닝턴 오벌 경기장에서 제1회 FA컵 결승전이 열렸다. 원더러스와 로열 엔지니어스가 맞붙은 이 경기는 15개 팀이 참가한 첫 대회의 마지막 경기로, 원더러스가 1-0으로 이겼다. FA컵은 이후 잉글랜드 축구의 대표 컵 대회이자 세계에서 가장 오래된 축구 대회로 자리 잡았다.",
+      "weather_context": "1872년 3월 16일, 영국 런던에는 비가 내렸다. 강수량은 1.5mm였다. 최저 4.8°C에서 최고 11.4°C까지 오르내렸고, 하루 평균 기온은 8.1°C였다.",
+      "significance": "현대 축구 토너먼트의 원형이 된 첫 결승전으로, 오늘날 클럽 축구의 뿌리로 평가받는다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1872 FA Cup final (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1872_FA_Cup_final"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "first",
+      "fa",
+      "cup",
+      "final",
+      "1872"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1872년 3월 16일, 영국 런던은 비가 내렸다. 런던 켄닝턴 오벌에서 제1회 FA컵 결승이 열렸다."
   }
 ]

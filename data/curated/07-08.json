@@ -138,5 +138,134 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1497년 7월 8일, 인도로 가는 첫 바닷길이 열렸다."
+  },
+  {
+    "id": "world-wall-street-journal-1889",
+    "slug": "wall-street-journal-1889",
+    "mmdd": "07-08",
+    "year": 1889,
+    "solar_year": 1889,
+    "display_date": "1889년 7월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《월스트리트 저널》 창간",
+    "one_liner": "1889년 7월 8일, 미국 《월스트리트 저널》의 제1호가 뉴욕에서 발행됐다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 23.9,
+      "temp_min_c": 17.2,
+      "temp_max_c": 30.7,
+      "precip_mm": 0.8,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1889_TMIN_2m.nc?var=tmin&latitude=40.7128&longitude=285.9940&time_start=1889-07-08T00:00:00Z&time_end=1889-07-08T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1889년 7월 8일, 다우존스앤드컴퍼니가 뉴욕에서 《월스트리트 저널》을 창간했다. 기업과 금융 시장의 소식을 다루는 이 신문은 뒤에 미국 최대 경제 전문지로 성장했고, 다우존스 산업평균지수와 함께 금융 보도의 기준이 됐다. 오늘날에는 인쇄판과 디지털 구독을 아우르는 세계적 경제 매체로 자리 잡았다.",
+      "weather_context": "1889년 7월 8일 미국 뉴욕의 기온은 최저 17.2°C에서 최고 30.7°C 사이, 하루 평균 23.9°C의 날씨였다. 강수량 0.8mm가 더해졌다. 하늘 상태는 기록이 남아 있지 않다.",
+      "significance": "미국 경제 저널리즘의 중심이 된 신문의 창간으로, 금융 정보 대중화의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — The Wall Street Journal (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/The_Wall_Street_Journal"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "wall",
+      "street",
+      "journal",
+      "1889"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1889년 7월 8일, 미국 뉴욕의 기온은 최저 17.2°C에서 최고 30.7°C 사이였다. 미국 《월스트리트 저널》의 제1호가 뉴욕에서 발행됐다."
+  },
+  {
+    "id": "kr-kim-il-sung-death-1994",
+    "slug": "kim-il-sung-death-1994",
+    "mmdd": "07-08",
+    "year": 1994,
+    "solar_year": 1994,
+    "display_date": "1994년 7월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김일성 사망 — 46년 철권 통치의 끝",
+    "one_liner": "1994년 7월 8일, 북한을 46년간 이끈 김일성이 82세로 숨으며 김정일 시대가 열렸다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평양",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.0392,
+      "lng": 125.7625
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 29.6,
+      "temp_min_c": 23.8,
+      "temp_max_c": 30.2,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 14.8,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1994-07-08&end_date=1994-07-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1994년 7월 8일, 조선민주주의인민공화국의 창건자이자 국가주석인 김일성이 평양에서 심장마비로 숨었다. 1948년 정권 수립 뒤 46년 동안 철권 통치를 이어 온 그의 사망은 예고 없이 발표됐다. 아들 김정일이 뒤를 이어 정치를 장악했고, 남북 정상회담을 앞둔 한반도 정세에도 큰 변화가 일었다.",
+      "weather_context": "1994년 7월 8일 조선민주주의인민공화국 평양은 하루 종일 이슬비가 내렸다. 강수량은 0.1mm를 기록했으며, 최대 풍속은 14.8km/h였다. 기온은 낮 12시에서 오후 3시 사이 평균 29.6°C를 기록했고, 최저 23.8°C와 최고 30.2°C 사이를 오갔다. 한낮에는 다소 더웠다.",
+      "significance": "북한 현대사의 한 시대가 막을 내리고 3대 세습의 출발점이 된 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kim Il Sung (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Kim_Il_Sung"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "kim",
+      "il",
+      "sung",
+      "death",
+      "1994"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1994년 7월 8일, 조선민주주의인민공화국 평양은 이슬비가 내리는 날이었다. 북한을 46년간 이끈 김일성이 82세로 숨으며 김정일 시대가 열렸다."
   }
 ]

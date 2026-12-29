@@ -130,5 +130,131 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1946년 3월 5일의 하늘은 잔뜩 흐렸다. 이날 윈스턴 처칠이 미국 미주리주 풀턴의 웨스트민스터 칼리지에서 '철의 장막' 연설을 했다."
+  },
+  {
+    "id": "world-stalin-death-1953",
+    "slug": "stalin-death-1953",
+    "mmdd": "03-05",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 3월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "스탈린 사망 — 냉전의 한 시대가 닫히다",
+    "one_liner": "1953년 3월 5일, 소련을 30년 가까이 이끈 이오시프 스탈린이 74세로 숨졌다.",
+    "location": {
+      "name": "러시아 모스크바",
+      "country": "러시아",
+      "lat": 55.7558,
+      "lng": 37.6173
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 71,
+      "temp_c": -6.4,
+      "temp_min_c": -10.0,
+      "temp_max_c": -5.8,
+      "precip_mm": 0.05,
+      "wind_kmh_max": 29.9,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.7558&longitude=37.6173&start_date=1953-03-05&end_date=1953-03-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 3월 5일, 이오시프 스탈린이 모스크바 근교의 쿤체보 별장에서 뇌출혈로 숨졌다. 1920년대부터 소련 공산당을 장악한 그는 대숙청과 강제 수용소, 전시 지도로 30년 가까이 철권 통치를 이어 왔다. 사후 흐루쇼프의 비밀 연설과 탈스탈린화가 시작되며 냉전의 지형도 바뀌었다.",
+      "weather_context": "1953년 3월 5일, 러시아 모스크바의 하늘은 눈이 흩날리고 있었다. 기온은 낮 12~15시 평균 -6.4°C였고, 최저 -10.0°C에서 최고 -5.8°C까지 오르내렸다. 강수량은 0.05mm에 달했고, 바람은 최대 29.9km/h로 불었다. 하루 종일 영하권의 추위가 이어졌다.",
+      "significance": "20세기 냉전 질서를 좌우한 독재자의 죽음으로, 소련의 탈스탈린화와 동유럽 정세 변화가 시작됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Joseph Stalin (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "stalin",
+      "death",
+      "1953"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1953년 3월 5일, 러시아 모스크바는 눈이 내렸다. 소련을 30년 가까이 이끈 이오시프 스탈린이 74세로 숨졌다."
+  },
+  {
+    "id": "world-zx81-launch-1981",
+    "slug": "zx81-launch-1981",
+    "mmdd": "03-05",
+    "year": 1981,
+    "solar_year": 1981,
+    "display_date": "1981년 3월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "싱클레어 ZX81 출시 — 보급형 가정용 컴퓨터",
+    "one_liner": "1981년 3월 5일, 영국 싱클레어 리서치가 값싼 가정용 컴퓨터 ZX81을 출시했다.",
+    "location": {
+      "name": "영국 케임브리지",
+      "country": "영국",
+      "lat": 52.2053,
+      "lng": 0.1218
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 5.5,
+      "temp_min_c": -0.0,
+      "temp_max_c": 6.9,
+      "precip_mm": 0.2,
+      "wind_kmh_max": 17.9,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.2053&longitude=0.1218&start_date=1981-03-05&end_date=1981-03-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1981년 3월 5일, 클라이브 싱클레어의 회사가 ZX81을 49.95파운드에 내놓았다. 키보드가 없는 작은 본체에 1KB 메모리를 싣고 TV에 연결해 쓰는 이 컴퓨터는 150만 대 넘게 팔렸다. 값싸고 단순한 설계로 영국 가정에 컴퓨터를 보급하며 1980년대 가정용 컴퓨터 붐을 이끌었다.",
+      "weather_context": "1981년 3월 5일, 영국 케임브리지에는 가느다란 이슬비가 내렸다. 기온은 최저 0.0°C에서 최고 6.9°C까지 오르는 가운데 낮 12~15시 평균 5.5°C를 보였다. 강수량은 0.2mm였고, 최대 풍속은 17.9km/h였다.",
+      "significance": "낮은 가격으로 가정용 컴퓨터를 대중화해 정보 기술의 대중 보급을 앞당긴 제품이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — ZX81 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/ZX81"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "zx81",
+      "launch",
+      "1981"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1981년 3월 5일, 영국 케임브리지는 이슬비가 내렸다. 영국 싱클레어 리서치가 값싼 가정용 컴퓨터 ZX81을 출시했다."
   }
 ]

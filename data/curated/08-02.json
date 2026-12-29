@@ -130,5 +130,133 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1990년 8월 2일 늦여름 날의 하늘은 맑게 트였다. 1990년 8월 2일, 이라크군이 쿠웨이트를 침공해 쿠웨이트시티를 장악했다."
+  },
+  {
+    "id": "world-san-francisco-cable-car-1873",
+    "slug": "san-francisco-cable-car-1873",
+    "mmdd": "08-02",
+    "year": 1873,
+    "solar_year": 1873,
+    "display_date": "1873년 8월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "샌프란시스코 케이블카 첫 운행",
+    "one_liner": "1873년 8월 2일, 샌프란시스코에서 클레이스트리트 힐 철도의 케이블카가 첫 운행을 시작했다.",
+    "location": {
+      "name": "미국 샌프란시스코",
+      "country": "미국",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 20.6,
+      "temp_min_c": 15.1,
+      "temp_max_c": 26.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1873_TMIN_2m.nc?var=tmin&latitude=37.7749&longitude=237.5806&time_start=1873-08-02T00:00:00Z&time_end=1873-08-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1873년 8월 2일, 앤드루 홀리디가 만든 클레이스트리트 힐 철도의 케이블카가 샌프란시스코에서 처음 운행됐다. 말이 오르기 힘든 가파른 언덕을 케이블로 끌어올리는 방식은 도시 교통의 새 모델이 됐다. 오늘날 샌프란시스코 케이블카는 세계에서 마지막으로 남은 수동 운전 케이블카 체계로 도시의 상징이 됐다.",
+      "weather_context": "1873년 8월 2일, 미국 샌프란시스코의 기온은 최저 15.1°C에서 최고 26.2°C 사이였고, 하루 평균 기온은 20.6°C였다. 강수량은 0.0mm로 비나 눈은 내리지 않았다. 다만 하늘 상태까지는 기록으로 확인되지 않는다.",
+      "significance": "급경사 도시 교통의 해법을 제시한 발명으로, 샌프란시스코를 대표하는 문화 유산이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — San Francisco cable car system (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_cable_car_system"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "san",
+      "francisco",
+      "cable",
+      "car",
+      "1873"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1873년 8월 2일, 미국 샌프란시스코는 최저 15.1°C에서 최고 26.2°C까지 오르내린 날이었다. 샌프란시스코에서 클레이스트리트 힐 철도의 케이블카가 첫 운행을 시작했다."
+  },
+  {
+    "id": "world-positron-discovery-1932",
+    "slug": "positron-discovery-1932",
+    "mmdd": "08-02",
+    "year": 1932,
+    "solar_year": 1932,
+    "display_date": "1932년 8월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "양전자 발견 — 반물질의 첫 확인",
+    "one_liner": "1932년 8월 2일, 칼 데이비드 앤더슨이 우주선 관측에서 양전자를 발견해 반물질의 존재를 처음 확인했다.",
+    "location": {
+      "name": "미국 패서디나",
+      "country": "미국",
+      "lat": 34.1478,
+      "lng": -118.1445
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 24.1,
+      "temp_min_c": 14.9,
+      "temp_max_c": 33.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 12.7,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 12.7km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1932_TMIN_2m.nc?var=tmin&latitude=34.1478&longitude=241.8555&time_start=1932-08-02T00:00:00Z&time_end=1932-08-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1932년 8월 2일, 캘리포니아 공과대학의 물리학자 칼 데이비드 앤더슨이 우주선 사진에서 전자와 질량은 같고 전하는 반대인 입자를 찾아냈다. 그는 이를 양전자라 부르며 반물질의 존재를 처음으로 확인했다. 이 발견은 입자 물리학과 현대 의학의 양전자 방출 단층 촬영(PET)으로 이어졌다.",
+      "weather_context": "1932년 8월 2일 미국 패서디나의 기온은 최저 14.9°C에서 최고 33.4°C까지 오르내렸고, 하루 평균은 24.1°C였다. 비나 눈은 내리지 않아 강수량은 0.0mm였다. 다만 하늘 상태까지는 기록으로 확인되지 않는다.",
+      "significance": "반물질이 실재한다는 것을 처음 보여 준 발견으로, 현대 물리학의 기본 틀을 넓혔다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Positron (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Positron"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "positron",
+      "discovery",
+      "1932"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1932년 8월 2일, 미국 패서디나는 최저 14.9°C에서 최고 33.4°C까지 오르내린 날이었다. 칼 데이비드 앤더슨이 우주선 관측에서 양전자를 발견해 반물질의 존재를 처음 확인했다."
   }
 ]

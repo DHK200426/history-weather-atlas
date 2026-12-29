@@ -150,5 +150,133 @@
     "time_of_day": "dawn",
     "local_time_label": "새벽 5시",
     "whyThisDaySky": "1967년 9월 3일 새벽, 구름 조금 낀 스웨덴의 도로 위에서 모든 차가 오른쪽 차선으로 옮겨 탔다."
+  },
+  {
+    "id": "world-qatar-independence-1971",
+    "slug": "qatar-independence-1971",
+    "mmdd": "09-03",
+    "year": 1971,
+    "solar_year": 1971,
+    "display_date": "1971년 9월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카타르 독립",
+    "one_liner": "1971년 9월 3일, 영국 보호령에서 벗어나 카타르가 독립 국가로 출범했다.",
+    "location": {
+      "name": "카타르 도하",
+      "country": "카타르",
+      "lat": 25.2854,
+      "lng": 51.531
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 38.2,
+      "temp_min_c": 26.8,
+      "temp_max_c": 38.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.6,
+      "station_distance_km": 4.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.2854&longitude=51.5310&start_date=1971-09-03&end_date=1971-09-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1971년 9월 3일, 카타르가 영국의 보호령 지위를 끝내고 독립국이 됐다. 1968년 영국이 수에즈 동쪽에서 철수하겠다고 밝힌 뒤 주변 아랍에미리트와의 연합 논의가 결렬되자 카타르는 단독 독립을 택했다. 도하를 수도로 한 카타르는 뒤에 천연가스 수출로 빠르게 성장했다.",
+      "weather_context": "1971년 9월 3일 카타르 도하는 맑게 갠 날이었다. 한낮 기온을 대표하는 12~15시 평균은 38.2°C였고, 하루 기온은 최저 26.8°C에서 최고 38.7°C 사이였다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 14.6km/h였다.",
+      "significance": "걸프 지역의 영국 보호령 체제가 끝나고 카타르가 주권 국가로 출발한 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Qatar (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Qatar"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "qatar",
+      "independence",
+      "1971"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1971년 9월 3일, 카타르 도하는 쾌청한 하늘이 펼쳐졌다. 영국 보호령에서 벗어나 카타르가 독립 국가로 출범했다."
+  },
+  {
+    "id": "kr-north-korea-nuclear-test-2017",
+    "slug": "north-korea-nuclear-test-2017",
+    "mmdd": "09-03",
+    "year": 2017,
+    "solar_year": 2017,
+    "display_date": "2017년 9월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "북한 6차 핵실험",
+    "one_liner": "2017년 9월 3일, 북한이 함경북도 풍계리에서 6차 핵실험을 실시해 당시 최대 규모로 기록됐다.",
+    "location": {
+      "name": "조선민주주의인민공화국 풍계리",
+      "country": "조선민주주의인민공화국",
+      "lat": 41.28,
+      "lng": 129.09
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 53,
+      "temp_c": 15.2,
+      "temp_min_c": 6.9,
+      "temp_max_c": 16.3,
+      "precip_mm": 0.33,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.2800&longitude=129.0900&start_date=2017-09-03&end_date=2017-09-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2017년 9월 3일, 북한이 함경북도 길주군 풍계리 핵시험장에서 6차 핵실험을 실시했다. 지진 규모 6.3의 인공 지진이 관측됐고, 북한은 수소폭탄 시험이라고 주장했다. 이 실험은 북한 핵 개발 사상 가장 큰 규모로 평가됐으며, 유엔 안전보장이사회의 추가 제재와 한반도 긴장 고조로 이어졌다.",
+      "weather_context": "2017년 9월 3일 조선민주주의인민공화국 풍계리는 하루 종일 이슬비가 내렸다. 한낮 기온을 대표하는 12~15시 평균은 15.2°C였고, 하루 기온은 최저 6.9°C에서 최고 16.3°C 사이였다. 강수량은 0.33mm에 달했고, 바람은 최대 7.9km/h로 불었다.",
+      "significance": "북한 핵 능력의 정점을 보여 준 실험으로, 한반도와 국제 비확산 체제에 대한 논의를 격화시켰다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 2017 North Korean nuclear test (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/2017_North_Korean_nuclear_test"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "north",
+      "korea",
+      "nuclear",
+      "test",
+      "2017"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2017년 9월 3일, 조선민주주의인민공화국 풍계리는 가느다란 이슬비가 떨어졌다. 북한이 함경북도 풍계리에서 6차 핵실험을 실시해 당시 최대 규모로 기록됐다."
   }
 ]

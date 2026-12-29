@@ -140,5 +140,131 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1930년 7월 13일의 하늘은 비가 내리고 있었다. 이날 우루과이 몬테비데오의 에스타디오 센테나리오에서 제1회 FIFA 월드컵이 개막했다."
+  },
+  {
+    "id": "world-dartmouth-workshop-1956",
+    "slug": "dartmouth-workshop-1956",
+    "mmdd": "07-13",
+    "year": 1956,
+    "solar_year": 1956,
+    "display_date": "1956년 7월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "다트머스 회의 — 인공지능(AI)의 탄생",
+    "one_liner": "1956년 7월 13일, 미국 다트머스 대학에서 '인공지능'이라는 이름의 여름 연구회가 시작됐다.",
+    "location": {
+      "name": "미국 해노버",
+      "country": "미국",
+      "lat": 43.7022,
+      "lng": -72.2896
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 23.7,
+      "temp_min_c": 15.1,
+      "temp_max_c": 24.5,
+      "precip_mm": 0.1,
+      "wind_kmh_max": 19.9,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.7022&longitude=-72.2896&start_date=1956-07-13&end_date=1956-07-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1956년 7월 13일, 존 매카시, 마빈 민스키, 클로드 섀넌, 너새니얼 로체스터가 소집한 다트머스 여름 연구 프로젝트가 개막했다. 매카시가 제안서 제목에 '인공지능'이라는 말을 처음 쓴 이 회의에는 인공지능을 주제로 한 학자들이 모였다. 이 여름 모임은 인공지능이 하나의 학문 분야로 출발하는 자리로 꼽힌다.",
+      "weather_context": "1956년 7월 13일, 미국 해노버의 하늘은 이슬비가 부슬거리고 있었다. 기온은 낮 12시에서 오후 3시 사이 평균 23.7°C를 기록했고, 최저 15.1°C와 최고 24.5°C 사이를 오갔다. 강수량은 0.1mm에 달했고, 바람은 최대 19.9km/h로 불었다.",
+      "significance": "인공지능이라는 이름과 학문 분야가 출발한 회의로, 오늘날 AI 연구의 기원으로 평가받는다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Dartmouth workshop (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "dartmouth",
+      "workshop",
+      "1956"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1956년 7월 13일, 미국 해노버는 가느다란 이슬비가 떨어졌다. 미국 다트머스 대학에서 '인공지능'이라는 이름의 여름 연구회가 시작됐다."
+  },
+  {
+    "id": "world-opera-bastille-1989",
+    "slug": "opera-bastille-1989",
+    "mmdd": "07-13",
+    "year": 1989,
+    "solar_year": 1989,
+    "display_date": "1989년 7월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "오페라 바스티유 개관 — 바스티유 광장의 새 오페라극장",
+    "one_liner": "1989년 7월 13일, 파리 바스티유 광장 옆에 새 오페라극장 오페라 바스티유가 개관했다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8532,
+      "lng": 2.3692
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 22.5,
+      "temp_min_c": 13.3,
+      "temp_max_c": 24.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.7,
+      "station_distance_km": 6.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8532&longitude=2.3692&start_date=1989-07-13&end_date=1989-07-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1989년 7월 13일, 프랑수아 미테랑 대통령의 대규모 문화 사업의 하나로 지어진 오페라 바스티유가 개관했다. 우루과이 출신 건축가 카를루스 오트의 설계로 2,700석이 넘는 좌석을 갖춘 현대식 극장이 됐다. 이 극장은 파리 국립오페라의 주 공연장으로 자리 잡으며 가르니에 궁과 함께 파리 오페라의 양대 축이 됐다.",
+      "weather_context": "1989년 7월 13일, 프랑스 파리는 구름이 조금 낀 하늘이었다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 16.7km/h로 불었다. 낮 12시에서 오후 3시까지의 평균은 22.5°C였다. 하루 최저 13.3°C, 최고 24.4°C를 기록했다.",
+      "significance": "바스티유 광장에 새 오페라극장이 세워지며 파리 국립오페라의 현대적 주 무대가 생겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Opéra Bastille (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Op%C3%A9ra_Bastille"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "opera",
+      "bastille",
+      "1989"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1989년 7월 13일, 프랑스 파리는 옅은 구름이 하늘에 걸렸다. 파리 바스티유 광장 옆에 새 오페라극장 오페라 바스티유가 개관했다."
   }
 ]

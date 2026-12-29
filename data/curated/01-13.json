@@ -152,5 +152,134 @@
       "verified": false
     },
     "whyThisDaySky": "1939년 1월 13일, 가뭄과 폭염에 지친 빅토리아주에 강한 북풍이 불었다. 마른 숲이 불타 오르며 하늘이 검게 변했다."
+  },
+  {
+    "id": "world-jaccuse-publication-1898",
+    "slug": "jaccuse-publication-1898",
+    "mmdd": "01-13",
+    "year": 1898,
+    "solar_year": 1898,
+    "display_date": "1898년 1월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에밀 졸라 《나는 고발한다》 발표 — 드레퓌스 사건",
+    "one_liner": "1898년 1월 13일, 에밀 졸라가 《오로르》지 1면에 공개서한 《나는 고발한다》를 실어 드레퓌스 사건을 폭로했다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 3.9,
+      "temp_min_c": 1.0,
+      "temp_max_c": 6.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 20.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 20.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1898_TMIN_2m.nc?var=tmin&latitude=48.8566&longitude=2.3522&time_start=1898-01-13T00:00:00Z&time_end=1898-01-13T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1898년 1월 13일, 프랑스 작가 에밀 졸라가 신문 《오로르》 1면에 대통령 펠릭스 포르에게 보내는 공개서한 《나는 고발한다》를 발표했다. 그는 유대계 장교 알프레드 드레퓌스가 간첩 혐의로 유죄를 선고받고 악마의 섬에 유배된 사건에서 군 당국이 증거를 조작했다고 고발했다. 파리 시민들은 이 서한을 두고 크게 나뉘었고, 1906년 드레퓌스는 간신히 명예를 회복했다.",
+      "weather_context": "1898년 1월 13일, 프랑스 파리의 기온은 최저 1.0°C에서 최고 6.7°C 사이였고, 하루 평균 기온은 3.9°C였다. 강수량 0.0mm로 건조한 날이었다. 다만 하늘 상태는 기록으로 전하지 않는다.",
+      "significance": "지식인이 신문 지면으로 권력의 부당함을 고발한 대표 사례로, 드레퓌스 사건을 프랑스 사회 전체의 쟁점으로 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — J'Accuse...! (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/J%27Accuse...!"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "jaccuse",
+      "publication",
+      "1898"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1898년 1월 13일, 프랑스 파리의 기온은 최저 1.0°C에서 최고 6.7°C 사이였다. 프랑스 작가 에밀 졸라가 《오로르》 1면에 공개서한 《나는 고발한다》를 실어 드레퓌스 사건을 폭로했다."
+  },
+  {
+    "id": "world-costa-concordia-capsize-2012",
+    "slug": "costa-concordia-capsize-2012",
+    "mmdd": "01-13",
+    "year": 2012,
+    "solar_year": 2012,
+    "display_date": "2012년 1월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "코스타 콘코르디아호 좌초 — 토스카나 앞바다",
+    "one_liner": "2012년 1월 13일 밤, 유람선 코스타 콘코르디아호가 토스카나 질리오섬 앞바다에서 암초에 부딪혀 침몰하며 32명이 숨졌다.",
+    "location": {
+      "name": "이탈리아 질리오섬",
+      "country": "이탈리아",
+      "lat": 42.3667,
+      "lng": 10.918
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 12.7,
+      "temp_min_c": 11.8,
+      "temp_max_c": 12.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.7,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 21시(분 45) 기준(격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3667&longitude=10.9180&start_date=2012-01-13&end_date=2012-01-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2012년 1월 13일 밤 9시 45분 무렵, 11만 톤급 유람선 코스타 콘코르디아호가 질리오섬 연안에서 암초에 부딪혔다. 배는 선체에 큰 구멍이 나 기울며 좌초했고, 승객과 승무원 4,000여 명이 빠져나가는 가운데 32명이 숨졌다. 선장의 퇴선과 항로 이탈이 드러나면서 대형 유람선 안전 규정이 다시 쓰였다.",
+      "weather_context": "2012년 1월 13일, 이탈리아 질리오섬은 구름이 드문드문 낀 하늘이었다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 15.7km/h로 불었다. 사건 무렵 기온은 12.7°C(21시 45분 무렵)로, 이날 최저 11.8°C에서 최고 12.8°C까지 오갔다.",
+      "significance": "대형 크루즈선의 안전 관리와 비상 대피 절차를 다시 점검하게 한 대형 해난 사고다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Costa Concordia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Costa_Concordia"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "costa",
+      "concordia",
+      "capsize",
+      "2012"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-29",
+    "time_of_day": "night",
+    "local_time_label": "밤 9시 45분",
+    "whyThisDaySky": "2012년 1월 13일, 이탈리아 질리오섬은 구름이 조금 낀 하늘이었다. 유람선 코스타 콘코르디아호가 질리오섬 앞바다에서 암초에 부딪혀 침몰하며 32명이 숨졌다."
   }
 ]

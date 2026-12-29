@@ -142,5 +142,132 @@
     "whyThisDaySky": "1999년 6월 2일, 성남은 구름이 두껍게 끼어 흐렸다. 네이버가 검색 포털 서비스를 시작했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-italian-republic-referendum-1946",
+    "slug": "italian-republic-referendum-1946",
+    "mmdd": "06-02",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 6월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이탈리아 국민투표 — 왕정에서 공화국으로",
+    "one_liner": "1946년 6월 2일, 이탈리아 국민투표에서 공화국이 승리해 사보이아 왕가가 축출됐다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "이탈리아",
+      "lat": 41.9028,
+      "lng": 12.4964
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 25.2,
+      "temp_min_c": 13.2,
+      "temp_max_c": 25.6,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 18.0,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.9028&longitude=12.4964&start_date=1946-06-02&end_date=1946-06-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 6월 2일, 이탈리아에서 왕정 유지와 공화국 수립을 묻는 국민투표가 실시됐다. 투표 결과 공화국 쪽이 승리하면서 사보이아 왕가의 움베르토 2세가 퇴위했고, 이탈리아는 공화국이 됐다. 같은 날 치러진 총선에서는 여성 유권자들이 처음으로 투표권을 행사했다.",
+      "weather_context": "1946년 6월 2일 하루, 이탈리아 로마는 맑게 갠 날이었다. 한낮(12~15시) 평균 기온은 25.2°C, 이날 최저 13.2°C에서 최고 25.6°C까지 오갔다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 18.0km/h로 불었다.",
+      "significance": "파시즘과 전쟁을 거친 이탈리아가 왕정을 끝내고 공화국으로 출발한 날로, 이탈리아 현대사의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — 1946 Italian institutional referendum (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1946_Italian_institutional_referendum"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "italian",
+      "republic",
+      "referendum",
+      "1946"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1946년 6월 2일, 이탈리아 로마는 구름 없이 맑았다. 이탈리아 국민투표에서 공화국이 승리해 사보이아 왕가가 축출됐다."
+  },
+  {
+    "id": "world-battle-of-santiago-1962",
+    "slug": "battle-of-santiago-1962",
+    "mmdd": "06-02",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 6월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "칠레-이탈리아 '산티아고의 전투' — 월드컵 최악의 난투",
+    "one_liner": "1962년 6월 2일, 칠레와 이탈리아의 월드컵 경기가 주먹다짐으로 얼룩지며 '산티아고의 전투'로 불렸다.",
+    "location": {
+      "name": "칠레 랑카과",
+      "country": "칠레",
+      "lat": -34.1708,
+      "lng": -70.7444
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 13.4,
+      "temp_min_c": -2.4,
+      "temp_max_c": 14.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.7,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-34.1708&longitude=-70.7444&start_date=1962-06-02&end_date=1962-06-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 6월 2일, 칠레 산티아고에서 열린 월드컵 조별리그 칠레와 이탈리아의 경기는 거친 반칙과 주먹다짐으로 얼룩졌다. 두 선수가 퇴장당했고 경찰이 네 차례나 경기장에 들어왔다. 심판을 맡았던 켄 애스턴은 이 경기를 계기로 훗날 옐로카드와 레드카드를 고안했다.",
+      "weather_context": "1962년 6월 2일, 칠레 랑카과의 하늘은 맑았다. 기온은 낮 12시에서 오후 3시 사이 평균 13.4°C를 기록했고, 최저 -2.4°C와 최고 14.8°C 사이를 오갔다. 강수량은 0.0mm였으며, 바람은 최대 9.7km/h로 불었다.",
+      "significance": "세계 축구 역사에서 가장 폭력적인 경기로 회자되며, 경기 규율과 카드 제도 등장의 배경이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Battle of Santiago (1962 FIFA World Cup) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Santiago_(1962_FIFA_World_Cup)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "battle",
+      "santiago",
+      "1962"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1962년 6월 2일, 칠레 랑카과는 쾌청한 하늘이 펼쳐졌다. 칠레와 이탈리아의 월드컵 경기가 주먹다짐으로 얼룩지며 '산티아고의 전투'로 불렸다."
   }
 ]

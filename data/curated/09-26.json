@@ -139,5 +139,132 @@
     "sensitive": false,
     "verified_date": "2026-12-25",
     "whyThisDaySky": "1580년 9월 26일, 세계를 한 바퀴 돈 골든 힌드호가 돌아왔다."
+  },
+  {
+    "id": "kr-macarthur-seoul-1950",
+    "slug": "macarthur-seoul-1950",
+    "mmdd": "09-26",
+    "year": 1950,
+    "solar_year": 1950,
+    "display_date": "1950년 9월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "맥아더, 서울 탈환 성명 발표",
+    "one_liner": "1950년 9월 26일, 맥아더 유엔군 총사령관이 서울 탈환을 발표했다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 21.0,
+      "temp_min_c": 14.8,
+      "temp_max_c": 21.4,
+      "precip_mm": 0.07,
+      "wind_kmh_max": 9.3,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1950-09-26&end_date=1950-09-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1950년 9월 26일, 더글러스 맥아더 유엔군 총사령관이 인천상륙작전에 이어 서울을 되찾았다고 발표했다. 9월 15일 인천상륙작전이 성공한 뒤 미 해병대와 국군이 서울로 진격해 시가전을 벌였고, 이틀 뒤 서울 수복이 완성됐다. 이 승리로 한국전쟁의 전선은 다시 38선 이북으로 올라갔다.",
+      "weather_context": "1950년 9월 26일 대한민국 서울은 흐린 날이었다. 오후 3시 무렵까지의 평균 기온은 21.0°C, 하루 중 최저는 14.8°C, 최고는 21.4°C였다. 강수량 0.07mm, 바람은 최대 9.3km/h를 기록했다.",
+      "significance": "인천상륙작전과 함께 한국전쟁의 전세를 뒤집은 서울 수복의 상징적 순간이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Korean War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Korean_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "macarthur",
+      "seoul",
+      "1950"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1950년 9월 26일, 대한민국 서울은 짙게 흐렸다. 맥아더 유엔군 총사령관이 서울 탈환을 발표했다."
+  },
+  {
+    "id": "world-kennedy-nixon-debate-1960",
+    "slug": "kennedy-nixon-debate-1960",
+    "mmdd": "09-26",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 9월 26일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "케네디-닉슨, 첫 대통령 TV 토론",
+    "one_liner": "1960년 9월 26일, 시카고에서 케네디와 닉슨의 미국 대선 첫 TV 토론이 열렸다.",
+    "location": {
+      "name": "미국 시카고",
+      "country": "미국",
+      "lat": 41.8781,
+      "lng": -87.6298
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 19.9,
+      "temp_min_c": 16.5,
+      "temp_max_c": 20.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 2.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.8781&longitude=-87.6298&start_date=1960-09-26&end_date=1960-09-26&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 9월 26일, 시카고 CBS 방송국에서 민주당 존 F. 케네디와 공화당 리처드 닉슨의 미국 대통령 선거 첫 TV 토론이 생중계됐다. 라디오로 들은 사람은 닉슨이 나았다고 평가한 반면, TV로 본 사람은 젊고 침착한 케네디에게 호감을 보였다. 네 차례의 토론은 이미지가 선거를 좌우하는 정치 시대를 열었다.",
+      "weather_context": "1960년 9월 26일 미국 시카고의 하늘은 구름이 조금 낀 상태였다. 하루 기온은 최저 16.5°C에서 최고 20.1°C까지 올랐고, 낮 12~15시 평균은 19.9°C였다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 13.0km/h였다.",
+      "significance": "미국 대선 사상 첫 TV 토론으로, 방송 이미지가 대중 정치를 바꾸기 시작한 대표적 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Kennedy–Nixon debates (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1960_United_States_presidential_debates"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "kennedy",
+      "nixon",
+      "debate",
+      "1960"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1960년 9월 26일, 미국 시카고는 구름이 조금 낀 하늘이었다. 시카고에서 케네디와 닉슨의 미국 대선 첫 TV 토론이 열렸다."
   }
 ]

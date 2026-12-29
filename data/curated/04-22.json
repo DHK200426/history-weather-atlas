@@ -150,5 +150,132 @@
       "verified": true
     },
     "whyThisDaySky": "1969년 4월 22일, 잉글랜드 팰머스에는 이슬비가 내렸다. 313일 동안 파도를 견딘 작은 배가 팰머스로 돌아왔다."
+  },
+  {
+    "id": "world-cabral-brazil-1500",
+    "slug": "cabral-brazil-1500",
+    "mmdd": "04-22",
+    "year": 1500,
+    "solar_year": 1500,
+    "display_date": "1500년 4월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "페드루 알바르스 카브랄, 브라질 상륙",
+    "one_liner": "1500년 4월 22일, 포르투갈 탐험가 페드루 알바르스 카브랄이 브라질 해안에 상륙했다.",
+    "location": {
+      "name": "브라질 포르투세구루",
+      "country": "브라질",
+      "lat": -16.4497,
+      "lng": -39.0642
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "His fleet of 13 ships sailed far into the western Atlantic Ocean, perhaps intentionally, and made landfall (April 1500) on what he initially assumed to be a large island.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Pedro Álvares Cabral)",
+      "source_url": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral"
+    },
+    "editorial": {
+      "summary": "1500년 4월 22일, 페드루 알바르스 카브랄이 이끄는 포르투갈 함대가 대서양을 크게 돌아 항해하다 남아메리카 동해안에 닿았다. 카브랄은 처음에 큰 섬으로 여겼던 이 땅을 토르데시야스 조약에 따라 포르투갈 왕실의 영토로 선언했다. 이 상륙으로 유럽인의 브라질 발견과 식민화가 시작됐다.",
+      "weather_context": "1500년 4월 22일, 브라질 해안의 그날 날씨를 적은 기록은 남아 있지 않다. 함대의 항해 기록에도 기온이나 강수량 수치는 확인되지 않는다.",
+      "significance": "브라질이 포르투갈의 식민지가 되는 출발점으로, 남아메리카 동부의 역사가 열린 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pedro Álvares Cabral (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "cabral",
+      "brazil",
+      "1500"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1500년 4월 22일, 브라질 포르투세구루의 그날 날씨는 기록으로 남아 있지 않다. 포르투갈 탐험가 페드루 알바르스 카브랄이 브라질 해안에 상륙했다."
+  },
+  {
+    "id": "world-optical-fiber-call-1977",
+    "slug": "optical-fiber-call-1977",
+    "mmdd": "04-22",
+    "year": 1977,
+    "solar_year": 1977,
+    "display_date": "1977년 4월 22일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "광섬유로 첫 실시간 전화 통화 — 광통신 시대 개막",
+    "one_liner": "1977년 4월 22일, 미국 GTE가 광섬유로 실시간 전화 통화를 주고받는 데 성공해 광통신 시대가 열렸다.",
+    "location": {
+      "name": "미국 롱비치",
+      "country": "미국",
+      "lat": 33.7701,
+      "lng": -118.1937
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.4,
+      "temp_min_c": 12.2,
+      "temp_max_c": 24.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 16.0,
+      "station_distance_km": 1.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.7701&longitude=-118.1937&start_date=1977-04-22&end_date=1977-04-22&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1977년 4월 22일, 미국 GTE사가 캘리포니아 롱비치에서 광섬유 케이블로 음성을 실시간 전송하는 전화 통화를 시연했다. 전화선이 구리선 대신 빛으로 신호를 보내는 첫 실용 단계였다. 이후 광섬유는 국제 전화와 인터넷을 떠받치는 핵심 기반이 됐다.",
+      "weather_context": "1977년 4월 22일, 미국 롱비치는 짙게 흐린 하늘을 드러냈다. 이날 낮 12~15시 평균은 24.4°C로, 최저 12.2°C에서 최고 24.8°C 사이의 기온 분포를 보였다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 16.0km/h로 불었다.",
+      "significance": "빛으로 음성을 보내는 광통신의 상용화 가능성을 처음 증명한 사건으로, 인터넷 시대의 대역폭 기반을 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Optical fiber (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "optical",
+      "fiber",
+      "call",
+      "1977"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1977년 4월 22일, 미국 롱비치는 흐렸다. 미국 GTE가 광섬유로 실시간 전화 통화를 주고받는 데 성공해 광통신 시대가 열렸다."
   }
 ]

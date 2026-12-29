@@ -142,5 +142,132 @@
     "whyThisDaySky": "1970년 6월 21일, 멕시코 멕시코시티 아즈테카 스타디움에는 비가 이어졌다. 하루 기온은 최저 13.0°C에서 최고 18.4°C 사이였다. 브라질이 이탈리아를 4-1로 꺾고 3번째 월드컵을 들어 올렸다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-evita-premiere-1978",
+    "slug": "evita-premiere-1978",
+    "mmdd": "06-21",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 6월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "뮤지컬 《에비타》 초연",
+    "one_liner": "1978년 6월 21일, 앤드루 로이드 웨버와 팀 라이스의 뮤지컬 《에비타》가 런던 웨스트엔드에서 초연됐다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5139,
+      "lng": -0.13
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.0,
+      "temp_min_c": 10.8,
+      "temp_max_c": 16.8,
+      "precip_mm": 0.15,
+      "wind_kmh_max": 29.4,
+      "station_distance_km": 3.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5139&longitude=-0.1300&start_date=1978-06-21&end_date=1978-06-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 6월 21일, 뮤지컬 《에비타》가 런던 웨스트엔드의 프린스 에드워드 극장에서 초연됐다. 아르헨티나의 대통령 부인 에바 페론의 생애와 정치적 부상을 그린 작품으로, 1976년 나온 콘셉트 앨범의 인기를 무대로 이어 갔다. 이 뮤지컬은 로런스 올리비에 최우수 뮤지컬상을 받았고, 1979년 브로드웨이에서도 공연됐다.",
+      "weather_context": "1978년 6월 21일 영국 런던은 하루 종일 옅은 이슬비가 떨어졌다. 이날 기온은 최저 10.8°C에서 최고 16.8°C까지 오갔고, 낮 12~15시 평균은 16.0°C를 기록했다. 강수량은 0.15mm로 집계됐고, 최대 풍속은 29.4km/h였다.",
+      "significance": "록 오페라에서 출발한 뮤지컬의 성공으로, 20세기 후반 웨스트엔드와 브로드웨이의 대표 레퍼토리가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Evita (musical) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Evita_(musical)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "evita",
+      "premiere",
+      "1978"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1978년 6월 21일, 영국 런던은 이슬비가 내리는 날이었다. 뮤지컬 《에비타》가 런던 웨스트엔드에서 초연됐다."
+  },
+  {
+    "id": "world-greenland-self-rule-2009",
+    "slug": "greenland-self-rule-2009",
+    "mmdd": "06-21",
+    "year": 2009,
+    "solar_year": 2009,
+    "display_date": "2009년 6월 21일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "그린란드, 자치권 대폭 확대",
+    "one_liner": "2009년 6월 21일, 그린란드가 덴마크로부터 자기 결정권과 천연자원 권한을 넘겨받았다.",
+    "location": {
+      "name": "그린란드 누크",
+      "country": "그린란드",
+      "lat": 64.1814,
+      "lng": -51.6941
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 5.1,
+      "temp_min_c": 1.1,
+      "temp_max_c": 5.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.0,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=64.1814&longitude=-51.6941&start_date=2009-06-21&end_date=2009-06-21&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2009년 6월 21일, 그린란드에서 확대 자치법이 시행되며 덴마크로부터 외교와 자원 관리 등 더 많은 권한을 넘겨받았다. 그린란드어가 공용어가 됐고, 주민 투표로 채택된 이 법은 독립을 향한 자기 결정권을 명시했다. 그린란드의 자치 확대는 북극 자원과 기후 변화에 대한 관심이 커지는 시기와 맞물렸다.",
+      "weather_context": "2009년 6월 21일 그린란드 누크는 흐린 날이었다. 강수량은 0.0mm로 비가 오지 않았고, 바람은 최대 13.0km/h였다. 최저 1.1°C, 최고 5.9°C를 오간 가운데 낮 12~15시 평균 기온은 5.1°C였다.",
+      "significance": "북극 원주민 사회의 자기 결정권을 넓힌 사례로, 그린란드의 독립 가능성과 북극 정치를 둘러싼 논의를 키웠다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Greenland (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Greenland"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "greenland",
+      "self",
+      "rule",
+      "2009"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2009년 6월 21일, 그린란드 누크는 구름이 하늘을 덮어 흐렸다. 그린란드가 덴마크로부터 자기 결정권과 천연자원 권한을 넘겨받았다."
   }
 ]

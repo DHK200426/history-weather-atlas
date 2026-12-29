@@ -79,5 +79,132 @@
     },
     "whyThisDaySky": "1975년 5월 23일, 부산항은 구름이 많은 날이었다. 22일간 바다를 떠돌던 베트남 난민 215명을 태운 쌍용호가 부산항에 닿았다.",
     "time_of_day": "afternoon"
+  },
+  {
+    "id": "world-java-unveiled-1995",
+    "slug": "java-unveiled-1995",
+    "mmdd": "05-23",
+    "year": 1995,
+    "solar_year": 1995,
+    "display_date": "1995년 5월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "자바(Java) 언어 첫 공개",
+    "one_liner": "1995년 5월 23일, 썬 마이크로시스템즈가 자바 언어를 세상에 공개했다.",
+    "location": {
+      "name": "미국 샌타클라라",
+      "country": "미국",
+      "lat": 37.3541,
+      "lng": -121.9552
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 19.9,
+      "temp_min_c": 9.8,
+      "temp_max_c": 20.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.4,
+      "station_distance_km": 3.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.3541&longitude=-121.9552&start_date=1995-05-23&end_date=1995-05-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1995년 5월 23일, 썬 마이크로시스템즈가 캘리포니아 샌타클라라에서 자바 언어와 플랫폼을 처음 공개했다. '한 번 작성하면 어디서나 실행한다'는 원칙 아래, 자바는 기기의 운영체제와 상관없이 가상머신 위에서 돌아가는 언어를 내세웠다. 이 언어는 서버와 기업 소프트웨어, 안드로이드 앱 개발 등 인터넷 시대의 주요 기반이 됐다.",
+      "weather_context": "1995년 5월 23일 미국 샌타클라라의 하늘은 맑게 갰다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 10.4km/h였다. 이날 낮 12~15시 평균은 19.9°C로, 최저 9.8°C에서 최고 20.5°C 사이의 기온 분포를 보였다.",
+      "significance": "플랫폼에 얽매이지 않는 프로그래밍 언어의 등장으로, 네트워크 시대 소프트웨어 개발 방식을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Java (programming language) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Java_(programming_language)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "java",
+      "unveiled",
+      "1995"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1995년 5월 23일, 미국 샌타클라라는 구름 없이 맑았다. 썬 마이크로시스템즈가 자바 언어를 세상에 공개했다."
+  },
+  {
+    "id": "world-good-friday-referendum-1998",
+    "slug": "good-friday-referendum-1998",
+    "mmdd": "05-23",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 5월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "굿 프라이데이 협정 국민투표",
+    "one_liner": "1998년 5월 23일, 북아일랜드에서 전날 치러진 굿 프라이데이 협정 국민투표가 71% 찬성으로 승인됐다.",
+    "location": {
+      "name": "영국 벨파스트",
+      "country": "영국",
+      "lat": 54.5973,
+      "lng": -5.9301
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 14.0,
+      "temp_min_c": 10.7,
+      "temp_max_c": 14.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.9,
+      "station_distance_km": 5.5,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.5km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.5973&longitude=-5.9301&start_date=1998-05-23&end_date=1998-05-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 5월 23일, 북아일랜드에서 전날 치러진 굿 프라이데이 협정 국민투표 결과가 71% 찬성으로 승인됐다. 같은 날 아일랜드 공화국에서도 협정 지지가 압도적 다수로 확인됐다. 이 협정은 30년 가까이 이어진 북아일랜드 분쟁의 무장 충돌을 끝내고 권력 분점 자치 정부의 길을 열었다.",
+      "weather_context": "1998년 5월 23일 하루, 영국 벨파스트는 잔뜩 흐린 날이었다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 24.9km/h를 기록했다. 한낮(12~15시) 평균 기온은 14.0°C, 이날 최저 10.7°C에서 최고 14.3°C까지 오갔다.",
+      "significance": "북아일랜드 평화 과정의 결정적 승인으로, 분쟁 지역의 협상과 권력 분점 합의 모델을 보여 줬다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Good Friday Agreement (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Good_Friday_Agreement"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "good",
+      "friday",
+      "referendum",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1998년 5월 23일, 영국 벨파스트는 짙게 흐렸다. 북아일랜드에서 전날 치러진 굿 프라이데이 협정 국민투표가 71% 찬성으로 승인됐다."
   }
 ]

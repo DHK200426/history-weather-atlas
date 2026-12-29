@@ -140,5 +140,134 @@
     },
     "whyThisDaySky": "1970년 12월 20일 밤, 오키나와 코자의 거리가 미군정 25년에 쌓인 분노로 들끓으며 이튿날 새벽까지 불태워졌다.",
     "time_of_day": "night"
+  },
+  {
+    "id": "world-its-a-wonderful-life-1946",
+    "slug": "its-a-wonderful-life-1946",
+    "mmdd": "12-20",
+    "year": 1946,
+    "solar_year": 1946,
+    "display_date": "1946년 12월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "영화 《멋진 인생》 초연",
+    "one_liner": "1946년 12월 20일, 프랭크 카프라의 크리스마스 영화 《멋진 인생》이 뉴욕에서 초연됐다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 1.6,
+      "temp_min_c": -1.9,
+      "temp_max_c": 4.7,
+      "precip_mm": 0.3,
+      "wind_kmh_max": 27.2,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1946-12-20&end_date=1946-12-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1946년 12월 20일, 프랭크 카프라 감독의 영화 《멋진 인생》이 뉴욕 글로브 극장에서 처음 상영됐다. 제임스 스튜어트가 자살을 생각하는 조지 베일리로 분해 천사와 함께 자신이 없던 세상을 마주하는 이야기다. 개봉 당시에는 평범한 성적이었지만 이후 해마다 크리스마스에 방영되며 미국의 고전이 됐다.",
+      "weather_context": "1946년 12월 20일, 미국 뉴욕의 하늘은 눈이 흩날리고 있었다. 한낮 12~15시 평균 기온은 1.6°C, 이날 기온은 최저 -1.9°C에서 최고 4.7°C 사이였다. 강수량은 0.3mm로 집계됐고, 최대 풍속은 27.2km/h였다. 찬 기운이 감도는 날이었다.",
+      "significance": "미국에서 크리스마스 시즌의 대표 영화로 자리 잡은 작품으로, 보편적 삶의 의미를 되묻는 고전이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — It's a Wonderful Life (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "its",
+      "wonderful",
+      "life",
+      "1946"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1946년 12월 20일, 미국 뉴욕은 눈이 내리는 날이었다. 프랭크 카프라의 크리스마스 영화 《멋진 인생》이 뉴욕에서 초연됐다."
+  },
+  {
+    "id": "world-macau-handover-1999",
+    "slug": "macau-handover-1999",
+    "mmdd": "12-20",
+    "year": 1999,
+    "solar_year": 1999,
+    "display_date": "1999년 12월 20일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마카오, 포르투갈에서 중국으로 반환",
+    "one_liner": "1999년 12월 20일 자정, 442년 포르투갈 지배가 끝나고 마카오가 중국 특별행정구가 됐다.",
+    "location": {
+      "name": "중국 마카오",
+      "country": "중국",
+      "lat": 22.1987,
+      "lng": 113.5439
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 13.1,
+      "temp_min_c": 8.8,
+      "temp_max_c": 14.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 33.5,
+      "station_distance_km": 5.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 00시(분 00) 기준(격자 중심 거리 5.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.1987&longitude=113.5439&start_date=1999-12-20&end_date=1999-12-20&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1999년 12월 20일 자정, 마카오에서 포르투갈의 지배가 끝나고 중국이 주권을 회복하는 반환식이 열렸다. 1557년 포르투갈 상인들이 정착한 뒤 442년 만이었고, 마카오는 마카오 특별행정구로 일국양제 아래 자치를 보장받게 됐다. 이로써 마카오는 1997년 홍콩에 이어 중국 반환을 끝낸 두 번째 특별행정구가 됐다.",
+      "weather_context": "1999년 12월 20일 하루, 중국 마카오는 맑게 갠 날이었다. 사건이 벌어진 0시 기온은 13.1°C였다. 하루 최저 8.8°C, 최고 14.0°C를 기록한 날이었다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 33.5km/h였다.",
+      "significance": "아시아 마지막 유럽 식민지가 사라진 날로, 일국양제 체제의 두 번째 적용 사례가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Handover of Macau (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Handover_of_Macau"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "macau",
+      "handover",
+      "1999"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "time_of_day": "night",
+    "local_time_label": "자정",
+    "whyThisDaySky": "1999년 12월 20일, 중국 마카오는 구름 없이 맑았다. 442년 포르투갈 지배가 끝나고 마카오가 중국 특별행정구가 됐다."
   }
 ]

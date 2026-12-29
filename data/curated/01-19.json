@@ -140,5 +140,133 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1915년 1월 19일 미국 워싱턴 D.C. 미국특허청의 하루 기온은 최저 1.8°C에서 최고 14.4°C 사이였다. 이날 미국 워싱턴 D.C. 특허청이 조지 클로드의 네온사인 특허를 승인했다."
+  },
+  {
+    "id": "world-i-love-lucy-birth-1953",
+    "slug": "i-love-lucy-birth-1953",
+    "mmdd": "01-19",
+    "year": 1953,
+    "solar_year": 1953,
+    "display_date": "1953년 1월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《아이 러브 루시》 임신·출산 에피소드 방영",
+    "one_liner": "1953년 1월 19일, 《아이 러브 루시》의 출산 에피소드가 방영돼 미국 가구의 대다수가 텔레비전을 켰다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 9.0,
+      "temp_min_c": -2.0,
+      "temp_max_c": 9.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 10.9,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1953-01-19&end_date=1953-01-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1953년 1월 19일, CBS 시트콤 《아이 러브 루시》에서 루시 리카도가 아들 리틀 리키를 낳는 에피소드가 방영됐다. 앞서 12월 8일 임신 사실을 알리는 화도 방영돼 화제를 모았다. 방영 당일 미국 가구의 70% 가까이가 이 에피소드를 본 것으로 알려져 텔레비전 황금기의 상징이 됐다.",
+      "weather_context": "1953년 1월 19일 미국 뉴욕은 구름이 많은 날이었다. 강수량은 0.0mm였으며, 바람은 최대 10.9km/h로 불었다. 낮 12~15시 평균 기온은 9.0°C이고, 하루 기온은 최저 -2.0°C에서 최고 9.5°C 사이였다.",
+      "significance": "텔레비전이 가정의 중심 매체로 자리 잡은 시기를 상징하는 방송으로, 대중문화사에 기록된 최고 시청률 에피소드다.",
+      "sources": [
+        {
+          "title": "Wikipedia — I Love Lucy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/I_Love_Lucy"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "love",
+      "lucy",
+      "birth",
+      "1953"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1953년 1월 19일, 미국 뉴욕은 구름이 잔뜩 낀 하늘이었다. 《아이 러브 루시》에서 루시가 아들을 낳는 에피소드가 방영돼 미국 가정이 텔레비전 앞에 모였다."
+  },
+  {
+    "id": "world-beetle-production-end-1978",
+    "slug": "beetle-production-end-1978",
+    "mmdd": "01-19",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 1월 19일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "폭스바겐 비틀, 독일 생산 종료",
+    "one_liner": "1978년 1월 19일, 독일 엠덴 공장에서 마지막 폭스바겐 비틀이 조립 라인에서 내려왔다.",
+    "location": {
+      "name": "독일 엠덴",
+      "country": "독일",
+      "lat": 53.3667,
+      "lng": 7.2061
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 3,
+      "temp_c": 2.1,
+      "temp_min_c": -0.7,
+      "temp_max_c": 2.4,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 24.8,
+      "station_distance_km": 2.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.3667&longitude=7.2061&start_date=1978-01-19&end_date=1978-01-19&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 1월 19일, 폭스바겐의 엠덴 공장에서 마지막 비틀이 생산 라인에서 내려왔다. 1938년부터 이어진 독일 내 생산이 끝나면서 비틀의 생산 거점은 멕시코와 브라질 등 해외로 옮겨졌다. 2,100만 대 넘게 팔린 비틀은 한 세대 동안 세계에서 가장 많이 팔린 자동차 가운데 하나로 남았다.",
+      "weather_context": "1978년 1월 19일, 독일 엠덴은 구름이 가득한 하늘이었다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 24.8km/h를 기록했다. 기온은 낮 12시에서 오후 3시 사이 평균 2.1°C를 기록했고, 최저 -0.7°C와 최고 2.4°C 사이를 오갔다. 찬 기운이 감도는 날이었다.",
+      "significance": "20세기 대중 자동차의 상징이자 독일 전후 경제 부흥을 이끈 국민차의 한 시대가 마감된 날이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Volkswagen Beetle (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "beetle",
+      "production",
+      "end",
+      "1978"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1978년 1월 19일, 독일 엠덴은 구름이 하늘을 절반 넘게 덮었다. 독일 엠덴 공장에서 마지막 폭스바겐 비틀이 생산 라인에서 내려왔다."
   }
 ]

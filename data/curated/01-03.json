@@ -131,5 +131,131 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2009년 1월 3일, 핀란드 헬싱키는 흐린 날이었다. 이날 사토시 나카모토가 비트코인의 첫 블록인 제네시스 블록을 채굴했다."
+  },
+  {
+    "id": "world-luther-excommunicated-1521",
+    "slug": "luther-excommunicated-1521",
+    "mmdd": "01-03",
+    "year": 1521,
+    "solar_year": 1521,
+    "display_date": "1521년 1월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "교황 레오 10세, 마르틴 루터를 파문하다",
+    "one_liner": "1521년 1월 3일, 교황 레오 10세가 칙서를 반포해 마르틴 루터를 로마 가톨릭 교회에서 파문했다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "이탈리아",
+      "lat": 41.9028,
+      "lng": 12.4964
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "As a result, Pope Leo X promulgated the papal bull Decet Romanum Pontificem on 3 January 1521, excommunicating both theologians.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Exsurge Domine)",
+      "source_url": "https://en.wikipedia.org/wiki/Exsurge_Domine"
+    },
+    "editorial": {
+      "summary": "1521년 1월 3일, 교황 레오 10세가 칙서 《Decet Romanum Pontificem》을 반포해 마르틴 루터와 그의 동료들을 파문했다. 앞서 1520년 6월의 칙서 《Exsurge Domine》이 루터에게 60일 안에 주장을 철회하라고 요구했지만 그는 이를 거부하고 칙서를 불태웠다. 파문으로 루터와 로마 교회의 결별이 공식화되고 종교개혁은 새 국면을 맞았다.",
+      "weather_context": "1521년 1월 3일, 로마의 그날 날씨를 적은 기록은 남아 있지 않다. 겨울 날이었지만 기온이나 강수량을 잰 수치도 확인되지 않는다.",
+      "significance": "루터의 파문으로 종교개혁이 교회 내부의 논쟁을 넘어 로마 가톨릭과의 분리로 굳어졌다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Exsurge Domine (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Exsurge_Domine"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "luther",
+      "excommunicated",
+      "1521"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1521년 1월 3일, 이탈리아 로마의 그날 날씨는 기록으로 남아 있지 않다. 교황 레오 10세가 칙서를 반포해 마르틴 루터를 파문하며 종교개혁의 결별이 공식화됐다."
+  },
+  {
+    "id": "world-alaska-statehood-1959",
+    "slug": "alaska-statehood-1959",
+    "mmdd": "01-03",
+    "year": 1959,
+    "solar_year": 1959,
+    "display_date": "1959년 1월 3일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "알래스카, 미국 49번째 주가 되다",
+    "one_liner": "1959년 1월 3일, 알래스카 영토가 미국의 49번째 주로 정식 편입됐다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9072,
+      "lng": -77.0369
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 7.3,
+      "temp_min_c": -2.4,
+      "temp_max_c": 7.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.1,
+      "station_distance_km": 3.1,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.1km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.9072&longitude=-77.0369&start_date=1959-01-03&end_date=1959-01-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1959년 1월 3일, 드와이트 아이젠하워 대통령이 알래스카 주 편입 선언에 서명하며 알래스카가 미국의 49번째 주가 됐다. 1867년 러시아에서 사들인 뒤 반세기 넘게 준주(準州)로 남아 있던 땅이었다. 최대 영토이자 최북단 주로, 냉전기에는 소련과 마주한 군사 요충지로도 중요해졌다.",
+      "weather_context": "1959년 1월 3일, 미국 워싱턴 D.C.의 하늘은 맑게 트였다. 이날 기온은 최저 -2.4°C에서 최고 7.8°C까지 오갔고, 낮 12~15시 평균은 7.3°C를 기록했다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 8.1km/h로 불었다.",
+      "significance": "미국의 영토 팽창과 태평양·북극 전략의 전환점이 된 편입으로, 냉전기 대소 접경의 기반이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Alaska (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Alaska"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "alaska",
+      "statehood",
+      "1959"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1959년 1월 3일, 미국 워싱턴 D.C.는 맑게 갰다. 알래스카 영토가 미국의 49번째 주로 정식 편입됐다."
   }
 ]

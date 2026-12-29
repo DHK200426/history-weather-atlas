@@ -132,5 +132,131 @@
     "sensitive": false,
     "verified_date": "2026-12-24",
     "whyThisDaySky": "366년 1월 2일, 라인강이 얼어붙었다. 로마의 국경을 지키던 강이 얼음길이 되자 알레만니족이 그 위를 걸어 제국 안으로 들어왔다."
+  },
+  {
+    "id": "world-granada-fall-1492",
+    "slug": "granada-fall-1492",
+    "mmdd": "01-02",
+    "year": 1492,
+    "solar_year": 1492,
+    "display_date": "1492년 1월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "그라나다 함락 — 800년 이슬람 지배의 끝",
+    "one_liner": "1492년 1월 2일, 그라나다의 마지막 이슬람 군주가 항복하며 이베리아반도의 800년 이슬람 지배가 막을 내렸다.",
+    "location": {
+      "name": "스페인 그라나다",
+      "country": "스페인",
+      "lat": 37.1773,
+      "lng": -3.5986
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "On 2 January 1492, Muhammad XI of Granada (King Boabdil) surrendered the Emirate of Granada, the city of Granada, and the Alhambra palace to the Castilian forces.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Fall of Granada)",
+      "source_url": "https://en.wikipedia.org/wiki/Granada_War"
+    },
+    "editorial": {
+      "summary": "1492년 1월 2일, 나스르 왕조의 마지막 군주 무함마드 12세가 그라나다와 알람브라 궁을 카스티야 여왕 이사벨 1세와 아라곤 왕 페르난도 2세에게 넘겼다. 1482년부터 이어진 그라나다 전쟁이 끝나면서 이베리아반도의 마지막 이슬람 왕국이 사라졌다. 카스티야와 아라곤의 연합은 이후 통일 스페인의 기초가 됐다.",
+      "weather_context": "1492년 1월 2일, 그라나다의 그날 날씨를 적은 동시대 기상 기록은 확인되지 않는다. 겨울 한복판의 산악 도시였지만 기온을 잰 기록도 남아 있지 않다.",
+      "significance": "레콩키스타의 종결이자 이베리아반도에서 이슬람 지배가 끝난 사건으로, 통일 스페인과 대항해 시대의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Fall of Granada (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Granada_War"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "granada",
+      "fall",
+      "1492"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1492년 1월 2일, 스페인 그라나다의 그날 날씨는 기록으로 남아 있지 않다. 나스르 왕조의 마지막 군주가 그라나다와 알람브라 궁을 넘기며 이베리아반도의 이슬람 지배가 끝났다."
+  },
+  {
+    "id": "world-rur-premiere-1921",
+    "slug": "rur-premiere-1921",
+    "mmdd": "01-02",
+    "year": 1921,
+    "solar_year": 1921,
+    "display_date": "1921년 1월 2일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카렐 차페크 《R.U.R.》 초연 — '로봇'이라는 말의 탄생",
+    "one_liner": "1921년 1월 2일, 카렐 차페크의 희곡 《R.U.R.》이 흐라데츠크랄로베에서 초연되며 '로봇'이라는 말이 세상에 나왔다.",
+    "location": {
+      "name": "체코 흐라데츠크랄로베",
+      "country": "체코",
+      "lat": 50.2104,
+      "lng": 15.8251
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.5,
+      "temp_min_c": 6.0,
+      "temp_max_c": 9.0,
+      "precip_mm": 4.2,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.9,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.9km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1921_TMIN_2m.nc?var=tmin&latitude=50.2104&longitude=15.8251&time_start=1921-01-02T00:00:00Z&time_end=1921-01-02T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1921년 1월 2일, 체코 작가 카렐 차페크의 과학소설 희곡 《R.U.R.》이 흐라데츠크랄로베의 극장에서 처음 무대에 올랐다. 작품 속 인조 노동자를 이르는 '로보티(roboti)'라는 말은 곧 '로봇'으로 영어권에 퍼져 오늘날까지 쓰인다. 차페크는 기계에 일자리를 빼앗긴 인간과 반란을 일으킨 로봇을 통해 산업화의 위험을 그렸다.",
+      "weather_context": "1921년 1월 2일 체코 흐라데츠크랄로베는 비가 내리는 날이었다. 기온은 최저 6.0°C에서 최고 9.0°C 사이였으며, 하루 평균은 7.5°C였다. 강수량 4.2mm가 더해졌다.",
+      "significance": "'로봇'이라는 단어를 세계에 퍼뜨린 작품으로, 현대 과학소설과 로봇 공학 담론의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — R.U.R. (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/R.U.R."
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "rur",
+      "premiere",
+      "1921"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1921년 1월 2일, 체코 흐라데츠크랄로베는 비가 내렸다. 흐라데츠크랄로베의 무대에서 카렐 차페크의 《R.U.R.》이 초연되며 '로봇'이라는 말이 처음 등장했다."
   }
 ]

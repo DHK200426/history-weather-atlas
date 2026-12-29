@@ -139,5 +139,132 @@
       "verified": true
     },
     "whyThisDaySky": "2007년 9월 27일, 케이프커내버럴의 하늘을 갈라 돈 우주선이 소행성으로의 여정을 시작했다."
+  },
+  {
+    "id": "world-silent-spring-1962",
+    "slug": "silent-spring-1962",
+    "mmdd": "09-27",
+    "year": 1962,
+    "solar_year": 1962,
+    "display_date": "1962년 9월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "레이첼 카슨 《침묵의 봄》 출간",
+    "one_liner": "1962년 9월 27일, 레이첼 카슨의 《침묵의 봄》이 출간돼 살충제 피해를 고발하고 현대 환경운동의 불씨를 댕겼다.",
+    "location": {
+      "name": "미국 보스턴",
+      "country": "미국",
+      "lat": 42.3601,
+      "lng": -71.0589
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 13.6,
+      "temp_min_c": 11.5,
+      "temp_max_c": 14.6,
+      "precip_mm": 1.6,
+      "wind_kmh_max": 34.9,
+      "station_distance_km": 5.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.3601&longitude=-71.0589&start_date=1962-09-27&end_date=1962-09-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1962년 9월 27일, 미국 생물학자 레이첼 카슨의 《침묵의 봄》이 출간됐다. 그녀는 DDT 등 합성 살충제가 새와 물고기, 생태계를 망가뜨리고 사람을 해친다고 과학적 근거로 경고했다. 화학 업계의 반발이 거셌지만 이 책은 미국에서 환경보호청 설립과 DDT 규제로 이어지며 세계 환경운동의 시작을 알렸다.",
+      "weather_context": "1962년 9월 27일, 미국 보스턴의 하늘은 빗방울이 떨어지고 있었다. 강수량은 1.6mm, 최대 풍속은 34.9km/h를 기록했다. 12~15시 평균 기온은 13.6°C였다. 이날 기온은 최저 11.5°C에서 최고 14.6°C까지 오르내렸다.",
+      "significance": "환경 문제를 대중의 의제로 끌어올린 책으로, 현대 환경 운동과 환경 규제의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Silent Spring (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Silent_Spring"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "silent",
+      "spring",
+      "1962"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1962년 9월 27일, 미국 보스턴은 비가 내리는 날이었다. 레이첼 카슨의 《침묵의 봄》이 출간돼 살충제 피해를 고발하고 현대 환경운동의 불씨를 댕겼다."
+  },
+  {
+    "id": "world-tgv-paris-lyon-1981",
+    "slug": "tgv-paris-lyon-1981",
+    "mmdd": "09-27",
+    "year": 1981,
+    "solar_year": 1981,
+    "display_date": "1981년 9월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "TGV 파리-리옹선 개통 — 초고속 열차 시대",
+    "one_liner": "1981년 9월 27일, 프랑스 파리와 리옹을 잇는 고속열차 TGV가 개통해 유럽 초고속 철도 시대가 열렸다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 16.6,
+      "temp_min_c": 9.4,
+      "temp_max_c": 17.0,
+      "precip_mm": 0.05,
+      "wind_kmh_max": 22.3,
+      "station_distance_km": 6.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=1981-09-27&end_date=1981-09-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1981년 9월 27일, 프랑스 국철(SNCF)이 파리와 리옹을 잇는 고속철도 남동선과 TGV 운행을 시작했다. 시속 260km로 달리는 이 열차는 개통 당시 유럽에서 가장 빠른 정기 열차였다. TGV는 몇 시간이던 파리와 리옹의 거리를 두 시간 남짓으로 줄이며 유럽 각국의 고속철도 건설을 자극했다.",
+      "weather_context": "1981년 9월 27일, 가을의 프랑스 파리에는 이슬비가 부슬거렸다. 하루 기온은 최저 9.4°C에서 최고 17.0°C까지 올랐고, 낮 12~15시 평균은 16.6°C였다. 강수량은 0.05mm로 집계됐고, 최대 풍속은 22.3km/h였다.",
+      "significance": "유럽 고속철도 시대를 연 상징적 열차로, 지역 간 이동과 철도 산업의 방향을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — TGV (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/TGV"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "tgv",
+      "paris",
+      "lyon",
+      "1981"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1981년 9월 27일, 프랑스 파리는 이슬비가 내리는 날이었다. 프랑스 파리와 리옹을 잇는 고속열차 TGV가 개통해 유럽 초고속 철도 시대가 열렸다."
   }
 ]

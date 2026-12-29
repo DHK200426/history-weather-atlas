@@ -139,5 +139,132 @@
       "verified": true
     },
     "whyThisDaySky": "1957년 9월 25일, 미국 아칸소주 리틀록 센트럴 고등학교는 구름이 잔뜩 낀 날이었다. 한낮 기온은 25.9°C를 가리켰다. 흑인 학생 9명이 연방군의 호위로 교문을 지났다."
+  },
+  {
+    "id": "world-tat-1-cable-1956",
+    "slug": "tat-1-cable-1956",
+    "mmdd": "09-25",
+    "year": 1956,
+    "solar_year": 1956,
+    "display_date": "1956년 9월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "TAT-1 개통 — 첫 대서양 해저 전화케이블",
+    "one_liner": "1956년 9월 25일, 영국과 캐나다를 잇는 첫 대서양 횡단 전화 케이블 TAT-1이 개통됐다.",
+    "location": {
+      "name": "영국 오반",
+      "country": "영국",
+      "lat": 56.415,
+      "lng": -5.471
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 16.1,
+      "temp_min_c": 10.5,
+      "temp_max_c": 17.8,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 12.5,
+      "station_distance_km": 3.4,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=56.4150&longitude=-5.4710&start_date=1956-09-25&end_date=1956-09-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1956년 9월 25일, 스코틀랜드 오번과 뉴펀들랜드 클래런빌을 잇는 대서양 횡단 전화 케이블 TAT-1이 개통됐다. 두 가닥의 해저 케이블로 동시에 35통의 전화를 오갈 수 있었고, 무선 전화보다 훨씬 선명한 통화가 가능해졌다. 이 케이블은 대서양 건너 전화가 일상이 되는 출발점이 됐다.",
+      "weather_context": "1956년 9월 25일, 영국 오반은 쾌청한 하늘을 드러냈다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 12.5km/h를 기록했다. 낮 12시에서 오후 3시까지의 평균은 16.1°C였다. 하루 최저 10.5°C, 최고 17.8°C를 기록했다.",
+      "significance": "첫 대서양 횡단 전화 케이블로, 대륙 간 음성 통신과 해저 케이블 시대를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — TAT-1 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/TAT-1"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "tat",
+      "cable",
+      "1956"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1956년 9월 25일, 영국 오반은 하늘이 맑게 트였다. 영국과 캐나다를 잇는 첫 대서양 횡단 전화 케이블 TAT-1이 개통됐다."
+  },
+  {
+    "id": "world-tommy-john-surgery-1974",
+    "slug": "tommy-john-surgery-1974",
+    "mmdd": "09-25",
+    "year": 1974,
+    "solar_year": 1974,
+    "display_date": "1974년 9월 25일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "토미 존 수술 성공 — 팔꿈치 인대 이식",
+    "one_liner": "1974년 9월 25일, 미국 프로야구 투수 토미 존이 팔꿈치 인대 이식 수술을 받고 재기에 성공했다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0739,
+      "lng": -118.24
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 27.4,
+      "temp_min_c": 16.6,
+      "temp_max_c": 28.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.1,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0739&longitude=-118.2400&start_date=1974-09-25&end_date=1974-09-25&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1974년 9월 25일, 로스앤젤레스 다저스의 투수 토미 존이 프랭크 조브 의사에게 팔꿈치 인대를 교체하는 수술을 받았다. 당시에는 선수 생명이 끝나는 부상으로 여겨졌지만, 그는 1976년 마운드에 돌아와 1989년까지 14년을 더 던졌다. 이후 이 수술은 그의 이름을 따 '토미 존 수술'로 불리며 야구 선수들의 팔을 살리는 표준 수술이 됐다.",
+      "weather_context": "1974년 9월 25일, 미국 로스앤젤레스의 하늘은 맑았다. 한낮 기온을 대표하는 12~15시 평균은 27.4°C였고, 하루 기온은 최저 16.6°C에서 최고 28.3°C 사이였다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 14.1km/h였다.",
+      "significance": "선수 생명을 되살린 스포츠 의학의 혁신으로, 야구 투수 관리와 재활의 기준을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Tommy John surgery (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Tommy_John_surgery"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "tommy",
+      "john",
+      "surgery",
+      "1974"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1974년 9월 25일, 미국 로스앤젤레스는 쾌청한 하늘이 펼쳐졌다. 미국 프로야구 투수 토미 존이 팔꿈치 인대 이식 수술을 받고 재기에 성공했다."
   }
 ]

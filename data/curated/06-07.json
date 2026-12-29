@@ -142,5 +142,131 @@
     "whyThisDaySky": "1990년 6월 7일, 초여름 하늘에 가느다란 이슬비가 내렸다. 유니버설 스튜디오 플로리다가 문을 열며 영화 세트장을 걷는 테마파크가 생겼다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-tordesillas-treaty-1494",
+    "slug": "tordesillas-treaty-1494",
+    "mmdd": "06-07",
+    "year": 1494,
+    "solar_year": 1494,
+    "display_date": "1494년 6월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-medieval",
+    "region": "world",
+    "scope": "global",
+    "title": "토르데시야스 조약 — 신대륙을 둘로 나누다",
+    "one_liner": "1494년 6월 7일, 스페인과 포르투갈이 토르데시야스 조약으로 신대륙의 지배권을 자오선으로 나눴다.",
+    "location": {
+      "name": "스페인 토르데시야스",
+      "country": "스페인",
+      "lat": 41.5022,
+      "lng": -4.9986
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The Treaty of Tordesillas, signed in Tordesillas, Spain, on 7 June 1494, and ratified in Setúbal, Portugal, divided the newly discovered lands outside Europe between the Kingdom of Portugal and the Crown of Castile.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Treaty of Tordesillas)",
+      "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+    },
+    "editorial": {
+      "summary": "1494년 6월 7일, 스페인 카스티야 왕국과 포르투갈 왕국이 토르데시야스에서 조약을 맺었다. 카보베르데 제도 서쪽의 자오선을 기준으로 그 동쪽의 새로 발견된 땅은 포르투갈, 서쪽은 스페인의 몫으로 정했다. 이 선은 나중에 브라질이 포르투갈 영토가 되고 스페인이 아메리카 대부분을 차지하는 바탕이 됐다.",
+      "weather_context": "1494년 6월 7일, 토르데시야스의 그날 날씨를 적은 기록은 확인되지 않는다. 조약 서명 날짜는 남아 있지만 기온이나 강수량을 잰 기록은 없다.",
+      "significance": "유럽 열강이 신대륙을 나누는 기준을 세운 조약으로, 대서양 식민 제국의 지도를 사실상 결정했다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Treaty of Tordesillas (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "tordesillas",
+      "treaty",
+      "1494"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1494년 6월 7일, 스페인 토르데시야스의 그날 날씨는 기록으로 남아 있지 않다. 스페인과 포르투갈이 토르데시야스 조약으로 신대륙의 지배권을 자오선으로 나눴다."
+  },
+  {
+    "id": "world-betamax-launch-1975",
+    "slug": "betamax-launch-1975",
+    "mmdd": "06-07",
+    "year": 1975,
+    "solar_year": 1975,
+    "display_date": "1975년 6월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "소니, 베타맥스 출시 — 첫 가정용 VCR",
+    "one_liner": "1975년 6월 7일, 소니가 가정용 비디오카세트레코더 베타맥스를 출시하며 가정용 VCR 시대를 열었다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 25.1,
+      "temp_min_c": 18.2,
+      "temp_max_c": 25.6,
+      "precip_mm": 0.05,
+      "wind_kmh_max": 15.9,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=1975-06-07&end_date=1975-06-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1975년 6월 7일, 소니가 가정용 비디오카세트레코더 베타맥스를 출시했다. 카세트테이프에 텔레비전 영상을 녹화해 다시 볼 수 있는 이 기기는 가정용 VCR의 첫 대중화를 열었다. 베타맥스는 뒤에 VHS와 치열한 규격 경쟁을 벌였고, 1980년대 후반 사실상 VHS에 자리를 내줬다.",
+      "weather_context": "1975년 6월 7일, 일본 도쿄의 하늘은 이슬비가 내리고 있었다. 평균 기온은 낮 12~15시 기준 25.1°C였고, 최저 18.2°C에서 최고 25.6°C 사이였다. 강수량은 0.05mm였고, 최대 풍속은 15.9km/h였다.",
+      "significance": "가정에서 영상을 녹화해 보관하는 문화를 연 첫 대중적 VCR 규격으로, 영상 매체 산업의 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Betamax (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Betamax"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "betamax",
+      "launch",
+      "1975"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1975년 6월 7일, 일본 도쿄는 이슬비가 부슬거렸다. 소니가 가정용 비디오카세트레코더 베타맥스를 출시하며 가정용 VCR 시대를 열었다."
   }
 ]

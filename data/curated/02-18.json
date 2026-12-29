@@ -74,5 +74,133 @@
       "verified": true
     },
     "whyThisDaySky": "1930년 2월 18일, 로웰 천문대의 사진 건판 위에서 별들 사이를 천천히 움직이는 명왕성이 처음 모습을 드러냈다."
+  },
+  {
+    "id": "world-huckleberry-finn-us-1885",
+    "slug": "huckleberry-finn-us-1885",
+    "mmdd": "02-18",
+    "year": 1885,
+    "solar_year": 1885,
+    "display_date": "1885년 2월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마크 트웨인 《허클베리 핀의 모험》 출간",
+    "one_liner": "1885년 2월 18일, 마크 트웨인의 《허클베리 핀의 모험》이 미국에서 출간됐다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": null,
+      "temp_c": -8.0,
+      "temp_min_c": -11.2,
+      "temp_max_c": -4.8,
+      "precip_mm": 3.3,
+      "wind_kmh_max": null,
+      "station_distance_km": 40.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 40.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1885_TMIN_2m.nc?var=tmin&latitude=40.7128&longitude=285.9940&time_start=1885-02-18T00:00:00Z&time_end=1885-02-18T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1885년 2월 18일, 마크 트웨인의 소설 《허클베리 핀의 모험》이 미국에서 출간됐다. 미시시피강을 뗏목으로 내려가는 허클베리 핀과 도망친 노예 짐의 여정을 통해 노예제의 모순과 사회의 위선을 고발했다. 일상의 말투로 쓰인 문체는 미국 문학이 독자적 목소리를 얻은 전환점으로 평가받는다.",
+      "weather_context": "1885년 2월 18일, 겨울의 미국 뉴욕에는 눈발이 흩날렸다. 하루 평균 기온은 -8.0°C였고, 최저 -11.2°C에서 최고 -4.8°C까지 오갔다. 강수량은 3.3mm로 집계됐다.",
+      "significance": "미국 문학의 고전이자 민주적 문체의 출발점으로, 오늘날에도 미국 사회를 읽는 중요한 텍스트다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Adventures of Huckleberry Finn (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "huckleberry",
+      "finn",
+      "us",
+      "1885"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1885년 2월 18일, 미국 뉴욕은 눈이 내렸다. 마크 트웨인의 《허클베리 핀의 모험》이 미국에서 출간됐다."
+  },
+  {
+    "id": "kr-daegu-subway-fire-2003",
+    "slug": "daegu-subway-fire-2003",
+    "mmdd": "02-18",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 2월 18일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "대구 지하철 화재 참사",
+    "one_liner": "2003년 2월 18일, 대구 중앙로역에서 방화로 지하철 열차 두 대가 불에 타 192명이 숨졌다.",
+    "location": {
+      "name": "대한민국 대구",
+      "country": "대한민국",
+      "lat": 35.8714,
+      "lng": 128.6014
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 10.4,
+      "temp_min_c": -0.2,
+      "temp_max_c": 11.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 14.6,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.8714&longitude=128.6014&start_date=2003-02-18&end_date=2003-02-18&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 2월 18일, 대구 지하철 1호선 중앙로역에 들어온 열차에서 50대 남성이 휘발유를 뿌리고 불을 질렀다. 불길은 반대편으로 들어온 두 번째 열차 천장까지 번졌고, 정전과 연기로 피난이 막히면서 승객 192명이 숨지고 150여 명이 다쳤다. 이 참사는 지하철의 안전 시설과 비상 대응 체계를 바꾸는 계기가 됐다.",
+      "weather_context": "2003년 2월 18일 대한민국 대구는 구름이 잔뜩 낀 날이었다. 낮 12~15시 평균은 10.4°C, 하루 최저 -0.2°C와 최고 11.3°C 사이였다. 강수량 0.0mm로 비는 내리지 않았고, 최대 풍속은 14.6km/h를 기록했다.",
+      "significance": "한국 도시철도 역사상 최악의 인명 피해 사고로, 대중교통 안전과 방재 대책을 다시 세우는 전환점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Daegu subway fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Daegu_subway_fire"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "daegu",
+      "subway",
+      "fire",
+      "2003"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2003년 2월 18일, 대한민국 대구는 구름이 하늘을 크게 덮고 있었다. 대구 중앙로역에서 방화로 지하철 열차가 불에 타 192명이 숨졌다."
   }
 ]

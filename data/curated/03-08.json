@@ -151,5 +151,132 @@
       "verified": true
     },
     "whyThisDaySky": "1917년 3월 8일, 페트로그라드의 여성들이 빵과 평화를 외치며 거리로 나섰다. 이 시위는 8일 만에 300년 왕조를 무너뜨렸다."
+  },
+  {
+    "id": "world-compact-disc-demo-1979",
+    "slug": "compact-disc-demo-1979",
+    "mmdd": "03-08",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 3월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "필립스, CD를 처음 공개 시연",
+    "one_liner": "1979년 3월 8일, 필립스가 에인트호번에서 컴팩트디스크(CD)를 처음으로 공개 시연했다.",
+    "location": {
+      "name": "네덜란드 에인트호번",
+      "country": "네덜란드",
+      "lat": 51.4416,
+      "lng": 5.4697
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.1,
+      "temp_min_c": 0.8,
+      "temp_max_c": 7.7,
+      "precip_mm": 0.03,
+      "wind_kmh_max": 22.7,
+      "station_distance_km": 4.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4416&longitude=5.4697&start_date=1979-03-08&end_date=1979-03-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 3월 8일, 네덜란드 필립스가 에인트호번에서 레이저로 읽는 디지털 오디오 디스크, CD를 언론에 선보였다. 직경 12cm의 작은 원판에 한 시간 넘는 음악을 담는 이 매체는 소니와 함께 규격을 다듬어 1982년 일본에서 처음 시판됐다. LP를 밀어내고 1990년대 음악 시장을 장악한 CD는 디지털 음악의 출발점이 됐다.",
+      "weather_context": "1979년 3월 8일 하루, 네덜란드 에인트호번은 하늘이 흐린 날이었다. 정오부터 오후 3시 무렵까지 평균 7.1°C를 기록했으며, 이날 최저 0.8°C에서 최고 7.7°C까지 오갔다. 강수량은 0.03mm, 최대 풍속은 22.7km/h를 기록했다.",
+      "significance": "아날로그 음반을 디지털 매체로 바꾸며 음악 산업과 저장 매체의 패러다임을 전환한 기술이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Compact disc (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Compact_disc"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "compact",
+      "disc",
+      "demo",
+      "1979"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1979년 3월 8일, 네덜란드 에인트호번은 잔뜩 흐린 하늘이었다. 필립스가 에인트호번에서 컴팩트디스크(CD)를 처음으로 공개 시연했다."
+  },
+  {
+    "id": "world-mh370-disappearance-2014",
+    "slug": "mh370-disappearance-2014",
+    "mmdd": "03-08",
+    "year": 2014,
+    "solar_year": 2014,
+    "display_date": "2014년 3월 8일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "말레이시아항공 MH370 실종",
+    "one_liner": "2014년 3월 8일, 쿠알라룸푸르를 떠난 말레이시아항공 MH370기가 승객과 승무원 239명을 태운 채 사라졌다.",
+    "location": {
+      "name": "말레이시아 쿠알라룸푸르",
+      "country": "말레이시아",
+      "lat": 3.139,
+      "lng": 101.6869
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 32.5,
+      "temp_min_c": 22.1,
+      "temp_max_c": 34.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.8,
+      "station_distance_km": 1.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=3.1390&longitude=101.6869&start_date=2014-03-08&end_date=2014-03-08&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2014년 3월 8일, 말레이시아항공 MH370편 보잉 777기가 쿠알라룸푸르를 출발해 베이징으로 가던 중 레이더에서 사라졌다. 기체는 항로를 벗어나 남인도양까지 날아간 것으로 분석됐지만, 잔해 대부분은 아직 발견되지 않았다. 승객 227명과 승무원 12명이 탄 이 사고는 항공 역사상 가장 큰 수수께끼로 남았다.",
+      "weather_context": "2014년 3월 8일, 말레이시아 쿠알라룸푸르는 구름이 조금 낀 하늘을 드러냈다. 한낮 기온을 대표하는 12~15시 평균은 32.5°C였고, 하루 기온은 최저 22.1°C에서 최고 34.2°C 사이였다. 강수량은 0.0mm에 그쳤으며, 바람은 최대 7.8km/h로 불었다. 더위가 이어지는 날이었다.",
+      "significance": "현대 항공 안전과 위성 추적 시스템을 바꾼 대형 실종 사고로, 여객기 추적 규정이 강화되는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Malaysia Airlines Flight 370 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "mh370",
+      "disappearance",
+      "2014"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": true,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2014년 3월 8일, 말레이시아 쿠알라룸푸르는 구름이 조금 낀 하늘이었다. 말레이시아항공 MH370기가 승객과 승무원 239명을 태운 채 레이더에서 사라졌다."
   }
 ]

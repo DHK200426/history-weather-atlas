@@ -142,5 +142,132 @@
     "whyThisDaySky": "1996년 2월 27일, 흐린 도쿄에서 몬스터볼을 든 모험이 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-reichstag-fire-1933",
+    "slug": "reichstag-fire-1933",
+    "mmdd": "02-27",
+    "year": 1933,
+    "solar_year": 1933,
+    "display_date": "1933년 2월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "독일 국회의사당 방화 사건",
+    "one_liner": "1933년 2월 27일, 독일 국회의사당에 불이 나며 나치가 비상사태를 선포하고 독재 체제를 굳혔다.",
+    "location": {
+      "name": "독일 베를린",
+      "country": "독일",
+      "lat": 52.5186,
+      "lng": 13.3762
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": -2.4,
+      "temp_min_c": -4.4,
+      "temp_max_c": -0.4,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1933_TMIN_2m.nc?var=tmin&latitude=52.5186&longitude=13.3762&time_start=1933-02-27T00:00:00Z&time_end=1933-02-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1933년 2월 27일 밤, 베를린의 국회의사당 라이히스탁 건물에 불이 났다. 나치는 방화를 공산주의자들의 음모로 몰아 대통령에게 비상령을 내리게 해 언론과 집회의 자유를 멈췄다. 이 조치는 3월 선거에서 나치가 제1당이 되고 우익 연합으로 과반을 확보하는 데 쓰였고, 바이마르 공화국의 법치를 무너뜨렸다.",
+      "weather_context": "1933년 2월 27일, 독일 베를린의 최저 -4.4°C에서 최고 -0.4°C까지 오갔고, 하루 평균은 -2.4°C였다. 강수량 0.6mm가 더해졌다. 하늘 상태는 기록이 남아 있지 않다.",
+      "significance": "나치가 법적 절차를 빌려 독재로 넘어가는 결정적 계기가 된 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Reichstag fire (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Reichstag_fire"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "reichstag",
+      "fire",
+      "1933"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1933년 2월 27일, 독일 베를린은 최저 -4.4°C에서 최고 -0.4°C까지 오르내린 날이었다. 베를린 국회의사당에 불이 나며 나치가 비상령을 내려 독재 체제를 굳혔다."
+  },
+  {
+    "id": "world-carbon-14-discovery-1940",
+    "slug": "carbon-14-discovery-1940",
+    "mmdd": "02-27",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 2월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "탄소-14 발견 — 방사성 연대 측정의 출발",
+    "one_liner": "1940년 2월 27일, 마틴 카멘과 샘 루벤이 방사성 동위원소 탄소-14를 처음으로 확인했다.",
+    "location": {
+      "name": "미국 버클리",
+      "country": "미국",
+      "lat": 37.8715,
+      "lng": -122.273
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 14.1,
+      "temp_min_c": 13.2,
+      "temp_max_c": 14.4,
+      "precip_mm": 1.73,
+      "wind_kmh_max": 29.4,
+      "station_distance_km": 6.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 6.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.8715&longitude=-122.2730&start_date=1940-02-27&end_date=1940-02-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 2월 27일, 캘리포니아대학교 버클리 연구소의 마틴 카멘과 샘 루벤이 방사성 탄소-14를 만들어 낸 실험을 보고했다. 탄소-14는 대기에서 우주선이 질소와 부딪히며 생기고, 살아 있는 생물은 이를 먹어 체내에 축적한다. 이 발견은 윌러드 리비가 유기물의 연대를 측정하는 방사성 탄소 연대 측정법을 개발하는 기초가 됐다.",
+      "weather_context": "1940년 2월 27일, 미국 버클리의 하늘은 비가 내리고 있었다. 한낮(12~15시) 평균 기온은 14.1°C, 이날 최저 13.2°C에서 최고 14.4°C까지 오갔다. 강수량은 1.73mm였고, 최대 풍속은 29.4km/h였다.",
+      "significance": "고고학과 지질학의 연대 측정을 바꾼 탄소-14 발견의 출발점으로, 과학사에 중요한 성과다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Radiocarbon dating (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "carbon",
+      "14",
+      "discovery",
+      "1940"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1940년 2월 27일, 미국 버클리는 비가 내리는 날이었다. 버클리 연구소의 마틴 카멘과 샘 루벤이 방사성 동위원소 탄소-14를 처음 확인했다."
   }
 ]

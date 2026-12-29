@@ -64,5 +64,131 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1933년 3월 4일 미국 워싱턴 D.C. 국회의사당의 하루 기온은 최저 -1.8°C에서 최고 7.8°C 사이였다. 이날 프랭클린 D. 루스벨트가 미국 대통령에 취임했다."
+  },
+  {
+    "id": "world-lincoln-inauguration-1861",
+    "slug": "lincoln-inauguration-1861",
+    "mmdd": "03-04",
+    "year": 1861,
+    "solar_year": 1861,
+    "display_date": "1861년 3월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "에이브러햄 링컨 1기 대통령 취임",
+    "one_liner": "1861년 3월 4일, 에이브러햄 링컨이 남북 대립이 깊어지는 가운데 미국 16대 대통령에 취임했다.",
+    "location": {
+      "name": "미국 워싱턴 D.C.",
+      "country": "미국",
+      "lat": 38.9072,
+      "lng": -77.0369
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 7.8,
+      "temp_min_c": 3.2,
+      "temp_max_c": 12.5,
+      "precip_mm": 3.9,
+      "wind_kmh_max": null,
+      "station_distance_km": 26.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 26.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1861_TMIN_2m.nc?var=tmin&latitude=38.9072&longitude=282.9631&time_start=1861-03-04T00:00:00Z&time_end=1861-03-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1861년 3월 4일, 에이브러햄 링컨이 워싱턴 의사당 동쪽 계단에서 미국의 16대 대통령으로 취임했다. 이미 남부 7개 주가 연방을 탈퇴한 뒤였고, 취임 연설에서 그는 연방을 지키겠다는 뜻을 밝혔다. 한 달 뒤 남북전쟁이 터졌고, 링컨은 노예해방 선언과 연방 유지로 국정을 이끌었다.",
+      "weather_context": "1861년 3월 4일 미국 워싱턴 D.C.에는 비가 이어졌다. 최저 3.2°C와 최고 12.5°C 사이를 오간 기온의 하루 평균은 7.8°C였다. 강수량은 3.9mm였다.",
+      "significance": "남북전쟁의 갈림길에 선 취임으로, 미국의 연방 유지와 노예제 폐지를 향한 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — First inauguration of Abraham Lincoln (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/First_inauguration_of_Abraham_Lincoln"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "lincoln",
+      "inauguration",
+      "1861"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1861년 3월 4일, 미국 워싱턴 D.C.는 빗방울이 떨어졌다. 에이브러햄 링컨이 남북 대립이 깊어지는 가운데 미국 16대 대통령에 취임했다."
+  },
+  {
+    "id": "world-playstation-2-japan-2000",
+    "slug": "playstation-2-japan-2000",
+    "mmdd": "03-04",
+    "year": 2000,
+    "solar_year": 2000,
+    "display_date": "2000년 3월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "플레이스테이션 2 일본 출시",
+    "one_liner": "2000년 3월 4일, 소니의 플레이스테이션 2가 일본에서 출시됐다.",
+    "location": {
+      "name": "일본 도쿄",
+      "country": "일본",
+      "lat": 35.6762,
+      "lng": 139.6503
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 15.0,
+      "temp_min_c": 4.3,
+      "temp_max_c": 15.4,
+      "precip_mm": 0.05,
+      "wind_kmh_max": 27.7,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2000-03-04&end_date=2000-03-04&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2000년 3월 4일, 소니 컴퓨터 엔터테인먼트의 가정용 게임기 플레이스테이션 2가 일본에서 먼저 출시됐다. DVD 재생 기능을 갖춘 이 기기는 게임기를 넘어 가정의 영상 기기 역할까지 맡으며 빠르게 팔려 나갔다. 전 세계 누적 판매 1억 5,500만 대 이상으로, 가정용 콘솔 역사상 가장 많이 팔린 기종이 됐다.",
+      "weather_context": "2000년 3월 4일 일본 도쿄의 하늘은 짙게 흐렸다. 한낮 기온을 대표하는 12~15시 평균은 15.0°C였고, 하루 기온은 최저 4.3°C에서 최고 15.4°C 사이였다. 강수량은 0.05mm를 기록했으며, 최대 풍속은 27.7km/h였다.",
+      "significance": "게임과 영화를 한 기기에서 즐기는 흐름을 열고 2000년대 대중문화의 중심에 선 콘솔 시대를 상징한다.",
+      "sources": [
+        {
+          "title": "Wikipedia — PlayStation 2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "playstation",
+      "japan",
+      "2000"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2000년 3월 4일, 일본 도쿄는 잔뜩 흐린 하늘이었다. 소니의 플레이스테이션 2가 일본에서 출시됐다."
   }
 ]

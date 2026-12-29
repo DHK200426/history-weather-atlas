@@ -153,5 +153,133 @@
     },
     "whyThisDaySky": "1961년 5월 5일, 프리덤 7호가 플로리다의 하늘을 가르며 미국인을 처음으로 우주에 올려놓았다.",
     "time_of_day": "morning"
+  },
+  {
+    "id": "world-carnegie-hall-opening-1891",
+    "slug": "carnegie-hall-opening-1891",
+    "mmdd": "05-05",
+    "year": 1891,
+    "solar_year": 1891,
+    "display_date": "1891년 5월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "카네기 홀 개장 — 뉴욕의 음악 전당",
+    "one_liner": "1891년 5월 5일, 뉴욕 카네기 홀이 차이콥스키의 지휘로 개관 공연을 열었다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7651,
+      "lng": -73.9799
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 8.8,
+      "temp_min_c": 2.0,
+      "temp_max_c": 15.5,
+      "precip_mm": 0.1,
+      "wind_kmh_max": null,
+      "station_distance_km": 34.4,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 34.4km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1891_TMIN_2m.nc?var=tmin&latitude=40.7651&longitude=286.0201&time_start=1891-05-05T00:00:00Z&time_end=1891-05-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1891년 5월 5일, 앤드루 카네기가 세운 뉴욕의 카네기 홀이 개관했다. 첫 공연은 차이콥스키가 직접 지휘하며 미국 무대에 처음 선 자리였다. 이후 카네기 홀은 클래식과 대중음악 모두에서 세계 최고의 공연장 중 하나로 자리 잡았다.",
+      "weather_context": "1891년 5월 5일 미국 뉴욕의 기온은 최저 2.0°C에서 최고 15.5°C, 하루 평균은 8.8°C였다. 강수량은 0.1mm를 기록했다. 구름이 어느 정도였는지는 기록이 남아 있지 않다.",
+      "significance": "뉴욕을 세계 음악의 중심으로 이끈 공연장의 탄생으로, 공연 문화의 상징이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Carnegie Hall (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Carnegie_Hall"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "carnegie",
+      "hall",
+      "opening",
+      "1891"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1891년 5월 5일, 미국 뉴욕의 하루 기온은 최저 2.0°C에서 최고 15.5°C 사이, 평균 8.8°C였다. 뉴욕 카네기 홀이 차이콥스키의 지휘로 개관 공연을 열었다."
+  },
+  {
+    "id": "world-secretariat-kentucky-derby-1973",
+    "slug": "secretariat-kentucky-derby-1973",
+    "mmdd": "05-05",
+    "year": 1973,
+    "solar_year": 1973,
+    "display_date": "1973년 5월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "세크러테리어트, 켄터키 더비 우승",
+    "one_liner": "1973년 5월 5일, 경주마 세크러테리어트가 켄터키 더비에서 1분 59초 2/5의 기록으로 우승했다.",
+    "location": {
+      "name": "미국 루이빌",
+      "country": "미국",
+      "lat": 38.2053,
+      "lng": -85.7706
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 16.3,
+      "temp_min_c": 3.5,
+      "temp_max_c": 18.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.3,
+      "station_distance_km": 1.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.2053&longitude=-85.7706&start_date=1973-05-05&end_date=1973-05-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1973년 5월 5일, 미국 켄터키주 루이빌의 처칠다운스에서 열린 제99회 켄터키 더비에서 세크러테리어트가 1분 59초 2/5의 기록으로 우승했다. 25년 만에 최초의 삼관왕을 향한 질주가 시작된 날이었고, 그는 이어 프리크니스 스테이크스와 벨몬트 스테이크스를 모두 제패했다. 특히 벨몬트에서 31마신 차로 이긴 경주는 경마 역사상 최고의 레이스로 남았다.",
+      "weather_context": "1973년 5월 5일, 미국 루이빌은 구름이 드문드문 낀 하늘을 드러냈다. 오후 3시 무렵까지의 평균 기온은 16.3°C, 하루 중 최저는 3.5°C, 최고는 18.1°C였다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 8.3km/h였다.",
+      "significance": "미국 경마 사상 25년 만의 삼관왕을 세운 명마의 등장으로, 스포츠 기록과 대중의 경마 열풍을 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Secretariat (horse) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Secretariat_(horse)"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "secretariat",
+      "kentucky",
+      "derby",
+      "1973"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1973년 5월 5일, 미국 루이빌은 구름이 드문드문 떠 있었다. 경주마 세크러테리어트가 켄터키 더비에서 1분 59초 2/5의 기록으로 우승했다."
   }
 ]

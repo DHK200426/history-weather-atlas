@@ -132,5 +132,133 @@
     "whyThisDaySky": "2004년 2월 29일, 미국 로스앤젤레스 돌비 극장은 구름이 잔뜩 낀 날이었다. 한낮 기온은 15.2°C를 가리켰다. 윤년인 2월 29일, 《반지의 제왕: 왕의 귀환》이 11개 부문을 수상했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-hattie-mcdaniel-oscar-1940",
+    "slug": "hattie-mcdaniel-oscar-1940",
+    "mmdd": "02-29",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 2월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "해티 맥대니얼, 첫 아프리카계 오스카 수상",
+    "one_liner": "1940년 2월 29일, 해티 맥대니얼이 《바람과 함께 사라지다》로 아프리카계 미국인 최초로 오스카를 받았다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 2,
+      "temp_c": 16.1,
+      "temp_min_c": 6.7,
+      "temp_max_c": 16.5,
+      "precip_mm": 0.03,
+      "wind_kmh_max": 18.1,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1940-02-29&end_date=1940-02-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 2월 29일, 제12회 아카데미 시상식에서 해티 맥대니얼이 영화 《바람과 함께 사라지다》의 하녀 매미 역으로 여우조연상을 받았다. 아프리카계 미국인 배우가 오스카를 받은 첫 사례였지만, 당시 인종 분리 관행 때문에 그녀는 한자리도 아닌 극장 뒤편에 앉아 시상식을 지켜봐야 했다. 그녀는 이후에도 연기와 라디오 활동을 이어 갔다.",
+      "weather_context": "1940년 2월 29일, 미국 로스앤젤레스는 구름이 드문드문 낀 하늘을 드러냈다. 낮 12시부터 오후 3시 사이 평균 기온은 16.1°C였고, 이날 최저 6.7°C에서 최고 16.5°C까지 오갔다. 강수량은 0.03mm에 달했고, 바람은 최대 18.1km/h로 불었다.",
+      "significance": "할리우드에서 유색인 배우의 첫 아카데미 수상으로, 미국 영화계의 인종 장벽을 보여 주는 동시에 그 한계를 드러낸 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Hattie McDaniel (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hattie_McDaniel"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "hattie",
+      "mcdaniel",
+      "oscar",
+      "1940"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1940년 2월 29일, 미국 로스앤젤레스는 구름이 조금 낀 하늘이었다. 해티 맥대니얼이 《바람과 함께 사라지다》로 아프리카계 미국인 최초의 오스카를 받았다."
+  },
+  {
+    "id": "world-luxembourg-free-transit-2020",
+    "slug": "luxembourg-free-transit-2020",
+    "mmdd": "02-29",
+    "year": 2020,
+    "solar_year": 2020,
+    "display_date": "2020년 2월 29일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "룩셈부르크, 세계 최초로 전국 대중교통 무료화",
+    "one_liner": "2020년 2월 29일, 룩셈부르크가 기차와 버스, 전차를 모두 무료로 이용하는 세계 첫 국가가 됐다.",
+    "location": {
+      "name": "룩셈부르크 룩셈부르크시",
+      "country": "룩셈부르크",
+      "lat": 49.6116,
+      "lng": 6.1319
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": 61,
+      "temp_c": 10.6,
+      "temp_min_c": 4.4,
+      "temp_max_c": 11.8,
+      "precip_mm": 0.48,
+      "wind_kmh_max": 39.0,
+      "station_distance_km": 5.3,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.3km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.6116&longitude=6.1319&start_date=2020-02-29&end_date=2020-02-29&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2020년 2월 29일, 룩셈부르크에서 대중교통 무료화가 시행됐다. 기차와 버스, 전차의 2등석 요금을 없애고 국경을 오가는 통근 열차까지 무료로 둔 것이다. 교통 혼잡과 오염을 줄이고 국경 노동자들의 이동을 돕기 위한 조치로, 룩셈부르크는 전국 대중교통을 완전히 무료화한 첫 국가가 됐다.",
+      "weather_context": "2020년 2월 29일 룩셈부르크 룩셈부르크시는 하루 종일 비가 내렸다. 강수량은 0.48mm를 기록했으며, 최대 풍속은 39.0km/h였다. 낮 12시에서 오후 3시까지의 평균은 10.6°C였다. 하루 최저 4.4°C, 최고 11.8°C를 기록했다. 바람은 적지 않게 강했다.",
+      "significance": "대중교통을 공공 서비스로 돌린 첫 국가 사례로, 교통 정책과 기후 대응을 논하는 실험이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Luxembourg (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "luxembourg",
+      "free",
+      "transit",
+      "2020"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2020년 2월 29일, 룩셈부르크 룩셈부르크시는 빗방울이 떨어졌다. 룩셈부르크가 기차와 버스, 전차를 모두 무료로 이용하는 세계 첫 국가가 됐다."
   }
 ]

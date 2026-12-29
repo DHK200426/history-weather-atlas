@@ -150,5 +150,132 @@
       "verified": true
     },
     "whyThisDaySky": "2013년 11월 5일, 인도 동해안의 하늘을 뚫고 망갈리안이 화성으로 향했다."
+  },
+  {
+    "id": "world-susan-b-anthony-vote-1872",
+    "slug": "susan-b-anthony-vote-1872",
+    "mmdd": "11-05",
+    "year": 1872,
+    "solar_year": 1872,
+    "display_date": "1872년 11월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "수전 B. 앤서니, 여성 최초로 대통령 선거 투표",
+    "one_liner": "1872년 11월 5일, 수전 B. 앤서니가 여성에게 투표권이 없던 시절 대통령 선거 투표를 시도해 기소됐다.",
+    "location": {
+      "name": "미국 로체스터",
+      "country": "미국",
+      "lat": 43.1566,
+      "lng": -77.6088
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 5.1,
+      "temp_min_c": 0.7,
+      "temp_max_c": 9.5,
+      "precip_mm": 0.6,
+      "wind_kmh_max": null,
+      "station_distance_km": 21.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 21.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1872_TMIN_2m.nc?var=tmin&latitude=43.1566&longitude=282.3912&time_start=1872-11-05T00:00:00Z&time_end=1872-11-05T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1872년 11월 5일, 미국 여성 참정권 운동가 수전 B. 앤서니가 뉴욕주 로체스터의 투표소에서 대통령 선거 투표를 했다. 당시 여성의 투표는 불법이었고, 그녀는 연방 법원에서 벌금형을 선고받았다. 재판에서 그녀는 헌법이 보장한 시민의 권리를 근거로 항변했고, 이 사건은 여성 참정권 운동을 널리 알리는 계기가 됐다.",
+      "weather_context": "1872년 11월 5일, 미국 로체스터의 기온은 최저 0.7°C에서 최고 9.5°C 사이였고, 하루 평균 기온은 5.1°C였다. 강수량 0.6mm가 더해졌다. 하늘 상태에 관한 기록은 남아 있지 않다.",
+      "significance": "여성 투표권을 위해 공개적으로 법을 정면으로 마주한 상징적 사건이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Susan B. Anthony (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Susan_B._Anthony"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "susan",
+      "anthony",
+      "vote",
+      "1872"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1872년 11월 5일, 미국 로체스터는 최저 0.7°C에서 최고 9.5°C까지 오르내린 날이었다. 수전 B. 앤서니가 여성에게 투표권이 없던 시절 대통령 선거 투표를 시도해 기소됐다."
+  },
+  {
+    "id": "world-android-unveiled-2007",
+    "slug": "android-unveiled-2007",
+    "mmdd": "11-05",
+    "year": 2007,
+    "solar_year": 2007,
+    "display_date": "2007년 11월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "구글, 안드로이드 공개",
+    "one_liner": "2007년 11월 5일, 구글이 오픈소스 모바일 운영체제 안드로이드를 공개했다.",
+    "location": {
+      "name": "미국 마운틴뷰",
+      "country": "미국",
+      "lat": 37.422,
+      "lng": -122.0841
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 21.9,
+      "temp_min_c": 11.9,
+      "temp_max_c": 22.3,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.1,
+      "station_distance_km": 1.6,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.4220&longitude=-122.0841&start_date=2007-11-05&end_date=2007-11-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2007년 11월 5일, 구글이 스마트폰용 오픈소스 운영체제 안드로이드를 공개하며 오픈 핸드셋 얼라이언스를 발족했다. 리눅스 커널을 기반으로 한 이 플랫폼은 여러 제조사가 함께 쓸 수 있는 개방형 표준을 내세웠다. 첫 기기는 2008년에 나왔고, 안드로이드는 오늘날 세계에서 가장 널리 쓰이는 스마트폰 운영체제가 됐다.",
+      "weather_context": "2007년 11월 5일 미국 마운틴뷰는 구름 없이 맑은 날이었다. 낮 12시부터 오후 3시 사이 평균 기온은 21.9°C였고, 이날 최저 11.9°C에서 최고 22.3°C까지 오갔다. 강수량은 0.0mm에 그쳤으며, 바람은 최대 7.1km/h로 불었다.",
+      "significance": "개방형 모바일 플랫폼의 등장으로, 스마트폰 생태계와 앱 경제의 지형을 바꿨다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Android (operating system) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "android",
+      "unveiled",
+      "2007"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "2007년 11월 5일, 미국 마운틴뷰는 구름 없이 맑았다. 구글이 오픈소스 모바일 운영체제 안드로이드를 공개했다."
   }
 ]

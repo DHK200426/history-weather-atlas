@@ -142,5 +142,131 @@
     "whyThisDaySky": "2019년 7월 14일, 한여름의 영국 런던 윔블던 하늘은 잔뜩 흐렸다. 페더러의 챔피언십 포인트 두 개를 넘긴 조코비치가 5세트 타이브레이크 끝에 우승했다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-bastille-storming-1789",
+    "slug": "bastille-storming-1789",
+    "mmdd": "07-14",
+    "year": 1789,
+    "solar_year": 1789,
+    "display_date": "1789년 7월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "바스티유 감옥 습격 — 프랑스 혁명의 불꽃",
+    "one_liner": "1789년 7월 14일, 파리 시민들이 바스티유 감옥을 습격하며 프랑스 혁명에 불을 댕겼다.",
+    "location": {
+      "name": "프랑스 파리",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "The Storming of the Bastille ... which occurred in Paris, France, on 14 July 1789, was an act of political violence by revolutionary insurgents who attempted to storm and seize control of the medieval armoury, fortress, and political prison known as the Bastille.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Storming of the Bastille)",
+      "source_url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+    },
+    "editorial": {
+      "summary": "1789년 7월 14일, 파리 시민과 혁명 세력이 왕권의 상징인 바스티유 감옥을 습격했다. 네 시간 넘는 교전 끝에 성문이 열렸고, 수비대장이 처형되며 시민들은 탄약과 무기를 확보했다. 감옥에 갇힌 죄수는 일곱 명뿐이었지만 이 사건은 프랑스 혁명의 불꽃이 됐고, 7월 14일은 오늘날 프랑스의 공휴일이 됐다.",
+      "weather_context": "1789년 7월 14일, 파리의 그날 날씨를 수치로 적은 기상 관측 기록은 확인되지 않는다. 사건을 다룬 기록에도 기온이나 강수량을 잰 자료는 없다.",
+      "significance": "프랑스 혁명의 상징적 출발점으로, 절대왕정에 맞선 시민 혁명의 이미지를 세계에 남겼다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Storming of the Bastille (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "bastille",
+      "storming",
+      "1789"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1789년 7월 14일, 프랑스 파리의 그날 날씨는 기록으로 남아 있지 않다. 파리 시민들이 바스티유 감옥을 습격하며 프랑스 혁명에 불을 댕겼다."
+  },
+  {
+    "id": "world-goodall-gombe-1960",
+    "slug": "goodall-gombe-1960",
+    "mmdd": "07-14",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 7월 14일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "제인 구달, 고메 보호구역에 도착 — 침팬지 연구 시작",
+    "one_liner": "1960년 7월 14일, 26세의 제인 구달이 탄자니아 고메 보호구역에 들어가 야생 침팬지 연구를 시작했다.",
+    "location": {
+      "name": "탄자니아 고메",
+      "country": "탄자니아",
+      "lat": -4.6333,
+      "lng": 29.6333
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 24.9,
+      "temp_min_c": 22.6,
+      "temp_max_c": 25.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.7,
+      "station_distance_km": 4.6,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.6km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.6333&longitude=29.6333&start_date=1960-07-14&end_date=1960-07-14&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 7월 14일, 영국 출신의 제인 구달이 탄자니아의 고메 강 보호구역에 도착해 침팬지 야외 연구를 시작했다. 고고학자 루이스 리키의 권유로 나선 이 연구에서 그녀는 침팬지가 풀잎으로 흰개미를 낚아먹는 도구 사용을 한다는 사실을 밝혀냈다. 60년 넘게 이어진 고메의 연구는 인간과 가까운 영장류의 사회와 행동을 이해하는 기초가 됐다.",
+      "weather_context": "1960년 7월 14일 하루, 탄자니아 고메는 흐린 날이었다. 12~15시 평균 기온은 24.9°C였다. 이날 기온은 최저 22.6°C에서 최고 25.0°C까지 오르내렸다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 13.7km/h로 불었다.",
+      "significance": "야생 침팬지의 도구 사용과 사회성을 밝혀 영장류학과 진화 이해를 바꾼 현장 연구의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Jane Goodall (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Jane_Goodall"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "goodall",
+      "gombe",
+      "1960"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1960년 7월 14일, 탄자니아 고메는 짙게 흐렸다. 제인 구달이 탄자니아 고메 보호구역에 들어가 야생 침팬지 연구를 시작했다."
   }
 ]

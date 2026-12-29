@@ -146,5 +146,132 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1831년 12월 27일, 오랫동안 기다린 동풍이 부는 맑은 겨울날 비글호가 플리머스를 떠났다."
+  },
+  {
+    "id": "world-peter-pan-premiere-1904",
+    "slug": "peter-pan-premiere-1904",
+    "mmdd": "12-27",
+    "year": 1904,
+    "solar_year": 1904,
+    "display_date": "1904년 12월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "연극 《피터 팬》 초연",
+    "one_liner": "1904년 12월 27일, J. M. 배리의 연극 《피터 팬》이 런던에서 초연됐다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 1.9,
+      "temp_min_c": -0.3,
+      "temp_max_c": 4.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 11.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 11.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1904_TMIN_2m.nc?var=tmin&latitude=51.5074&longitude=0.0000&time_start=1904-12-27T00:00:00Z&time_end=1904-12-27T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1904년 12월 27일, 스코틀랜드 작가 제임스 매튜 배리의 연극 《피터 팬, 혹은 어른이 되지 않는 소년》이 런던의 듀크 오브 요크스 극장에서 초연됐다. 나라 잃은 땅 네버랜드에서 웬디와 아이들과 모험을 즐기는 소년 피터 팬의 이야기는 큰 인기를 얻었다. 이 연극은 뒤에 소설과 애니메이션으로 이어지며 전 세계 어린이 문학의 고전이 됐다.",
+      "weather_context": "1904년 12월 27일, 영국 런던의 최저 -0.3°C에서 최고 4.0°C까지 오갔고, 하루 평균은 1.9°C였다. 강수량은 0.0mm를 기록했다. 구름이 어느 정도였는지는 기록이 남아 있지 않다.",
+      "significance": "영국 아동 연극의 고전이 탄생해, 오늘날까지 이어지는 피터 팬 신화의 출발점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Peter Pan (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "peter",
+      "pan",
+      "premiere",
+      "1904"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1904년 12월 27일, 영국 런던의 기온은 최저 -0.3°C에서 최고 4.0°C 사이였다. J. M. 배리의 연극 《피터 팬》이 런던에서 초연됐다."
+  },
+  {
+    "id": "kr-trusteeship-misreport-1945",
+    "slug": "trusteeship-misreport-1945",
+    "mmdd": "12-27",
+    "year": 1945,
+    "solar_year": 1945,
+    "display_date": "1945년 12월 27일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "신탁통치 오보 사건 — 모스크바 회의 보도",
+    "one_liner": "1945년 12월 27일, 모스크바 3국 외상회의 결과가 잘못 보도되며 신탁통치 반대 운동이 서울에서 번졌다.",
+    "location": {
+      "name": "대한민국 서울",
+      "country": "대한민국",
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 0.0,
+      "temp_min_c": -7.6,
+      "temp_max_c": 1.5,
+      "precip_mm": 0.25,
+      "wind_kmh_max": 21.5,
+      "station_distance_km": 1.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1945-12-27&end_date=1945-12-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1945년 12월 27일, 모스크바에서 열린 미국과 영국, 소련 3국 외상회의가 한국 신탁통치 구상을 담은 공동성명을 발표했다. 동아일보 등 신문들이 신탁통치를 곧바로 시행하는 것처럼 잘못 보도하면서 서울 시내에 반대 시위가 일어났다. 이 오보 사건은 믿음과 정치적 대응이 뒤섞이며 남북 분단과 좌우 대립을 깊게 만든 장면으로 남았다.",
+      "weather_context": "1945년 12월 27일, 겨울의 대한민국 서울에는 눈발이 흩날렸다. 하루 기온은 최저 -7.6°C에서 최고 1.5°C까지 올랐고, 낮 12~15시 평균은 0.0°C였다. 강수량은 0.25mm였고, 최대 풍속은 21.5km/h였다.",
+      "significance": "해방 직후 신탁통치 논쟁이 폭발하며 좌우 대립과 분단의 흐름을 굳힌 사건이다.",
+      "sources": [
+        {
+          "title": "위키백과 — 신탁통치 오보 사건 (CC BY-SA 4.0)",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%83%81%ED%86%B5%EC%B9%98_%EC%98%A4%EB%B3%B4%EC%82%AC%EA%B1%B4"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "trusteeship",
+      "misreport",
+      "1945"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1945년 12월 27일, 대한민국 서울은 눈이 내리는 날이었다. 모스크바 3국 외상회의 결과가 잘못 보도되며 신탁통치 반대 운동이 서울에서 번졌다."
   }
 ]

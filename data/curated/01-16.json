@@ -131,5 +131,132 @@
     "whyThisDaySky": "2007년 1월 16일, 미국 캘리포니아주 로스가토스는 구름이 드문드문 낀 날이었다. 한낮 기온은 9.1°C를 가리켰다. 넷플릭스가 스트리밍 서비스를 시작하며 1,000편의 영화가 인터넷으로 전해졌다.",
     "time_of_day": null,
     "local_time_label": null
+  },
+  {
+    "id": "world-don-quixote-published-1605",
+    "slug": "don-quixote-published-1605",
+    "mmdd": "01-16",
+    "year": 1605,
+    "solar_year": 1605,
+    "display_date": "1605년 1월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "《돈키호테》 1부 마드리드에서 출간",
+    "one_liner": "1605년 1월 16일, 세르반테스의 소설 《돈키호테》 1부가 마드리드에서 출간됐다.",
+    "location": {
+      "name": "스페인 마드리드",
+      "country": "스페인",
+      "lat": 40.4168,
+      "lng": -3.7038
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "Don Quixote is a novel by Miguel de Cervantes, written in Early Modern Spanish and published in two parts in 1605 and 1615.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Don Quixote)",
+      "source_url": "https://en.wikipedia.org/wiki/Don_Quixote"
+    },
+    "editorial": {
+      "summary": "1605년 1월 16일, 미겔 데 세르반테스의 소설 《돈키호테》 1부가 마드리드에서 처음 인쇄됐다. 라만차의 가난한 귀족 알론소 키하노가 기사 소설에 빠져 돈키호테로 이름을 바꾸고, 농부 산초 판사를 종자로 삼아 모험을 떠나는 이야기다. 기사도를 패러디하면서도 현실과 이상을 함께 비추는 근대 소설의 출발점으로 꼽힌다.",
+      "weather_context": "1605년 1월 16일, 마드리드의 그날 날씨를 적은 기록은 확인되지 않는다. 겨울의 카스티야 지역이었지만 기온을 재는 관측 기록은 없었다.",
+      "significance": "서구 문학사에서 첫 근대 소설로 평가받으며, 오늘날까지 가장 널리 번역되는 책 중 하나가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Don Quixote (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "don",
+      "quixote",
+      "published",
+      "1605"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1605년 1월 16일, 스페인 마드리드의 그날 날씨는 기록으로 남아 있지 않다. 세르반테스의 《돈키호테》 1부가 마드리드에서 처음 출간됐다."
+  },
+  {
+    "id": "world-shah-exile-1979",
+    "slug": "shah-exile-1979",
+    "mmdd": "01-16",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 1월 16일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "이란 샤 팔레비, 망명길에 오르다",
+    "one_liner": "1979년 1월 16일, 이란의 마지막 샤 모하마드 레자 팔라비가 혁명 와중에 망명길에 올라 2,500년 왕정의 종말이 시작됐다.",
+    "location": {
+      "name": "이란 테헤란",
+      "country": "이란",
+      "lat": 35.6892,
+      "lng": 51.389
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 6.5,
+      "temp_min_c": -3.0,
+      "temp_max_c": 6.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 7.9,
+      "station_distance_km": 3.8,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.8km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6892&longitude=51.3890&start_date=1979-01-16&end_date=1979-01-16&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 1월 16일, 이란의 마지막 샤 모하마드 레자 팔라비가 가족과 함께 테헤란을 떠나 이집트로 망명했다. 반정부 시위와 석유 노동자 파업이 전국으로 번진 가운데, 실권을 맡긴 샤푸르 바크티야르 내각도 사태를 수습하지 못했다. 2월 1일 호메이니가 귀국했고, 2월 11일 혁명 세력이 정권을 장악하며 이란 이슬람 공화국이 들어섰다.",
+      "weather_context": "1979년 1월 16일, 이란 테헤란의 하늘은 구름이 많이 끼어 있었다. 이날 기온은 최저 -3.0°C에서 최고 6.9°C까지 오갔고, 낮 12~15시 평균은 6.5°C를 기록했다. 비는 없었고 강수량은 0.0mm, 최대 풍속은 7.9km/h였다.",
+      "significance": "2,500년 이어진 페르시아 왕정이 무너지고 이슬람 공화국이 출범하는 이란 혁명의 결정적 장면이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Mohammad Reza Pahlavi (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Mohammad_Reza_Pahlavi"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "shah",
+      "exile",
+      "1979"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1979년 1월 16일, 이란 테헤란은 구름이 하늘을 크게 덮고 있었다. 이란의 마지막 샤 모하마드 레자 팔라비가 테헤란을 떠나 망명길에 올랐다."
   }
 ]

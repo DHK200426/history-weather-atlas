@@ -147,5 +147,131 @@
     "whyThisDaySky": "2016년 2월 7일 오전, 평안북도 동창리의 겨울 하늘을 가르며 장거리 로켓 광명성 4호가 떠올랐다.",
     "time_of_day": "morning",
     "local_time_label": "오전 9시 30분경 (KST)"
+  },
+  {
+    "id": "world-pinocchio-premiere-1940",
+    "slug": "pinocchio-premiere-1940",
+    "mmdd": "02-07",
+    "year": 1940,
+    "solar_year": 1940,
+    "display_date": "1940년 2월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "디즈니 《피노키오》 초연",
+    "one_liner": "1940년 2월 7일, 디즈니 장편 애니메이션 《피노키오》가 뉴욕의 센터 극장에서 초연됐다.",
+    "location": {
+      "name": "미국 뉴욕",
+      "country": "미국",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "drizzle",
+      "label": "이슬비",
+      "wmo_code": 51,
+      "temp_c": 4.0,
+      "temp_min_c": -0.4,
+      "temp_max_c": 8.9,
+      "precip_mm": 0.05,
+      "wind_kmh_max": 18.3,
+      "station_distance_km": 4.2,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 4.2km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=1940-02-07&end_date=1940-02-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1940년 2월 7일, 월트 디즈니의 두 번째 장편 애니메이션 《피노키오》가 뉴욕 센터 극장에서 막을 올렸다. 이탈리아 작가 카를로 콜로디의 동화를 바탕으로 나무 인형 피노키오가 진짜 사람이 되기 위해 겪는 모험을 그렸고, '별은 빛나건만'과 '내가 있을 때' 같은 노래가 사랑받았다. 개봉 당시 흥행은 아쉬웠지만 뒤에 애니메이션 역사의 고전으로 자리 잡았다.",
+      "weather_context": "1940년 2월 7일 미국 뉴욕에는 이슬비가 내렸다. 기온은 최저 -0.4°C에서 최고 8.9°C까지 오르는 가운데 낮 12~15시 평균 4.0°C를 보였다. 강수량은 0.05mm, 최대 풍속은 18.3km/h를 기록했다.",
+      "significance": "디즈니 초기 장편의 예술적 절정을 보여 주며, 세계 애니메이션의 기준을 높인 작품이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Pinocchio (1940 film) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pinocchio_(1940_film)"
+        }
+      ]
+    },
+    "card_tone": "drizzle-night",
+    "tags": [
+      "pinocchio",
+      "premiere",
+      "1940"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1940년 2월 7일, 미국 뉴욕은 가느다란 이슬비가 떨어졌다. 디즈니의 장편 애니메이션 《피노키오》가 뉴욕 센터 극장에서 초연됐다."
+  },
+  {
+    "id": "world-maastricht-treaty-1992",
+    "slug": "maastricht-treaty-1992",
+    "mmdd": "02-07",
+    "year": 1992,
+    "solar_year": 1992,
+    "display_date": "1992년 2월 7일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마스트리흐트 조약 체결 — 유럽연합의 기초",
+    "one_liner": "1992년 2월 7일, 유럽공동체 12개국이 마스트리흐트 조약에 서명하며 유럽연합의 기초를 놓았다.",
+    "location": {
+      "name": "네덜란드 마스트리흐트",
+      "country": "네덜란드",
+      "lat": 50.8514,
+      "lng": 5.691
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 2,
+      "temp_c": 8.6,
+      "temp_min_c": 2.4,
+      "temp_max_c": 8.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 13.2,
+      "station_distance_km": 5.4,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.8514&longitude=5.6910&start_date=1992-02-07&end_date=1992-02-07&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1992년 2월 7일, 유럽공동체 12개국 대표가 네덜란드 마스트리흐트에서 유럽연합 조약에 서명했다. 조약은 유럽 시민권, 공동 외교와 안보 정책, 단일 통화 도입을 위한 일정을 정하고 유럽의회 권한을 넓혔다. 각국 비준을 거쳐 1993년 11월 발효됐고, 1999년 유로가 출범했다.",
+      "weather_context": "1992년 2월 7일, 네덜란드 마스트리흐트는 구름이 가득한 하늘을 드러냈다. 비는 내리지 않아 강수량은 0.0mm였고, 최대 풍속은 13.2km/h였다. 이날 낮 12~15시 평균은 8.6°C로, 최저 2.4°C에서 최고 8.9°C 사이의 기온 분포를 보였다.",
+      "significance": "오늘날 유럽연합과 유로화의 법적 토대를 놓은 조약으로, 유럽 통합의 새 단계를 열었다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Maastricht Treaty (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Maastricht_Treaty"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "maastricht",
+      "treaty",
+      "1992"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1992년 2월 7일, 네덜란드 마스트리흐트는 구름이 많은 하늘이었다. 유럽공동체 12개국이 마스트리흐트 조약에 서명하며 유럽연합의 기초를 놓았다."
   }
 ]

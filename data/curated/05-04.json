@@ -150,5 +150,132 @@
       "verified": true
     },
     "whyThisDaySky": "1919년 5월 4일, 중국 베이징 톈안먼의 기온은 최저 10.8°C에서 최고 27.6°C 사이였다. 수천 학생이 모여 중국을 바꿀 함성을 질렀다."
+  },
+  {
+    "id": "world-panama-canal-work-1904",
+    "slug": "panama-canal-work-1904",
+    "mmdd": "05-04",
+    "year": 1904,
+    "solar_year": 1904,
+    "display_date": "1904년 5월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "미국, 파나마 운하 공사 착수",
+    "one_liner": "1904년 5월 4일, 미국이 파나마 운하 공사에 착수했다.",
+    "location": {
+      "name": "파나마 파나마시티",
+      "country": "파나마",
+      "lat": 8.9824,
+      "lng": -79.5199
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 26.6,
+      "temp_min_c": 25.6,
+      "temp_max_c": 27.7,
+      "precip_mm": 11.5,
+      "wind_kmh_max": null,
+      "station_distance_km": 24.6,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 24.6km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1904_TMIN_2m.nc?var=tmin&latitude=8.9824&longitude=280.4801&time_start=1904-05-04T00:00:00Z&time_end=1904-05-04T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1904년 5월 4일, 미국이 파나마 운하 공사에 본격적으로 들어갔다. 프랑스가 실패한 뒤 파나마가 콜롬비아에서 독립하자 미국은 운하 지대 조약을 맺고 공사를 넘겨받았다. 열대 질병과 대규모 굴착을 갑문식 설계로 넘어섰고, 운하는 1914년에 열렸다.",
+      "weather_context": "1904년 5월 4일 파나마 파나마시티에는 비가 이어졌다. 강수량은 11.5mm로 집계됐다. 하루 평균 기온 26.6°C, 최저 25.6°C에서 최고 27.7°C까지의 기온 분포였다.",
+      "significance": "대서양과 태평양을 잇는 항로로 세계 교역의 흐름을 바꿔 놓은 운하 건설의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Panama Canal (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "panama",
+      "canal",
+      "work",
+      "1904"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1904년 5월 4일, 파나마 파나마시티는 빗방울이 떨어졌다. 미국이 파나마 운하 공사에 본격적으로 착수했다."
+  },
+  {
+    "id": "world-thatcher-pm-1979",
+    "slug": "thatcher-pm-1979",
+    "mmdd": "05-04",
+    "year": 1979,
+    "solar_year": 1979,
+    "display_date": "1979년 5월 4일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "마거릿 대처, 영국 첫 여성 총리 취임",
+    "one_liner": "1979년 5월 4일, 마거릿 대처가 영국 최초의 여성 총리로 취임했다.",
+    "location": {
+      "name": "영국 런던",
+      "country": "영국",
+      "lat": 51.5034,
+      "lng": -0.1276
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 8.4,
+      "temp_min_c": -0.4,
+      "temp_max_c": 9.0,
+      "precip_mm": 0.03,
+      "wind_kmh_max": 15.0,
+      "station_distance_km": 2.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 2.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5034&longitude=-0.1276&start_date=1979-05-04&end_date=1979-05-04&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1979년 5월 4일, 보수당이 총선에서 승리하면서 마거릿 대처가 영국 첫 여성 총리에 취임했다. 그녀는 국유기업 민영화와 규제 완화, 긴축 재정을 밀어붙여 '대처주의'라 불리는 정책을 만들었다. 소련 언론이 붙인 '철의 여인'이라는 별명은 그녀의 강경한 정치 스타일을 상징하게 됐다.",
+      "weather_context": "1979년 5월 4일 하루, 영국 런던은 구름이 드문드문 낀 날이었다. 강수량은 0.03mm를 기록했으며, 최대 풍속은 15.0km/h였다. 낮 12~15시 평균은 8.4°C, 하루 최저 -0.4°C와 최고 9.0°C 사이였다.",
+      "significance": "영국 첫 여성 총리의 등장으로, 20세기 후반 서구의 경제·복지 정책 방향을 바꿔 놓았다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Margaret Thatcher (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Thatcher"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "thatcher",
+      "pm",
+      "1979"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1979년 5월 4일, 영국 런던은 구름이 조금 끼어 있었다. 마거릿 대처가 영국 최초의 여성 총리로 취임했다."
   }
 ]

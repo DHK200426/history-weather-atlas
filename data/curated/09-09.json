@@ -139,5 +139,131 @@
       "verified": true
     },
     "whyThisDaySky": "1945년 9월 9일, 구름이 드문드문 낀 날이었다. 조선총독부가 미군에 항복 서명을 했다."
+  },
+  {
+    "id": "world-herschel-photograph-1839",
+    "slug": "herschel-photograph-1839",
+    "mmdd": "09-09",
+    "year": 1839,
+    "solar_year": 1839,
+    "display_date": "1839년 9월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "존 허셜, 최초의 유리판 사진 촬영",
+    "one_liner": "1839년 9월 9일, 존 허셜이 유리판을 이용해 최초의 사진을 찍었다.",
+    "location": {
+      "name": "영국 슬라우",
+      "country": "영국",
+      "lat": 51.5105,
+      "lng": -0.595
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 15.7,
+      "temp_min_c": 12.2,
+      "temp_max_c": 19.2,
+      "precip_mm": 4.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 41.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 41.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1839_TMIN_2m.nc?var=tmin&latitude=51.5105&longitude=0.0000&time_start=1839-09-09T00:00:00Z&time_end=1839-09-09T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1839년 9월 9일, 영국의 천문학자 존 허셜이 유리판에 상을 새기는 방식으로 사진을 만들었다. 그는 용해된 유리 위에 감광 물질을 발라 30초가량 노출해 망원경의 모습을 기록했다. 이 실험은 훗날 유리 건판 사진술과 천체 사진의 길을 열었다.",
+      "weather_context": "1839년 9월 9일, 가을의 영국 슬라우에는 비가 이어졌다. 평균 기온은 15.7°C였고, 최저 12.2°C에서 최고 19.2°C 사이였다. 강수량은 4.0mm였다.",
+      "significance": "사진술이 발명 직후 새로운 소재로 확장되는 데 기여한 초기 사진 실험이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — John Herschel (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/John_Herschel"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "herschel",
+      "photograph",
+      "1839"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1839년 9월 9일, 영국 슬라우는 비가 내렸다. 존 허셜이 유리판을 이용해 최초의 사진을 찍었다."
+  },
+  {
+    "id": "kr-dprk-established-1948",
+    "slug": "dprk-established-1948",
+    "mmdd": "09-09",
+    "year": 1948,
+    "solar_year": 1948,
+    "display_date": "1948년 9월 9일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "조선민주주의인민공화국 수립",
+    "one_liner": "1948년 9월 9일, 김일성을 수반으로 조선민주주의인민공화국이 수립되며 분단 체제가 굳어졌다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평양",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.0392,
+      "lng": 125.7625
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 1,
+      "temp_c": 26.4,
+      "temp_min_c": 18.0,
+      "temp_max_c": 27.1,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 17.7,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1948-09-09&end_date=1948-09-09&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1948년 9월 9일, 평양에서 조선민주주의인민공화국이 수립됐다. 남쪽의 대한민국 정부 수립에 이어 북쪽에서도 별도의 정부가 세워지면서 한반도의 분단이 제도로 굳어졌다. 김일성을 내각 수상으로 한 이 정부는 소련의 후원 아래 들어섰고, 1950년 한국전쟁으로 이어졌다.",
+      "weather_context": "1948년 9월 9일, 조선민주주의인민공화국 평양은 구름이 드문드문 낀 하늘을 드러냈다. 12~15시 평균 기온은 26.4°C였다. 이날 기온은 최저 18.0°C에서 최고 27.1°C까지 오르내렸다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 17.7km/h였다.",
+      "significance": "한반도에 두 개의 정부가 세워져 분단 체제가 제도화되는 결정적 분기점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — North Korea (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/North_Korea"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "dprk",
+      "established",
+      "1948"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1948년 9월 9일, 조선민주주의인민공화국 평양은 구름이 조금 낀 하늘이었다. 평양에서 김일성을 수반으로 조선민주주의인민공화국이 수립되며 분단 체제가 굳어졌다."
   }
 ]

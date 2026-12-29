@@ -76,5 +76,133 @@
     "whyThisDaySky": "1972년 12월 13일, 휴스턴 관제실의 하늘 너머에서 아폴로 17호의 두 우주비행사가 달 표면의 마지막 발자국을 남겼다.",
     "time_of_day": "night",
     "local_time_label": "미국 동부 시간 오후 17:25경 시작"
+  },
+  {
+    "id": "world-tasman-new-zealand-1642",
+    "slug": "tasman-new-zealand-1642",
+    "mmdd": "12-13",
+    "year": 1642,
+    "solar_year": 1642,
+    "display_date": "1642년 12월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아벨 태즈먼, 뉴질랜드 첫 목격",
+    "one_liner": "1642년 12월 13일, 네덜란드 탐험가 아벨 태즈먼이 유럽인으로는 처음 뉴질랜드 해안을 목격했다.",
+    "location": {
+      "name": "뉴질랜드 골든베이",
+      "country": "뉴질랜드",
+      "lat": -40.75,
+      "lng": 172.6833
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "He then sailed northeast, and was the first European to discover the west coast of New Zealand, which he named Staten Landt.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Abel Tasman)",
+      "source_url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+    },
+    "editorial": {
+      "summary": "1642년 12월 13일, 네덜란드 동인도회사의 아벨 태즈먼이 이끄는 탐험대가 뉴질랜드 남섬 서해안을 처음 보았다. 태즈먼은 이 땅을 스타텐란트라 이름 붙였고, 뒤에 네덜란드의 제란트주를 따 뉴질랜드로 불리게 됐다. 탐험대는 마오리족과 충돌해 네 명이 숨지는 등 큰 성과를 거두지 못했지만, 뉴질랜드가 유럽에 알려지는 첫 장면이었다.",
+      "weather_context": "1642년 12월 13일, 뉴질랜드 해안의 그날 날씨를 적은 기록은 확인되지 않는다. 탐험대의 항해 일지에도 기온이나 강수량을 잰 수치는 남아 있지 않다.",
+      "significance": "유럽인과 뉴질랜드 마오리 사회의 첫 접촉으로, 뉴질랜드가 세계에 알려진 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Abel Tasman (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+        }
+      ]
+    },
+    "card_tone": "cloud-cold",
+    "tags": [
+      "tasman",
+      "zealand",
+      "1642"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1642년 12월 13일, 뉴질랜드 골든베이의 그날 날씨는 기록으로 남아 있지 않다. 네덜란드 탐험가 아벨 태즈먼이 유럽인으로는 처음 뉴질랜드 해안을 목격했다."
+  },
+  {
+    "id": "world-saddam-captured-2003",
+    "slug": "saddam-captured-2003",
+    "mmdd": "12-13",
+    "year": 2003,
+    "solar_year": 2003,
+    "display_date": "2003년 12월 13일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "사담 후세인 체포",
+    "one_liner": "2003년 12월 13일, 미군이 이라크 티크리트 인근 은신처에서 전 대통령 사담 후세인을 체포했다.",
+    "location": {
+      "name": "이라크 티크리트",
+      "country": "이라크",
+      "lat": 34.5889,
+      "lng": 43.6772
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "overcast",
+      "label": "흐림",
+      "wmo_code": 3,
+      "temp_c": 7.9,
+      "temp_min_c": 1.6,
+      "temp_max_c": 15.7,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 11.9,
+      "station_distance_km": 4.4,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 사건 현지 시각 20시(분 30) 기준(격자 중심 거리 4.4km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.5889&longitude=43.6772&start_date=2003-12-13&end_date=2003-12-13&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "2003년 12월 13일 밤, 미군이 이라크 티크리트 남쪽 아드다우르의 농가 지하 은신처에서 사담 후세인을 체포했다. 이라크 전쟁 개전 8개월 만의 체포로, 작전명은 '레드 던'이었다. 이라크 과도정부는 그를 처벌할 재판을 열었고, 후세인은 2006년 반인도적 범죄로 사형을 선고받아 처형됐다.",
+      "weather_context": "2003년 12월 13일, 이라크 티크리트의 하늘은 잔뜩 흐렸다. 20시 30분의 기온은 7.9°C였다. 하루 기온은 최저 1.6°C에서 최고 15.7°C 사이였다. 비나 눈 없이 강수량은 0.0mm였고, 바람은 최대 11.9km/h로 불었다.",
+      "significance": "독재 정권의 붕괴를 상징하는 체포로, 전후 이라크 정치 재편의 분기점이 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Capture of Saddam Hussein (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Capture_of_Saddam_Hussein"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "saddam",
+      "captured",
+      "2003"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "time_of_day": "night",
+    "local_time_label": "밤 8시 30분",
+    "whyThisDaySky": "2003년 12월 13일, 이라크 티크리트는 흐렸다. 미군이 이라크 티크리트 인근 은신처에서 전 대통령 사담 후세인을 체포했다."
   }
 ]

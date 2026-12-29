@@ -142,5 +142,131 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "2008년 9월 23일, 미국 뉴욕 T-모바일 공개 행사는 맑게 갠 날이었다. 한낮 기온은 20.5°C를 가리켰다. 이날 미국 뉴욕에서 T-모바일이 첫 안드로이드 스마트폰 G1을 공개했다."
+  },
+  {
+    "id": "world-nintendo-founded-1889",
+    "slug": "nintendo-founded-1889",
+    "mmdd": "09-23",
+    "year": 1889,
+    "solar_year": 1889,
+    "display_date": "1889년 9월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "닌텐도 설립 — 교토의 신흥 장난감 회사",
+    "one_liner": "1889년 9월 23일, 야마우치 후사지로가 교토에서 화투를 만드는 작은 회사 닌텐도를 세웠다.",
+    "location": {
+      "name": "일본 교토",
+      "country": "일본",
+      "lat": 35.0116,
+      "lng": 135.7681
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "rain",
+      "label": "비",
+      "wmo_code": null,
+      "temp_c": 18.1,
+      "temp_min_c": 15.0,
+      "temp_max_c": 21.2,
+      "precip_mm": 10.7,
+      "wind_kmh_max": null,
+      "station_distance_km": 31.2,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 31.2km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1889_TMIN_2m.nc?var=tmin&latitude=35.0116&longitude=135.7681&time_start=1889-09-23T00:00:00Z&time_end=1889-09-23T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1889년 9월 23일, 야마우치 후사지로가 일본 교토에서 하나후다(화투)를 만드는 '야마우치 닌텐도'를 창업했다. 작은 장난감 회사로 출발한 닌텐도는 20세기 후반 전자 오락에 뛰어들어 슈퍼마리오와 젤다의 전설 등 세계적 게임을 만들었다. 130년이 넘는 역사의 닌텐도는 오늘날 세계 최대 게임 기업 중 하나가 됐다.",
+      "weather_context": "1889년 9월 23일, 일본 교토에는 비가 내렸다. 하루 평균 기온은 18.1°C였고, 최저 15.0°C에서 최고 21.2°C까지 오갔다. 강수량은 10.7mm였다.",
+      "significance": "작은 화투 회사에서 출발해 세계적 게임 기업으로 성장한 닌텐도의 창업일이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — History of Nintendo (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/History_of_Nintendo"
+        }
+      ]
+    },
+    "card_tone": "rain",
+    "tags": [
+      "nintendo",
+      "founded",
+      "1889"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1889년 9월 23일, 일본 교토는 비가 내렸다. 야마우치 후사지로가 교토에서 화투를 만드는 작은 회사 닌텐도를 세웠다."
+  },
+  {
+    "id": "world-checkers-speech-1952",
+    "slug": "checkers-speech-1952",
+    "mmdd": "09-23",
+    "year": 1952,
+    "solar_year": 1952,
+    "display_date": "1952년 9월 23일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "닉슨, '체커스 연설' — 반려견 이름을 내세운 변명",
+    "one_liner": "1952년 9월 23일, 리처드 닉슨이 후원금 논란을 반려견 체커스의 이야기로 넘기며 정치 생명을 건졌다.",
+    "location": {
+      "name": "미국 로스앤젤레스",
+      "country": "미국",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 34.4,
+      "temp_min_c": 18.2,
+      "temp_max_c": 35.0,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 15.6,
+      "station_distance_km": 1.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=1952-09-23&end_date=1952-09-23&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1952년 9월 23일, 공화당 부통령 후보 리처드 닉슨이 로스앤젤레스에서 30분간 텔레비전 연설을 했다. 후원금 논란을 반박하며 그는 평생 모든 내역을 공개했고, 아이들이 애타게 찾는 반려견 체커스는 어떤 경우에도 팔지 않겠다고 말해 시청자의 호응을 얻었다. 연설 뒤 공화당 전국위원회에 지지 전화가 쏟아지며 그는 후보직을 지켰다.",
+      "weather_context": "1952년 9월 23일, 미국 로스앤젤레스는 구름 없이 맑은 하늘을 드러냈다. 정오부터 오후 3시 무렵까지 평균 34.4°C를 기록했으며, 이날 최저 18.2°C에서 최고 35.0°C까지 오갔다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 15.6km/h였다. 한낮에는 다소 더웠다.",
+      "significance": "텔레비전이 후보의 개인 이미지를 직접 호소하는 정치 매체로 자리 잡은 초기 대표 사례다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Checkers speech (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Checkers_speech"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "checkers",
+      "speech",
+      "1952"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1952년 9월 23일, 미국 로스앤젤레스는 쾌청한 하늘이 펼쳐졌다. 리처드 닉슨이 후원금 논란을 반려견 체커스의 이야기로 넘기며 정치 생명을 건졌다."
   }
 ]

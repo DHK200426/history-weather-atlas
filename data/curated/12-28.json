@@ -143,5 +143,134 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1895년 12월 28일, 비가 내린 날이었다. 이날 프랑스 파리 그랑 카페에서 뤼미에르 형제가 첫 유료 영화 상영을 열었다."
+  },
+  {
+    "id": "world-indian-national-congress-1885",
+    "slug": "indian-national-congress-1885",
+    "mmdd": "12-28",
+    "year": 1885,
+    "solar_year": 1885,
+    "display_date": "1885년 12월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "인도 국민회의 창립 — 인도 독립 운동의 산실",
+    "one_liner": "1885년 12월 28일, 인도 국민회의가 뭄바이에서 창립되며 인도 독립 운동이 조직화됐다.",
+    "location": {
+      "name": "인도 뭄바이",
+      "country": "인도",
+      "lat": 18.9388,
+      "lng": 72.8354
+    },
+    "weather": {
+      "grade": "B",
+      "measurement": "reanalysis",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": 24.0,
+      "temp_min_c": 15.8,
+      "temp_max_c": 32.2,
+      "precip_mm": 0.0,
+      "wind_kmh_max": null,
+      "station_distance_km": 48.8,
+      "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 48.8km — 국지 기상과 오차 가능)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1885_TMIN_2m.nc?var=tmin&latitude=18.9388&longitude=72.8354&time_start=1885-12-28T00:00:00Z&time_end=1885-12-28T23:59:59Z&accept=csv"
+    },
+    "editorial": {
+      "summary": "1885년 12월 28일, 인도 뭄바이의 고쿨다스 테자팔 산스크리트 대학에서 72명의 대표가 모여 인도 국민회의를 창립했다. 영국 식민지에서 태어난 첫 현대적 민족 운동 조직으로, 초기에는 온건한 청원과 개혁을 내세웠다. 이후 간디의 지도 아래 전국적 독립 운동의 주도 세력이 되어 1947년 인도 독립을 이끌었다.",
+      "weather_context": "1885년 12월 28일 인도 뭄바이의 하루 평균 24.0°C, 최저 15.8°C에서 최고 32.2°C까지 오르내렸다. 강수량은 0.0mm로 비나 눈은 내리지 않았다. 하늘의 모습은 기록으로 전해지지 않는다.",
+      "significance": "인도 독립 운동을 이끈 최대 정당의 창립으로, 영국 식민지 아시아의 민족 운동에 큰 영향을 미쳤다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Indian National Congress (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "indian",
+      "national",
+      "congress",
+      "1885"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1885년 12월 28일, 인도 뭄바이의 기온은 최저 15.8°C에서 최고 32.2°C 사이였다. 인도 국민회의가 뭄바이에서 창립되며 인도 독립 운동이 조직화됐다."
+  },
+  {
+    "id": "kr-kim-il-sung-president-1972",
+    "slug": "kim-il-sung-president-1972",
+    "mmdd": "12-28",
+    "year": 1972,
+    "solar_year": 1972,
+    "display_date": "1972년 12월 28일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "korean-modern",
+    "region": "kr",
+    "scope": "global",
+    "title": "김일성, 북한 국가주석 취임",
+    "one_liner": "1972년 12월 28일, 새 헌법에 따라 김일성이 조선민주주의인민공화국 국가주석에 취임했다.",
+    "location": {
+      "name": "조선민주주의인민공화국 평양",
+      "country": "조선민주주의인민공화국",
+      "lat": 39.0392,
+      "lng": 125.7625
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "snow",
+      "label": "눈",
+      "wmo_code": 73,
+      "temp_c": 1.3,
+      "temp_min_c": -7.9,
+      "temp_max_c": 1.8,
+      "precip_mm": 0.55,
+      "wind_kmh_max": 22.2,
+      "station_distance_km": 3.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 3.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0392&longitude=125.7625&start_date=1972-12-28&end_date=1972-12-28&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1972년 12월 27일 최고인민회의에서 사회주의 헌법이 채택된 데 이어, 12월 28일 김일성이 국가주석에 취임했다. 국가주석은 국가 원수이자 군대 총사령관을 겸하는 자리로, 김일성은 이미 내각 수상과 당 총비서로 권력을 쥐고 있었다. 이 헌법은 주체사상을 명문화하고 김일성 중심의 일인 지배 체제를 제도화했다.",
+      "weather_context": "1972년 12월 28일, 조선민주주의인민공화국 평양의 하늘은 눈발이 흩날리고 있었다. 오후 3시 무렵까지의 평균 기온은 1.3°C, 하루 중 최저는 -7.9°C, 최고는 1.8°C였다. 강수량 0.55mm와 함께 바람은 최대 22.2km/h로 불었다.",
+      "significance": "북한 헌법 개정과 국가주석 취임으로 김일성 중심의 권력 구조가 제도적으로 굳어진 날이다.",
+      "sources": [
+        {
+          "title": "조선일보 — 오늘의 역사: 1972년 12월 28일 김일성 국가주석 취임",
+          "url": "https://history.chosun.com/history/list.jsp?hm=1228&id=20020130_0028"
+        }
+      ]
+    },
+    "card_tone": "snow",
+    "tags": [
+      "kim",
+      "il",
+      "sung",
+      "president",
+      "1972"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1972년 12월 28일, 조선민주주의인민공화국 평양은 눈발이 흩날렸다. 새 헌법에 따라 김일성이 조선민주주의인민공화국 국가주석에 취임했다."
   }
 ]

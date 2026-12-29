@@ -75,5 +75,133 @@
     },
     "whyThisDaySky": "2005년 4월 5일, 봄철 강풍을 탄 불길이 동해안의 절집 낙산사를 삼키고 1,300년의 시간을 재로 만들었다.",
     "time_of_day": "dawn"
+  },
+  {
+    "id": "world-easter-island-discovery-1722",
+    "slug": "easter-island-discovery-1722",
+    "mmdd": "04-05",
+    "year": 1722,
+    "solar_year": 1722,
+    "display_date": "1722년 4월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "야코프 로헤베인, 이스터섬 발견",
+    "one_liner": "1722년 4월 5일, 네덜란드 탐험가 야코프 로헤베인이 모아이 석상의 섬 이스터섬에 처음 닿았다.",
+    "location": {
+      "name": "칠레 이스터섬",
+      "country": "칠레",
+      "lat": -27.1127,
+      "lng": -109.3497
+    },
+    "weather": {
+      "grade": "C",
+      "measurement": "documentary",
+      "condition_code": "unknown",
+      "label": "기록 없음",
+      "wmo_code": null,
+      "temp_c": null,
+      "temp_min_c": null,
+      "temp_max_c": null,
+      "precip_mm": null,
+      "wind_kmh_max": null,
+      "station_distance_km": null,
+      "uncertainty": "사료 기반 정성 기록 (계측 수치 없음)",
+      "raw_text": "By the time of European arrival in 1722, the island's population was estimated to be 2,000 to 3,000.",
+      "hanja_seal": null,
+      "source_name": "역사 기록 (Wikipedia — Easter Island)",
+      "source_url": "https://en.wikipedia.org/wiki/Easter_Island"
+    },
+    "editorial": {
+      "summary": "1722년 4월 5일, 네덜란드 함대 사령관 야코프 로헤베인이 남태평양의 외딴 섬에 닿았다. 마침 부활절이었기에 섬을 이스터섬이라 부른 것이 이 이름의 유래다. 이 섬에는 라파누이 사람들이 세운 거대한 모아이 석상 약 1,000기가 서 있었고, 유럽인의 도래는 이 섬의 인구와 문화에 큰 변화를 불러왔다.",
+      "weather_context": "1722년 4월 5일, 이스터섬의 그날 날씨를 적은 관측 기록은 남아 있지 않다. 탐험대의 항해 일지에도 기온과 강수량 수치는 확인되지 않는다.",
+      "significance": "유럽과 이스터섬의 첫 접촉으로, 라파누이 문명이 세계에 알려지는 계기가 됐다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Easter Island (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Easter_Island"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "easter",
+      "island",
+      "discovery",
+      "1722"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1722년 4월 5일, 칠레 이스터섬의 그날 날씨는 기록으로 남아 있지 않다. 네덜란드 탐험가 야코프 로헤베인이 모아이 석상이 늘어선 이스터섬에 처음 닿았다."
+  },
+  {
+    "id": "world-akashi-kaikyo-bridge-1998",
+    "slug": "akashi-kaikyo-bridge-1998",
+    "mmdd": "04-05",
+    "year": 1998,
+    "solar_year": 1998,
+    "display_date": "1998년 4월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "아카시 해협 대교 개통 — 세계 최장 현수교",
+    "one_liner": "1998년 4월 5일, 고베와 아와지섬을 잇는 아카시 해협 대교가 개통돼 당시 세계 최장 현수교가 됐다.",
+    "location": {
+      "name": "일본 고베·아와지",
+      "country": "일본",
+      "lat": 34.6167,
+      "lng": 135.0167
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 조금",
+      "wmo_code": 0,
+      "temp_c": 18.8,
+      "temp_min_c": 8.3,
+      "temp_max_c": 18.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 9.8,
+      "station_distance_km": 9.9,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 9.9km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6167&longitude=135.0167&start_date=1998-04-05&end_date=1998-04-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1998년 4월 5일, 일본 세토내해의 아카시 해협을 가로지르는 아카시 해협 대교가 개통됐다. 주경간 1,991m, 총길이 3,911m로 개통 당시 세계에서 가장 긴 현수교였다. 1995년 한신·아와지 대지진으로 주탑이 움직이는 피해를 겪었지만 공사를 이어 가 원래 계획보다 1년 늦게 문을 열었다.",
+      "weather_context": "1998년 4월 5일, 일본 고베·아와지는 옅은 구름이 겹친 하늘이었다. 낮 12~15시 평균은 18.8°C, 하루 최저 8.3°C와 최고 18.9°C 사이였다. 강수량은 0.0mm로 비가 오지 않았고, 바람은 최대 9.8km/h였다.",
+      "significance": "대지진을 딛고 완성된 세계 최장 현수교로, 현대 토목 공학의 성취를 보여 주는 상징이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Akashi Kaikyo Bridge (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "akashi",
+      "kaikyo",
+      "bridge",
+      "1998"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1998년 4월 5일, 일본 고베·아와지는 구름이 조금 낀 하늘이었다. 고베와 아와지섬을 잇는 아카시 해협 대교가 개통돼 당시 세계 최장 현수교가 됐다."
   }
 ]

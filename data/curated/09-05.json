@@ -142,5 +142,133 @@
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
     "whyThisDaySky": "1905년 9월 5일, 비가 이어졌다. 이날 미국 뉴햄프셔주 포츠머스에서 러일전쟁을 끝내는 포츠머스 조약이 조인됐다."
+  },
+  {
+    "id": "world-ali-olympic-gold-1960",
+    "slug": "ali-olympic-gold-1960",
+    "mmdd": "09-05",
+    "year": 1960,
+    "solar_year": 1960,
+    "display_date": "1960년 9월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "무하마드 알리, 로마 올림픽 복싱 금메달",
+    "one_liner": "1960년 9월 5일, 당시 캐시어스 클레이였던 무하마드 알리가 로마 올림픽 복싱 라이트헤비급에서 금메달을 땄다.",
+    "location": {
+      "name": "이탈리아 로마",
+      "country": "이탈리아",
+      "lat": 41.9028,
+      "lng": 12.4964
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "partly-cloudy",
+      "label": "구름 많음",
+      "wmo_code": 1,
+      "temp_c": 27.0,
+      "temp_min_c": 19.5,
+      "temp_max_c": 27.4,
+      "precip_mm": 0.03,
+      "wind_kmh_max": 26.3,
+      "station_distance_km": 5.7,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.7km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.9028&longitude=12.4964&start_date=1960-09-05&end_date=1960-09-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1960년 9월 5일, 18세의 캐시어스 클레이가 로마 올림픽 복싱 라이트헤비급 결승에서 폴란드의 즈비그니에프 피에트시코프스키를 꺾고 금메달을 목에 걸었다. 켄터키주 루이빌 출신의 아마추어 복서였던 그는 이 승리로 전국적 주목을 받았다. 이후 프로로 전향해 무하마드 알리로 이름을 바꾸고 세계 헤비급 챔피언이 됐다.",
+      "weather_context": "1960년 9월 5일 하루, 이탈리아 로마는 구름이 잔뜩 낀 날이었다. 강수량 0.03mm에 바람은 최대 26.3km/h로 불었다. 기온은 낮 12~15시 평균 27.0°C였고, 최저 19.5°C에서 최고 27.4°C까지 오르내렸다.",
+      "significance": "올림픽 금메달을 발판으로 전설적 복서가 된 무하마드 알리의 출발점이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Muhammad Ali (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+        }
+      ]
+    },
+    "card_tone": "cloud-mild",
+    "tags": [
+      "ali",
+      "olympic",
+      "gold",
+      "1960"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1960년 9월 5일, 이탈리아 로마는 구름이 잔뜩 낀 하늘이었다. 당시 캐시어스 클레이였던 무하마드 알리가 로마 올림픽 복싱 라이트헤비급에서 금메달을 땄다."
+  },
+  {
+    "id": "world-camp-david-summit-1978",
+    "slug": "camp-david-summit-1978",
+    "mmdd": "09-05",
+    "year": 1978,
+    "solar_year": 1978,
+    "display_date": "1978년 9월 5일",
+    "calendar_type": "gregorian",
+    "calendar_note": null,
+    "era": "world-modern",
+    "region": "world",
+    "scope": "global",
+    "title": "캠프 데이비드 협정 시작 — 이스라엘·이집트 평화",
+    "one_liner": "1978년 9월 5일, 카터 대통령의 중재로 이스라엘과 이집트 정상이 캠프 데이비드에서 비밀 협상을 시작했다.",
+    "location": {
+      "name": "미국 캠프 데이비드",
+      "country": "미국",
+      "lat": 39.6467,
+      "lng": -77.4672
+    },
+    "weather": {
+      "grade": "A",
+      "measurement": "reanalysis",
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 23.2,
+      "temp_min_c": 11.6,
+      "temp_max_c": 24.9,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 8.9,
+      "station_distance_km": 5.0,
+      "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 5.0km)",
+      "raw_text": null,
+      "hanja_seal": null,
+      "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.6467&longitude=-77.4672&start_date=1978-09-05&end_date=1978-09-05&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+    },
+    "editorial": {
+      "summary": "1978년 9월 5일, 지미 카터 미국 대통령의 초청으로 이스라엘의 메나헴 베긴 총리와 이집트의 안와르 사다트 대통령이 메릴랜드의 캠프 데이비드에 모였다. 열이틀 동안 외부와 단절된 비밀 협상 끝에 9월 17일 평화의 틀이 합의됐다. 이 합의는 1979년 이집트·이스라엘 평화조약으로 이어졌고, 두 지도자는 1978년 노벨 평화상을 함께 받았다.",
+      "weather_context": "1978년 9월 5일 하루, 미국 캠프 데이비드는 맑게 갠 날이었다. 비는 내리지 않아 강수량은 0.0mm였고, 최대 풍속은 8.9km/h였다. 평균 기온은 낮 12~15시 기준 23.2°C였고, 최저 11.6°C에서 최고 24.9°C 사이였다.",
+      "significance": "중동 평화의 첫 돌파구로, 아랍 국가와 이스라엘의 평화 조약을 이끌어 낸 협상이다.",
+      "sources": [
+        {
+          "title": "Wikipedia — Camp David Accords (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Camp_David_Accords"
+        }
+      ]
+    },
+    "card_tone": "clear-mild",
+    "tags": [
+      "camp",
+      "david",
+      "summit",
+      "1978"
+    ],
+    "assets": {
+      "card_slide1": null,
+      "card_slide2": null
+    },
+    "sensitive": false,
+    "verified_date": "2026-12-29",
+    "whyThisDaySky": "1978년 9월 5일, 미국 캠프 데이비드는 맑게 갰다. 카터 대통령의 중재로 이스라엘과 이집트 정상이 캠프 데이비드에서 비밀 협상을 시작했다."
   }
 ]
