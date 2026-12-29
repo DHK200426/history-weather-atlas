@@ -16,30 +16,30 @@
     "location": {
       "name": "포클랜드 제도 스탠리",
       "country": "포클랜드 제도 (영국령)",
-      "lat": 51.695,
+      "lat": -51.695,
       "lng": -57.85
     },
     "weather": {
       "grade": "A",
       "measurement": "reanalysis",
-      "condition_code": "snow",
-      "label": "눈",
-      "wmo_code": 71,
-      "temp_c": 1.4,
-      "temp_min_c": -3.5,
-      "temp_max_c": 2.2,
-      "precip_mm": 0.15,
-      "wind_kmh_max": 24.5,
+      "condition_code": "clear",
+      "label": "맑음",
+      "wmo_code": 0,
+      "temp_c": 14.8,
+      "temp_min_c": 8.9,
+      "temp_max_c": 15.5,
+      "precip_mm": 0.0,
+      "wind_kmh_max": 33.9,
       "station_distance_km": 1.7,
       "uncertainty": "ERA5 ~25km 격자 시간별 재분석 — 현지 12:00~15:00 4시간 평균 기준(격자 중심 거리 1.7km)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "Open-Meteo · Copernicus ERA5 (~25km 격자)",
-      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.6950&longitude=-57.8500&start_date=1982-04-02&end_date=1982-04-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-51.6950&longitude=-57.8500&start_date=1982-04-02&end_date=1982-04-02&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
       "summary": "1982년 4월 1일 밤 아르헨티나군이 포클랜드 제도의 스탠리 부근에 상륙해 총독 관저를 포위했고, 4월 2일 영국 해병대 수비대가 항복했다. 아르헨티나군은 섬을 장악했고, 이 상륙은 남대서양을 무대로 한 포클랜드 전쟁의 시작이었다.",
-      "weather_context": "ERA5 시간별 재분석에서 이날 포클랜드 제도 스탠리 격자는 낮 12~15시 평균 눈(WMO 71)에 1.4°C(이날 최저 -3.5°C·최고 2.2°C)였고, 시간당 평균 강수량 0.15mm, 최대 풍속 24.5km/h였습니다. 1982년 4월 2일 남대서양의 찬 바람 속, 아르헨티나 상륙대가 포클랜드의 스탠리 해안으로 올라섰다.",
+      "weather_context": "ERA5 시간별 재분석에서 이날 포클랜드 제도 스탠리 격자는 낮 12~15시 평균 맑음(WMO 0)에 14.8°C(이날 최저 8.9°C·최고 15.5°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 33.9km/h였습니다. 1982년 4월 2일 남대서양의 바람 속, 아르헨티나 상륙대가 포클랜드의 스탠리 해안으로 올라섰다.",
       "significance": "아르헨티나와 영국 사이의 전면전을 촉발해, 두 나라의 정치와 남대서양 질서를 바꿨다.",
       "sources": [
         {
@@ -48,7 +48,7 @@
         }
       ]
     },
-    "card_tone": "snow",
+    "card_tone": "clear-mild",
     "tags": [
       "falklands",
       "1982",
