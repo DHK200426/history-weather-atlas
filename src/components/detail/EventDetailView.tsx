@@ -74,7 +74,10 @@ export function EventDetailView({
   const [isDragging, setIsDragging] = useState(false);
   const [trustOpen, setTrustOpen] = useState(false);
   const [photoStage, setPhotoStage] = useState<'thumb' | 'full' | 'failed'>('thumb');
-  const [toast, setToast] = useState<string | null>(null);
+  const [toast, setToast] = useState<{
+    message: string;
+    kind: 'success' | 'loading' | 'error';
+  } | null>(null);
   const [comparison, setComparison] = useState<ComparisonWeatherResult | null>(null);
   const [comparisonLoading, setComparisonLoading] = useState(true);
   const [relatedEvents, setRelatedEvents] = useState<RelatedEvent[]>([]);
@@ -255,6 +258,8 @@ export function EventDetailView({
         if (e.defaultPrevented) return;
         e.preventDefault();
         onClose();
+      } else if (e.altKey || e.ctrlKey || e.metaKey) {
+        return;
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         setSlideIndex((i) => Math.min(totalSlides - 1, i + 1));
@@ -321,6 +326,8 @@ export function EventDetailView({
   }, []);
 
   const handlePointerDown = (e: PointerEvent) => {
+    // Enable swipe navigation only for touch pointers so desktop mouse drags select/copy editorial text cleanly
+    if (e.pointerType !== 'touch') return;
     const target = e.target as HTMLElement | null;
     if (target?.closest('button, input, textarea, select, [contenteditable="true"]')) return;
     pointerStartRef.current = { x: e.clientX, y: e.clientY, time: Date.now(), id: e.pointerId };
@@ -422,9 +429,12 @@ export function EventDetailView({
     }
   };
 
-  const showToast = (msg: string) => {
-    setToast(msg);
-    window.setTimeout(() => setToast((cur) => (cur === msg ? null : cur)), 2500);
+  const showToast = (message: string, kind: 'success' | 'loading' | 'error' = 'success') => {
+    setToast({ message, kind });
+    window.setTimeout(
+      () => setToast((cur) => (cur && cur.message === message && cur.kind === kind ? null : cur)),
+      kind === 'error' ? 3200 : 2500,
+    );
   };
 
   const handleShare = async () => {
@@ -448,19 +458,19 @@ export function EventDetailView({
     }
     try {
       await navigator.clipboard.writeText(shareUrl);
-      showToast('링크를 복사했어요');
+      showToast('링크를 복사했어요', 'success');
     } catch {
-      showToast(shareUrl);
+      showToast('클립보드 복사를 지원하지 않는 환경입니다', 'error');
     }
   };
 
   const handleDownloadCard = async () => {
     try {
-      showToast('공유 카드를 생성하는 중…');
+      showToast('공유 카드를 생성하는 중…', 'loading');
       await downloadEventCardPng(event);
-      showToast('공유 카드 PNG를 저장했어요');
+      showToast('공유 카드 PNG를 저장했어요', 'success');
     } catch {
-      showToast('카드 이미지를 생성하지 못했습니다');
+      showToast('카드 이미지를 생성하지 못했습니다', 'error');
     }
   };
 
@@ -1026,12 +1036,19 @@ export function EventDetailView({
       {/* Toast */}
       {toast && (
         <div
-          role="status"
-          aria-live="polite"
+          role={toast.kind === 'error' ? 'alert' : 'status'}
+          aria-live={toast.kind === 'error' ? 'assertive' : 'polite'}
           class="pointer-events-none fixed inset-x-0 bottom-[max(1.25rem,env(safe-area-inset-bottom))] z-[80] flex justify-center px-4"
         >
-          <div class="hwa-liquid-popover rounded-full px-4 py-2 text-xs font-semibold text-[var(--hwa-text)]">
-            ✓ {toast}
+          <div
+            class={`hwa-liquid-popover rounded-full px-4 py-2 text-xs font-semibold ${
+              toast.kind === 'error'
+                ? 'border-rose-400/50 text-rose-600 dark:text-rose-200'
+                : 'text-[var(--hwa-text)]'
+            }`}
+          >
+            {toast.kind === 'success' ? '✓ ' : toast.kind === 'error' ? '⚠ ' : ''}
+            {toast.message}
           </div>
         </div>
       )}

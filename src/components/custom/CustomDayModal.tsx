@@ -159,10 +159,11 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
     setSubmitting(true);
     try {
       const weather = await fetchArchiveDayWeather(city.latitude, city.longitude, dateIso);
+      const effectiveDate = weather.resolvedDate ?? dateIso;
       const record: CustomDayRecord = {
-        id: buildCustomRecordId(dateIso, city.latitude, city.longitude),
+        id: buildCustomRecordId(effectiveDate, city.latitude, city.longitude),
         title: title.trim() || DEFAULT_CUSTOM_TITLE,
-        date: dateIso,
+        date: effectiveDate,
         city: city.name,
         country: city.country,
         lat: city.latitude,

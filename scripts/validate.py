@@ -261,6 +261,11 @@ def check_integrity(entries: list, today_kst: dt.date) -> list[str]:
         else:
             month = day = -1
 
+        if isinstance(year, int) and year == 0:
+            errors.append(f"{label}: 역사 기년법에 0년은 존재하지 않습니다 (year=0)")
+        if isinstance(sy, int) and sy == 0:
+            errors.append(f"{label}: 역사 기년법에 0년은 존재하지 않습니다 (solar_year=0)")
+
         if isinstance(year, int) and isinstance(sy, int):
             if cal == "gregorian":
                 if sy != year:
@@ -416,20 +421,35 @@ def check_integrity(entries: list, today_kst: dt.date) -> list[str]:
     return errors
 
 
-def validate_file(path: Path, schema: dict, today_kst: dt.date, show_list: bool = False) -> tuple[bool, int]:
+def validate_file(
+    path: Path,
+    schema: dict,
+    today_kst: dt.date,
+    show_list: bool = False,
+) -> tuple[bool, int, list[str]]:
     try:
         entries = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         print(f"❌ {path}: 파일을 읽지 못했습니다: {exc}")
-        return False, 0
+        return False, 0, []
 
     if not isinstance(entries, list):
         print(f"❌ {path}: 최상위는 사건 배열이어야 합니다")
-        return False, 0
+        return False, 0, []
 
     errors: list[str] = []
     validate_against_schema(entries, schema, "events", errors, schema)
     errors.extend(check_integrity(entries, today_kst))
+
+    # Enforce filename MM-DD consistency when validating per-day files (e.g., 03-01.json)
+    if re.fullmatch(r"\d{2}-\d{2}", path.stem):
+        for i, entry in enumerate(entries):
+            if isinstance(entry, dict) and entry.get("mmdd") != path.stem:
+                errors.append(
+                    f"events[{i}] ({entry.get('id', '?')}): mmdd({entry.get('mmdd')!r}) 가 파일명({path.stem!r})과 일치하지 않습니다"
+                )
+
+    ids = [e["id"] for e in entries if isinstance(e, dict) and isinstance(e.get("id"), str)]
 
     try:
         shown = path.resolve().relative_to(ROOT)
@@ -440,7 +460,7 @@ def validate_file(path: Path, schema: dict, today_kst: dt.date, show_list: bool 
         print(f"❌ {shown} 검증 실패 — 오류 {len(errors)}건")
         for err in errors:
             print(f"   - {err}")
-        return False, len(entries)
+        return False, len(entries), ids
 
     grades = Counter(e["weather"]["grade"] for e in entries)
     regions = Counter(e["region"] for e in entries)
@@ -459,7 +479,7 @@ def validate_file(path: Path, schema: dict, today_kst: dt.date, show_list: bool 
             print(f"   {e['mmdd']}       {e['solar_year']:>5}  {e['weather']['grade']}    "
                   f"{e['region']:<5}  {e['scope']:<7}  {e['location']['name']} | {e['title']}")
 
-    return True, len(entries)
+    return True, len(entries), ids
 
 
 def main() -> int:
@@ -489,14 +509,27 @@ def main() -> int:
             return 1
         all_ok = True
         total = 0
+        seen_ids: dict[str, Path] = {}
+        cross_file_dups: list[str] = []
         for f in files:
-            ok, count = validate_file(f, schema, today_kst, show_list=args.list)
+            ok, count, ids = validate_file(f, schema, today_kst, show_list=args.list)
             all_ok = all_ok and ok
             total += count
+            for eid in ids:
+                prev = seen_ids.get(eid)
+                if prev is not None and prev != f:
+                    cross_file_dups.append(f"교차 파일 중복 id: {eid!r} ({prev.name} ↔ {f.name})")
+                else:
+                    seen_ids[eid] = f
+        if cross_file_dups:
+            all_ok = False
+            print(f"\n❌ 전체 디렉토리 교차 검증 실패 — 중복 id {len(cross_file_dups)}건")
+            for dup in cross_file_dups:
+                print(f"   - {dup}")
         print(f"\n총 {len(files)}개 파일 / {total}건 검증 {'완료' if all_ok else '실패'}")
         return 0 if all_ok else 1
 
-    ok, _ = validate_file(args.data, schema, today_kst, show_list=args.list)
+    ok, _, _ = validate_file(args.data, schema, today_kst, show_list=args.list)
     return 0 if ok else 1
 
 

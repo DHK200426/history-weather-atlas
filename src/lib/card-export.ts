@@ -43,62 +43,82 @@ function roundRectPath(
   ctx.closePath();
 }
 
-function wrapLines(
+function wrapLinesWithMeta(
   ctx: CanvasRenderingContext2D,
   text: string,
   maxWidth: number,
   maxLines: number,
-): string[] {
-  const words = text.trim().split(/\s+/);
+): { lines: string[]; truncated: boolean } {
+  const normalized = text.trim().replace(/\s+/g, ' ');
+  if (!normalized) return { lines: [], truncated: false };
+  const words = normalized.split(' ');
   const lines: string[] = [];
   let cur = '';
+  let truncated = false;
 
-  const pushLine = (line: string) => {
-    lines.push(line);
-  };
-
-  for (const word of words) {
+  for (let wi = 0; wi < words.length; wi++) {
+    const word = words[wi];
     const candidate = cur ? `${cur} ${word}` : word;
     if (ctx.measureText(candidate).width <= maxWidth) {
       cur = candidate;
     } else if (!cur) {
       // Split overly long token character by character
       let part = '';
-      for (const ch of word) {
+      for (let ci = 0; ci < word.length; ci++) {
+        const ch = word[ci];
         if (ctx.measureText(part + ch).width > maxWidth && part) {
-          pushLine(part);
+          lines.push(part);
           part = ch;
-          if (lines.length >= maxLines) break;
+          if (lines.length >= maxLines) {
+            truncated = true;
+            part = '';
+            break;
+          }
         } else {
           part += ch;
         }
       }
       cur = part;
+      if (truncated && wi < words.length) break;
     } else {
-      pushLine(cur);
-      cur = word;
+      lines.push(cur);
+      cur = '';
+      if (lines.length >= maxLines) {
+        truncated = true;
+        break;
+      }
+      wi -= 1;
+      continue;
     }
     if (lines.length >= maxLines) {
+      if (cur || wi < words.length - 1) truncated = true;
       cur = '';
       break;
     }
   }
   if (cur && lines.length < maxLines) {
-    pushLine(cur);
+    lines.push(cur);
+  } else if (cur) {
+    truncated = true;
   }
 
-  // Ellipsize last line if overflowed
-  if (lines.length === maxLines) {
-    const joined = lines.join(' ');
-    if (joined.length < text.trim().length) {
-      let last = lines[maxLines - 1];
-      while (last.length > 1 && ctx.measureText(`${last}…`).width > maxWidth) {
-        last = last.slice(0, -1).trimEnd();
-      }
-      lines[maxLines - 1] = `${last}…`;
+  if (truncated && lines.length > 0) {
+    let last = lines[lines.length - 1];
+    while (last.length > 1 && ctx.measureText(`${last}…`).width > maxWidth) {
+      last = last.slice(0, -1).trimEnd();
     }
+    lines[lines.length - 1] = `${last}…`;
   }
-  return lines;
+  return { lines, truncated };
+}
+
+function wrapLines(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  maxWidth: number,
+  maxLines: number,
+): string[] {
+  return wrapLinesWithMeta(ctx, text, maxWidth, maxLines).lines;
 }
 
 function drawPill(
@@ -326,14 +346,21 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
     ctx.textBaseline = 'alphabetic';
     ctx.fillText(w.grade === 'S' ? '승정원일기 당일 원문' : '사료 원문 기록', M, curY);
 
-    // Big serif condition label
+    // Big serif condition label (auto-fit to avoid colliding with hanja seal or card edge)
+    const docLabelMaxW = w.hanja_seal ? CW - 184 - 28 : CW;
+    let docLabelSize = 84;
+    while (docLabelSize > 44) {
+      ctx.font = `700 ${docLabelSize}px ${SERIF}`;
+      if (ctx.measureText(w.label).width <= docLabelMaxW) break;
+      docLabelSize -= 2;
+    }
     ctx.save();
     ctx.shadowColor = 'rgba(0,0,0,0.48)';
     ctx.shadowBlur = 20;
     ctx.shadowOffsetY = 8;
     ctx.fillStyle = textColor;
-    ctx.font = `700 84px ${SERIF}`;
-    ctx.fillText(w.label, M, curY + 102);
+    ctx.font = `700 ${docLabelSize}px ${SERIF}`;
+    ctx.fillText(w.label, M, curY + 102, docLabelMaxW);
     ctx.restore();
 
     // Vermilion seal ONLY when hanja_seal is present (East Asian chronicles)
@@ -405,13 +432,19 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
     else if (isFiniteNumber(w.temp_min_c)) bigTemp = `${fmtMinus(w.temp_min_c)}°C`;
 
     const isRange = bigTemp.includes('~');
+    let tempSize = isRange ? 98 : 148;
+    while (tempSize > 56) {
+      ctx.font = `300 ${tempSize}px ${SANS}`;
+      if (ctx.measureText(bigTemp).width <= CW) break;
+      tempSize -= 4;
+    }
     ctx.save();
     ctx.shadowColor = 'rgba(0,0,0,0.45)';
     ctx.shadowBlur = 24;
     ctx.shadowOffsetY = 8;
     ctx.fillStyle = textColor;
-    ctx.font = `300 ${isRange ? 98 : 148}px ${SANS}`;
-    ctx.fillText(bigTemp, M - 4, curY + (isRange ? 116 : 150));
+    ctx.font = `300 ${tempSize}px ${SANS}`;
+    ctx.fillText(bigTemp, M - 4, curY + (isRange ? 116 : 150), CW);
     ctx.restore();
 
     drawPill(ctx, M, curY + (isRange ? 148 : 182), 46, `${getWeatherEmoji(w.condition_code)} ${w.label}`, {
@@ -437,7 +470,7 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
   ctx.fillStyle = accentColor;
   ctx.font = `600 25px ${SANS}`;
   ctx.textBaseline = 'top';
-  ctx.fillText(event.location.name, M + 28, curY - 2);
+  ctx.fillText(event.location.name, M + 28, curY - 2, CW - 28);
 
   curY += 44;
   ctx.save();
@@ -449,8 +482,9 @@ export async function downloadEventCardPng(event: HistoricalEvent): Promise<void
   let titleLines: string[] = [];
   while (titleSize >= 36) {
     ctx.font = `700 ${titleSize}px ${SERIF}`;
-    titleLines = wrapLines(ctx, event.title, CW, 2);
-    if (titleLines.length <= 2) break;
+    const wrapped = wrapLinesWithMeta(ctx, event.title, CW, 2);
+    titleLines = wrapped.lines;
+    if (!wrapped.truncated) break;
     titleSize -= 2;
   }
   const titleLH = Math.round(titleSize * 1.32);

@@ -213,10 +213,45 @@ function writeSessionCache(key: string, value: ComparisonWeatherResult): void {
   }
 }
 
+function extractValidIsoDate(raw: unknown): string | null {
+  if (typeof raw !== 'string') return null;
+  const trimmed = raw.trim();
+  return /^\d{4}-\d{2}-\d{2}$/.test(trimmed) ? trimmed : null;
+}
+
+function formatIsoDateKo(isoDate: string): string {
+  const [y, m, d] = isoDate.split('-').map((n) => Number.parseInt(n, 10));
+  if (!y || !m || !d) return isoDate;
+  return `${y}년 ${m}월 ${d}일`;
+}
+
+function buildComparisonLabel(
+  mode: ComparisonMode,
+  actualDate: string,
+  expectedDate: string,
+  isLocalToday: boolean = false,
+): string {
+  const dateKo = formatIsoDateKo(actualDate);
+  if (mode === 'today') {
+    return actualDate === expectedDate ? `오늘 (${dateKo})` : `현지 오늘 (${dateKo})`;
+  }
+  if (isLocalToday) {
+    return `현지 오늘 (${dateKo})`;
+  }
+  const prefix =
+    mode === 'this-year'
+      ? '올해 같은 날'
+      : mode === 'last-year'
+        ? '작년 같은 날'
+        : '최근 윤년 같은 날';
+  return `${prefix} (${dateKo})`;
+}
+
 /**
  * Fetch real comparison weather from Open-Meteo (zero-server, keyless, CORS-enabled):
- * - Today or within last 6 days: Open-Meteo Forecast API (real-time / recent observed)
+ * - Today or within last 7 days: Open-Meteo Forecast API (real-time / recent observed)
  * - Older dates (this year past / last year): Open-Meteo Historical Archive API (ERA5)
+ * Always labels using the actual local date returned in `daily.time` to prevent KST/local mismatches.
  */
 export async function fetchComparisonWeather(
   lat: number,
@@ -243,11 +278,26 @@ export async function fetchComparisonWeather(
       const res = await fetchWithTimeout(url, options.signal);
       if (!res.ok) return null;
       const data = await res.json();
-      const curTemp = typeof data?.current?.temperature_2m === 'number' ? data.current.temperature_2m : null;
-      const curWmo = typeof data?.current?.weather_code === 'number' ? data.current.weather_code : data?.daily?.weather_code?.[0] ?? null;
-      const tMin = typeof data?.daily?.temperature_2m_min?.[0] === 'number' ? data.daily.temperature_2m_min[0] : null;
-      const tMax = typeof data?.daily?.temperature_2m_max?.[0] === 'number' ? data.daily.temperature_2m_max[0] : null;
-      const prcp = typeof data?.daily?.precipitation_sum?.[0] === 'number' ? data.daily.precipitation_sum[0] : null;
+      const actualDate = extractValidIsoDate(data?.daily?.time?.[0]) ?? target.targetDate;
+      const actualYear = Number.parseInt(actualDate.slice(0, 4), 10) || target.targetYear;
+      const curTemp = typeof data?.current?.temperature_2m === 'number' && Number.isFinite(data.current.temperature_2m)
+        ? data.current.temperature_2m
+        : null;
+      const curWmo =
+        typeof data?.current?.weather_code === 'number' && Number.isFinite(data.current.weather_code)
+          ? data.current.weather_code
+          : typeof data?.daily?.weather_code?.[0] === 'number' && Number.isFinite(data.daily.weather_code[0])
+            ? data.daily.weather_code[0]
+            : null;
+      const tMin = typeof data?.daily?.temperature_2m_min?.[0] === 'number' && Number.isFinite(data.daily.temperature_2m_min[0])
+        ? data.daily.temperature_2m_min[0]
+        : null;
+      const tMax = typeof data?.daily?.temperature_2m_max?.[0] === 'number' && Number.isFinite(data.daily.temperature_2m_max[0])
+        ? data.daily.temperature_2m_max[0]
+        : null;
+      const prcp = typeof data?.daily?.precipitation_sum?.[0] === 'number' && Number.isFinite(data.daily.precipitation_sum[0])
+        ? data.daily.precipitation_sum[0]
+        : null;
 
       const mean =
         curTemp !== null
@@ -255,12 +305,13 @@ export async function fetchComparisonWeather(
           : tMin !== null && tMax !== null
             ? Number(((tMin + tMax) / 2).toFixed(1))
             : null;
+      if (mean === null && tMin === null && tMax === null && curWmo === null) return null;
 
       const result: ComparisonWeatherResult = {
         mode: 'today',
-        targetDate: target.targetDate,
-        targetYear: target.targetYear,
-        labelKo: target.labelKo,
+        targetDate: actualDate,
+        targetYear: actualYear,
+        labelKo: buildComparisonLabel('today', actualDate, target.targetDate, true),
         conditionLabel: wmoCodeToKoreanLabel(curWmo),
         wmoCode: curWmo,
         tempMeanC: mean,
@@ -275,31 +326,43 @@ export async function fetchComparisonWeather(
       return result;
     }
 
-    // Recent past (1~6 days ago): ERA5 archive has ~5-day latency, so use Forecast API past_days
+    // Recent past (1~7 days ago): ERA5 archive has ~5-day latency, so use Forecast API past_days
     if (target.daysAgo >= 1 && target.daysAgo <= 7) {
       const url =
         `https://api.open-meteo.com/v1/forecast` +
         `?latitude=${lat.toFixed(4)}&longitude=${lng.toFixed(4)}` +
         `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum` +
-        `&past_days=${Math.min(10, target.daysAgo + 1)}&forecast_days=1&timezone=auto`;
+        `&past_days=${Math.min(12, target.daysAgo + 2)}&forecast_days=1&timezone=auto`;
       const res = await fetchWithTimeout(url, options.signal);
       if (!res.ok) return null;
       const data = await res.json();
-      const times: string[] = data?.daily?.time ?? [];
+      const times: string[] = Array.isArray(data?.daily?.time) ? data.daily.time : [];
       const idx = times.indexOf(target.targetDate);
       if (idx === -1) return null;
 
-      const wmo = data.daily.weather_code?.[idx] ?? null;
-      const tMin = typeof data.daily.temperature_2m_min?.[idx] === 'number' ? data.daily.temperature_2m_min[idx] : null;
-      const tMax = typeof data.daily.temperature_2m_max?.[idx] === 'number' ? data.daily.temperature_2m_max[idx] : null;
-      const prcp = typeof data.daily.precipitation_sum?.[idx] === 'number' ? data.daily.precipitation_sum[idx] : null;
+      const actualDate = extractValidIsoDate(times[idx]) ?? target.targetDate;
+      const actualYear = Number.parseInt(actualDate.slice(0, 4), 10) || target.targetYear;
+      const isLocalToday = idx === times.length - 1;
+      const wmo = typeof data.daily.weather_code?.[idx] === 'number' && Number.isFinite(data.daily.weather_code[idx])
+        ? data.daily.weather_code[idx]
+        : null;
+      const tMin = typeof data.daily.temperature_2m_min?.[idx] === 'number' && Number.isFinite(data.daily.temperature_2m_min[idx])
+        ? data.daily.temperature_2m_min[idx]
+        : null;
+      const tMax = typeof data.daily.temperature_2m_max?.[idx] === 'number' && Number.isFinite(data.daily.temperature_2m_max[idx])
+        ? data.daily.temperature_2m_max[idx]
+        : null;
+      const prcp = typeof data.daily.precipitation_sum?.[idx] === 'number' && Number.isFinite(data.daily.precipitation_sum[idx])
+        ? data.daily.precipitation_sum[idx]
+        : null;
       const mean = tMin !== null && tMax !== null ? Number(((tMin + tMax) / 2).toFixed(1)) : null;
+      if (mean === null && tMin === null && tMax === null && wmo === null) return null;
 
       const result: ComparisonWeatherResult = {
         mode: target.mode,
-        targetDate: target.targetDate,
-        targetYear: target.targetYear,
-        labelKo: target.labelKo,
+        targetDate: actualDate,
+        targetYear: actualYear,
+        labelKo: buildComparisonLabel(target.mode, actualDate, target.targetDate, isLocalToday),
         conditionLabel: wmoCodeToKoreanLabel(wmo),
         wmoCode: wmo,
         tempMeanC: mean,
@@ -327,11 +390,23 @@ export async function fetchComparisonWeather(
     const daily = data?.daily;
     if (!daily) return null;
 
-    const wmo = daily.weather_code?.[0] ?? null;
-    const tMean = typeof daily.temperature_2m_mean?.[0] === 'number' ? daily.temperature_2m_mean[0] : null;
-    const tMin = typeof daily.temperature_2m_min?.[0] === 'number' ? daily.temperature_2m_min[0] : null;
-    const tMax = typeof daily.temperature_2m_max?.[0] === 'number' ? daily.temperature_2m_max[0] : null;
-    const prcp = typeof daily.precipitation_sum?.[0] === 'number' ? daily.precipitation_sum[0] : null;
+    const actualDate = extractValidIsoDate(daily.time?.[0]) ?? target.targetDate;
+    const actualYear = Number.parseInt(actualDate.slice(0, 4), 10) || target.targetYear;
+    const wmo = typeof daily.weather_code?.[0] === 'number' && Number.isFinite(daily.weather_code[0])
+      ? daily.weather_code[0]
+      : null;
+    const tMean = typeof daily.temperature_2m_mean?.[0] === 'number' && Number.isFinite(daily.temperature_2m_mean[0])
+      ? daily.temperature_2m_mean[0]
+      : null;
+    const tMin = typeof daily.temperature_2m_min?.[0] === 'number' && Number.isFinite(daily.temperature_2m_min[0])
+      ? daily.temperature_2m_min[0]
+      : null;
+    const tMax = typeof daily.temperature_2m_max?.[0] === 'number' && Number.isFinite(daily.temperature_2m_max[0])
+      ? daily.temperature_2m_max[0]
+      : null;
+    const prcp = typeof daily.precipitation_sum?.[0] === 'number' && Number.isFinite(daily.precipitation_sum[0])
+      ? daily.precipitation_sum[0]
+      : null;
 
     const mean =
       tMean !== null
@@ -339,12 +414,13 @@ export async function fetchComparisonWeather(
         : tMin !== null && tMax !== null
           ? Number(((tMin + tMax) / 2).toFixed(1))
           : null;
+    if (mean === null && tMin === null && tMax === null && wmo === null) return null;
 
     const result: ComparisonWeatherResult = {
       mode: target.mode,
-      targetDate: target.targetDate,
-      targetYear: target.targetYear,
-      labelKo: target.labelKo,
+      targetDate: actualDate,
+      targetYear: actualYear,
+      labelKo: buildComparisonLabel(target.mode, actualDate, target.targetDate),
       conditionLabel: wmoCodeToKoreanLabel(wmo),
       wmoCode: wmo,
       tempMeanC: mean,

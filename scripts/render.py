@@ -66,8 +66,11 @@ PHOTO_CACHE_DIR = ROOT / "data" / "cache" / "photos"
 FONT_CACHE_DIR = ROOT / "data" / "cache" / "fonts"
 FONTS_DIR = ROOT / "fonts"
 
-UA = "HistoryWeatherAtlas/0.3 (https://history-weather-atlas.pages.dev; sns-card-renderer)"
-SITE_BASE_URL = "https://history-weather-atlas.pages.dev"
+UA = "HistoryWeatherAtlas/0.3 (https://skyofthatday.wayvedev.workers.dev; sns-card-renderer)"
+SITE_BASE_URL = "https://skyofthatday.wayvedev.workers.dev"
+SITE_HOST = urllib.parse.urlparse(SITE_BASE_URL).netloc
+MAX_PHOTO_BYTES = 15 * 1024 * 1024  # 15 MiB download cap for external Wikimedia photos
+ALLOWED_PHOTO_HOSTS = {"upload.wikimedia.org"}
 
 ERA_LABELS = {
     "three-kingdoms": "한국사 · 삼국~남북국",
@@ -315,6 +318,16 @@ def normalize_event(raw: dict) -> dict:
 # ---------------------------------------------------------------------------
 # Archival Photo Verification, Caching & Pure-Stdlib Image Dimension Parser
 # ---------------------------------------------------------------------------
+def _is_allowed_photo_url(url: str) -> bool:
+    parsed = urllib.parse.urlparse(url)
+    return (
+        parsed.scheme == "https"
+        and parsed.hostname in ALLOWED_PHOTO_HOSTS
+        and not parsed.username
+        and not parsed.password
+    )
+
+
 def is_valid_archival_photo_meta(ev: dict) -> bool:
     photo = ev.get("archivalPhoto")
     if not isinstance(photo, dict):
@@ -327,7 +340,7 @@ def is_valid_archival_photo_meta(ev: dict) -> bool:
     if not lic or FORBIDDEN_PHOTO_LICENSE_RE.search(lic) or not ALLOWED_PHOTO_LICENSE_RE.search(lic):
         return False
     url = str(photo.get("thumbUrl") or photo.get("url") or "").strip()
-    if not url.startswith("https://"):
+    if not _is_allowed_photo_url(url):
         return False
     return True
 
@@ -390,12 +403,12 @@ def _candidate_photo_urls(photo: dict) -> list[str]:
     urls: list[str] = []
     for key in ("thumbUrl", "url"):
         u = str(photo.get(key) or "").strip()
-        if u.startswith("https://") and u not in urls:
+        if _is_allowed_photo_url(u) and u not in urls:
             urls.append(u)
             # Strip tracking query params as fallback if present
             if "?" in u:
                 clean = u.split("?", 1)[0]
-                if clean not in urls:
+                if _is_allowed_photo_url(clean) and clean not in urls:
                     urls.append(clean)
     return urls
 
@@ -416,6 +429,8 @@ def fetch_and_cache_photo(ev: dict, allow_network: bool = True) -> dict | None:
         for ext in (".jpg", ".png", ".webp"):
             cached = PHOTO_CACHE_DIR / f"{key}{ext}"
             if cached.is_file():
+                if cached.stat().st_size > MAX_PHOTO_BYTES:
+                    continue
                 raw = cached.read_bytes()
                 info = parse_image_info(raw)
                 if info:
@@ -433,6 +448,8 @@ def fetch_and_cache_photo(ev: dict, allow_network: bool = True) -> dict | None:
         return None
 
     for u in urls:
+        if not _is_allowed_photo_url(u):
+            continue
         try:
             req = urllib.request.Request(
                 u,
@@ -442,7 +459,10 @@ def fetch_and_cache_photo(ev: dict, allow_network: bool = True) -> dict | None:
                 },
             )
             with urllib.request.urlopen(req, timeout=25) as resp:
-                raw = resp.read()
+                raw = resp.read(MAX_PHOTO_BYTES + 1)
+            if len(raw) > MAX_PHOTO_BYTES:
+                print(f"   ⚠ 기록 사진 크기 상한(15MB) 초과로 건너뜀 ({ev['slug']} ← {u[:72]})")
+                continue
             info = parse_image_info(raw)
             if not info:
                 continue
@@ -1581,7 +1601,7 @@ def render_story_slide_html(
         <span class="brand-name">그날의 하늘</span>
       </div>
       <div class="footer-right">
-        <div class="footer-line1">history-weather-atlas.pages.dev/{esc(ev['mmdd'])}/{esc(ev['slug'])}/</div>
+        <div class="footer-line1">{esc(SITE_HOST)}/{esc(ev['mmdd'])}/{esc(ev['slug'])}/</div>
         <div class="footer-line2">확인일 {esc(ev['verified_date'])} · 0{slide_num} / 0{total_slides}</div>
       </div>
     </div>
@@ -2051,7 +2071,13 @@ def main() -> int:
     parser.add_argument(
         "--exclude-sensitive",
         action="store_true",
-        help="sns 모드에서 sensitive: true 사건 제외 (일일 자동 회전용; 미지정 시 차분한 추모·기록 톤으로 렌더링)",
+        default=True,
+        help="sns 모드에서 sensitive: true 사건 제외 (기본 활성화, 일일 자동 회전 규칙)",
+    )
+    parser.add_argument(
+        "--include-sensitive",
+        action="store_true",
+        help="sns 모드에서 sensitive: true 사건도 차분한 추모·기록 톤으로 포함 렌더링",
     )
     parser.add_argument(
         "--no-photo-fetch",
@@ -2109,9 +2135,10 @@ def main() -> int:
                     }
                 )
         else:
+            exclude_sensitive = not args.include_sensitive
             candidates = (
                 [e for e in events if not e.get("sensitive", False)]
-                if args.exclude_sensitive
+                if exclude_sensitive
                 else list(events)
             )
             eligible = sort_sns_events(candidates)[: args.max_cards]
