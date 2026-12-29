@@ -1418,9 +1418,26 @@ export function SkyBackdrop({
 
   const blurPx = (clampedBlur * 22).toFixed(1);
   const brightness = (1 - clampedBlur * 0.46).toFixed(3);
-  const isBrightSky = !isNight && (isMorning || tone === 'clear-mild' || tone === 'snow');
-  const baseScrim = isBrightSky ? 0.24 : 0.14;
-  const scrimOpacity = Math.min(0.76, baseScrim + clampedBlur * 0.48).toFixed(3);
+  // Bright daytime skies (clear / morning / snow) need a stronger scrim so white 12~15px text
+  // stays readable (WCAG AA) regardless of light/dark theme.
+  const isSnowSky = isSnow || tone === 'snow';
+  const isBrightSky =
+    !isNight &&
+    !isDusk &&
+    (isMorning ||
+      tone === 'clear-mild' ||
+      tone === 'clear-cold' ||
+      isSnowSky ||
+      conditionCode === 'clear' ||
+      conditionCode === 'hot' ||
+      conditionCode === 'cold');
+  const baseScrim = isBrightSky ? 1.0 : 0.14;
+  const scrimOpacity = Math.min(1.0, baseScrim + clampedBlur * 0.48).toFixed(3);
+  const scrimGradient = isBrightSky
+    ? isSnowSky
+      ? 'linear-gradient(180deg, rgba(6,11,20,0.58) 0%, rgba(6,11,20,0.52) 46%, rgba(6,11,20,0.92) 100%)'
+      : 'linear-gradient(180deg, rgba(6,11,20,0.42) 0%, rgba(6,11,20,0.36) 46%, rgba(6,11,20,0.86) 100%)'
+    : 'linear-gradient(180deg, rgba(6,11,20,0.26) 0%, rgba(6,11,20,0.14) 36%, rgba(6,11,20,0.80) 100%)';
 
   const layerStyle = {
     filter: clampedBlur > 0.01 ? `blur(${blurPx}px) brightness(${brightness})` : undefined,
@@ -1446,8 +1463,7 @@ export function SkyBackdrop({
       <div
         class="absolute inset-0 transition-opacity duration-150"
         style={{
-          background:
-            'linear-gradient(180deg, rgba(6,11,20,0.26) 0%, rgba(6,11,20,0.14) 36%, rgba(6,11,20,0.80) 100%)',
+          background: scrimGradient,
           opacity: scrimOpacity,
         }}
       />

@@ -1,6 +1,15 @@
 @import "tailwindcss";
 @import "maplibre-gl/dist/maplibre-gl.css";
 
+/* Self-hosted Pretendard Variable subset (all UI + curated-data glyphs, OFL 1.1) */
+@font-face {
+  font-family: "Pretendard Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 45 920;
+  src: url("/fonts/pretendard-variable-subset.woff2") format("woff2-variations");
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
@@ -189,6 +198,29 @@
   -webkit-backdrop-filter: blur(24px) saturate(190%);
 }
 
+/* About popover: near-opaque surface so map pins / attribution never bleed through */
+.hwa-liquid-popover.hwa-about-popover {
+  background-color: rgba(10, 16, 28, 0.99);
+  backdrop-filter: blur(28px) saturate(170%);
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+}
+
+[data-theme="light"] .hwa-liquid-popover.hwa-about-popover {
+  background-color: rgba(255, 255, 255, 0.99);
+}
+
+/* Hide the map attribution control and pin labels while the About popover is open */
+#hwa-map.hwa-menu-open .maplibregl-ctrl-attrib {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+#hwa-map.hwa-menu-open .maplibregl-marker {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
 .hwa-liquid-sheet {
   background-color: rgba(8, 14, 26, 0.72);
   background-image: var(--hwa-glass-highlight);
@@ -324,12 +356,23 @@
   -webkit-backdrop-filter: blur(14px) saturate(175%);
   box-shadow: var(--hwa-shadow-soft), var(--hwa-glass-inset);
   opacity: 0.92;
+  /* Horizontal screen-edge clamp offset set by WorldMap (keeps pill inside the viewport) */
+  transform: translateX(var(--hwa-label-shift-x, 0px));
   transition:
-    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.2s ease,
     box-shadow 0.22s ease,
     opacity 0.2s ease,
-    max-width 0.24s ease;
+    max-width 0.18s ease;
+}
+
+/* While the map is being panned/zoomed, drop the transform easing so labels track the map instantly */
+#hwa-map.hwa-map-moving .hwa-point-card {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.22s ease,
+    opacity 0.2s ease,
+    max-width 0.18s ease;
 }
 
 .hwa-point-card::after {
@@ -352,7 +395,7 @@
 .hwa-point-card:hover,
 .hwa-point-card.is-hover {
   opacity: 1;
-  transform: scale(1.08) translateY(-2px);
+  transform: translateX(var(--hwa-label-shift-x, 0px)) scale(1.08) translateY(-2px);
   border-color: var(--hwa-accent);
   box-shadow: var(--hwa-shadow-soft), var(--hwa-glass-inset), 0 0 0 2px var(--hwa-accent-soft);
 }
@@ -365,7 +408,7 @@
   background-color: var(--hwa-surface-popover);
   border: 1.5px solid var(--pin-color, var(--hwa-accent));
   box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 18px var(--pin-glow, rgba(56, 189, 248, 0.34));
-  transform: scale(1.04) translateY(-3px);
+  transform: translateX(var(--hwa-label-shift-x, 0px)) scale(1.04) translateY(-3px);
 }
 
 .hwa-point-card.is-active .hwa-point-card-place {
@@ -715,50 +758,50 @@
 }
 
 .hwa-page-in {
-  animation: hwa-page-in 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-page-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
   will-change: transform, opacity;
 }
 
 .hwa-page-out {
-  animation: hwa-page-out 230ms cubic-bezier(0.4, 0, 1, 1) both;
+  animation: hwa-page-out 170ms cubic-bezier(0.4, 0, 1, 1) both;
   pointer-events: none;
   will-change: transform, opacity;
 }
 
 .hwa-scrim-in {
-  animation: hwa-scrim-in 220ms ease-out both;
+  animation: hwa-scrim-in 180ms ease-out both;
 }
 
 .hwa-scrim-out {
-  animation: hwa-scrim-out 200ms ease-in both;
+  animation: hwa-scrim-out 140ms ease-in both;
   pointer-events: none;
 }
 
 .hwa-sheet-in {
-  animation: hwa-sheet-in 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-sheet-in 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
   will-change: transform, opacity;
 }
 
 .hwa-sheet-out {
-  animation: hwa-sheet-out 200ms cubic-bezier(0.4, 0, 1, 1) both;
+  animation: hwa-sheet-out 150ms cubic-bezier(0.4, 0, 1, 1) both;
   will-change: transform, opacity;
 }
 
 .hwa-popover-in {
   transform-origin: top right;
-  animation: hwa-popover-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-popover-in 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
   will-change: transform, opacity;
 }
 
 .hwa-popover-out {
   transform-origin: top right;
-  animation: hwa-popover-out 170ms cubic-bezier(0.4, 0, 1, 1) both;
+  animation: hwa-popover-out 120ms cubic-bezier(0.4, 0, 1, 1) both;
   pointer-events: none;
   will-change: transform, opacity;
 }
 
 .hwa-panel-swap {
-  animation: hwa-panel-swap 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-panel-swap 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hwa-date-roll-tick {
@@ -766,19 +809,19 @@
 }
 
 .hwa-date-roll-land {
-  animation: hwa-date-roll-land 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-date-roll-land 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hwa-date-step-next {
-  animation: hwa-date-step-next 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-date-step-next 160ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hwa-date-step-prev {
-  animation: hwa-date-step-prev 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-date-step-prev 160ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hwa-shuffle-spin {
-  animation: hwa-shuffle-spin 640ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: hwa-shuffle-spin 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {

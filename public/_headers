@@ -3,7 +3,7 @@
 
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: blob: https://upload.wikimedia.org https://tiles.openfreemap.org https://server.arcgisonline.com; connect-src 'self' https://tiles.openfreemap.org https://api.open-meteo.com https://archive-api.open-meteo.com https://geocoding-api.open-meteo.com https://server.arcgisonline.com; worker-src 'self' blob:; child-src blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://upload.wikimedia.org https://tiles.openfreemap.org https://server.arcgisonline.com; connect-src 'self' https://tiles.openfreemap.org https://api.open-meteo.com https://archive-api.open-meteo.com https://geocoding-api.open-meteo.com https://server.arcgisonline.com; worker-src 'self' blob:; child-src blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
@@ -13,6 +13,10 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Self-hosted Pretendard Variable subset font (versioned by content)
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
 # Default OG image (all shared previews use /og-default.png)
 /og-default.png
   Cache-Control: public, max-age=604800, s-maxage=2592000, stale-while-revalidate=86400
@@ -20,16 +24,21 @@
 # Two-tier static JSON snapshots (day details, related events & 366-day index)
 /data/ko/days/*
   Content-Type: application/json; charset=utf-8
-  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400
+  Cache-Control: public, max-age=86400, s-maxage=86400, stale-while-revalidate=86400
 
 /data/en/days/*
   Content-Type: application/json; charset=utf-8
-  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400
+  Cache-Control: public, max-age=86400, s-maxage=86400, stale-while-revalidate=86400
 
 /data/*/related.json
   Content-Type: application/json; charset=utf-8
-  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400
+  Cache-Control: public, max-age=86400, s-maxage=86400, stale-while-revalidate=86400
+
+# Per-event related event snippets (loaded lazily on the story slide)
+/data/*/related/*
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=86400, s-maxage=86400, stale-while-revalidate=86400
 
 /data/*/index.json
   Content-Type: application/json; charset=utf-8
-  Cache-Control: public, max-age=1800, s-maxage=3600, stale-while-revalidate=86400
+  Cache-Control: public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400

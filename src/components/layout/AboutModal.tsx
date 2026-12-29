@@ -31,7 +31,7 @@ export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding }: A
   const t = getMessages(locale);
   const onboardingCopy = getOnboardingMessages(locale);
   const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
-  const { mounted, phase } = useAnimatedPresence(open, 180);
+  const { mounted, phase } = useAnimatedPresence(open, 130);
   const panelRef = useRef<HTMLDivElement | null>(null);
 
   useFocusTrap(open, panelRef);
@@ -42,7 +42,7 @@ export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding }: A
     <div
       id="about-modal-popover"
       ref={panelRef}
-      class={`hwa-liquid-popover absolute top-full right-0 z-50 mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)] ${
+      class={`hwa-liquid-popover hwa-about-popover absolute top-full right-0 z-[60] mt-2 max-h-[72dvh] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl p-4 text-[var(--hwa-text)] ${
         phase === 'enter' ? 'hwa-popover-in' : 'hwa-popover-out'
       }`}
       role="region"

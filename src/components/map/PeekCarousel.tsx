@@ -480,7 +480,7 @@ export function PeekCarousel({
                   pointerEvents: isVisible ? 'auto' : 'none',
                   transition: isDragging
                     ? 'border-color 0.2s ease, box-shadow 0.2s ease'
-                    : 'transform 0.46s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease, filter 0.32s ease, border-color 0.22s ease, box-shadow 0.26s ease',
+                    : 'transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease, filter 0.18s ease, border-color 0.18s ease, box-shadow 0.2s ease',
                 }}
                 class={`hwa-deck-card absolute w-[86vw] max-w-[356px] rounded-[22px] p-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)] sm:w-[420px] sm:max-w-[420px] sm:p-5 ${
                   isDragging ? 'cursor-grabbing' : 'cursor-pointer'

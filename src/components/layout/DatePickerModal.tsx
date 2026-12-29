@@ -71,7 +71,7 @@ export function DatePickerModal({
   onClose,
 }: DatePickerModalProps) {
   const t = getMessages(locale);
-  const { mounted, phase } = useAnimatedPresence(open, 210);
+  const { mounted, phase } = useAnimatedPresence(open, 160);
   const initialMonth = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
   const [viewMonth, setViewMonth] = useState(initialMonth);
   const [monthGridOpen, setMonthGridOpen] = useState(false);

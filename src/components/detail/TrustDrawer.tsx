@@ -14,7 +14,7 @@ export interface TrustDrawerProps {
 
 export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps) {
   const t = getMessages(locale);
-  const { displayValue: activeEvent, phase } = useAnimatedValue(event, 210);
+  const { displayValue: activeEvent, phase } = useAnimatedValue(event, 160);
   const panelRef = useRef<HTMLDivElement | null>(null);
 
   useFocusTrap(Boolean(event), panelRef);
@@ -165,7 +165,8 @@ export function TrustDrawer({ event, locale = 'ko', onClose }: TrustDrawerProps)
                 rel="noopener noreferrer"
                 class="font-medium text-[var(--hwa-accent-text)] underline underline-offset-4 hover:opacity-80"
               >
-                {weather.source_name} ↗
+                {weather.source_name}
+                <span class="whitespace-nowrap" aria-hidden="true">&nbsp;↗</span>
               </a>
             ) : (
               <span class="font-medium text-[var(--hwa-text)]">{weather.source_name}</span>

@@ -55,6 +55,132 @@ function getSafeViewportPadding(): { top: number; bottom: number; left: number; 
   };
 }
 
+const MAP_TILE_WORLD_SIZE = 512; // MapLibre world size in CSS px at zoom 0
+const MIN_MAP_ZOOM = 0.6; // allows dense days (e.g. 01-21 Seoul↔London, 127° span) to fit even at 360px
+
+function toMercator(lng: number, lat: number): [number, number] {
+  const clampedLat = Math.max(-85.0511, Math.min(85.0511, lat));
+  const x = (lng + 180) / 360;
+  const latRad = (clampedLat * Math.PI) / 180;
+  const y = (1 - Math.log(Math.tan(latRad) + 1 / Math.cos(latRad)) / Math.PI) / 2;
+  return [x, y];
+}
+
+function fromMercator(x: number, y: number): [number, number] {
+  const lng = x * 360 - 180;
+  const n = Math.PI - 2 * Math.PI * y;
+  const lat = (180 / Math.PI) * Math.atan(0.5 * (Math.exp(n) - Math.exp(-n)));
+  return [lng, lat];
+}
+
+interface InitialCamera {
+  center: [number, number];
+  zoom: number;
+  sig: string;
+  projection: MapProjection;
+}
+
+/**
+ * Mirrors the first camera move the map would otherwise perform after mount (fitBounds for
+ * multi-event 2D days, flyTo target for single event / globe), so the map can be created
+ * directly at its final zoom and never request a throwaway higher-zoom tile set.
+ */
+function computeInitialCamera(
+  events: HistoricalEvent[],
+  projection: MapProjection,
+): InitialCamera {
+  const sig = events.map((e) => e.id).join('|');
+  const isSmall = typeof window !== 'undefined' ? window.innerWidth < 640 : false;
+  const padding = getSafeViewportPadding();
+  const activeEvent = events[0] ?? null;
+
+  if (!activeEvent) {
+    return { center: [127.0, 37.5], zoom: 2.1, sig, projection };
+  }
+
+  if (projection === 'mercator' && events.length >= 2) {
+    const lngs = events.map((e) => e.location.lng);
+    const lngSpan = Math.max(...lngs) - Math.min(...lngs);
+    if (lngSpan <= 135) {
+      const vw = typeof window !== 'undefined' ? window.innerWidth : 1280;
+      const vh = typeof window !== 'undefined' ? window.innerHeight : 800;
+      const pts = events.map((e) => toMercator(e.location.lng, e.location.lat));
+      const minX = Math.min(...pts.map((p) => p[0]));
+      const maxX = Math.max(...pts.map((p) => p[0]));
+      const minY = Math.min(...pts.map((p) => p[1]));
+      const maxY = Math.max(...pts.map((p) => p[1]));
+      const availW = Math.max(48, vw - padding.left - padding.right);
+      const availH = Math.max(48, vh - padding.top - padding.bottom);
+      const spanX = Math.max(1e-9, maxX - minX);
+      const spanY = Math.max(1e-9, maxY - minY);
+      const maxZoom = isSmall ? 4.0 : 4.8;
+      let worldSize = Math.min(availW / spanX, availH / spanY);
+      let zoom = Math.log2(worldSize / MAP_TILE_WORLD_SIZE);
+      zoom = Math.max(MIN_MAP_ZOOM, Math.min(maxZoom, zoom));
+      worldSize = MAP_TILE_WORLD_SIZE * Math.pow(2, zoom);
+      const bx = (minX + maxX) / 2;
+      const by = (minY + maxY) / 2;
+      const cx = bx + (padding.right - padding.left) / (2 * worldSize);
+      const cy = by + (padding.bottom - padding.top) / (2 * worldSize);
+      return { center: fromMercator(cx, cy), zoom, sig, projection };
+    }
+  }
+
+  const targetZoom =
+    projection === 'globe' ? (isSmall ? 2.0 : 2.5) : isSmall ? 3.2 : 3.9;
+  const [ax, ay] = toMercator(activeEvent.location.lng, activeEvent.location.lat);
+  const worldSize = MAP_TILE_WORLD_SIZE * Math.pow(2, targetZoom);
+  const cy = ay + (padding.bottom - padding.top) / (2 * worldSize);
+  // Keep the event's own longitude (no wrap penalty); only shift the Mercator latitude so the
+  // pin lands inside the padded (unobstructed) viewport box, matching flyTo({ center, padding }).
+  const centerLat = fromMercator(ax, cy)[1];
+  return {
+    center: [activeEvent.location.lng, centerLat],
+    zoom: targetZoom,
+    sig,
+    projection,
+  };
+}
+
+/**
+ * Clamp each marker pill horizontally inside the viewport (screen-space), shifting only the
+ * label pill via the `--hwa-label-shift-x` CSS variable so the stem/anchor dot stays on the exact
+ * map point. Prevents edge labels (e.g. Prague on 12-29, Seoul/London on 01-21) from being clipped.
+ */
+function updateLabelClamps(
+  map: MapLibreMap,
+  entries: Map<string, CachedMarkerEntry>,
+  containerWidth: number,
+): void {
+  if (containerWidth <= 0) return;
+  const MARGIN = 10;
+  const containerHeight = map.getContainer().clientHeight;
+  for (const entry of entries.values()) {
+    const pt = map.project([entry.event.location.lng, entry.event.location.lat]);
+    const card = entry.card;
+    const width = card.offsetWidth;
+    let shift = 0;
+    if (
+      width > 0 &&
+      pt.x >= 0 &&
+      pt.x <= containerWidth &&
+      pt.y >= -40 &&
+      pt.y <= containerHeight + 400
+    ) {
+      const half = width / 2;
+      const minShift = MARGIN + half - pt.x;
+      const maxShift = containerWidth - MARGIN - half - pt.x;
+      if (minShift > 0) shift = minShift;
+      else if (maxShift < 0) shift = maxShift;
+      // Keep the anchor point horizontally under the pill (never detach the label from its pin)
+      const limit = Math.max(0, half - 6);
+      shift = Math.max(-limit, Math.min(limit, shift));
+    }
+    card.style.setProperty('--hwa-label-shift-x', `${shift.toFixed(1)}px`);
+  }
+}
+
+
 function buildEventsGeoJson(events: HistoricalEvent[], activeEventId: string | null) {
   return {
     type: 'FeatureCollection' as const,
@@ -255,6 +381,10 @@ export function WorldMap({
   const flyTimerRef = useRef<number | null>(null);
   const prevEventsSigRef = useRef<string>('');
   const appliedStyleKeyRef = useRef<string>('');
+  const initialViewRef = useRef<{ sig: string; projection: MapProjection } | null>(null);
+  const firstCameraEffectRef = useRef(false);
+  const clampRafRef = useRef(0);
+  const clampDelayRef = useRef<number | null>(null);
 
   const eventsRef = useRef<HistoricalEvent[]>(events);
   const activeIdRef = useRef<string | null>(activeEventId);
@@ -275,6 +405,18 @@ export function WorldMap({
   onOpenRef.current = onOpenEvent;
   onHoverRef.current = onHoverEvent;
 
+  // rAF-throttled screen-space label clamp (keeps pills inside the viewport on every pan/zoom)
+  const scheduleClamp = () => {
+    if (clampRafRef.current) return;
+    clampRafRef.current = window.requestAnimationFrame(() => {
+      clampRafRef.current = 0;
+      const currentMap = mapRef.current;
+      const el = containerRef.current;
+      if (!currentMap || !el) return;
+      updateLabelClamps(currentMap, markerMapRef.current, el.clientWidth);
+    });
+  };
+
   // 1. Dynamically import maplibre-gl (code-split) and initialize once
   useEffect(() => {
     const container = containerRef.current;
@@ -288,19 +430,37 @@ export function WorldMap({
         if (cancelled) return;
         maplibreModRef.current = mod;
 
-        const first = eventsRef.current[0];
-        const initialCenter: [number, number] = first
-          ? [first.location.lng, first.location.lat]
-          : [127.0, 37.5];
+        // If this is the root route, today's events may still be in flight: wait briefly so the
+        // map is created directly at the fitted (low) zoom instead of a throwaway default zoom.
+        if (eventsRef.current.length === 0) {
+          await new Promise<void>((resolve) => {
+            const started = Date.now();
+            const tick = () => {
+              if (cancelled || eventsRef.current.length > 0 || Date.now() - started > 1500) {
+                resolve();
+                return;
+              }
+              window.setTimeout(tick, 40);
+            };
+            tick();
+          });
+          if (cancelled) return;
+        }
+
+        const camera = computeInitialCamera(eventsRef.current, projectionRef.current);
+        initialViewRef.current = eventsRef.current.length > 0
+          ? { sig: camera.sig, projection: camera.projection }
+          : null;
+        prevEventsSigRef.current = camera.sig;
 
         appliedStyleKeyRef.current = `${mapStyleId}:${theme}`;
 
         map = new mod.Map({
           container,
           style: resolveMapStyle(mapStyleId, theme),
-          center: initialCenter,
-          zoom: first ? 3.2 : 2.1,
-          minZoom: 1.0,
+          center: camera.center,
+          zoom: camera.zoom,
+          minZoom: MIN_MAP_ZOOM,
           maxZoom: 16,
           pitchWithRotate: true,
           dragRotate: true,
@@ -344,14 +504,25 @@ export function WorldMap({
         const handleViewportChange = () => {
           if (!map || cancelled) return;
           staggerOverlappingMarkers(map, markerMapRef.current, activeIdRef.current);
+          scheduleClamp();
+        };
+
+        const handleMoveStart = () => container.classList.add('hwa-map-moving');
+        const handleMoveEnd = () => {
+          container.classList.remove('hwa-map-moving');
+          handleViewportChange();
         };
 
         map.on('style.load', handleStyleLoad);
         map.on('load', handleStyleLoad);
+        // Upstream (P0-P2): re-stagger on every viewport settle; ours: also re-clamp labels on pan/zoom/resize.
         map.on('zoomend', handleViewportChange);
-        map.on('moveend', handleViewportChange);
+        map.on('moveend', handleMoveEnd);
         map.on('rotateend', handleViewportChange);
         map.on('pitchend', handleViewportChange);
+        map.on('movestart', handleMoveStart);
+        map.on('move', scheduleClamp);
+        map.on('resize', scheduleClamp);
 
         map.on('error', (ev) => {
           if (!ev.error) return;
@@ -367,6 +538,11 @@ export function WorldMap({
     return () => {
       cancelled = true;
       if (flyTimerRef.current) window.clearTimeout(flyTimerRef.current);
+      if (clampRafRef.current) window.cancelAnimationFrame(clampRafRef.current);
+      if (clampDelayRef.current) window.clearTimeout(clampDelayRef.current);
+      clampRafRef.current = 0;
+      clampDelayRef.current = null;
+      container.classList.remove('hwa-map-moving');
       for (const entry of markerMapRef.current.values()) entry.marker.remove();
       markerMapRef.current.clear();
       map?.remove();
@@ -391,7 +567,7 @@ export function WorldMap({
     try {
       map.setProjection({ type: projection });
       if (projection === 'globe' && map.getZoom() > 3.2) {
-        map.easeTo({ zoom: 2.3, pitch: 0, bearing: 0, duration: 650 });
+        map.easeTo({ zoom: 2.3, pitch: 0, bearing: 0, duration: 380 });
       }
     } catch {
       // Ignore if projection switch is unsupported
@@ -426,6 +602,7 @@ export function WorldMap({
     }
 
     staggerOverlappingMarkers(map, markerMapRef.current, activeIdRef.current);
+    scheduleClamp();
 
     if (map.isStyleLoaded()) {
       attachEventLayers(map, events, activeIdRef.current);
@@ -454,6 +631,13 @@ export function WorldMap({
     }
 
     staggerOverlappingMarkers(map, markerMapRef.current, resolvedActiveId);
+    scheduleClamp();
+    // The active pill widens with a 240ms max-width transition: re-clamp after it settles.
+    if (clampDelayRef.current) window.clearTimeout(clampDelayRef.current);
+    clampDelayRef.current = window.setTimeout(() => {
+      clampDelayRef.current = null;
+      scheduleClamp();
+    }, 240);
 
     if (map.isStyleLoaded()) {
       const src = map.getSource('events') as GeoJSONSource | undefined;
@@ -473,6 +657,19 @@ export function WorldMap({
     const eventsSig = events.map((e) => e.id).join('|');
     const isDateChange = eventsSig !== prevEventsSigRef.current;
     prevEventsSigRef.current = eventsSig;
+
+    // First camera pass after map ready: if the map was already created at this exact view
+    // (computeInitialCamera), skip the duplicate fitBounds/flyTo so no extra tile zoom is fetched.
+    const isFirstCameraEffect = !firstCameraEffectRef.current;
+    firstCameraEffectRef.current = true;
+    if (
+      isFirstCameraEffect &&
+      initialViewRef.current &&
+      initialViewRef.current.sig === eventsSig &&
+      initialViewRef.current.projection === projectionRef.current
+    ) {
+      return;
+    }
 
     if (flyTimerRef.current) window.clearTimeout(flyTimerRef.current);
 
@@ -495,7 +692,7 @@ export function WorldMap({
           map.fitBounds(bounds, {
             padding,
             maxZoom: isSmallScreen ? 4.0 : 4.8,
-            duration: prefersReducedMotion ? 0 : 720,
+            duration: prefersReducedMotion ? 0 : 440,
             essential: true,
           });
           return;
@@ -509,7 +706,7 @@ export function WorldMap({
         map.easeTo({
           center: [activeEvent.location.lng, activeEvent.location.lat],
           padding,
-          duration: prefersReducedMotion ? 0 : 520,
+          duration: prefersReducedMotion ? 0 : 300,
           essential: true,
         });
         return;
@@ -530,7 +727,7 @@ export function WorldMap({
         padding,
         speed: 1.25,
         curve: 1.32,
-        duration: prefersReducedMotion ? 0 : 820,
+        duration: prefersReducedMotion ? 0 : 480,
         essential: true,
       });
     }, isDateChange ? 20 : 220);

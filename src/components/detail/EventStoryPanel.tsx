@@ -170,7 +170,8 @@ export function EventStoryPanel({
                     rel="noopener noreferrer"
                     class="font-medium text-[var(--hwa-accent-text)] underline underline-offset-4 hover:opacity-80"
                   >
-                    {event.weather.source_name} ↗
+                    {event.weather.source_name}
+                    <span class="whitespace-nowrap" aria-hidden="true">&nbsp;↗</span>
                   </a>
                 ) : (
                   <span class="text-[var(--hwa-text-secondary)]">{event.weather.source_name}</span>
@@ -187,7 +188,8 @@ export function EventStoryPanel({
                         rel="noopener noreferrer"
                         class="text-[var(--hwa-text-secondary)] underline underline-offset-4 hover:text-[var(--hwa-text)]"
                       >
-                        {src.title} ↗
+                        {src.title}
+                        <span class="whitespace-nowrap" aria-hidden="true">&nbsp;↗</span>
                       </a>
                     ) : (
                       <span class="text-[var(--hwa-text-secondary)]">{src.title}</span>

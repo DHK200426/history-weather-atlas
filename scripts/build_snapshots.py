@@ -13,6 +13,7 @@
 출력:
   - public/data/{lang}/index.json          (활성 날짜 요약)
   - public/data/{lang}/days/{MM-DD}.json   (날짜별 상세 사건 배열)
+  - public/data/{lang}/related/{event-id}.json (사건별 연관 사건 배열 — 기존 related.json에서 분할, related.json 자체는 호환용으로 유지)
 """
 from __future__ import annotations
 
@@ -422,6 +423,34 @@ def build_snapshots(events: list[dict], lang: str) -> None:
         json.dumps(index_payload, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
+
+    # 사건별 연관 사건 파일 분할 (프론트가 상세 진입 시 204KB related.json 전체 대신 작은 1건 파일만 읽도록).
+    # 원본 related.json 은 하위 호환을 위해 그대로 두고, 그 내용을 event-id 별 파일로 나눠 쓴다.
+    related_src = out_lang_dir / "related.json"
+    out_related_dir = out_lang_dir / "related"
+    if related_src.is_file():
+        try:
+            related_map = json.loads(related_src.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            related_map = {}
+            print(f"   ⚠ related.json 읽기 실패 — 사건별 related 분할 건너뜀: {exc}")
+        if isinstance(related_map, dict):
+            if out_related_dir.is_dir():
+                for existing in out_related_dir.glob("*.json"):
+                    existing.unlink()
+            out_related_dir.mkdir(parents=True, exist_ok=True)
+            related_written = 0
+            for event_id, items in sorted(related_map.items()):
+                if not isinstance(items, list) or not items:
+                    continue
+                if not re.fullmatch(r"[a-z0-9-]{5,64}", str(event_id)):
+                    continue
+                (out_related_dir / f"{event_id}.json").write_text(
+                    json.dumps(items, ensure_ascii=False, separators=(",", ":")),
+                    encoding="utf-8",
+                )
+                related_written += 1
+            print(f"   🔗 related/{lang}: 사건별 연관 파일 {related_written}개 생성 (related.json 유지)")
 
     for w in warnings[:10]:
         print(f"   ⚠ {w}")

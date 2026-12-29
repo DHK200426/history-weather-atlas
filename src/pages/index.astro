@@ -20,7 +20,6 @@ const initialEvents = loadDayEventsSync(initialMmdd, 'ko');
     <AtlasApp
       client:only="preact"
       initialMmdd={initialMmdd}
-      initialEvents={initialEvents}
       activeDaysCount={atlasIndex.active_days}
       totalEvents={atlasIndex.total_events}
       locale="ko"

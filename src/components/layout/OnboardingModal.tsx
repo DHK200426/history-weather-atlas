@@ -36,7 +36,7 @@ export interface OnboardingModalProps {
  */
 export function OnboardingModal({ open, locale = 'ko', onClose }: OnboardingModalProps) {
   const copy = getOnboardingMessages(locale);
-  const { mounted, phase } = useAnimatedPresence(open, 200);
+  const { mounted, phase } = useAnimatedPresence(open, 150);
   const panelRef = useRef<HTMLDivElement | null>(null);
   const startBtnRef = useRef<HTMLButtonElement | null>(null);
 

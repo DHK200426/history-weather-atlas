@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { lazy, Suspense } from 'preact/compat';
 import type { AtlasIndex, HistoricalEvent, Locale } from '@/types/event';
 import { getMessages, buildDataUrl, buildDayPath, buildEventPath } from '@/i18n';
 import { ALL_366_MMDD, isValidMmdd, pickRandomActiveDay, stepMmdd } from '@/lib/date-utils';
@@ -16,7 +17,6 @@ import {
 import { getKstTodayParts } from '@/lib/weather-compare';
 import { WorldMap } from '@/components/map/WorldMap';
 import { PeekCarousel, type RegionFilter } from '@/components/map/PeekCarousel';
-import { EventDetailView } from '@/components/detail/EventDetailView';
 import { AboutModal } from '@/components/layout/AboutModal';
 import { DatePickerModal } from '@/components/layout/DatePickerModal';
 import {
@@ -25,7 +25,6 @@ import {
   OnboardingModal,
 } from '@/components/layout/OnboardingModal';
 import { CustomDayModal } from '@/components/custom/CustomDayModal';
-import { CustomDayResultView } from '@/components/custom/CustomDayResultView';
 import {
   buildCustomRecordId,
   fetchArchiveDayWeather,
@@ -36,12 +35,22 @@ import { useAnimatedPresence, useAnimatedValue } from '@/lib/use-animated-presen
 
 export interface AtlasAppProps {
   initialMmdd: string;
-  initialEvents: HistoricalEvent[];
+  initialEvents?: HistoricalEvent[];
   atlasIndex?: AtlasIndex | null;
   activeDaysCount?: number;
   totalEvents?: number;
   locale?: Locale;
 }
+
+// EventDetailView (~36 KB wire) is split out of the initial map bundle and loaded on demand.
+const EventDetailView = lazy(() =>
+  import('@/components/detail/EventDetailView').then((m) => ({ default: m.EventDetailView })),
+);
+
+// Custom-day result overlay is also on-demand (it pulls SkyBackdrop / postcard export with it).
+const CustomDayResultView = lazy(() =>
+  import('@/components/custom/CustomDayResultView').then((m) => ({ default: m.CustomDayResultView })),
+);
 
 const indexPromiseCache: Partial<Record<Locale, Promise<AtlasIndex | null>>> = {};
 
@@ -62,7 +71,7 @@ function formatKoreanMmdd(mmdd: string): string {
 
 export function AtlasApp({
   initialMmdd,
-  initialEvents,
+  initialEvents = [],
   atlasIndex: initialAtlasIndex = null,
   activeDaysCount = 366,
   locale = 'ko',
@@ -83,11 +92,12 @@ export function AtlasApp({
     typeof window !== 'undefined' &&
     (window.location.pathname === '/' || window.location.pathname === '');
   const initialResolvedMmdd = isRootOnBoot ? todayKst.mmdd : initialMmdd;
-  const initialResolvedEvents = initialResolvedMmdd === initialMmdd ? initialEvents : [];
+  const hasInitialEvents = initialEvents.length > 0 && initialResolvedMmdd === initialMmdd;
+  const initialResolvedEvents = hasInitialEvents ? initialEvents : [];
 
-  const cacheRef = useRef<Record<string, HistoricalEvent[]>>({
-    [initialMmdd]: initialEvents,
-  });
+  const cacheRef = useRef<Record<string, HistoricalEvent[]>>(
+    initialEvents.length > 0 ? { [initialMmdd]: initialEvents } : {},
+  );
   const loadRequestIdRef = useRef(0);
   const loadAbortRef = useRef<AbortController | null>(null);
 
@@ -95,7 +105,7 @@ export function AtlasApp({
   const [mmdd, setMmdd] = useState(initialResolvedMmdd);
   const [dayEvents, setDayEvents] = useState<HistoricalEvent[]>(initialResolvedEvents);
   const [regionFilter, setRegionFilter] = useState<RegionFilter>('all');
-  const [loadingDay, setLoadingDay] = useState(isRootOnBoot && todayKst.mmdd !== initialMmdd);
+  const [loadingDay, setLoadingDay] = useState(!hasInitialEvents);
   const [fetchError, setFetchError] = useState<string | null>(null);
 
   const [activeEventId, setActiveEventId] = useState<string | null>(
@@ -125,9 +135,9 @@ export function AtlasApp({
   const [shuffleSpinKey, setShuffleSpinKey] = useState(0);
   const rollTimersRef = useRef<number[]>([]);
 
-  const mapMenuAnim = useAnimatedPresence(openMenu === 'map', 180);
-  const detailOverlay = useAnimatedValue(openEvent, 240);
-  const customOverlay = useAnimatedValue(customRecord, 240);
+  const mapMenuAnim = useAnimatedPresence(openMenu === 'map', 130);
+  const detailOverlay = useAnimatedValue(openEvent, 180);
+  const customOverlay = useAnimatedValue(customRecord, 180);
   const modalOpen =
     onboardingOpen || pickerOpen || customModalOpen || Boolean(customRecord) || Boolean(openEvent);
 
@@ -177,6 +187,13 @@ export function AtlasApp({
   );
 
   useEffect(() => {
+    // While the About popover is open, hide the map attribution ⓘ (and its render layer) so nothing
+    // bleeds through or peeks out behind the popover.
+    const mapEl = typeof document !== 'undefined' ? document.getElementById('hwa-map') : null;
+    mapEl?.classList.toggle('hwa-menu-open', openMenu === 'about');
+  }, [openMenu]);
+
+  useEffect(() => {
     if (openMenu === 'none') return;
     const onPointerDown = (e: PointerEvent) => {
       if (rightControlsRef.current && !rightControlsRef.current.contains(e.target as Node)) {
@@ -187,20 +204,12 @@ export function AtlasApp({
     return () => window.removeEventListener('pointerdown', onPointerDown);
   }, [openMenu]);
 
+  // index.json (366-day summary) is only needed when the date picker opens — no idle auto-prefetch.
   useEffect(() => {
-    if (atlasIndex) return;
-    if (pickerOpen) {
-      void fetchAtlasIndexOnce(locale).then((idx) => {
-        if (idx) setAtlasIndex(idx);
-      });
-      return;
-    }
-    const timer = window.setTimeout(() => {
-      void fetchAtlasIndexOnce(locale).then((idx) => {
-        if (idx) setAtlasIndex(idx);
-      });
-    }, 900);
-    return () => window.clearTimeout(timer);
+    if (atlasIndex || !pickerOpen) return;
+    void fetchAtlasIndexOnce(locale).then((idx) => {
+      if (idx) setAtlasIndex(idx);
+    });
   }, [atlasIndex, pickerOpen, locale]);
 
   useEffect(() => {
@@ -216,7 +225,7 @@ export function AtlasApp({
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const isRoot = window.location.pathname === '/' || window.location.pathname === '';
-    if (isRoot && todayKst.mmdd !== initialMmdd) {
+    if (isRoot && !hasInitialEvents) {
       void loadDate(todayKst.mmdd, false);
     }
 
@@ -1172,15 +1181,17 @@ export function AtlasApp({
       )}
       </div>
 
-      {/* Layer 70: Fullscreen Detail View Overlay (with smooth page-in / page-out motion) */}
+      {/* Layer 70: Fullscreen Detail View Overlay (chunk is lazy-loaded on first detail open) */}
       {detailOverlay.displayValue && (
-        <EventDetailView
-          event={detailOverlay.displayValue}
-          locale={locale}
-          transitionPhase={detailOverlay.phase}
-          onClose={handleCloseEvent}
-          onTrustOpenChange={setTrustOpen}
-        />
+        <Suspense fallback={null}>
+          <EventDetailView
+            event={detailOverlay.displayValue}
+            locale={locale}
+            transitionPhase={detailOverlay.phase}
+            onClose={handleCloseEvent}
+            onTrustOpenChange={setTrustOpen}
+          />
+        </Suspense>
       )}
 
       {/* Layer 75: Minimal First-Visit Onboarding Overlay */}
@@ -1209,18 +1220,20 @@ export function AtlasApp({
         onClose={() => setCustomModalOpen(false)}
       />
 
-      {/* Layer 70: Custom "내 날의 하늘" Result Overlay (with smooth page-in / page-out motion) */}
+      {/* Layer 70: Custom "내 날의 하늘" Result Overlay (chunk is lazy-loaded on first open) */}
       {customOverlay.displayValue && (
-        <CustomDayResultView
-          record={customOverlay.displayValue}
-          locale={locale}
-          transitionPhase={customOverlay.phase}
-          onClose={handleCloseCustomRecord}
-          onRegisterAnother={() => {
-            handleCloseCustomRecord();
-            setCustomModalOpen(true);
-          }}
-        />
+        <Suspense fallback={null}>
+          <CustomDayResultView
+            record={customOverlay.displayValue}
+            locale={locale}
+            transitionPhase={customOverlay.phase}
+            onClose={handleCloseCustomRecord}
+            onRegisterAnother={() => {
+              handleCloseCustomRecord();
+              setCustomModalOpen(true);
+            }}
+          />
+        </Suspense>
       )}
 
       {/* Shared Custom Day Loading / Notice Toast */}

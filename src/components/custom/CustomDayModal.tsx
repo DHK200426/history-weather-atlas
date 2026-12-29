@@ -41,7 +41,7 @@ export function CustomDayModal({ open, onSelectRecord, onClose }: CustomDayModal
 
   const searchAbortRef = useRef<AbortController | null>(null);
   const panelRef = useRef<HTMLDivElement | null>(null);
-  const { mounted, phase } = useAnimatedPresence(open, 210);
+  const { mounted, phase } = useAnimatedPresence(open, 160);
 
   useFocusTrap(open, panelRef);
 

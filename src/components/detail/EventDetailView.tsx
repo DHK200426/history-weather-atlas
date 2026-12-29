@@ -46,6 +46,52 @@ function stripPhotoConfirmTag(text?: string | null): string {
     .trim();
 }
 
+/**
+ * Convert a Wikimedia Commons original/thumb URL into a safely-sized /thumb/ URL (e.g. 960px)
+ * so the photo slide doesn't download a multi-MB original. Returns null when the URL is not a
+ * recognizable Wikimedia upload URL (caller then falls back to the original safe URL).
+ */
+function toWikimediaThumbUrl(
+  raw: string | null | undefined,
+  width = 960,
+): string | null {
+  const safe = toSafeImageUrl(raw);
+  if (!safe) return null;
+  let url: URL;
+  try {
+    url = new URL(safe);
+  } catch {
+    return null;
+  }
+  if (url.hostname !== 'upload.wikimedia.org') return null;
+
+  const thumbMatch = url.pathname.match(
+    /^(\/wikipedia\/[^/]+\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/]+)\/\d+px-([^/]+)$/,
+  );
+  if (thumbMatch) {
+    const existing = Number(url.pathname.match(/\/(\d+)px-/)?.[1] ?? '0');
+    if (existing > 0 && existing <= width) return `https://${url.hostname}${url.pathname}`;
+    return `https://${url.hostname}${thumbMatch[1]}/${width}px-${thumbMatch[2]}`;
+  }
+
+  const origMatch = url.pathname.match(
+    /^(\/wikipedia\/[^/]+)\/([0-9a-f])\/([0-9a-f]{2})\/([^/]+)$/,
+  );
+  if (origMatch) {
+    const [, prefix, h1, h2, fileName] = origMatch;
+    const ext = (fileName.split('.').pop() || '').toLowerCase();
+    const thumbName =
+      ext === 'tif' || ext === 'tiff'
+        ? `${fileName}.jpg`
+        : ext === 'svg'
+          ? `${fileName}.png`
+          : fileName;
+    return `https://${url.hostname}${prefix}/thumb/${h1}/${h2}/${fileName}/${width}px-${thumbName}`;
+  }
+
+  return null;
+}
+
 export function formatPrimaryTemp(event: HistoricalEvent): string | null {
   const { weather } = event;
   if (!weather || weather.measurement === 'documentary') return null;
@@ -136,12 +182,18 @@ export function EventDetailView({
   const resolvedBackHref = backHref ?? buildDayPath(event.mmdd, locale);
 
   const photo = event.archivalPhoto ?? null;
-  const safeThumbUrl = toSafeImageUrl(photo?.thumbUrl);
   const safeFullUrl = toSafeImageUrl(photo?.url);
+  // Prefer a 960px-class Wikimedia thumbnail (derived from the stored thumb/original URL);
+  // on error we escalate to the original `url`, then give up.
+  const safeThumbUrl =
+    toWikimediaThumbUrl(photo?.thumbUrl, 960) ??
+    toWikimediaThumbUrl(photo?.url, 960) ??
+    toSafeImageUrl(photo?.thumbUrl) ??
+    safeFullUrl;
   const safePhotoPageUrl = toSafeExternalUrl(photo?.pageUrl);
   const activePhotoSrc =
     photoStage === 'thumb'
-      ? (safeThumbUrl ?? safeFullUrl)
+      ? safeThumbUrl
       : photoStage === 'full'
         ? safeFullUrl
         : null;
@@ -165,6 +217,9 @@ export function EventDetailView({
 
   const totalSlides = slides.length;
   const safeIndex = Math.min(slideIndex, totalSlides - 1);
+  const storySlideIdx = slides.findIndex((s) => s.key === 'story');
+  const photoSlideIdx = slides.findIndex((s) => s.key === 'photo');
+  const storyActive = safeIndex === storySlideIdx;
 
   useEffect(() => {
     setPhotoStage('thumb');
@@ -232,16 +287,22 @@ export function EventDetailView({
     return () => controller.abort();
   }, [event.id, event.location.lat, event.location.lng, event.mmdd]);
 
+  // Related events are only needed on the (last) story slide — load the tiny per-event
+  // related file lazily when the user actually opens it instead of on every detail open.
   useEffect(() => {
-    let cancelled = false;
     setRelatedEvents([]);
+  }, [event.id]);
+
+  useEffect(() => {
+    if (!storyActive) return;
+    let cancelled = false;
     void getRelatedEvents(event.id, locale).then((items) => {
       if (!cancelled) setRelatedEvents(items);
     });
     return () => {
       cancelled = true;
     };
-  }, [event.id, locale]);
+  }, [event.id, locale, storyActive]);
 
   const goToSlide = (next: number) => {
     setSlideIndex(Math.max(0, Math.min(totalSlides - 1, next)));
@@ -555,7 +616,13 @@ export function EventDetailView({
   const viewportW = typeof window !== 'undefined' ? Math.max(320, window.innerWidth) : 1000;
   const liveSlidePos = Math.max(0, Math.min(totalSlides - 1, safeIndex - dragX / viewportW));
   const blurProgress = Math.max(0, Math.min(1, liveSlidePos));
-  const storySlideIdx = slides.findIndex((s) => s.key === 'story');
+  // Mount the photo <img> only when the photo slide is active (or the user is dragging toward it),
+  // so hidden off-screen slides never trigger full-size Wikimedia downloads on detail open.
+  const photoNeedsImage =
+    hasPhotoSlide &&
+    photoSlideIdx >= 0 &&
+    (safeIndex === photoSlideIdx ||
+      (safeIndex === photoSlideIdx - 1 && dragX < -Math.min(96, viewportW * 0.14)));
 
   const metricsGridClass =
     metricItems.length >= 3
@@ -625,7 +692,7 @@ export function EventDetailView({
             {/* Sliding active pill indicator */}
             <span
               aria-hidden="true"
-              class="pointer-events-none absolute inset-y-0 left-0 rounded-full bg-[var(--hwa-chip-active-bg)] shadow-sm transition-transform duration-[240ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
+              class="pointer-events-none absolute inset-y-0 left-0 rounded-full bg-[var(--hwa-chip-active-bg)] shadow-sm transition-transform duration-[180ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
               style={{
                 width: `${100 / totalSlides}%`,
                 transform: `translate3d(${safeIndex * 100}%, 0, 0)`,
@@ -778,7 +845,7 @@ export function EventDetailView({
           class="flex h-full w-full"
           style={{
             transform: `translate3d(calc(${-safeIndex * 100}% + ${dragX.toFixed(1)}px), 0, 0)`,
-            transition: isDragging ? 'none' : 'transform 0.44s cubic-bezier(0.22, 1, 0.36, 1)',
+            transition: isDragging ? 'none' : 'transform 0.24s cubic-bezier(0.22, 1, 0.36, 1)',
             willChange: 'transform',
           }}
         >
@@ -796,19 +863,19 @@ export function EventDetailView({
           >
             <div class="mx-auto flex min-h-full max-w-3xl flex-col justify-center px-5 py-6 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-8">
               <div class="space-y-6">
-                <p class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold tabular-nums text-white/85 drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]">
+                <p class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold tabular-nums text-white/95 drop-shadow-[0_1px_3px_rgba(0,0,0,0.65)]">
                   <span>{event.display_date}</span>
                   {(event.local_time_label || timeBadge) && (
                     <>
-                      <span class="text-white/40">·</span>
+                      <span class="text-white/60">·</span>
                       <span>{event.local_time_label ?? timeBadge?.label}</span>
                     </>
                   )}
-                  <span class="text-white/40">·</span>
+                  <span class="text-white/60">·</span>
                   <span>{event.location.name}</span>
                   {moonPhase && (
                     <>
-                      <span class="text-white/40">·</span>
+                      <span class="text-white/60">·</span>
                       <span title={`월령 ${moonPhase.ageDays}일 · 밝기 ${moonPhase.illuminationPct}%`}>
                         {moonPhase.emoji} {moonPhase.nameKo} ({moonPhase.illuminationPct}%)
                       </span>
@@ -861,7 +928,7 @@ export function EventDetailView({
                         {event.weather.label}
                       </p>
                       {isFiniteNumber(event.weather.temp_min_c) && isFiniteNumber(event.weather.temp_max_c) && (
-                        <p class="text-xs font-medium tabular-nums text-white/80">
+                        <p class="text-xs font-medium tabular-nums text-white/95 drop-shadow-[0_1px_3px_rgba(0,0,0,0.55)]">
                           {event.weather.temp_min_c.toFixed(1)}° ~ {event.weather.temp_max_c.toFixed(1)}°C
                         </p>
                       )}
@@ -880,7 +947,7 @@ export function EventDetailView({
                   >
                     {event.title}
                   </h1>
-                  <p class="max-w-2xl break-keep text-[15px] font-normal leading-[1.68] text-white/90 drop-shadow-[0_3px_10px_rgba(0,0,0,0.5)] sm:text-[17px]">
+                  <p class="max-w-2xl break-keep text-[15px] font-normal leading-[1.68] text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] sm:text-[17px]">
                     {event.whyThisDaySky || event.one_liner}
                   </p>
                 </div>
@@ -900,8 +967,8 @@ export function EventDetailView({
                         }`}
                       >
                         <p
-                          class={`truncate text-[11px] font-medium ${
-                            item.accent ? 'text-sky-200/90' : 'text-white/65'
+                          class={`truncate text-[11px] font-medium drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)] ${
+                            item.accent ? 'text-sky-100' : 'text-white/85'
                           }`}
                         >
                           {item.label}
@@ -910,8 +977,8 @@ export function EventDetailView({
                           {item.value}
                           {isFiniteNumber(item.delta) && Math.abs(item.delta) >= 0.2 && (
                             <span
-                              class={`ml-1 text-xs font-semibold ${
-                                item.delta > 0 ? 'text-rose-300' : 'text-sky-300'
+                              class={`ml-1 text-xs font-bold drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)] ${
+                                item.delta > 0 ? 'text-amber-200' : 'text-sky-100'
                               }`}
                             >
                               {item.delta > 0 ? `+${item.delta.toFixed(1)}` : item.delta.toFixed(1)}
@@ -937,42 +1004,49 @@ export function EventDetailView({
               }}
               tabIndex={-1}
               class="hwa-detail-slide h-full w-full shrink-0 overflow-y-auto overscroll-contain focus:outline-none"
-              aria-hidden={safeIndex !== 1}
+              aria-hidden={safeIndex !== photoSlideIdx}
             >
               <div class="mx-auto flex min-h-full max-w-3xl flex-col justify-center px-4 py-6 pb-[max(2rem,env(safe-area-inset-bottom))] sm:px-8">
                 <figure class="hwa-liquid-sheet rounded-[28px] p-4 sm:p-5">
-                  {safePhotoPageUrl ? (
-                    <a
-                      href={safePhotoPageUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      draggable={false}
-                      class="block overflow-hidden rounded-[18px] bg-slate-950/50"
-                    >
-                      <img
-                        src={activePhotoSrc}
-                        alt={photo.captionKo || event.title}
-                        loading="lazy"
-                        decoding="async"
+                  {photoNeedsImage ? (
+                    safePhotoPageUrl ? (
+                      <a
+                        href={safePhotoPageUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         draggable={false}
-                        referrerPolicy="no-referrer"
-                        onError={handlePhotoError}
-                        class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
-                      />
-                    </a>
+                        class="block min-h-[38dvh] overflow-hidden rounded-[18px] bg-slate-950/50"
+                      >
+                        <img
+                          src={activePhotoSrc}
+                          alt={photo.captionKo || event.title}
+                          loading="eager"
+                          decoding="async"
+                          draggable={false}
+                          referrerPolicy="no-referrer"
+                          onError={handlePhotoError}
+                          class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
+                        />
+                      </a>
+                    ) : (
+                      <div class="min-h-[38dvh] overflow-hidden rounded-[18px] bg-slate-950/50">
+                        <img
+                          src={activePhotoSrc}
+                          alt={photo.captionKo || event.title}
+                          loading="eager"
+                          decoding="async"
+                          draggable={false}
+                          referrerPolicy="no-referrer"
+                          onError={handlePhotoError}
+                          class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
+                        />
+                      </div>
+                    )
                   ) : (
-                    <div class="overflow-hidden rounded-[18px] bg-slate-950/50">
-                      <img
-                        src={activePhotoSrc}
-                        alt={photo.captionKo || event.title}
-                        loading="lazy"
-                        decoding="async"
-                        draggable={false}
-                        referrerPolicy="no-referrer"
-                        onError={handlePhotoError}
-                        class="max-h-[60dvh] w-full bg-slate-950/40 object-contain"
-                      />
-                    </div>
+                    <div
+                      aria-hidden="true"
+                      class="h-[38dvh] w-full rounded-[18px] bg-slate-950/25"
+                    />
                   )}
 
                   <figcaption class="mt-4 space-y-1.5 px-1">
@@ -994,7 +1068,8 @@ export function EventDetailView({
                           rel="noopener noreferrer"
                           class="underline underline-offset-4 hover:text-[var(--hwa-text)]"
                         >
-                          {photo.credit || 'Wikimedia Commons'} · {photo.license || 'Public Domain'} ↗
+                          {photo.credit || 'Wikimedia Commons'} · {photo.license || 'Public Domain'}
+                          <span class="whitespace-nowrap" aria-hidden="true">&nbsp;↗</span>
                         </a>
                       ) : (
                         <span>

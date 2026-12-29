@@ -89,7 +89,7 @@ function runFallbackCircleReveal(nextTheme: ThemeMode, origin: RippleOrigin, end
       { clipPath: `circle(${endRadius}px at ${origin.x}px ${origin.y}px)`, opacity: 0.96 },
     ],
     {
-      duration: 420,
+      duration: 240,
       easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
       fill: 'forwards',
     },
@@ -98,7 +98,7 @@ function runFallbackCircleReveal(nextTheme: ThemeMode, origin: RippleOrigin, end
   expand.onfinish = () => {
     applyThemeToDom(nextTheme);
     const fade = overlay.animate([{ opacity: 0.96 }, { opacity: 0 }], {
-      duration: 220,
+      duration: 140,
       easing: 'ease-out',
       fill: 'forwards',
     });
@@ -142,7 +142,7 @@ export function transitionTheme(nextTheme: ThemeMode, origin?: RippleOrigin): vo
             ],
           },
           {
-            duration: 560,
+            duration: 260,
             easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
             pseudoElement: '::view-transition-new(root)',
           },
