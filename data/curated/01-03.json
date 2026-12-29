@@ -38,8 +38,8 @@
       "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1868_TMIN_2m.nc?var=tmin&latitude=35.0250&longitude=135.7620&time_start=1868-01-03T00:00:00Z&time_end=1868-01-03T23:59:59Z&accept=csv"
     },
     "editorial": {
-      "summary": "1868년 1월 3일, 일본 교토 황거에서 '메이지 유신 선포'의 한 장면이 펼쳐졌습니다. 막부정치를 끝내고 일본이 근대 국민국가로 전환하는 출발점이 됐다.",
-      "weather_context": "20CRv3 재분석에서 이날 일본 교토 황거 격자는 최저 -0.1°C·최고 5.9°C, 강수량 3.6mm의 비 내리는 날씨로 재분석됩니다.",
+      "summary": "1868년 1월 3일, 일본 교토 황궁에서 왕정복고의 대호령이 내려졌다. 에도 막부를 폐지하고 메이지 천황을 중심으로 한 근대 국민국가로 전환하는 출발점이 됐다.",
+      "weather_context": "1868년 1월 3일 일본 교토 황거는 하루 종일 비가 이어졌다. 이날 기온은 최저 -0.1°C에서 최고 5.9°C 사이였고, 하루 평균 기온은 2.9°C였다. 강수량은 3.6mm였다.",
       "significance": "막부정치를 끝내고 일본이 근대 국민국가로 전환하는 출발점이 됐다.",
       "sources": [
         {
@@ -63,7 +63,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1868년 1월 3일, 일본 교토 황거의 하늘은 20CRv3 재분석 최저 -0.1°C·최고 5.9°C의 비 날씨였다. 그 하늘 아래 '메이지 유신 선포'의 장면이 남았다."
+    "whyThisDaySky": "1868년 1월 3일, 한겨울의 일본 교토 황거에는 비가 내렸다. 이날 일본 교토 황궁에서 왕정복고의 대호령이 내려졌다."
   },
   {
     "id": "world-bitcoin-genesis-block-2009",
@@ -104,8 +104,8 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=60.1699&longitude=24.9384&start_date=2009-01-03&end_date=2009-01-03&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2009년 1월 3일, 핀란드 헬싱키에서 '비트코인 제네시스 블록'의 순간이 기록됐습니다. 사토시 나카모토가 비트코인 첫 블록을 채굴해 암호화폐 시대가 시작됐다.",
-      "weather_context": "ERA5 시간별 재분석에서 이날 핀란드 헬싱키 격자는 사건 현지 시각 20시 15분 기준 흐림(WMO 3)에 -8.1°C(이날 최저 -9.4°C·최고 -6.6°C)였고, 시간당 강수량 0.0mm, 최대 풍속 18.6km/h였습니다.",
+      "summary": "2009년 1월 3일, 사토시 나카모토가 비트코인의 첫 블록인 제네시스 블록을 채굴했다. 최초의 암호화폐가 작동을 시작하며 분산원장 기술의 시대가 열렸다.",
+      "weather_context": "2009년 1월 3일 핀란드 헬싱키는 흐린 날이었다. 현지 시각 20시 15분 무렵 기온 -8.1°C에 이날 최저 -9.4°C, 최고 -6.6°C를 오갔다. 강수량은 0.0mm였으며, 바람은 최대 18.6km/h로 불었다.",
       "significance": "사토시 나카모토가 비트코인 첫 블록을 채굴해 암호화폐 시대가 시작됐다.",
       "sources": [
         {
@@ -130,6 +130,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2009년 1월 3일, 핀란드 헬싱키의 하늘은 흐림 날씨였고, ERA5 재분석 최저 -9.4°C·최고 -6.6°C였다. 그 하늘 아래 '비트코인 제네시스 블록'의 순간이 기록됐다."
+    "whyThisDaySky": "2009년 1월 3일, 핀란드 헬싱키는 흐린 날이었다. 이날 사토시 나카모토가 비트코인의 첫 블록인 제네시스 블록을 채굴했다."
   }
 ]

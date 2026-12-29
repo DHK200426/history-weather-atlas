@@ -38,8 +38,8 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.0116&longitude=135.7681&start_date=1997-12-11&end_date=1997-12-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1997년 12월 11일, 일본 교토에서 '교토의정서 채택'의 장면이 펼쳐졌습니다. 온실가스 감축에 처음으로 구속력 있는 국제 목표를 세웠다.",
-      "weather_context": "이날 일본 교토 격자의 ERA5 시간별 재분석 값은 낮 12~15시 평균 구름 많음(WMO 2), 6.4°C(이날 최저 -1.7°C·최고 6.8°C), 시간당 평균 강수량 0.0mm, 최대 풍속 17.3km/h였습니다.",
+      "summary": "1997년 12월 11일, 일본 교토에서 열린 제3차 기후변화협약 당사국총회에서 교토의정서가 채택됐다. 온실가스 감축에 처음으로 구속력 있는 국제 목표를 세웠다.",
+      "weather_context": "1997년 12월 11일 일본 교토의 하늘은 구름이 많이 끼어 있었다. 강수량은 0.0mm였으며, 바람은 최대 17.3km/h로 불었다. 12시에서 15시 사이 평균 기온은 6.4°C로 집계됐고, 최저 -1.7°C에서 최고 6.8°C까지 오갔다.",
       "significance": "온실가스 감축에 처음으로 구속력 있는 국제 목표를 세웠다.",
       "sources": [
         {
@@ -63,7 +63,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1997년 12월 11일, 일본 교토의 하늘은 ERA5 재분석 기준 구름 많음이었고, 최저 -1.7°C·최고 6.8°C를 기록했다. 그 하늘 아래 '교토의정서 채택'의 순간이 기록됐다."
+    "whyThisDaySky": "1997년 12월 11일, 하늘은 구름이 잔뜩 끼어 있었다. 이날 일본 교토에서 열린 제3차 기후변화협약 당사국총회에서 교토의정서가 채택됐다."
   },
   {
     "id": "world-china-wto-accession-2001",
@@ -104,8 +104,8 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.9042&longitude=116.4074&start_date=2001-12-11&end_date=2001-12-11&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2001년 12월 11일, 중국 베이징에서 '중국 WTO 가입'의 순간이 기록됐습니다. 중국이 세계무역기구 회원국이 돼 세계 경제 질서에 편입됐다.",
-      "weather_context": "ERA5 시간별 재분석 기준 이날 중국 베이징 격자는 낮 12~15시 평균 흐림(WMO 3), 1.2°C(이날 최저 -3.8°C·최고 1.9°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 7.6km/h였습니다.",
+      "summary": "2001년 12월 11일, 중국이 세계무역기구(WTO)의 143번째 회원국이 됐다. WTO 가입으로 중국은 세계 경제 질서에 편입됐다.",
+      "weather_context": "2001년 12월 11일, 중국 베이징은 잔뜩 흐린 하늘이었다. 낮 시간대인 12~15시 평균은 1.2°C였으며, 이날 최저 -3.8°C에서 최고 1.9°C를 기록했다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 7.6km/h였다.",
       "significance": "중국이 세계무역기구 회원국이 돼 세계 경제 질서에 편입됐다.",
       "sources": [
         {
@@ -130,6 +130,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "2001년 12월 11일, 중국 베이징의 하늘은 ERA5 재분석 기준 흐림이었고, 최저 -3.8°C·최고 1.9°C를 기록했다. 그 하늘 아래 '중국 WTO 가입'의 순간이 기록됐다."
+    "whyThisDaySky": "2001년 12월 11일, 겨울의 중국 베이징 하늘은 구름이 두껍게 끼어 흐렸다. 이날 중국이 세계무역기구(WTO)의 143번째 회원국이 됐다."
   }
 ]

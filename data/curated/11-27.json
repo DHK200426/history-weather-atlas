@@ -12,7 +12,7 @@
     "region": "kr",
     "scope": "global",
     "title": "장진호 전투 개시 — 영하 21.9°C 혹한 속 포위전",
-    "one_liner": "함경남도 개마고원 장진호 일대에 기록적 혹한이 덮친 밤, 한국전쟁 최악의 겨울 전투가 시작되었습니다.",
+    "one_liner": "함경남도 개마고원 장진호 일대에 기록적 혹한이 덮친 밤, 한국전쟁 최악의 겨울 전투가 시작되었다.",
     "location": {
       "name": "함경남도 장진호 (개마고원)",
       "country": "한반도(함경남도)",
@@ -38,9 +38,9 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.4833&longitude=127.2000&start_date=1950-11-27&end_date=1950-11-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1950년 11월 27일 밤, 함경남도 장진호 일대에 전개된 유엔군(미 제1해병사단 등)을 중공군 제9병단이 대규모로 포위 공격하면서 17일간의 장진호 전투가 시작되었습니다.",
-      "weather_context": "ERA5 시간별 재분석 기준 이날 장진호 격자는 사건 현지 시각 22시 기준 맑음(WMO 0)에 -20.6°C(이날 최저 -21.9°C·최고 -9.8°C)까지 급강하했습니다. 고원 지대의 살인적 한파로 양측 모두 총기 작동 불량과 극심한 동상 피해에 시달렸습니다.",
-      "significance": "극한 기상과 포위망을 뚫고 흥남으로 남하한 이 철수전은 이어진 흥남철수작전(12월 24일)의 시간을 벌어준 한국전쟁사의 상징적 전투입니다.",
+      "summary": "1950년 11월 27일 밤, 함경남도 장진호 일대에 전개된 유엔군(미 제1해병사단 등)을 중공군 제9병단이 대규모로 포위 공격하면서 17일간의 장진호 전투가 시작되었다.",
+      "weather_context": "1950년 11월 27일, 함경남도 장진호의 하늘은 구름 없이 맑았다. 현지 시각 22시 무렵의 기온은 -20.6°C였다. 이날 기온은 최저 -21.9°C에서 최고 -9.8°C 사이였다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 15.0km/h였다.",
+      "significance": "극한 기상과 포위망을 뚫고 흥남으로 남하한 이 철수전은 이어진 흥남철수작전(12월 24일)의 시간을 벌어준 한국전쟁사의 상징적 전투이다.",
       "sources": [
         {
           "title": "한국어 위키백과 — 장진호 전투 (CC BY-SA 4.0)",
@@ -75,7 +75,7 @@
     },
     "time_of_day": "night",
     "local_time_label": "밤 22:00 개시",
-    "whyThisDaySky": "ERA5 재분석 최저 −21.9°C의 혹한이 개마고원 장진호를 덮친 밤, 한국전쟁 최악의 겨울 전투가 시작됐다."
+    "whyThisDaySky": "1950년 11월 27일의 하늘은 맑게 갰다. 이날 함경남도 장진호 일대에 전개된 유엔군(미 제1해병사단 등)을 중공군 제9병단이 대규모로 포위 공격하면서 17일간의 장진호 전투가 시작되었다."
   },
   {
     "id": "kr-cairo-declaration-1943",
@@ -116,8 +116,8 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.0444&longitude=31.2357&start_date=1943-11-27&end_date=1943-11-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1943년 11월 27일, 이집트 카이로에서 '카이로 선언'의 순간이 기록됐습니다. 미·영·중이 발표한 선언으로 연합국이 한국의 독립을 약속했다.",
-      "weather_context": "ERA5 시간별 재분석에서 이날 이집트 카이로 격자는 낮 12~15시 평균 구름 조금(WMO 1)에 23.3°C(이날 최저 14.8°C·최고 23.6°C)였고, 시간당 평균 강수량 0.0mm, 최대 풍속 18.4km/h였습니다.",
+      "summary": "1943년 11월 27일, 이집트 카이로에서 미국, 영국, 중국 정상이 카이로 선언을 발표했다. 연합국은 이 선언에서 한국의 독립을 약속했다.",
+      "weather_context": "1943년 11월 27일 이집트 카이로는 옅은 구름이 지나간 날이었다. 오후 3시 무렵까지의 평균 기온은 23.3°C, 하루 중 최저는 14.8°C, 최고는 23.6°C였다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 18.4km/h였다.",
       "significance": "미·영·중이 발표한 선언으로 연합국이 한국의 독립을 약속했다.",
       "sources": [
         {
@@ -141,7 +141,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1943년 11월 27일, 이집트 카이로의 하늘은 ERA5 재분석 기준 구름 조금이었고, 최저 14.8°C·최고 23.6°C를 기록했다. 그 하늘 아래 '카이로 선언'의 장면이 남았다."
+    "whyThisDaySky": "1943년 11월 27일, 옅은 구름이 지나간 날이었다. 1943년 11월 27일, 이집트 카이로에서 미국, 영국, 중국 정상이 카이로 선언을 발표했다."
   },
   {
     "id": "world-frozen-release-2013",
@@ -182,8 +182,8 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0522&longitude=-118.2437&start_date=2013-11-27&end_date=2013-11-27&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2013년 11월 27일, 디즈니 애니메이션 《겨울왕국》이 미국에서 개봉했다.",
-      "weather_context": "ERA5 시간별 재분석에서 이날 미국 로스앤젤레스 격자는 낮 12~15시 평균 구름 조금(WMO 0)에 22.5°C였고(이날 최저 10.2°C·최고 22.9°C), 시간당 평균 강수량 0.0mm, 최대 풍속 9.5km/h였습니다.",
+      "summary": "2013년 11월 27일, 디즈니 애니메이션 《겨울왕국》이 미국에서 개봉했다. 〈Let It Go〉와 엘사, 안나 자매의 이야기는 전 세계적인 열풍을 일으켰다.",
+      "weather_context": "2013년 11월 27일 미국 로스앤젤레스의 하늘은 구름이 조금 낀 상태였다. 12~15시 평균 기온은 22.5°C였다. 이날 기온은 최저 10.2°C에서 최고 22.9°C까지 오르내렸다. 비는 내리지 않아 강수량은 0.0mm였고, 최대 풍속은 9.5km/h였다.",
       "significance": "《겨울왕국》은 〈Let It Go〉와 함께 세계적 신드롬을 일으킨 디즈니의 대표작이 됐다.",
       "sources": [
         {
@@ -207,7 +207,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "2013년 11월 27일, 구름 잔뜩 낀 로스앤젤레스의 하늘 아래 디즈니의 《겨울왕국》이 미국에서 개봉하며 엘사와 안나의 겨울이 시작됐다.",
+    "whyThisDaySky": "2013년 11월 27일, 미국 로스앤젤레스는 옅은 구름이 흩어져 있었다. 낮 최고 기온은 22.9°C였다. 디즈니의 《겨울왕국》이 미국에서 개봉하며 엘사와 안나의 겨울이 시작됐다.",
     "time_of_day": null,
     "local_time_label": null
   }
