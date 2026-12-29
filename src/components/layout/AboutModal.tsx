@@ -12,6 +12,7 @@ export interface AboutModalProps {
   locale?: Locale;
   onClose: () => void;
   onOpenOnboarding?: () => void;
+  onOpenFeedback?: () => void;
 }
 
 const WEATHER_STACK = [
@@ -27,7 +28,7 @@ const WEATHER_STACK = [
  * Compact Liquid Glass popover panel anchored under the About button,
  * sharing the exact same top layer (z-50) as the map style popover.
  */
-export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding }: AboutModalProps) {
+export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding, onOpenFeedback }: AboutModalProps) {
   const t = getMessages(locale);
   const onboardingCopy = getOnboardingMessages(locale);
   const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
@@ -88,7 +89,7 @@ export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding }: A
         </div>
       </div>
 
-      {(onOpenOnboarding || supportUrl) && (
+      {(onOpenOnboarding || onOpenFeedback || supportUrl) && (
         <div class="mt-3.5 space-y-2 border-t border-[var(--hwa-border-subtle)] pt-3">
           {onOpenOnboarding && (
             <button
@@ -97,6 +98,15 @@ export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding }: A
               class="flex h-9 w-full items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
             >
               {onboardingCopy.reopenLabel}
+            </button>
+          )}
+          {onOpenFeedback && (
+            <button
+              type="button"
+              onClick={onOpenFeedback}
+              class="flex h-9 w-full items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)]"
+            >
+              피드백 보내기
             </button>
           )}
           {supportUrl && (

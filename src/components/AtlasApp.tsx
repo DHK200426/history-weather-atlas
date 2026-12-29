@@ -19,6 +19,7 @@ import { WorldMap } from '@/components/map/WorldMap';
 import { PeekCarousel, type RegionFilter } from '@/components/map/PeekCarousel';
 import { AboutModal } from '@/components/layout/AboutModal';
 import { DatePickerModal } from '@/components/layout/DatePickerModal';
+import { FeedbackModal } from '@/components/layout/FeedbackModal';
 import {
   hasSeenOnboarding,
   markOnboardingSeen,
@@ -133,6 +134,7 @@ export function AtlasApp({
   const [openEvent, setOpenEvent] = useState<HistoricalEvent | null>(null);
   const [trustOpen, setTrustOpen] = useState(false);
   const [onboardingOpen, setOnboardingOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [customModalOpen, setCustomModalOpen] = useState(false);
   const [customRecord, setCustomRecord] = useState<CustomDayRecord | null>(null);
@@ -496,6 +498,11 @@ export function AtlasApp({
           handleCloseOnboarding();
           return;
         }
+        if (feedbackOpen) {
+          e.preventDefault();
+          setFeedbackOpen(false);
+          return;
+        }
         if (openMenu !== 'none') {
           e.preventDefault();
           setOpenMenu('none');
@@ -528,7 +535,7 @@ export function AtlasApp({
       }
 
       if (e.altKey || e.ctrlKey || e.metaKey) return;
-      if (onboardingOpen || openEvent || pickerOpen || customModalOpen || customRecord || openMenu !== 'none') return;
+      if (onboardingOpen || feedbackOpen || openEvent || pickerOpen || customModalOpen || customRecord || openMenu !== 'none') return;
 
       if ((e.shiftKey && e.key === 'ArrowLeft') || e.key === '[') {
         e.preventDefault();
@@ -548,7 +555,7 @@ export function AtlasApp({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [mmdd, filteredEvents, activeEventId, onboardingOpen, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
+  }, [mmdd, filteredEvents, activeEventId, onboardingOpen, feedbackOpen, openEvent, trustOpen, pickerOpen, customModalOpen, customRecord, openMenu]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -1339,6 +1346,11 @@ export function AtlasApp({
                 aboutTriggerRef.current?.focus({ preventScroll: true });
                 setOnboardingOpen(true);
               }}
+              onOpenFeedback={() => {
+                setOpenMenu('none');
+                aboutTriggerRef.current?.focus({ preventScroll: true });
+                setFeedbackOpen(true);
+              }}
             />
           </div>
         </div>
@@ -1458,6 +1470,14 @@ export function AtlasApp({
           />
         </Suspense>
       )}
+
+      {/* Layer 90: Feedback Sheet (opened from the About popover) */}
+      <FeedbackModal
+        open={feedbackOpen}
+        locale={locale}
+        defaultKind="other"
+        onClose={() => setFeedbackOpen(false)}
+      />
 
       {/* Layer 75: Minimal First-Visit Onboarding Overlay */}
       <OnboardingModal

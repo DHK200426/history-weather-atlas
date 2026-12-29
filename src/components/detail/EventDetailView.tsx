@@ -6,6 +6,7 @@ import { getWeatherEmoji } from '@/lib/theme';
 import { useThemeMode } from '@/lib/theme-mode';
 import { TrustDrawer } from '@/components/detail/TrustDrawer';
 import { EventStoryPanel } from '@/components/detail/EventStoryPanel';
+import { FeedbackModal } from '@/components/layout/FeedbackModal';
 import { downloadEventCardPng } from '@/lib/card-export';
 import { computeMoonPhase, parseLocalNightHour } from '@/lib/moon-phase';
 import { isFiniteNumber, toSafeExternalUrl, toSafeImageUrl } from '@/lib/safe-url';
@@ -119,6 +120,7 @@ export function EventDetailView({
   const [dragX, setDragX] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [trustOpen, setTrustOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [photoStage, setPhotoStage] = useState<'thumb' | 'full' | 'failed'>('thumb');
   const [toast, setToast] = useState<{
     message: string;
@@ -227,6 +229,7 @@ export function EventDetailView({
     setDragX(0);
     setIsDragging(false);
     setTrustOpen(false);
+    setFeedbackOpen(false);
   }, [event.id, event.archivalPhoto?.thumbUrl, event.archivalPhoto?.url]);
 
   useEffect(() => {
@@ -310,7 +313,7 @@ export function EventDetailView({
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (trustOpen) return;
+      if (trustOpen || feedbackOpen) return;
       const target = e.target as HTMLElement | null;
       if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) {
         return;
@@ -331,7 +334,7 @@ export function EventDetailView({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [onClose, trustOpen, totalSlides]);
+  }, [onClose, trustOpen, feedbackOpen, totalSlides]);
 
   // iOS Safari 보강: 수평 스와이프 의도 감지 시 네이티브 팬 억제(수직 스크롤 유지)
   useEffect(() => {
@@ -1103,6 +1106,7 @@ export function EventDetailView({
               relatedEvents={relatedEvents}
               onShare={handleShare}
               onDownloadCard={handleDownloadCard}
+              onFeedback={() => setFeedbackOpen(true)}
             />
           </section>
         </div>
@@ -1132,6 +1136,18 @@ export function EventDetailView({
         event={trustOpen ? event : null}
         locale={locale}
         onClose={() => setTrustOpen(false)}
+      />
+
+      <FeedbackModal
+        open={feedbackOpen}
+        locale={locale}
+        defaultKind="wrong_event"
+        context={{
+          eventId: event.id,
+          eventTitle: event.title,
+          dateLabel: event.display_date,
+        }}
+        onClose={() => setFeedbackOpen(false)}
       />
     </div>
   );

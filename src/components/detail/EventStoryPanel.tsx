@@ -15,6 +15,7 @@ export interface EventStoryPanelProps {
   relatedEvents?: RelatedEvent[];
   onShare: () => void;
   onDownloadCard: () => void;
+  onFeedback?: () => void;
 }
 
 /**
@@ -29,6 +30,7 @@ export function EventStoryPanel({
   relatedEvents = [],
   onShare,
   onDownloadCard,
+  onFeedback,
 }: EventStoryPanelProps) {
   const t = getMessages(locale);
   const supportUrl = toSafeExternalUrl(getSupportUrl(locale));
@@ -204,6 +206,15 @@ export function EventStoryPanel({
                 : ''}
               {event.verified_date}
             </p>
+            {onFeedback && (
+              <button
+                type="button"
+                onClick={onFeedback}
+                class="inline-flex h-9 items-center text-xs font-medium text-[var(--hwa-text-muted)] underline underline-offset-4 transition hover:text-[var(--hwa-text)]"
+              >
+                이 사건 오류 제보 · 피드백
+              </button>
+            )}
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
