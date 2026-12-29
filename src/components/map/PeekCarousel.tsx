@@ -308,7 +308,7 @@ export function PeekCarousel({
             >
               ‹
             </button>
-            <span class="hwa-liquid-glass whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-bold tabular-nums text-[var(--hwa-text)] max-[359px]:px-2 sm:px-3">
+            <span class="hwa-liquid-glass inline-flex h-9 items-center whitespace-nowrap rounded-full px-2.5 text-xs font-bold tabular-nums text-[var(--hwa-text)] max-[359px]:px-2 sm:h-10 sm:px-3">
               {activeIndex + 1} / {events.length}
             </span>
             <button
@@ -326,7 +326,7 @@ export function PeekCarousel({
 
         {onRegionFilterChange && regionCounts && regionCounts.all > 1 && (
           <div
-            class="hwa-liquid-glass pointer-events-auto flex shrink-0 items-center gap-0.5 rounded-full p-0.5"
+            class="hwa-liquid-glass pointer-events-auto flex shrink-0 items-center gap-0.5 rounded-full p-0.5 sm:p-1"
             role="group"
             aria-label="지역 필터"
           >
@@ -344,7 +344,7 @@ export function PeekCarousel({
                   type="button"
                   aria-pressed={selected}
                   onClick={() => onRegionFilterChange(chip.key)}
-                  class={`relative rounded-full px-2 py-1 text-[11px] font-semibold whitespace-nowrap transition after:absolute after:-inset-x-0.5 after:-inset-y-3 max-[389px]:px-1.5 max-[389px]:text-[10px] min-[390px]:min-w-[44px] sm:px-2.5 ${
+                  class={`relative inline-flex h-[30px] items-center justify-center rounded-full px-2 text-[11px] font-semibold whitespace-nowrap transition after:absolute after:-inset-x-0.5 after:-inset-y-3 max-[389px]:px-1.5 max-[389px]:text-[10px] min-[390px]:min-w-[44px] sm:px-2.5 ${
                     selected
                       ? 'bg-[var(--hwa-chip-active-bg)] text-[var(--hwa-chip-active-text)] shadow-sm'
                       : 'text-[var(--hwa-text-secondary)] hover:text-[var(--hwa-text)]'
@@ -360,7 +360,7 @@ export function PeekCarousel({
         <button
           type="button"
           onClick={() => setCollapsed(true)}
-          class="hwa-liquid-glass pointer-events-auto relative inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-2 sm:after:inset-x-0 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+          class="hwa-liquid-glass pointer-events-auto relative inline-flex h-9 shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-3 text-xs font-semibold text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1.5 sm:h-10 sm:after:inset-x-0 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           aria-label="하단 카드 접기"
         >
           <span>접기</span>

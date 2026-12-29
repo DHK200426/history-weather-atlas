@@ -251,7 +251,7 @@ export function CustomDayResultView({
         <button
           type="button"
           onClick={onClose}
-          class="hwa-liquid-glass inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:px-4"
+          class="hwa-liquid-glass relative inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-y-1 after:-inset-x-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:px-4"
         >
           <span aria-hidden="true">←</span>
           <span>{t.nav.backToMap}</span>
@@ -261,7 +261,7 @@ export function CustomDayResultView({
           <button
             type="button"
             onClick={onRegisterAnother}
-            class="hwa-liquid-glass inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10"
+            class="hwa-liquid-glass relative inline-flex h-9 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-y-1 after:-inset-x-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:px-4"
           >
             <span aria-hidden="true">🎂</span>
             <span>{t.customDay.registerAnother}</span>
@@ -270,7 +270,7 @@ export function CustomDayResultView({
           <button
             type="button"
             onClick={(e) => toggleTheme(e)}
-            class="hwa-liquid-glass flex h-9 w-9 items-center justify-center rounded-full text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-10"
+            class="hwa-liquid-glass relative flex h-9 w-9 items-center justify-center rounded-full text-[var(--hwa-text)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] sm:h-10 sm:w-10"
             aria-label={theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'}
             title={theme === 'dark' ? '라이트 모드' : '다크 모드'}
           >

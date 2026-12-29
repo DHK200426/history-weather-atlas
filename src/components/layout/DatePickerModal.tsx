@@ -5,7 +5,6 @@ import {
   ALL_366_MMDD,
   DAYS_IN_MONTH,
   getTodayKstMmdd,
-  isValidMmdd,
   pickRandomActiveDay,
 } from '@/lib/date-utils';
 import { useAnimatedPresence } from '@/lib/use-animated-presence';
@@ -26,41 +25,6 @@ const WEEKDAYS_KO = ['일', '월', '화', '수', '목', '금', '토'];
 const WEEKDAYS_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const REF_LEAP_YEAR = 2024;
 
-/** Extract MM-DD from native YYYY-MM-DD (ignoring any entered year) or fallback formats */
-function parseDateToMmdd(raw: string): string | null {
-  const trimmed = raw.trim();
-  if (!trimmed) return null;
-
-  // Native <input type="date"> or full date with year (e.g. "1995-03-01", "2024/02/29", "1950.12.24")
-  const fullMatch = trimmed.match(/^\d{1,4}\s*[-/.\s]\s*(\d{1,2})\s*[-/.\s]\s*(\d{1,2})$/);
-  if (fullMatch) {
-    const m = Number.parseInt(fullMatch[1], 10);
-    const d = Number.parseInt(fullMatch[2], 10);
-    const mmdd = `${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-    return isValidMmdd(mmdd) ? mmdd : null;
-  }
-
-  // 8-digit YYYYMMDD -> extract MMDD
-  if (/^\d{8}$/.test(trimmed)) {
-    const mmdd = `${trimmed.slice(4, 6)}-${trimmed.slice(6, 8)}`;
-    return isValidMmdd(mmdd) ? mmdd : null;
-  }
-
-  // 4-digit MMDD
-  if (/^\d{4}$/.test(trimmed)) {
-    const mmdd = `${trimmed.slice(0, 2)}-${trimmed.slice(2, 4)}`;
-    return isValidMmdd(mmdd) ? mmdd : null;
-  }
-
-  const shortMatch = trimmed.match(/^(\d{1,2})\s*(?:월|[-/.\s])\s*(\d{1,2})\s*일?$/);
-  if (!shortMatch) return null;
-  const m = Number.parseInt(shortMatch[1], 10);
-  const d = Number.parseInt(shortMatch[2], 10);
-  if (!Number.isFinite(m) || !Number.isFinite(d)) return null;
-  const mmdd = `${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-  return isValidMmdd(mmdd) ? mmdd : null;
-}
-
 export function DatePickerModal({
   open,
   currentMmdd,
@@ -73,29 +37,50 @@ export function DatePickerModal({
   const t = getMessages(locale);
   const { mounted, phase } = useAnimatedPresence(open, 160);
   const initialMonth = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
+  const initialDay = Number.parseInt(currentMmdd.slice(3, 5), 10) || 1;
   const [viewMonth, setViewMonth] = useState(initialMonth);
+  const [pickMonth, setPickMonth] = useState(initialMonth);
+  const [pickDay, setPickDay] = useState(initialDay);
   const [monthGridOpen, setMonthGridOpen] = useState(false);
-  const [inputValue, setInputValue] = useState(`${REF_LEAP_YEAR}-${currentMmdd}`);
-  const [inputError, setInputError] = useState<string | null>(null);
   const panelRef = useRef<HTMLDivElement | null>(null);
-  const dateInputRef = useRef<HTMLInputElement | null>(null);
 
-  useFocusTrap(open, panelRef, dateInputRef);
+  useFocusTrap(open, panelRef);
 
   useEffect(() => {
     if (open) {
-      setViewMonth(Number.parseInt(currentMmdd.slice(0, 2), 10) || 1);
+      const m = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
+      const d = Number.parseInt(currentMmdd.slice(3, 5), 10) || 1;
+      setViewMonth(m);
+      setPickMonth(m);
+      setPickDay(d);
       setMonthGridOpen(false);
-      setInputValue(`${REF_LEAP_YEAR}-${currentMmdd}`);
-      setInputError(null);
     }
   }, [open, currentMmdd]);
+
+  const shiftMonth = (delta: -1 | 1) => {
+    const next =
+      delta === -1
+        ? (viewMonth === 1 ? 12 : viewMonth - 1)
+        : (viewMonth === 12 ? 1 : viewMonth + 1);
+    setMonthGridOpen(false);
+    setViewMonth(next);
+    setPickMonth(next);
+    setPickDay((d) => Math.min(d, DAYS_IN_MONTH[next - 1] ?? 31));
+  };
+
+  const selectMonth = (month: number) => {
+    if (!Number.isFinite(month) || month < 1 || month > 12) return;
+    setMonthGridOpen(false);
+    setViewMonth(month);
+    setPickMonth(month);
+    setPickDay((d) => Math.min(d, DAYS_IN_MONTH[month - 1] ?? 31));
+  };
 
   useEffect(() => {
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
-      const inInput = target && target.tagName === 'INPUT';
+      const inField = target && (target.tagName === 'INPUT' || target.tagName === 'SELECT');
       if (e.key === 'Escape') {
         if (e.defaultPrevented) return;
         e.preventDefault();
@@ -106,17 +91,17 @@ export function DatePickerModal({
         }
       } else if (e.altKey || e.ctrlKey || e.metaKey) {
         return;
-      } else if (!inInput && !monthGridOpen && e.key === 'ArrowLeft') {
+      } else if (!inField && !monthGridOpen && e.key === 'ArrowLeft') {
         e.preventDefault();
-        setViewMonth((m) => (m === 1 ? 12 : m - 1));
-      } else if (!inInput && !monthGridOpen && e.key === 'ArrowRight') {
+        shiftMonth(-1);
+      } else if (!inField && !monthGridOpen && e.key === 'ArrowRight') {
         e.preventDefault();
-        setViewMonth((m) => (m === 12 ? 1 : m + 1));
+        shiftMonth(1);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [open, onClose, monthGridOpen]);
+  }, [open, onClose, monthGridOpen, viewMonth]);
 
   const activeDays = useMemo(
     () => (atlasIndex ? Object.keys(atlasIndex.days).sort() : [...ALL_366_MMDD]),
@@ -151,34 +136,19 @@ export function DatePickerModal({
     onClose();
   };
 
-  const parsedInputMmdd = parseDateToMmdd(inputValue);
-  const submitLabel = parsedInputMmdd
-    ? `${Number.parseInt(parsedInputMmdd.slice(0, 2), 10)}/${Number.parseInt(parsedInputMmdd.slice(3, 5), 10)} 이동`
-    : '이동';
+  const maxDay = DAYS_IN_MONTH[pickMonth - 1] ?? 31;
+  const clampedDay = Math.min(Math.max(pickDay, 1), maxDay);
+  const selectedMmdd = `${String(pickMonth).padStart(2, '0')}-${String(clampedDay).padStart(2, '0')}`;
+  const submitLabel = `${pickMonth}/${clampedDay} 이동`;
 
-  const handleInputChange = (val: string) => {
-    setInputValue(val);
-    if (inputError) setInputError(null);
-
-    const parsed = parseDateToMmdd(val);
-    if (parsed) {
-      const nextMonth = Number.parseInt(parsed.slice(0, 2), 10);
-      if (nextMonth >= 1 && nextMonth <= 12) {
-        setViewMonth(nextMonth);
-        setMonthGridOpen(false);
-      }
-    }
+  const handleDaySelect = (day: number) => {
+    if (!Number.isFinite(day)) return;
+    setPickDay(Math.min(Math.max(day, 1), maxDay));
   };
 
   const handleDirectSubmit = (e: Event) => {
     e.preventDefault();
-    const parsed = parseDateToMmdd(inputValue);
-    if (!parsed) {
-      setInputError('유효한 날짜를 선택해 주세요');
-      return;
-    }
-    setInputError(null);
-    handlePick(parsed);
+    handlePick(selectedMmdd);
   };
 
   return (
@@ -209,47 +179,82 @@ export function DatePickerModal({
           <button
             type="button"
             onClick={onClose}
-            class="relative flex h-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-medium text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            class="relative flex h-10 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 text-xs font-medium text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
           >
             {t.nav.close}
           </button>
         </div>
 
-        {/* Native Date Picker (extracts MM-DD regardless of entered year) */}
+        {/* Month + Day Picker (MM-DD only, no year; February allows 29) */}
         <form onSubmit={handleDirectSubmit} class="mt-3.5">
           <div class="flex items-center gap-1.5">
-            <input
-              ref={dateInputRef}
-              type="date"
-              value={inputValue}
-              onInput={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}
-              onChange={(e) => handleInputChange((e.currentTarget as HTMLInputElement).value)}
-              aria-label="날짜 선택 (연도와 무관하게 월·일만 반영)"
-              class="h-10 min-w-0 flex-1 rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3 text-sm font-medium tabular-nums text-[var(--hwa-text)] focus:border-[var(--hwa-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)]"
-            />
+            <div class="relative min-w-0 flex-1">
+              <select
+                value={pickMonth}
+                onChange={(e) => selectMonth(Number.parseInt((e.currentTarget as HTMLSelectElement).value, 10))}
+                aria-label="월 선택"
+                class="h-10 w-full appearance-none rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] pl-3 pr-8 text-sm font-semibold tabular-nums text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] focus:border-[var(--hwa-accent)] focus:outline-none focus:ring-2 focus:ring-[var(--hwa-accent)]/30"
+              >
+                {Array.from({ length: 12 }, (_, idx) => idx + 1).map((m) => (
+                  <option key={m} value={m}>
+                    {m}월
+                  </option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute top-1/2 right-2.5 h-3.5 w-3.5 -translate-y-1/2 text-[var(--hwa-text-muted)]"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </div>
+            <div class="relative min-w-0 flex-1">
+              <select
+                value={clampedDay}
+                onChange={(e) => handleDaySelect(Number.parseInt((e.currentTarget as HTMLSelectElement).value, 10))}
+                aria-label="일 선택"
+                class="h-10 w-full appearance-none rounded-xl border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] pl-3 pr-8 text-sm font-semibold tabular-nums text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] focus:border-[var(--hwa-accent)] focus:outline-none focus:ring-2 focus:ring-[var(--hwa-accent)]/30"
+              >
+                {Array.from({ length: maxDay }, (_, idx) => idx + 1).map((d) => (
+                  <option key={d} value={d}>
+                    {d}일
+                  </option>
+                ))}
+              </select>
+              <svg
+                class="pointer-events-none absolute top-1/2 right-2.5 h-3.5 w-3.5 -translate-y-1/2 text-[var(--hwa-text-muted)]"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </div>
             <button
               type="submit"
-              class="h-10 shrink-0 rounded-xl bg-[var(--hwa-chip-active-bg)] px-3.5 text-xs font-bold tabular-nums text-[var(--hwa-chip-active-text)] transition hover:opacity-90"
+              class="h-10 shrink-0 rounded-xl bg-[var(--hwa-chip-active-bg)] px-3.5 text-xs font-bold tabular-nums text-[var(--hwa-chip-active-text)] transition hover:opacity-90 focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--hwa-accent)]"
             >
               {submitLabel}
             </button>
           </div>
-          {inputError && (
-            <p class="mt-1.5 text-[11px] font-medium text-rose-500 dark:text-rose-300" role="alert">
-              {inputError}
-            </p>
-          )}
         </form>
 
         {/* Month Navigation Bar (Click Month to Toggle 1~12 Picker) */}
         <div class="mt-4 flex items-center justify-between px-0.5">
           <button
             type="button"
-            onClick={() => {
-              setMonthGridOpen(false);
-              setViewMonth((m) => (m === 1 ? 12 : m - 1));
-            }}
-            class="relative flex h-9 w-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            onClick={() => shiftMonth(-1)}
+            class="relative flex h-10 w-10 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
             aria-label="이전 달"
           >
             ‹
@@ -258,7 +263,7 @@ export function DatePickerModal({
           <button
             type="button"
             onClick={() => setMonthGridOpen((prev) => !prev)}
-            class={`inline-flex h-9 items-center gap-1.5 rounded-full px-4 text-base font-bold tracking-[-0.02em] tabular-nums transition ${
+            class={`inline-flex h-10 items-center gap-1.5 rounded-full px-4 text-base font-bold tracking-[-0.02em] tabular-nums transition ${
               monthGridOpen
                 ? 'bg-[var(--hwa-accent-soft)] text-[var(--hwa-accent-text)] ring-2 ring-inset ring-[var(--hwa-accent)]'
                 : 'text-[var(--hwa-text)] hover:bg-[var(--hwa-surface-subtle)]'
@@ -283,11 +288,8 @@ export function DatePickerModal({
 
           <button
             type="button"
-            onClick={() => {
-              setMonthGridOpen(false);
-              setViewMonth((m) => (m === 12 ? 1 : m + 1));
-            }}
-            class="relative flex h-9 w-9 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
+            onClick={() => shiftMonth(1)}
+            class="relative flex h-10 w-10 items-center justify-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] text-base text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]"
             aria-label="다음 달"
           >
             ›
@@ -311,10 +313,7 @@ export function DatePickerModal({
                   type="button"
                   role="option"
                   aria-selected={isCurrentView}
-                  onClick={() => {
-                    setViewMonth(m);
-                    setMonthGridOpen(false);
-                  }}
+                  onClick={() => selectMonth(m)}
                   class={`relative flex h-14 flex-col items-center justify-center rounded-2xl text-sm font-bold tabular-nums transition ${
                     isCurrentView
                       ? 'bg-[var(--hwa-accent-soft)] text-[var(--hwa-accent-text)] ring-2 ring-inset ring-[var(--hwa-accent)]'
@@ -409,7 +408,7 @@ export function DatePickerModal({
           <button
             type="button"
             onClick={() => handlePick(todayMmdd)}
-            class="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/14 px-3.5 py-1.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-500/22 active:scale-95 dark:text-emerald-200"
+            class="inline-flex h-10 items-center rounded-full border border-emerald-500/40 bg-emerald-500/14 px-4 text-xs font-bold text-emerald-700 transition hover:bg-emerald-500/22 active:scale-95 dark:text-emerald-200"
           >
             <span>오늘 ({Number(todayMmdd.slice(0, 2))}/{Number(todayMmdd.slice(3, 5))})</span>
           </button>
@@ -424,7 +423,7 @@ export function DatePickerModal({
                 handlePick(pickRandomActiveDay(activeDays, currentMmdd));
               }
             }}
-            class="rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-3.5 py-1.5 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)] active:scale-95"
+            class="inline-flex h-10 items-center rounded-full border border-[var(--hwa-border)] bg-[var(--hwa-surface-subtle)] px-4 text-xs font-semibold text-[var(--hwa-text)] transition hover:border-[var(--hwa-border-strong)] hover:bg-[var(--hwa-surface-hover)] active:scale-95"
           >
             랜덤
           </button>

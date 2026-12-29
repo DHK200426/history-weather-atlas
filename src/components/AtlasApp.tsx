@@ -726,17 +726,17 @@ export function AtlasApp({
         />
 
         {/* Layer 40: Compact 320px/360px-safe Single-Row Liquid Glass Header */}
-        <header class="pointer-events-none fixed inset-x-0 top-0 z-40 px-1.5 pt-[max(0.6rem,env(safe-area-inset-top))] min-[390px]:px-2 md:px-5 md:pt-4">
-          <div class="mx-auto flex max-w-6xl flex-nowrap items-center justify-between gap-1 max-[359px]:gap-0.5 md:gap-2">
+        <header class="pointer-events-none fixed inset-x-0 top-0 z-40 px-1 pt-[max(0.6rem,env(safe-area-inset-top))] min-[390px]:px-2 md:px-5 md:pt-4">
+          <div class="mx-auto flex max-w-6xl flex-nowrap items-center justify-between gap-0.5 min-[390px]:gap-1 md:gap-2">
             {/* Left Group: Fixed Brand Mark + Always-Visible Date Stepper + Random + Inline Today (lg+) */}
-            <div class="pointer-events-auto flex shrink-0 items-center gap-1 max-[359px]:gap-0.5 md:gap-2">
+            <div class="pointer-events-auto flex shrink-0 items-center gap-0.5 min-[390px]:gap-1 md:gap-2">
               <a
                 href="/"
                 onClick={(e) => {
                   e.preventDefault();
                   selectDateWithMotion(todayKst.mmdd);
                 }}
-                class="hwa-liquid-glass relative flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded-full transition after:absolute after:-inset-y-2 after:-inset-x-[3px] hover:border-[var(--hwa-border-strong)] active:scale-95 max-[359px]:h-7 max-[359px]:w-7 min-[420px]:h-9 min-[420px]:w-9 md:h-10 md:w-auto md:gap-2 md:px-3.5"
+                class="hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full transition after:absolute after:-inset-1 max-[359px]:after:-inset-1.5 hover:border-[var(--hwa-border-strong)] active:scale-95 max-[359px]:h-8 max-[359px]:w-8 md:h-10 md:w-auto md:gap-2 md:px-3.5"
                 title={`${t.site.name} — 오늘(${todayKst.month}/${todayKst.day})로 이동`}
                 aria-label={`${t.site.name} — 오늘로 이동`}
               >
@@ -756,11 +756,11 @@ export function AtlasApp({
               </a>
 
               {/* Compact 360px-safe Date Stepper with always-visible prev/next buttons */}
-              <div class="hwa-liquid-glass flex h-8 shrink-0 items-center rounded-full p-0.5 max-[359px]:h-7 min-[420px]:h-9 md:h-10 md:p-1">
+              <div class="hwa-liquid-glass flex h-9 shrink-0 items-center rounded-full p-0.5 max-[359px]:h-8 md:h-10 md:p-1">
                 <button
                   type="button"
                   onClick={() => stepDateWithMotion(-1)}
-                  class="relative flex h-7 w-6 items-center justify-center rounded-full text-sm text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-2 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90 max-[359px]:h-6 max-[359px]:w-5 min-[420px]:h-8 min-[420px]:w-7 md:w-8 md:text-base"
+                  class="relative flex h-[30px] w-[30px] items-center justify-center rounded-full text-sm text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-2 after:-inset-x-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90 max-[359px]:h-[26px] max-[359px]:w-[26px] md:text-base"
                   aria-label={t.nav.prevDay}
                   title="이전 날 (Shift+←)"
                 >
@@ -772,7 +772,7 @@ export function AtlasApp({
                     setOpenMenu('none');
                     setPickerOpen(true);
                   }}
-                  class="relative flex h-7 items-center gap-1 rounded-full px-1 text-[11px] font-bold tabular-nums text-[var(--hwa-text)] transition after:absolute after:-inset-y-2 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] active:scale-95 max-[359px]:h-6 max-[359px]:px-0.5 max-[359px]:text-[10.5px] min-[420px]:h-8 min-[420px]:px-1.5 min-[420px]:text-xs md:gap-1.5 md:px-3 md:text-sm"
+                  class="relative flex h-[30px] items-center gap-1 rounded-full px-1 text-[11px] font-bold tabular-nums text-[var(--hwa-text)] transition after:absolute after:-inset-y-2 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] active:scale-95 max-[359px]:h-[26px] max-[359px]:px-0.5 max-[389px]:text-[10.5px] min-[420px]:px-1.5 min-[420px]:text-xs md:h-[30px] md:gap-1.5 md:px-3 md:text-sm"
                   aria-label={t.nav.selectDate}
                 >
                   <svg
@@ -790,7 +790,7 @@ export function AtlasApp({
                     <line x1="8" y1="2" x2="8" y2="6" />
                     <line x1="3" y1="10" x2="21" y2="10" />
                   </svg>
-                  <span class="relative inline-flex h-5 min-w-[2.95rem] items-center justify-center overflow-hidden max-[359px]:min-w-[2.7rem] min-[420px]:min-w-[3.3rem] md:min-w-[4.5rem]">
+                  <span class="relative inline-flex h-5 min-w-[2.7rem] items-center justify-center overflow-hidden min-[390px]:min-w-[2.95rem] min-[420px]:min-w-[3.3rem] md:min-w-[4.5rem]">
                     <span
                       key={dateAnimKey}
                       class={`whitespace-nowrap ${
@@ -812,7 +812,7 @@ export function AtlasApp({
                 <button
                   type="button"
                   onClick={() => stepDateWithMotion(1)}
-                  class="relative flex h-7 w-6 items-center justify-center rounded-full text-sm text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-2 after:-inset-x-0.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90 max-[359px]:h-6 max-[359px]:w-5 min-[420px]:h-8 min-[420px]:w-7 md:w-8 md:text-base"
+                  class="relative flex h-[30px] w-[30px] items-center justify-center rounded-full text-sm text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-2 after:-inset-x-1.5 hover:bg-[var(--hwa-surface-subtle)] hover:text-[var(--hwa-text)] active:scale-90 max-[359px]:h-[26px] max-[359px]:w-[26px] md:text-base"
                   aria-label={t.nav.nextDay}
                   title="다음 날 (Shift+→)"
                 >
@@ -824,7 +824,7 @@ export function AtlasApp({
               <button
                 type="button"
                 onClick={triggerRandomDate}
-                class={`hwa-liquid-glass relative flex h-8 w-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-y-2 after:-inset-x-[3px] active:scale-95 max-[359px]:h-7 max-[359px]:w-7 min-[420px]:h-9 min-[420px]:w-9 md:h-10 md:w-auto md:px-3.5 ${
+                class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-1 max-[359px]:after:-inset-1.5 active:scale-95 max-[359px]:h-8 max-[359px]:w-8 md:h-10 md:w-auto md:px-3.5 ${
                   rollingMmdd
                     ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                     : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
@@ -868,14 +868,14 @@ export function AtlasApp({
             </div>
 
             {/* Right Group: My Day (🎂), Map Style, About, Theme Toggle (far right edge) */}
-            <div ref={rightControlsRef} class="pointer-events-auto relative flex shrink-0 items-center gap-1 max-[359px]:gap-0.5 md:gap-1.5">
+            <div ref={rightControlsRef} class="pointer-events-auto relative flex shrink-0 items-center gap-0.5 min-[390px]:gap-1 md:gap-1.5">
               <button
                 type="button"
                 onClick={() => {
                   setOpenMenu('none');
                   setCustomModalOpen(true);
                 }}
-                class="hwa-liquid-glass relative flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-y-2 after:-inset-x-[3px] hover:border-[var(--hwa-accent-border)] hover:text-[var(--hwa-accent-text)] max-[359px]:h-7 max-[359px]:w-7 min-[420px]:h-9 min-[420px]:w-9 md:h-10 md:w-auto md:px-3.5"
+                class="hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full text-xs font-semibold text-[var(--hwa-text)] transition after:absolute after:-inset-1 max-[359px]:after:-inset-1.5 hover:border-[var(--hwa-accent-border)] hover:text-[var(--hwa-accent-text)] max-[359px]:h-8 max-[359px]:w-8 md:h-10 md:w-auto md:px-3.5"
                 title="내 날의 하늘 등록"
                 aria-label="내 날의 하늘 등록"
               >
@@ -886,7 +886,7 @@ export function AtlasApp({
                 <button
                   type="button"
                   onClick={() => setOpenMenu((m) => (m === 'map' ? 'none' : 'map'))}
-                  class={`hwa-liquid-glass relative flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold transition after:absolute after:-inset-y-2 after:-inset-x-[3px] max-[359px]:h-7 max-[359px]:w-7 min-[420px]:h-9 min-[420px]:w-9 md:h-10 md:w-auto md:px-3.5 ${
+                  class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-full text-xs font-semibold transition after:absolute after:-inset-1 max-[359px]:after:-inset-1.5 max-[359px]:h-8 max-[359px]:w-8 md:h-10 md:w-auto md:px-3.5 ${
                     openMenu === 'map'
                       ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                       : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
@@ -997,7 +997,7 @@ export function AtlasApp({
               ref={aboutTriggerRef}
               type="button"
               onClick={() => setOpenMenu((m) => (m === 'about' ? 'none' : 'about'))}
-              class={`hwa-liquid-glass relative flex h-8 w-8 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-y-2 after:-inset-x-[3px] max-[359px]:h-7 max-[359px]:w-7 min-[420px]:h-9 min-[420px]:w-9 md:h-10 md:w-auto md:px-3.5 ${
+              class={`hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full text-xs font-semibold transition after:absolute after:-inset-1 max-[359px]:after:-inset-1.5 max-[359px]:h-8 max-[359px]:w-8 md:h-10 md:w-auto md:px-3.5 ${
                 openMenu === 'about'
                   ? 'border-[var(--hwa-accent-border)] text-[var(--hwa-accent-text)]'
                   : 'text-[var(--hwa-text-secondary)] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)]'
@@ -1028,7 +1028,7 @@ export function AtlasApp({
             <button
               type="button"
               onClick={(e) => toggleTheme(e)}
-              class="hwa-liquid-glass relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-y-2 after:-inset-x-[3px] hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] max-[359px]:h-7 max-[359px]:w-7 min-[420px]:h-9 min-[420px]:w-9 md:h-10 md:w-10"
+              class="hwa-liquid-glass relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--hwa-text-secondary)] transition after:absolute after:-inset-1 max-[359px]:after:-inset-1.5 hover:border-[var(--hwa-border-strong)] hover:text-[var(--hwa-text)] max-[359px]:h-8 max-[359px]:w-8 md:h-10 md:w-10"
               aria-label={theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환'}
               title={theme === 'dark' ? '라이트 모드' : '다크 모드'}
             >
@@ -1088,7 +1088,7 @@ export function AtlasApp({
             <button
               type="button"
               onClick={() => selectDateWithMotion(todayKst.mmdd)}
-              class="hwa-liquid-glass pointer-events-auto relative inline-flex h-7 items-center gap-1 whitespace-nowrap rounded-full border-emerald-500/40 px-2.5 text-[11px] font-bold tabular-nums text-emerald-700 transition after:absolute after:-inset-y-2 after:-inset-x-1 hover:border-emerald-400/70 active:scale-95 dark:text-emerald-200"
+              class="hwa-liquid-glass pointer-events-auto relative inline-flex h-9 items-center gap-1 whitespace-nowrap rounded-full border-emerald-500/40 px-3 text-[11px] font-bold tabular-nums text-emerald-700 transition after:absolute after:-inset-1 hover:border-emerald-400/70 active:scale-95 dark:text-emerald-200 max-[359px]:h-8 max-[359px]:px-2.5 md:h-10"
               aria-label={`오늘(${todayKst.month}월 ${todayKst.day}일)로 돌아가기`}
             >
               <span aria-hidden="true">↺</span>

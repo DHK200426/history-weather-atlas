@@ -681,7 +681,7 @@ export function EventDetailView({
 
         {/* Sliding Segmented Control Tabs */}
         <nav
-          class="hwa-liquid-glass relative flex flex-1 justify-center rounded-full p-1 sm:flex-none"
+          class="hwa-liquid-glass relative flex h-9 flex-1 items-center justify-center rounded-full sm:h-10 sm:flex-none"
           role="tablist"
           aria-label="상세 슬라이드 전환"
         >
@@ -729,7 +729,7 @@ export function EventDetailView({
                       tabRefs.current[nextIdx]?.focus({ preventScroll: true });
                     }
                   }}
-                  class={`relative z-10 min-h-[44px] whitespace-nowrap rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors duration-200 sm:min-h-[36px] sm:px-4 ${
+                  class={`relative z-10 inline-flex h-9 items-center justify-center whitespace-nowrap rounded-full px-2.5 text-xs font-semibold transition-colors duration-200 after:absolute after:-inset-y-1 after:inset-x-0 sm:h-10 sm:px-4 ${
                     active
                       ? 'text-[var(--hwa-chip-active-text)]'
                       : 'text-[var(--hwa-text-secondary)] hover:text-[var(--hwa-text)]'
