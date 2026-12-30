@@ -160,7 +160,7 @@
     "location": {
       "name": "뉴질랜드 웰링턴",
       "country": "뉴질랜드",
-      "lat": 41.2865,
+      "lat": -41.2865,
       "lng": 174.7762
     },
     "weather": {
@@ -169,21 +169,21 @@
       "condition_code": "rain",
       "label": "비",
       "wmo_code": null,
-      "temp_c": 15.4,
-      "temp_min_c": 14.9,
-      "temp_max_c": 15.8,
-      "precip_mm": 4.1,
+      "temp_c": 8.7,
+      "temp_min_c": 5.7,
+      "temp_max_c": 11.7,
+      "precip_mm": 2.5,
       "wind_kmh_max": null,
       "station_distance_km": 36.3,
       "uncertainty": "NOAA 20CRv3 ~75km 광역 재분석 앙상블 평균 (격자 거리 36.3km — 국지 기상과 오차 가능)",
       "raw_text": null,
       "hanja_seal": null,
       "source_name": "NOAA-CIRES-DOE 20CRv3 (UCAR RDA THREDDS, ~75km 격자)",
-      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1893_TMIN_2m.nc?var=tmin&latitude=41.2865&longitude=174.7762&time_start=1893-09-19T00:00:00Z&time_end=1893-09-19T23:59:59Z&accept=csv"
+      "source_url": "https://thredds.rda.ucar.edu/thredds/ncss/grid/files/g/d131003/anl/anl_mean_1893_TMIN_2m.nc?var=tmin&latitude=-41.2865&longitude=174.7762&time_start=1893-09-19T00:00:00Z&time_end=1893-09-19T23:59:59Z&accept=csv"
     },
     "editorial": {
       "summary": "1893년 9월 19일, 뉴질랜드 총독이 여성에게 선거권을 주는 선거법 개정안에 재가했다. 케이트 셰퍼드와 여성 참정권 운동가들의 오랜 서명 운동이 결실을 본 결과로, 뉴질랜드는 세계에서 처음으로 모든 여성에게 총선 투표권을 준 국가가 됐다. 여성들은 그해 11월 총선에서 처음으로 투표했다.",
-      "weather_context": "1893년 9월 19일, 가을의 뉴질랜드 웰링턴에는 빗방울이 떨어졌다. 기온은 최저 14.9°C에서 최고 15.8°C 사이, 하루 평균은 15.4°C였다. 강수량은 4.1mm로 집계됐다.",
+      "weather_context": "1893년 9월 19일, 봄의 뉴질랜드 웰링턴에는 비가 내렸다. 기온은 최저 5.7°C에서 최고 11.7°C 사이, 하루 평균은 8.7°C였다. 강수량은 2.5mm로 집계됐다.",
       "significance": "세계 최초의 보통 여성 참정권 시행으로, 각국 여성 운동과 민주주의 확대에 큰 영향을 미쳤다.",
       "sources": [
         {
@@ -204,8 +204,8 @@
       "card_slide2": null
     },
     "sensitive": false,
-    "verified_date": "2026-12-29",
-    "whyThisDaySky": "1893년 9월 19일, 뉴질랜드 웰링턴은 빗방울이 떨어졌다. 뉴질랜드 총독이 여성 참정권 법안에 재가해 자치국 중 처음으로 여성이 투표권을 얻었다."
+    "verified_date": "2026-12-30",
+    "whyThisDaySky": "1893년 9월 19일, 봄의 뉴질랜드 웰링턴에는 비가 내렸다. 뉴질랜드 총독이 여성 참정권 법안에 재가해 자치국 중 처음으로 여성이 투표권을 얻었다."
   },
   {
     "id": "world-glastonbury-first-1970",

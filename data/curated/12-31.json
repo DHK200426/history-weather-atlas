@@ -221,8 +221,8 @@
     "era": "korean-modern",
     "region": "kr",
     "scope": "global",
-    "title": "KBS-TV 개국 — 한국 첫 TV 방송",
-    "one_liner": "1961년 12월 31일, HLCK 채널 9 개국 — 한국 첫 텔레비전 방송.",
+    "title": "KBS-TV 개국 — 한국 첫 국영 TV 방송",
+    "one_liner": "1961년 12월 31일, 서울텔레비전방송국(KBS-TV)이 HLCK 채널 9로 개국 — 한국 최초의 국영 텔레비전 방송국.",
     "location": {
       "name": "서울 (KBS-TV 개국)",
       "country": "대한민국",
@@ -248,9 +248,9 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.9780&start_date=1961-12-31&end_date=1961-12-31&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "1961년 12월 31일, 서울에 KBS-TV(서울텔레비전방송국)가 문을 열고 첫 텔레비전 방송을 시작했다. 한국 최초의 텔레비전 방송국이었다.",
+      "summary": "1961년 12월 31일, 서울에 KBS-TV(서울텔레비전방송국)가 문을 열고 채널 9, 호출부호 HLCK로 개국했다. 1956년 국내 첫 텔레비전 방송을 시작했다가 1959년 화재로 문을 닫은 HLKZ-TV의 뒤를 이어 한국 최초의 국영 텔레비전 방송국이 됐다. 정규 편성은 이듬해 1월 15일부터 시작됐다.",
       "weather_context": "1961년 12월 31일, 서울의 하늘은 짙게 흐렸다. 강수량 0.0mm의 건조한 날이었고, 최대 풍속은 7.9km/h였다. 낮 12시부터 오후 3시 사이 평균 기온은 2.3°C였고, 이날 최저 -5.3°C에서 최고 2.6°C까지 오갔다.",
-      "significance": "한국 첫 TV 방송 개국으로, 방송이 라디오에서 영상 매체로 확장됐다.",
+      "significance": "한국 최초의 국영 TV 방송 개국으로, 끊겼던 텔레비전 방송이 다시 이어지고 라디오 중심이던 방송이 영상 매체로 넓어졌다.",
       "sources": [
         {
           "title": "한국어 위키백과 — 한국방송공사 (CC BY-SA 4.0)",
@@ -273,7 +273,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1961년 12월 31일, 흐린 한겨울 서울에서 한국 첫 텔레비전 방송이 시작됐다.",
+    "whyThisDaySky": "1961년 12월 31일, 흐린 한겨울 서울에서 한국 최초의 국영 텔레비전 방송 KBS-TV가 개국했다.",
     "time_of_day": null,
     "local_time_label": null
   },

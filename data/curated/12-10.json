@@ -38,9 +38,9 @@
       "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.7400&longitude=-88.6400&start_date=2021-12-10&end_date=2021-12-10&hourly=temperature_2m,precipitation,cloud_cover,weather_code&timezone=auto"
     },
     "editorial": {
-      "summary": "2021년 12월 10일 늦은 밤부터 11일 새벽까지, 미국 중부·남부에서 24시간 11분 동안 토네이도 71개가 발생했다. 강력한 EF4 토네이도가 켄터키 서부의 케이시·메이필드·프린스턴·도슨스프링스·브레멘 등을 휩쓸어 마을 곳곳이 초토화됐다. 이 outbreak로 89명이 숨지고 676명이 다쳤으며, 전력 74만 호가 끊겼다. 12월 토네이도로는 미국 기록상 최다 사망 사건이었다.",
+      "summary": "2021년 12월 10일 늦은 밤부터 11일 새벽까지, 미국 중부·남부에서 24시간 11분 동안 토네이도 71개가 발생했다. 강력한 EF4 토네이도가 켄터키 서부의 케이시·메이필드·프린스턴·도슨스프링스·브레멘 등을 휩쓸어 마을 곳곳이 초토화됐다. 이 토네이도로 89명이 숨지고 676명이 다쳤으며, 전력 74만 호가 끊겼다. 12월 토네이도로는 미국 기록상 최다 사망 사건이었다.",
       "weather_context": "2021년 12월 10일 미국 켄터키주 메이필드 일대는 흐린 날이었다. 기온은 낮 12시에서 오후 3시 사이 평균 19.8°C를 기록했고, 최저 11.2°C와 최고 20.6°C 사이를 오갔다. 강수량 0.03mm, 바람은 최대 26.3km/h를 기록했다. 사건이 일어난 시각은 어둠이 내린 밤이었다.",
-      "significance": "12월이라는 겨울철에 발생한 미국 역사상 가장 치명적인 토네이도 outbreak로, 겨울 토네이도 대비 필요성을 드러냈다.",
+      "significance": "12월이라는 겨울철에 발생한 미국 역사상 가장 치명적인 토네이도 발생으로, 겨울 토네이도 대비 필요성을 드러냈다.",
       "sources": [
         {
           "title": "Wikipedia — Tornado outbreak of December 10–11, 2021 (CC BY-SA 4.0)",
@@ -308,8 +308,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
+      "condition_code": "sleet",
+      "label": "진눈깨비",
       "wmo_code": null,
       "temp_c": -0.6,
       "temp_min_c": -2.4,
@@ -325,7 +325,7 @@
     },
     "editorial": {
       "summary": "1901년 12월 10일, 스웨덴 스톡홀름에서 제1회 노벨상 시상식이 열렸다. 노벨 사망 5주년에 맞춰 물리학·화학·생리의학·문학·평화 부문의 첫 수상자가 나왔다.",
-      "weather_context": "1901년 12월 10일, 겨울의 스웨덴 스톡홀름 콘서트홀에는 비가 내렸다. 최저 -2.4°C와 최고 1.2°C 사이를 오간 기온의 하루 평균은 -0.6°C였다. 강수량 2.4mm를 기록했다.",
+      "weather_context": "1901년 12월 10일, 겨울의 스웨덴 스톡홀름 콘서트홀에는 진눈깨비가 내렸다. 최저 -2.4°C와 최고 1.2°C 사이를 오간 기온의 하루 평균은 -0.6°C였다. 강수량은 2.4mm를 기록했다.",
       "significance": "인류의 학문과 평화에 기여한 사람들을 기리는 노벨상 전통의 출발점이 됐다.",
       "sources": [
         {
@@ -334,7 +334,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "snow",
     "tags": [
       "nobel-prize",
       "1901",
@@ -349,7 +349,7 @@
     "sensitive": false,
     "verified_date": "2026-12-28",
     "archivalPhoto": null,
-    "whyThisDaySky": "1901년 12월 10일, 영하 2.4도의 겨울비가 내리는 스톡홀름에서 첫 노벨상이 전해졌다.",
+    "whyThisDaySky": "1901년 12월 10일, 진눈깨비 내리는 스톡홀름에서 첫 노벨상이 전해졌다. 이날 최저 기온은 영하 2.4도까지 내려갔다.",
     "time_of_day": null,
     "local_time_label": null
   },

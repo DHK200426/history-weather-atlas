@@ -152,8 +152,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
+      "condition_code": "sleet",
+      "label": "진눈깨비",
       "wmo_code": null,
       "temp_c": -1.5,
       "temp_min_c": -5.0,
@@ -169,7 +169,7 @@
     },
     "editorial": {
       "summary": "1845년 12월 29일, 텍사스 공화국이 미국 연방에 편입되어 28번째 주가 됐다. 1836년 멕시코에서 독립한 텍사스는 1845년 편입 법안이 통과된 뒤 주 정부를 세웠다. 이 편입은 멕시코와의 국경 분쟁을 불러 1846년 미국·멕시코 전쟁으로 이어졌고, 미국의 대륙 팽창을 본격화했다.",
-      "weather_context": "1845년 12월 29일, 겨울의 미국 워싱턴 D.C.에는 비가 이어졌다. 하루 평균 기온 -1.5°C, 최저 -5.0°C에서 최고 2.0°C까지의 기온 분포였다. 강수량 5.4mm를 기록했다.",
+      "weather_context": "1845년 12월 29일, 겨울의 미국 워싱턴 D.C.에는 진눈깨비가 이어졌다. 하루 평균 기온 -1.5°C, 최저 -5.0°C에서 최고 2.0°C까지의 기온 분포였다. 강수량은 5.4mm를 기록했다.",
       "significance": "미국의 영토가 태평양까지 넓어지는 대륙 팽창의 전환점이자 멕시코와의 전쟁을 부른 사건이다.",
       "sources": [
         {
@@ -178,7 +178,7 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "snow",
     "tags": [
       "texas",
       "statehood",
@@ -190,7 +190,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-29",
-    "whyThisDaySky": "1845년 12월 29일, 미국 워싱턴 D.C.는 비가 내리는 날이었다. 텍사스 공화국이 미국에 편입돼 28번째 주가 됐다."
+    "whyThisDaySky": "1845년 12월 29일, 미국 워싱턴 D.C.는 진눈깨비가 내리는 날이었다. 텍사스 공화국이 미국에 편입돼 28번째 주가 됐다."
   },
   {
     "id": "kr-hyundai-motor-founded-1967",

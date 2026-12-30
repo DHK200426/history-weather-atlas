@@ -243,8 +243,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
+      "condition_code": "sleet",
+      "label": "진눈깨비",
       "wmo_code": null,
       "temp_c": 0.4,
       "temp_min_c": -2.0,
@@ -260,7 +260,7 @@
     },
     "editorial": {
       "summary": "1848년 2월 21일, 카를 마르크스와 프리드리히 엥겔스가 쓴 《공산당 선언》이 런던에서 출간됐다. 계급 투쟁과 공산주의를 내건 이 선언서는 국제 사회주의와 노동운동의 강령이 됐다.",
-      "weather_context": "1848년 2월 21일 영국 런던에는 비가 내렸다. 하루 기온은 최저 -2.0°C에서 최고 2.8°C까지 오갔으며, 평균은 0.4°C였다. 강수량 2.1mm가 더해졌다.",
+      "weather_context": "1848년 2월 21일 영국 런던에는 눈과 비가 섞인 진눈깨비가 내렸다. 하루 기온은 최저 -2.0°C에서 최고 2.8°C까지 오갔으며, 평균은 0.4°C였다. 강수량은 2.1mm였다.",
       "significance": "마르크스와 엥겔스의 선언서가 출간돼 국제 사회주의·노동운동의 강령이 됐다.",
       "sources": [
         {
@@ -269,10 +269,10 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "snow",
     "tags": [
       "world",
-      "rain",
+      "sleet",
       "1848",
       "communist",
       "manifesto"
@@ -284,7 +284,7 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1848년 2월 21일, 겨울 하늘에 비가 이어졌다. 이날 카를 마르크스와 프리드리히 엥겔스가 쓴 《공산당 선언》이 런던에서 출간됐다."
+    "whyThisDaySky": "1848년 2월 21일, 겨울 하늘에서 진눈깨비가 이어졌다. 이날 카를 마르크스와 프리드리히 엥겔스가 쓴 《공산당 선언》이 런던에서 출간됐다."
   },
   {
     "id": "world-zelda-release-1986",

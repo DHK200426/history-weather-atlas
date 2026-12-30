@@ -155,8 +155,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "heavy-rain",
-      "label": "강한 비",
+      "condition_code": "snow",
+      "label": "눈",
       "wmo_code": null,
       "temp_c": -7.8,
       "temp_min_c": -9.1,
@@ -172,7 +172,7 @@
     },
     "editorial": {
       "summary": "1907년 2월 5일, 미국 화학자 레오 베이클랜드가 뉴욕 용커스의 실험실에서 페놀과 포름알데히드를 압축해 합성 플라스틱 베이클라이트를 선보였다. 열과 전기에 강하고 원하는 모양으로 찍어 낼 수 있어 전화기와 라디오 껍데기, 절연 부품 등에 널리 쓰였다. 석탄과 석유에서 나온 원료를 쓰는 이 물질이 플라스틱 시대를 열었다.",
-      "weather_context": "1907년 2월 5일 미국 용커스는 하루 종일 굵은 비가 쏟아졌다. 이날 최저 -9.1°C, 최고 -6.4°C를 기록했고 하루 평균은 -7.8°C였다. 강수량 20.2mm를 기록했다.",
+      "weather_context": "1907년 2월 5일 미국 용커스는 하루 종일 눈이 내렸다. 이날 최저 -9.1°C, 최고 -6.4°C를 기록했고 하루 평균은 -7.8°C였다. 강수량 20.2mm를 기록했다.",
       "significance": "천연 소재를 대신한 첫 합성 플라스틱으로, 20세기 화학 산업과 대량 생산의 방향을 바꿨다.",
       "sources": [
         {
@@ -181,7 +181,7 @@
         }
       ]
     },
-    "card_tone": "downpour",
+    "card_tone": "snow",
     "tags": [
       "bakelite",
       "announced",
@@ -193,7 +193,7 @@
     },
     "sensitive": false,
     "verified_date": "2026-12-29",
-    "whyThisDaySky": "1907년 2월 5일, 미국 용커스는 강한 비가 내렸다. 레오 베이클랜드가 세계 최초의 완전 합성 플라스틱 베이클라이트를 선보였다."
+    "whyThisDaySky": "1907년 2월 5일, 미국 용커스는 하루 종일 눈이 내렸다. 레오 베이클랜드가 세계 최초의 완전 합성 플라스틱 베이클라이트를 선보였다."
   },
   {
     "id": "world-modern-times-premiere-1936",

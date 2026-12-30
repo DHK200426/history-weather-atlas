@@ -176,8 +176,8 @@
     "weather": {
       "grade": "B",
       "measurement": "reanalysis",
-      "condition_code": "rain",
-      "label": "비",
+      "condition_code": "sleet",
+      "label": "진눈깨비",
       "wmo_code": null,
       "temp_c": -2.9,
       "temp_min_c": -7.5,
@@ -193,7 +193,7 @@
     },
     "editorial": {
       "summary": "1920년 1월 10일, 제1차 세계대전의 교훈으로 국제연맹이 공식 출범했다. 세계 최초의 상설 국제기구로 집단안전보장과 국제협력을 내걸었고, 제2차 세계대전 뒤 유엔으로 계승됐다.",
-      "weather_context": "1920년 1월 10일, 스위스 제네바의 하늘은 빗방울이 떨어지고 있었다. 하루 기온은 최저 -7.5°C에서 최고 1.7°C까지 오갔으며, 평균은 -2.9°C였다. 강수량 8.7mm를 기록했다.",
+      "weather_context": "1920년 1월 10일, 스위스 제네바는 기온이 영하와 영상 사이를 오간 가운데 눈과 비가 뒤섞여 내렸다. 하루 기온은 최저 -7.5°C에서 최고 1.7°C까지 오갔으며, 평균은 -2.9°C였다. 강수량은 8.7mm를 기록했다.",
       "significance": "세계 최초의 상설 국제기구로 집단안전보장과 국제협력의 원형을 만들었다.",
       "sources": [
         {
@@ -202,10 +202,10 @@
         }
       ]
     },
-    "card_tone": "rain",
+    "card_tone": "snow",
     "tags": [
       "world",
-      "rain",
+      "sleet",
       "1920",
       "league",
       "nations"
@@ -217,6 +217,6 @@
     "sensitive": false,
     "verified_date": "2026-12-27",
     "archivalPhoto": null,
-    "whyThisDaySky": "1920년 1월 10일, 스위스 제네바는 비가 내리는 날이었다. 낮 최고 기온은 1.7°C였다. 이날 제1차 세계대전의 교훈으로 국제연맹이 공식 출범했다."
+    "whyThisDaySky": "1920년 1월 10일, 스위스 제네바는 진눈깨비가 내리는 날이었다. 낮 최고 기온은 1.7°C였다. 이날 제1차 세계대전의 교훈으로 국제연맹이 공식 출범했다."
   }
 ]
