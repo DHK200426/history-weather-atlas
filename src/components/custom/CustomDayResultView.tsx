@@ -239,7 +239,7 @@ export function CustomDayResultView({
   return (
     <div
       ref={rootRef}
-      class={`fixed inset-x-0 top-0 z-[70] flex h-dvh w-full flex-col overflow-hidden bg-[#060b14] ${
+      class={`hwa-sky-overlay fixed inset-x-0 top-0 z-[70] flex h-dvh w-full flex-col overflow-hidden bg-[#060b14] ${
         transitionPhase === 'exit' ? 'hwa-page-out' : 'hwa-page-in'
       }`}
       role="dialog"

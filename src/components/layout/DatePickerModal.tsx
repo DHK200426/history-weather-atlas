@@ -25,7 +25,26 @@ const WEEKDAYS_KO = ['일', '월', '화', '수', '목', '금', '토'];
 const WEEKDAYS_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const REF_LEAP_YEAR = 2024;
 
-export function DatePickerModal({
+export function DatePickerModal(props: DatePickerModalProps) {
+  const { open } = props;
+  const { mounted, phase } = useAnimatedPresence(open, 160);
+  // Bump a session key on every closed -> open transition so the panel remounts with
+  // state derived from the current date on the very first frame (no stale-frame reset).
+  const sessionRef = useRef(0);
+  const wasOpenRef = useRef(false);
+  if (open && !wasOpenRef.current) sessionRef.current += 1;
+  wasOpenRef.current = open;
+
+  if (!mounted) return null;
+
+  return <DatePickerPanel key={sessionRef.current} {...props} phase={phase} />;
+}
+
+interface DatePickerPanelProps extends DatePickerModalProps {
+  phase: 'enter' | 'exit';
+}
+
+function DatePickerPanel({
   open,
   currentMmdd,
   atlasIndex,
@@ -33,9 +52,9 @@ export function DatePickerModal({
   onSelect,
   onRandom,
   onClose,
-}: DatePickerModalProps) {
+  phase,
+}: DatePickerPanelProps) {
   const t = getMessages(locale);
-  const { mounted, phase } = useAnimatedPresence(open, 160);
   const initialMonth = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
   const initialDay = Number.parseInt(currentMmdd.slice(3, 5), 10) || 1;
   const [viewMonth, setViewMonth] = useState(initialMonth);
@@ -45,17 +64,6 @@ export function DatePickerModal({
   const panelRef = useRef<HTMLDivElement | null>(null);
 
   useFocusTrap(open, panelRef);
-
-  useEffect(() => {
-    if (open) {
-      const m = Number.parseInt(currentMmdd.slice(0, 2), 10) || 1;
-      const d = Number.parseInt(currentMmdd.slice(3, 5), 10) || 1;
-      setViewMonth(m);
-      setPickMonth(m);
-      setPickDay(d);
-      setMonthGridOpen(false);
-    }
-  }, [open, currentMmdd]);
 
   const shiftMonth = (delta: -1 | 1) => {
     const next =
@@ -125,8 +133,6 @@ export function DatePickerModal({
     }
     return cells;
   }, [viewMonth]);
-
-  if (!mounted) return null;
 
   const weekdays = locale === 'ko' ? WEEKDAYS_KO : WEEKDAYS_EN;
   const todayMmdd = getTodayKstMmdd();

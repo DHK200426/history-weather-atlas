@@ -123,7 +123,7 @@
     --hwa-myday-soft: rgba(217, 119, 6, 0.12);
     --hwa-myday-border: rgba(217, 119, 6, 0.5);
     --hwa-myday-glow: rgba(217, 119, 6, 0.32);
-    --hwa-myday-ink: #ffffff;
+    --hwa-myday-ink: #1c1304;
   }
 
   html,
@@ -290,6 +290,25 @@
 .hwa-deck-card.is-myday.hwa-liquid-card-active {
   border-color: var(--hwa-myday);
   box-shadow: var(--hwa-shadow-card), var(--hwa-glass-inset), 0 0 0 3px var(--hwa-myday-soft);
+}
+
+/* Fullscreen sky overlays stay dark in both themes, so "내 날" accents rendered on the
+   sky keep the dark-theme amber tokens (WCAG AA 4.5:1+) even when the page theme is light. */
+.hwa-sky-overlay {
+  --hwa-myday: #f2b84b;
+  --hwa-myday-text: #fcd34d;
+  --hwa-myday-soft: rgba(242, 184, 75, 0.16);
+  --hwa-myday-border: rgba(242, 184, 75, 0.58);
+  --hwa-myday-glow: rgba(242, 184, 75, 0.42);
+  --hwa-myday-ink: #1c1304;
+}
+
+/* The light theme's 16% amber tint alone drops below 4.5:1 when the procedural sky behind
+   the chip is a bright daytime one, so the light theme stacks a dark base under the tint.
+   (Dark theme keeps its existing rendering.) */
+[data-theme="light"] .hwa-sky-overlay .hwa-myday-chip {
+  background-color: rgba(8, 12, 20, 0.78);
+  background-image: linear-gradient(rgba(242, 184, 75, 0.16), rgba(242, 184, 75, 0.16));
 }
 
 .hwa-myday-chip {

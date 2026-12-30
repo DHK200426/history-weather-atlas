@@ -25,7 +25,7 @@ export const MY_DAY_EVENT_PREFIX = 'mypin--';
 export const MY_DAY_TITLE_MAX = 40;
 export const MY_DAY_PLACE_MAX = 48;
 export const MY_DAY_LABEL_MAX = 20;
-const MY_DAY_SHARE_MAX_SEARCH_LENGTH = 1024;
+const MY_DAY_SHARE_MAX_SEARCH_LENGTH = 2048;
 const MY_DAY_SHARE_MAX_PARAMS = 8;
 
 const ALLOWED_CONDITION_CODES: ReadonlySet<string> = new Set<ConditionCode>([
@@ -85,6 +85,8 @@ export function sanitizeMyDayText(raw: unknown, maxLen: number): string {
   if (typeof raw !== 'string') return '';
   const cleaned = raw
     .replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, ' ')
+    // Bidi controls, directional marks and zero-width characters (visual spoofing in shared text)
+    .replace(/[\u202a-\u202e\u2066-\u2069\u200e\u200f\u200b-\u200d\ufeff]/g, '')
     .replace(/[<>]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -370,14 +372,35 @@ export function buildMyDayShareParams(pin: MyDayPin): MyDayShareParams {
 }
 
 export function buildMyDayShareQuery(params: MyDayShareParams): string {
-  const sp = new URLSearchParams();
-  sp.set('my', '1');
-  sp.set('date', params.date);
-  sp.set('lat', formatMyDayCoord(params.lat));
-  sp.set('lng', formatMyDayCoord(params.lon));
-  sp.set('place', params.place);
-  sp.set('title', params.title);
-  return sp.toString();
+  const place = sanitizeMyDayText(params.place, MY_DAY_PLACE_MAX) || '어딘가';
+  const title = sanitizeMyDayText(params.title, MY_DAY_TITLE_MAX) || DEFAULT_CUSTOM_TITLE;
+
+  const compose = (p: string, t: string): string => {
+    const sp = new URLSearchParams();
+    sp.set('my', '1');
+    sp.set('date', params.date);
+    sp.set('lat', formatMyDayCoord(params.lat));
+    sp.set('lng', formatMyDayCoord(params.lon));
+    sp.set('place', p);
+    sp.set('title', t);
+    return sp.toString();
+  };
+
+  const placeChars = Array.from(place);
+  const titleChars = Array.from(title);
+  let query = compose(placeChars.join(''), titleChars.join(''));
+  // Keep published links within what the receiver accepts (1 leading '?' included).
+  // Emoji cost 12 percent-encoded chars each, so trim code points from the title first,
+  // then from the place, should the worst-case combination ever exceed the limit.
+  while (query.length + 1 > MY_DAY_SHARE_MAX_SEARCH_LENGTH && titleChars.length > 0) {
+    titleChars.pop();
+    query = compose(placeChars.join(''), titleChars.join('').trim());
+  }
+  while (query.length + 1 > MY_DAY_SHARE_MAX_SEARCH_LENGTH && placeChars.length > 0) {
+    placeChars.pop();
+    query = compose(placeChars.join('').trim(), titleChars.join('').trim());
+  }
+  return query;
 }
 
 export function buildMyDaySharePath(params: MyDayShareParams): string {
