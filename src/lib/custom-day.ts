@@ -201,6 +201,143 @@ async function fetchWithTimeout(
   }
 }
 
+interface OpenMeteoGeocodingRow {
+  id: number;
+  name: string;
+  country?: string;
+  admin1?: string;
+  latitude: number;
+  longitude: number;
+  country_code?: string;
+  feature_code?: string;
+  population?: number;
+}
+
+/**
+ * Open-Meteo Geocoding(ko)는 한국의 주요 도시를 공식 전체 명칭(서울특별시, 부산광역시…)으로만
+ * 등록해 두어 짧은 이름("서울", "부산")으로는 소규모 지명만 찾히거나 결과가 비어 버린다.
+ * 짧은 이름·흔한 표기를 실제로 검색되는 공식 명칭으로 맞춰 준다(공백은 무시).
+ */
+const KOREAN_CITY_QUERY_ALIASES: Readonly<Record<string, string>> = {
+  서울: '서울특별시',
+  서울시: '서울특별시',
+  서울특별시: '서울특별시',
+  부산: '부산광역시',
+  부산시: '부산광역시',
+  부산광역시: '부산광역시',
+  대구: '대구광역시',
+  대구시: '대구광역시',
+  대구광역시: '대구광역시',
+  인천: '인천광역시',
+  인천시: '인천광역시',
+  인천광역시: '인천광역시',
+  광주: '광주광역시',
+  광주광역시: '광주광역시',
+  대전: '대전광역시',
+  대전시: '대전광역시',
+  대전광역시: '대전광역시',
+  울산: '울산광역시',
+  울산시: '울산광역시',
+  울산광역시: '울산광역시',
+  세종: '세종',
+  세종시: '세종',
+  세종특별자치시: '세종',
+  제주: '제주시',
+  제주도: '제주시',
+  제주시: '제주시',
+  제주특별자치도: '제주시',
+  수원: '수원시',
+  수원시: '수원시',
+  성남: '성남시',
+  성남시: '성남시',
+  고양: '고양시',
+  고양시: '고양시',
+  용인: 'Yongin-si',
+  용인시: 'Yongin-si',
+  창원: '창원시',
+  창원시: '창원시',
+  청주: '청주시',
+  청주시: '청주시',
+  전주: '전주시',
+  전주시: '전주시',
+  천안: '천안시',
+  천안시: '천안시',
+};
+
+/** 행정 중심지(feature_code)를 일반 취락보다 먼저 정렬하기 위한 순위 */
+const FEATURE_CODE_RANK: Readonly<Record<string, number>> = {
+  PPLC: 0,
+  PPLA: 1,
+  PPLA2: 2,
+  PPLA3: 3,
+  PPLA4: 4,
+  PPL: 5,
+};
+
+const GEOCODING_RESULT_LIMIT = 5;
+const GEOCODING_FETCH_COUNT = 10;
+
+function resolveGeocodingQuery(rawQuery: string): string {
+  const compact = rawQuery.replace(/\s+/g, '');
+  return KOREAN_CITY_QUERY_ALIASES[compact] ?? rawQuery;
+}
+
+/** 한글 검색어에만 적용: 국내 결과를 앞에 두고 행정 중심지·인구 순으로 정렬한다. */
+function sortGeocodingRows(rows: OpenMeteoGeocodingRow[]): OpenMeteoGeocodingRow[] {
+  const ranked = rows.map((row, index) => ({ row, index }));
+  ranked.sort((a, b) => {
+    const krA = a.row.country_code === 'KR' ? 0 : 1;
+    const krB = b.row.country_code === 'KR' ? 0 : 1;
+    if (krA !== krB) return krA - krB;
+    const rankA = FEATURE_CODE_RANK[a.row.feature_code ?? ''] ?? 6;
+    const rankB = FEATURE_CODE_RANK[b.row.feature_code ?? ''] ?? 6;
+    if (rankA !== rankB) return rankA - rankB;
+    const popA = isFiniteNumber(a.row.population) ? a.row.population : 0;
+    const popB = isFiniteNumber(b.row.population) ? b.row.population : 0;
+    if (popA !== popB) return popB - popA;
+    return a.index - b.index;
+  });
+  return ranked.map((entry) => entry.row);
+}
+
+function hasHangul(text: string): boolean {
+  return /[\uAC00-\uD7A3]/.test(text);
+}
+
+/** 한국 행정중심지(광역시·도청 소재지·시청 소재지)인지 */
+function isKoreanAdminCenter(row: OpenMeteoGeocodingRow): boolean {
+  if (row.country_code !== 'KR') return false;
+  const rank = FEATURE_CODE_RANK[row.feature_code ?? ''];
+  return rank !== undefined && rank <= FEATURE_CODE_RANK.PPLA3;
+}
+
+function mergeGeocodingRows(
+  first: OpenMeteoGeocodingRow[],
+  second: OpenMeteoGeocodingRow[],
+): OpenMeteoGeocodingRow[] {
+  const seen = new Set<number>();
+  const merged: OpenMeteoGeocodingRow[] = [];
+  for (const row of [...first, ...second]) {
+    if (seen.has(row.id)) continue;
+    seen.add(row.id);
+    merged.push(row);
+  }
+  return merged;
+}
+
+async function fetchGeocodingRows(
+  name: string,
+  signal?: AbortSignal,
+): Promise<OpenMeteoGeocodingRow[]> {
+  const url = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(name)}&count=${GEOCODING_FETCH_COUNT}&language=ko&format=json`;
+  const res = await fetchWithTimeout(url, signal);
+  if (!res.ok) throw new Error(`도시 검색 실패 (HTTP ${res.status})`);
+  const data = (await res.json()) as { results?: OpenMeteoGeocodingRow[] };
+  return (data.results ?? []).filter(
+    (r) => isFiniteNumber(r.latitude) && isFiniteNumber(r.longitude),
+  );
+}
+
 /** Open-Meteo Geocoding API (free, keyless, CORS open) */
 export async function searchCities(
   query: string,
@@ -208,22 +345,30 @@ export async function searchCities(
 ): Promise<CitySearchResult[]> {
   const q = query.trim();
   if (q.length < 1) return [];
-  const url = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=5&language=ko&format=json`;
-  const res = await fetchWithTimeout(url, signal);
-  if (!res.ok) throw new Error(`도시 검색 실패 (HTTP ${res.status})`);
-  const data = (await res.json()) as {
-    results?: Array<{
-      id: number;
-      name: string;
-      country?: string;
-      admin1?: string;
-      latitude: number;
-      longitude: number;
-      country_code?: string;
-    }>;
-  };
-  return (data.results ?? [])
-    .filter((r) => isFiniteNumber(r.latitude) && isFiniteNumber(r.longitude))
+
+  const aliased = resolveGeocodingQuery(q);
+  let rows = await fetchGeocodingRows(aliased, signal);
+  if (rows.length === 0 && aliased !== q) {
+    rows = await fetchGeocodingRows(q, signal);
+  }
+
+  // Open-Meteo 한국 지명은 "춘천시"처럼 행정 접미사가 붙은 이름으로만 등록된 도시가 많다.
+  // 짧은 한글 지명으로 행정중심지가 안 잡히면 "~시" 검색을 합쳐 후보에 올린다.
+  if (
+    hasHangul(aliased) &&
+    aliased.length >= 2 &&
+    !/[시군구]$/.test(aliased) &&
+    !rows.some(isKoreanAdminCenter)
+  ) {
+    const suffixed = await fetchGeocodingRows(`${aliased}시`, signal);
+    if (suffixed.length > 0) rows = mergeGeocodingRows(rows, suffixed);
+  }
+
+  // 영문·해외 검색은 Open-Meteo 자체 관련도 순서를 그대로 두고, 한글 검색만 정렬한다.
+  const ordered = hasHangul(aliased) ? sortGeocodingRows(rows) : rows;
+
+  return ordered
+    .slice(0, GEOCODING_RESULT_LIMIT)
     .map((r) => ({
       id: r.id,
       name: r.name,
