@@ -24,9 +24,6 @@ const WEATHER_STACK = [
   { era: 'BC 57~1494', source: '실록 · 삼국사기 사료', grade: 'C' as const },
 ];
 
-const DREAMBOAT_ARTICLE_URL =
-  'https://dreamboat.kr/discover/sky-of-that-day-past-weather-history-map';
-
 /**
  * Compact Liquid Glass popover panel anchored under the About button,
  * sharing the exact same top layer (z-50) as the map style popover.
@@ -125,18 +122,6 @@ export function AboutModal({ open, locale = 'ko', onClose, onOpenOnboarding, onO
           )}
         </div>
       )}
-
-      <div class="mt-3.5 border-t border-[var(--hwa-border-subtle)] pt-3">
-        <a
-          href={DREAMBOAT_ARTICLE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-1 text-[11px] text-[var(--hwa-text-muted)] underline underline-offset-2 transition hover:text-[var(--hwa-text)]"
-        >
-          드림보트 소개 글 보기
-          <span aria-hidden="true">↗</span>
-        </a>
-      </div>
     </div>
   );
 }
